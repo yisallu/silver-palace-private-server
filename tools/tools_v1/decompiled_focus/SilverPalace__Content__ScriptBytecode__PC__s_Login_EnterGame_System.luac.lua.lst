@@ -1,0 +1,934 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:0,0> (65 instructions at 000001f86d866e10)
+0+ params, 7 slots, 1 upvalue, 6 locals, 31 constants, 20 functions
+	1	[1]	VARARGPREP	0
+	2	[5]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[5]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[5]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[5]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[5]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[5]	GETFIELD 	1 1 4	; "SubModuleSystemBase"
+	8	[5]	CALL     	0 2 2	; 1 in 1 out
+	9	[7]	GETTABUP 	1 0 5	; _ENV "require"
+	10	[7]	LOADK    	2 6	; "Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/EnterGame/EnterGameDefines"
+	11	[7]	CALL     	1 2 2	; 1 in 1 out
+	12	[8]	GETTABUP 	2 0 5	; _ENV "require"
+	13	[8]	LOADK    	3 7	; "Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/EnterGame/EnterGameStepChain"
+	14	[8]	CALL     	2 2 2	; 1 in 1 out
+	15	[9]	GETTABUP 	3 0 5	; _ENV "require"
+	16	[9]	LOADK    	4 8	; "Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/EnterGame/EnterGameStep_VersionCheck"
+	17	[9]	CALL     	3 2 2	; 1 in 1 out
+	18	[10]	GETTABUP 	4 0 5	; _ENV "require"
+	19	[10]	LOADK    	5 9	; "Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/EnterGame/EnterGameStep_PakKey"
+	20	[10]	CALL     	4 2 2	; 1 in 1 out
+	21	[11]	GETTABUP 	5 0 5	; _ENV "require"
+	22	[11]	LOADK    	6 10	; "Global/GlobalSystem/NetWorkManager/ConnectInfo/TypeConfig"
+	23	[11]	CALL     	5 2 2	; 1 in 1 out
+	24	[35]	CLOSURE  	6 0	; 000001f86d868710
+	25	[15]	SETFIELD 	0 11 6	; "OnConstruct"
+	26	[47]	CLOSURE  	6 1	; 000001f86d869250
+	27	[37]	SETFIELD 	0 12 6	; "OnInitialize"
+	28	[83]	CLOSURE  	6 2	; 000001f86d8694c0
+	29	[49]	SETFIELD 	0 13 6	; "OnUnInitialize"
+	30	[87]	CLOSURE  	6 3	; 000001f86d8697a0
+	31	[85]	SETFIELD 	0 14 6	; "OnCoreTick"
+	32	[117]	CLOSURE  	6 4	; 000001f86d869830
+	33	[94]	SETFIELD 	0 15 6	; "BuildSteps"
+	34	[137]	CLOSURE  	6 5	; 000001f86d869c10
+	35	[124]	SETFIELD 	0 16 6	; "OnBeforeStep"
+	36	[149]	CLOSURE  	6 6	; 000001f86d866290
+	37	[139]	SETFIELD 	0 17 6	; "OnStepsAllPassed"
+	38	[154]	CLOSURE  	6 7	; 000001f86d86d800
+	39	[151]	SETFIELD 	0 18 6	; "OnStepsFailed"
+	40	[167]	CLOSURE  	6 8	; 000001f86d86e770
+	41	[157]	SETFIELD 	0 19 6	; "DispatchRoleFlow"
+	42	[181]	CLOSURE  	6 9	; 000001f86d86e410
+	43	[176]	SETFIELD 	0 20 6	; "OnAccountLoginReceived"
+	44	[186]	CLOSURE  	6 10	; 000001f86d86df00
+	45	[184]	SETFIELD 	0 21 6	; "RegisterDelEnterGameReady"
+	46	[190]	CLOSURE  	6 11	; 000001f86d86e140
+	47	[188]	SETFIELD 	0 22 6	; "UnregisterDelEnterGameReady"
+	48	[203]	CLOSURE  	6 12	; 000001f86d86dde0
+	49	[198]	SETFIELD 	0 23 6	; "Reset"
+	50	[211]	CLOSURE  	6 13	; 000001f86d86df90
+	51	[209]	SETFIELD 	0 24 6	; "OnVersionChecked"
+	52	[215]	CLOSURE  	6 14	; 000001f86d86e650
+	53	[213]	SETFIELD 	0 25 6	; "OnPakKeyNtf"
+	54	[225]	CLOSURE  	6 15	; 000001f86d86dba0
+	55	[219]	SETFIELD 	0 26 6	; "OnDisConnected"
+	56	[234]	CLOSURE  	6 16	; 000001f86d86e020
+	57	[228]	SETFIELD 	0 27 6	; "OnReconnecting"
+	58	[244]	CLOSURE  	6 17	; 000001f86d86db10
+	59	[238]	SETFIELD 	0 28 6	; "OnReestablished"
+	60	[253]	CLOSURE  	6 18	; 000001f86d86de70
+	61	[247]	SETFIELD 	0 29 6	; "OnReconnectAck"
+	62	[264]	CLOSURE  	6 19	; 000001f86d86e0b0
+	63	[262]	SETFIELD 	0 30 6	; "GetFlowAbortSystem"
+	64	[268]	RETURN   	0 2 1	; 1 out
+	65	[268]	RETURN   	6 1 1	; 0 out
+constants (31) for 000001f86d866e10:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleSystemBase"
+	5	S	"require"
+	6	S	"Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/EnterGame/EnterGameDefines"
+	7	S	"Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/EnterGame/EnterGameStepChain"
+	8	S	"Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/EnterGame/EnterGameStep_VersionCheck"
+	9	S	"Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/EnterGame/EnterGameStep_PakKey"
+	10	S	"Global/GlobalSystem/NetWorkManager/ConnectInfo/TypeConfig"
+	11	S	"OnConstruct"
+	12	S	"OnInitialize"
+	13	S	"OnUnInitialize"
+	14	S	"OnCoreTick"
+	15	S	"BuildSteps"
+	16	S	"OnBeforeStep"
+	17	S	"OnStepsAllPassed"
+	18	S	"OnStepsFailed"
+	19	S	"DispatchRoleFlow"
+	20	S	"OnAccountLoginReceived"
+	21	S	"RegisterDelEnterGameReady"
+	22	S	"UnregisterDelEnterGameReady"
+	23	S	"Reset"
+	24	S	"OnVersionChecked"
+	25	S	"OnPakKeyNtf"
+	26	S	"OnDisConnected"
+	27	S	"OnReconnecting"
+	28	S	"OnReestablished"
+	29	S	"OnReconnectAck"
+	30	S	"GetFlowAbortSystem"
+locals (6) for 000001f86d866e10:
+	0	s_Login_EnterGame_System	9	66
+	1	EnterGameDefines	12	66
+	2	EnterGameStepChain	15	66
+	3	EnterGameStep_VersionCheck	18	66
+	4	EnterGameStep_PakKey	21	66
+	5	TypeConfig	24	66
+upvalues (1) for 000001f86d866e10:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:15,35> (53 instructions at 000001f86d868710)
+2 params, 7 slots, 2 upvalues, 2 locals, 27 constants, 0 functions
+	1	[16]	GETTABUP 	2 0 1	; _ENV "_SP"
+	2	[16]	GETFIELD 	2 2 2	; "NetWork"
+	3	[16]	SELF     	2 2 3k	; "RegisterNetHandler"
+	4	[17]	GETTABUP 	4 0 1	; _ENV "_SP"
+	5	[17]	GETFIELD 	4 4 4	; "MsgInfo"
+	6	[17]	GETFIELD 	4 4 5	; "MsgType"
+	7	[17]	GETFIELD 	4 4 6	; "SC_PAK_KEY_NTF"
+	8	[17]	GETFIELD 	4 4 7	; "cmd"
+	9	[17]	MOVE     	5 0
+	10	[17]	GETFIELD 	6 0 8	; "OnPakKeyNtf"
+	11	[16]	CALL     	2 5 2	; 4 in 1 out
+	12	[17]	SETFIELD 	0 0 2	; "PakKeyNtfID"
+	13	[19]	GETTABUP 	2 0 1	; _ENV "_SP"
+	14	[19]	GETFIELD 	2 2 2	; "NetWork"
+	15	[19]	SELF     	2 2 3k	; "RegisterNetHandler"
+	16	[20]	GETTABUP 	4 1 10	; TypeConfig "ConnectEvent"
+	17	[20]	GETFIELD 	4 4 11	; "DisConnected"
+	18	[20]	MOVE     	5 0
+	19	[20]	GETFIELD 	6 0 12	; "OnDisConnected"
+	20	[19]	CALL     	2 5 2	; 4 in 1 out
+	21	[20]	SETFIELD 	0 9 2	; "DisConnectedID"
+	22	[21]	GETTABUP 	2 0 1	; _ENV "_SP"
+	23	[21]	GETFIELD 	2 2 2	; "NetWork"
+	24	[21]	SELF     	2 2 3k	; "RegisterNetHandler"
+	25	[22]	GETTABUP 	4 1 10	; TypeConfig "ConnectEvent"
+	26	[22]	GETFIELD 	4 4 14	; "Reconnecting"
+	27	[22]	MOVE     	5 0
+	28	[22]	GETFIELD 	6 0 15	; "OnReconnecting"
+	29	[21]	CALL     	2 5 2	; 4 in 1 out
+	30	[22]	SETFIELD 	0 13 2	; "ReconnectingID"
+	31	[23]	GETTABUP 	2 0 1	; _ENV "_SP"
+	32	[23]	GETFIELD 	2 2 2	; "NetWork"
+	33	[23]	SELF     	2 2 3k	; "RegisterNetHandler"
+	34	[24]	GETTABUP 	4 1 10	; TypeConfig "ConnectEvent"
+	35	[24]	GETFIELD 	4 4 17	; "OnEstablish"
+	36	[24]	MOVE     	5 0
+	37	[24]	GETFIELD 	6 0 18	; "OnReestablished"
+	38	[23]	CALL     	2 5 2	; 4 in 1 out
+	39	[24]	SETFIELD 	0 16 2	; "OnEstablishID"
+	40	[25]	GETTABUP 	2 0 1	; _ENV "_SP"
+	41	[25]	GETFIELD 	2 2 2	; "NetWork"
+	42	[25]	SELF     	2 2 3k	; "RegisterNetHandler"
+	43	[26]	GETTABUP 	4 1 10	; TypeConfig "ConnectEvent"
+	44	[26]	GETFIELD 	4 4 20	; "ReconnectAck"
+	45	[26]	MOVE     	5 0
+	46	[26]	GETFIELD 	6 0 21	; "OnReconnectAck"
+	47	[25]	CALL     	2 5 2	; 4 in 1 out
+	48	[26]	SETFIELD 	0 19 2	; "ReconnectAckID"
+	49	[31]	SETFIELD 	0 22 23k	; "pendingPlayerInfo" nil
+	50	[32]	SETFIELD 	0 24 25k	; "bAccountLoginReceived" false
+	51	[34]	SELF     	2 0 26k	; "BuildSteps"
+	52	[34]	CALL     	2 2 1	; 1 in 0 out
+	53	[35]	RETURN0  	
+constants (27) for 000001f86d868710:
+	0	S	"PakKeyNtfID"
+	1	S	"_SP"
+	2	S	"NetWork"
+	3	S	"RegisterNetHandler"
+	4	S	"MsgInfo"
+	5	S	"MsgType"
+	6	S	"SC_PAK_KEY_NTF"
+	7	S	"cmd"
+	8	S	"OnPakKeyNtf"
+	9	S	"DisConnectedID"
+	10	S	"ConnectEvent"
+	11	S	"DisConnected"
+	12	S	"OnDisConnected"
+	13	S	"ReconnectingID"
+	14	S	"Reconnecting"
+	15	S	"OnReconnecting"
+	16	S	"OnEstablishID"
+	17	S	"OnEstablish"
+	18	S	"OnReestablished"
+	19	S	"ReconnectAckID"
+	20	S	"ReconnectAck"
+	21	S	"OnReconnectAck"
+	22	S	"pendingPlayerInfo"
+	23	N	nil
+	24	S	"bAccountLoginReceived"
+	25	B	false
+	26	S	"BuildSteps"
+locals (2) for 000001f86d868710:
+	0	self	1	54
+	1	WaitingList	1	54
+upvalues (2) for 000001f86d868710:
+	0	_ENV	0	0
+	1	TypeConfig	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:37,47> (26 instructions at 000001f86d869250)
+2 params, 6 slots, 1 upvalue, 2 locals, 16 constants, 0 functions
+	1	[38]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[38]	GETFIELD 	2 2 1	; "Logger"
+	3	[38]	GETFIELD 	2 2 2	; "Log"
+	4	[38]	LOADK    	3 3	; "[LoginProcedure] s_Login_EnterGame_System:OnInitialize"
+	5	[38]	CALL     	2 2 1	; 1 in 0 out
+	6	[41]	GETTABUP 	2 0 0	; _ENV "_SP"
+	7	[41]	GETFIELD 	2 2 5	; "DeclarationUtil"
+	8	[41]	GETFIELD 	2 2 6	; "LuaMultiCastDelegate"
+	9	[41]	CALL     	2 1 2	; 0 in 1 out
+	10	[41]	SETFIELD 	0 4 2	; "DelEnterGameReady"
+	11	[44]	GETTABUP 	2 0 0	; _ENV "_SP"
+	12	[44]	GETFIELD 	2 2 8	; "VersionUpdateManager"
+	13	[44]	GETFIELD 	2 2 9	; "VersionQuery"
+	14	[44]	SELF     	2 2 10k	; "RegisterDelVersionChecked"
+	15	[44]	MOVE     	4 0
+	16	[44]	GETFIELD 	5 0 11	; "OnVersionChecked"
+	17	[44]	CALL     	2 4 2	; 3 in 1 out
+	18	[44]	SETFIELD 	0 7 2	; "VersionCheckedID"
+	19	[46]	SELF     	2 0 13k	; "GetFlowAbortSystem"
+	20	[46]	CALL     	2 2 2	; 1 in 1 out
+	21	[46]	SELF     	2 2 14k	; "RegisterResetHandler"
+	22	[46]	MOVE     	4 0
+	23	[46]	GETFIELD 	5 0 15	; "Reset"
+	24	[46]	CALL     	2 4 2	; 3 in 1 out
+	25	[46]	SETFIELD 	0 12 2	; "ResetHandlerID"
+	26	[47]	RETURN0  	
+constants (16) for 000001f86d869250:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] s_Login_EnterGame_System:OnInitialize"
+	4	S	"DelEnterGameReady"
+	5	S	"DeclarationUtil"
+	6	S	"LuaMultiCastDelegate"
+	7	S	"VersionCheckedID"
+	8	S	"VersionUpdateManager"
+	9	S	"VersionQuery"
+	10	S	"RegisterDelVersionChecked"
+	11	S	"OnVersionChecked"
+	12	S	"ResetHandlerID"
+	13	S	"GetFlowAbortSystem"
+	14	S	"RegisterResetHandler"
+	15	S	"Reset"
+locals (2) for 000001f86d869250:
+	0	self	1	27
+	1	WaitingList	1	27
+upvalues (1) for 000001f86d869250:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:49,83> (68 instructions at 000001f86d8694c0)
+1 param, 4 slots, 1 upvalue, 1 local, 18 constants, 0 functions
+	1	[50]	GETFIELD 	1 0 0	; "PakKeyNtfID"
+	2	[50]	EQK      	1 1 1	; nil
+	3	[50]	JMP      	6	; to 10
+	4	[51]	GETTABUP 	1 0 2	; _ENV "_SP"
+	5	[51]	GETFIELD 	1 1 3	; "NetWork"
+	6	[51]	SELF     	1 1 4k	; "UnRegisterNetHandler"
+	7	[51]	GETFIELD 	3 0 0	; "PakKeyNtfID"
+	8	[51]	CALL     	1 3 1	; 2 in 0 out
+	9	[52]	SETFIELD 	0 0 1k	; "PakKeyNtfID" nil
+	10	[54]	GETFIELD 	1 0 5	; "DisConnectedID"
+	11	[54]	EQK      	1 1 1	; nil
+	12	[54]	JMP      	6	; to 19
+	13	[55]	GETTABUP 	1 0 2	; _ENV "_SP"
+	14	[55]	GETFIELD 	1 1 3	; "NetWork"
+	15	[55]	SELF     	1 1 4k	; "UnRegisterNetHandler"
+	16	[55]	GETFIELD 	3 0 5	; "DisConnectedID"
+	17	[55]	CALL     	1 3 1	; 2 in 0 out
+	18	[56]	SETFIELD 	0 5 1k	; "DisConnectedID" nil
+	19	[58]	GETFIELD 	1 0 6	; "ReconnectingID"
+	20	[58]	EQK      	1 1 1	; nil
+	21	[58]	JMP      	6	; to 28
+	22	[59]	GETTABUP 	1 0 2	; _ENV "_SP"
+	23	[59]	GETFIELD 	1 1 3	; "NetWork"
+	24	[59]	SELF     	1 1 4k	; "UnRegisterNetHandler"
+	25	[59]	GETFIELD 	3 0 6	; "ReconnectingID"
+	26	[59]	CALL     	1 3 1	; 2 in 0 out
+	27	[60]	SETFIELD 	0 6 1k	; "ReconnectingID" nil
+	28	[62]	GETFIELD 	1 0 7	; "OnEstablishID"
+	29	[62]	EQK      	1 1 1	; nil
+	30	[62]	JMP      	6	; to 37
+	31	[63]	GETTABUP 	1 0 2	; _ENV "_SP"
+	32	[63]	GETFIELD 	1 1 3	; "NetWork"
+	33	[63]	SELF     	1 1 4k	; "UnRegisterNetHandler"
+	34	[63]	GETFIELD 	3 0 7	; "OnEstablishID"
+	35	[63]	CALL     	1 3 1	; 2 in 0 out
+	36	[64]	SETFIELD 	0 7 1k	; "OnEstablishID" nil
+	37	[66]	GETFIELD 	1 0 8	; "ReconnectAckID"
+	38	[66]	EQK      	1 1 1	; nil
+	39	[66]	JMP      	6	; to 46
+	40	[67]	GETTABUP 	1 0 2	; _ENV "_SP"
+	41	[67]	GETFIELD 	1 1 3	; "NetWork"
+	42	[67]	SELF     	1 1 4k	; "UnRegisterNetHandler"
+	43	[67]	GETFIELD 	3 0 8	; "ReconnectAckID"
+	44	[67]	CALL     	1 3 1	; 2 in 0 out
+	45	[68]	SETFIELD 	0 8 1k	; "ReconnectAckID" nil
+	46	[71]	GETFIELD 	1 0 9	; "VersionCheckedID"
+	47	[71]	EQK      	1 1 1	; nil
+	48	[71]	JMP      	7	; to 56
+	49	[72]	GETTABUP 	1 0 2	; _ENV "_SP"
+	50	[72]	GETFIELD 	1 1 10	; "VersionUpdateManager"
+	51	[72]	GETFIELD 	1 1 11	; "VersionQuery"
+	52	[72]	SELF     	1 1 12k	; "UnregisterDelVersionChecked"
+	53	[72]	GETFIELD 	3 0 9	; "VersionCheckedID"
+	54	[72]	CALL     	1 3 1	; 2 in 0 out
+	55	[73]	SETFIELD 	0 9 1k	; "VersionCheckedID" nil
+	56	[76]	GETFIELD 	1 0 13	; "ResetHandlerID"
+	57	[76]	EQK      	1 1 1	; nil
+	58	[76]	JMP      	6	; to 65
+	59	[77]	SELF     	1 0 14k	; "GetFlowAbortSystem"
+	60	[77]	CALL     	1 2 2	; 1 in 1 out
+	61	[77]	SELF     	1 1 15k	; "UnregisterResetHandler"
+	62	[77]	GETFIELD 	3 0 13	; "ResetHandlerID"
+	63	[77]	CALL     	1 3 1	; 2 in 0 out
+	64	[78]	SETFIELD 	0 13 1k	; "ResetHandlerID" nil
+	65	[82]	GETFIELD 	1 0 16	; "stepChain"
+	66	[82]	SELF     	1 1 17k	; "Cancel"
+	67	[82]	CALL     	1 2 1	; 1 in 0 out
+	68	[83]	RETURN0  	
+constants (18) for 000001f86d8694c0:
+	0	S	"PakKeyNtfID"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"NetWork"
+	4	S	"UnRegisterNetHandler"
+	5	S	"DisConnectedID"
+	6	S	"ReconnectingID"
+	7	S	"OnEstablishID"
+	8	S	"ReconnectAckID"
+	9	S	"VersionCheckedID"
+	10	S	"VersionUpdateManager"
+	11	S	"VersionQuery"
+	12	S	"UnregisterDelVersionChecked"
+	13	S	"ResetHandlerID"
+	14	S	"GetFlowAbortSystem"
+	15	S	"UnregisterResetHandler"
+	16	S	"stepChain"
+	17	S	"Cancel"
+locals (1) for 000001f86d8694c0:
+	0	self	1	69
+upvalues (1) for 000001f86d8694c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:85,87> (5 instructions at 000001f86d8697a0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[86]	GETFIELD 	2 0 0	; "stepChain"
+	2	[86]	SELF     	2 2 1k	; "Tick"
+	3	[86]	MOVE     	4 1
+	4	[86]	CALL     	2 3 1	; 2 in 0 out
+	5	[87]	RETURN0  	
+constants (2) for 000001f86d8697a0:
+	0	S	"stepChain"
+	1	S	"Tick"
+locals (2) for 000001f86d8697a0:
+	0	self	1	6
+	1	DeltaTime	1	6
+upvalues (0) for 000001f86d8697a0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:94,117> (54 instructions at 000001f86d869830)
+1 param, 13 slots, 5 upvalues, 9 locals, 21 constants, 0 functions
+	1	[95]	NEWTABLE 	1 2 0	; 0
+	2	[95]	EXTRAARG 	0
+	3	[96]	GETTABUP 	2 0 1	; EnterGameDefines "StepName"
+	4	[96]	GETFIELD 	2 2 2	; "VersionCheck"
+	5	[96]	GETTABUP 	3 1 3	; EnterGameStep_VersionCheck "New"
+	6	[96]	CALL     	3 1 2	; 0 in 1 out
+	7	[96]	SETTABLE 	1 2 3
+	8	[97]	GETTABUP 	2 0 1	; EnterGameDefines "StepName"
+	9	[97]	GETFIELD 	2 2 4	; "PakKey"
+	10	[97]	GETTABUP 	3 2 3	; EnterGameStep_PakKey "New"
+	11	[97]	CALL     	3 1 2	; 0 in 1 out
+	12	[97]	SETTABLE 	1 2 3
+	13	[98]	SETFIELD 	0 0 1	; "steps"
+	14	[100]	NEWTABLE 	1 0 0	; 0
+	15	[100]	EXTRAARG 	0
+	16	[101]	GETTABUP 	2 3 5	; _ENV "ipairs"
+	17	[101]	GETTABUP 	3 0 6	; EnterGameDefines "StepOrder"
+	18	[101]	CALL     	2 2 5	; 1 in 4 out
+	19	[101]	TFORPREP 	2 18	; to 38
+	20	[102]	GETFIELD 	8 0 0	; "steps"
+	21	[102]	GETTABLE 	8 8 7
+	22	[103]	EQK      	8 7 0	; nil
+	23	[103]	JMP      	10	; to 34
+	24	[104]	GETTABUP 	9 3 8	; _ENV "_SP"
+	25	[104]	GETFIELD 	9 9 9	; "Logger"
+	26	[104]	GETFIELD 	9 9 10	; "LogError"
+	27	[104]	LOADK    	10 11	; "[LoginProcedure] s_Login_EnterGame_System:BuildSteps unknown step "
+	28	[104]	GETTABUP 	11 3 12	; _ENV "tostring"
+	29	[104]	MOVE     	12 7
+	30	[104]	CALL     	11 2 2	; 1 in 1 out
+	31	[104]	CONCAT   	10 2
+	32	[104]	CALL     	9 2 1	; 1 in 0 out
+	33	[104]	JMP      	4	; to 38
+	34	[106]	LEN      	9 1
+	35	[106]	ADDI     	9 9 1
+	36	[106]	MMBINI   	9 1 6 0	; __add
+	37	[106]	SETTABLE 	1 9 8
+	38	[101]	TFORCALL 	2 2
+	39	[101]	TFORLOOP 	2 20	; to 20
+	40	[108]	CLOSE    	2
+	41	[110]	GETTABUP 	2 4 3	; EnterGameStepChain "New"
+	42	[110]	NEWTABLE 	3 4 0	; 0
+	43	[110]	EXTRAARG 	0
+	44	[111]	SETFIELD 	3 0 1	; "steps"
+	45	[112]	SETFIELD 	3 14 0	; "owner"
+	46	[113]	GETFIELD 	4 0 16	; "OnStepsAllPassed"
+	47	[113]	SETFIELD 	3 15 4	; "onAllPassed"
+	48	[114]	GETFIELD 	4 0 18	; "OnStepsFailed"
+	49	[114]	SETFIELD 	3 17 4	; "onFailed"
+	50	[115]	GETFIELD 	4 0 20	; "OnBeforeStep"
+	51	[115]	SETFIELD 	3 19 4	; "onBeforeStep"
+	52	[110]	CALL     	2 2 2	; 1 in 1 out
+	53	[116]	SETFIELD 	0 13 2	; "stepChain"
+	54	[117]	RETURN   	2 1 0	; 0 out
+constants (21) for 000001f86d869830:
+	0	S	"steps"
+	1	S	"StepName"
+	2	S	"VersionCheck"
+	3	S	"New"
+	4	S	"PakKey"
+	5	S	"ipairs"
+	6	S	"StepOrder"
+	7	N	nil
+	8	S	"_SP"
+	9	S	"Logger"
+	10	S	"LogError"
+	11	S	"[LoginProcedure] s_Login_EnterGame_System:BuildSteps unknown step "
+	12	S	"tostring"
+	13	S	"stepChain"
+	14	S	"owner"
+	15	S	"onAllPassed"
+	16	S	"OnStepsAllPassed"
+	17	S	"onFailed"
+	18	S	"OnStepsFailed"
+	19	S	"onBeforeStep"
+	20	S	"OnBeforeStep"
+locals (9) for 000001f86d869830:
+	0	self	1	55
+	1	orderedSteps	16	55
+	2	(for state)	19	40
+	3	(for state)	19	40
+	4	(for state)	19	40
+	5	(for state)	19	40
+	6	_	20	38
+	7	stepName	20	38
+	8	step	22	38
+upvalues (5) for 000001f86d869830:
+	0	EnterGameDefines	1	1
+	1	EnterGameStep_VersionCheck	1	3
+	2	EnterGameStep_PakKey	1	4
+	3	_ENV	0	0
+	4	EnterGameStepChain	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:124,137> (28 instructions at 000001f86d869c10)
+2 params, 4 slots, 2 upvalues, 2 locals, 15 constants, 0 functions
+	1	[125]	GETTABUP 	2 0 0	; EnterGameDefines "StepName"
+	2	[125]	GETFIELD 	2 2 1	; "PakKey"
+	3	[125]	EQ       	1 2 1
+	4	[125]	JMP      	2	; to 7
+	5	[126]	LOADTRUE 	2
+	6	[126]	RETURN1  	2
+	7	[128]	GETTABUP 	2 1 2	; _ENV "_SP"
+	8	[128]	GETFIELD 	2 2 3	; "VersionUpdateManager"
+	9	[128]	GETFIELD 	2 2 4	; "Authentic"
+	10	[128]	SELF     	2 2 5k	; "CanEnterGame"
+	11	[128]	CALL     	2 2 2	; 1 in 1 out
+	12	[128]	TEST     	2 0
+	13	[128]	JMP      	2	; to 16
+	14	[129]	LOADTRUE 	2
+	15	[129]	RETURN1  	2
+	16	[132]	GETTABUP 	2 1 2	; _ENV "_SP"
+	17	[132]	GETFIELD 	2 2 6	; "Logger"
+	18	[132]	GETFIELD 	2 2 7	; "Log"
+	19	[132]	LOADK    	3 8	; "[LoginProcedure] s_Login_EnterGame_System:OnBeforeStep blocked by anti-addiction, skip role flow"
+	20	[132]	CALL     	2 2 1	; 1 in 0 out
+	21	[133]	SETFIELD 	0 9 10k	; "pendingPlayerInfo" nil
+	22	[134]	SETFIELD 	0 11 12k	; "bAccountLoginReceived" false
+	23	[135]	GETFIELD 	2 0 13	; "DelEnterGameReady"
+	24	[135]	SELF     	2 2 14k	; "Broadcast"
+	25	[135]	CALL     	2 2 1	; 1 in 0 out
+	26	[136]	LOADFALSE	2
+	27	[136]	RETURN1  	2
+	28	[137]	RETURN0  	
+constants (15) for 000001f86d869c10:
+	0	S	"StepName"
+	1	S	"PakKey"
+	2	S	"_SP"
+	3	S	"VersionUpdateManager"
+	4	S	"Authentic"
+	5	S	"CanEnterGame"
+	6	S	"Logger"
+	7	S	"Log"
+	8	S	"[LoginProcedure] s_Login_EnterGame_System:OnBeforeStep blocked by anti-addiction, skip role flow"
+	9	S	"pendingPlayerInfo"
+	10	N	nil
+	11	S	"bAccountLoginReceived"
+	12	B	false
+	13	S	"DelEnterGameReady"
+	14	S	"Broadcast"
+locals (2) for 000001f86d869c10:
+	0	self	1	29
+	1	stepName	1	29
+upvalues (2) for 000001f86d869c10:
+	0	EnterGameDefines	1	1
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:139,149> (20 instructions at 000001f86d866290)
+1 param, 3 slots, 1 upvalue, 1 local, 10 constants, 0 functions
+	1	[142]	GETFIELD 	1 0 0	; "bAccountLoginReceived"
+	2	[142]	TEST     	1 1
+	3	[142]	JMP      	6	; to 10
+	4	[143]	GETTABUP 	1 0 1	; _ENV "_SP"
+	5	[143]	GETFIELD 	1 1 2	; "Logger"
+	6	[143]	GETFIELD 	1 1 3	; "LogError"
+	7	[143]	LOADK    	2 4	; "[LoginProcedure] s_Login_EnterGame_System:OnStepsAllPassed bAccountLoginReceived=false! state machine corrupted - role flow not dispatched"
+	8	[143]	CALL     	1 2 1	; 1 in 0 out
+	9	[144]	RETURN0  	
+	10	[146]	GETTABUP 	1 0 1	; _ENV "_SP"
+	11	[146]	GETFIELD 	1 1 2	; "Logger"
+	12	[146]	GETFIELD 	1 1 5	; "Log"
+	13	[146]	LOADK    	2 6	; "[LoginProcedure] s_Login_EnterGame_System:OnStepsAllPassed dispatching role flow"
+	14	[146]	CALL     	1 2 1	; 1 in 0 out
+	15	[147]	SELF     	1 0 7k	; "DispatchRoleFlow"
+	16	[147]	CALL     	1 2 1	; 1 in 0 out
+	17	[148]	GETFIELD 	1 0 8	; "DelEnterGameReady"
+	18	[148]	SELF     	1 1 9k	; "Broadcast"
+	19	[148]	CALL     	1 2 1	; 1 in 0 out
+	20	[149]	RETURN0  	
+constants (10) for 000001f86d866290:
+	0	S	"bAccountLoginReceived"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogError"
+	4	S	"[LoginProcedure] s_Login_EnterGame_System:OnStepsAllPassed bAccountLoginReceived=false! state machine corrupted - role flow not dispatched"
+	5	S	"Log"
+	6	S	"[LoginProcedure] s_Login_EnterGame_System:OnStepsAllPassed dispatching role flow"
+	7	S	"DispatchRoleFlow"
+	8	S	"DelEnterGameReady"
+	9	S	"Broadcast"
+locals (1) for 000001f86d866290:
+	0	self	1	21
+upvalues (1) for 000001f86d866290:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:151,154> (15 instructions at 000001f86d86d800)
+2 params, 6 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[152]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[152]	GETFIELD 	2 2 1	; "Logger"
+	3	[152]	GETFIELD 	2 2 2	; "LogError"
+	4	[152]	LOADK    	3 3	; "[LoginProcedure] s_Login_EnterGame_System:OnStepsFailed textId="
+	5	[152]	GETTABUP 	4 0 4	; _ENV "tostring"
+	6	[152]	MOVE     	5 1
+	7	[152]	CALL     	4 2 2	; 1 in 1 out
+	8	[152]	CONCAT   	3 2
+	9	[152]	CALL     	2 2 1	; 1 in 0 out
+	10	[153]	SELF     	2 0 5k	; "GetFlowAbortSystem"
+	11	[153]	CALL     	2 2 2	; 1 in 1 out
+	12	[153]	SELF     	2 2 6k	; "Terminate"
+	13	[153]	MOVE     	4 1
+	14	[153]	CALL     	2 3 1	; 2 in 0 out
+	15	[154]	RETURN0  	
+constants (7) for 000001f86d86d800:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogError"
+	3	S	"[LoginProcedure] s_Login_EnterGame_System:OnStepsFailed textId="
+	4	S	"tostring"
+	5	S	"GetFlowAbortSystem"
+	6	S	"Terminate"
+locals (2) for 000001f86d86d800:
+	0	self	1	16
+	1	textId	1	16
+upvalues (1) for 000001f86d86d800:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:157,167> (30 instructions at 000001f86d86e770)
+1 param, 5 slots, 1 upvalue, 2 locals, 12 constants, 0 functions
+	1	[158]	GETFIELD 	1 0 0	; "pendingPlayerInfo"
+	2	[158]	EQK      	1 1 1	; nil
+	3	[158]	JMP      	4	; to 8
+	4	[158]	GETFIELD 	1 0 0	; "pendingPlayerInfo"
+	5	[158]	GETFIELD 	1 1 2	; "role_id"
+	6	[158]	EQK      	1 1 0	; nil
+	7	[158]	JMP      	1	; to 9
+	8	[158]	LFALSESKIP	1
+	9	[158]	LOADTRUE 	1
+	10	[159]	TEST     	1 0
+	11	[159]	JMP      	7	; to 19
+	12	[160]	GETTABUP 	2 0 3	; _ENV "_SP"
+	13	[160]	GETFIELD 	2 2 4	; "NetWork"
+	14	[160]	SELF     	2 2 5k	; "LoginRole"
+	15	[160]	GETFIELD 	4 0 0	; "pendingPlayerInfo"
+	16	[160]	GETFIELD 	4 4 2	; "role_id"
+	17	[160]	CALL     	2 3 1	; 2 in 0 out
+	18	[160]	JMP      	9	; to 28
+	19	[162]	GETTABUP 	2 0 3	; _ENV "_SP"
+	20	[162]	GETFIELD 	2 2 6	; "Logger"
+	21	[162]	GETFIELD 	2 2 7	; "LogFormat"
+	22	[162]	LOADK    	3 8	; "[LoginProcedure] s_Login_EnterGame_System:DispatchRoleFlow playerInfo=nil, dispatching CreateRole"
+	23	[162]	CALL     	2 2 1	; 1 in 0 out
+	24	[163]	GETTABUP 	2 0 3	; _ENV "_SP"
+	25	[163]	GETFIELD 	2 2 4	; "NetWork"
+	26	[163]	SELF     	2 2 9k	; "CreateRole"
+	27	[163]	CALL     	2 2 1	; 1 in 0 out
+	28	[165]	SETFIELD 	0 0 1k	; "pendingPlayerInfo" nil
+	29	[166]	SETFIELD 	0 10 11k	; "bAccountLoginReceived" false
+	30	[167]	RETURN0  	
+constants (12) for 000001f86d86e770:
+	0	S	"pendingPlayerInfo"
+	1	N	nil
+	2	S	"role_id"
+	3	S	"_SP"
+	4	S	"NetWork"
+	5	S	"LoginRole"
+	6	S	"Logger"
+	7	S	"LogFormat"
+	8	S	"[LoginProcedure] s_Login_EnterGame_System:DispatchRoleFlow playerInfo=nil, dispatching CreateRole"
+	9	S	"CreateRole"
+	10	S	"bAccountLoginReceived"
+	11	B	false
+locals (2) for 000001f86d86e770:
+	0	self	1	31
+	1	hasRole	10	31
+upvalues (1) for 000001f86d86e770:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:176,181> (20 instructions at 000001f86d86e410)
+2 params, 6 slots, 1 upvalue, 2 locals, 12 constants, 0 functions
+	1	[177]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[177]	GETFIELD 	2 2 1	; "Logger"
+	3	[177]	GETFIELD 	2 2 2	; "Log"
+	4	[177]	LOADK    	3 3	; "[LoginProcedure] s_Login_EnterGame_System:OnAccountLoginReceived role_id="
+	5	[177]	GETTABUP 	4 0 4	; _ENV "tostring"
+	6	[177]	TEST     	1 0
+	7	[177]	JMP      	3	; to 11
+	8	[177]	GETFIELD 	5 1 5	; "role_id"
+	9	[177]	TEST     	5 1
+	10	[177]	JMP      	1	; to 12
+	11	[177]	LOADK    	5 6	; "nil"
+	12	[177]	CALL     	4 2 2	; 1 in 1 out
+	13	[177]	CONCAT   	3 2
+	14	[177]	CALL     	2 2 1	; 1 in 0 out
+	15	[178]	SETFIELD 	0 7 1	; "pendingPlayerInfo"
+	16	[179]	SETFIELD 	0 8 9k	; "bAccountLoginReceived" true
+	17	[180]	GETFIELD 	2 0 10	; "stepChain"
+	18	[180]	SELF     	2 2 11k	; "Run"
+	19	[180]	CALL     	2 2 1	; 1 in 0 out
+	20	[181]	RETURN0  	
+constants (12) for 000001f86d86e410:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] s_Login_EnterGame_System:OnAccountLoginReceived role_id="
+	4	S	"tostring"
+	5	S	"role_id"
+	6	S	"nil"
+	7	S	"pendingPlayerInfo"
+	8	S	"bAccountLoginReceived"
+	9	B	true
+	10	S	"stepChain"
+	11	S	"Run"
+locals (2) for 000001f86d86e410:
+	0	self	1	21
+	1	playerInfo	1	21
+upvalues (1) for 000001f86d86e410:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:184,186> (9 instructions at 000001f86d86df00)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[184]	VARARGPREP	3
+	2	[185]	GETFIELD 	3 0 0	; "DelEnterGameReady"
+	3	[185]	SELF     	3 3 1k	; "Register"
+	4	[185]	MOVE     	5 1
+	5	[185]	MOVE     	6 2
+	6	[185]	VARARG   	7 0	; all out
+	7	[185]	TAILCALL 	3 0 4	; -1 in
+	8	[185]	RETURN   	3 0 4	; all out
+	9	[186]	RETURN   	3 1 4	; 0 out
+constants (2) for 000001f86d86df00:
+	0	S	"DelEnterGameReady"
+	1	S	"Register"
+locals (3) for 000001f86d86df00:
+	0	self	1	10
+	1	luaObj	1	10
+	2	callback	1	10
+upvalues (0) for 000001f86d86df00:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:188,190> (5 instructions at 000001f86d86e140)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[189]	GETFIELD 	2 0 0	; "DelEnterGameReady"
+	2	[189]	SELF     	2 2 1k	; "UnRegister"
+	3	[189]	MOVE     	4 1
+	4	[189]	CALL     	2 3 1	; 2 in 0 out
+	5	[190]	RETURN0  	
+constants (2) for 000001f86d86e140:
+	0	S	"DelEnterGameReady"
+	1	S	"UnRegister"
+locals (2) for 000001f86d86e140:
+	0	self	1	6
+	1	bindId	1	6
+upvalues (0) for 000001f86d86e140:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:198,203> (15 instructions at 000001f86d86dde0)
+2 params, 6 slots, 1 upvalue, 2 locals, 11 constants, 0 functions
+	1	[199]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[199]	GETFIELD 	2 2 1	; "Logger"
+	3	[199]	GETFIELD 	2 2 2	; "Log"
+	4	[199]	LOADK    	3 3	; "[LoginProcedure] s_Login_EnterGame_System:Reset reason="
+	5	[199]	GETTABUP 	4 0 4	; _ENV "tostring"
+	6	[199]	MOVE     	5 1
+	7	[199]	CALL     	4 2 2	; 1 in 1 out
+	8	[199]	CONCAT   	3 2
+	9	[199]	CALL     	2 2 1	; 1 in 0 out
+	10	[200]	SETFIELD 	0 5 6k	; "pendingPlayerInfo" nil
+	11	[201]	SETFIELD 	0 7 8k	; "bAccountLoginReceived" false
+	12	[202]	GETFIELD 	2 0 9	; "stepChain"
+	13	[202]	SELF     	2 2 10k	; "Cancel"
+	14	[202]	CALL     	2 2 1	; 1 in 0 out
+	15	[203]	RETURN0  	
+constants (11) for 000001f86d86dde0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] s_Login_EnterGame_System:Reset reason="
+	4	S	"tostring"
+	5	S	"pendingPlayerInfo"
+	6	N	nil
+	7	S	"bAccountLoginReceived"
+	8	B	false
+	9	S	"stepChain"
+	10	S	"Cancel"
+locals (2) for 000001f86d86dde0:
+	0	self	1	16
+	1	reason	1	16
+upvalues (1) for 000001f86d86dde0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:209,211> (9 instructions at 000001f86d86df90)
+3 params, 7 slots, 1 upvalue, 3 locals, 4 constants, 0 functions
+	1	[210]	GETFIELD 	3 0 0	; "steps"
+	2	[210]	GETTABUP 	4 0 1	; EnterGameDefines "StepName"
+	3	[210]	GETFIELD 	4 4 2	; "VersionCheck"
+	4	[210]	GETTABLE 	3 3 4
+	5	[210]	SELF     	3 3 3k	; "OnVersionChecked"
+	6	[210]	MOVE     	5 1
+	7	[210]	MOVE     	6 2
+	8	[210]	CALL     	3 4 1	; 3 in 0 out
+	9	[211]	RETURN0  	
+constants (4) for 000001f86d86df90:
+	0	S	"steps"
+	1	S	"StepName"
+	2	S	"VersionCheck"
+	3	S	"OnVersionChecked"
+locals (3) for 000001f86d86df90:
+	0	self	1	10
+	1	bPassed	1	10
+	2	textId	1	10
+upvalues (1) for 000001f86d86df90:
+	0	EnterGameDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:213,215> (8 instructions at 000001f86d86e650)
+2 params, 5 slots, 1 upvalue, 2 locals, 4 constants, 0 functions
+	1	[214]	GETFIELD 	2 0 0	; "steps"
+	2	[214]	GETTABUP 	3 0 1	; EnterGameDefines "StepName"
+	3	[214]	GETFIELD 	3 3 2	; "PakKey"
+	4	[214]	GETTABLE 	2 2 3
+	5	[214]	SELF     	2 2 3k	; "OnNtf"
+	6	[214]	MOVE     	4 1
+	7	[214]	CALL     	2 3 1	; 2 in 0 out
+	8	[215]	RETURN0  	
+constants (4) for 000001f86d86e650:
+	0	S	"steps"
+	1	S	"StepName"
+	2	S	"PakKey"
+	3	S	"OnNtf"
+locals (2) for 000001f86d86e650:
+	0	self	1	9
+	1	msgInfo	1	9
+upvalues (1) for 000001f86d86e650:
+	0	EnterGameDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:219,225> (18 instructions at 000001f86d86dba0)
+2 params, 5 slots, 2 upvalues, 2 locals, 10 constants, 0 functions
+	1	[220]	GETFIELD 	2 0 0	; "stepChain"
+	2	[220]	SELF     	2 2 1k	; "IsRunning"
+	3	[220]	CALL     	2 2 2	; 1 in 1 out
+	4	[220]	TEST     	2 1
+	5	[220]	JMP      	1	; to 7
+	6	[221]	RETURN0  	
+	7	[223]	GETTABUP 	2 0 2	; _ENV "_SP"
+	8	[223]	GETFIELD 	2 2 3	; "Logger"
+	9	[223]	GETFIELD 	2 2 4	; "LogWarn"
+	10	[223]	LOADK    	3 5	; "[LoginProcedure] s_Login_EnterGame_System:OnDisConnected during enter-game steps"
+	11	[223]	CALL     	2 2 1	; 1 in 0 out
+	12	[224]	SELF     	2 0 6k	; "GetFlowAbortSystem"
+	13	[224]	CALL     	2 2 2	; 1 in 1 out
+	14	[224]	SELF     	2 2 7k	; "Terminate"
+	15	[224]	GETTABUP 	4 1 8	; EnterGameDefines "TextId"
+	16	[224]	GETFIELD 	4 4 9	; "Disconnected"
+	17	[224]	CALL     	2 3 1	; 2 in 0 out
+	18	[225]	RETURN0  	
+constants (10) for 000001f86d86dba0:
+	0	S	"stepChain"
+	1	S	"IsRunning"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[LoginProcedure] s_Login_EnterGame_System:OnDisConnected during enter-game steps"
+	6	S	"GetFlowAbortSystem"
+	7	S	"Terminate"
+	8	S	"TextId"
+	9	S	"Disconnected"
+locals (2) for 000001f86d86dba0:
+	0	self	1	19
+	1	info	1	19
+upvalues (2) for 000001f86d86dba0:
+	0	_ENV	0	0
+	1	EnterGameDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:228,234> (15 instructions at 000001f86d86e020)
+2 params, 4 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[229]	GETFIELD 	2 0 0	; "stepChain"
+	2	[229]	SELF     	2 2 1k	; "IsRunning"
+	3	[229]	CALL     	2 2 2	; 1 in 1 out
+	4	[229]	TEST     	2 1
+	5	[229]	JMP      	1	; to 7
+	6	[230]	RETURN0  	
+	7	[232]	GETTABUP 	2 0 2	; _ENV "_SP"
+	8	[232]	GETFIELD 	2 2 3	; "Logger"
+	9	[232]	GETFIELD 	2 2 4	; "LogWarn"
+	10	[232]	LOADK    	3 5	; "[LoginProcedure] s_Login_EnterGame_System:OnReconnecting during enter-game steps"
+	11	[232]	CALL     	2 2 1	; 1 in 0 out
+	12	[233]	GETFIELD 	2 0 0	; "stepChain"
+	13	[233]	SELF     	2 2 6k	; "OnReconnecting"
+	14	[233]	CALL     	2 2 1	; 1 in 0 out
+	15	[234]	RETURN0  	
+constants (7) for 000001f86d86e020:
+	0	S	"stepChain"
+	1	S	"IsRunning"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[LoginProcedure] s_Login_EnterGame_System:OnReconnecting during enter-game steps"
+	6	S	"OnReconnecting"
+locals (2) for 000001f86d86e020:
+	0	self	1	16
+	1	info	1	16
+upvalues (1) for 000001f86d86e020:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:238,244> (15 instructions at 000001f86d86db10)
+2 params, 4 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[239]	GETFIELD 	2 0 0	; "stepChain"
+	2	[239]	SELF     	2 2 1k	; "IsRunning"
+	3	[239]	CALL     	2 2 2	; 1 in 1 out
+	4	[239]	TEST     	2 1
+	5	[239]	JMP      	1	; to 7
+	6	[240]	RETURN0  	
+	7	[242]	GETTABUP 	2 0 2	; _ENV "_SP"
+	8	[242]	GETFIELD 	2 2 3	; "Logger"
+	9	[242]	GETFIELD 	2 2 4	; "Log"
+	10	[242]	LOADK    	3 5	; "[LoginProcedure] s_Login_EnterGame_System:OnReestablished reconnect succeeded"
+	11	[242]	CALL     	2 2 1	; 1 in 0 out
+	12	[243]	GETFIELD 	2 0 0	; "stepChain"
+	13	[243]	SELF     	2 2 6k	; "OnReestablished"
+	14	[243]	CALL     	2 2 1	; 1 in 0 out
+	15	[244]	RETURN0  	
+constants (7) for 000001f86d86db10:
+	0	S	"stepChain"
+	1	S	"IsRunning"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"Log"
+	5	S	"[LoginProcedure] s_Login_EnterGame_System:OnReestablished reconnect succeeded"
+	6	S	"OnReestablished"
+locals (2) for 000001f86d86db10:
+	0	self	1	16
+	1	info	1	16
+upvalues (1) for 000001f86d86db10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:247,253> (18 instructions at 000001f86d86de70)
+2 params, 5 slots, 2 upvalues, 2 locals, 10 constants, 0 functions
+	1	[248]	GETFIELD 	2 0 0	; "stepChain"
+	2	[248]	SELF     	2 2 1k	; "IsRunning"
+	3	[248]	CALL     	2 2 2	; 1 in 1 out
+	4	[248]	TEST     	2 1
+	5	[248]	JMP      	1	; to 7
+	6	[249]	RETURN0  	
+	7	[251]	GETTABUP 	2 0 2	; _ENV "_SP"
+	8	[251]	GETFIELD 	2 2 3	; "Logger"
+	9	[251]	GETFIELD 	2 2 4	; "LogWarn"
+	10	[251]	LOADK    	3 5	; "[LoginProcedure] s_Login_EnterGame_System:OnReconnectAck reconnect exhausted"
+	11	[251]	CALL     	2 2 1	; 1 in 0 out
+	12	[252]	SELF     	2 0 6k	; "GetFlowAbortSystem"
+	13	[252]	CALL     	2 2 2	; 1 in 1 out
+	14	[252]	SELF     	2 2 7k	; "Terminate"
+	15	[252]	GETTABUP 	4 1 8	; EnterGameDefines "TextId"
+	16	[252]	GETFIELD 	4 4 9	; "Disconnected"
+	17	[252]	CALL     	2 3 1	; 2 in 0 out
+	18	[253]	RETURN0  	
+constants (10) for 000001f86d86de70:
+	0	S	"stepChain"
+	1	S	"IsRunning"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[LoginProcedure] s_Login_EnterGame_System:OnReconnectAck reconnect exhausted"
+	6	S	"GetFlowAbortSystem"
+	7	S	"Terminate"
+	8	S	"TextId"
+	9	S	"Disconnected"
+locals (2) for 000001f86d86de70:
+	0	self	1	19
+	1	info	1	19
+upvalues (2) for 000001f86d86de70:
+	0	_ENV	0	0
+	1	EnterGameDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_EnterGame_System.lua:262,264> (5 instructions at 000001f86d86e0b0)
+1 param, 4 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[263]	SELF     	1 0 0k	; "GetSubModuleOtherSystem"
+	2	[263]	LOADK    	3 1	; "FlowAbortSystem"
+	3	[263]	TAILCALL 	1 3 0	; 2 in
+	4	[263]	RETURN   	1 0 0	; all out
+	5	[264]	RETURN0  	
+constants (2) for 000001f86d86e0b0:
+	0	S	"GetSubModuleOtherSystem"
+	1	S	"FlowAbortSystem"
+locals (1) for 000001f86d86e0b0:
+	0	self	1	6
+upvalues (0) for 000001f86d86e0b0:

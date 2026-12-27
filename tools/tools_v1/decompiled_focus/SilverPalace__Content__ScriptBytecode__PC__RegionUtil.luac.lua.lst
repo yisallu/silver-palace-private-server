@@ -1,0 +1,739 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:0,0> (45 instructions at 0000020091096d60)
+0+ params, 8 slots, 1 upvalue, 4 locals, 21 constants, 14 functions
+	1	[1]	VARARGPREP	0
+	2	[3]	NEWTABLE 	0 0 0	; 0
+	3	[3]	EXTRAARG 	0
+	4	[5]	GETTABUP 	1 0 0	; _ENV "require"
+	5	[5]	LOADK    	2 1	; "Util/Json/dkjson"
+	6	[5]	CALL     	1 2 2	; 1 in 1 out
+	7	[11]	NEWTABLE 	2 0 5	; 5
+	8	[11]	EXTRAARG 	0
+	9	[11]	LOADK    	3 3	; "CN"
+	10	[11]	LOADK    	4 4	; "NA"
+	11	[11]	LOADK    	5 5	; "ASIA"
+	12	[11]	LOADK    	6 6	; "EU"
+	13	[11]	LOADK    	7 7	; "HMT"
+	14	[11]	SETLIST  	2 5 0
+	15	[11]	SETFIELD 	0 2 2	; "RegionOrder"
+	16	[12]	GETFIELD 	2 0 2	; "RegionOrder"
+	17	[26]	CLOSURE  	3 0	; 00000200910982f0
+	18	[20]	SETFIELD 	0 8 3	; "OnInitialize"
+	19	[30]	CLOSURE  	3 1	; 0000020091098420
+	20	[28]	SETFIELD 	0 9 3	; "OnUnInitialize"
+	21	[48]	CLOSURE  	3 2	; 00000200910984b0
+	22	[37]	SETFIELD 	0 10 3	; "GetAvailableRegions"
+	23	[61]	CLOSURE  	3 3	; 0000020091098fa0
+	24	[51]	SETFIELD 	0 11 3	; "ResolveUserRegion"
+	25	[69]	CLOSURE  	3 4	; 0000020091099150
+	26	[77]	CLOSURE  	4 5	; 00000200910991e0
+	27	[72]	SETFIELD 	0 12 4	; "GetCacheKey"
+	28	[91]	CLOSURE  	4 6	; 0000020091099ae0
+	29	[79]	SETFIELD 	0 13 4	; "LoadSelectedRegion"
+	30	[111]	CLOSURE  	4 7	; 000002009109c3e0
+	31	[97]	SETFIELD 	0 14 4	; "SetUserRegion"
+	32	[132]	CLOSURE  	4 8	; 000002009109c980
+	33	[113]	SETFIELD 	0 15 4	; "SelectUserRegion"
+	34	[144]	CLOSURE  	4 9	; 000002009109c080
+	35	[136]	SETFIELD 	0 16 4	; "GetUserRegion"
+	36	[149]	CLOSURE  	4 10	; 000002009109cf20
+	37	[147]	SETFIELD 	0 17 4	; "GetRawUserInfoRegion"
+	38	[163]	CLOSURE  	4 11	; 000002009109c860
+	39	[152]	SETFIELD 	0 18 4	; "GetHotUpdateRegion"
+	40	[171]	CLOSURE  	4 12	; 000002009109ca10
+	41	[166]	SETFIELD 	0 19 4	; "IsOverseaPkg"
+	42	[184]	CLOSURE  	4 13	; 000002009109caa0
+	43	[178]	SETFIELD 	0 20 4	; "CheckRegionValid"
+	44	[188]	RETURN   	0 2 1	; 1 out
+	45	[188]	RETURN   	4 1 1	; 0 out
+constants (21) for 0000020091096d60:
+	0	S	"require"
+	1	S	"Util/Json/dkjson"
+	2	S	"RegionOrder"
+	3	S	"CN"
+	4	S	"NA"
+	5	S	"ASIA"
+	6	S	"EU"
+	7	S	"HMT"
+	8	S	"OnInitialize"
+	9	S	"OnUnInitialize"
+	10	S	"GetAvailableRegions"
+	11	S	"ResolveUserRegion"
+	12	S	"GetCacheKey"
+	13	S	"LoadSelectedRegion"
+	14	S	"SetUserRegion"
+	15	S	"SelectUserRegion"
+	16	S	"GetUserRegion"
+	17	S	"GetRawUserInfoRegion"
+	18	S	"GetHotUpdateRegion"
+	19	S	"IsOverseaPkg"
+	20	S	"CheckRegionValid"
+locals (4) for 0000020091096d60:
+	0	RegionUtil	4	46
+	1	json	7	46
+	2	validCountryCode	17	46
+	3	GetCacheUserId	26	46
+upvalues (1) for 0000020091096d60:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:20,26> (10 instructions at 00000200910982f0)
+1 param, 3 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[21]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[21]	GETFIELD 	1 1 1	; "Logger"
+	3	[21]	GETFIELD 	1 1 2	; "Log"
+	4	[21]	LOADK    	2 3	; "RegionUtil:OnInitialize"
+	5	[21]	CALL     	1 2 1	; 1 in 0 out
+	6	[22]	SETFIELD 	0 4 5k	; "rawUserInfoRegion" nil
+	7	[23]	SETFIELD 	0 6 5k	; "defaultRegion" nil
+	8	[24]	SETFIELD 	0 7 5k	; "userRegion" nil
+	9	[25]	SETFIELD 	0 8 5k	; "sdkUserId" nil
+	10	[26]	RETURN0  	
+constants (9) for 00000200910982f0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"RegionUtil:OnInitialize"
+	4	S	"rawUserInfoRegion"
+	5	N	nil
+	6	S	"defaultRegion"
+	7	S	"userRegion"
+	8	S	"sdkUserId"
+locals (1) for 00000200910982f0:
+	0	self	1	11
+upvalues (1) for 00000200910982f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:28,30> (6 instructions at 0000020091098420)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[29]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[29]	GETFIELD 	1 1 1	; "Logger"
+	3	[29]	GETFIELD 	1 1 2	; "Log"
+	4	[29]	LOADK    	2 3	; "RegionUtil:OnUnInitialize"
+	5	[29]	CALL     	1 2 1	; 1 in 0 out
+	6	[30]	RETURN0  	
+constants (4) for 0000020091098420:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"RegionUtil:OnUnInitialize"
+locals (1) for 0000020091098420:
+	0	self	1	7
+upvalues (1) for 0000020091098420:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:37,48> (44 instructions at 00000200910984b0)
+2 params, 14 slots, 1 upvalue, 11 locals, 12 constants, 0 functions
+	1	[38]	TEST     	1 1
+	2	[38]	JMP      	3	; to 6
+	3	[38]	GETTABUP 	2 0 0	; _ENV "_SP"
+	4	[38]	GETFIELD 	2 2 1	; "VersionUpdateManager"
+	5	[38]	GETFIELD 	1 2 2	; "ClientUrlMap"
+	6	[39]	NEWTABLE 	2 0 0	; 0
+	7	[39]	EXTRAARG 	0
+	8	[40]	GETTABUP 	3 0 0	; _ENV "_SP"
+	9	[40]	GETFIELD 	3 3 3	; "CPPUtil"
+	10	[40]	GETFIELD 	3 3 4	; "IsCNRegion"
+	11	[40]	CALL     	3 1 2	; 0 in 1 out
+	12	[41]	GETTABUP 	4 0 0	; _ENV "_SP"
+	13	[41]	GETFIELD 	4 4 3	; "CPPUtil"
+	14	[41]	GETFIELD 	4 4 5	; "IsInternalPackage"
+	15	[41]	CALL     	4 1 2	; 0 in 1 out
+	16	[42]	GETTABUP 	5 0 6	; _ENV "ipairs"
+	17	[42]	GETFIELD 	6 0 7	; "RegionOrder"
+	18	[42]	CALL     	5 2 5	; 1 in 4 out
+	19	[42]	TFORPREP 	5 20	; to 40
+	20	[43]	EQK      	10 8 1	; "CN"
+	21	[43]	JMP      	1	; to 23
+	22	[43]	LFALSESKIP	11
+	23	[43]	LOADTRUE 	11
+	24	[43]	EQ       	11 3 1
+	25	[43]	JMP      	4	; to 30
+	26	[43]	TEST     	4 0
+	27	[43]	JMP      	12	; to 40
+	28	[43]	EQK      	10 8 0	; "CN"
+	29	[43]	JMP      	10	; to 40
+	30	[43]	EQK      	1 9 1	; nil
+	31	[43]	JMP      	3	; to 35
+	32	[43]	GETTABLE 	11 1 10
+	33	[43]	EQK      	11 9 1	; nil
+	34	[43]	JMP      	5	; to 40
+	35	[44]	GETTABUP 	11 0 10	; _ENV "table"
+	36	[44]	GETFIELD 	11 11 11	; "insert"
+	37	[44]	MOVE     	12 2
+	38	[44]	MOVE     	13 10
+	39	[44]	CALL     	11 3 1	; 2 in 0 out
+	40	[42]	TFORCALL 	5 2
+	41	[42]	TFORLOOP 	5 22	; to 20
+	42	[46]	CLOSE    	5
+	43	[47]	RETURN   	2 2 0	; 1 out
+	44	[48]	RETURN   	5 1 0	; 0 out
+constants (12) for 00000200910984b0:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"ClientUrlMap"
+	3	S	"CPPUtil"
+	4	S	"IsCNRegion"
+	5	S	"IsInternalPackage"
+	6	S	"ipairs"
+	7	S	"RegionOrder"
+	8	S	"CN"
+	9	N	nil
+	10	S	"table"
+	11	S	"insert"
+locals (11) for 00000200910984b0:
+	0	self	1	45
+	1	urlMap	1	45
+	2	regions	8	45
+	3	isCN	12	45
+	4	isInternal	16	45
+	5	(for state)	19	42
+	6	(for state)	19	42
+	7	(for state)	19	42
+	8	(for state)	19	42
+	9	_	20	40
+	10	region	20	40
+upvalues (1) for 00000200910984b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:51,61> (32 instructions at 0000020091098fa0)
+3 params, 7 slots, 1 upvalue, 4 locals, 8 constants, 0 functions
+	1	[52]	SELF     	3 0 0k	; "GetAvailableRegions"
+	2	[52]	MOVE     	5 2
+	3	[52]	CALL     	3 3 2	; 2 in 1 out
+	4	[53]	GETTABUP 	4 0 1	; _ENV "_SP"
+	5	[53]	GETFIELD 	4 4 2	; "SPUtil"
+	6	[53]	GETFIELD 	4 4 3	; "TableContains"
+	7	[53]	MOVE     	5 3
+	8	[53]	MOVE     	6 1
+	9	[53]	CALL     	4 3 2	; 2 in 1 out
+	10	[53]	TEST     	4 0
+	11	[53]	JMP      	1	; to 13
+	12	[54]	RETURN1  	1
+	13	[57]	GETTABUP 	4 0 1	; _ENV "_SP"
+	14	[57]	GETFIELD 	4 4 4	; "CPPUtil"
+	15	[57]	GETFIELD 	4 4 5	; "IsInternalPackage"
+	16	[57]	CALL     	4 1 2	; 0 in 1 out
+	17	[57]	TEST     	4 0
+	18	[57]	JMP      	11	; to 30
+	19	[57]	GETTABUP 	4 0 1	; _ENV "_SP"
+	20	[57]	GETFIELD 	4 4 4	; "CPPUtil"
+	21	[57]	GETFIELD 	4 4 6	; "IsCNRegion"
+	22	[57]	CALL     	4 1 2	; 0 in 1 out
+	23	[57]	TEST     	4 1
+	24	[57]	JMP      	5	; to 30
+	25	[57]	GETI     	4 3 1
+	26	[57]	EQK      	4 7 0	; "CN"
+	27	[57]	JMP      	2	; to 30
+	28	[58]	GETI     	4 3 2
+	29	[58]	RETURN1  	4
+	30	[60]	GETI     	4 3 1
+	31	[60]	RETURN1  	4
+	32	[61]	RETURN0  	
+constants (8) for 0000020091098fa0:
+	0	S	"GetAvailableRegions"
+	1	S	"_SP"
+	2	S	"SPUtil"
+	3	S	"TableContains"
+	4	S	"CPPUtil"
+	5	S	"IsInternalPackage"
+	6	S	"IsCNRegion"
+	7	S	"CN"
+locals (4) for 0000020091098fa0:
+	0	self	1	33
+	1	inRegion	1	33
+	2	urlMap	1	33
+	3	regions	4	33
+upvalues (1) for 0000020091098fa0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:64,69> (9 instructions at 0000020091099150)
+1 param, 2 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[65]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[65]	GETFIELD 	1 1 1	; "GEnv"
+	3	[65]	GETFIELD 	1 1 2	; "AuthRequired"
+	4	[65]	TEST     	1 0
+	5	[65]	JMP      	1	; to 7
+	6	[66]	RETURN1  	0
+	7	[68]	LOADK    	1 3	; "OfflineUser"
+	8	[68]	RETURN1  	1
+	9	[69]	RETURN0  	
+constants (4) for 0000020091099150:
+	0	S	"_SP"
+	1	S	"GEnv"
+	2	S	"AuthRequired"
+	3	S	"OfflineUser"
+locals (1) for 0000020091099150:
+	0	sdkUserId	1	10
+upvalues (1) for 0000020091099150:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:72,77> (15 instructions at 00000200910991e0)
+2 params, 5 slots, 1 upvalue, 2 locals, 5 constants, 0 functions
+	1	[73]	TEST     	1 0
+	2	[73]	JMP      	2	; to 5
+	3	[73]	EQK      	1 0 0	; ""
+	4	[73]	JMP      	2	; to 7
+	5	[74]	LOADNIL  	2 0	; 1 out
+	6	[74]	RETURN1  	2
+	7	[76]	GETTABUP 	2 0 1	; _ENV "_SP"
+	8	[76]	GETFIELD 	2 2 2	; "CPPUtil"
+	9	[76]	GETFIELD 	2 2 3	; "GetPackageType"
+	10	[76]	CALL     	2 1 2	; 0 in 1 out
+	11	[76]	LOADK    	3 4	; ":"
+	12	[76]	MOVE     	4 1
+	13	[76]	CONCAT   	2 3
+	14	[76]	RETURN1  	2
+	15	[77]	RETURN0  	
+constants (5) for 00000200910991e0:
+	0	S	""
+	1	S	"_SP"
+	2	S	"CPPUtil"
+	3	S	"GetPackageType"
+	4	S	":"
+locals (2) for 00000200910991e0:
+	0	self	1	16
+	1	userId	1	16
+upvalues (1) for 00000200910991e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:79,91> (37 instructions at 0000020091099ae0)
+2 params, 9 slots, 1 upvalue, 5 locals, 11 constants, 0 functions
+	1	[80]	SELF     	2 0 0k	; "GetCacheKey"
+	2	[80]	MOVE     	4 1
+	3	[80]	CALL     	2 3 2	; 2 in 1 out
+	4	[81]	TEST     	2 1
+	5	[81]	JMP      	2	; to 8
+	6	[82]	LOADNIL  	3 0	; 1 out
+	7	[82]	RETURN1  	3
+	8	[84]	GETTABUP 	3 0 1	; _ENV "_SP"
+	9	[84]	GETFIELD 	3 3 2	; "LocalCacheManager"
+	10	[85]	SELF     	4 3 3k	; "GetLCCommonSetting"
+	11	[85]	LOADI    	6 1
+	12	[85]	GETFIELD 	7 3 4	; "SystemType"
+	13	[85]	GETFIELD 	7 7 5	; "Region"
+	14	[85]	MOVE     	8 2
+	15	[85]	CALL     	4 5 2	; 4 in 1 out
+	16	[86]	TEST     	4 0
+	17	[86]	JMP      	17	; to 35
+	18	[86]	EQK      	4 6 1	; ""
+	19	[86]	JMP      	15	; to 35
+	20	[86]	SELF     	5 0 7k	; "CheckRegionValid"
+	21	[86]	MOVE     	7 4
+	22	[86]	CALL     	5 3 2	; 2 in 1 out
+	23	[87]	TEST     	5 0
+	24	[87]	JMP      	10	; to 35
+	25	[87]	GETTABUP 	5 0 1	; _ENV "_SP"
+	26	[87]	GETFIELD 	5 5 8	; "SPUtil"
+	27	[87]	GETFIELD 	5 5 9	; "TableContains"
+	28	[87]	SELF     	6 0 10k	; "GetAvailableRegions"
+	29	[87]	CALL     	6 2 2	; 1 in 1 out
+	30	[87]	MOVE     	7 4
+	31	[87]	CALL     	5 3 2	; 2 in 1 out
+	32	[87]	TEST     	5 0
+	33	[87]	JMP      	1	; to 35
+	34	[88]	RETURN1  	4
+	35	[90]	LOADNIL  	5 0	; 1 out
+	36	[90]	RETURN1  	5
+	37	[91]	RETURN0  	
+constants (11) for 0000020091099ae0:
+	0	S	"GetCacheKey"
+	1	S	"_SP"
+	2	S	"LocalCacheManager"
+	3	S	"GetLCCommonSetting"
+	4	S	"SystemType"
+	5	S	"Region"
+	6	S	""
+	7	S	"CheckRegionValid"
+	8	S	"SPUtil"
+	9	S	"TableContains"
+	10	S	"GetAvailableRegions"
+locals (5) for 0000020091099ae0:
+	0	self	1	38
+	1	userId	1	38
+	2	key	4	38
+	3	cache	10	38
+	4	value	16	38
+upvalues (1) for 0000020091099ae0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:97,111> (45 instructions at 000002009109c3e0)
+3 params, 12 slots, 2 upvalues, 5 locals, 15 constants, 0 functions
+	1	[98]	SELF     	3 0 0k	; "ResolveUserRegion"
+	2	[98]	MOVE     	5 1
+	3	[98]	CALL     	3 3 2	; 2 in 1 out
+	4	[99]	TEST     	3 1
+	5	[99]	JMP      	11	; to 17
+	6	[100]	GETTABUP 	4 0 1	; _ENV "_SP"
+	7	[100]	GETFIELD 	4 4 2	; "Logger"
+	8	[100]	GETFIELD 	4 4 3	; "LogError"
+	9	[100]	LOADK    	5 4	; "RegionUtil:SetUserRegion no available region, area="
+	10	[100]	GETTABUP 	6 0 5	; _ENV "tostring"
+	11	[100]	MOVE     	7 1
+	12	[100]	CALL     	6 2 2	; 1 in 1 out
+	13	[100]	CONCAT   	5 2
+	14	[100]	CALL     	4 2 1	; 1 in 0 out
+	15	[101]	LOADFALSE	4
+	16	[101]	RETURN1  	4
+	17	[103]	SETFIELD 	0 6 1	; "rawUserInfoRegion"
+	18	[104]	SETFIELD 	0 7 3	; "defaultRegion"
+	19	[105]	SETFIELD 	0 8 2	; "sdkUserId"
+	20	[106]	GETUPVAL 	4 1	; GetCacheUserId
+	21	[106]	MOVE     	5 2
+	22	[106]	CALL     	4 2 2	; 1 in 1 out
+	23	[107]	SELF     	5 0 10k	; "LoadSelectedRegion"
+	24	[107]	MOVE     	7 4
+	25	[107]	CALL     	5 3 2	; 2 in 1 out
+	26	[107]	TEST     	5 1
+	27	[107]	JMP      	1	; to 29
+	28	[107]	MOVE     	5 3
+	29	[107]	SETFIELD 	0 9 5	; "userRegion"
+	30	[108]	GETTABUP 	5 0 1	; _ENV "_SP"
+	31	[108]	GETFIELD 	5 5 2	; "Logger"
+	32	[108]	GETFIELD 	5 5 11	; "Log"
+	33	[108]	LOADK    	6 12	; "RegionUtil:SetUserRegion area="
+	34	[108]	GETTABUP 	7 0 5	; _ENV "tostring"
+	35	[108]	MOVE     	8 1
+	36	[108]	CALL     	7 2 2	; 1 in 1 out
+	37	[108]	LOADK    	8 13	; ", default="
+	38	[108]	MOVE     	9 3
+	39	[108]	LOADK    	10 14	; ", selected="
+	40	[108]	GETFIELD 	11 0 9	; "userRegion"
+	41	[108]	CONCAT   	6 6
+	42	[108]	CALL     	5 2 1	; 1 in 0 out
+	43	[110]	LOADTRUE 	5
+	44	[110]	RETURN1  	5
+	45	[111]	RETURN0  	
+constants (15) for 000002009109c3e0:
+	0	S	"ResolveUserRegion"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogError"
+	4	S	"RegionUtil:SetUserRegion no available region, area="
+	5	S	"tostring"
+	6	S	"rawUserInfoRegion"
+	7	S	"defaultRegion"
+	8	S	"sdkUserId"
+	9	S	"userRegion"
+	10	S	"LoadSelectedRegion"
+	11	S	"Log"
+	12	S	"RegionUtil:SetUserRegion area="
+	13	S	", default="
+	14	S	", selected="
+locals (5) for 000002009109c3e0:
+	0	self	1	46
+	1	inRegion	1	46
+	2	sdkUserId	1	46
+	3	region	4	46
+	4	userId	23	46
+upvalues (2) for 000002009109c3e0:
+	0	_ENV	0	0
+	1	GetCacheUserId	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:113,132> (86 instructions at 000002009109c980)
+2 params, 13 slots, 2 upvalues, 5 locals, 22 constants, 0 functions
+	1	[114]	SELF     	2 0 0k	; "CheckRegionValid"
+	2	[114]	MOVE     	4 1
+	3	[114]	CALL     	2 3 2	; 2 in 1 out
+	4	[115]	TEST     	2 0
+	5	[115]	JMP      	9	; to 15
+	6	[115]	GETTABUP 	2 0 1	; _ENV "_SP"
+	7	[115]	GETFIELD 	2 2 2	; "SPUtil"
+	8	[115]	GETFIELD 	2 2 3	; "TableContains"
+	9	[115]	SELF     	3 0 4k	; "GetAvailableRegions"
+	10	[115]	CALL     	3 2 2	; 1 in 1 out
+	11	[115]	MOVE     	4 1
+	12	[115]	CALL     	2 3 2	; 2 in 1 out
+	13	[115]	TEST     	2 1
+	14	[115]	JMP      	2	; to 17
+	15	[116]	LOADFALSE	2
+	16	[116]	RETURN1  	2
+	17	[118]	GETUPVAL 	2 1	; GetCacheUserId
+	18	[118]	GETFIELD 	3 0 5	; "sdkUserId"
+	19	[118]	CALL     	2 2 2	; 1 in 1 out
+	20	[119]	SELF     	3 0 6k	; "GetCacheKey"
+	21	[119]	MOVE     	5 2
+	22	[119]	CALL     	3 3 2	; 2 in 1 out
+	23	[120]	TEST     	3 1
+	24	[120]	JMP      	15	; to 40
+	25	[121]	GETTABUP 	4 0 1	; _ENV "_SP"
+	26	[121]	GETFIELD 	4 4 7	; "Logger"
+	27	[121]	GETFIELD 	4 4 8	; "LogWarn"
+	28	[121]	LOADK    	5 9	; "RegionUtil:SelectUserRegion no cache key, region="
+	29	[121]	GETTABUP 	6 0 10	; _ENV "tostring"
+	30	[121]	MOVE     	7 1
+	31	[121]	CALL     	6 2 2	; 1 in 1 out
+	32	[121]	LOADK    	7 11	; ", userId="
+	33	[121]	GETTABUP 	8 0 10	; _ENV "tostring"
+	34	[121]	MOVE     	9 2
+	35	[121]	CALL     	8 2 2	; 1 in 1 out
+	36	[121]	CONCAT   	5 4
+	37	[121]	CALL     	4 2 1	; 1 in 0 out
+	38	[122]	LOADFALSE	4
+	39	[122]	RETURN1  	4
+	40	[124]	GETTABUP 	4 0 1	; _ENV "_SP"
+	41	[124]	GETFIELD 	4 4 12	; "LocalCacheManager"
+	42	[125]	SELF     	5 4 13k	; "SaveCommonSetting"
+	43	[125]	LOADI    	7 1
+	44	[125]	GETFIELD 	8 4 14	; "SystemType"
+	45	[125]	GETFIELD 	8 8 15	; "Region"
+	46	[125]	MOVE     	9 3
+	47	[125]	MOVE     	10 1
+	48	[125]	CALL     	5 6 2	; 5 in 1 out
+	49	[125]	TEST     	5 1
+	50	[125]	JMP      	15	; to 66
+	51	[126]	GETTABUP 	5 0 1	; _ENV "_SP"
+	52	[126]	GETFIELD 	5 5 7	; "Logger"
+	53	[126]	GETFIELD 	5 5 8	; "LogWarn"
+	54	[126]	LOADK    	6 16	; "RegionUtil:SelectUserRegion save cache failed, region="
+	55	[126]	GETTABUP 	7 0 10	; _ENV "tostring"
+	56	[126]	MOVE     	8 1
+	57	[126]	CALL     	7 2 2	; 1 in 1 out
+	58	[126]	LOADK    	8 17	; ", key="
+	59	[126]	GETTABUP 	9 0 10	; _ENV "tostring"
+	60	[126]	MOVE     	10 3
+	61	[126]	CALL     	9 2 2	; 1 in 1 out
+	62	[126]	CONCAT   	6 4
+	63	[126]	CALL     	5 2 1	; 1 in 0 out
+	64	[127]	LOADFALSE	5
+	65	[127]	RETURN1  	5
+	66	[129]	GETTABUP 	5 0 1	; _ENV "_SP"
+	67	[129]	GETFIELD 	5 5 7	; "Logger"
+	68	[129]	GETFIELD 	5 5 18	; "Log"
+	69	[129]	LOADK    	6 19	; "RegionUtil:SelectUserRegion "
+	70	[129]	GETTABUP 	7 0 10	; _ENV "tostring"
+	71	[129]	GETFIELD 	8 0 20	; "userRegion"
+	72	[129]	CALL     	7 2 2	; 1 in 1 out
+	73	[129]	LOADK    	8 21	; " -> "
+	74	[129]	GETTABUP 	9 0 10	; _ENV "tostring"
+	75	[129]	MOVE     	10 1
+	76	[129]	CALL     	9 2 2	; 1 in 1 out
+	77	[129]	LOADK    	10 17	; ", key="
+	78	[129]	GETTABUP 	11 0 10	; _ENV "tostring"
+	79	[129]	MOVE     	12 3
+	80	[129]	CALL     	11 2 2	; 1 in 1 out
+	81	[129]	CONCAT   	6 6
+	82	[129]	CALL     	5 2 1	; 1 in 0 out
+	83	[130]	SETFIELD 	0 20 1	; "userRegion"
+	84	[131]	LOADTRUE 	5
+	85	[131]	RETURN1  	5
+	86	[132]	RETURN0  	
+constants (22) for 000002009109c980:
+	0	S	"CheckRegionValid"
+	1	S	"_SP"
+	2	S	"SPUtil"
+	3	S	"TableContains"
+	4	S	"GetAvailableRegions"
+	5	S	"sdkUserId"
+	6	S	"GetCacheKey"
+	7	S	"Logger"
+	8	S	"LogWarn"
+	9	S	"RegionUtil:SelectUserRegion no cache key, region="
+	10	S	"tostring"
+	11	S	", userId="
+	12	S	"LocalCacheManager"
+	13	S	"SaveCommonSetting"
+	14	S	"SystemType"
+	15	S	"Region"
+	16	S	"RegionUtil:SelectUserRegion save cache failed, region="
+	17	S	", key="
+	18	S	"Log"
+	19	S	"RegionUtil:SelectUserRegion "
+	20	S	"userRegion"
+	21	S	" -> "
+locals (5) for 000002009109c980:
+	0	self	1	87
+	1	inRegion	1	87
+	2	userId	20	87
+	3	key	23	87
+	4	cache	42	87
+upvalues (2) for 000002009109c980:
+	0	_ENV	0	0
+	1	GetCacheUserId	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:136,144> (31 instructions at 000002009109c080)
+1 param, 5 slots, 2 upvalues, 1 local, 11 constants, 0 functions
+	1	[137]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[137]	GETFIELD 	1 1 1	; "CPPUtil"
+	3	[137]	GETFIELD 	1 1 2	; "IsCNRegion"
+	4	[137]	CALL     	1 1 2	; 0 in 1 out
+	5	[137]	TEST     	1 0
+	6	[137]	JMP      	2	; to 9
+	7	[138]	LOADK    	1 3	; "CN"
+	8	[138]	RETURN1  	1
+	9	[140]	GETFIELD 	1 0 4	; "userRegion"
+	10	[140]	TEST     	1 1
+	11	[140]	JMP      	11	; to 23
+	12	[140]	GETTABUP 	1 0 0	; _ENV "_SP"
+	13	[140]	GETFIELD 	1 1 5	; "GEnv"
+	14	[140]	GETFIELD 	1 1 6	; "AuthRequired"
+	15	[140]	TEST     	1 1
+	16	[140]	JMP      	6	; to 23
+	17	[141]	SELF     	1 0 7k	; "LoadSelectedRegion"
+	18	[141]	GETUPVAL 	3 1	; GetCacheUserId
+	19	[141]	GETFIELD 	4 0 8	; "sdkUserId"
+	20	[141]	CALL     	3 2 0	; 1 in all out
+	21	[141]	CALL     	1 0 2	; all in 1 out
+	22	[141]	SETFIELD 	0 4 1	; "userRegion"
+	23	[143]	GETFIELD 	1 0 4	; "userRegion"
+	24	[143]	TEST     	1 1
+	25	[143]	JMP      	4	; to 30
+	26	[143]	GETFIELD 	1 0 9	; "defaultRegion"
+	27	[143]	TEST     	1 1
+	28	[143]	JMP      	1	; to 30
+	29	[143]	LOADK    	1 10	; "NA"
+	30	[143]	RETURN1  	1
+	31	[144]	RETURN0  	
+constants (11) for 000002009109c080:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"IsCNRegion"
+	3	S	"CN"
+	4	S	"userRegion"
+	5	S	"GEnv"
+	6	S	"AuthRequired"
+	7	S	"LoadSelectedRegion"
+	8	S	"sdkUserId"
+	9	S	"defaultRegion"
+	10	S	"NA"
+locals (1) for 000002009109c080:
+	0	self	1	32
+upvalues (2) for 000002009109c080:
+	0	_ENV	0	0
+	1	GetCacheUserId	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:147,149> (6 instructions at 000002009109cf20)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[148]	GETFIELD 	1 0 0	; "rawUserInfoRegion"
+	2	[148]	TEST     	1 1
+	3	[148]	JMP      	1	; to 5
+	4	[148]	LOADK    	1 1	; ""
+	5	[148]	RETURN1  	1
+	6	[149]	RETURN0  	
+constants (2) for 000002009109cf20:
+	0	S	"rawUserInfoRegion"
+	1	S	""
+locals (1) for 000002009109cf20:
+	0	self	1	7
+upvalues (0) for 000002009109cf20:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:152,163> (35 instructions at 000002009109c860)
+1 param, 6 slots, 1 upvalue, 2 locals, 11 constants, 0 functions
+	1	[153]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[153]	GETFIELD 	1 1 1	; "CPPUtil"
+	3	[153]	GETFIELD 	1 1 2	; "IsCNRegion"
+	4	[153]	CALL     	1 1 2	; 0 in 1 out
+	5	[153]	TEST     	1 0
+	6	[153]	JMP      	2	; to 9
+	7	[154]	LOADK    	1 3	; "CN"
+	8	[154]	RETURN1  	1
+	9	[156]	GETFIELD 	1 0 4	; "rawUserInfoRegion"
+	10	[158]	EQK      	1 3 0	; "CN"
+	11	[158]	JMP      	6	; to 18
+	12	[158]	GETTABUP 	2 0 0	; _ENV "_SP"
+	13	[158]	GETFIELD 	2 2 1	; "CPPUtil"
+	14	[158]	GETFIELD 	2 2 5	; "IsInternalPackage"
+	15	[158]	CALL     	2 1 2	; 0 in 1 out
+	16	[158]	TEST     	2 0
+	17	[158]	JMP      	6	; to 24
+	18	[158]	SELF     	2 0 6k	; "CheckRegionValid"
+	19	[158]	MOVE     	4 1
+	20	[158]	CALL     	2 3 2	; 2 in 1 out
+	21	[158]	TEST     	2 0
+	22	[158]	JMP      	1	; to 24
+	23	[159]	RETURN1  	1
+	24	[161]	GETTABUP 	2 0 0	; _ENV "_SP"
+	25	[161]	GETFIELD 	2 2 7	; "Logger"
+	26	[161]	GETFIELD 	2 2 8	; "LogError"
+	27	[161]	LOADK    	3 9	; "RegionUtil:GetHotUpdateRegion invalid overseas area: "
+	28	[161]	GETTABUP 	4 0 10	; _ENV "tostring"
+	29	[161]	MOVE     	5 1
+	30	[161]	CALL     	4 2 2	; 1 in 1 out
+	31	[161]	CONCAT   	3 2
+	32	[161]	CALL     	2 2 1	; 1 in 0 out
+	33	[162]	LOADNIL  	2 0	; 1 out
+	34	[162]	RETURN1  	2
+	35	[163]	RETURN0  	
+constants (11) for 000002009109c860:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"IsCNRegion"
+	3	S	"CN"
+	4	S	"rawUserInfoRegion"
+	5	S	"IsInternalPackage"
+	6	S	"CheckRegionValid"
+	7	S	"Logger"
+	8	S	"LogError"
+	9	S	"RegionUtil:GetHotUpdateRegion invalid overseas area: "
+	10	S	"tostring"
+locals (2) for 000002009109c860:
+	0	self	1	36
+	1	area	10	36
+upvalues (1) for 000002009109c860:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:166,171> (11 instructions at 000002009109ca10)
+1 param, 2 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[167]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[167]	GETFIELD 	1 1 1	; "CPPUtil"
+	3	[167]	GETFIELD 	1 1 2	; "IsCNRegion"
+	4	[167]	CALL     	1 1 2	; 0 in 1 out
+	5	[167]	TEST     	1 0
+	6	[167]	JMP      	2	; to 9
+	7	[168]	LOADFALSE	1
+	8	[168]	RETURN1  	1
+	9	[170]	LOADTRUE 	1
+	10	[170]	RETURN1  	1
+	11	[171]	RETURN0  	
+constants (3) for 000002009109ca10:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"IsCNRegion"
+locals (1) for 000002009109ca10:
+	0	self	1	12
+upvalues (1) for 000002009109ca10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\RegionUtil.lua:178,184> (26 instructions at 000002009109caa0)
+2 params, 6 slots, 2 upvalues, 2 locals, 9 constants, 0 functions
+	1	[179]	EQK      	1 0 1	; nil
+	2	[179]	JMP      	10	; to 13
+	3	[179]	EQK      	1 1 1	; ""
+	4	[179]	JMP      	8	; to 13
+	5	[179]	GETTABUP 	2 0 2	; _ENV "_SP"
+	6	[179]	GETFIELD 	2 2 3	; "SPUtil"
+	7	[179]	GETFIELD 	2 2 4	; "TableContains"
+	8	[179]	GETUPVAL 	3 1	; validCountryCode
+	9	[179]	MOVE     	4 1
+	10	[179]	CALL     	2 3 2	; 2 in 1 out
+	11	[179]	TEST     	2 1
+	12	[179]	JMP      	11	; to 24
+	13	[180]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[180]	GETFIELD 	2 2 5	; "Logger"
+	15	[180]	GETFIELD 	2 2 6	; "LogError"
+	16	[180]	LOADK    	3 7	; "RegionUtil:Map2ValidRegion invalid countryCode: "
+	17	[180]	GETTABUP 	4 0 8	; _ENV "tostring"
+	18	[180]	MOVE     	5 1
+	19	[180]	CALL     	4 2 2	; 1 in 1 out
+	20	[180]	CONCAT   	3 2
+	21	[180]	CALL     	2 2 1	; 1 in 0 out
+	22	[181]	LOADFALSE	2
+	23	[181]	RETURN1  	2
+	24	[183]	LOADTRUE 	2
+	25	[183]	RETURN1  	2
+	26	[184]	RETURN0  	
+constants (9) for 000002009109caa0:
+	0	N	nil
+	1	S	""
+	2	S	"_SP"
+	3	S	"SPUtil"
+	4	S	"TableContains"
+	5	S	"Logger"
+	6	S	"LogError"
+	7	S	"RegionUtil:Map2ValidRegion invalid countryCode: "
+	8	S	"tostring"
+locals (2) for 000002009109caa0:
+	0	self	1	27
+	1	countryCode	1	27
+upvalues (2) for 000002009109caa0:
+	0	_ENV	0	0
+	1	validCountryCode	1	2

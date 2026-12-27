@@ -1,0 +1,364 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_Login_Base.lua:0,0> (36 instructions at 000001cc6e7f62d0)
+0+ params, 3 slots, 1 upvalue, 1 local, 15 constants, 10 functions
+	1	[1]	VARARGPREP	0
+	2	[30]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[30]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[30]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[30]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[30]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[30]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[30]	CALL     	0 2 2	; 1 in 1 out
+	9	[68]	CLOSURE  	1 0	; 000001cc6e7f8020
+	10	[42]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[134]	CLOSURE  	1 1	; 000001cc6e7f8540
+	12	[132]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[138]	CLOSURE  	1 2	; 000001cc6e7f8650
+	14	[136]	SETFIELD 	0 7 1	; "OnShow"
+	15	[142]	CLOSURE  	1 3	; 000001cc6e7f8750
+	16	[140]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[146]	LOADK    	1 9	; "BindEvent_EditableText_Email_OnTextChanged"
+	18	[148]	CLOSURE  	2 4	; 000001cc6e7f8850
+	19	[146]	SETTABLE 	0 1 2
+	20	[151]	LOADK    	1 10	; "BindEvent_EditableText_Email_OnTextCommitted"
+	21	[153]	CLOSURE  	2 5	; 000001cc6e7f91a0
+	22	[151]	SETTABLE 	0 1 2
+	23	[156]	LOADK    	1 11	; "BindEvent_EditableText_Code_OnTextChanged"
+	24	[158]	CLOSURE  	2 6	; 000001cc6e7f92f0
+	25	[156]	SETTABLE 	0 1 2
+	26	[161]	LOADK    	1 12	; "BindEvent_EditableText_Code_OnTextCommitted"
+	27	[163]	CLOSURE  	2 7	; 000001cc6e7fd270
+	28	[161]	SETTABLE 	0 1 2
+	29	[166]	LOADK    	1 13	; "BindEvent_TextBlock_TermsService_OnHyperLinkClicked"
+	30	[168]	CLOSURE  	2 8	; 000001cc6e7fd300
+	31	[166]	SETTABLE 	0 1 2
+	32	[171]	LOADK    	1 14	; "BindEvent_TextBlock_PrivacyPolicy_OnHyperLinkClicked"
+	33	[173]	CLOSURE  	2 9	; 000001cc6e7fd150
+	34	[171]	SETTABLE 	0 1 2
+	35	[175]	RETURN   	0 2 1	; 1 out
+	36	[175]	RETURN   	1 1 1	; 0 out
+constants (15) for 000001cc6e7f62d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"BindEvent_EditableText_Email_OnTextChanged"
+	10	S	"BindEvent_EditableText_Email_OnTextCommitted"
+	11	S	"BindEvent_EditableText_Code_OnTextChanged"
+	12	S	"BindEvent_EditableText_Code_OnTextCommitted"
+	13	S	"BindEvent_TextBlock_TermsService_OnHyperLinkClicked"
+	14	S	"BindEvent_TextBlock_PrivacyPolicy_OnHyperLinkClicked"
+locals (1) for 000001cc6e7f62d0:
+	0	c_UMG_PSNBind_Login_Base	9	37
+upvalues (1) for 000001cc6e7f62d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_Login_Base.lua:42,68> (106 instructions at 000001cc6e7f8020)
+1 param, 4 slots, 1 upvalue, 1 local, 29 constants, 0 functions
+	1	[45]	NEWTABLE 	1 6 0	; 0
+	2	[45]	EXTRAARG 	0
+	3	[46]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[46]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[46]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[46]	GETFIELD 	2 2 5	; "FText"
+	7	[46]	SETFIELD 	1 1 2	; "EditableText_Email_Text"
+	8	[47]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[47]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[47]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[47]	GETFIELD 	2 2 5	; "FText"
+	12	[47]	SETFIELD 	1 6 2	; "EditableText_Email_HintText"
+	13	[48]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[48]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[48]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	16	[48]	GETFIELD 	2 2 5	; "FText"
+	17	[48]	SETFIELD 	1 7 2	; "EditableText_Code_Text"
+	18	[49]	GETTABUP 	2 0 2	; _ENV "_SP"
+	19	[49]	GETFIELD 	2 2 3	; "CommonDefine"
+	20	[49]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	21	[49]	GETFIELD 	2 2 5	; "FText"
+	22	[49]	SETFIELD 	1 8 2	; "EditableText_Code_HintText"
+	23	[50]	LOADK    	2 9	; "WidgetSwitcher_SendState_ActiveWidgetIndex"
+	24	[50]	GETTABUP 	3 0 2	; _ENV "_SP"
+	25	[50]	GETFIELD 	3 3 3	; "CommonDefine"
+	26	[50]	GETFIELD 	3 3 4	; "WidgetLuaBindingType"
+	27	[50]	GETFIELD 	3 3 10	; "int32"
+	28	[50]	SETTABLE 	1 2 3
+	29	[51]	GETTABUP 	2 0 2	; _ENV "_SP"
+	30	[51]	GETFIELD 	2 2 3	; "CommonDefine"
+	31	[51]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	32	[51]	GETFIELD 	2 2 5	; "FText"
+	33	[51]	SETFIELD 	1 11 2	; "TextBlock_SendCode_UnUsed_Text"
+	34	[52]	GETTABUP 	2 0 2	; _ENV "_SP"
+	35	[52]	GETFIELD 	2 2 3	; "CommonDefine"
+	36	[52]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	37	[52]	GETFIELD 	2 2 5	; "FText"
+	38	[52]	SETFIELD 	1 12 2	; "TextBlock_SendCode_Cooldown_Text"
+	39	[53]	GETTABUP 	2 0 2	; _ENV "_SP"
+	40	[53]	GETFIELD 	2 2 3	; "CommonDefine"
+	41	[53]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	42	[53]	GETFIELD 	2 2 5	; "FText"
+	43	[53]	SETFIELD 	1 13 2	; "TextBlock_SendCode_SendCode_Text"
+	44	[54]	GETTABUP 	2 0 2	; _ENV "_SP"
+	45	[54]	GETFIELD 	2 2 3	; "CommonDefine"
+	46	[54]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	47	[54]	GETFIELD 	2 2 5	; "FText"
+	48	[54]	SETFIELD 	1 14 2	; "TextBlock_SendCode_Resend_Text"
+	49	[55]	GETTABUP 	2 0 2	; _ENV "_SP"
+	50	[55]	GETFIELD 	2 2 3	; "CommonDefine"
+	51	[55]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	52	[55]	GETFIELD 	2 2 5	; "FText"
+	53	[55]	SETFIELD 	1 15 2	; "TextBlock_TermsService_Text"
+	54	[56]	GETTABUP 	2 0 2	; _ENV "_SP"
+	55	[56]	GETFIELD 	2 2 3	; "CommonDefine"
+	56	[56]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	57	[56]	GETFIELD 	2 2 5	; "FText"
+	58	[56]	SETFIELD 	1 16 2	; "TextBlock_PrivacyPolicy_Text"
+	59	[57]	LOADK    	2 17	; "WidgetSwitcher_AgreeState_ActiveWidgetIndex"
+	60	[57]	GETTABUP 	3 0 2	; _ENV "_SP"
+	61	[57]	GETFIELD 	3 3 3	; "CommonDefine"
+	62	[57]	GETFIELD 	3 3 4	; "WidgetLuaBindingType"
+	63	[57]	GETFIELD 	3 3 10	; "int32"
+	64	[57]	SETTABLE 	1 2 3
+	65	[58]	GETTABUP 	2 0 2	; _ENV "_SP"
+	66	[58]	GETFIELD 	2 2 3	; "CommonDefine"
+	67	[58]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	68	[58]	GETFIELD 	2 2 5	; "FText"
+	69	[58]	SETFIELD 	1 18 2	; "TextBlock_ReadAndAgree_Text"
+	70	[59]	GETTABUP 	2 0 2	; _ENV "_SP"
+	71	[59]	GETFIELD 	2 2 3	; "CommonDefine"
+	72	[59]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	73	[59]	GETFIELD 	2 2 5	; "FText"
+	74	[59]	SETFIELD 	1 19 2	; "TextBlock_Login_Text"
+	75	[60]	GETTABUP 	2 0 2	; _ENV "_SP"
+	76	[60]	GETFIELD 	2 2 3	; "CommonDefine"
+	77	[60]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	78	[60]	GETFIELD 	2 2 5	; "FText"
+	79	[60]	SETFIELD 	1 20 2	; "TextBlock_QrTitle_Text"
+	80	[61]	GETTABUP 	2 0 2	; _ENV "_SP"
+	81	[61]	GETFIELD 	2 2 3	; "CommonDefine"
+	82	[61]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	83	[61]	GETFIELD 	2 2 22	; "Image_SetBrushFromTexture"
+	84	[61]	SETFIELD 	1 21 2	; "Image_QRCode_SetBrushFromTexture"
+	85	[62]	GETTABUP 	2 0 2	; _ENV "_SP"
+	86	[62]	GETFIELD 	2 2 3	; "CommonDefine"
+	87	[62]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	88	[62]	GETFIELD 	2 2 5	; "FText"
+	89	[62]	SETFIELD 	1 23 2	; "TextBlock_ScanCode_Text"
+	90	[63]	GETTABUP 	2 0 2	; _ENV "_SP"
+	91	[63]	GETFIELD 	2 2 3	; "CommonDefine"
+	92	[63]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	93	[63]	GETFIELD 	2 2 5	; "FText"
+	94	[63]	SETFIELD 	1 24 2	; "TextBlock_Select_Text"
+	95	[64]	GETTABUP 	2 0 2	; _ENV "_SP"
+	96	[64]	GETFIELD 	2 2 3	; "CommonDefine"
+	97	[64]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	98	[64]	GETFIELD 	2 2 5	; "FText"
+	99	[64]	SETFIELD 	1 25 2	; "TextBlock_Return_Text"
+	100	[65]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	101	[67]	GETTABUP 	1 0 2	; _ENV "_SP"
+	102	[67]	GETFIELD 	1 1 26	; "Logger"
+	103	[67]	GETFIELD 	1 1 27	; "LogWarn"
+	104	[67]	LOADK    	2 28	; "c_UMG_PSNBind_Login_Base:OnInitialize Please override this function on Controller"
+	105	[67]	CALL     	1 2 1	; 1 in 0 out
+	106	[68]	RETURN0  	
+constants (29) for 000001cc6e7f8020:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"EditableText_Email_Text"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"FText"
+	6	S	"EditableText_Email_HintText"
+	7	S	"EditableText_Code_Text"
+	8	S	"EditableText_Code_HintText"
+	9	S	"WidgetSwitcher_SendState_ActiveWidgetIndex"
+	10	S	"int32"
+	11	S	"TextBlock_SendCode_UnUsed_Text"
+	12	S	"TextBlock_SendCode_Cooldown_Text"
+	13	S	"TextBlock_SendCode_SendCode_Text"
+	14	S	"TextBlock_SendCode_Resend_Text"
+	15	S	"TextBlock_TermsService_Text"
+	16	S	"TextBlock_PrivacyPolicy_Text"
+	17	S	"WidgetSwitcher_AgreeState_ActiveWidgetIndex"
+	18	S	"TextBlock_ReadAndAgree_Text"
+	19	S	"TextBlock_Login_Text"
+	20	S	"TextBlock_QrTitle_Text"
+	21	S	"Image_QRCode_SetBrushFromTexture"
+	22	S	"Image_SetBrushFromTexture"
+	23	S	"TextBlock_ScanCode_Text"
+	24	S	"TextBlock_Select_Text"
+	25	S	"TextBlock_Return_Text"
+	26	S	"Logger"
+	27	S	"LogWarn"
+	28	S	"c_UMG_PSNBind_Login_Base:OnInitialize Please override this function on Controller"
+locals (1) for 000001cc6e7f8020:
+	0	self	1	107
+upvalues (1) for 000001cc6e7f8020:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_Login_Base.lua:132,134> (6 instructions at 000001cc6e7f8540)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[133]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[133]	GETFIELD 	1 1 1	; "Logger"
+	3	[133]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[133]	LOADK    	2 3	; "c_UMG_PSNBind_Login_Base:OnUnInitialize Please override this function on Controller"
+	5	[133]	CALL     	1 2 1	; 1 in 0 out
+	6	[134]	RETURN0  	
+constants (4) for 000001cc6e7f8540:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_Login_Base:OnUnInitialize Please override this function on Controller"
+locals (1) for 000001cc6e7f8540:
+	0	self	1	7
+upvalues (1) for 000001cc6e7f8540:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_Login_Base.lua:136,138> (6 instructions at 000001cc6e7f8650)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[137]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[137]	GETFIELD 	1 1 1	; "Logger"
+	3	[137]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[137]	LOADK    	2 3	; "c_UMG_PSNBind_Login_Base:OnShow Please override this function on Controller"
+	5	[137]	CALL     	1 2 1	; 1 in 0 out
+	6	[138]	RETURN0  	
+constants (4) for 000001cc6e7f8650:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_Login_Base:OnShow Please override this function on Controller"
+locals (1) for 000001cc6e7f8650:
+	0	self	1	7
+upvalues (1) for 000001cc6e7f8650:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_Login_Base.lua:140,142> (6 instructions at 000001cc6e7f8750)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[141]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[141]	GETFIELD 	1 1 1	; "Logger"
+	3	[141]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[141]	LOADK    	2 3	; "c_UMG_PSNBind_Login_Base:OnHidden Please override this function on Controller"
+	5	[141]	CALL     	1 2 1	; 1 in 0 out
+	6	[142]	RETURN0  	
+constants (4) for 000001cc6e7f8750:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_Login_Base:OnHidden Please override this function on Controller"
+locals (1) for 000001cc6e7f8750:
+	0	self	1	7
+upvalues (1) for 000001cc6e7f8750:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_Login_Base.lua:146,148> (6 instructions at 000001cc6e7f8850)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[147]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[147]	GETFIELD 	1 1 1	; "Logger"
+	3	[147]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[147]	LOADK    	2 3	; "c_UMG_PSNBind_Login_Base:BindEvent_EditableText_Email_OnTextChanged Please override this function on Controller"
+	5	[147]	CALL     	1 2 1	; 1 in 0 out
+	6	[148]	RETURN0  	
+constants (4) for 000001cc6e7f8850:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_Login_Base:BindEvent_EditableText_Email_OnTextChanged Please override this function on Controller"
+locals (1) for 000001cc6e7f8850:
+	0	self	1	7
+upvalues (1) for 000001cc6e7f8850:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_Login_Base.lua:151,153> (6 instructions at 000001cc6e7f91a0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[152]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[152]	GETFIELD 	1 1 1	; "Logger"
+	3	[152]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[152]	LOADK    	2 3	; "c_UMG_PSNBind_Login_Base:BindEvent_EditableText_Email_OnTextCommitted Please override this function on Controller"
+	5	[152]	CALL     	1 2 1	; 1 in 0 out
+	6	[153]	RETURN0  	
+constants (4) for 000001cc6e7f91a0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_Login_Base:BindEvent_EditableText_Email_OnTextCommitted Please override this function on Controller"
+locals (1) for 000001cc6e7f91a0:
+	0	self	1	7
+upvalues (1) for 000001cc6e7f91a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_Login_Base.lua:156,158> (6 instructions at 000001cc6e7f92f0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[157]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[157]	GETFIELD 	1 1 1	; "Logger"
+	3	[157]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[157]	LOADK    	2 3	; "c_UMG_PSNBind_Login_Base:BindEvent_EditableText_Code_OnTextChanged Please override this function on Controller"
+	5	[157]	CALL     	1 2 1	; 1 in 0 out
+	6	[158]	RETURN0  	
+constants (4) for 000001cc6e7f92f0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_Login_Base:BindEvent_EditableText_Code_OnTextChanged Please override this function on Controller"
+locals (1) for 000001cc6e7f92f0:
+	0	self	1	7
+upvalues (1) for 000001cc6e7f92f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_Login_Base.lua:161,163> (6 instructions at 000001cc6e7fd270)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[162]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[162]	GETFIELD 	1 1 1	; "Logger"
+	3	[162]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[162]	LOADK    	2 3	; "c_UMG_PSNBind_Login_Base:BindEvent_EditableText_Code_OnTextCommitted Please override this function on Controller"
+	5	[162]	CALL     	1 2 1	; 1 in 0 out
+	6	[163]	RETURN0  	
+constants (4) for 000001cc6e7fd270:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_Login_Base:BindEvent_EditableText_Code_OnTextCommitted Please override this function on Controller"
+locals (1) for 000001cc6e7fd270:
+	0	self	1	7
+upvalues (1) for 000001cc6e7fd270:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_Login_Base.lua:166,168> (6 instructions at 000001cc6e7fd300)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[167]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[167]	GETFIELD 	1 1 1	; "Logger"
+	3	[167]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[167]	LOADK    	2 3	; "c_UMG_PSNBind_Login_Base:BindEvent_TextBlock_TermsService_OnHyperLinkClicked Please override this function on Controller"
+	5	[167]	CALL     	1 2 1	; 1 in 0 out
+	6	[168]	RETURN0  	
+constants (4) for 000001cc6e7fd300:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_Login_Base:BindEvent_TextBlock_TermsService_OnHyperLinkClicked Please override this function on Controller"
+locals (1) for 000001cc6e7fd300:
+	0	self	1	7
+upvalues (1) for 000001cc6e7fd300:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_Login_Base.lua:171,173> (6 instructions at 000001cc6e7fd150)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[172]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[172]	GETFIELD 	1 1 1	; "Logger"
+	3	[172]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[172]	LOADK    	2 3	; "c_UMG_PSNBind_Login_Base:BindEvent_TextBlock_PrivacyPolicy_OnHyperLinkClicked Please override this function on Controller"
+	5	[172]	CALL     	1 2 1	; 1 in 0 out
+	6	[173]	RETURN0  	
+constants (4) for 000001cc6e7fd150:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_Login_Base:BindEvent_TextBlock_PrivacyPolicy_OnHyperLinkClicked Please override this function on Controller"
+locals (1) for 000001cc6e7fd150:
+	0	self	1	7
+upvalues (1) for 000001cc6e7fd150:
+	0	_ENV	0	0

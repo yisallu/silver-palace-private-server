@@ -1,0 +1,482 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStepChain.lua:0,0> (28 instructions at 000001a39e5b7270)
+0+ params, 2 slots, 1 upvalue, 1 local, 12 constants, 11 functions
+	1	[1]	VARARGPREP	0
+	2	[11]	NEWTABLE 	0 0 0	; 0
+	3	[11]	EXTRAARG 	0
+	4	[12]	SETFIELD 	0 0 0	; "__index"
+	5	[34]	CLOSURE  	1 0	; 000001a39e5b8750
+	6	[23]	SETFIELD 	0 1 1	; "New"
+	7	[39]	CLOSURE  	1 1	; 000001a39e5b88f0
+	8	[37]	SETFIELD 	0 2 1	; "IsRunning"
+	9	[47]	CLOSURE  	1 2	; 000001a39e5b8980
+	10	[42]	SETFIELD 	0 3 1	; "GetCurrentStep"
+	11	[59]	CLOSURE  	1 3	; 000001a39e5b8a10
+	12	[50]	SETFIELD 	0 4 1	; "Run"
+	13	[89]	CLOSURE  	1 4	; 000001a39e5b9470
+	14	[62]	SETFIELD 	0 5 1	; "Advance"
+	15	[103]	CLOSURE  	1 5	; 000001a39e5bba30
+	16	[92]	SETFIELD 	0 6 1	; "OnStepPassed"
+	17	[116]	CLOSURE  	1 6	; 000001a39e5bbd30
+	18	[107]	SETFIELD 	0 7 1	; "OnStepFailed"
+	19	[125]	CLOSURE  	1 7	; 000001a39e5bc020
+	20	[119]	SETFIELD 	0 8 1	; "Cancel"
+	21	[133]	CLOSURE  	1 8	; 000001a39e5bc290
+	22	[128]	SETFIELD 	0 9 1	; "Tick"
+	23	[141]	CLOSURE  	1 9	; 000001a39e5bc170
+	24	[136]	SETFIELD 	0 10 1	; "OnReconnecting"
+	25	[149]	CLOSURE  	1 10	; 000001a39e5bc7a0
+	26	[144]	SETFIELD 	0 11 1	; "OnReestablished"
+	27	[151]	RETURN   	0 2 1	; 1 out
+	28	[151]	RETURN   	1 1 1	; 0 out
+constants (12) for 000001a39e5b7270:
+	0	S	"__index"
+	1	S	"New"
+	2	S	"IsRunning"
+	3	S	"GetCurrentStep"
+	4	S	"Run"
+	5	S	"Advance"
+	6	S	"OnStepPassed"
+	7	S	"OnStepFailed"
+	8	S	"Cancel"
+	9	S	"Tick"
+	10	S	"OnReconnecting"
+	11	S	"OnReestablished"
+locals (1) for 000001a39e5b7270:
+	0	EnterGameStepChain	4	29
+upvalues (1) for 000001a39e5b7270:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStepChain.lua:23,34> (19 instructions at 000001a39e5b8750)
+1 param, 4 slots, 2 upvalues, 2 locals, 10 constants, 0 functions
+	1	[24]	GETTABUP 	1 0 0	; _ENV "setmetatable"
+	2	[24]	NEWTABLE 	2 0 0	; 0
+	3	[24]	EXTRAARG 	0
+	4	[24]	GETUPVAL 	3 1	; EnterGameStepChain
+	5	[24]	CALL     	1 3 2	; 2 in 1 out
+	6	[25]	GETFIELD 	2 0 1	; "steps"
+	7	[25]	SETFIELD 	1 1 2	; "steps"
+	8	[26]	GETFIELD 	2 0 2	; "owner"
+	9	[26]	SETFIELD 	1 2 2	; "owner"
+	10	[27]	GETFIELD 	2 0 3	; "onAllPassed"
+	11	[27]	SETFIELD 	1 3 2	; "onAllPassed"
+	12	[28]	GETFIELD 	2 0 4	; "onFailed"
+	13	[28]	SETFIELD 	1 4 2	; "onFailed"
+	14	[29]	GETFIELD 	2 0 5	; "onBeforeStep"
+	15	[29]	SETFIELD 	1 5 2	; "onBeforeStep"
+	16	[31]	SETFIELD 	1 6 7k	; "cursor" 0
+	17	[32]	SETFIELD 	1 8 9k	; "running" false
+	18	[33]	RETURN1  	1
+	19	[34]	RETURN0  	
+constants (10) for 000001a39e5b8750:
+	0	S	"setmetatable"
+	1	S	"steps"
+	2	S	"owner"
+	3	S	"onAllPassed"
+	4	S	"onFailed"
+	5	S	"onBeforeStep"
+	6	S	"cursor"
+	7	I	0
+	8	S	"running"
+	9	B	false
+locals (2) for 000001a39e5b8750:
+	0	params	1	20
+	1	self	6	20
+upvalues (2) for 000001a39e5b8750:
+	0	_ENV	0	0
+	1	EnterGameStepChain	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStepChain.lua:37,39> (7 instructions at 000001a39e5b88f0)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[38]	GETFIELD 	1 0 0	; "running"
+	2	[38]	EQK      	1 1 1	; true
+	3	[38]	JMP      	1	; to 5
+	4	[38]	LFALSESKIP	1
+	5	[38]	LOADTRUE 	1
+	6	[38]	RETURN1  	1
+	7	[39]	RETURN0  	
+constants (2) for 000001a39e5b88f0:
+	0	S	"running"
+	1	B	true
+locals (1) for 000001a39e5b88f0:
+	0	self	1	8
+upvalues (0) for 000001a39e5b88f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStepChain.lua:42,47> (10 instructions at 000001a39e5b8980)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[43]	GETFIELD 	1 0 0	; "running"
+	2	[43]	TEST     	1 1
+	3	[43]	JMP      	2	; to 6
+	4	[44]	LOADNIL  	1 0	; 1 out
+	5	[44]	RETURN1  	1
+	6	[46]	GETFIELD 	1 0 1	; "steps"
+	7	[46]	GETFIELD 	2 0 2	; "cursor"
+	8	[46]	GETTABLE 	1 1 2
+	9	[46]	RETURN1  	1
+	10	[47]	RETURN0  	
+constants (3) for 000001a39e5b8980:
+	0	S	"running"
+	1	S	"steps"
+	2	S	"cursor"
+locals (1) for 000001a39e5b8980:
+	0	self	1	11
+upvalues (0) for 000001a39e5b8980:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStepChain.lua:50,59> (24 instructions at 000001a39e5b8a10)
+1 param, 5 slots, 1 upvalue, 1 local, 13 constants, 0 functions
+	1	[51]	GETFIELD 	1 0 0	; "running"
+	2	[51]	TEST     	1 0
+	3	[51]	JMP      	6	; to 10
+	4	[52]	GETTABUP 	1 0 1	; _ENV "_SP"
+	5	[52]	GETFIELD 	1 1 2	; "Logger"
+	6	[52]	GETFIELD 	1 1 3	; "LogWarn"
+	7	[52]	LOADK    	2 4	; "[LoginProcedure] EnterGameStepChain:Run already running, ignored"
+	8	[52]	CALL     	1 2 1	; 1 in 0 out
+	9	[53]	RETURN0  	
+	10	[55]	GETTABUP 	1 0 1	; _ENV "_SP"
+	11	[55]	GETFIELD 	1 1 2	; "Logger"
+	12	[55]	GETFIELD 	1 1 5	; "Log"
+	13	[55]	LOADK    	2 6	; "[LoginProcedure] EnterGameStepChain:Run steps="
+	14	[55]	GETTABUP 	3 0 7	; _ENV "tostring"
+	15	[55]	GETFIELD 	4 0 8	; "steps"
+	16	[55]	LEN      	4 4
+	17	[55]	CALL     	3 2 2	; 1 in 1 out
+	18	[55]	CONCAT   	2 2
+	19	[55]	CALL     	1 2 1	; 1 in 0 out
+	20	[56]	SETFIELD 	0 0 9k	; "running" true
+	21	[57]	SETFIELD 	0 10 11k	; "cursor" 0
+	22	[58]	SELF     	1 0 12k	; "Advance"
+	23	[58]	CALL     	1 2 1	; 1 in 0 out
+	24	[59]	RETURN0  	
+constants (13) for 000001a39e5b8a10:
+	0	S	"running"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"[LoginProcedure] EnterGameStepChain:Run already running, ignored"
+	5	S	"Log"
+	6	S	"[LoginProcedure] EnterGameStepChain:Run steps="
+	7	S	"tostring"
+	8	S	"steps"
+	9	B	true
+	10	S	"cursor"
+	11	I	0
+	12	S	"Advance"
+locals (1) for 000001a39e5b8a10:
+	0	self	1	25
+upvalues (1) for 000001a39e5b8a10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStepChain.lua:62,89> (70 instructions at 000001a39e5b9470)
+1 param, 6 slots, 1 upvalue, 2 locals, 18 constants, 0 functions
+	1	[63]	GETFIELD 	1 0 0	; "running"
+	2	[63]	TEST     	1 0
+	3	[63]	JMP      	66	; to 70
+	4	[64]	GETFIELD 	1 0 1	; "steps"
+	5	[64]	GETFIELD 	2 0 2	; "cursor"
+	6	[64]	ADDI     	2 2 1
+	7	[64]	MMBINI   	2 1 6 0	; __add
+	8	[64]	GETTABLE 	1 1 2
+	9	[65]	EQK      	1 3 0	; nil
+	10	[65]	JMP      	10	; to 21
+	11	[66]	SETFIELD 	0 0 4k	; "running" false
+	12	[67]	GETTABUP 	2 0 5	; _ENV "_SP"
+	13	[67]	GETFIELD 	2 2 6	; "Logger"
+	14	[67]	GETFIELD 	2 2 7	; "Log"
+	15	[67]	LOADK    	3 8	; "[LoginProcedure] EnterGameStepChain:Advance all steps passed"
+	16	[67]	CALL     	2 2 1	; 1 in 0 out
+	17	[68]	GETFIELD 	2 0 9	; "onAllPassed"
+	18	[68]	GETFIELD 	3 0 10	; "owner"
+	19	[68]	CALL     	2 2 1	; 1 in 0 out
+	20	[69]	RETURN0  	
+	21	[72]	GETFIELD 	2 0 11	; "onBeforeStep"
+	22	[72]	GETFIELD 	3 0 10	; "owner"
+	23	[72]	GETFIELD 	4 1 12	; "Name"
+	24	[72]	CALL     	2 3 2	; 2 in 1 out
+	25	[72]	TEST     	2 1
+	26	[72]	JMP      	11	; to 38
+	27	[74]	GETTABUP 	2 0 5	; _ENV "_SP"
+	28	[74]	GETFIELD 	2 2 6	; "Logger"
+	29	[74]	GETFIELD 	2 2 7	; "Log"
+	30	[74]	LOADK    	3 13	; "[LoginProcedure] EnterGameStepChain:Advance halted by gate before step "
+	31	[74]	GETTABUP 	4 0 14	; _ENV "tostring"
+	32	[74]	GETFIELD 	5 1 12	; "Name"
+	33	[74]	CALL     	4 2 2	; 1 in 1 out
+	34	[74]	CONCAT   	3 2
+	35	[74]	CALL     	2 2 1	; 1 in 0 out
+	36	[75]	SETFIELD 	0 0 4k	; "running" false
+	37	[76]	RETURN0  	
+	38	[79]	GETFIELD 	2 0 2	; "cursor"
+	39	[79]	ADDI     	2 2 1
+	40	[79]	MMBINI   	2 1 6 0	; __add
+	41	[79]	SETFIELD 	0 2 2	; "cursor"
+	42	[80]	SELF     	2 1 15k	; "TryPass"
+	43	[80]	MOVE     	4 0
+	44	[80]	CALL     	2 3 2	; 2 in 1 out
+	45	[80]	TEST     	2 1
+	46	[80]	JMP      	13	; to 60
+	47	[82]	GETFIELD 	2 0 0	; "running"
+	48	[82]	TEST     	2 0
+	49	[82]	JMP      	9	; to 59
+	50	[83]	GETTABUP 	2 0 5	; _ENV "_SP"
+	51	[83]	GETFIELD 	2 2 6	; "Logger"
+	52	[83]	GETFIELD 	2 2 7	; "Log"
+	53	[83]	LOADK    	3 16	; "[LoginProcedure] EnterGameStepChain:Advance suspended at step "
+	54	[83]	GETTABUP 	4 0 14	; _ENV "tostring"
+	55	[83]	GETFIELD 	5 1 12	; "Name"
+	56	[83]	CALL     	4 2 2	; 1 in 1 out
+	57	[83]	CONCAT   	3 2
+	58	[83]	CALL     	2 2 1	; 1 in 0 out
+	59	[85]	RETURN0  	
+	60	[87]	GETTABUP 	2 0 5	; _ENV "_SP"
+	61	[87]	GETFIELD 	2 2 6	; "Logger"
+	62	[87]	GETFIELD 	2 2 7	; "Log"
+	63	[87]	LOADK    	3 17	; "[LoginProcedure] EnterGameStepChain:Advance step passed: "
+	64	[87]	GETTABUP 	4 0 14	; _ENV "tostring"
+	65	[87]	GETFIELD 	5 1 12	; "Name"
+	66	[87]	CALL     	4 2 2	; 1 in 1 out
+	67	[87]	CONCAT   	3 2
+	68	[87]	CALL     	2 2 1	; 1 in 0 out
+	69	[87]	JMP      	-69	; to 1
+	70	[89]	RETURN0  	
+constants (18) for 000001a39e5b9470:
+	0	S	"running"
+	1	S	"steps"
+	2	S	"cursor"
+	3	N	nil
+	4	B	false
+	5	S	"_SP"
+	6	S	"Logger"
+	7	S	"Log"
+	8	S	"[LoginProcedure] EnterGameStepChain:Advance all steps passed"
+	9	S	"onAllPassed"
+	10	S	"owner"
+	11	S	"onBeforeStep"
+	12	S	"Name"
+	13	S	"[LoginProcedure] EnterGameStepChain:Advance halted by gate before step "
+	14	S	"tostring"
+	15	S	"TryPass"
+	16	S	"[LoginProcedure] EnterGameStepChain:Advance suspended at step "
+	17	S	"[LoginProcedure] EnterGameStepChain:Advance step passed: "
+locals (2) for 000001a39e5b9470:
+	0	self	1	71
+	1	step	9	69
+upvalues (1) for 000001a39e5b9470:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStepChain.lua:92,103> (40 instructions at 000001a39e5bba30)
+2 params, 6 slots, 1 upvalue, 2 locals, 13 constants, 0 functions
+	1	[93]	GETFIELD 	2 0 0	; "running"
+	2	[93]	TEST     	2 1
+	3	[93]	JMP      	10	; to 14
+	4	[94]	GETTABUP 	2 0 1	; _ENV "_SP"
+	5	[94]	GETFIELD 	2 2 2	; "Logger"
+	6	[94]	GETFIELD 	2 2 3	; "LogWarn"
+	7	[94]	LOADK    	3 4	; "[LoginProcedure] EnterGameStepChain:OnStepPassed dropped, chain not running: "
+	8	[94]	GETTABUP 	4 0 5	; _ENV "tostring"
+	9	[94]	GETFIELD 	5 1 6	; "Name"
+	10	[94]	CALL     	4 2 2	; 1 in 1 out
+	11	[94]	CONCAT   	3 2
+	12	[94]	CALL     	2 2 1	; 1 in 0 out
+	13	[95]	RETURN0  	
+	14	[97]	GETFIELD 	2 0 7	; "steps"
+	15	[97]	GETFIELD 	3 0 8	; "cursor"
+	16	[97]	GETTABLE 	2 2 3
+	17	[97]	EQ       	2 1 1
+	18	[97]	JMP      	10	; to 29
+	19	[98]	GETTABUP 	2 0 1	; _ENV "_SP"
+	20	[98]	GETFIELD 	2 2 2	; "Logger"
+	21	[98]	GETFIELD 	2 2 3	; "LogWarn"
+	22	[98]	LOADK    	3 9	; "[LoginProcedure] EnterGameStepChain:OnStepPassed dropped as out-of-order: "
+	23	[98]	GETTABUP 	4 0 5	; _ENV "tostring"
+	24	[98]	GETFIELD 	5 1 6	; "Name"
+	25	[98]	CALL     	4 2 2	; 1 in 1 out
+	26	[98]	CONCAT   	3 2
+	27	[98]	CALL     	2 2 1	; 1 in 0 out
+	28	[99]	RETURN0  	
+	29	[101]	GETTABUP 	2 0 1	; _ENV "_SP"
+	30	[101]	GETFIELD 	2 2 2	; "Logger"
+	31	[101]	GETFIELD 	2 2 10	; "Log"
+	32	[101]	LOADK    	3 11	; "[LoginProcedure] EnterGameStepChain:OnStepPassed "
+	33	[101]	GETTABUP 	4 0 5	; _ENV "tostring"
+	34	[101]	GETFIELD 	5 1 6	; "Name"
+	35	[101]	CALL     	4 2 2	; 1 in 1 out
+	36	[101]	CONCAT   	3 2
+	37	[101]	CALL     	2 2 1	; 1 in 0 out
+	38	[102]	SELF     	2 0 12k	; "Advance"
+	39	[102]	CALL     	2 2 1	; 1 in 0 out
+	40	[103]	RETURN0  	
+constants (13) for 000001a39e5bba30:
+	0	S	"running"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"[LoginProcedure] EnterGameStepChain:OnStepPassed dropped, chain not running: "
+	5	S	"tostring"
+	6	S	"Name"
+	7	S	"steps"
+	8	S	"cursor"
+	9	S	"[LoginProcedure] EnterGameStepChain:OnStepPassed dropped as out-of-order: "
+	10	S	"Log"
+	11	S	"[LoginProcedure] EnterGameStepChain:OnStepPassed "
+	12	S	"Advance"
+locals (2) for 000001a39e5bba30:
+	0	self	1	41
+	1	step	1	41
+upvalues (1) for 000001a39e5bba30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStepChain.lua:107,116> (34 instructions at 000001a39e5bbd30)
+4 params, 10 slots, 1 upvalue, 4 locals, 14 constants, 0 functions
+	1	[108]	GETFIELD 	4 0 0	; "running"
+	2	[108]	TEST     	4 1
+	3	[108]	JMP      	10	; to 14
+	4	[109]	GETTABUP 	4 0 1	; _ENV "_SP"
+	5	[109]	GETFIELD 	4 4 2	; "Logger"
+	6	[109]	GETFIELD 	4 4 3	; "LogWarn"
+	7	[109]	LOADK    	5 4	; "[LoginProcedure] EnterGameStepChain:OnStepFailed dropped, chain not running: "
+	8	[109]	GETTABUP 	6 0 5	; _ENV "tostring"
+	9	[109]	GETFIELD 	7 1 6	; "Name"
+	10	[109]	CALL     	6 2 2	; 1 in 1 out
+	11	[109]	CONCAT   	5 2
+	12	[109]	CALL     	4 2 1	; 1 in 0 out
+	13	[110]	RETURN0  	
+	14	[112]	GETTABUP 	4 0 1	; _ENV "_SP"
+	15	[112]	GETFIELD 	4 4 2	; "Logger"
+	16	[112]	GETFIELD 	4 4 7	; "LogError"
+	17	[112]	GETTABUP 	5 0 8	; _ENV "string"
+	18	[112]	GETFIELD 	5 5 9	; "format"
+	19	[112]	LOADK    	6 10	; "[LoginProcedure] EnterGameStepChain:OnStepFailed step=%s textId=%s"
+	20	[113]	GETTABUP 	7 0 5	; _ENV "tostring"
+	21	[113]	GETFIELD 	8 1 6	; "Name"
+	22	[113]	CALL     	7 2 2	; 1 in 1 out
+	23	[113]	GETTABUP 	8 0 5	; _ENV "tostring"
+	24	[113]	MOVE     	9 2
+	25	[113]	CALL     	8 2 0	; 1 in all out
+	26	[112]	CALL     	5 0 0	; all in all out
+	27	[112]	CALL     	4 0 1	; all in 0 out
+	28	[114]	SETFIELD 	0 0 11k	; "running" false
+	29	[115]	GETFIELD 	4 0 12	; "onFailed"
+	30	[115]	GETFIELD 	5 0 13	; "owner"
+	31	[115]	MOVE     	6 2
+	32	[115]	MOVE     	7 3
+	33	[115]	CALL     	4 4 1	; 3 in 0 out
+	34	[116]	RETURN0  	
+constants (14) for 000001a39e5bbd30:
+	0	S	"running"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"[LoginProcedure] EnterGameStepChain:OnStepFailed dropped, chain not running: "
+	5	S	"tostring"
+	6	S	"Name"
+	7	S	"LogError"
+	8	S	"string"
+	9	S	"format"
+	10	S	"[LoginProcedure] EnterGameStepChain:OnStepFailed step=%s textId=%s"
+	11	B	false
+	12	S	"onFailed"
+	13	S	"owner"
+locals (4) for 000001a39e5bbd30:
+	0	self	1	35
+	1	step	1	35
+	2	textId	1	35
+	3	errorCode	1	35
+upvalues (1) for 000001a39e5bbd30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStepChain.lua:119,125> (13 instructions at 000001a39e5bc020)
+1 param, 7 slots, 0 upvalues, 5 locals, 6 constants, 0 functions
+	1	[120]	SETFIELD 	0 0 1k	; "running" false
+	2	[121]	SETFIELD 	0 2 3k	; "cursor" 0
+	3	[122]	LOADI    	1 1
+	4	[122]	GETFIELD 	2 0 4	; "steps"
+	5	[122]	LEN      	2 2
+	6	[122]	LOADI    	3 1
+	7	[122]	FORPREP  	1 4	; to 12
+	8	[123]	GETFIELD 	5 0 4	; "steps"
+	9	[123]	GETTABLE 	5 5 4
+	10	[123]	SELF     	5 5 5k	; "Cancel"
+	11	[123]	CALL     	5 2 1	; 1 in 0 out
+	12	[122]	FORLOOP  	1 5	; to 8
+	13	[125]	RETURN0  	
+constants (6) for 000001a39e5bc020:
+	0	S	"running"
+	1	B	false
+	2	S	"cursor"
+	3	I	0
+	4	S	"steps"
+	5	S	"Cancel"
+locals (5) for 000001a39e5bc020:
+	0	self	1	14
+	1	(for state)	7	13
+	2	(for state)	7	13
+	3	(for state)	7	13
+	4	i	8	12
+upvalues (0) for 000001a39e5bc020:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStepChain.lua:128,133> (11 instructions at 000001a39e5bc290)
+2 params, 6 slots, 0 upvalues, 3 locals, 3 constants, 0 functions
+	1	[129]	SELF     	2 0 0k	; "GetCurrentStep"
+	2	[129]	CALL     	2 2 2	; 1 in 1 out
+	3	[130]	EQK      	2 1 1	; nil
+	4	[130]	JMP      	6	; to 11
+	5	[130]	GETFIELD 	3 2 2	; "Tick"
+	6	[130]	EQK      	3 1 1	; nil
+	7	[130]	JMP      	3	; to 11
+	8	[131]	SELF     	3 2 2k	; "Tick"
+	9	[131]	MOVE     	5 1
+	10	[131]	CALL     	3 3 1	; 2 in 0 out
+	11	[133]	RETURN0  	
+constants (3) for 000001a39e5bc290:
+	0	S	"GetCurrentStep"
+	1	N	nil
+	2	S	"Tick"
+locals (3) for 000001a39e5bc290:
+	0	self	1	12
+	1	deltaTime	1	12
+	2	step	3	12
+upvalues (0) for 000001a39e5bc290:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStepChain.lua:136,141> (10 instructions at 000001a39e5bc170)
+1 param, 4 slots, 0 upvalues, 2 locals, 3 constants, 0 functions
+	1	[137]	SELF     	1 0 0k	; "GetCurrentStep"
+	2	[137]	CALL     	1 2 2	; 1 in 1 out
+	3	[138]	EQK      	1 1 1	; nil
+	4	[138]	JMP      	5	; to 10
+	5	[138]	GETFIELD 	2 1 2	; "OnReconnecting"
+	6	[138]	EQK      	2 1 1	; nil
+	7	[138]	JMP      	2	; to 10
+	8	[139]	SELF     	2 1 2k	; "OnReconnecting"
+	9	[139]	CALL     	2 2 1	; 1 in 0 out
+	10	[141]	RETURN0  	
+constants (3) for 000001a39e5bc170:
+	0	S	"GetCurrentStep"
+	1	N	nil
+	2	S	"OnReconnecting"
+locals (2) for 000001a39e5bc170:
+	0	self	1	11
+	1	step	3	11
+upvalues (0) for 000001a39e5bc170:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStepChain.lua:144,149> (11 instructions at 000001a39e5bc7a0)
+1 param, 5 slots, 0 upvalues, 2 locals, 3 constants, 0 functions
+	1	[145]	SELF     	1 0 0k	; "GetCurrentStep"
+	2	[145]	CALL     	1 2 2	; 1 in 1 out
+	3	[146]	EQK      	1 1 1	; nil
+	4	[146]	JMP      	6	; to 11
+	5	[146]	GETFIELD 	2 1 2	; "OnReestablished"
+	6	[146]	EQK      	2 1 1	; nil
+	7	[146]	JMP      	3	; to 11
+	8	[147]	SELF     	2 1 2k	; "OnReestablished"
+	9	[147]	MOVE     	4 0
+	10	[147]	CALL     	2 3 1	; 2 in 0 out
+	11	[149]	RETURN0  	
+constants (3) for 000001a39e5bc7a0:
+	0	S	"GetCurrentStep"
+	1	N	nil
+	2	S	"OnReestablished"
+locals (2) for 000001a39e5bc7a0:
+	0	self	1	12
+	1	step	3	12
+upvalues (0) for 000001a39e5bc7a0:

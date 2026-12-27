@@ -1,0 +1,1574 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:0,0> (96 instructions at 0000022c09be7ac0)
+0+ params, 28 slots, 1 upvalue, 27 locals, 31 constants, 27 functions
+	1	[1]	VARARGPREP	0
+	2	[17]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[17]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[17]	LOADK    	1 2	; "Global/GlobalSystem/GlobalSystemBase"
+	5	[17]	CALL     	0 2 2	; 1 in 1 out
+	6	[18]	GETTABUP 	1 0 3	; _ENV "require"
+	7	[18]	LOADK    	2 4	; "Global/GlobalSystem/UIAudioManager/UIAudioDefine"
+	8	[18]	CALL     	1 2 2	; 1 in 1 out
+	9	[19]	GETFIELD 	2 1 5	; "Panel"
+	10	[24]	LOADFALSE	3
+	11	[25]	LOADTRUE 	4
+	12	[30]	LOADK    	5 6	; "[UIAudio:"
+	13	[44]	CLOSURE  	6 0	; 0000022c09be94a0
+	14	[49]	CLOSURE  	7 1	; 0000022c09be9e40
+	15	[54]	CLOSURE  	8 2	; 0000022c09be9f40
+	16	[59]	CLOSURE  	9 3	; 0000022c09bea040
+	17	[71]	CLOSURE  	10 4	; 0000022c09bea0d0
+	18	[74]	NEWTABLE 	11 0 0	; 0
+	19	[74]	EXTRAARG 	0
+	20	[76]	NEWTABLE 	12 0 0	; 0
+	21	[76]	EXTRAARG 	0
+	22	[84]	CLOSURE  	13 5	; 0000022c09bea2c0
+	23	[85]	GETTABUP 	14 0 7	; _ENV "pairs"
+	24	[85]	MOVE     	15 2
+	25	[85]	CALL     	14 2 5	; 1 in 4 out
+	26	[85]	TFORPREP 	14 23	; to 50
+	27	[86]	MOVE     	20 13
+	28	[86]	GETFIELD 	21 19 8	; "Music"
+	29	[86]	CALL     	20 2 1	; 1 in 0 out
+	30	[87]	MOVE     	20 13
+	31	[87]	GETFIELD 	21 19 9	; "Detail"
+	32	[87]	CALL     	20 2 1	; 1 in 0 out
+	33	[88]	GETTABUP 	20 0 7	; _ENV "pairs"
+	34	[88]	GETFIELD 	21 19 10	; "Presets"
+	35	[88]	TEST     	21 1
+	36	[88]	JMP      	2	; to 39
+	37	[88]	NEWTABLE 	21 0 0	; 0
+	38	[88]	EXTRAARG 	0
+	39	[88]	CALL     	20 2 5	; 1 in 4 out
+	40	[88]	TFORPREP 	20 6	; to 47
+	41	[89]	MOVE     	26 13
+	42	[89]	GETFIELD 	27 25 8	; "Music"
+	43	[89]	CALL     	26 2 1	; 1 in 0 out
+	44	[90]	MOVE     	26 13
+	45	[90]	GETFIELD 	27 25 9	; "Detail"
+	46	[90]	CALL     	26 2 1	; 1 in 0 out
+	47	[88]	TFORCALL 	20 2
+	48	[88]	TFORLOOP 	20 8	; to 41
+	49	[91]	CLOSE    	20
+	50	[85]	TFORCALL 	14 2
+	51	[85]	TFORLOOP 	14 25	; to 27
+	52	[92]	CLOSE    	14
+	53	[92]	CLOSE    	12
+	54	[97]	CLOSURE  	12 6	; 0000022c09beabe0
+	55	[109]	CLOSURE  	13 7	; 0000022c09bebb60
+	56	[103]	SETFIELD 	0 11 13	; "OnInitialize"
+	57	[116]	CLOSURE  	13 8	; 0000022c09beb260
+	58	[111]	SETFIELD 	0 12 13	; "OnPostInitialize"
+	59	[128]	CLOSURE  	13 9	; 0000022c09beade0
+	60	[118]	SETFIELD 	0 13 13	; "OnUnInitialize"
+	61	[137]	CLOSURE  	13 10	; 0000022c09bead50
+	62	[131]	SETFIELD 	0 14 13	; "OnAllPakMounted"
+	63	[149]	CLOSURE  	13 11	; 0000022c09beb890
+	64	[140]	SETFIELD 	0 15 13	; "OnMainLevelSwitchStateChange"
+	65	[171]	CLOSURE  	13 12	; 0000022c09beae70
+	66	[155]	SETFIELD 	0 16 13	; "OnWidgetOpened"
+	67	[182]	CLOSURE  	13 13	; 0000022c09beb9b0
+	68	[173]	SETFIELD 	0 17 13	; "OnWidgetClosed"
+	69	[192]	CLOSURE  	13 14	; 0000022c09beb140
+	70	[185]	SETFIELD 	0 18 13	; "_FindPanel"
+	71	[198]	CLOSURE  	13 15	; 0000022c09beb5c0
+	72	[195]	SETFIELD 	0 19 13	; "_GetTopName"
+	73	[208]	CLOSURE  	13 16	; 0000022c09bebad0
+	74	[201]	SETFIELD 	0 20 13	; "_RemovePanel"
+	75	[229]	CLOSURE  	13 17	; 0000022c09beb650
+	76	[217]	SETFIELD 	0 21 13	; "SetDetail"
+	77	[252]	CLOSURE  	13 18	; 0000022c09beb0b0
+	78	[234]	SETFIELD 	0 22 13	; "UsePreset"
+	79	[286]	CLOSURE  	13 19	; 0000022c09beb380
+	80	[259]	SETFIELD 	0 23 13	; "OnTick"
+	81	[302]	CLOSURE  	13 20	; 0000022c09beaf90
+	82	[293]	SETFIELD 	0 24 13	; "SetDebug"
+	83	[314]	CLOSURE  	13 21	; 0000022c09beaf00
+	84	[304]	SETFIELD 	0 25 13	; "_LogWidgetFlow"
+	85	[327]	CLOSURE  	13 22	; 0000022c09beb020
+	86	[317]	SETFIELD 	0 26 13	; "_BindSwitchFlowLog"
+	87	[335]	CLOSURE  	13 23	; 0000022c09beb410
+	88	[329]	SETFIELD 	0 27 13	; "_OnSwitchStartFlow"
+	89	[339]	CLOSURE  	13 24	; 0000022c09beb1d0
+	90	[337]	SETFIELD 	0 28 13	; "_OnSwitchFinishFlow"
+	91	[354]	CLOSURE  	13 25	; 0000022c09beb2f0
+	92	[342]	SETFIELD 	0 29 13	; "_GetGroupCategoryName"
+	93	[367]	CLOSURE  	13 26	; 0000022c09beb530
+	94	[357]	SETFIELD 	0 30 13	; "Dump"
+	95	[371]	RETURN   	0 2 1	; 1 out
+	96	[371]	RETURN   	13 1 1	; 0 out
+constants (31) for 0000022c09be7ac0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"Global/GlobalSystem/GlobalSystemBase"
+	3	S	"require"
+	4	S	"Global/GlobalSystem/UIAudioManager/UIAudioDefine"
+	5	S	"Panel"
+	6	S	"[UIAudio:"
+	7	S	"pairs"
+	8	S	"Music"
+	9	S	"Detail"
+	10	S	"Presets"
+	11	S	"OnInitialize"
+	12	S	"OnPostInitialize"
+	13	S	"OnUnInitialize"
+	14	S	"OnAllPakMounted"
+	15	S	"OnMainLevelSwitchStateChange"
+	16	S	"OnWidgetOpened"
+	17	S	"OnWidgetClosed"
+	18	S	"_FindPanel"
+	19	S	"_GetTopName"
+	20	S	"_RemovePanel"
+	21	S	"SetDetail"
+	22	S	"UsePreset"
+	23	S	"OnTick"
+	24	S	"SetDebug"
+	25	S	"_LogWidgetFlow"
+	26	S	"_BindSwitchFlowLog"
+	27	S	"_OnSwitchStartFlow"
+	28	S	"_OnSwitchFinishFlow"
+	29	S	"_GetGroupCategoryName"
+	30	S	"Dump"
+locals (27) for 0000022c09be7ac0:
+	0	UIAudioManager	6	97
+	1	UIAudioDefine	9	97
+	2	PanelConfig	10	97
+	3	DEBUG_FLOW	11	97
+	4	DEBUG_SWITCH	12	97
+	5	LOG_PREFIX	13	97
+	6	DBG	14	97
+	7	INFO	15	97
+	8	WARN	16	97
+	9	GetMusicKey	17	97
+	10	GetValidEvents	18	97
+	11	PreloadEvents	20	97
+	12	Seen	22	53
+	13	Collect	23	53
+	14	(for state)	26	52
+	15	(for state)	26	52
+	16	(for state)	26	52
+	17	(for state)	26	52
+	18	_	27	50
+	19	Config	27	50
+	20	(for state)	40	49
+	21	(for state)	40	49
+	22	(for state)	40	49
+	23	(for state)	40	49
+	24	_	41	47
+	25	Preset	41	47
+	26	PrintEvents	55	97
+upvalues (1) for 0000022c09be7ac0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:33,44> (26 instructions at 0000022c09be94a0)
+2+ params, 10 slots, 4 upvalues, 3 locals, 8 constants, 0 functions
+	1	[33]	VARARGPREP	2
+	2	[34]	LOADNIL  	2 0	; 1 out
+	3	[35]	EQK      	0 0 0	; "flow"
+	4	[35]	JMP      	2	; to 7
+	5	[36]	GETUPVAL 	2 0	; DEBUG_FLOW
+	6	[36]	JMP      	3	; to 10
+	7	[37]	EQK      	0 1 0	; "switch"
+	8	[37]	JMP      	1	; to 10
+	9	[38]	GETUPVAL 	2 1	; DEBUG_SWITCH
+	10	[40]	TEST     	2 1
+	11	[40]	JMP      	1	; to 13
+	12	[41]	RETURN   	3 1 3	; 0 out
+	13	[43]	GETTABUP 	3 2 2	; _ENV "_SP"
+	14	[43]	GETFIELD 	3 3 3	; "Logger"
+	15	[43]	GETFIELD 	3 3 4	; "Log"
+	16	[43]	GETUPVAL 	4 3	; LOG_PREFIX
+	17	[43]	MOVE     	5 0
+	18	[43]	LOADK    	6 5	; "] "
+	19	[43]	GETTABUP 	7 2 6	; _ENV "string"
+	20	[43]	GETFIELD 	7 7 7	; "format"
+	21	[43]	MOVE     	8 1
+	22	[43]	VARARG   	9 0	; all out
+	23	[43]	CALL     	7 0 2	; all in 1 out
+	24	[43]	CONCAT   	4 4
+	25	[43]	CALL     	3 2 1	; 1 in 0 out
+	26	[44]	RETURN   	3 1 3	; 0 out
+constants (8) for 0000022c09be94a0:
+	0	S	"flow"
+	1	S	"switch"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"Log"
+	5	S	"] "
+	6	S	"string"
+	7	S	"format"
+locals (3) for 0000022c09be94a0:
+	0	Category	1	27
+	1	Fmt	1	27
+	2	bOn	3	27
+upvalues (4) for 0000022c09be94a0:
+	0	DEBUG_FLOW	1	3
+	1	DEBUG_SWITCH	1	4
+	2	_ENV	0	0
+	3	LOG_PREFIX	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:47,49> (15 instructions at 0000022c09be9e40)
+2+ params, 9 slots, 2 upvalues, 2 locals, 6 constants, 0 functions
+	1	[47]	VARARGPREP	2
+	2	[48]	GETTABUP 	2 0 0	; _ENV "_SP"
+	3	[48]	GETFIELD 	2 2 1	; "Logger"
+	4	[48]	GETFIELD 	2 2 2	; "Log"
+	5	[48]	GETUPVAL 	3 1	; LOG_PREFIX
+	6	[48]	MOVE     	4 0
+	7	[48]	LOADK    	5 3	; "] "
+	8	[48]	GETTABUP 	6 0 4	; _ENV "string"
+	9	[48]	GETFIELD 	6 6 5	; "format"
+	10	[48]	MOVE     	7 1
+	11	[48]	VARARG   	8 0	; all out
+	12	[48]	CALL     	6 0 2	; all in 1 out
+	13	[48]	CONCAT   	3 4
+	14	[48]	CALL     	2 2 1	; 1 in 0 out
+	15	[49]	RETURN   	2 1 3	; 0 out
+constants (6) for 0000022c09be9e40:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"] "
+	4	S	"string"
+	5	S	"format"
+locals (2) for 0000022c09be9e40:
+	0	Category	1	16
+	1	Fmt	1	16
+upvalues (2) for 0000022c09be9e40:
+	0	_ENV	0	0
+	1	LOG_PREFIX	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:52,54> (15 instructions at 0000022c09be9f40)
+2+ params, 9 slots, 2 upvalues, 2 locals, 6 constants, 0 functions
+	1	[52]	VARARGPREP	2
+	2	[53]	GETTABUP 	2 0 0	; _ENV "_SP"
+	3	[53]	GETFIELD 	2 2 1	; "Logger"
+	4	[53]	GETFIELD 	2 2 2	; "LogWarn"
+	5	[53]	GETUPVAL 	3 1	; LOG_PREFIX
+	6	[53]	MOVE     	4 0
+	7	[53]	LOADK    	5 3	; "] "
+	8	[53]	GETTABUP 	6 0 4	; _ENV "string"
+	9	[53]	GETFIELD 	6 6 5	; "format"
+	10	[53]	MOVE     	7 1
+	11	[53]	VARARG   	8 0	; all out
+	12	[53]	CALL     	6 0 2	; all in 1 out
+	13	[53]	CONCAT   	3 4
+	14	[53]	CALL     	2 2 1	; 1 in 0 out
+	15	[54]	RETURN   	2 1 3	; 0 out
+constants (6) for 0000022c09be9f40:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"] "
+	4	S	"string"
+	5	S	"format"
+locals (2) for 0000022c09be9f40:
+	0	Category	1	16
+	1	Fmt	1	16
+upvalues (2) for 0000022c09be9f40:
+	0	_ENV	0	0
+	1	LOG_PREFIX	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:57,59> (5 instructions at 0000022c09bea040)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[58]	LOADK    	1 0	; "UI:"
+	2	[58]	MOVE     	2 0
+	3	[58]	CONCAT   	1 2
+	4	[58]	RETURN1  	1
+	5	[59]	RETURN0  	
+constants (1) for 0000022c09bea040:
+	0	S	"UI:"
+locals (1) for 0000022c09bea040:
+	0	Name	1	6
+upvalues (0) for 0000022c09bea040:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:63,71> (26 instructions at 0000022c09bea0d0)
+1 param, 11 slots, 1 upvalue, 8 locals, 5 constants, 0 functions
+	1	[64]	NEWTABLE 	1 0 0	; 0
+	2	[64]	EXTRAARG 	0
+	3	[65]	GETTABUP 	2 0 0	; _ENV "ipairs"
+	4	[65]	TESTSET  	3 0 1
+	5	[65]	JMP      	2	; to 8
+	6	[65]	NEWTABLE 	3 0 0	; 0
+	7	[65]	EXTRAARG 	0
+	8	[65]	CALL     	2 2 5	; 1 in 4 out
+	9	[65]	TFORPREP 	2 12	; to 22
+	10	[66]	GETTABUP 	8 0 1	; _ENV "type"
+	11	[66]	MOVE     	9 7
+	12	[66]	CALL     	8 2 2	; 1 in 1 out
+	13	[66]	EQK      	8 2 0	; "number"
+	14	[66]	JMP      	7	; to 22
+	15	[66]	GTI      	7 0 0
+	16	[66]	JMP      	5	; to 22
+	17	[67]	GETTABUP 	8 0 3	; _ENV "table"
+	18	[67]	GETFIELD 	8 8 4	; "insert"
+	19	[67]	MOVE     	9 1
+	20	[67]	MOVE     	10 7
+	21	[67]	CALL     	8 3 1	; 2 in 0 out
+	22	[65]	TFORCALL 	2 2
+	23	[65]	TFORLOOP 	2 14	; to 10
+	24	[69]	CLOSE    	2
+	25	[70]	RETURN   	1 2 0	; 1 out
+	26	[71]	RETURN   	2 1 0	; 0 out
+constants (5) for 0000022c09bea0d0:
+	0	S	"ipairs"
+	1	S	"type"
+	2	S	"number"
+	3	S	"table"
+	4	S	"insert"
+locals (8) for 0000022c09bea0d0:
+	0	Events	1	27
+	1	Result	3	27
+	2	(for state)	9	24
+	3	(for state)	9	24
+	4	(for state)	9	24
+	5	(for state)	9	24
+	6	_	10	22
+	7	EventID	10	22
+upvalues (1) for 0000022c09bea0d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:77,84> (21 instructions at 0000022c09bea2c0)
+1 param, 10 slots, 4 upvalues, 7 locals, 4 constants, 0 functions
+	1	[78]	GETTABUP 	1 0 0	; _ENV "ipairs"
+	2	[78]	GETUPVAL 	2 1	; GetValidEvents
+	3	[78]	MOVE     	3 0
+	4	[78]	CALL     	2 2 0	; 1 in all out
+	5	[78]	CALL     	1 0 5	; all in 4 out
+	6	[78]	TFORPREP 	1 11	; to 18
+	7	[79]	GETUPVAL 	7 2	; Seen
+	8	[79]	GETTABLE 	7 7 6
+	9	[79]	TEST     	7 1
+	10	[79]	JMP      	7	; to 18
+	11	[80]	GETUPVAL 	7 2	; Seen
+	12	[80]	SETTABLE 	7 6 1k	; true
+	13	[81]	GETTABUP 	7 0 2	; _ENV "table"
+	14	[81]	GETFIELD 	7 7 3	; "insert"
+	15	[81]	GETUPVAL 	8 3	; PreloadEvents
+	16	[81]	MOVE     	9 6
+	17	[81]	CALL     	7 3 1	; 2 in 0 out
+	18	[78]	TFORCALL 	1 2
+	19	[78]	TFORLOOP 	1 13	; to 7
+	20	[83]	CLOSE    	1
+	21	[84]	RETURN   	1 1 0	; 0 out
+constants (4) for 0000022c09bea2c0:
+	0	S	"ipairs"
+	1	B	true
+	2	S	"table"
+	3	S	"insert"
+locals (7) for 0000022c09bea2c0:
+	0	Events	1	22
+	1	(for state)	6	20
+	2	(for state)	6	20
+	3	(for state)	6	20
+	4	(for state)	6	20
+	5	_	7	18
+	6	EventID	7	18
+upvalues (4) for 0000022c09bea2c0:
+	0	_ENV	0	0
+	1	GetValidEvents	1	10
+	2	Seen	1	12
+	3	PreloadEvents	1	11
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:95,97> (13 instructions at 0000022c09beabe0)
+1 param, 5 slots, 1 upvalue, 1 local, 5 constants, 0 functions
+	1	[96]	LOADK    	1 0	; "["
+	2	[96]	GETTABUP 	2 0 1	; _ENV "table"
+	3	[96]	GETFIELD 	2 2 2	; "concat"
+	4	[96]	TESTSET  	3 0 1
+	5	[96]	JMP      	2	; to 8
+	6	[96]	NEWTABLE 	3 0 0	; 0
+	7	[96]	EXTRAARG 	0
+	8	[96]	LOADK    	4 3	; ","
+	9	[96]	CALL     	2 3 2	; 2 in 1 out
+	10	[96]	LOADK    	3 4	; "]"
+	11	[96]	CONCAT   	1 3
+	12	[96]	RETURN1  	1
+	13	[97]	RETURN0  	
+constants (5) for 0000022c09beabe0:
+	0	S	"["
+	1	S	"table"
+	2	S	"concat"
+	3	S	","
+	4	S	"]"
+locals (1) for 0000022c09beabe0:
+	0	Events	1	14
+upvalues (1) for 0000022c09beabe0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:103,109> (16 instructions at 0000022c09bebb60)
+1 param, 5 slots, 1 upvalue, 1 local, 11 constants, 0 functions
+	1	[104]	NEWTABLE 	1 0 0	; 0
+	2	[104]	EXTRAARG 	0
+	3	[104]	SETFIELD 	0 0 1	; "OpenedPanels"
+	4	[105]	NEWTABLE 	1 0 0	; 0
+	5	[105]	EXTRAARG 	0
+	6	[105]	SETFIELD 	0 1 1	; "ReleaseQueue"
+	7	[106]	SETFIELD 	0 2 3k	; "SwitchLockTicks" 0
+	8	[107]	SETFIELD 	0 4 5k	; "bPreloaded" false
+	9	[108]	GETTABUP 	1 0 7	; _ENV "_SP"
+	10	[108]	GETFIELD 	1 1 8	; "VersionUpdateManager"
+	11	[108]	SELF     	1 1 9k	; "RegisterOnAllPakMounted"
+	12	[108]	MOVE     	3 0
+	13	[108]	GETFIELD 	4 0 10	; "OnAllPakMounted"
+	14	[108]	CALL     	1 4 2	; 3 in 1 out
+	15	[108]	SETFIELD 	0 6 1	; "AllPakMountedHandle"
+	16	[109]	RETURN0  	
+constants (11) for 0000022c09bebb60:
+	0	S	"OpenedPanels"
+	1	S	"ReleaseQueue"
+	2	S	"SwitchLockTicks"
+	3	I	0
+	4	S	"bPreloaded"
+	5	B	false
+	6	S	"AllPakMountedHandle"
+	7	S	"_SP"
+	8	S	"VersionUpdateManager"
+	9	S	"RegisterOnAllPakMounted"
+	10	S	"OnAllPakMounted"
+locals (1) for 0000022c09bebb60:
+	0	self	1	17
+upvalues (1) for 0000022c09bebb60:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:111,116> (30 instructions at 0000022c09beb260)
+1 param, 5 slots, 1 upvalue, 1 local, 16 constants, 0 functions
+	1	[112]	GETTABUP 	1 0 1	; _ENV "_SP"
+	2	[112]	GETFIELD 	1 1 2	; "LuaCoreTicker"
+	3	[112]	SELF     	1 1 3k	; "RegisterLuaCoreTick_Global"
+	4	[112]	MOVE     	3 0
+	5	[112]	GETFIELD 	4 0 4	; "OnTick"
+	6	[112]	CALL     	1 4 2	; 3 in 1 out
+	7	[112]	SETFIELD 	0 0 1	; "TickHandle"
+	8	[113]	GETTABUP 	1 0 1	; _ENV "_SP"
+	9	[113]	GETFIELD 	1 1 6	; "UIManager"
+	10	[113]	SELF     	1 1 7k	; "RegisterListenOnWidgetOpened"
+	11	[113]	MOVE     	3 0
+	12	[113]	GETFIELD 	4 0 8	; "OnWidgetOpened"
+	13	[113]	CALL     	1 4 2	; 3 in 1 out
+	14	[113]	SETFIELD 	0 5 1	; "OpenedHandle"
+	15	[114]	GETTABUP 	1 0 1	; _ENV "_SP"
+	16	[114]	GETFIELD 	1 1 6	; "UIManager"
+	17	[114]	SELF     	1 1 10k	; "RegisterListenOnWidgetClosed"
+	18	[114]	MOVE     	3 0
+	19	[114]	GETFIELD 	4 0 11	; "OnWidgetClosed"
+	20	[114]	CALL     	1 4 2	; 3 in 1 out
+	21	[114]	SETFIELD 	0 9 1	; "ClosedHandle"
+	22	[115]	GETTABUP 	1 0 1	; _ENV "_SP"
+	23	[115]	GETFIELD 	1 1 13	; "SceneManager"
+	24	[115]	GETFIELD 	1 1 14	; "OnMainLevelSwitchStateChange"
+	25	[115]	SELF     	1 1 15k	; "Register"
+	26	[115]	MOVE     	3 0
+	27	[115]	GETFIELD 	4 0 14	; "OnMainLevelSwitchStateChange"
+	28	[115]	CALL     	1 4 2	; 3 in 1 out
+	29	[115]	SETFIELD 	0 12 1	; "SwitchHandle"
+	30	[116]	RETURN0  	
+constants (16) for 0000022c09beb260:
+	0	S	"TickHandle"
+	1	S	"_SP"
+	2	S	"LuaCoreTicker"
+	3	S	"RegisterLuaCoreTick_Global"
+	4	S	"OnTick"
+	5	S	"OpenedHandle"
+	6	S	"UIManager"
+	7	S	"RegisterListenOnWidgetOpened"
+	8	S	"OnWidgetOpened"
+	9	S	"ClosedHandle"
+	10	S	"RegisterListenOnWidgetClosed"
+	11	S	"OnWidgetClosed"
+	12	S	"SwitchHandle"
+	13	S	"SceneManager"
+	14	S	"OnMainLevelSwitchStateChange"
+	15	S	"Register"
+locals (1) for 0000022c09beb260:
+	0	self	1	31
+upvalues (1) for 0000022c09beb260:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:118,128> (36 instructions at 0000022c09beade0)
+1 param, 4 slots, 2 upvalues, 1 local, 20 constants, 0 functions
+	1	[119]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[119]	GETFIELD 	1 1 1	; "LuaCoreTicker"
+	3	[119]	SELF     	1 1 2k	; "UnRegisterLuaCoreTick_Global"
+	4	[119]	GETFIELD 	3 0 3	; "TickHandle"
+	5	[119]	CALL     	1 3 1	; 2 in 0 out
+	6	[120]	GETTABUP 	1 0 0	; _ENV "_SP"
+	7	[120]	GETFIELD 	1 1 4	; "UIManager"
+	8	[120]	SELF     	1 1 5k	; "UnRegisterListenOnWidgetOpened"
+	9	[120]	GETFIELD 	3 0 6	; "OpenedHandle"
+	10	[120]	CALL     	1 3 1	; 2 in 0 out
+	11	[121]	GETTABUP 	1 0 0	; _ENV "_SP"
+	12	[121]	GETFIELD 	1 1 4	; "UIManager"
+	13	[121]	SELF     	1 1 7k	; "UnRegisterListenOnWidgetClosed"
+	14	[121]	GETFIELD 	3 0 8	; "ClosedHandle"
+	15	[121]	CALL     	1 3 1	; 2 in 0 out
+	16	[122]	GETTABUP 	1 0 0	; _ENV "_SP"
+	17	[122]	GETFIELD 	1 1 9	; "SceneManager"
+	18	[122]	GETFIELD 	1 1 10	; "OnMainLevelSwitchStateChange"
+	19	[122]	SELF     	1 1 11k	; "UnRegister"
+	20	[122]	GETFIELD 	3 0 12	; "SwitchHandle"
+	21	[122]	CALL     	1 3 1	; 2 in 0 out
+	22	[123]	GETTABUP 	1 0 0	; _ENV "_SP"
+	23	[123]	GETFIELD 	1 1 13	; "VersionUpdateManager"
+	24	[123]	SELF     	1 1 14k	; "UnregisterOnAllPakMounted"
+	25	[123]	GETFIELD 	3 0 15	; "AllPakMountedHandle"
+	26	[123]	CALL     	1 3 1	; 2 in 0 out
+	27	[124]	GETFIELD 	1 0 16	; "bPreloaded"
+	28	[124]	TEST     	1 0
+	29	[124]	JMP      	6	; to 36
+	30	[125]	SETFIELD 	0 16 17k	; "bPreloaded" false
+	31	[126]	GETTABUP 	1 0 0	; _ENV "_SP"
+	32	[126]	GETFIELD 	1 1 18	; "AudioUtil"
+	33	[126]	GETFIELD 	1 1 19	; "ReleaseAudioEventAssetByTab"
+	34	[126]	GETUPVAL 	2 1	; PreloadEvents
+	35	[126]	CALL     	1 2 1	; 1 in 0 out
+	36	[128]	RETURN0  	
+constants (20) for 0000022c09beade0:
+	0	S	"_SP"
+	1	S	"LuaCoreTicker"
+	2	S	"UnRegisterLuaCoreTick_Global"
+	3	S	"TickHandle"
+	4	S	"UIManager"
+	5	S	"UnRegisterListenOnWidgetOpened"
+	6	S	"OpenedHandle"
+	7	S	"UnRegisterListenOnWidgetClosed"
+	8	S	"ClosedHandle"
+	9	S	"SceneManager"
+	10	S	"OnMainLevelSwitchStateChange"
+	11	S	"UnRegister"
+	12	S	"SwitchHandle"
+	13	S	"VersionUpdateManager"
+	14	S	"UnregisterOnAllPakMounted"
+	15	S	"AllPakMountedHandle"
+	16	S	"bPreloaded"
+	17	B	false
+	18	S	"AudioUtil"
+	19	S	"ReleaseAudioEventAssetByTab"
+locals (1) for 0000022c09beade0:
+	0	self	1	37
+upvalues (2) for 0000022c09beade0:
+	0	_ENV	0	0
+	1	PreloadEvents	1	11
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:131,137> (12 instructions at 0000022c09bead50)
+1 param, 4 slots, 2 upvalues, 1 local, 6 constants, 0 functions
+	1	[132]	GETFIELD 	1 0 0	; "bPreloaded"
+	2	[132]	TEST     	1 0
+	3	[132]	JMP      	1	; to 5
+	4	[133]	RETURN0  	
+	5	[135]	SETFIELD 	0 0 1k	; "bPreloaded" true
+	6	[136]	GETTABUP 	1 0 2	; _ENV "_SP"
+	7	[136]	GETFIELD 	1 1 3	; "AudioUtil"
+	8	[136]	GETFIELD 	1 1 4	; "LoadAudioEventAssetAsyncByTab"
+	9	[136]	GETUPVAL 	2 1	; PreloadEvents
+	10	[136]	LOADK    	3 5	; "UIAudioManager"
+	11	[136]	CALL     	1 3 1	; 2 in 0 out
+	12	[137]	RETURN0  	
+constants (6) for 0000022c09bead50:
+	0	S	"bPreloaded"
+	1	B	true
+	2	S	"_SP"
+	3	S	"AudioUtil"
+	4	S	"LoadAudioEventAssetAsyncByTab"
+	5	S	"UIAudioManager"
+locals (1) for 0000022c09bead50:
+	0	self	1	13
+upvalues (2) for 0000022c09bead50:
+	0	_ENV	0	0
+	1	PreloadEvents	1	11
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:140,149> (28 instructions at 0000022c09beb890)
+3 params, 7 slots, 2 upvalues, 3 locals, 9 constants, 0 functions
+	1	[141]	GETTABUP 	3 0 0	; _ENV "UE"
+	2	[141]	GETFIELD 	3 3 1	; "ESPGameMainLevelSwitchState"
+	3	[141]	GETFIELD 	3 3 2	; "ShowLoading"
+	4	[141]	EQ       	2 3 1
+	5	[141]	JMP      	1	; to 7
+	6	[142]	RETURN0  	
+	7	[144]	GETFIELD 	3 0 3	; "OpenedPanels"
+	8	[144]	LEN      	3 3
+	9	[144]	GTI      	3 0 1
+	10	[144]	JMP      	5	; to 16
+	11	[144]	GETTABUP 	3 0 4	; _ENV "next"
+	12	[144]	GETFIELD 	4 0 5	; "ReleaseQueue"
+	13	[144]	CALL     	3 2 2	; 1 in 1 out
+	14	[144]	EQK      	3 6 1	; nil
+	15	[144]	JMP      	6	; to 22
+	16	[145]	GETUPVAL 	3 1	; INFO
+	17	[145]	LOADK    	4 7	; "panel"
+	18	[145]	LOADK    	5 8	; "Reset reason=ShowLoading panels=%d"
+	19	[145]	GETFIELD 	6 0 3	; "OpenedPanels"
+	20	[145]	LEN      	6 6
+	21	[145]	CALL     	3 4 1	; 3 in 0 out
+	22	[147]	NEWTABLE 	3 0 0	; 0
+	23	[147]	EXTRAARG 	0
+	24	[147]	SETFIELD 	0 3 3	; "OpenedPanels"
+	25	[148]	NEWTABLE 	3 0 0	; 0
+	26	[148]	EXTRAARG 	0
+	27	[148]	SETFIELD 	0 5 3	; "ReleaseQueue"
+	28	[149]	RETURN0  	
+constants (9) for 0000022c09beb890:
+	0	S	"UE"
+	1	S	"ESPGameMainLevelSwitchState"
+	2	S	"ShowLoading"
+	3	S	"OpenedPanels"
+	4	S	"next"
+	5	S	"ReleaseQueue"
+	6	N	nil
+	7	S	"panel"
+	8	S	"Reset reason=ShowLoading panels=%d"
+locals (3) for 0000022c09beb890:
+	0	self	1	29
+	1	_	1	29
+	2	ArriveState	1	29
+upvalues (2) for 0000022c09beb890:
+	0	_ENV	0	0
+	1	INFO	1	7
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:155,171> (64 instructions at 0000022c09beae70)
+2 params, 11 slots, 5 upvalues, 6 locals, 22 constants, 0 functions
+	1	[156]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[156]	GETFIELD 	2 2 1	; "UIManager"
+	3	[156]	SELF     	2 2 2k	; "FindControllerByID"
+	4	[156]	MOVE     	4 1
+	5	[156]	CALL     	2 3 2	; 2 in 1 out
+	6	[157]	TESTSET  	3 2 0
+	7	[157]	JMP      	1	; to 9
+	8	[157]	GETFIELD 	3 2 3	; "WidgetName"
+	9	[158]	SELF     	4 0 4k	; "_LogWidgetFlow"
+	10	[158]	LOADK    	6 5	; "Open"
+	11	[158]	MOVE     	7 3
+	12	[158]	MOVE     	8 2
+	13	[158]	CALL     	4 5 1	; 4 in 0 out
+	14	[159]	TESTSET  	4 3 0
+	15	[159]	JMP      	2	; to 18
+	16	[159]	GETUPVAL 	4 1	; PanelConfig
+	17	[159]	GETTABLE 	4 4 3
+	18	[160]	EQK      	4 6 0	; nil
+	19	[160]	JMP      	1	; to 21
+	20	[161]	RETURN0  	
+	21	[164]	SELF     	5 0 7k	; "_RemovePanel"
+	22	[164]	MOVE     	7 3
+	23	[164]	CALL     	5 3 1	; 2 in 0 out
+	24	[165]	GETFIELD 	5 0 8	; "ReleaseQueue"
+	25	[165]	SETTABLE 	5 3 6k	; nil
+	26	[167]	NEWTABLE 	5 3 0	; 0
+	27	[167]	EXTRAARG 	0
+	28	[167]	SETFIELD 	5 9 3	; "Name"
+	29	[167]	SETFIELD 	5 10 1	; "ControllerID"
+	30	[167]	GETUPVAL 	6 2	; GetValidEvents
+	31	[167]	GETFIELD 	7 4 11	; "Music"
+	32	[167]	CALL     	6 2 2	; 1 in 1 out
+	33	[167]	SETFIELD 	5 11 6	; "Music"
+	34	[167]	GETUPVAL 	6 2	; GetValidEvents
+	35	[167]	GETFIELD 	7 4 12	; "Detail"
+	36	[167]	CALL     	6 2 2	; 1 in 1 out
+	37	[167]	SETFIELD 	5 12 6	; "Detail"
+	38	[168]	GETTABUP 	6 0 13	; _ENV "table"
+	39	[168]	GETFIELD 	6 6 14	; "insert"
+	40	[168]	GETFIELD 	7 0 15	; "OpenedPanels"
+	41	[168]	MOVE     	8 5
+	42	[168]	CALL     	6 3 1	; 2 in 0 out
+	43	[169]	GETTABUP 	6 0 0	; _ENV "_SP"
+	44	[169]	GETFIELD 	6 6 16	; "MusicManager"
+	45	[169]	SELF     	6 6 17k	; "Acquire"
+	46	[169]	GETUPVAL 	8 3	; GetMusicKey
+	47	[169]	MOVE     	9 3
+	48	[169]	CALL     	8 2 2	; 1 in 1 out
+	49	[169]	NEWTABLE 	9 2 0	; 0
+	50	[169]	EXTRAARG 	0
+	51	[169]	GETFIELD 	10 5 11	; "Music"
+	52	[169]	SETFIELD 	9 18 10	; "State"
+	53	[169]	GETFIELD 	10 5 12	; "Detail"
+	54	[169]	SETFIELD 	9 12 10	; "Detail"
+	55	[169]	LOADK    	10 19	; "UIAudio:Open"
+	56	[169]	CALL     	6 5 1	; 4 in 0 out
+	57	[170]	GETUPVAL 	6 4	; INFO
+	58	[170]	LOADK    	7 20	; "panel"
+	59	[170]	LOADK    	8 21	; "Open %s depth=%d"
+	60	[170]	MOVE     	9 3
+	61	[170]	GETFIELD 	10 0 15	; "OpenedPanels"
+	62	[170]	LEN      	10 10
+	63	[170]	CALL     	6 5 1	; 4 in 0 out
+	64	[171]	RETURN0  	
+constants (22) for 0000022c09beae70:
+	0	S	"_SP"
+	1	S	"UIManager"
+	2	S	"FindControllerByID"
+	3	S	"WidgetName"
+	4	S	"_LogWidgetFlow"
+	5	S	"Open"
+	6	N	nil
+	7	S	"_RemovePanel"
+	8	S	"ReleaseQueue"
+	9	S	"Name"
+	10	S	"ControllerID"
+	11	S	"Music"
+	12	S	"Detail"
+	13	S	"table"
+	14	S	"insert"
+	15	S	"OpenedPanels"
+	16	S	"MusicManager"
+	17	S	"Acquire"
+	18	S	"State"
+	19	S	"UIAudio:Open"
+	20	S	"panel"
+	21	S	"Open %s depth=%d"
+locals (6) for 0000022c09beae70:
+	0	self	1	65
+	1	ControllerID	1	65
+	2	Controller	6	65
+	3	Name	9	65
+	4	Config	18	65
+	5	Panel	38	65
+upvalues (5) for 0000022c09beae70:
+	0	_ENV	0	0
+	1	PanelConfig	1	2
+	2	GetValidEvents	1	10
+	3	GetMusicKey	1	9
+	4	INFO	1	7
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:173,182> (32 instructions at 0000022c09beb9b0)
+3 params, 10 slots, 4 upvalues, 3 locals, 12 constants, 0 functions
+	1	[174]	GETUPVAL 	3 0	; DEBUG_FLOW
+	2	[174]	TEST     	3 0
+	3	[174]	JMP      	9	; to 13
+	4	[175]	SELF     	3 0 0k	; "_LogWidgetFlow"
+	5	[175]	LOADK    	5 1	; "Close"
+	6	[175]	MOVE     	6 2
+	7	[175]	GETTABUP 	7 1 2	; _ENV "_SP"
+	8	[175]	GETFIELD 	7 7 3	; "UIManager"
+	9	[175]	SELF     	7 7 4k	; "FindControllerByID"
+	10	[175]	MOVE     	9 1
+	11	[175]	CALL     	7 3 0	; 2 in all out
+	12	[175]	CALL     	3 0 1	; all in 0 out
+	13	[177]	GETUPVAL 	3 2	; PanelConfig
+	14	[177]	GETTABLE 	3 3 2
+	15	[177]	EQK      	3 5 1	; nil
+	16	[177]	JMP      	5	; to 22
+	17	[177]	SELF     	3 0 6k	; "_RemovePanel"
+	18	[177]	MOVE     	5 2
+	19	[177]	CALL     	3 3 2	; 2 in 1 out
+	20	[177]	EQK      	3 5 0	; nil
+	21	[177]	JMP      	1	; to 23
+	22	[178]	RETURN0  	
+	23	[180]	GETFIELD 	3 0 7	; "ReleaseQueue"
+	24	[180]	SETTABLE 	3 2 8k	; true
+	25	[181]	GETUPVAL 	3 3	; INFO
+	26	[181]	LOADK    	4 9	; "panel"
+	27	[181]	LOADK    	5 10	; "Close %s depth=%d"
+	28	[181]	MOVE     	6 2
+	29	[181]	GETFIELD 	7 0 11	; "OpenedPanels"
+	30	[181]	LEN      	7 7
+	31	[181]	CALL     	3 5 1	; 4 in 0 out
+	32	[182]	RETURN0  	
+constants (12) for 0000022c09beb9b0:
+	0	S	"_LogWidgetFlow"
+	1	S	"Close"
+	2	S	"_SP"
+	3	S	"UIManager"
+	4	S	"FindControllerByID"
+	5	N	nil
+	6	S	"_RemovePanel"
+	7	S	"ReleaseQueue"
+	8	B	true
+	9	S	"panel"
+	10	S	"Close %s depth=%d"
+	11	S	"OpenedPanels"
+locals (3) for 0000022c09beb9b0:
+	0	self	1	33
+	1	ControllerID	1	33
+	2	WidgetName	1	33
+upvalues (4) for 0000022c09beb9b0:
+	0	DEBUG_FLOW	1	3
+	1	_ENV	0	0
+	2	PanelConfig	1	2
+	3	INFO	1	7
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:185,192> (14 instructions at 0000022c09beb140)
+2 params, 9 slots, 1 upvalue, 8 locals, 3 constants, 0 functions
+	1	[186]	GETTABUP 	2 0 0	; _ENV "ipairs"
+	2	[186]	GETFIELD 	3 0 1	; "OpenedPanels"
+	3	[186]	CALL     	2 2 5	; 1 in 4 out
+	4	[186]	TFORPREP 	2 4	; to 9
+	5	[187]	GETFIELD 	8 7 2	; "Name"
+	6	[187]	EQ       	8 1 0
+	7	[187]	JMP      	1	; to 9
+	8	[188]	RETURN   	7 2 0	; 1 out
+	9	[186]	TFORCALL 	2 2
+	10	[186]	TFORLOOP 	2 6	; to 5
+	11	[190]	CLOSE    	2
+	12	[191]	LOADNIL  	2 0	; 1 out
+	13	[191]	RETURN   	2 2 0	; 1 out
+	14	[192]	RETURN   	2 1 0	; 0 out
+constants (3) for 0000022c09beb140:
+	0	S	"ipairs"
+	1	S	"OpenedPanels"
+	2	S	"Name"
+locals (8) for 0000022c09beb140:
+	0	self	1	15
+	1	Name	1	15
+	2	(for state)	4	11
+	3	(for state)	4	11
+	4	(for state)	4	11
+	5	(for state)	4	11
+	6	_	5	9
+	7	Panel	5	9
+upvalues (1) for 0000022c09beb140:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:195,198> (9 instructions at 0000022c09beb5c0)
+1 param, 3 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[196]	GETFIELD 	1 0 0	; "OpenedPanels"
+	2	[196]	GETFIELD 	2 0 0	; "OpenedPanels"
+	3	[196]	LEN      	2 2
+	4	[196]	GETTABLE 	1 1 2
+	5	[197]	TESTSET  	2 1 0
+	6	[197]	JMP      	1	; to 8
+	7	[197]	GETFIELD 	2 1 1	; "Name"
+	8	[197]	RETURN1  	2
+	9	[198]	RETURN0  	
+constants (2) for 0000022c09beb5c0:
+	0	S	"OpenedPanels"
+	1	S	"Name"
+locals (2) for 0000022c09beb5c0:
+	0	self	1	10
+	1	Top	5	10
+upvalues (0) for 0000022c09beb5c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:201,208> (19 instructions at 0000022c09bebad0)
+2 params, 11 slots, 1 upvalue, 8 locals, 5 constants, 0 functions
+	1	[202]	GETTABUP 	2 0 0	; _ENV "ipairs"
+	2	[202]	GETFIELD 	3 0 1	; "OpenedPanels"
+	3	[202]	CALL     	2 2 5	; 1 in 4 out
+	4	[202]	TFORPREP 	2 9	; to 14
+	5	[203]	GETFIELD 	8 7 2	; "Name"
+	6	[203]	EQ       	8 1 0
+	7	[203]	JMP      	6	; to 14
+	8	[204]	GETTABUP 	8 0 3	; _ENV "table"
+	9	[204]	GETFIELD 	8 8 4	; "remove"
+	10	[204]	GETFIELD 	9 0 1	; "OpenedPanels"
+	11	[204]	MOVE     	10 6
+	12	[204]	CALL     	8 3 0	; 2 in all out
+	13	[204]	RETURN   	8 0 0	; all out
+	14	[202]	TFORCALL 	2 2
+	15	[202]	TFORLOOP 	2 11	; to 5
+	16	[206]	CLOSE    	2
+	17	[207]	LOADNIL  	2 0	; 1 out
+	18	[207]	RETURN   	2 2 0	; 1 out
+	19	[208]	RETURN   	2 1 0	; 0 out
+constants (5) for 0000022c09bebad0:
+	0	S	"ipairs"
+	1	S	"OpenedPanels"
+	2	S	"Name"
+	3	S	"table"
+	4	S	"remove"
+locals (8) for 0000022c09bebad0:
+	0	self	1	20
+	1	Name	1	20
+	2	(for state)	4	16
+	3	(for state)	4	16
+	4	(for state)	4	16
+	5	(for state)	4	16
+	6	Index	5	14
+	7	Panel	5	14
+upvalues (1) for 0000022c09bebad0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:217,229> (40 instructions at 0000022c09beb650)
+3 params, 11 slots, 6 upvalues, 5 locals, 10 constants, 0 functions
+	1	[218]	SELF     	3 0 0k	; "_FindPanel"
+	2	[218]	MOVE     	5 1
+	3	[218]	CALL     	3 3 2	; 2 in 1 out
+	4	[219]	EQK      	3 1 0	; nil
+	5	[219]	JMP      	11	; to 17
+	6	[220]	GETUPVAL 	4 0	; WARN
+	7	[220]	LOADK    	5 2	; "api"
+	8	[220]	LOADK    	6 3	; "SetDetailNotOpen %s events=%s"
+	9	[220]	GETTABUP 	7 1 4	; _ENV "tostring"
+	10	[220]	MOVE     	8 1
+	11	[220]	CALL     	7 2 2	; 1 in 1 out
+	12	[220]	GETUPVAL 	8 2	; PrintEvents
+	13	[220]	MOVE     	9 2
+	14	[220]	CALL     	8 2 0	; 1 in all out
+	15	[220]	CALL     	4 0 1	; all in 0 out
+	16	[221]	RETURN0  	
+	17	[223]	GETUPVAL 	4 3	; GetValidEvents
+	18	[223]	MOVE     	5 2
+	19	[223]	CALL     	4 2 2	; 1 in 1 out
+	20	[224]	LEN      	5 4
+	21	[224]	EQI      	5 0 0
+	22	[224]	JMP      	6	; to 29
+	23	[225]	GETUPVAL 	5 3	; GetValidEvents
+	24	[225]	GETUPVAL 	6 4	; PanelConfig
+	25	[225]	GETTABLE 	6 6 1
+	26	[225]	GETFIELD 	6 6 5	; "Detail"
+	27	[225]	CALL     	5 2 2	; 1 in 1 out
+	28	[225]	MOVE     	4 5
+	29	[227]	SETFIELD 	3 5 4	; "Detail"
+	30	[228]	GETTABUP 	5 1 6	; _ENV "_SP"
+	31	[228]	GETFIELD 	5 5 7	; "MusicManager"
+	32	[228]	SELF     	5 5 8k	; "Update"
+	33	[228]	GETUPVAL 	7 5	; GetMusicKey
+	34	[228]	MOVE     	8 1
+	35	[228]	CALL     	7 2 2	; 1 in 1 out
+	36	[228]	LOADK    	8 5	; "Detail"
+	37	[228]	GETFIELD 	9 3 5	; "Detail"
+	38	[228]	LOADK    	10 9	; "UIAudio:SetDetail"
+	39	[228]	CALL     	5 6 1	; 5 in 0 out
+	40	[229]	RETURN0  	
+constants (10) for 0000022c09beb650:
+	0	S	"_FindPanel"
+	1	N	nil
+	2	S	"api"
+	3	S	"SetDetailNotOpen %s events=%s"
+	4	S	"tostring"
+	5	S	"Detail"
+	6	S	"_SP"
+	7	S	"MusicManager"
+	8	S	"Update"
+	9	S	"UIAudio:SetDetail"
+locals (5) for 0000022c09beb650:
+	0	self	1	41
+	1	Name	1	41
+	2	Events	1	41
+	3	Panel	4	41
+	4	Detail	20	41
+upvalues (6) for 0000022c09beb650:
+	0	WARN	1	8
+	1	_ENV	0	0
+	2	PrintEvents	1	12
+	3	GetValidEvents	1	10
+	4	PanelConfig	1	2
+	5	GetMusicKey	1	9
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:234,252> (81 instructions at 0000022c09beb0b0)
+3 params, 14 slots, 6 upvalues, 7 locals, 14 constants, 0 functions
+	1	[235]	SELF     	3 0 0k	; "_FindPanel"
+	2	[235]	MOVE     	5 1
+	3	[235]	CALL     	3 3 2	; 2 in 1 out
+	4	[236]	GETTABUP 	4 1 1	; _ENV "tostring"
+	5	[236]	MOVE     	5 1
+	6	[236]	CALL     	4 2 2	; 1 in 1 out
+	7	[236]	GETUPVAL 	5 0	; PanelConfig
+	8	[236]	GETTABLE 	4 5 4
+	9	[236]	TEST     	4 0
+	10	[236]	JMP      	3	; to 14
+	11	[236]	GETUPVAL 	4 0	; PanelConfig
+	12	[236]	GETTABLE 	4 4 1
+	13	[236]	GETFIELD 	4 4 2	; "Presets"
+	14	[237]	TESTSET  	5 4 0
+	15	[237]	JMP      	1	; to 17
+	16	[237]	GETTABLE 	5 4 2
+	17	[238]	EQK      	3 3 1	; nil
+	18	[238]	JMP      	2	; to 21
+	19	[238]	EQK      	5 3 0	; nil
+	20	[238]	JMP      	17	; to 38
+	21	[239]	GETUPVAL 	6 2	; WARN
+	22	[239]	LOADK    	7 4	; "api"
+	23	[239]	LOADK    	8 5	; "UsePresetInvalid %s preset=%s open=%s"
+	24	[239]	GETTABUP 	9 1 1	; _ENV "tostring"
+	25	[239]	MOVE     	10 1
+	26	[239]	CALL     	9 2 2	; 1 in 1 out
+	27	[239]	GETTABUP 	10 1 1	; _ENV "tostring"
+	28	[239]	MOVE     	11 2
+	29	[239]	CALL     	10 2 2	; 1 in 1 out
+	30	[239]	GETTABUP 	11 1 1	; _ENV "tostring"
+	31	[239]	EQK      	3 3 0	; nil
+	32	[239]	JMP      	1	; to 34
+	33	[239]	LFALSESKIP	12
+	34	[239]	LOADTRUE 	12
+	35	[239]	CALL     	11 2 0	; 1 in all out
+	36	[239]	CALL     	6 0 1	; all in 0 out
+	37	[240]	RETURN0  	
+	38	[242]	GETUPVAL 	6 3	; GetMusicKey
+	39	[242]	MOVE     	7 1
+	40	[242]	CALL     	6 2 2	; 1 in 1 out
+	41	[243]	GETFIELD 	7 5 6	; "Music"
+	42	[243]	TEST     	7 0
+	43	[243]	JMP      	14	; to 58
+	44	[244]	GETUPVAL 	7 4	; GetValidEvents
+	45	[244]	GETFIELD 	8 5 6	; "Music"
+	46	[244]	CALL     	7 2 2	; 1 in 1 out
+	47	[244]	SETFIELD 	3 6 7	; "Music"
+	48	[245]	GETTABUP 	7 1 7	; _ENV "_SP"
+	49	[245]	GETFIELD 	7 7 8	; "MusicManager"
+	50	[245]	SELF     	7 7 9k	; "Update"
+	51	[245]	MOVE     	9 6
+	52	[245]	LOADK    	10 10	; "State"
+	53	[245]	GETFIELD 	11 3 6	; "Music"
+	54	[245]	LOADK    	12 11	; "UIAudio:Preset:"
+	55	[245]	MOVE     	13 2
+	56	[245]	CONCAT   	12 2
+	57	[245]	CALL     	7 6 1	; 5 in 0 out
+	58	[247]	GETFIELD 	7 5 12	; "Detail"
+	59	[247]	TEST     	7 0
+	60	[247]	JMP      	14	; to 75
+	61	[248]	GETUPVAL 	7 4	; GetValidEvents
+	62	[248]	GETFIELD 	8 5 12	; "Detail"
+	63	[248]	CALL     	7 2 2	; 1 in 1 out
+	64	[248]	SETFIELD 	3 12 7	; "Detail"
+	65	[249]	GETTABUP 	7 1 7	; _ENV "_SP"
+	66	[249]	GETFIELD 	7 7 8	; "MusicManager"
+	67	[249]	SELF     	7 7 9k	; "Update"
+	68	[249]	MOVE     	9 6
+	69	[249]	LOADK    	10 12	; "Detail"
+	70	[249]	GETFIELD 	11 3 12	; "Detail"
+	71	[249]	LOADK    	12 11	; "UIAudio:Preset:"
+	72	[249]	MOVE     	13 2
+	73	[249]	CONCAT   	12 2
+	74	[249]	CALL     	7 6 1	; 5 in 0 out
+	75	[251]	GETUPVAL 	7 5	; INFO
+	76	[251]	LOADK    	8 4	; "api"
+	77	[251]	LOADK    	9 13	; "UsePreset %s preset=%s"
+	78	[251]	MOVE     	10 1
+	79	[251]	MOVE     	11 2
+	80	[251]	CALL     	7 5 1	; 4 in 0 out
+	81	[252]	RETURN0  	
+constants (14) for 0000022c09beb0b0:
+	0	S	"_FindPanel"
+	1	S	"tostring"
+	2	S	"Presets"
+	3	N	nil
+	4	S	"api"
+	5	S	"UsePresetInvalid %s preset=%s open=%s"
+	6	S	"Music"
+	7	S	"_SP"
+	8	S	"MusicManager"
+	9	S	"Update"
+	10	S	"State"
+	11	S	"UIAudio:Preset:"
+	12	S	"Detail"
+	13	S	"UsePreset %s preset=%s"
+locals (7) for 0000022c09beb0b0:
+	0	self	1	82
+	1	Name	1	82
+	2	PresetName	1	82
+	3	Panel	4	82
+	4	Presets	14	82
+	5	Preset	17	82
+	6	Key	41	82
+upvalues (6) for 0000022c09beb0b0:
+	0	PanelConfig	1	2
+	1	_ENV	0	0
+	2	WARN	1	8
+	3	GetMusicKey	1	9
+	4	GetValidEvents	1	10
+	5	INFO	1	7
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:259,286> (78 instructions at 0000022c09beb380)
+1 param, 13 slots, 6 upvalues, 6 locals, 20 constants, 0 functions
+	1	[260]	GETUPVAL 	1 0	; DEBUG_SWITCH
+	2	[260]	TEST     	1 0
+	3	[260]	JMP      	2	; to 6
+	4	[261]	SELF     	1 0 0k	; "_BindSwitchFlowLog"
+	5	[261]	CALL     	1 2 1	; 1 in 0 out
+	6	[263]	GETTABUP 	1 1 1	; _ENV "next"
+	7	[263]	GETFIELD 	2 0 2	; "ReleaseQueue"
+	8	[263]	CALL     	1 2 2	; 1 in 1 out
+	9	[263]	EQK      	1 3 0	; nil
+	10	[263]	JMP      	1	; to 12
+	11	[264]	RETURN   	1 1 0	; 0 out
+	12	[266]	GETTABUP 	1 1 4	; _ENV "_SP"
+	13	[266]	GETFIELD 	1 1 5	; "SystemFunctionController"
+	14	[266]	SELF     	1 1 6k	; "IsMutexOrBackgroundSwitching"
+	15	[266]	CALL     	1 2 2	; 1 in 1 out
+	16	[266]	TEST     	1 0
+	17	[266]	JMP      	32	; to 50
+	18	[267]	GETFIELD 	1 0 7	; "SwitchLockTicks"
+	19	[267]	ADDI     	1 1 1
+	20	[267]	MMBINI   	1 1 6 0	; __add
+	21	[267]	SETFIELD 	0 7 1	; "SwitchLockTicks"
+	22	[268]	GETFIELD 	1 0 7	; "SwitchLockTicks"
+	23	[268]	EQI      	1 1 0
+	24	[268]	JMP      	8	; to 33
+	25	[269]	GETUPVAL 	1 2	; INFO
+	26	[269]	LOADK    	2 8	; "panel"
+	27	[269]	LOADK    	3 9	; "Defer reason=MutexOrBackgroundSwitching top=%s"
+	28	[269]	GETTABUP 	4 1 10	; _ENV "tostring"
+	29	[269]	SELF     	5 0 11k	; "_GetTopName"
+	30	[269]	CALL     	5 2 0	; 1 in all out
+	31	[269]	CALL     	4 0 0	; all in all out
+	32	[269]	CALL     	1 0 1	; all in 0 out
+	33	[271]	GETFIELD 	1 0 7	; "SwitchLockTicks"
+	34	[271]	GETTABUP 	2 3 12	; UIAudioDefine "SwitchLockTimeoutTicks"
+	35	[271]	LE       	1 2 0
+	36	[271]	JMP      	1	; to 38
+	37	[272]	RETURN   	1 1 0	; 0 out
+	38	[274]	GETFIELD 	1 0 7	; "SwitchLockTicks"
+	39	[274]	GETTABUP 	2 3 12	; UIAudioDefine "SwitchLockTimeoutTicks"
+	40	[274]	ADDI     	2 2 1
+	41	[274]	MMBINI   	2 1 6 0	; __add
+	42	[274]	EQ       	1 2 0
+	43	[274]	JMP      	7	; to 51
+	44	[275]	GETUPVAL 	1 4	; WARN
+	45	[275]	LOADK    	2 8	; "panel"
+	46	[275]	LOADK    	3 13	; "SwitchLockTimeout ticks=%d, stop deferring"
+	47	[275]	GETFIELD 	4 0 7	; "SwitchLockTicks"
+	48	[275]	CALL     	1 4 1	; 3 in 0 out
+	49	[276]	JMP      	1	; to 51
+	50	[278]	SETFIELD 	0 7 14k	; "SwitchLockTicks" 0
+	51	[281]	GETTABUP 	1 1 15	; _ENV "pairs"
+	52	[281]	GETFIELD 	2 0 2	; "ReleaseQueue"
+	53	[281]	CALL     	1 2 5	; 1 in 4 out
+	54	[281]	TFORPREP 	1 17	; to 72
+	55	[282]	GETTABUP 	6 1 4	; _ENV "_SP"
+	56	[282]	GETFIELD 	6 6 16	; "MusicManager"
+	57	[282]	SELF     	6 6 17k	; "Release"
+	58	[282]	GETUPVAL 	8 5	; GetMusicKey
+	59	[282]	MOVE     	9 5
+	60	[282]	CALL     	8 2 2	; 1 in 1 out
+	61	[282]	LOADK    	9 18	; "UIAudio:Close"
+	62	[282]	CALL     	6 4 1	; 3 in 0 out
+	63	[283]	GETUPVAL 	6 2	; INFO
+	64	[283]	LOADK    	7 8	; "panel"
+	65	[283]	LOADK    	8 19	; "Release %s top=%s"
+	66	[283]	MOVE     	9 5
+	67	[283]	GETTABUP 	10 1 10	; _ENV "tostring"
+	68	[283]	SELF     	11 0 11k	; "_GetTopName"
+	69	[283]	CALL     	11 2 0	; 1 in all out
+	70	[283]	CALL     	10 0 0	; all in all out
+	71	[283]	CALL     	6 0 1	; all in 0 out
+	72	[281]	TFORCALL 	1 1
+	73	[281]	TFORLOOP 	1 19	; to 55
+	74	[284]	CLOSE    	1
+	75	[285]	NEWTABLE 	1 0 0	; 0
+	76	[285]	EXTRAARG 	0
+	77	[285]	SETFIELD 	0 2 1	; "ReleaseQueue"
+	78	[286]	RETURN   	1 1 0	; 0 out
+constants (20) for 0000022c09beb380:
+	0	S	"_BindSwitchFlowLog"
+	1	S	"next"
+	2	S	"ReleaseQueue"
+	3	N	nil
+	4	S	"_SP"
+	5	S	"SystemFunctionController"
+	6	S	"IsMutexOrBackgroundSwitching"
+	7	S	"SwitchLockTicks"
+	8	S	"panel"
+	9	S	"Defer reason=MutexOrBackgroundSwitching top=%s"
+	10	S	"tostring"
+	11	S	"_GetTopName"
+	12	S	"SwitchLockTimeoutTicks"
+	13	S	"SwitchLockTimeout ticks=%d, stop deferring"
+	14	I	0
+	15	S	"pairs"
+	16	S	"MusicManager"
+	17	S	"Release"
+	18	S	"UIAudio:Close"
+	19	S	"Release %s top=%s"
+locals (6) for 0000022c09beb380:
+	0	self	1	79
+	1	(for state)	54	74
+	2	(for state)	54	74
+	3	(for state)	54	74
+	4	(for state)	54	74
+	5	Name	55	72
+upvalues (6) for 0000022c09beb380:
+	0	DEBUG_SWITCH	1	4
+	1	_ENV	0	0
+	2	INFO	1	7
+	3	UIAudioDefine	1	1
+	4	WARN	1	8
+	5	GetMusicKey	1	9
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:293,302> (33 instructions at 0000022c09beaf90)
+3 params, 11 slots, 4 upvalues, 3 locals, 6 constants, 0 functions
+	1	[294]	TEST     	2 0
+	2	[294]	JMP      	3	; to 6
+	3	[294]	LOADTRUE 	3
+	4	[294]	TESTSET  	2 3 1
+	5	[294]	JMP      	1	; to 7
+	6	[294]	LOADFALSE	2
+	7	[295]	EQK      	1 0 1	; "flow"
+	8	[295]	JMP      	2	; to 11
+	9	[295]	EQK      	1 1 0	; "all"
+	10	[295]	JMP      	1	; to 12
+	11	[296]	SETUPVAL 	2 0	; DEBUG_FLOW
+	12	[298]	EQK      	1 2 1	; "switch"
+	13	[298]	JMP      	2	; to 16
+	14	[298]	EQK      	1 1 0	; "all"
+	15	[298]	JMP      	1	; to 17
+	16	[299]	SETUPVAL 	2 1	; DEBUG_SWITCH
+	17	[301]	GETUPVAL 	3 2	; INFO
+	18	[301]	LOADK    	4 3	; "debug"
+	19	[301]	LOADK    	5 4	; "SetDebug %s=%s flow=%s switch=%s"
+	20	[301]	GETTABUP 	6 3 5	; _ENV "tostring"
+	21	[301]	MOVE     	7 1
+	22	[301]	CALL     	6 2 2	; 1 in 1 out
+	23	[301]	GETTABUP 	7 3 5	; _ENV "tostring"
+	24	[301]	MOVE     	8 2
+	25	[301]	CALL     	7 2 2	; 1 in 1 out
+	26	[301]	GETTABUP 	8 3 5	; _ENV "tostring"
+	27	[301]	GETUPVAL 	9 0	; DEBUG_FLOW
+	28	[301]	CALL     	8 2 2	; 1 in 1 out
+	29	[301]	GETTABUP 	9 3 5	; _ENV "tostring"
+	30	[301]	GETUPVAL 	10 1	; DEBUG_SWITCH
+	31	[301]	CALL     	9 2 0	; 1 in all out
+	32	[301]	CALL     	3 0 1	; all in 0 out
+	33	[302]	RETURN0  	
+constants (6) for 0000022c09beaf90:
+	0	S	"flow"
+	1	S	"all"
+	2	S	"switch"
+	3	S	"debug"
+	4	S	"SetDebug %s=%s flow=%s switch=%s"
+	5	S	"tostring"
+locals (3) for 0000022c09beaf90:
+	0	self	1	34
+	1	Category	1	34
+	2	bEnable	1	34
+upvalues (4) for 0000022c09beaf90:
+	0	DEBUG_FLOW	1	3
+	1	DEBUG_SWITCH	1	4
+	2	INFO	1	7
+	3	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:304,314> (54 instructions at 0000022c09beaf00)
+4 params, 18 slots, 4 upvalues, 7 locals, 11 constants, 0 functions
+	1	[305]	GETUPVAL 	4 0	; DEBUG_FLOW
+	2	[305]	TEST     	4 1
+	3	[305]	JMP      	1	; to 5
+	4	[306]	RETURN0  	
+	5	[308]	TESTSET  	4 3 0
+	6	[308]	JMP      	1	; to 8
+	7	[308]	GETFIELD 	4 3 0	; "SystemFunctionType"
+	8	[309]	GETTABUP 	5 1 1	; _ENV "_SP"
+	9	[309]	GETFIELD 	5 5 2	; "SystemFunctionController"
+	10	[309]	GETFIELD 	5 5 3	; "Config"
+	11	[310]	TESTSET  	6 4 0
+	12	[310]	JMP      	7	; to 20
+	13	[310]	TESTSET  	6 5 0
+	14	[310]	JMP      	5	; to 20
+	15	[310]	GETFIELD 	6 5 4	; "SystemID2Name"
+	16	[310]	TEST     	6 0
+	17	[310]	JMP      	2	; to 20
+	18	[310]	GETFIELD 	6 5 4	; "SystemID2Name"
+	19	[310]	GETTABLE 	6 6 4
+	20	[311]	GETUPVAL 	7 2	; DBG
+	21	[311]	LOADK    	8 5	; "flow"
+	22	[311]	LOADK    	9 6	; "%s %s sft=%s configured=%s switching=%s top=%s"
+	23	[311]	MOVE     	10 1
+	24	[311]	GETTABUP 	11 1 7	; _ENV "tostring"
+	25	[311]	MOVE     	12 2
+	26	[311]	CALL     	11 2 2	; 1 in 1 out
+	27	[312]	GETTABUP 	12 1 7	; _ENV "tostring"
+	28	[312]	TESTSET  	13 6 1
+	29	[312]	JMP      	1	; to 31
+	30	[312]	MOVE     	13 4
+	31	[312]	CALL     	12 2 2	; 1 in 1 out
+	32	[312]	GETTABUP 	13 1 7	; _ENV "tostring"
+	33	[312]	GETTABUP 	14 1 7	; _ENV "tostring"
+	34	[312]	MOVE     	15 2
+	35	[312]	CALL     	14 2 2	; 1 in 1 out
+	36	[312]	GETUPVAL 	15 3	; PanelConfig
+	37	[312]	GETTABLE 	14 15 14
+	38	[312]	EQK      	14 8 0	; nil
+	39	[312]	JMP      	1	; to 41
+	40	[312]	LFALSESKIP	14
+	41	[312]	LOADTRUE 	14
+	42	[312]	CALL     	13 2 2	; 1 in 1 out
+	43	[313]	GETTABUP 	14 1 7	; _ENV "tostring"
+	44	[313]	GETTABUP 	15 1 1	; _ENV "_SP"
+	45	[313]	GETFIELD 	15 15 2	; "SystemFunctionController"
+	46	[313]	SELF     	15 15 9k	; "IsMutexOrBackgroundSwitching"
+	47	[313]	CALL     	15 2 0	; 1 in all out
+	48	[313]	CALL     	14 0 2	; all in 1 out
+	49	[313]	GETTABUP 	15 1 7	; _ENV "tostring"
+	50	[313]	SELF     	16 0 10k	; "_GetTopName"
+	51	[313]	CALL     	16 2 0	; 1 in all out
+	52	[313]	CALL     	15 0 0	; all in all out
+	53	[311]	CALL     	7 0 1	; all in 0 out
+	54	[314]	RETURN0  	
+constants (11) for 0000022c09beaf00:
+	0	S	"SystemFunctionType"
+	1	S	"_SP"
+	2	S	"SystemFunctionController"
+	3	S	"Config"
+	4	S	"SystemID2Name"
+	5	S	"flow"
+	6	S	"%s %s sft=%s configured=%s switching=%s top=%s"
+	7	S	"tostring"
+	8	N	nil
+	9	S	"IsMutexOrBackgroundSwitching"
+	10	S	"_GetTopName"
+locals (7) for 0000022c09beaf00:
+	0	self	1	55
+	1	Action	1	55
+	2	Name	1	55
+	3	Controller	1	55
+	4	SystemFunctionType	8	55
+	5	Config	11	55
+	6	SystemName	20	55
+upvalues (4) for 0000022c09beaf00:
+	0	DEBUG_FLOW	1	3
+	1	_ENV	0	0
+	2	DBG	1	6
+	3	PanelConfig	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:317,327> (33 instructions at 0000022c09beb020)
+1 param, 6 slots, 1 upvalue, 2 locals, 13 constants, 0 functions
+	1	[318]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[318]	GETFIELD 	1 1 1	; "SystemFunctionController"
+	3	[318]	SELF     	1 1 2k	; "GetModule"
+	4	[318]	LOADTRUE 	3
+	5	[318]	CALL     	1 3 2	; 2 in 1 out
+	6	[319]	GETFIELD 	2 0 3	; "SwitchLogModuleRef"
+	7	[319]	TEST     	2 0
+	8	[319]	JMP      	2	; to 11
+	9	[319]	GETFIELD 	2 0 3	; "SwitchLogModuleRef"
+	10	[319]	GETFIELD 	2 2 4	; "Module"
+	11	[319]	EQ       	1 2 0
+	12	[319]	JMP      	1	; to 14
+	13	[320]	RETURN0  	
+	14	[322]	GETTABUP 	2 0 5	; _ENV "setmetatable"
+	15	[322]	NEWTABLE 	3 1 0	; 0
+	16	[322]	EXTRAARG 	0
+	17	[322]	SETFIELD 	3 4 1	; "Module"
+	18	[322]	NEWTABLE 	4 1 0	; 0
+	19	[322]	EXTRAARG 	0
+	20	[322]	SETFIELD 	4 6 7k	; "__mode" "v"
+	21	[322]	CALL     	2 3 2	; 2 in 1 out
+	22	[322]	SETFIELD 	0 3 2	; "SwitchLogModuleRef"
+	23	[323]	EQK      	1 8 1	; nil
+	24	[323]	JMP      	8	; to 33
+	25	[324]	SELF     	2 1 9k	; "RegisterSwitchStartDelegate"
+	26	[324]	MOVE     	4 0
+	27	[324]	GETFIELD 	5 0 10	; "_OnSwitchStartFlow"
+	28	[324]	CALL     	2 4 1	; 3 in 0 out
+	29	[325]	SELF     	2 1 11k	; "RegisterSwitchFinishDelegate"
+	30	[325]	MOVE     	4 0
+	31	[325]	GETFIELD 	5 0 12	; "_OnSwitchFinishFlow"
+	32	[325]	CALL     	2 4 1	; 3 in 0 out
+	33	[327]	RETURN0  	
+constants (13) for 0000022c09beb020:
+	0	S	"_SP"
+	1	S	"SystemFunctionController"
+	2	S	"GetModule"
+	3	S	"SwitchLogModuleRef"
+	4	S	"Module"
+	5	S	"setmetatable"
+	6	S	"__mode"
+	7	S	"v"
+	8	N	nil
+	9	S	"RegisterSwitchStartDelegate"
+	10	S	"_OnSwitchStartFlow"
+	11	S	"RegisterSwitchFinishDelegate"
+	12	S	"_OnSwitchFinishFlow"
+locals (2) for 0000022c09beb020:
+	0	self	1	34
+	1	Module	6	34
+upvalues (1) for 0000022c09beb020:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:329,335> (21 instructions at 0000022c09beb410)
+3 params, 12 slots, 3 upvalues, 3 locals, 4 constants, 0 functions
+	1	[330]	GETUPVAL 	3 0	; DEBUG_SWITCH
+	2	[330]	TEST     	3 1
+	3	[330]	JMP      	1	; to 5
+	4	[331]	RETURN0  	
+	5	[333]	GETUPVAL 	3 1	; DBG
+	6	[333]	LOADK    	4 0	; "switch"
+	7	[333]	LOADK    	5 1	; "SwitchStart %s(%s) -> %s(%s)"
+	8	[333]	GETTABUP 	6 2 2	; _ENV "tostring"
+	9	[333]	MOVE     	7 1
+	10	[333]	CALL     	6 2 2	; 1 in 1 out
+	11	[333]	SELF     	7 0 3k	; "_GetGroupCategoryName"
+	12	[333]	MOVE     	9 1
+	13	[333]	CALL     	7 3 2	; 2 in 1 out
+	14	[334]	GETTABUP 	8 2 2	; _ENV "tostring"
+	15	[334]	MOVE     	9 2
+	16	[334]	CALL     	8 2 2	; 1 in 1 out
+	17	[334]	SELF     	9 0 3k	; "_GetGroupCategoryName"
+	18	[334]	MOVE     	11 2
+	19	[334]	CALL     	9 3 0	; 2 in all out
+	20	[333]	CALL     	3 0 1	; all in 0 out
+	21	[335]	RETURN0  	
+constants (4) for 0000022c09beb410:
+	0	S	"switch"
+	1	S	"SwitchStart %s(%s) -> %s(%s)"
+	2	S	"tostring"
+	3	S	"_GetGroupCategoryName"
+locals (3) for 0000022c09beb410:
+	0	self	1	22
+	1	GroupFrom	1	22
+	2	GroupTo	1	22
+upvalues (3) for 0000022c09beb410:
+	0	DEBUG_SWITCH	1	4
+	1	DBG	1	6
+	2	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:337,339> (14 instructions at 0000022c09beb1d0)
+4 params, 11 slots, 2 upvalues, 4 locals, 3 constants, 0 functions
+	1	[338]	GETUPVAL 	4 0	; DBG
+	2	[338]	LOADK    	5 0	; "switch"
+	3	[338]	LOADK    	6 1	; "SwitchFinish %s -> %s result=%s"
+	4	[338]	GETTABUP 	7 1 2	; _ENV "tostring"
+	5	[338]	MOVE     	8 1
+	6	[338]	CALL     	7 2 2	; 1 in 1 out
+	7	[338]	GETTABUP 	8 1 2	; _ENV "tostring"
+	8	[338]	MOVE     	9 2
+	9	[338]	CALL     	8 2 2	; 1 in 1 out
+	10	[338]	GETTABUP 	9 1 2	; _ENV "tostring"
+	11	[338]	MOVE     	10 3
+	12	[338]	CALL     	9 2 0	; 1 in all out
+	13	[338]	CALL     	4 0 1	; all in 0 out
+	14	[339]	RETURN0  	
+constants (3) for 0000022c09beb1d0:
+	0	S	"switch"
+	1	S	"SwitchFinish %s -> %s result=%s"
+	2	S	"tostring"
+locals (4) for 0000022c09beb1d0:
+	0	self	1	15
+	1	GroupFrom	1	15
+	2	GroupTo	1	15
+	3	Result	1	15
+upvalues (2) for 0000022c09beb1d0:
+	0	DBG	1	6
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:342,354> (32 instructions at 0000022c09beb2f0)
+2 params, 11 slots, 1 upvalue, 10 locals, 9 constants, 0 functions
+	1	[343]	EQK      	1 0 0	; nil
+	2	[343]	JMP      	2	; to 5
+	3	[344]	LOADK    	2 1	; "-"
+	4	[344]	RETURN   	2 2 0	; 1 out
+	5	[346]	GETTABUP 	2 0 2	; _ENV "_SP"
+	6	[346]	GETFIELD 	2 2 3	; "SystemFunctionController"
+	7	[346]	SELF     	2 2 4k	; "GetSystemFunctionGroupCategory"
+	8	[346]	MOVE     	4 1
+	9	[346]	CALL     	2 3 2	; 2 in 1 out
+	10	[347]	GETTABUP 	3 0 2	; _ENV "_SP"
+	11	[347]	GETFIELD 	3 3 3	; "SystemFunctionController"
+	12	[347]	GETFIELD 	3 3 5	; "Config"
+	13	[347]	GETFIELD 	3 3 6	; "GroupCategory"
+	14	[347]	TEST     	3 1
+	15	[347]	JMP      	2	; to 18
+	16	[347]	NEWTABLE 	3 0 0	; 0
+	17	[347]	EXTRAARG 	0
+	18	[348]	GETTABUP 	4 0 7	; _ENV "pairs"
+	19	[348]	MOVE     	5 3
+	20	[348]	CALL     	4 2 5	; 1 in 4 out
+	21	[348]	TFORPREP 	4 3	; to 25
+	22	[349]	EQ       	9 2 0
+	23	[349]	JMP      	1	; to 25
+	24	[350]	RETURN   	8 2 0	; 1 out
+	25	[348]	TFORCALL 	4 2
+	26	[348]	TFORLOOP 	4 5	; to 22
+	27	[352]	CLOSE    	4
+	28	[353]	GETTABUP 	4 0 8	; _ENV "tostring"
+	29	[353]	MOVE     	5 2
+	30	[353]	TAILCALL 	4 2 0	; 1 in
+	31	[353]	RETURN   	4 0 0	; all out
+	32	[354]	RETURN   	4 1 0	; 0 out
+constants (9) for 0000022c09beb2f0:
+	0	N	nil
+	1	S	"-"
+	2	S	"_SP"
+	3	S	"SystemFunctionController"
+	4	S	"GetSystemFunctionGroupCategory"
+	5	S	"Config"
+	6	S	"GroupCategory"
+	7	S	"pairs"
+	8	S	"tostring"
+locals (10) for 0000022c09beb2f0:
+	0	self	1	33
+	1	Group	1	33
+	2	Category	10	33
+	3	Categories	18	33
+	4	(for state)	21	27
+	5	(for state)	21	27
+	6	(for state)	21	27
+	7	(for state)	21	27
+	8	Name	22	25
+	9	Value	22	25
+upvalues (1) for 0000022c09beb2f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIAudioManager\g_UIAudioManager.lua:357,367> (50 instructions at 0000022c09beb530)
+1 param, 14 slots, 5 upvalues, 12 locals, 15 constants, 0 functions
+	1	[358]	NEWTABLE 	1 0 0	; 0
+	2	[358]	EXTRAARG 	0
+	3	[359]	GETTABUP 	2 0 0	; _ENV "pairs"
+	4	[359]	GETFIELD 	3 0 1	; "ReleaseQueue"
+	5	[359]	CALL     	2 2 5	; 1 in 4 out
+	6	[359]	TFORPREP 	2 5	; to 12
+	7	[360]	GETTABUP 	7 0 2	; _ENV "table"
+	8	[360]	GETFIELD 	7 7 3	; "insert"
+	9	[360]	MOVE     	8 1
+	10	[360]	MOVE     	9 6
+	11	[360]	CALL     	7 3 1	; 2 in 0 out
+	12	[359]	TFORCALL 	2 1
+	13	[359]	TFORLOOP 	2 7	; to 7
+	14	[361]	CLOSE    	2
+	15	[362]	GETUPVAL 	2 1	; INFO
+	16	[362]	LOADK    	3 4	; "dump"
+	17	[362]	LOADK    	4 5	; "lockTicks=%d releaseQueue=[%s] flow=%s switch=%s"
+	18	[362]	GETFIELD 	5 0 6	; "SwitchLockTicks"
+	19	[362]	GETTABUP 	6 0 2	; _ENV "table"
+	20	[362]	GETFIELD 	6 6 7	; "concat"
+	21	[362]	MOVE     	7 1
+	22	[362]	LOADK    	8 8	; ","
+	23	[362]	CALL     	6 3 2	; 2 in 1 out
+	24	[362]	GETTABUP 	7 0 9	; _ENV "tostring"
+	25	[362]	GETUPVAL 	8 2	; DEBUG_FLOW
+	26	[362]	CALL     	7 2 2	; 1 in 1 out
+	27	[362]	GETTABUP 	8 0 9	; _ENV "tostring"
+	28	[362]	GETUPVAL 	9 3	; DEBUG_SWITCH
+	29	[362]	CALL     	8 2 0	; 1 in all out
+	30	[362]	CALL     	2 0 1	; all in 0 out
+	31	[363]	GETFIELD 	2 0 10	; "OpenedPanels"
+	32	[363]	LEN      	2 2
+	33	[363]	LOADI    	3 1
+	34	[363]	LOADI    	4 -1
+	35	[363]	FORPREP  	2 13	; to 49
+	36	[364]	GETFIELD 	6 0 10	; "OpenedPanels"
+	37	[364]	GETTABLE 	6 6 5
+	38	[365]	GETUPVAL 	7 1	; INFO
+	39	[365]	LOADK    	8 4	; "dump"
+	40	[365]	LOADK    	9 11	; "%s music=%s detail=%s"
+	41	[365]	GETFIELD 	10 6 12	; "Name"
+	42	[365]	GETUPVAL 	11 4	; PrintEvents
+	43	[365]	GETFIELD 	12 6 13	; "Music"
+	44	[365]	CALL     	11 2 2	; 1 in 1 out
+	45	[365]	GETUPVAL 	12 4	; PrintEvents
+	46	[365]	GETFIELD 	13 6 14	; "Detail"
+	47	[365]	CALL     	12 2 0	; 1 in all out
+	48	[365]	CALL     	7 0 1	; all in 0 out
+	49	[363]	FORLOOP  	2 14	; to 36
+	50	[367]	RETURN   	2 1 0	; 0 out
+constants (15) for 0000022c09beb530:
+	0	S	"pairs"
+	1	S	"ReleaseQueue"
+	2	S	"table"
+	3	S	"insert"
+	4	S	"dump"
+	5	S	"lockTicks=%d releaseQueue=[%s] flow=%s switch=%s"
+	6	S	"SwitchLockTicks"
+	7	S	"concat"
+	8	S	","
+	9	S	"tostring"
+	10	S	"OpenedPanels"
+	11	S	"%s music=%s detail=%s"
+	12	S	"Name"
+	13	S	"Music"
+	14	S	"Detail"
+locals (12) for 0000022c09beb530:
+	0	self	1	51
+	1	Released	3	51
+	2	(for state)	6	14
+	3	(for state)	6	14
+	4	(for state)	6	14
+	5	(for state)	6	14
+	6	Name	7	12
+	7	(for state)	35	50
+	8	(for state)	35	50
+	9	(for state)	35	50
+	10	Index	36	49
+	11	Panel	38	49
+upvalues (5) for 0000022c09beb530:
+	0	_ENV	0	0
+	1	INFO	1	7
+	2	DEBUG_FLOW	1	3
+	3	DEBUG_SWITCH	1	4
+	4	PrintEvents	1	12

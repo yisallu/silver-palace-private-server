@@ -1,0 +1,253 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LogOut_Base.lua:0,0> (26 instructions at 000001bdf4c762d0)
+0+ params, 2 slots, 1 upvalue, 1 local, 13 constants, 8 functions
+	1	[1]	VARARGPREP	0
+	2	[20]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[20]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[20]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[20]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[20]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[20]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[20]	CALL     	0 2 2	; 1 in 1 out
+	9	[48]	CLOSURE  	1 0	; 000001bdf4c77760
+	10	[32]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[82]	CLOSURE  	1 1	; 000001bdf4c77a80
+	12	[80]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[86]	CLOSURE  	1 2	; 000001bdf4c77b90
+	14	[84]	SETFIELD 	0 7 1	; "OnShow"
+	15	[90]	CLOSURE  	1 3	; 000001bdf4c77c90
+	16	[88]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[96]	CLOSURE  	1 4	; 000001bdf4c77d90
+	18	[94]	SETFIELD 	0 9 1	; "BindEvent_Btn_Quit_ButtonClickedEvent"
+	19	[101]	CLOSURE  	1 5	; 000001bdf4c786c0
+	20	[99]	SETFIELD 	0 10 1	; "BindEvent_Btn_Cancel_ButtonClickedEvent"
+	21	[106]	CLOSURE  	1 6	; 000001bdf4c787e0
+	22	[104]	SETFIELD 	0 11 1	; "BindEvent_Button_Clean_OnClicked"
+	23	[111]	CLOSURE  	1 7	; 000001bdf4c7c140
+	24	[109]	SETFIELD 	0 12 1	; "BindEvent_Button_Reserve_OnClicked"
+	25	[113]	RETURN   	0 2 1	; 1 out
+	26	[113]	RETURN   	1 1 1	; 0 out
+constants (13) for 000001bdf4c762d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"BindEvent_Btn_Quit_ButtonClickedEvent"
+	10	S	"BindEvent_Btn_Cancel_ButtonClickedEvent"
+	11	S	"BindEvent_Button_Clean_OnClicked"
+	12	S	"BindEvent_Button_Reserve_OnClicked"
+locals (1) for 000001bdf4c762d0:
+	0	c_UMG_Login_LogOut_Base	9	27
+upvalues (1) for 000001bdf4c762d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LogOut_Base.lua:32,48> (54 instructions at 000001bdf4c77760)
+1 param, 3 slots, 1 upvalue, 1 local, 18 constants, 0 functions
+	1	[35]	NEWTABLE 	1 5 0	; 0
+	2	[35]	EXTRAARG 	0
+	3	[36]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[36]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[36]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[36]	GETFIELD 	2 2 5	; "FText"
+	7	[36]	SETFIELD 	1 1 2	; "LoginLogOutQuitAndClearStr"
+	8	[37]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[37]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[37]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[37]	GETFIELD 	2 2 5	; "FText"
+	12	[37]	SETFIELD 	1 6 2	; "LoginLogOutQuitAndClearDesc"
+	13	[38]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[38]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[38]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	16	[38]	GETFIELD 	2 2 5	; "FText"
+	17	[38]	SETFIELD 	1 7 2	; "LoginLogOutQuitAndSaveStr"
+	18	[39]	GETTABUP 	2 0 2	; _ENV "_SP"
+	19	[39]	GETFIELD 	2 2 3	; "CommonDefine"
+	20	[39]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	21	[39]	GETFIELD 	2 2 5	; "FText"
+	22	[39]	SETFIELD 	1 8 2	; "LoginLogOutQuitAndSaveDesc"
+	23	[40]	GETTABUP 	2 0 2	; _ENV "_SP"
+	24	[40]	GETFIELD 	2 2 3	; "CommonDefine"
+	25	[40]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	26	[40]	GETFIELD 	2 2 10	; "uint8"
+	27	[40]	SETFIELD 	1 9 2	; "LoginOut_Log_Reserve"
+	28	[41]	GETTABUP 	2 0 2	; _ENV "_SP"
+	29	[41]	GETFIELD 	2 2 3	; "CommonDefine"
+	30	[41]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	31	[41]	GETFIELD 	2 2 10	; "uint8"
+	32	[41]	SETFIELD 	1 11 2	; "LoginOut_Log_Clean"
+	33	[42]	GETTABUP 	2 0 2	; _ENV "_SP"
+	34	[42]	GETFIELD 	2 2 3	; "CommonDefine"
+	35	[42]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	36	[42]	GETFIELD 	2 2 5	; "FText"
+	37	[42]	SETFIELD 	1 12 2	; "LoginLogOutTitle"
+	38	[43]	GETTABUP 	2 0 2	; _ENV "_SP"
+	39	[43]	GETFIELD 	2 2 3	; "CommonDefine"
+	40	[43]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	41	[43]	GETFIELD 	2 2 5	; "FText"
+	42	[43]	SETFIELD 	1 13 2	; "Btn_Cancel_Text_Info_Text"
+	43	[44]	GETTABUP 	2 0 2	; _ENV "_SP"
+	44	[44]	GETFIELD 	2 2 3	; "CommonDefine"
+	45	[44]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	46	[44]	GETFIELD 	2 2 5	; "FText"
+	47	[44]	SETFIELD 	1 14 2	; "Btn_Quit_Text_Info_Text"
+	48	[45]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	49	[47]	GETTABUP 	1 0 2	; _ENV "_SP"
+	50	[47]	GETFIELD 	1 1 15	; "Logger"
+	51	[47]	GETFIELD 	1 1 16	; "LogWarn"
+	52	[47]	LOADK    	2 17	; "c_UMG_Login_LogOut_Base:OnInitialize Please override this function on Controller"
+	53	[47]	CALL     	1 2 1	; 1 in 0 out
+	54	[48]	RETURN0  	
+constants (18) for 000001bdf4c77760:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"LoginLogOutQuitAndClearStr"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"FText"
+	6	S	"LoginLogOutQuitAndClearDesc"
+	7	S	"LoginLogOutQuitAndSaveStr"
+	8	S	"LoginLogOutQuitAndSaveDesc"
+	9	S	"LoginOut_Log_Reserve"
+	10	S	"uint8"
+	11	S	"LoginOut_Log_Clean"
+	12	S	"LoginLogOutTitle"
+	13	S	"Btn_Cancel_Text_Info_Text"
+	14	S	"Btn_Quit_Text_Info_Text"
+	15	S	"Logger"
+	16	S	"LogWarn"
+	17	S	"c_UMG_Login_LogOut_Base:OnInitialize Please override this function on Controller"
+locals (1) for 000001bdf4c77760:
+	0	self	1	55
+upvalues (1) for 000001bdf4c77760:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LogOut_Base.lua:80,82> (6 instructions at 000001bdf4c77a80)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[81]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[81]	GETFIELD 	1 1 1	; "Logger"
+	3	[81]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[81]	LOADK    	2 3	; "c_UMG_Login_LogOut_Base:OnUnInitialize Please override this function on Controller"
+	5	[81]	CALL     	1 2 1	; 1 in 0 out
+	6	[82]	RETURN0  	
+constants (4) for 000001bdf4c77a80:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LogOut_Base:OnUnInitialize Please override this function on Controller"
+locals (1) for 000001bdf4c77a80:
+	0	self	1	7
+upvalues (1) for 000001bdf4c77a80:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LogOut_Base.lua:84,86> (6 instructions at 000001bdf4c77b90)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[85]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[85]	GETFIELD 	1 1 1	; "Logger"
+	3	[85]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[85]	LOADK    	2 3	; "c_UMG_Login_LogOut_Base:OnShow Please override this function on Controller"
+	5	[85]	CALL     	1 2 1	; 1 in 0 out
+	6	[86]	RETURN0  	
+constants (4) for 000001bdf4c77b90:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LogOut_Base:OnShow Please override this function on Controller"
+locals (1) for 000001bdf4c77b90:
+	0	self	1	7
+upvalues (1) for 000001bdf4c77b90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LogOut_Base.lua:88,90> (6 instructions at 000001bdf4c77c90)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[89]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[89]	GETFIELD 	1 1 1	; "Logger"
+	3	[89]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[89]	LOADK    	2 3	; "c_UMG_Login_LogOut_Base:OnHidden Please override this function on Controller"
+	5	[89]	CALL     	1 2 1	; 1 in 0 out
+	6	[90]	RETURN0  	
+constants (4) for 000001bdf4c77c90:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LogOut_Base:OnHidden Please override this function on Controller"
+locals (1) for 000001bdf4c77c90:
+	0	self	1	7
+upvalues (1) for 000001bdf4c77c90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LogOut_Base.lua:94,96> (6 instructions at 000001bdf4c77d90)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[95]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[95]	GETFIELD 	1 1 1	; "Logger"
+	3	[95]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[95]	LOADK    	2 3	; "c_UMG_Login_LogOut_Base:BindEvent_Btn_Quit_ButtonClickedEvent Please override this function on Controller"
+	5	[95]	CALL     	1 2 1	; 1 in 0 out
+	6	[96]	RETURN0  	
+constants (4) for 000001bdf4c77d90:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LogOut_Base:BindEvent_Btn_Quit_ButtonClickedEvent Please override this function on Controller"
+locals (1) for 000001bdf4c77d90:
+	0	self	1	7
+upvalues (1) for 000001bdf4c77d90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LogOut_Base.lua:99,101> (6 instructions at 000001bdf4c786c0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[100]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[100]	GETFIELD 	1 1 1	; "Logger"
+	3	[100]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[100]	LOADK    	2 3	; "c_UMG_Login_LogOut_Base:BindEvent_Btn_Cancel_ButtonClickedEvent Please override this function on Controller"
+	5	[100]	CALL     	1 2 1	; 1 in 0 out
+	6	[101]	RETURN0  	
+constants (4) for 000001bdf4c786c0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LogOut_Base:BindEvent_Btn_Cancel_ButtonClickedEvent Please override this function on Controller"
+locals (1) for 000001bdf4c786c0:
+	0	self	1	7
+upvalues (1) for 000001bdf4c786c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LogOut_Base.lua:104,106> (6 instructions at 000001bdf4c787e0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[105]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[105]	GETFIELD 	1 1 1	; "Logger"
+	3	[105]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[105]	LOADK    	2 3	; "c_UMG_Login_LogOut_Base:BindEvent_Button_Clean_OnClicked Please override this function on Controller"
+	5	[105]	CALL     	1 2 1	; 1 in 0 out
+	6	[106]	RETURN0  	
+constants (4) for 000001bdf4c787e0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LogOut_Base:BindEvent_Button_Clean_OnClicked Please override this function on Controller"
+locals (1) for 000001bdf4c787e0:
+	0	self	1	7
+upvalues (1) for 000001bdf4c787e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LogOut_Base.lua:109,111> (6 instructions at 000001bdf4c7c140)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[110]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[110]	GETFIELD 	1 1 1	; "Logger"
+	3	[110]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[110]	LOADK    	2 3	; "c_UMG_Login_LogOut_Base:BindEvent_Button_Reserve_OnClicked Please override this function on Controller"
+	5	[110]	CALL     	1 2 1	; 1 in 0 out
+	6	[111]	RETURN0  	
+constants (4) for 000001bdf4c7c140:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LogOut_Base:BindEvent_Button_Reserve_OnClicked Please override this function on Controller"
+locals (1) for 000001bdf4c7c140:
+	0	self	1	7
+upvalues (1) for 000001bdf4c7c140:
+	0	_ENV	0	0

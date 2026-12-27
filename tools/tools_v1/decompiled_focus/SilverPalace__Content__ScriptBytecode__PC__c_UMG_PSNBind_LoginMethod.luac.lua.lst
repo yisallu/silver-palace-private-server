@@ -1,0 +1,888 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:0,0> (61 instructions at 00000163671762d0)
+0+ params, 5 slots, 1 upvalue, 3 locals, 40 constants, 20 functions
+	1	[1]	VARARGPREP	0
+	2	[4]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[4]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[4]	LOADK    	1 2	; "StartUpDev/MainModule_VersionUpdate/SM_VU_PSNBind/ControllerBase/c_UMG_PSNBind_LoginMethod_Base"
+	5	[4]	CALL     	0 2 2	; 1 in 1 out
+	6	[5]	LOADK    	1 3	; "PSNBind"
+	7	[7]	NEWTABLE 	2 4 0	; 0
+	8	[7]	EXTRAARG 	0
+	9	[8]	SETFIELD 	2 4 5k	; "Title" 1010000174
+	10	[9]	SETFIELD 	2 6 7k	; "Subtitle" 1010000155
+	11	[10]	SETFIELD 	2 8 9k	; "ExistingAccount" 1010000156
+	12	[11]	SETFIELD 	2 10 11k	; "CreateAccount" 1010000157
+	13	[12]	SETFIELD 	2 12 13k	; "CreateAccountConfirm" 1000008022
+	14	[13]	SETFIELD 	2 14 15k	; "Select" 1000002002
+	15	[14]	SETFIELD 	2 16 17k	; "Close" 1000002004
+	16	[15]	SETFIELD 	2 18 19k	; "Scroll" 1000002005
+	17	[41]	CLOSURE  	3 0	; 0000016367177ad0
+	18	[18]	SETFIELD 	0 20 3	; "OnInitialize"
+	19	[56]	CLOSURE  	3 1	; 0000016367177ea0
+	20	[43]	SETFIELD 	0 21 3	; "OnUnInitialize"
+	21	[77]	CLOSURE  	3 2	; 0000016367178050
+	22	[58]	SETFIELD 	0 22 3	; "OnShow"
+	23	[81]	CLOSURE  	3 3	; 0000016367179400
+	24	[79]	SETFIELD 	0 23 3	; "OnHidden"
+	25	[91]	CLOSURE  	3 4	; 0000016367179490
+	26	[83]	SETFIELD 	0 24 3	; "SetScrollHintVisibility"
+	27	[97]	CLOSURE  	3 5	; 000001636717d070
+	28	[93]	SETFIELD 	0 25 3	; "ClosePanel"
+	29	[103]	CLOSURE  	3 6	; 000001636717d100
+	30	[99]	SETFIELD 	0 26 3	; "ShowLoginPage"
+	31	[118]	CLOSURE  	3 7	; 000001636717d190
+	32	[105]	SETFIELD 	0 27 3	; "ShowCreateAccountConfirmDialog"
+	33	[123]	CLOSURE  	3 8	; 000001636717dbe0
+	34	[120]	SETFIELD 	0 28 3	; "OnCreateAccountConfirmed"
+	35	[127]	CLOSURE  	3 9	; 000001636717e700
+	36	[125]	SETFIELD 	0 29 3	; "OnCreateAccountCancelled"
+	37	[139]	CLOSURE  	3 10	; 000001636717e430
+	38	[129]	SETFIELD 	0 30 3	; "SetPSNQuickLoginButtonsEnabled"
+	39	[153]	CLOSURE  	3 11	; 000001636717df20
+	40	[141]	SETFIELD 	0 31 3	; "SetPSNQuickLoginInFlight"
+	41	[171]	CLOSURE  	3 12	; 000001636717de00
+	42	[155]	SETFIELD 	0 32 3	; "OnPsnQuickLogin"
+	43	[184]	CLOSURE  	3 13	; 000001636717e670
+	44	[174]	SETFIELD 	0 33 3	; "OnPsnLoginSucceeded"
+	45	[199]	CLOSURE  	3 14	; 000001636717dfb0
+	46	[186]	SETFIELD 	0 34 3	; "OnPsnQuickLoginResult"
+	47	[201]	LOADK    	3 35	; "BindEvent_ScrollBox_LoginMethod_OnUserScrolled"
+	48	[203]	CLOSURE  	4 15	; 000001636717e4c0
+	49	[201]	SETTABLE 	0 3 4
+	50	[205]	LOADK    	3 36	; "BindEvent_ScrollBox_LoginMethod_OnScrollBarVisibilityChanged"
+	51	[207]	CLOSURE  	4 16	; 000001636717e5e0
+	52	[205]	SETTABLE 	0 3 4
+	53	[211]	CLOSURE  	3 17	; 000001636717e820
+	54	[209]	SETFIELD 	0 37 3	; "BindEvent_SPButton_loginExist_OnClicked"
+	55	[213]	LOADK    	3 38	; "BindEvent_SPButton_CreateAccount_OnClicked"
+	56	[215]	CLOSURE  	4 18	; 000001636717e550
+	57	[213]	SETTABLE 	0 3 4
+	58	[230]	CLOSURE  	3 19	; 000001636717e9d0
+	59	[216]	SETFIELD 	0 39 3	; "OnKeyHappened_UIManager"
+	60	[232]	RETURN   	0 2 1	; 1 out
+	61	[232]	RETURN   	3 1 1	; 0 out
+constants (40) for 00000163671762d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"StartUpDev/MainModule_VersionUpdate/SM_VU_PSNBind/ControllerBase/c_UMG_PSNBind_LoginMethod_Base"
+	3	S	"PSNBind"
+	4	S	"Title"
+	5	I	1010000174
+	6	S	"Subtitle"
+	7	I	1010000155
+	8	S	"ExistingAccount"
+	9	I	1010000156
+	10	S	"CreateAccount"
+	11	I	1010000157
+	12	S	"CreateAccountConfirm"
+	13	I	1000008022
+	14	S	"Select"
+	15	I	1000002002
+	16	S	"Close"
+	17	I	1000002004
+	18	S	"Scroll"
+	19	I	1000002005
+	20	S	"OnInitialize"
+	21	S	"OnUnInitialize"
+	22	S	"OnShow"
+	23	S	"OnHidden"
+	24	S	"SetScrollHintVisibility"
+	25	S	"ClosePanel"
+	26	S	"ShowLoginPage"
+	27	S	"ShowCreateAccountConfirmDialog"
+	28	S	"OnCreateAccountConfirmed"
+	29	S	"OnCreateAccountCancelled"
+	30	S	"SetPSNQuickLoginButtonsEnabled"
+	31	S	"SetPSNQuickLoginInFlight"
+	32	S	"OnPsnQuickLogin"
+	33	S	"OnPsnLoginSucceeded"
+	34	S	"OnPsnQuickLoginResult"
+	35	S	"BindEvent_ScrollBox_LoginMethod_OnUserScrolled"
+	36	S	"BindEvent_ScrollBox_LoginMethod_OnScrollBarVisibilityChanged"
+	37	S	"BindEvent_SPButton_loginExist_OnClicked"
+	38	S	"BindEvent_SPButton_CreateAccount_OnClicked"
+	39	S	"OnKeyHappened_UIManager"
+locals (3) for 00000163671762d0:
+	0	c_UMG_PSNBind_LoginMethod	6	62
+	1	NavigationSource	7	62
+	2	TextID	17	62
+upvalues (1) for 00000163671762d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:18,41> (74 instructions at 0000016367177ad0)
+1 param, 6 slots, 1 upvalue, 2 locals, 26 constants, 0 functions
+	1	[19]	NEWTABLE 	1 5 0	; 0
+	2	[19]	EXTRAARG 	0
+	3	[20]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[20]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[20]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[20]	GETFIELD 	2 2 5	; "FText"
+	7	[20]	SETFIELD 	1 1 2	; "TextBlock_LoginMethodTitle_Text"
+	8	[21]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[21]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[21]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[21]	GETFIELD 	2 2 5	; "FText"
+	12	[21]	SETFIELD 	1 6 2	; "TextBlock_LoginMethodBody_Text"
+	13	[22]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[22]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[22]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	16	[22]	GETFIELD 	2 2 5	; "FText"
+	17	[22]	SETFIELD 	1 7 2	; "TextBlock_LoginExist_Text"
+	18	[23]	GETTABUP 	2 0 2	; _ENV "_SP"
+	19	[23]	GETFIELD 	2 2 3	; "CommonDefine"
+	20	[23]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	21	[23]	GETFIELD 	2 2 5	; "FText"
+	22	[23]	SETFIELD 	1 8 2	; "TextBlock_LoginExist_Selected_Text"
+	23	[24]	GETTABUP 	2 0 2	; _ENV "_SP"
+	24	[24]	GETFIELD 	2 2 3	; "CommonDefine"
+	25	[24]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	26	[24]	GETFIELD 	2 2 5	; "FText"
+	27	[24]	SETFIELD 	1 9 2	; "TextBlock_CreateAccout_Text"
+	28	[25]	GETTABUP 	2 0 2	; _ENV "_SP"
+	29	[25]	GETFIELD 	2 2 3	; "CommonDefine"
+	30	[25]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	31	[25]	GETFIELD 	2 2 5	; "FText"
+	32	[25]	SETFIELD 	1 10 2	; "TextBlock_CreateAccout_Selected_Text"
+	33	[26]	GETTABUP 	2 0 2	; _ENV "_SP"
+	34	[26]	GETFIELD 	2 2 3	; "CommonDefine"
+	35	[26]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	36	[26]	GETFIELD 	2 2 12	; "uint8"
+	37	[26]	SETFIELD 	1 11 2	; "HorizontalBox_Scroll_Visibility"
+	38	[27]	GETTABUP 	2 0 2	; _ENV "_SP"
+	39	[27]	GETFIELD 	2 2 3	; "CommonDefine"
+	40	[27]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	41	[27]	GETFIELD 	2 2 5	; "FText"
+	42	[27]	SETFIELD 	1 13 2	; "TextBlock_Scroll_Text"
+	43	[28]	GETTABUP 	2 0 2	; _ENV "_SP"
+	44	[28]	GETFIELD 	2 2 3	; "CommonDefine"
+	45	[28]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	46	[28]	GETFIELD 	2 2 5	; "FText"
+	47	[28]	SETFIELD 	1 14 2	; "TextBlock_Select_Text"
+	48	[29]	GETTABUP 	2 0 2	; _ENV "_SP"
+	49	[29]	GETFIELD 	2 2 3	; "CommonDefine"
+	50	[29]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	51	[29]	GETFIELD 	2 2 5	; "FText"
+	52	[29]	SETFIELD 	1 15 2	; "TextBlock_Close_Text"
+	53	[30]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	54	[32]	SETFIELD 	0 16 17k	; "PsnInFlight" false
+	55	[33]	GETTABUP 	1 0 2	; _ENV "_SP"
+	56	[33]	GETFIELD 	1 1 18	; "VersionUpdateManager"
+	57	[33]	TEST     	1 0
+	58	[33]	JMP      	3	; to 62
+	59	[33]	GETTABUP 	1 0 2	; _ENV "_SP"
+	60	[33]	GETFIELD 	1 1 18	; "VersionUpdateManager"
+	61	[33]	GETFIELD 	1 1 19	; "Authentic"
+	62	[34]	TEST     	1 0
+	63	[34]	JMP      	10	; to 74
+	64	[35]	SELF     	2 1 21k	; "RegisterPSNQuickLoginResultDelegate"
+	65	[36]	MOVE     	4 0
+	66	[36]	GETFIELD 	5 0 22	; "OnPsnQuickLoginResult"
+	67	[35]	CALL     	2 4 2	; 3 in 1 out
+	68	[36]	SETFIELD 	0 20 2	; "PsnResultBindID"
+	69	[37]	SELF     	2 1 24k	; "RegisterHeLoginDelegate"
+	70	[38]	MOVE     	4 0
+	71	[38]	GETFIELD 	5 0 25	; "OnPsnLoginSucceeded"
+	72	[37]	CALL     	2 4 2	; 3 in 1 out
+	73	[38]	SETFIELD 	0 23 2	; "HeLoginBindID"
+	74	[41]	RETURN0  	
+constants (26) for 0000016367177ad0:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"TextBlock_LoginMethodTitle_Text"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"FText"
+	6	S	"TextBlock_LoginMethodBody_Text"
+	7	S	"TextBlock_LoginExist_Text"
+	8	S	"TextBlock_LoginExist_Selected_Text"
+	9	S	"TextBlock_CreateAccout_Text"
+	10	S	"TextBlock_CreateAccout_Selected_Text"
+	11	S	"HorizontalBox_Scroll_Visibility"
+	12	S	"uint8"
+	13	S	"TextBlock_Scroll_Text"
+	14	S	"TextBlock_Select_Text"
+	15	S	"TextBlock_Close_Text"
+	16	S	"PsnInFlight"
+	17	B	false
+	18	S	"VersionUpdateManager"
+	19	S	"Authentic"
+	20	S	"PsnResultBindID"
+	21	S	"RegisterPSNQuickLoginResultDelegate"
+	22	S	"OnPsnQuickLoginResult"
+	23	S	"HeLoginBindID"
+	24	S	"RegisterHeLoginDelegate"
+	25	S	"OnPsnLoginSucceeded"
+locals (2) for 0000016367177ad0:
+	0	self	1	75
+	1	authentic	62	75
+upvalues (1) for 0000016367177ad0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:43,56> (25 instructions at 0000016367177ea0)
+1 param, 5 slots, 1 upvalue, 2 locals, 10 constants, 0 functions
+	1	[44]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[44]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	3	[44]	TEST     	1 0
+	4	[44]	JMP      	3	; to 8
+	5	[44]	GETTABUP 	1 0 0	; _ENV "_SP"
+	6	[44]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	7	[44]	GETFIELD 	1 1 2	; "Authentic"
+	8	[45]	TEST     	1 0
+	9	[45]	JMP      	14	; to 24
+	10	[46]	GETFIELD 	2 0 3	; "PsnResultBindID"
+	11	[46]	TEST     	2 0
+	12	[46]	JMP      	4	; to 17
+	13	[47]	SELF     	2 1 4k	; "UnRegisterPSNQuickLoginResultDelegate"
+	14	[47]	GETFIELD 	4 0 3	; "PsnResultBindID"
+	15	[47]	CALL     	2 3 1	; 2 in 0 out
+	16	[48]	SETFIELD 	0 3 5k	; "PsnResultBindID" nil
+	17	[50]	GETFIELD 	2 0 6	; "HeLoginBindID"
+	18	[50]	TEST     	2 0
+	19	[50]	JMP      	4	; to 24
+	20	[51]	SELF     	2 1 7k	; "UnRegisterHeLoginDelegate"
+	21	[51]	GETFIELD 	4 0 6	; "HeLoginBindID"
+	22	[51]	CALL     	2 3 1	; 2 in 0 out
+	23	[52]	SETFIELD 	0 6 5k	; "HeLoginBindID" nil
+	24	[55]	SETFIELD 	0 8 9k	; "PsnInFlight" false
+	25	[56]	RETURN0  	
+constants (10) for 0000016367177ea0:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"Authentic"
+	3	S	"PsnResultBindID"
+	4	S	"UnRegisterPSNQuickLoginResultDelegate"
+	5	N	nil
+	6	S	"HeLoginBindID"
+	7	S	"UnRegisterHeLoginDelegate"
+	8	S	"PsnInFlight"
+	9	B	false
+locals (2) for 0000016367177ea0:
+	0	self	1	26
+	1	authentic	8	26
+upvalues (1) for 0000016367177ea0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:58,77> (77 instructions at 0000016367178050)
+1 param, 6 slots, 3 upvalues, 1 local, 27 constants, 0 functions
+	1	[59]	SETFIELD 	0 0 1k	; "bNeedPlayCommonOutAnimation" true
+	2	[60]	SELF     	1 0 2k	; "SetPSNQuickLoginButtonsEnabled"
+	3	[60]	LOADTRUE 	3
+	4	[60]	CALL     	1 3 1	; 2 in 0 out
+	5	[61]	SELF     	1 0 3k	; "SetWidgetLuaBindingLocalizedText"
+	6	[61]	LOADK    	3 4	; "TextBlock_LoginMethodTitle_Text"
+	7	[61]	GETTABUP 	4 0 5	; TextID "Title"
+	8	[61]	CALL     	1 4 1	; 3 in 0 out
+	9	[62]	SELF     	1 0 3k	; "SetWidgetLuaBindingLocalizedText"
+	10	[62]	LOADK    	3 6	; "TextBlock_LoginMethodBody_Text"
+	11	[62]	GETTABUP 	4 0 7	; TextID "Subtitle"
+	12	[62]	CALL     	1 4 1	; 3 in 0 out
+	13	[63]	SELF     	1 0 3k	; "SetWidgetLuaBindingLocalizedText"
+	14	[63]	LOADK    	3 8	; "TextBlock_LoginExist_Text"
+	15	[63]	GETTABUP 	4 0 9	; TextID "ExistingAccount"
+	16	[63]	CALL     	1 4 1	; 3 in 0 out
+	17	[64]	SELF     	1 0 3k	; "SetWidgetLuaBindingLocalizedText"
+	18	[64]	LOADK    	3 10	; "TextBlock_CreateAccout_Selected_Text"
+	19	[64]	GETTABUP 	4 0 11	; TextID "CreateAccount"
+	20	[64]	CALL     	1 4 1	; 3 in 0 out
+	21	[65]	SELF     	1 0 3k	; "SetWidgetLuaBindingLocalizedText"
+	22	[65]	LOADK    	3 12	; "TextBlock_LoginExist_Selected_Text"
+	23	[65]	GETTABUP 	4 0 9	; TextID "ExistingAccount"
+	24	[65]	CALL     	1 4 1	; 3 in 0 out
+	25	[66]	SELF     	1 0 3k	; "SetWidgetLuaBindingLocalizedText"
+	26	[66]	LOADK    	3 13	; "TextBlock_CreateAccout_Text"
+	27	[66]	GETTABUP 	4 0 11	; TextID "CreateAccount"
+	28	[66]	CALL     	1 4 1	; 3 in 0 out
+	29	[67]	SELF     	1 0 3k	; "SetWidgetLuaBindingLocalizedText"
+	30	[67]	LOADK    	3 14	; "TextBlock_Scroll_Text"
+	31	[67]	GETTABUP 	4 0 15	; TextID "Scroll"
+	32	[67]	CALL     	1 4 1	; 3 in 0 out
+	33	[68]	SELF     	1 0 3k	; "SetWidgetLuaBindingLocalizedText"
+	34	[68]	LOADK    	3 16	; "TextBlock_Select_Text"
+	35	[68]	GETTABUP 	4 0 17	; TextID "Select"
+	36	[68]	CALL     	1 4 1	; 3 in 0 out
+	37	[69]	SELF     	1 0 3k	; "SetWidgetLuaBindingLocalizedText"
+	38	[69]	LOADK    	3 18	; "TextBlock_Close_Text"
+	39	[69]	GETTABUP 	4 0 19	; TextID "Close"
+	40	[69]	CALL     	1 4 1	; 3 in 0 out
+	41	[70]	SELF     	1 0 20k	; "SetScrollHintVisibility"
+	42	[70]	CALL     	1 2 1	; 1 in 0 out
+	43	[71]	GETTABUP 	1 1 21	; _ENV "_SP"
+	44	[71]	GETFIELD 	1 1 22	; "UIManager"
+	45	[71]	TEST     	1 0
+	46	[71]	JMP      	10	; to 57
+	47	[71]	GETTABUP 	1 1 21	; _ENV "_SP"
+	48	[71]	GETFIELD 	1 1 22	; "UIManager"
+	49	[71]	GETFIELD 	1 1 23	; "ActiveUINavigation"
+	50	[71]	TEST     	1 0
+	51	[71]	JMP      	5	; to 57
+	52	[72]	GETTABUP 	1 1 21	; _ENV "_SP"
+	53	[72]	GETFIELD 	1 1 22	; "UIManager"
+	54	[72]	SELF     	1 1 23k	; "ActiveUINavigation"
+	55	[72]	GETUPVAL 	3 2	; NavigationSource
+	56	[72]	CALL     	1 3 1	; 2 in 0 out
+	57	[74]	GETFIELD 	1 0 24	; "WidgetBP"
+	58	[74]	TEST     	1 0
+	59	[74]	JMP      	17	; to 77
+	60	[74]	GETTABUP 	1 1 21	; _ENV "_SP"
+	61	[74]	GETFIELD 	1 1 22	; "UIManager"
+	62	[74]	TEST     	1 0
+	63	[74]	JMP      	13	; to 77
+	64	[74]	GETTABUP 	1 1 21	; _ENV "_SP"
+	65	[74]	GETFIELD 	1 1 22	; "UIManager"
+	66	[74]	GETFIELD 	1 1 25	; "SwitchFocus"
+	67	[74]	TEST     	1 0
+	68	[74]	JMP      	8	; to 77
+	69	[75]	GETTABUP 	1 1 21	; _ENV "_SP"
+	70	[75]	GETFIELD 	1 1 22	; "UIManager"
+	71	[75]	SELF     	1 1 25k	; "SwitchFocus"
+	72	[75]	GETFIELD 	3 0 24	; "WidgetBP"
+	73	[75]	GETFIELD 	3 3 26	; "SPButton_loginExist"
+	74	[75]	LOADTRUE 	4
+	75	[75]	LOADTRUE 	5
+	76	[75]	CALL     	1 5 1	; 4 in 0 out
+	77	[77]	RETURN0  	
+constants (27) for 0000016367178050:
+	0	S	"bNeedPlayCommonOutAnimation"
+	1	B	true
+	2	S	"SetPSNQuickLoginButtonsEnabled"
+	3	S	"SetWidgetLuaBindingLocalizedText"
+	4	S	"TextBlock_LoginMethodTitle_Text"
+	5	S	"Title"
+	6	S	"TextBlock_LoginMethodBody_Text"
+	7	S	"Subtitle"
+	8	S	"TextBlock_LoginExist_Text"
+	9	S	"ExistingAccount"
+	10	S	"TextBlock_CreateAccout_Selected_Text"
+	11	S	"CreateAccount"
+	12	S	"TextBlock_LoginExist_Selected_Text"
+	13	S	"TextBlock_CreateAccout_Text"
+	14	S	"TextBlock_Scroll_Text"
+	15	S	"Scroll"
+	16	S	"TextBlock_Select_Text"
+	17	S	"Select"
+	18	S	"TextBlock_Close_Text"
+	19	S	"Close"
+	20	S	"SetScrollHintVisibility"
+	21	S	"_SP"
+	22	S	"UIManager"
+	23	S	"ActiveUINavigation"
+	24	S	"WidgetBP"
+	25	S	"SwitchFocus"
+	26	S	"SPButton_loginExist"
+locals (1) for 0000016367178050:
+	0	self	1	78
+upvalues (3) for 0000016367178050:
+	0	TextID	1	2
+	1	_ENV	0	0
+	2	NavigationSource	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:79,81> (2 instructions at 0000016367179400)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[80]	SETFIELD 	0 0 1k	; "PsnInFlight" false
+	2	[81]	RETURN0  	
+constants (2) for 0000016367179400:
+	0	S	"PsnInFlight"
+	1	B	false
+locals (1) for 0000016367179400:
+	0	self	1	3
+upvalues (0) for 0000016367179400:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:83,91> (30 instructions at 0000016367179490)
+1 param, 7 slots, 1 upvalue, 3 locals, 10 constants, 0 functions
+	1	[84]	GETFIELD 	1 0 0	; "WidgetBP"
+	2	[84]	TEST     	1 0
+	3	[84]	JMP      	2	; to 6
+	4	[84]	GETFIELD 	1 0 0	; "WidgetBP"
+	5	[84]	GETFIELD 	1 1 1	; "ScrollBox_LoginMethod"
+	6	[85]	EQK      	1 2 1	; nil
+	7	[85]	JMP      	7	; to 15
+	8	[86]	GETFIELD 	2 1 3	; "GetViewFraction"
+	9	[86]	EQK      	2 2 1	; nil
+	10	[86]	JMP      	4	; to 15
+	11	[87]	SELF     	2 1 3k	; "GetViewFraction"
+	12	[87]	CALL     	2 2 2	; 1 in 1 out
+	13	[87]	LTI      	2 1 1
+	14	[87]	JMP      	1	; to 16
+	15	[87]	LFALSESKIP	2
+	16	[87]	LOADTRUE 	2
+	17	[88]	SELF     	3 0 4k	; "SetWidgetLuaBindingValue"
+	18	[89]	LOADK    	5 5	; "HorizontalBox_Scroll_Visibility"
+	19	[90]	TEST     	2 0
+	20	[90]	JMP      	5	; to 26
+	21	[90]	GETTABUP 	6 0 6	; _ENV "UE"
+	22	[90]	GETFIELD 	6 6 7	; "ESlateVisibility"
+	23	[90]	GETFIELD 	6 6 8	; "SelfHitTestInvisible"
+	24	[90]	TEST     	6 1
+	25	[90]	JMP      	3	; to 29
+	26	[90]	GETTABUP 	6 0 6	; _ENV "UE"
+	27	[90]	GETFIELD 	6 6 7	; "ESlateVisibility"
+	28	[90]	GETFIELD 	6 6 9	; "Collapsed"
+	29	[88]	CALL     	3 4 1	; 3 in 0 out
+	30	[91]	RETURN0  	
+constants (10) for 0000016367179490:
+	0	S	"WidgetBP"
+	1	S	"ScrollBox_LoginMethod"
+	2	N	nil
+	3	S	"GetViewFraction"
+	4	S	"SetWidgetLuaBindingValue"
+	5	S	"HorizontalBox_Scroll_Visibility"
+	6	S	"UE"
+	7	S	"ESlateVisibility"
+	8	S	"SelfHitTestInvisible"
+	9	S	"Collapsed"
+locals (3) for 0000016367179490:
+	0	self	1	31
+	1	scrollBox	6	31
+	2	isScrollable	17	31
+upvalues (1) for 0000016367179490:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:93,97> (7 instructions at 000001636717d070)
+1 param, 3 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[94]	GETFIELD 	1 0 0	; "ParentSubModule"
+	2	[94]	TEST     	1 0
+	3	[94]	JMP      	3	; to 7
+	4	[95]	GETFIELD 	1 0 0	; "ParentSubModule"
+	5	[95]	SELF     	1 1 1k	; "CloseAllPSNBindWidgets"
+	6	[95]	CALL     	1 2 1	; 1 in 0 out
+	7	[97]	RETURN0  	
+constants (2) for 000001636717d070:
+	0	S	"ParentSubModule"
+	1	S	"CloseAllPSNBindWidgets"
+locals (1) for 000001636717d070:
+	0	self	1	8
+upvalues (0) for 000001636717d070:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:99,103> (8 instructions at 000001636717d100)
+1 param, 4 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[100]	GETFIELD 	1 0 0	; "ParentSubModule"
+	2	[100]	TEST     	1 0
+	3	[100]	JMP      	4	; to 8
+	4	[101]	GETFIELD 	1 0 0	; "ParentSubModule"
+	5	[101]	SELF     	1 1 1k	; "OpenPSNBindPage"
+	6	[101]	LOADK    	3 2	; "UMG_PSNBind_Login"
+	7	[101]	CALL     	1 3 1	; 2 in 0 out
+	8	[103]	RETURN0  	
+constants (3) for 000001636717d100:
+	0	S	"ParentSubModule"
+	1	S	"OpenPSNBindPage"
+	2	S	"UMG_PSNBind_Login"
+locals (1) for 000001636717d100:
+	0	self	1	9
+upvalues (0) for 000001636717d100:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:105,118> (34 instructions at 000001636717d190)
+1 param, 7 slots, 2 upvalues, 1 local, 17 constants, 0 functions
+	1	[106]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[106]	GETFIELD 	1 1 1	; "UIManager"
+	3	[106]	EQK      	1 2 1	; nil
+	4	[106]	JMP      	4	; to 9
+	5	[106]	GETTABUP 	1 0 0	; _ENV "_SP"
+	6	[106]	GETFIELD 	1 1 3	; "MultiLanguageManager"
+	7	[106]	EQK      	1 2 0	; nil
+	8	[106]	JMP      	1	; to 10
+	9	[107]	RETURN0  	
+	10	[110]	GETTABUP 	1 0 0	; _ENV "_SP"
+	11	[110]	GETFIELD 	1 1 1	; "UIManager"
+	12	[110]	SELF     	1 1 4k	; "ShowCommonDialogWidget_Hover"
+	13	[110]	NEWTABLE 	3 4 0	; 0
+	14	[110]	EXTRAARG 	0
+	15	[111]	GETTABUP 	4 0 0	; _ENV "_SP"
+	16	[111]	GETFIELD 	4 4 3	; "MultiLanguageManager"
+	17	[111]	SELF     	4 4 6k	; "TryGetLocalizedText"
+	18	[111]	LOADK    	6 7	; 1010000050
+	19	[111]	CALL     	4 3 2	; 2 in 1 out
+	20	[111]	SETFIELD 	3 5 4	; "title"
+	21	[112]	GETTABUP 	4 0 0	; _ENV "_SP"
+	22	[112]	GETFIELD 	4 4 3	; "MultiLanguageManager"
+	23	[112]	SELF     	4 4 6k	; "TryGetLocalizedText"
+	24	[112]	GETTABUP 	6 1 9	; TextID "CreateAccountConfirm"
+	25	[112]	CALL     	4 3 2	; 2 in 1 out
+	26	[112]	SETFIELD 	3 8 4	; "content"
+	27	[113]	GETFIELD 	4 0 11	; "OnCreateAccountConfirmed"
+	28	[113]	SETFIELD 	3 10 4	; "confirmCallBack"
+	29	[114]	GETFIELD 	4 0 13	; "OnCreateAccountCancelled"
+	30	[114]	SETFIELD 	3 12 4	; "cancelCallBack"
+	31	[115]	SETFIELD 	3 14 0	; "luaObject"
+	32	[116]	SETFIELD 	3 15 16k	; "isNotShowClose" true
+	33	[110]	CALL     	1 3 1	; 2 in 0 out
+	34	[118]	RETURN0  	
+constants (17) for 000001636717d190:
+	0	S	"_SP"
+	1	S	"UIManager"
+	2	N	nil
+	3	S	"MultiLanguageManager"
+	4	S	"ShowCommonDialogWidget_Hover"
+	5	S	"title"
+	6	S	"TryGetLocalizedText"
+	7	I	1010000050
+	8	S	"content"
+	9	S	"CreateAccountConfirm"
+	10	S	"confirmCallBack"
+	11	S	"OnCreateAccountConfirmed"
+	12	S	"cancelCallBack"
+	13	S	"OnCreateAccountCancelled"
+	14	S	"luaObject"
+	15	S	"isNotShowClose"
+	16	B	true
+locals (1) for 000001636717d190:
+	0	self	1	35
+upvalues (2) for 000001636717d190:
+	0	_ENV	0	0
+	1	TextID	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:120,123> (7 instructions at 000001636717dbe0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[121]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[121]	GETFIELD 	1 1 1	; "UWidgetBlueprintLibrary"
+	3	[121]	GETFIELD 	1 1 2	; "SetFocusToGameViewport"
+	4	[121]	CALL     	1 1 1	; 0 in 0 out
+	5	[122]	SELF     	1 0 3k	; "OnPsnQuickLogin"
+	6	[122]	CALL     	1 2 1	; 1 in 0 out
+	7	[123]	RETURN0  	
+constants (4) for 000001636717dbe0:
+	0	S	"UE"
+	1	S	"UWidgetBlueprintLibrary"
+	2	S	"SetFocusToGameViewport"
+	3	S	"OnPsnQuickLogin"
+locals (1) for 000001636717dbe0:
+	0	self	1	8
+upvalues (1) for 000001636717dbe0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:125,127> (5 instructions at 000001636717e700)
+1 param, 2 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[126]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[126]	GETFIELD 	1 1 1	; "UWidgetBlueprintLibrary"
+	3	[126]	GETFIELD 	1 1 2	; "SetFocusToGameViewport"
+	4	[126]	CALL     	1 1 1	; 0 in 0 out
+	5	[127]	RETURN0  	
+constants (3) for 000001636717e700:
+	0	S	"UE"
+	1	S	"UWidgetBlueprintLibrary"
+	2	S	"SetFocusToGameViewport"
+locals (1) for 000001636717e700:
+	0	self	1	6
+upvalues (1) for 000001636717e700:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:129,139> (23 instructions at 000001636717e430)
+2 params, 5 slots, 0 upvalues, 2 locals, 5 constants, 0 functions
+	1	[130]	GETFIELD 	2 0 0	; "WidgetBP"
+	2	[130]	EQK      	2 1 0	; nil
+	3	[130]	JMP      	1	; to 5
+	4	[131]	RETURN0  	
+	5	[133]	GETFIELD 	2 0 0	; "WidgetBP"
+	6	[133]	GETFIELD 	2 2 2	; "SPButton_loginExist"
+	7	[133]	TEST     	2 0
+	8	[133]	JMP      	5	; to 14
+	9	[134]	GETFIELD 	2 0 0	; "WidgetBP"
+	10	[134]	GETFIELD 	2 2 2	; "SPButton_loginExist"
+	11	[134]	SELF     	2 2 3k	; "SetIsEnabled"
+	12	[134]	MOVE     	4 1
+	13	[134]	CALL     	2 3 1	; 2 in 0 out
+	14	[136]	GETFIELD 	2 0 0	; "WidgetBP"
+	15	[136]	GETFIELD 	2 2 4	; "SPButton_CreateAccount"
+	16	[136]	TEST     	2 0
+	17	[136]	JMP      	5	; to 23
+	18	[137]	GETFIELD 	2 0 0	; "WidgetBP"
+	19	[137]	GETFIELD 	2 2 4	; "SPButton_CreateAccount"
+	20	[137]	SELF     	2 2 3k	; "SetIsEnabled"
+	21	[137]	MOVE     	4 1
+	22	[137]	CALL     	2 3 1	; 2 in 0 out
+	23	[139]	RETURN0  	
+constants (5) for 000001636717e430:
+	0	S	"WidgetBP"
+	1	N	nil
+	2	S	"SPButton_loginExist"
+	3	S	"SetIsEnabled"
+	4	S	"SPButton_CreateAccount"
+locals (2) for 000001636717e430:
+	0	self	1	24
+	1	enabled	1	24
+upvalues (0) for 000001636717e430:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:141,153> (42 instructions at 000001636717df20)
+2 params, 7 slots, 1 upvalue, 2 locals, 13 constants, 0 functions
+	1	[142]	SETFIELD 	0 0 1	; "PsnInFlight"
+	2	[144]	NOT      	2 1
+	3	[144]	SETFIELD 	0 1 2	; "bNeedPlayCommonOutAnimation"
+	4	[145]	SELF     	2 0 2k	; "SetPSNQuickLoginButtonsEnabled"
+	5	[145]	NOT      	4 1
+	6	[145]	CALL     	2 3 1	; 2 in 0 out
+	7	[147]	GETFIELD 	2 0 3	; "WidgetBP"
+	8	[147]	TEST     	2 0
+	9	[147]	JMP      	32	; to 42
+	10	[148]	GETFIELD 	2 0 3	; "WidgetBP"
+	11	[148]	SELF     	2 2 4k	; "SetVisibility"
+	12	[148]	TEST     	1 0
+	13	[148]	JMP      	5	; to 19
+	14	[148]	GETTABUP 	4 0 5	; _ENV "UE"
+	15	[148]	GETFIELD 	4 4 6	; "ESlateVisibility"
+	16	[148]	GETFIELD 	4 4 7	; "Hidden"
+	17	[148]	TEST     	4 1
+	18	[148]	JMP      	3	; to 22
+	19	[148]	GETTABUP 	4 0 5	; _ENV "UE"
+	20	[148]	GETFIELD 	4 4 6	; "ESlateVisibility"
+	21	[148]	GETFIELD 	4 4 8	; "SelfHitTestInvisible"
+	22	[148]	CALL     	2 3 1	; 2 in 0 out
+	23	[149]	TEST     	1 1
+	24	[149]	JMP      	17	; to 42
+	25	[149]	GETTABUP 	2 0 9	; _ENV "_SP"
+	26	[149]	GETFIELD 	2 2 10	; "UIManager"
+	27	[149]	TEST     	2 0
+	28	[149]	JMP      	13	; to 42
+	29	[149]	GETTABUP 	2 0 9	; _ENV "_SP"
+	30	[149]	GETFIELD 	2 2 10	; "UIManager"
+	31	[149]	GETFIELD 	2 2 11	; "SwitchFocus"
+	32	[149]	TEST     	2 0
+	33	[149]	JMP      	8	; to 42
+	34	[150]	GETTABUP 	2 0 9	; _ENV "_SP"
+	35	[150]	GETFIELD 	2 2 10	; "UIManager"
+	36	[150]	SELF     	2 2 11k	; "SwitchFocus"
+	37	[150]	GETFIELD 	4 0 3	; "WidgetBP"
+	38	[150]	GETFIELD 	4 4 12	; "SPButton_CreateAccount"
+	39	[150]	LOADTRUE 	5
+	40	[150]	LOADTRUE 	6
+	41	[150]	CALL     	2 5 1	; 4 in 0 out
+	42	[153]	RETURN0  	
+constants (13) for 000001636717df20:
+	0	S	"PsnInFlight"
+	1	S	"bNeedPlayCommonOutAnimation"
+	2	S	"SetPSNQuickLoginButtonsEnabled"
+	3	S	"WidgetBP"
+	4	S	"SetVisibility"
+	5	S	"UE"
+	6	S	"ESlateVisibility"
+	7	S	"Hidden"
+	8	S	"SelfHitTestInvisible"
+	9	S	"_SP"
+	10	S	"UIManager"
+	11	S	"SwitchFocus"
+	12	S	"SPButton_CreateAccount"
+locals (2) for 000001636717df20:
+	0	self	1	43
+	1	inFlight	1	43
+upvalues (1) for 000001636717df20:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:155,171> (39 instructions at 000001636717de00)
+1 param, 5 slots, 1 upvalue, 2 locals, 13 constants, 0 functions
+	1	[156]	GETFIELD 	1 0 0	; "PsnInFlight"
+	2	[156]	TEST     	1 0
+	3	[156]	JMP      	1	; to 5
+	4	[157]	RETURN0  	
+	5	[160]	GETTABUP 	1 0 1	; _ENV "_SP"
+	6	[160]	GETFIELD 	1 1 2	; "VersionUpdateManager"
+	7	[160]	TEST     	1 0
+	8	[160]	JMP      	3	; to 12
+	9	[160]	GETTABUP 	1 0 1	; _ENV "_SP"
+	10	[160]	GETFIELD 	1 1 2	; "VersionUpdateManager"
+	11	[160]	GETFIELD 	1 1 3	; "Authentic"
+	12	[161]	EQK      	1 4 1	; nil
+	13	[161]	JMP      	3	; to 17
+	14	[161]	GETFIELD 	2 1 5	; "HeLogin"
+	15	[161]	EQK      	2 4 0	; nil
+	16	[161]	JMP      	6	; to 23
+	17	[162]	GETTABUP 	2 0 1	; _ENV "_SP"
+	18	[162]	GETFIELD 	2 2 6	; "Logger"
+	19	[162]	GETFIELD 	2 2 7	; "LogError"
+	20	[162]	LOADK    	3 8	; "[PSNBind.LoginMethod] PSN quick login unavailable"
+	21	[162]	CALL     	2 2 1	; 1 in 0 out
+	22	[163]	RETURN0  	
+	23	[166]	SELF     	2 0 9k	; "SetPSNQuickLoginInFlight"
+	24	[166]	LOADTRUE 	4
+	25	[166]	CALL     	2 3 1	; 2 in 0 out
+	26	[167]	GETTABUP 	2 0 1	; _ENV "_SP"
+	27	[167]	GETFIELD 	2 2 6	; "Logger"
+	28	[167]	GETFIELD 	2 2 10	; "Log"
+	29	[167]	LOADK    	3 11	; "[PSNBind.LoginMethod] OnPsnQuickLogin -> Authentic HeLogin(psn)"
+	30	[167]	CALL     	2 2 1	; 1 in 0 out
+	31	[168]	SELF     	2 1 5k	; "HeLogin"
+	32	[168]	LOADK    	4 12	; "psn"
+	33	[168]	CALL     	2 3 2	; 2 in 1 out
+	34	[168]	TEST     	2 1
+	35	[168]	JMP      	3	; to 39
+	36	[169]	SELF     	2 0 9k	; "SetPSNQuickLoginInFlight"
+	37	[169]	LOADFALSE	4
+	38	[169]	CALL     	2 3 1	; 2 in 0 out
+	39	[171]	RETURN0  	
+constants (13) for 000001636717de00:
+	0	S	"PsnInFlight"
+	1	S	"_SP"
+	2	S	"VersionUpdateManager"
+	3	S	"Authentic"
+	4	N	nil
+	5	S	"HeLogin"
+	6	S	"Logger"
+	7	S	"LogError"
+	8	S	"[PSNBind.LoginMethod] PSN quick login unavailable"
+	9	S	"SetPSNQuickLoginInFlight"
+	10	S	"Log"
+	11	S	"[PSNBind.LoginMethod] OnPsnQuickLogin -> Authentic HeLogin(psn)"
+	12	S	"psn"
+locals (2) for 000001636717de00:
+	0	self	1	40
+	1	authentic	12	40
+upvalues (1) for 000001636717de00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:174,184> (15 instructions at 000001636717e670)
+1 param, 3 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[175]	GETFIELD 	1 0 0	; "PsnInFlight"
+	2	[175]	TEST     	1 1
+	3	[175]	JMP      	1	; to 5
+	4	[176]	RETURN0  	
+	5	[178]	SETFIELD 	0 0 1k	; "PsnInFlight" false
+	6	[180]	GETFIELD 	1 0 2	; "ParentSubModule"
+	7	[180]	TEST     	1 0
+	8	[180]	JMP      	6	; to 15
+	9	[181]	GETFIELD 	1 0 2	; "ParentSubModule"
+	10	[181]	SELF     	1 1 3k	; "SetPrivacyPolicyAgreed"
+	11	[181]	CALL     	1 2 1	; 1 in 0 out
+	12	[182]	GETFIELD 	1 0 2	; "ParentSubModule"
+	13	[182]	SELF     	1 1 4k	; "CloseAllPSNBindWidgets"
+	14	[182]	CALL     	1 2 1	; 1 in 0 out
+	15	[184]	RETURN0  	
+constants (5) for 000001636717e670:
+	0	S	"PsnInFlight"
+	1	B	false
+	2	S	"ParentSubModule"
+	3	S	"SetPrivacyPolicyAgreed"
+	4	S	"CloseAllPSNBindWidgets"
+locals (1) for 000001636717e670:
+	0	self	1	16
+upvalues (0) for 000001636717e670:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:186,199> (27 instructions at 000001636717dfb0)
+3 params, 9 slots, 1 upvalue, 3 locals, 9 constants, 0 functions
+	1	[187]	GETFIELD 	3 0 0	; "PsnInFlight"
+	2	[187]	TEST     	3 1
+	3	[187]	JMP      	1	; to 5
+	4	[188]	RETURN0  	
+	5	[191]	EQI      	1 10 0
+	6	[191]	JMP      	1	; to 8
+	7	[192]	RETURN0  	
+	8	[195]	SELF     	3 0 1k	; "SetPSNQuickLoginInFlight"
+	9	[195]	LOADFALSE	5
+	10	[195]	CALL     	3 3 1	; 2 in 0 out
+	11	[196]	EQI      	1 1 1
+	12	[196]	JMP      	14	; to 27
+	13	[197]	GETTABUP 	3 0 2	; _ENV "_SP"
+	14	[197]	GETFIELD 	3 3 3	; "Logger"
+	15	[197]	GETFIELD 	3 3 4	; "LogWarn"
+	16	[197]	GETTABUP 	4 0 5	; _ENV "string"
+	17	[197]	GETFIELD 	4 4 6	; "format"
+	18	[197]	LOADK    	5 7	; "[PSNBind.LoginMethod] PSN quick login result state=%s info=%s"
+	19	[197]	GETTABUP 	6 0 8	; _ENV "tostring"
+	20	[197]	MOVE     	7 1
+	21	[197]	CALL     	6 2 2	; 1 in 1 out
+	22	[197]	GETTABUP 	7 0 8	; _ENV "tostring"
+	23	[197]	MOVE     	8 2
+	24	[197]	CALL     	7 2 0	; 1 in all out
+	25	[197]	CALL     	4 0 0	; all in all out
+	26	[197]	CALL     	3 0 1	; all in 0 out
+	27	[199]	RETURN0  	
+constants (9) for 000001636717dfb0:
+	0	S	"PsnInFlight"
+	1	S	"SetPSNQuickLoginInFlight"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"string"
+	6	S	"format"
+	7	S	"[PSNBind.LoginMethod] PSN quick login result state=%s info=%s"
+	8	S	"tostring"
+locals (3) for 000001636717dfb0:
+	0	self	1	28
+	1	state	1	28
+	2	info	1	28
+upvalues (1) for 000001636717dfb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:201,203> (3 instructions at 000001636717e4c0)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[202]	SELF     	1 0 0k	; "SetScrollHintVisibility"
+	2	[202]	CALL     	1 2 1	; 1 in 0 out
+	3	[203]	RETURN0  	
+constants (1) for 000001636717e4c0:
+	0	S	"SetScrollHintVisibility"
+locals (1) for 000001636717e4c0:
+	0	self	1	4
+upvalues (0) for 000001636717e4c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:205,207> (3 instructions at 000001636717e5e0)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[206]	SELF     	1 0 0k	; "SetScrollHintVisibility"
+	2	[206]	CALL     	1 2 1	; 1 in 0 out
+	3	[207]	RETURN0  	
+constants (1) for 000001636717e5e0:
+	0	S	"SetScrollHintVisibility"
+locals (1) for 000001636717e5e0:
+	0	self	1	4
+upvalues (0) for 000001636717e5e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:209,211> (3 instructions at 000001636717e820)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[210]	SELF     	1 0 0k	; "ShowLoginPage"
+	2	[210]	CALL     	1 2 1	; 1 in 0 out
+	3	[211]	RETURN0  	
+constants (1) for 000001636717e820:
+	0	S	"ShowLoginPage"
+locals (1) for 000001636717e820:
+	0	self	1	4
+upvalues (0) for 000001636717e820:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:213,215> (3 instructions at 000001636717e550)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[214]	SELF     	1 0 0k	; "ShowCreateAccountConfirmDialog"
+	2	[214]	CALL     	1 2 1	; 1 in 0 out
+	3	[215]	RETURN0  	
+constants (1) for 000001636717e550:
+	0	S	"ShowCreateAccountConfirmDialog"
+locals (1) for 000001636717e550:
+	0	self	1	4
+upvalues (0) for 000001636717e550:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_LoginMethod.lua:216,230> (24 instructions at 000001636717e9d0)
+3 params, 6 slots, 1 upvalue, 4 locals, 7 constants, 0 functions
+	1	[217]	TEST     	1 1
+	2	[217]	JMP      	2	; to 5
+	3	[218]	LOADFALSE	3
+	4	[218]	RETURN1  	3
+	5	[220]	GETFIELD 	3 0 0	; "PsnInFlight"
+	6	[220]	TEST     	3 0
+	7	[220]	JMP      	2	; to 10
+	8	[221]	LOADTRUE 	3
+	9	[221]	RETURN1  	3
+	10	[224]	GETTABUP 	3 0 1	; _ENV "_SP"
+	11	[224]	GETFIELD 	3 3 2	; "DataManager"
+	12	[224]	GETFIELD 	3 3 3	; "DataEnumTypeConfig"
+	13	[224]	GETFIELD 	3 3 4	; "InputLogicKey"
+	14	[225]	GETFIELD 	4 2 4	; "InputLogicKey"
+	15	[225]	GETFIELD 	5 3 5	; "LK_Gamepad_B"
+	16	[225]	EQ       	4 5 0
+	17	[225]	JMP      	4	; to 22
+	18	[226]	SELF     	4 0 6k	; "ClosePanel"
+	19	[226]	CALL     	4 2 1	; 1 in 0 out
+	20	[227]	LOADTRUE 	4
+	21	[227]	RETURN1  	4
+	22	[229]	LOADFALSE	4
+	23	[229]	RETURN1  	4
+	24	[230]	RETURN0  	
+constants (7) for 000001636717e9d0:
+	0	S	"PsnInFlight"
+	1	S	"_SP"
+	2	S	"DataManager"
+	3	S	"DataEnumTypeConfig"
+	4	S	"InputLogicKey"
+	5	S	"LK_Gamepad_B"
+	6	S	"ClosePanel"
+locals (4) for 000001636717e9d0:
+	0	self	1	25
+	1	bIsTrigger	1	25
+	2	UIInputEvent	1	25
+	3	inputKeys	14	25
+upvalues (1) for 000001636717e9d0:
+	0	_ENV	0	0

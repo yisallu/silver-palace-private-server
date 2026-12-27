@@ -1,0 +1,293 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:0,0> (51 instructions at 000001dbad2f7270)
+0+ params, 3 slots, 1 upvalue, 1 local, 25 constants, 13 functions
+	1	[1]	VARARGPREP	0
+	2	[3]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[3]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[3]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[3]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[3]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[3]	GETFIELD 	1 1 4	; "SubModuleBase_UI"
+	8	[3]	CALL     	0 2 2	; 1 in 1 out
+	9	[5]	GETTABUP 	1 0 0	; _ENV "_SP"
+	10	[5]	GETFIELD 	1 1 1	; "MakeClass"
+	11	[5]	LOADK    	2 6	; "/Module/MainModule_LoginV1/SM_LoginV1_LoginV1/SMC_LoginV1_LoginV1"
+	12	[5]	CALL     	1 2 2	; 1 in 1 out
+	13	[5]	SELF     	1 1 7k	; "New"
+	14	[5]	CALL     	1 2 2	; 1 in 1 out
+	15	[5]	SETFIELD 	0 5 1	; "SubModuleConfig"
+	16	[6]	GETTABUP 	1 0 0	; _ENV "_SP"
+	17	[6]	GETFIELD 	1 1 1	; "MakeClass"
+	18	[6]	LOADK    	2 9	; "Module/MainModule_LoginV1/SM_LoginV1_LoginV1/SL_LV1_LoginV1"
+	19	[6]	CALL     	1 2 2	; 1 in 1 out
+	20	[6]	SELF     	1 1 7k	; "New"
+	21	[6]	CALL     	1 2 2	; 1 in 1 out
+	22	[6]	SETFIELD 	0 8 1	; "SystemListConfig"
+	23	[8]	SETFIELD 	0 10 11k	; "LoginPlayingID" 0
+	24	[14]	CLOSURE  	1 0	; 000001dbad2f8940
+	25	[12]	SETFIELD 	0 12 1	; "OnInitialize"
+	26	[18]	CLOSURE  	1 1	; 000001dbad2f8a40
+	27	[16]	SETFIELD 	0 13 1	; "OnSubModuleWaitingOver"
+	28	[21]	CLOSURE  	1 2	; 000001dbad2f8ad0
+	29	[20]	SETFIELD 	0 14 1	; "OnConstruct"
+	30	[24]	CLOSURE  	1 3	; 000001dbad2f8b60
+	31	[23]	SETFIELD 	0 15 1	; "OnSubModuleActive"
+	32	[30]	CLOSURE  	1 4	; 000001dbad2f8c30
+	33	[26]	SETFIELD 	0 16 1	; "OnUnInitialize"
+	34	[36]	CLOSURE  	1 5	; 000001dbad2f8d20
+	35	[34]	SETFIELD 	0 17 1	; "NeedAutoTickSystem"
+	36	[40]	CLOSURE  	1 6	; 000001dbad2f8dd0
+	37	[38]	SETFIELD 	0 18 1	; "StartHotUpdate"
+	38	[44]	CLOSURE  	1 7	; 000001dbad2f8e80
+	39	[42]	SETFIELD 	0 19 1	; "EndHotUpdate"
+	40	[51]	CLOSURE  	1 8	; 000001dbad2f8f30
+	41	[49]	SETFIELD 	0 20 1	; "OpenLoginOutPopup"
+	42	[56]	CLOSURE  	1 9	; 000001dbad2fbdd0
+	43	[54]	SETFIELD 	0 21 1	; "CloseLoginOutPopup"
+	44	[61]	CLOSURE  	1 10	; 000001dbad2fc370
+	45	[59]	SETFIELD 	0 22 1	; "OpenLimitAge"
+	46	[66]	CLOSURE  	1 11	; 000001dbad2fb830
+	47	[64]	SETFIELD 	0 23 1	; "CloseLimitAge"
+	48	[75]	CLOSURE  	1 12	; 000001dbad2fb950
+	49	[68]	SETFIELD 	0 24 1	; "OnOpenDialog"
+	50	[79]	RETURN   	0 2 1	; 1 out
+	51	[79]	RETURN   	1 1 1	; 0 out
+constants (25) for 000001dbad2f7270:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleBase_UI"
+	5	S	"SubModuleConfig"
+	6	S	"/Module/MainModule_LoginV1/SM_LoginV1_LoginV1/SMC_LoginV1_LoginV1"
+	7	S	"New"
+	8	S	"SystemListConfig"
+	9	S	"Module/MainModule_LoginV1/SM_LoginV1_LoginV1/SL_LV1_LoginV1"
+	10	S	"LoginPlayingID"
+	11	I	0
+	12	S	"OnInitialize"
+	13	S	"OnSubModuleWaitingOver"
+	14	S	"OnConstruct"
+	15	S	"OnSubModuleActive"
+	16	S	"OnUnInitialize"
+	17	S	"NeedAutoTickSystem"
+	18	S	"StartHotUpdate"
+	19	S	"EndHotUpdate"
+	20	S	"OpenLoginOutPopup"
+	21	S	"CloseLoginOutPopup"
+	22	S	"OpenLimitAge"
+	23	S	"CloseLimitAge"
+	24	S	"OnOpenDialog"
+locals (1) for 000001dbad2f7270:
+	0	SM_LoginV1_LoginV1	9	52
+upvalues (1) for 000001dbad2f7270:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:12,14> (9 instructions at 000001dbad2f8940)
+2 params, 6 slots, 1 upvalue, 2 locals, 6 constants, 0 functions
+	1	[13]	GETTABUP 	2 0 1	; _ENV "_SP"
+	2	[13]	GETFIELD 	2 2 2	; "VersionUpdateManager"
+	3	[13]	GETFIELD 	2 2 3	; "Authentic"
+	4	[13]	SELF     	2 2 4k	; "RegisterOpenDialogDelegate"
+	5	[13]	MOVE     	4 0
+	6	[13]	GETFIELD 	5 0 5	; "OnOpenDialog"
+	7	[13]	CALL     	2 4 2	; 3 in 1 out
+	8	[13]	SETFIELD 	0 0 2	; "OpenDialogBindId"
+	9	[14]	RETURN0  	
+constants (6) for 000001dbad2f8940:
+	0	S	"OpenDialogBindId"
+	1	S	"_SP"
+	2	S	"VersionUpdateManager"
+	3	S	"Authentic"
+	4	S	"RegisterOpenDialogDelegate"
+	5	S	"OnOpenDialog"
+locals (2) for 000001dbad2f8940:
+	0	self	1	10
+	1	MainModuleConfig	1	10
+upvalues (1) for 000001dbad2f8940:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:16,18> (1 instruction at 000001dbad2f8a40)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[18]	RETURN0  	
+constants (0) for 000001dbad2f8a40:
+locals (1) for 000001dbad2f8a40:
+	0	self	1	2
+upvalues (0) for 000001dbad2f8a40:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:20,21> (1 instruction at 000001dbad2f8ad0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[21]	RETURN0  	
+constants (0) for 000001dbad2f8ad0:
+locals (1) for 000001dbad2f8ad0:
+	0	self	1	2
+upvalues (0) for 000001dbad2f8ad0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:23,24> (1 instruction at 000001dbad2f8b60)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[24]	RETURN0  	
+constants (0) for 000001dbad2f8b60:
+locals (1) for 000001dbad2f8b60:
+	0	self	1	2
+upvalues (0) for 000001dbad2f8b60:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:26,30> (10 instructions at 000001dbad2f8c30)
+1 param, 4 slots, 1 upvalue, 1 local, 5 constants, 0 functions
+	1	[27]	GETFIELD 	1 0 0	; "OpenDialogBindId"
+	2	[27]	TEST     	1 0
+	3	[27]	JMP      	6	; to 10
+	4	[28]	GETTABUP 	1 0 1	; _ENV "_SP"
+	5	[28]	GETFIELD 	1 1 2	; "VersionUpdateManager"
+	6	[28]	GETFIELD 	1 1 3	; "Authentic"
+	7	[28]	SELF     	1 1 4k	; "UnRegisterOpenDialogDelegate"
+	8	[28]	GETFIELD 	3 0 0	; "OpenDialogBindId"
+	9	[28]	CALL     	1 3 1	; 2 in 0 out
+	10	[30]	RETURN0  	
+constants (5) for 000001dbad2f8c30:
+	0	S	"OpenDialogBindId"
+	1	S	"_SP"
+	2	S	"VersionUpdateManager"
+	3	S	"Authentic"
+	4	S	"UnRegisterOpenDialogDelegate"
+locals (1) for 000001dbad2f8c30:
+	0	self	1	11
+upvalues (1) for 000001dbad2f8c30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:34,36> (3 instructions at 000001dbad2f8d20)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[35]	LOADTRUE 	1
+	2	[35]	RETURN1  	1
+	3	[36]	RETURN0  	
+constants (0) for 000001dbad2f8d20:
+locals (1) for 000001dbad2f8d20:
+	0	self	1	4
+upvalues (0) for 000001dbad2f8d20:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:38,40> (5 instructions at 000001dbad2f8dd0)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[39]	GETFIELD 	1 0 0	; "SubSystems"
+	2	[39]	GETFIELD 	1 1 1	; "HotUpdateSystemV1"
+	3	[39]	SELF     	1 1 2k	; "StartHotUpdate"
+	4	[39]	CALL     	1 2 1	; 1 in 0 out
+	5	[40]	RETURN0  	
+constants (3) for 000001dbad2f8dd0:
+	0	S	"SubSystems"
+	1	S	"HotUpdateSystemV1"
+	2	S	"StartHotUpdate"
+locals (1) for 000001dbad2f8dd0:
+	0	self	1	6
+upvalues (0) for 000001dbad2f8dd0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:42,44> (5 instructions at 000001dbad2f8e80)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[43]	GETFIELD 	1 0 0	; "SubSystems"
+	2	[43]	GETFIELD 	1 1 1	; "HotUpdateSystemV1"
+	3	[43]	SELF     	1 1 2k	; "EndHotUpdate"
+	4	[43]	CALL     	1 2 1	; 1 in 0 out
+	5	[44]	RETURN0  	
+constants (3) for 000001dbad2f8e80:
+	0	S	"SubSystems"
+	1	S	"HotUpdateSystemV1"
+	2	S	"EndHotUpdate"
+locals (1) for 000001dbad2f8e80:
+	0	self	1	6
+upvalues (0) for 000001dbad2f8e80:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:49,51> (6 instructions at 000001dbad2f8f30)
+1 param, 4 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[50]	SELF     	1 0 0k	; "GetViewModel"
+	2	[50]	CALL     	1 2 2	; 1 in 1 out
+	3	[50]	SELF     	1 1 1k	; "OpenWidget"
+	4	[50]	LOADK    	3 2	; "UMG_Login_LogOut"
+	5	[50]	CALL     	1 3 1	; 2 in 0 out
+	6	[51]	RETURN0  	
+constants (3) for 000001dbad2f8f30:
+	0	S	"GetViewModel"
+	1	S	"OpenWidget"
+	2	S	"UMG_Login_LogOut"
+locals (1) for 000001dbad2f8f30:
+	0	self	1	7
+upvalues (0) for 000001dbad2f8f30:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:54,56> (6 instructions at 000001dbad2fbdd0)
+1 param, 4 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[55]	SELF     	1 0 0k	; "GetViewModel"
+	2	[55]	CALL     	1 2 2	; 1 in 1 out
+	3	[55]	SELF     	1 1 1k	; "CloseWidget"
+	4	[55]	LOADK    	3 2	; "UMG_Login_LogOut"
+	5	[55]	CALL     	1 3 1	; 2 in 0 out
+	6	[56]	RETURN0  	
+constants (3) for 000001dbad2fbdd0:
+	0	S	"GetViewModel"
+	1	S	"CloseWidget"
+	2	S	"UMG_Login_LogOut"
+locals (1) for 000001dbad2fbdd0:
+	0	self	1	7
+upvalues (0) for 000001dbad2fbdd0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:59,61> (6 instructions at 000001dbad2fc370)
+1 param, 4 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[60]	SELF     	1 0 0k	; "GetViewModel"
+	2	[60]	CALL     	1 2 2	; 1 in 1 out
+	3	[60]	SELF     	1 1 1k	; "OpenWidget"
+	4	[60]	LOADK    	3 2	; "UMG_Login_LimitAge"
+	5	[60]	CALL     	1 3 1	; 2 in 0 out
+	6	[61]	RETURN0  	
+constants (3) for 000001dbad2fc370:
+	0	S	"GetViewModel"
+	1	S	"OpenWidget"
+	2	S	"UMG_Login_LimitAge"
+locals (1) for 000001dbad2fc370:
+	0	self	1	7
+upvalues (0) for 000001dbad2fc370:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:64,66> (6 instructions at 000001dbad2fb830)
+1 param, 4 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[65]	SELF     	1 0 0k	; "GetViewModel"
+	2	[65]	CALL     	1 2 2	; 1 in 1 out
+	3	[65]	SELF     	1 1 1k	; "CloseWidget"
+	4	[65]	LOADK    	3 2	; "UMG_Login_LimitAge"
+	5	[65]	CALL     	1 3 1	; 2 in 0 out
+	6	[66]	RETURN0  	
+constants (3) for 000001dbad2fb830:
+	0	S	"GetViewModel"
+	1	S	"CloseWidget"
+	2	S	"UMG_Login_LimitAge"
+locals (1) for 000001dbad2fb830:
+	0	self	1	7
+upvalues (0) for 000001dbad2fb830:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SM_LoginV1_LoginV1.lua:68,75> (15 instructions at 000001dbad2fb950)
+2 params, 7 slots, 1 upvalue, 4 locals, 8 constants, 0 functions
+	1	[69]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[69]	GETFIELD 	2 2 1	; "ModuleManager"
+	3	[69]	GETFIELD 	2 2 2	; "CurrentModule"
+	4	[69]	GETFIELD 	2 2 3	; "SubModules"
+	5	[69]	GETFIELD 	2 2 4	; "Popup"
+	6	[70]	TEST     	2 1
+	7	[70]	JMP      	1	; to 9
+	8	[71]	RETURN0  	
+	9	[73]	SELF     	3 2 5k	; "GetSubModuleSystem"
+	10	[73]	LOADK    	5 6	; "PopupSystem"
+	11	[73]	CALL     	3 3 2	; 2 in 1 out
+	12	[74]	SELF     	4 3 7k	; "OnOpenDialog"
+	13	[74]	MOVE     	6 1
+	14	[74]	CALL     	4 3 1	; 2 in 0 out
+	15	[75]	RETURN0  	
+constants (8) for 000001dbad2fb950:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"Popup"
+	5	S	"GetSubModuleSystem"
+	6	S	"PopupSystem"
+	7	S	"OnOpenDialog"
+locals (4) for 000001dbad2fb950:
+	0	self	1	16
+	1	args	1	16
+	2	Popup	6	16
+	3	PopupSystem	12	16
+upvalues (1) for 000001dbad2fb950:
+	0	_ENV	0	0

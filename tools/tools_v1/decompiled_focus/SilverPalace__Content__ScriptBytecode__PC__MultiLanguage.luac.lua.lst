@@ -1,0 +1,1084 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:0,0> (33 instructions at 0000021ffbf86d70)
+0+ params, 2 slots, 1 upvalue, 1 local, 14 constants, 14 functions
+	1	[1]	VARARGPREP	0
+	2	[3]	NEWTABLE 	0 0 0	; 0
+	3	[3]	EXTRAARG 	0
+	4	[6]	CLOSURE  	1 0	; 0000021ffbf88260
+	5	[5]	SETFIELD 	0 0 1	; "OnInitialize"
+	6	[9]	CLOSURE  	1 1	; 0000021ffbf882f0
+	7	[8]	SETFIELD 	0 1 1	; "OnUnInitialize"
+	8	[17]	CLOSURE  	1 2	; 0000021ffbf883c0
+	9	[11]	SETFIELD 	0 2 1	; "ResetPaksInfo"
+	10	[24]	CLOSURE  	1 3	; 0000021ffbf884c0
+	11	[21]	SETFIELD 	0 3 1	; "ClearLanguagePaks"
+	12	[42]	CLOSURE  	1 4	; 0000021ffbf88570
+	13	[29]	SETFIELD 	0 4 1	; "InitLanguageType"
+	14	[70]	CLOSURE  	1 5	; 0000021ffbf88810
+	15	[45]	SETFIELD 	0 5 1	; "TryParseLanguageTag"
+	16	[74]	CLOSURE  	1 6	; 0000021ffbf892f0
+	17	[72]	SETFIELD 	0 6 1	; "IsLanguageTag"
+	18	[127]	CLOSURE  	1 7	; 0000021ffbf89380
+	19	[76]	SETFIELD 	0 7 1	; "ShouldDownload"
+	20	[147]	CLOSURE  	1 8	; 0000021ffbf8cc80
+	21	[130]	SETFIELD 	0 8 1	; "AddToLanguagePaks"
+	22	[209]	CLOSURE  	1 9	; 0000021ffbf8c0b0
+	23	[168]	SETFIELD 	0 9 1	; "IsAudioPakDownloaded"
+	24	[241]	CLOSURE  	1 10	; 0000021ffbf8c9b0
+	25	[211]	SETFIELD 	0 10 1	; "GetAudioPakDownloadSize"
+	26	[268]	CLOSURE  	1 11	; 0000021ffbf8c140
+	27	[243]	SETFIELD 	0 11 1	; "CollectAudioPakStates"
+	28	[284]	CLOSURE  	1 12	; 0000021ffbf8c1d0
+	29	[270]	SETFIELD 	0 12 1	; "GetAudioPakInfos"
+	30	[332]	CLOSURE  	1 13	; 0000021ffbf8cd10
+	31	[290]	SETFIELD 	0 13 1	; "UninstallAudioPaks"
+	32	[337]	RETURN   	0 2 1	; 1 out
+	33	[337]	RETURN   	1 1 1	; 0 out
+constants (14) for 0000021ffbf86d70:
+	0	S	"OnInitialize"
+	1	S	"OnUnInitialize"
+	2	S	"ResetPaksInfo"
+	3	S	"ClearLanguagePaks"
+	4	S	"InitLanguageType"
+	5	S	"TryParseLanguageTag"
+	6	S	"IsLanguageTag"
+	7	S	"ShouldDownload"
+	8	S	"AddToLanguagePaks"
+	9	S	"IsAudioPakDownloaded"
+	10	S	"GetAudioPakDownloadSize"
+	11	S	"CollectAudioPakStates"
+	12	S	"GetAudioPakInfos"
+	13	S	"UninstallAudioPaks"
+locals (1) for 0000021ffbf86d70:
+	0	MultiLanguage	4	34
+upvalues (1) for 0000021ffbf86d70:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:5,6> (1 instruction at 0000021ffbf88260)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[6]	RETURN0  	
+constants (0) for 0000021ffbf88260:
+locals (1) for 0000021ffbf88260:
+	0	self	1	2
+upvalues (0) for 0000021ffbf88260:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:8,9> (1 instruction at 0000021ffbf882f0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[9]	RETURN0  	
+constants (0) for 0000021ffbf882f0:
+locals (1) for 0000021ffbf882f0:
+	0	self	1	2
+upvalues (0) for 0000021ffbf882f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:11,17> (9 instructions at 0000021ffbf883c0)
+1 param, 3 slots, 0 upvalues, 1 local, 6 constants, 0 functions
+	1	[12]	SELF     	1 0 0k	; "ClearLanguagePaks"
+	2	[12]	CALL     	1 2 1	; 1 in 0 out
+	3	[13]	SETFIELD 	0 1 2k	; "AudioLanguageType" nil
+	4	[14]	SETFIELD 	0 3 2k	; "TextLanguageType" nil
+	5	[15]	SETFIELD 	0 4 2k	; "ChapterLanguageType" nil
+	6	[16]	NEWTABLE 	1 0 0	; 0
+	7	[16]	EXTRAARG 	0
+	8	[16]	SETFIELD 	0 5 1	; "ChapterNumbers"
+	9	[17]	RETURN0  	
+constants (6) for 0000021ffbf883c0:
+	0	S	"ClearLanguagePaks"
+	1	S	"AudioLanguageType"
+	2	N	nil
+	3	S	"TextLanguageType"
+	4	S	"ChapterLanguageType"
+	5	S	"ChapterNumbers"
+locals (1) for 0000021ffbf883c0:
+	0	self	1	10
+upvalues (0) for 0000021ffbf883c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:21,24> (7 instructions at 0000021ffbf884c0)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[22]	NEWTABLE 	1 0 0	; 0
+	2	[22]	EXTRAARG 	0
+	3	[22]	SETFIELD 	0 0 1	; "TagMap"
+	4	[23]	NEWTABLE 	1 0 0	; 0
+	5	[23]	EXTRAARG 	0
+	6	[23]	SETFIELD 	0 1 1	; "AudioLanguagePaks"
+	7	[24]	RETURN0  	
+constants (2) for 0000021ffbf884c0:
+	0	S	"TagMap"
+	1	S	"AudioLanguagePaks"
+locals (1) for 0000021ffbf884c0:
+	0	self	1	8
+upvalues (0) for 0000021ffbf884c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:29,42> (46 instructions at 0000021ffbf88570)
+1 param, 8 slots, 1 upvalue, 3 locals, 20 constants, 0 functions
+	1	[31]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[31]	GETFIELD 	1 1 1	; "GameSettingSystem"
+	3	[31]	SELF     	1 1 2k	; "GetSettingValue"
+	4	[31]	GETTABUP 	3 0 0	; _ENV "_SP"
+	5	[31]	GETFIELD 	3 3 3	; "DataManager"
+	6	[31]	GETFIELD 	3 3 4	; "DataEnumTypeConfig"
+	7	[31]	GETFIELD 	3 3 5	; "ESettingID"
+	8	[31]	GETFIELD 	3 3 6	; "TextLanguage"
+	9	[31]	CALL     	1 3 2	; 2 in 1 out
+	10	[32]	GETTABUP 	2 0 0	; _ENV "_SP"
+	11	[32]	GETFIELD 	2 2 7	; "MultiLanguageManager"
+	12	[32]	SELF     	2 2 8k	; "LoadStartUpLanguageTable"
+	13	[32]	MOVE     	4 1
+	14	[32]	CALL     	2 3 1	; 2 in 0 out
+	15	[33]	GETTABUP 	2 0 0	; _ENV "_SP"
+	16	[33]	GETFIELD 	2 2 7	; "MultiLanguageManager"
+	17	[33]	SELF     	2 2 10k	; "GetLanguageType"
+	18	[33]	MOVE     	4 1
+	19	[33]	CALL     	2 3 2	; 2 in 1 out
+	20	[33]	SETFIELD 	0 9 2	; "TextLanguageType"
+	21	[36]	GETTABUP 	2 0 0	; _ENV "_SP"
+	22	[36]	GETFIELD 	2 2 1	; "GameSettingSystem"
+	23	[36]	SELF     	2 2 2k	; "GetSettingValue"
+	24	[36]	GETTABUP 	4 0 0	; _ENV "_SP"
+	25	[36]	GETFIELD 	4 4 3	; "DataManager"
+	26	[36]	GETFIELD 	4 4 4	; "DataEnumTypeConfig"
+	27	[36]	GETFIELD 	4 4 5	; "ESettingID"
+	28	[36]	GETFIELD 	4 4 11	; "VoiceLanguage"
+	29	[36]	CALL     	2 3 2	; 2 in 1 out
+	30	[37]	GETTABUP 	3 0 0	; _ENV "_SP"
+	31	[37]	GETFIELD 	3 3 7	; "MultiLanguageManager"
+	32	[37]	SELF     	3 3 13k	; "GetVoiceType"
+	33	[37]	MOVE     	5 2
+	34	[37]	CALL     	3 3 2	; 2 in 1 out
+	35	[37]	SETFIELD 	0 12 3	; "AudioLanguageType"
+	36	[40]	GETFIELD 	3 0 12	; "AudioLanguageType"
+	37	[40]	SETFIELD 	0 14 3	; "ChapterLanguageType"
+	38	[41]	NEWTABLE 	3 0 4	; 4
+	39	[41]	EXTRAARG 	0
+	40	[41]	LOADK    	4 16	; "000"
+	41	[41]	LOADK    	5 17	; "001"
+	42	[41]	LOADK    	6 18	; "800"
+	43	[41]	LOADK    	7 19	; "999"
+	44	[41]	SETLIST  	3 4 0
+	45	[41]	SETFIELD 	0 15 3	; "ChapterNumbers"
+	46	[42]	RETURN0  	
+constants (20) for 0000021ffbf88570:
+	0	S	"_SP"
+	1	S	"GameSettingSystem"
+	2	S	"GetSettingValue"
+	3	S	"DataManager"
+	4	S	"DataEnumTypeConfig"
+	5	S	"ESettingID"
+	6	S	"TextLanguage"
+	7	S	"MultiLanguageManager"
+	8	S	"LoadStartUpLanguageTable"
+	9	S	"TextLanguageType"
+	10	S	"GetLanguageType"
+	11	S	"VoiceLanguage"
+	12	S	"AudioLanguageType"
+	13	S	"GetVoiceType"
+	14	S	"ChapterLanguageType"
+	15	S	"ChapterNumbers"
+	16	S	"000"
+	17	S	"001"
+	18	S	"800"
+	19	S	"999"
+locals (3) for 0000021ffbf88570:
+	0	self	1	47
+	1	textSettingVal	10	47
+	2	audioSettingVal	30	47
+upvalues (1) for 0000021ffbf88570:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:45,70> (50 instructions at 0000021ffbf88810)
+2 params, 11 slots, 1 upvalue, 9 locals, 12 constants, 0 functions
+	1	[46]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[46]	MOVE     	3 1
+	3	[46]	CALL     	2 2 2	; 1 in 1 out
+	4	[46]	EQK      	2 1 1	; "string"
+	5	[46]	JMP      	2	; to 8
+	6	[47]	LOADFALSE	2
+	7	[47]	RETURN   	2 2 0	; 1 out
+	8	[51]	NEWTABLE 	2 0 0	; 0
+	9	[51]	EXTRAARG 	0
+	10	[52]	GETTABUP 	3 0 1	; _ENV "string"
+	11	[52]	GETFIELD 	3 3 2	; "gmatch"
+	12	[52]	MOVE     	4 1
+	13	[52]	LOADK    	5 3	; "[^_]+"
+	14	[52]	CALL     	3 3 5	; 2 in 4 out
+	15	[52]	TFORPREP 	3 5	; to 21
+	16	[53]	GETTABUP 	8 0 4	; _ENV "table"
+	17	[53]	GETFIELD 	8 8 5	; "insert"
+	18	[53]	MOVE     	9 2
+	19	[53]	MOVE     	10 7
+	20	[53]	CALL     	8 3 1	; 2 in 0 out
+	21	[52]	TFORCALL 	3 1
+	22	[52]	TFORLOOP 	3 7	; to 16
+	23	[54]	CLOSE    	3
+	24	[55]	LEN      	3 2
+	25	[55]	EQI      	3 3 1
+	26	[55]	JMP      	2	; to 29
+	27	[56]	LOADFALSE	3
+	28	[56]	RETURN   	3 2 0	; 1 out
+	29	[59]	GETI     	3 2 2
+	30	[60]	EQK      	3 6 1	; "Text"
+	31	[60]	JMP      	6	; to 38
+	32	[60]	EQK      	3 7 1	; "Audio"
+	33	[60]	JMP      	4	; to 38
+	34	[60]	EQK      	3 8 1	; "Chapter"
+	35	[60]	JMP      	2	; to 38
+	36	[61]	LOADFALSE	4
+	37	[61]	RETURN   	4 2 0	; 1 out
+	38	[64]	GETFIELD 	4 0 9	; "TagMap"
+	39	[64]	NEWTABLE 	5 3 0	; 0
+	40	[64]	EXTRAARG 	0
+	41	[65]	GETI     	6 2 1
+	42	[65]	SETFIELD 	5 10 6	; "language"
+	43	[66]	GETI     	6 2 2
+	44	[66]	SETFIELD 	5 0 6	; "type"
+	45	[67]	GETI     	6 2 3
+	46	[67]	SETFIELD 	5 11 6	; "number"
+	47	[68]	SETTABLE 	4 1 5
+	48	[69]	LOADTRUE 	4
+	49	[69]	RETURN   	4 2 0	; 1 out
+	50	[70]	RETURN   	4 1 0	; 0 out
+constants (12) for 0000021ffbf88810:
+	0	S	"type"
+	1	S	"string"
+	2	S	"gmatch"
+	3	S	"[^_]+"
+	4	S	"table"
+	5	S	"insert"
+	6	S	"Text"
+	7	S	"Audio"
+	8	S	"Chapter"
+	9	S	"TagMap"
+	10	S	"language"
+	11	S	"number"
+locals (9) for 0000021ffbf88810:
+	0	self	1	51
+	1	tag	1	51
+	2	parts	10	51
+	3	(for state)	15	23
+	4	(for state)	15	23
+	5	(for state)	15	23
+	6	(for state)	15	23
+	7	p	16	21
+	8	typeName	30	51
+upvalues (1) for 0000021ffbf88810:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:72,74> (10 instructions at 0000021ffbf892f0)
+2 params, 3 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[73]	EQK      	1 0 1	; nil
+	2	[73]	JMP      	4	; to 7
+	3	[73]	GETFIELD 	2 0 1	; "TagMap"
+	4	[73]	GETTABLE 	2 2 1
+	5	[73]	EQK      	2 0 0	; nil
+	6	[73]	JMP      	1	; to 8
+	7	[73]	LFALSESKIP	2
+	8	[73]	LOADTRUE 	2
+	9	[73]	RETURN1  	2
+	10	[74]	RETURN0  	
+constants (2) for 0000021ffbf892f0:
+	0	N	nil
+	1	S	"TagMap"
+locals (2) for 0000021ffbf892f0:
+	0	self	1	11
+	1	tag	1	11
+upvalues (0) for 0000021ffbf892f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:76,127> (62 instructions at 0000021ffbf89380)
+2 params, 7 slots, 1 upvalue, 6 locals, 20 constants, 0 functions
+	1	[85]	GETFIELD 	2 0 0	; "TagMap"
+	2	[85]	GETTABLE 	2 2 1
+	3	[86]	EQK      	2 1 0	; nil
+	4	[86]	JMP      	9	; to 14
+	5	[87]	GETTABUP 	3 0 2	; _ENV "_SP"
+	6	[87]	GETFIELD 	3 3 3	; "Logger"
+	7	[87]	GETFIELD 	3 3 4	; "LogError"
+	8	[87]	LOADK    	4 5	; "MultiLanguage:ShouldDownload: cannot find tagInfo in self.TagMap, call jinghong.xu. tag: "
+	9	[87]	MOVE     	5 1
+	10	[87]	CONCAT   	4 2
+	11	[87]	CALL     	3 2 1	; 1 in 0 out
+	12	[88]	LOADFALSE	3
+	13	[88]	RETURN1  	3
+	14	[91]	LOADFALSE	3
+	15	[93]	GETFIELD 	4 2 6	; "language"
+	16	[93]	EQK      	4 7 0	; "Common"
+	17	[93]	JMP      	2	; to 20
+	18	[94]	LOADTRUE 	3
+	19	[94]	JMP      	27	; to 47
+	20	[97]	LOADNIL  	4 0	; 1 out
+	21	[98]	GETFIELD 	5 2 8	; "type"
+	22	[98]	EQK      	5 9 0	; "Text"
+	23	[98]	JMP      	2	; to 26
+	24	[99]	GETFIELD 	4 0 10	; "TextLanguageType"
+	25	[99]	JMP      	9	; to 35
+	26	[100]	GETFIELD 	5 2 8	; "type"
+	27	[100]	EQK      	5 11 0	; "Audio"
+	28	[100]	JMP      	2	; to 31
+	29	[101]	GETFIELD 	4 0 12	; "AudioLanguageType"
+	30	[101]	JMP      	4	; to 35
+	31	[102]	GETFIELD 	5 2 8	; "type"
+	32	[102]	EQK      	5 13 0	; "Chapter"
+	33	[102]	JMP      	1	; to 35
+	34	[103]	GETFIELD 	4 0 14	; "ChapterLanguageType"
+	35	[105]	EQK      	4 1 1	; nil
+	36	[105]	JMP      	10	; to 47
+	37	[106]	GETFIELD 	5 2 6	; "language"
+	38	[106]	GETTABUP 	6 0 2	; _ENV "_SP"
+	39	[106]	GETFIELD 	6 6 15	; "MultiLanguageManager"
+	40	[106]	GETFIELD 	6 6 16	; "Config"
+	41	[106]	GETFIELD 	6 6 17	; "Short2Full"
+	42	[106]	GETTABLE 	6 6 4
+	43	[106]	EQ       	5 6 1
+	44	[106]	JMP      	1	; to 46
+	45	[106]	LFALSESKIP	3
+	46	[106]	LOADTRUE 	3
+	47	[110]	LOADFALSE	4
+	48	[112]	GETFIELD 	5 2 18	; "number"
+	49	[112]	EQK      	5 19 0	; "None"
+	50	[112]	JMP      	2	; to 53
+	51	[113]	LOADTRUE 	4
+	52	[113]	JMP      	1	; to 54
+	53	[118]	LOADTRUE 	4
+	54	[122]	GETFIELD 	5 2 8	; "type"
+	55	[122]	EQK      	5 9 0	; "Text"
+	56	[122]	JMP      	1	; to 58
+	57	[123]	LOADTRUE 	3
+	58	[126]	TESTSET  	5 3 0
+	59	[126]	JMP      	1	; to 61
+	60	[126]	MOVE     	5 4
+	61	[126]	RETURN1  	5
+	62	[127]	RETURN0  	
+constants (20) for 0000021ffbf89380:
+	0	S	"TagMap"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogError"
+	5	S	"MultiLanguage:ShouldDownload: cannot find tagInfo in self.TagMap, call jinghong.xu. tag: "
+	6	S	"language"
+	7	S	"Common"
+	8	S	"type"
+	9	S	"Text"
+	10	S	"TextLanguageType"
+	11	S	"Audio"
+	12	S	"AudioLanguageType"
+	13	S	"Chapter"
+	14	S	"ChapterLanguageType"
+	15	S	"MultiLanguageManager"
+	16	S	"Config"
+	17	S	"Short2Full"
+	18	S	"number"
+	19	S	"None"
+locals (6) for 0000021ffbf89380:
+	0	self	1	63
+	1	tag	1	63
+	2	tagInfo	3	63
+	3	languageCheck	15	63
+	4	languageType	21	47
+	5	charpterNumberCheck	48	63
+upvalues (1) for 0000021ffbf89380:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:130,147> (35 instructions at 0000021ffbf8cc80)
+2 params, 6 slots, 1 upvalue, 3 locals, 13 constants, 0 functions
+	1	[131]	GETFIELD 	2 0 0	; "TagMap"
+	2	[131]	GETFIELD 	3 1 1	; "languageTag"
+	3	[131]	GETTABLE 	2 2 3
+	4	[132]	EQK      	2 2 0	; nil
+	5	[132]	JMP      	8	; to 14
+	6	[133]	GETTABUP 	3 0 3	; _ENV "_SP"
+	7	[133]	GETFIELD 	3 3 4	; "Logger"
+	8	[133]	GETFIELD 	3 3 5	; "LogError"
+	9	[133]	LOADK    	4 6	; "MultiLanguage:AddToLanguagePaks: cannot find tagInfo in self.TagMap, call jinghong.xu. tag: "
+	10	[133]	GETFIELD 	5 1 1	; "languageTag"
+	11	[133]	CONCAT   	4 2
+	12	[133]	CALL     	3 2 1	; 1 in 0 out
+	13	[134]	RETURN0  	
+	14	[139]	GETFIELD 	3 2 7	; "type"
+	15	[139]	EQK      	3 8 1	; "Audio"
+	16	[139]	JMP      	3	; to 20
+	17	[139]	GETFIELD 	3 2 7	; "type"
+	18	[139]	EQK      	3 9 0	; "Chapter"
+	19	[139]	JMP      	15	; to 35
+	20	[140]	GETFIELD 	3 0 10	; "AudioLanguagePaks"
+	21	[140]	GETFIELD 	4 2 11	; "language"
+	22	[140]	GETTABLE 	3 3 4
+	23	[140]	EQK      	3 2 0	; nil
+	24	[140]	JMP      	5	; to 30
+	25	[141]	GETFIELD 	3 0 10	; "AudioLanguagePaks"
+	26	[141]	GETFIELD 	4 2 11	; "language"
+	27	[141]	NEWTABLE 	5 0 0	; 0
+	28	[141]	EXTRAARG 	0
+	29	[141]	SETTABLE 	3 4 5
+	30	[144]	GETFIELD 	3 0 10	; "AudioLanguagePaks"
+	31	[144]	GETFIELD 	4 2 11	; "language"
+	32	[144]	GETTABLE 	3 3 4
+	33	[144]	GETFIELD 	4 1 12	; "localPath"
+	34	[144]	SETTABLE 	3 4 1
+	35	[147]	RETURN0  	
+constants (13) for 0000021ffbf8cc80:
+	0	S	"TagMap"
+	1	S	"languageTag"
+	2	N	nil
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"LogError"
+	6	S	"MultiLanguage:AddToLanguagePaks: cannot find tagInfo in self.TagMap, call jinghong.xu. tag: "
+	7	S	"type"
+	8	S	"Audio"
+	9	S	"Chapter"
+	10	S	"AudioLanguagePaks"
+	11	S	"language"
+	12	S	"localPath"
+locals (3) for 0000021ffbf8cc80:
+	0	self	1	36
+	1	pakInfo	1	36
+	2	tagInfo	4	36
+upvalues (1) for 0000021ffbf8cc80:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:168,209> (92 instructions at 0000021ffbf8c0b0)
+2 params, 17 slots, 1 upvalue, 11 locals, 27 constants, 0 functions
+	1	[169]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[169]	GETFIELD 	2 2 1	; "VersionUpdateManager"
+	3	[169]	GETFIELD 	2 2 2	; "IsHotUpdate"
+	4	[169]	TEST     	2 1
+	5	[169]	JMP      	2	; to 8
+	6	[170]	LOADTRUE 	2
+	7	[170]	RETURN   	2 2 0	; 1 out
+	8	[181]	GETTABUP 	2 0 0	; _ENV "_SP"
+	9	[181]	GETFIELD 	2 2 3	; "MultiLanguageManager"
+	10	[181]	GETFIELD 	2 2 4	; "Config"
+	11	[181]	GETFIELD 	2 2 5	; "Short2Full"
+	12	[181]	GETTABLE 	2 2 1
+	13	[182]	TEST     	2 1
+	14	[182]	JMP      	9	; to 24
+	15	[183]	GETTABUP 	3 0 0	; _ENV "_SP"
+	16	[183]	GETFIELD 	3 3 6	; "Logger"
+	17	[183]	GETFIELD 	3 3 7	; "LogError"
+	18	[183]	LOADK    	4 8	; "MultiLanguage:IsAudioPakDownloaded wrong languageType: "
+	19	[183]	MOVE     	5 1
+	20	[183]	CONCAT   	4 2
+	21	[183]	CALL     	3 2 1	; 1 in 0 out
+	22	[184]	LOADFALSE	3
+	23	[184]	RETURN   	3 2 0	; 1 out
+	24	[187]	GETFIELD 	3 0 9	; "AudioLanguagePaks"
+	25	[187]	GETTABLE 	3 3 2
+	26	[188]	GETTABUP 	4 0 10	; _ENV "type"
+	27	[188]	MOVE     	5 3
+	28	[188]	CALL     	4 2 2	; 1 in 1 out
+	29	[188]	EQK      	4 11 0	; "table"
+	30	[188]	JMP      	5	; to 36
+	31	[188]	GETTABUP 	4 0 12	; _ENV "next"
+	32	[188]	MOVE     	5 3
+	33	[188]	CALL     	4 2 2	; 1 in 1 out
+	34	[188]	EQK      	4 13 0	; nil
+	35	[188]	JMP      	7	; to 43
+	36	[189]	GETTABUP 	4 0 0	; _ENV "_SP"
+	37	[189]	GETFIELD 	4 4 6	; "Logger"
+	38	[189]	GETFIELD 	4 4 14	; "LogWarn"
+	39	[189]	LOADK    	5 15	; "MultiLanguage:IsAudioPakDownloaded: languagePaks has no element"
+	40	[189]	CALL     	4 2 1	; 1 in 0 out
+	41	[190]	LOADFALSE	4
+	42	[190]	RETURN   	4 2 0	; 1 out
+	43	[194]	GETTABUP 	4 0 16	; _ENV "pairs"
+	44	[194]	MOVE     	5 3
+	45	[194]	CALL     	4 2 5	; 1 in 4 out
+	46	[194]	TFORPREP 	4 40	; to 87
+	47	[195]	TESTSET  	10 9 0
+	48	[195]	JMP      	3	; to 52
+	49	[195]	GETFIELD 	10 0 17	; "TagMap"
+	50	[195]	GETFIELD 	11 9 18	; "languageTag"
+	51	[195]	GETTABLE 	10 10 11
+	52	[197]	EQK      	10 13 0	; nil
+	53	[197]	JMP      	19	; to 73
+	54	[198]	GETTABUP 	11 0 0	; _ENV "_SP"
+	55	[198]	GETFIELD 	11 11 6	; "Logger"
+	56	[198]	GETFIELD 	11 11 7	; "LogError"
+	57	[198]	LOADK    	12 19	; "MultiLanguage:IsAudioPakDownloaded invalid languageTag: "
+	58	[198]	GETTABUP 	13 0 20	; _ENV "tostring"
+	59	[198]	TESTSET  	14 9 0
+	60	[198]	JMP      	1	; to 62
+	61	[198]	GETFIELD 	14 9 18	; "languageTag"
+	62	[198]	CALL     	13 2 2	; 1 in 1 out
+	63	[198]	LOADK    	14 21	; ", path: "
+	64	[198]	GETTABUP 	15 0 20	; _ENV "tostring"
+	65	[198]	TESTSET  	16 9 0
+	66	[198]	JMP      	1	; to 68
+	67	[198]	GETFIELD 	16 9 22	; "localPath"
+	68	[198]	CALL     	15 2 2	; 1 in 1 out
+	69	[198]	CONCAT   	12 4
+	70	[198]	CALL     	11 2 1	; 1 in 0 out
+	71	[199]	LOADFALSE	11
+	72	[199]	RETURN   	11 2 0	; 1 out
+	73	[202]	GETFIELD 	11 9 23	; "isValid"
+	74	[202]	EQK      	11 24 0	; false
+	75	[202]	JMP      	11	; to 87
+	76	[203]	GETTABUP 	11 0 0	; _ENV "_SP"
+	77	[203]	GETFIELD 	11 11 6	; "Logger"
+	78	[203]	GETFIELD 	11 11 25	; "Log"
+	79	[203]	LOADK    	12 26	; "MultiLanguage:IsAudioPakDownloaded incomplete or not downloaded: "
+	80	[203]	GETTABUP 	13 0 20	; _ENV "tostring"
+	81	[203]	MOVE     	14 1
+	82	[203]	CALL     	13 2 2	; 1 in 1 out
+	83	[203]	CONCAT   	12 2
+	84	[203]	CALL     	11 2 1	; 1 in 0 out
+	85	[204]	LOADFALSE	11
+	86	[204]	RETURN   	11 2 0	; 1 out
+	87	[194]	TFORCALL 	4 2
+	88	[194]	TFORLOOP 	4 42	; to 47
+	89	[206]	CLOSE    	4
+	90	[208]	LOADTRUE 	4
+	91	[208]	RETURN   	4 2 0	; 1 out
+	92	[209]	RETURN   	4 1 0	; 0 out
+constants (27) for 0000021ffbf8c0b0:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"IsHotUpdate"
+	3	S	"MultiLanguageManager"
+	4	S	"Config"
+	5	S	"Short2Full"
+	6	S	"Logger"
+	7	S	"LogError"
+	8	S	"MultiLanguage:IsAudioPakDownloaded wrong languageType: "
+	9	S	"AudioLanguagePaks"
+	10	S	"type"
+	11	S	"table"
+	12	S	"next"
+	13	N	nil
+	14	S	"LogWarn"
+	15	S	"MultiLanguage:IsAudioPakDownloaded: languagePaks has no element"
+	16	S	"pairs"
+	17	S	"TagMap"
+	18	S	"languageTag"
+	19	S	"MultiLanguage:IsAudioPakDownloaded invalid languageTag: "
+	20	S	"tostring"
+	21	S	", path: "
+	22	S	"localPath"
+	23	S	"isValid"
+	24	B	false
+	25	S	"Log"
+	26	S	"MultiLanguage:IsAudioPakDownloaded incomplete or not downloaded: "
+locals (11) for 0000021ffbf8c0b0:
+	0	self	1	93
+	1	languageType	1	93
+	2	languageName	13	93
+	3	languagePaks	26	93
+	4	(for state)	46	89
+	5	(for state)	46	89
+	6	(for state)	46	89
+	7	(for state)	46	89
+	8	_	47	87
+	9	pakInfo	47	87
+	10	tagInfo	52	87
+upvalues (1) for 0000021ffbf8c0b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:211,241> (55 instructions at 0000021ffbf8c9b0)
+2 params, 12 slots, 1 upvalue, 11 locals, 18 constants, 0 functions
+	1	[212]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[212]	GETFIELD 	2 2 1	; "VersionUpdateManager"
+	3	[212]	GETFIELD 	2 2 2	; "IsHotUpdate"
+	4	[212]	TEST     	2 1
+	5	[212]	JMP      	2	; to 8
+	6	[213]	LOADI    	2 0
+	7	[213]	RETURN   	2 2 0	; 1 out
+	8	[224]	GETTABUP 	2 0 0	; _ENV "_SP"
+	9	[224]	GETFIELD 	2 2 3	; "MultiLanguageManager"
+	10	[224]	GETFIELD 	2 2 4	; "Config"
+	11	[224]	GETFIELD 	2 2 5	; "Short2Full"
+	12	[224]	GETTABLE 	2 2 1
+	13	[225]	TEST     	2 1
+	14	[225]	JMP      	9	; to 24
+	15	[226]	GETTABUP 	3 0 0	; _ENV "_SP"
+	16	[226]	GETFIELD 	3 3 6	; "Logger"
+	17	[226]	GETFIELD 	3 3 7	; "LogError"
+	18	[226]	LOADK    	4 8	; "MultiLanguage:GetAudioPakDownloadSize wrong languageType: "
+	19	[226]	MOVE     	5 1
+	20	[226]	CONCAT   	4 2
+	21	[226]	CALL     	3 2 1	; 1 in 0 out
+	22	[227]	LOADFALSE	3
+	23	[227]	RETURN   	3 2 0	; 1 out
+	24	[230]	GETFIELD 	3 0 9	; "AudioLanguagePaks"
+	25	[230]	GETTABLE 	3 3 2
+	26	[231]	GETTABUP 	4 0 10	; _ENV "type"
+	27	[231]	MOVE     	5 3
+	28	[231]	CALL     	4 2 2	; 1 in 1 out
+	29	[231]	EQK      	4 11 0	; "table"
+	30	[231]	JMP      	5	; to 36
+	31	[231]	GETTABUP 	4 0 12	; _ENV "next"
+	32	[231]	MOVE     	5 3
+	33	[231]	CALL     	4 2 2	; 1 in 1 out
+	34	[231]	EQK      	4 13 0	; nil
+	35	[231]	JMP      	7	; to 43
+	36	[232]	GETTABUP 	4 0 0	; _ENV "_SP"
+	37	[232]	GETFIELD 	4 4 6	; "Logger"
+	38	[232]	GETFIELD 	4 4 14	; "LogWarn"
+	39	[232]	LOADK    	5 15	; "MultiLanguage:GetAudioPakDownloadSize: languagePaks has no element"
+	40	[232]	CALL     	4 2 1	; 1 in 0 out
+	41	[233]	LOADI    	4 0
+	42	[233]	RETURN   	4 2 0	; 1 out
+	43	[236]	LOADI    	4 0
+	44	[237]	GETTABUP 	5 0 16	; _ENV "pairs"
+	45	[237]	MOVE     	6 3
+	46	[237]	CALL     	5 2 5	; 1 in 4 out
+	47	[237]	TFORPREP 	5 3	; to 51
+	48	[238]	GETFIELD 	11 10 17	; "size"
+	49	[238]	ADD      	4 4 11
+	50	[238]	MMBIN    	4 11 6	; __add
+	51	[237]	TFORCALL 	5 2
+	52	[237]	TFORLOOP 	5 5	; to 48
+	53	[239]	CLOSE    	5
+	54	[240]	RETURN   	4 2 0	; 1 out
+	55	[241]	RETURN   	5 1 0	; 0 out
+constants (18) for 0000021ffbf8c9b0:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"IsHotUpdate"
+	3	S	"MultiLanguageManager"
+	4	S	"Config"
+	5	S	"Short2Full"
+	6	S	"Logger"
+	7	S	"LogError"
+	8	S	"MultiLanguage:GetAudioPakDownloadSize wrong languageType: "
+	9	S	"AudioLanguagePaks"
+	10	S	"type"
+	11	S	"table"
+	12	S	"next"
+	13	N	nil
+	14	S	"LogWarn"
+	15	S	"MultiLanguage:GetAudioPakDownloadSize: languagePaks has no element"
+	16	S	"pairs"
+	17	S	"size"
+locals (11) for 0000021ffbf8c9b0:
+	0	self	1	56
+	1	languageType	1	56
+	2	languageName	13	56
+	3	languagePaks	26	56
+	4	result	44	56
+	5	(for state)	47	53
+	6	(for state)	47	53
+	7	(for state)	47	53
+	8	(for state)	47	53
+	9	_	48	51
+	10	pakInfo	48	51
+upvalues (1) for 0000021ffbf8c9b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:243,268> (74 instructions at 0000021ffbf8c140)
+1 param, 15 slots, 1 upvalue, 19 locals, 22 constants, 0 functions
+	1	[244]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[244]	GETFIELD 	1 1 1	; "UVersionUpdateExt"
+	3	[244]	GETFIELD 	1 1 2	; "Get"
+	4	[244]	CALL     	1 1 2	; 0 in 1 out
+	5	[245]	NEWTABLE 	2 0 0	; 0
+	6	[245]	EXTRAARG 	0
+	7	[246]	GETTABUP 	3 0 3	; _ENV "pairs"
+	8	[246]	GETTABUP 	4 0 4	; _ENV "_SP"
+	9	[246]	GETFIELD 	4 4 5	; "VersionUpdateManager"
+	10	[246]	GETFIELD 	4 4 6	; "PaksInfo"
+	11	[246]	TEST     	4 1
+	12	[246]	JMP      	2	; to 15
+	13	[246]	NEWTABLE 	4 0 0	; 0
+	14	[246]	EXTRAARG 	0
+	15	[246]	CALL     	3 2 5	; 1 in 4 out
+	16	[246]	TFORPREP 	3 42	; to 59
+	17	[247]	GETFIELD 	9 8 7	; "languageTag"
+	18	[247]	TEST     	9 0
+	19	[247]	JMP      	5	; to 25
+	20	[247]	GETFIELD 	9 0 8	; "TagMap"
+	21	[247]	GETFIELD 	10 8 7	; "languageTag"
+	22	[247]	GETTABLE 	9 9 10
+	23	[247]	TEST     	9 1
+	24	[247]	JMP      	1	; to 26
+	25	[247]	LOADNIL  	9 0	; 1 out
+	26	[248]	TEST     	9 0
+	27	[248]	JMP      	31	; to 59
+	28	[248]	GETFIELD 	10 9 9	; "type"
+	29	[248]	EQK      	10 10 1	; "Audio"
+	30	[248]	JMP      	3	; to 34
+	31	[248]	GETFIELD 	10 9 9	; "type"
+	32	[248]	EQK      	10 11 0	; "Chapter"
+	33	[248]	JMP      	25	; to 59
+	34	[249]	GETTABUP 	10 0 4	; _ENV "_SP"
+	35	[249]	GETFIELD 	10 10 12	; "MultiLanguageManager"
+	36	[249]	GETFIELD 	10 10 13	; "Config"
+	37	[249]	GETFIELD 	10 10 14	; "Full2Short"
+	38	[249]	GETFIELD 	11 9 15	; "language"
+	39	[249]	GETTABLE 	10 10 11
+	40	[250]	TEST     	10 0
+	41	[250]	JMP      	17	; to 59
+	42	[251]	GETTABLE 	11 2 10
+	43	[252]	TEST     	11 1
+	44	[252]	JMP      	5	; to 50
+	45	[253]	NEWTABLE 	12 1 0	; 0
+	46	[253]	EXTRAARG 	0
+	47	[253]	SETFIELD 	12 16 17k	; "DiskSize" 0
+	48	[253]	MOVE     	11 12
+	49	[254]	SETTABLE 	2 10 11
+	50	[256]	SELF     	12 1 18k	; "GetFileSize"
+	51	[256]	GETFIELD 	14 8 19	; "localPath"
+	52	[256]	CALL     	12 3 2	; 2 in 1 out
+	53	[257]	GTI      	12 0 0
+	54	[257]	JMP      	4	; to 59
+	55	[258]	GETFIELD 	13 11 16	; "DiskSize"
+	56	[258]	ADD      	13 13 12
+	57	[258]	MMBIN    	13 12 6	; __add
+	58	[258]	SETFIELD 	11 16 13	; "DiskSize"
+	59	[246]	TFORCALL 	3 2
+	60	[246]	TFORLOOP 	3 44	; to 17
+	61	[262]	CLOSE    	3
+	62	[263]	GETTABUP 	3 0 3	; _ENV "pairs"
+	63	[263]	MOVE     	4 2
+	64	[263]	CALL     	3 2 5	; 1 in 4 out
+	65	[263]	TFORPREP 	3 4	; to 70
+	66	[265]	SELF     	9 0 21k	; "IsAudioPakDownloaded"
+	67	[265]	MOVE     	11 7
+	68	[265]	CALL     	9 3 2	; 2 in 1 out
+	69	[265]	SETFIELD 	8 20 9	; "Installed"
+	70	[263]	TFORCALL 	3 2
+	71	[263]	TFORLOOP 	3 6	; to 66
+	72	[266]	CLOSE    	3
+	73	[267]	RETURN   	2 2 0	; 1 out
+	74	[268]	RETURN   	3 1 0	; 0 out
+constants (22) for 0000021ffbf8c140:
+	0	S	"UE"
+	1	S	"UVersionUpdateExt"
+	2	S	"Get"
+	3	S	"pairs"
+	4	S	"_SP"
+	5	S	"VersionUpdateManager"
+	6	S	"PaksInfo"
+	7	S	"languageTag"
+	8	S	"TagMap"
+	9	S	"type"
+	10	S	"Audio"
+	11	S	"Chapter"
+	12	S	"MultiLanguageManager"
+	13	S	"Config"
+	14	S	"Full2Short"
+	15	S	"language"
+	16	S	"DiskSize"
+	17	I	0
+	18	S	"GetFileSize"
+	19	S	"localPath"
+	20	S	"Installed"
+	21	S	"IsAudioPakDownloaded"
+locals (19) for 0000021ffbf8c140:
+	0	self	1	75
+	1	versionExt	5	75
+	2	states	7	75
+	3	(for state)	16	61
+	4	(for state)	16	61
+	5	(for state)	16	61
+	6	(for state)	16	61
+	7	_	17	59
+	8	pakInfo	17	59
+	9	tagInfo	26	59
+	10	shortName	40	59
+	11	state	43	59
+	12	fileSize	53	59
+	13	(for state)	65	72
+	14	(for state)	65	72
+	15	(for state)	65	72
+	16	(for state)	65	72
+	17	shortName	66	70
+	18	state	66	70
+upvalues (1) for 0000021ffbf8c140:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:270,284> (61 instructions at 0000021ffbf8c1d0)
+2 params, 14 slots, 1 upvalue, 11 locals, 19 constants, 0 functions
+	1	[271]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[271]	GETFIELD 	2 2 1	; "MultiLanguageManager"
+	3	[271]	GETFIELD 	2 2 2	; "Config"
+	4	[271]	GETFIELD 	2 2 3	; "Short2Full"
+	5	[271]	GETTABLE 	2 2 1
+	6	[272]	TEST     	2 1
+	7	[272]	JMP      	12	; to 20
+	8	[273]	GETTABUP 	3 0 0	; _ENV "_SP"
+	9	[273]	GETFIELD 	3 3 4	; "Logger"
+	10	[273]	GETFIELD 	3 3 5	; "LogError"
+	11	[273]	LOADK    	4 6	; "MultiLanguage:GetAudioPakInfos wrong languageType: "
+	12	[273]	GETTABUP 	5 0 7	; _ENV "tostring"
+	13	[273]	MOVE     	6 1
+	14	[273]	CALL     	5 2 2	; 1 in 1 out
+	15	[273]	CONCAT   	4 2
+	16	[273]	CALL     	3 2 1	; 1 in 0 out
+	17	[274]	NEWTABLE 	3 0 0	; 0
+	18	[274]	EXTRAARG 	0
+	19	[274]	RETURN   	3 2 0	; 1 out
+	20	[276]	NEWTABLE 	3 0 0	; 0
+	21	[276]	EXTRAARG 	0
+	22	[277]	GETTABUP 	4 0 8	; _ENV "pairs"
+	23	[277]	GETTABUP 	5 0 0	; _ENV "_SP"
+	24	[277]	GETFIELD 	5 5 9	; "VersionUpdateManager"
+	25	[277]	GETFIELD 	5 5 10	; "PaksInfo"
+	26	[277]	TEST     	5 1
+	27	[277]	JMP      	2	; to 30
+	28	[277]	NEWTABLE 	5 0 0	; 0
+	29	[277]	EXTRAARG 	0
+	30	[277]	CALL     	4 2 5	; 1 in 4 out
+	31	[277]	TFORPREP 	4 25	; to 57
+	32	[278]	GETFIELD 	10 9 11	; "languageTag"
+	33	[278]	TEST     	10 0
+	34	[278]	JMP      	5	; to 40
+	35	[278]	GETFIELD 	10 0 12	; "TagMap"
+	36	[278]	GETFIELD 	11 9 11	; "languageTag"
+	37	[278]	GETTABLE 	10 10 11
+	38	[278]	TEST     	10 1
+	39	[278]	JMP      	1	; to 41
+	40	[278]	LOADNIL  	10 0	; 1 out
+	41	[279]	TEST     	10 0
+	42	[279]	JMP      	14	; to 57
+	43	[279]	GETFIELD 	11 10 13	; "language"
+	44	[279]	EQ       	11 2 0
+	45	[279]	JMP      	11	; to 57
+	46	[279]	GETFIELD 	11 10 14	; "type"
+	47	[279]	EQK      	11 15 1	; "Audio"
+	48	[279]	JMP      	3	; to 52
+	49	[279]	GETFIELD 	11 10 14	; "type"
+	50	[279]	EQK      	11 16 0	; "Chapter"
+	51	[279]	JMP      	5	; to 57
+	52	[280]	GETTABUP 	11 0 17	; _ENV "table"
+	53	[280]	GETFIELD 	11 11 18	; "insert"
+	54	[280]	MOVE     	12 3
+	55	[280]	MOVE     	13 9
+	56	[280]	CALL     	11 3 1	; 2 in 0 out
+	57	[277]	TFORCALL 	4 2
+	58	[277]	TFORLOOP 	4 27	; to 32
+	59	[282]	CLOSE    	4
+	60	[283]	RETURN   	3 2 0	; 1 out
+	61	[284]	RETURN   	4 1 0	; 0 out
+constants (19) for 0000021ffbf8c1d0:
+	0	S	"_SP"
+	1	S	"MultiLanguageManager"
+	2	S	"Config"
+	3	S	"Short2Full"
+	4	S	"Logger"
+	5	S	"LogError"
+	6	S	"MultiLanguage:GetAudioPakInfos wrong languageType: "
+	7	S	"tostring"
+	8	S	"pairs"
+	9	S	"VersionUpdateManager"
+	10	S	"PaksInfo"
+	11	S	"languageTag"
+	12	S	"TagMap"
+	13	S	"language"
+	14	S	"type"
+	15	S	"Audio"
+	16	S	"Chapter"
+	17	S	"table"
+	18	S	"insert"
+locals (11) for 0000021ffbf8c1d0:
+	0	self	1	62
+	1	languageType	1	62
+	2	languageName	6	62
+	3	result	22	62
+	4	(for state)	31	59
+	5	(for state)	31	59
+	6	(for state)	31	59
+	7	(for state)	31	59
+	8	_	32	57
+	9	pakInfo	32	57
+	10	tagInfo	41	57
+upvalues (1) for 0000021ffbf8c1d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\MultiLanguage.lua:290,332> (142 instructions at 0000021ffbf8cd10)
+2 params, 20 slots, 1 upvalue, 21 locals, 30 constants, 0 functions
+	1	[291]	SELF     	2 0 0k	; "GetAudioPakInfos"
+	2	[291]	MOVE     	4 1
+	3	[291]	CALL     	2 3 2	; 2 in 1 out
+	4	[293]	LEN      	3 2
+	5	[293]	EQI      	3 0 1
+	6	[293]	JMP      	5	; to 12
+	7	[293]	SELF     	3 0 1k	; "IsAudioPakDownloaded"
+	8	[293]	MOVE     	5 1
+	9	[293]	CALL     	3 3 2	; 2 in 1 out
+	10	[293]	TEST     	3 1
+	11	[293]	JMP      	12	; to 24
+	12	[294]	GETTABUP 	3 0 2	; _ENV "_SP"
+	13	[294]	GETFIELD 	3 3 3	; "Logger"
+	14	[294]	GETFIELD 	3 3 4	; "LogError"
+	15	[294]	LOADK    	4 5	; "[AudioPakUninstall] reject, not fully downloaded: "
+	16	[294]	GETTABUP 	5 0 6	; _ENV "tostring"
+	17	[294]	MOVE     	6 1
+	18	[294]	CALL     	5 2 2	; 1 in 1 out
+	19	[294]	CONCAT   	4 2
+	20	[294]	CALL     	3 2 1	; 1 in 0 out
+	21	[295]	LOADFALSE	3
+	22	[295]	LOADFALSE	4
+	23	[295]	RETURN   	3 3 0	; 2 out
+	24	[298]	GETTABUP 	3 0 7	; _ENV "UE"
+	25	[298]	GETFIELD 	3 3 8	; "UVersionUpdateExt"
+	26	[298]	GETFIELD 	3 3 9	; "Get"
+	27	[298]	CALL     	3 1 2	; 0 in 1 out
+	28	[299]	GETTABUP 	4 0 2	; _ENV "_SP"
+	29	[299]	GETFIELD 	4 4 3	; "Logger"
+	30	[299]	GETFIELD 	4 4 10	; "Log"
+	31	[299]	GETTABUP 	5 0 11	; _ENV "string"
+	32	[299]	GETFIELD 	5 5 12	; "format"
+	33	[299]	LOADK    	6 13	; "[AudioPakUninstall] start %s fileCount=%d"
+	34	[299]	GETTABUP 	7 0 6	; _ENV "tostring"
+	35	[299]	MOVE     	8 1
+	36	[299]	CALL     	7 2 2	; 1 in 1 out
+	37	[299]	LEN      	8 2
+	38	[299]	CALL     	5 4 0	; 3 in all out
+	39	[299]	CALL     	4 0 1	; all in 0 out
+	40	[301]	GETTABUP 	4 0 7	; _ENV "UE"
+	41	[301]	GETFIELD 	4 4 14	; "UPakMountExt"
+	42	[301]	GETFIELD 	4 4 9	; "Get"
+	43	[301]	CALL     	4 1 2	; 0 in 1 out
+	44	[303]	GETTABUP 	5 0 15	; _ENV "ipairs"
+	45	[303]	MOVE     	6 2
+	46	[303]	CALL     	5 2 5	; 1 in 4 out
+	47	[303]	TFORPREP 	5 30	; to 78
+	48	[304]	GETFIELD 	11 10 16	; "filename"
+	49	[304]	SELF     	11 11 17k	; "sub"
+	50	[304]	LOADI    	13 -4
+	51	[304]	CALL     	11 3 2	; 2 in 1 out
+	52	[304]	SELF     	11 11 18k	; "lower"
+	53	[304]	CALL     	11 2 2	; 1 in 1 out
+	54	[304]	EQK      	11 19 0	; ".pak"
+	55	[304]	JMP      	22	; to 78
+	56	[304]	SELF     	11 3 20k	; "GetFileSize"
+	57	[304]	GETFIELD 	13 10 21	; "localPath"
+	58	[304]	CALL     	11 3 2	; 2 in 1 out
+	59	[304]	GEI      	11 0 0
+	60	[304]	JMP      	17	; to 78
+	61	[305]	SELF     	11 4 22k	; "UnmountPak"
+	62	[305]	GETFIELD 	13 10 21	; "localPath"
+	63	[305]	CALL     	11 3 2	; 2 in 1 out
+	64	[306]	GETTABUP 	12 0 2	; _ENV "_SP"
+	65	[306]	GETFIELD 	12 12 3	; "Logger"
+	66	[306]	GETFIELD 	12 12 10	; "Log"
+	67	[306]	GETTABUP 	13 0 11	; _ENV "string"
+	68	[306]	GETFIELD 	13 13 12	; "format"
+	69	[306]	LOADK    	14 23	; "[AudioPakUninstall] unmount %s result=%s"
+	70	[307]	GETTABUP 	15 0 6	; _ENV "tostring"
+	71	[307]	GETFIELD 	16 10 16	; "filename"
+	72	[307]	CALL     	15 2 2	; 1 in 1 out
+	73	[307]	GETTABUP 	16 0 6	; _ENV "tostring"
+	74	[307]	MOVE     	17 11
+	75	[307]	CALL     	16 2 0	; 1 in all out
+	76	[306]	CALL     	13 0 0	; all in all out
+	77	[306]	CALL     	12 0 1	; all in 0 out
+	78	[303]	TFORCALL 	5 2
+	79	[303]	TFORLOOP 	5 32	; to 48
+	80	[309]	CLOSE    	5
+	81	[311]	LOADTRUE 	5
+	82	[312]	LOADI    	6 0
+	83	[313]	GETTABUP 	7 0 15	; _ENV "ipairs"
+	84	[313]	MOVE     	8 2
+	85	[313]	CALL     	7 2 5	; 1 in 4 out
+	86	[313]	TFORPREP 	7 33	; to 120
+	87	[314]	SELF     	13 3 20k	; "GetFileSize"
+	88	[314]	GETFIELD 	15 12 21	; "localPath"
+	89	[314]	CALL     	13 3 2	; 2 in 1 out
+	90	[314]	GEI      	13 0 0
+	91	[314]	JMP      	3	; to 95
+	92	[315]	SELF     	13 3 24k	; "DeleteFile"
+	93	[315]	GETFIELD 	15 12 21	; "localPath"
+	94	[315]	CALL     	13 3 1	; 2 in 0 out
+	95	[317]	SELF     	13 3 20k	; "GetFileSize"
+	96	[317]	GETFIELD 	15 12 21	; "localPath"
+	97	[317]	CALL     	13 3 2	; 2 in 1 out
+	98	[318]	GEI      	13 0 0
+	99	[318]	JMP      	16	; to 116
+	100	[319]	LOADFALSE	5
+	101	[320]	GETTABUP 	14 0 2	; _ENV "_SP"
+	102	[320]	GETFIELD 	14 14 3	; "Logger"
+	103	[320]	GETFIELD 	14 14 4	; "LogError"
+	104	[320]	GETTABUP 	15 0 11	; _ENV "string"
+	105	[320]	GETFIELD 	15 15 12	; "format"
+	106	[320]	LOADK    	16 25	; "[AudioPakUninstall] delete failed sizeAfter=%s path=%s"
+	107	[321]	GETTABUP 	17 0 6	; _ENV "tostring"
+	108	[321]	MOVE     	18 13
+	109	[321]	CALL     	17 2 2	; 1 in 1 out
+	110	[321]	GETTABUP 	18 0 6	; _ENV "tostring"
+	111	[321]	GETFIELD 	19 12 21	; "localPath"
+	112	[321]	CALL     	18 2 0	; 1 in all out
+	113	[320]	CALL     	15 0 0	; all in all out
+	114	[320]	CALL     	14 0 1	; all in 0 out
+	115	[321]	JMP      	4	; to 120
+	116	[323]	ADDI     	6 6 1
+	117	[323]	MMBINI   	6 1 6 0	; __add
+	118	[324]	SETFIELD 	12 26 27k	; "isValid" false
+	119	[325]	SETFIELD 	12 28 27k	; "isMounted" false
+	120	[313]	TFORCALL 	7 2
+	121	[313]	TFORLOOP 	7 35	; to 87
+	122	[327]	CLOSE    	7
+	123	[329]	GETTABUP 	7 0 2	; _ENV "_SP"
+	124	[329]	GETFIELD 	7 7 3	; "Logger"
+	125	[329]	GETFIELD 	7 7 10	; "Log"
+	126	[329]	GETTABUP 	8 0 11	; _ENV "string"
+	127	[329]	GETFIELD 	8 8 12	; "format"
+	128	[329]	LOADK    	9 29	; "[AudioPakUninstall] done %s deleted=%d/%d allDeleted=%s"
+	129	[330]	GETTABUP 	10 0 6	; _ENV "tostring"
+	130	[330]	MOVE     	11 1
+	131	[330]	CALL     	10 2 2	; 1 in 1 out
+	132	[330]	MOVE     	11 6
+	133	[330]	LEN      	12 2
+	134	[330]	GETTABUP 	13 0 6	; _ENV "tostring"
+	135	[330]	MOVE     	14 5
+	136	[330]	CALL     	13 2 0	; 1 in all out
+	137	[329]	CALL     	8 0 0	; all in all out
+	138	[329]	CALL     	7 0 1	; all in 0 out
+	139	[331]	MOVE     	7 5
+	140	[331]	LOADTRUE 	8
+	141	[331]	RETURN   	7 3 0	; 2 out
+	142	[332]	RETURN   	7 1 0	; 0 out
+constants (30) for 0000021ffbf8cd10:
+	0	S	"GetAudioPakInfos"
+	1	S	"IsAudioPakDownloaded"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogError"
+	5	S	"[AudioPakUninstall] reject, not fully downloaded: "
+	6	S	"tostring"
+	7	S	"UE"
+	8	S	"UVersionUpdateExt"
+	9	S	"Get"
+	10	S	"Log"
+	11	S	"string"
+	12	S	"format"
+	13	S	"[AudioPakUninstall] start %s fileCount=%d"
+	14	S	"UPakMountExt"
+	15	S	"ipairs"
+	16	S	"filename"
+	17	S	"sub"
+	18	S	"lower"
+	19	S	".pak"
+	20	S	"GetFileSize"
+	21	S	"localPath"
+	22	S	"UnmountPak"
+	23	S	"[AudioPakUninstall] unmount %s result=%s"
+	24	S	"DeleteFile"
+	25	S	"[AudioPakUninstall] delete failed sizeAfter=%s path=%s"
+	26	S	"isValid"
+	27	B	false
+	28	S	"isMounted"
+	29	S	"[AudioPakUninstall] done %s deleted=%d/%d allDeleted=%s"
+locals (21) for 0000021ffbf8cd10:
+	0	self	1	143
+	1	languageType	1	143
+	2	infos	4	143
+	3	versionExt	28	143
+	4	pakMountExt	44	143
+	5	(for state)	47	80
+	6	(for state)	47	80
+	7	(for state)	47	80
+	8	(for state)	47	80
+	9	_	48	78
+	10	pakInfo	48	78
+	11	unmountResult	64	78
+	12	allDeleted	82	143
+	13	deletedCount	83	143
+	14	(for state)	86	122
+	15	(for state)	86	122
+	16	(for state)	86	122
+	17	(for state)	86	122
+	18	_	87	120
+	19	pakInfo	87	120
+	20	sizeAfter	98	120
+upvalues (1) for 0000021ffbf8cd10:
+	0	_ENV	0	0

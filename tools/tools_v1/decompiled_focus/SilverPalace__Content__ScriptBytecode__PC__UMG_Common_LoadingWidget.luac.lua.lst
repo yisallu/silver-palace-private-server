@@ -1,0 +1,3608 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:0,0> (74 instructions at 000001fac8e47b20)
+0+ params, 5 slots, 1 upvalue, 4 locals, 37 constants, 31 functions
+	1	[1]	VARARGPREP	0
+	2	[2]	GETTABUP 	0 0 0	; _ENV "UnLua"
+	3	[2]	GETFIELD 	0 0 1	; "Class"
+	4	[2]	CALL     	0 1 2	; 0 in 1 out
+	5	[4]	GETTABUP 	1 0 2	; _ENV "require"
+	6	[4]	LOADK    	2 3	; "Global/GlobalSystem/MusicManager/MusicDefine"
+	7	[4]	CALL     	1 2 2	; 1 in 1 out
+	8	[4]	GETFIELD 	1 1 4	; "Event"
+	9	[6]	LOADI    	2 5
+	10	[8]	LOADK    	3 5	; 0.2
+	11	[13]	CLOSURE  	4 0	; 000001fac8e49460
+	12	[10]	SETFIELD 	0 6 4	; "Construct"
+	13	[35]	CLOSURE  	4 1	; 000001fac8e494f0
+	14	[15]	SETFIELD 	0 7 4	; "SetLoadingUIStyle"
+	15	[47]	CLOSURE  	4 2	; 000001fac8e4b0b0
+	16	[37]	SETFIELD 	0 8 4	; "RefreshLoadingVideoVisibility"
+	17	[125]	CLOSURE  	4 3	; 000001fac8e4b320
+	18	[49]	SETFIELD 	0 9 4	; "ShowLoading"
+	19	[145]	CLOSURE  	4 4	; 000001fac8e45d50
+	20	[127]	SETFIELD 	0 10 4	; "StopLoadingVideo"
+	21	[183]	CLOSURE  	4 5	; 000001fac8e4cb30
+	22	[147]	SETFIELD 	0 11 4	; "StartLoadingVideo"
+	23	[220]	CLOSURE  	4 6	; 000001fac8e4d030
+	24	[185]	SETFIELD 	0 12 4	; "InitLoadingVideo"
+	25	[240]	CLOSURE  	4 7	; 000001fac8e4dd50
+	26	[222]	SETFIELD 	0 13 4	; "OnLoadingVideoOpened"
+	27	[267]	CLOSURE  	4 8	; 000001fac8e4e020
+	28	[242]	SETFIELD 	0 14 4	; "OnLoadingVideoTick"
+	29	[275]	CLOSURE  	4 9	; 000001fac8e4e0b0
+	30	[269]	SETFIELD 	0 15 4	; "FallbackToLoadingBlack"
+	31	[324]	CLOSURE  	4 10	; 000001fac8e4d960
+	32	[278]	SETFIELD 	0 16 4	; "InitDataTable"
+	33	[340]	CLOSURE  	4 11	; 000001fac8e4da80
+	34	[329]	SETFIELD 	0 17 4	; "HHMMToMinutes"
+	35	[362]	CLOSURE  	4 12	; 000001fac8e4e1d0
+	36	[345]	SETFIELD 	0 18 4	; "CalcTimePeriod"
+	37	[505]	CLOSURE  	4 13	; 000001fac8e4dc30
+	38	[364]	SETFIELD 	0 19 4	; "LoadImagesAndGetTexts"
+	39	[524]	CLOSURE  	4 14	; 000001fac8e4d4e0
+	40	[507]	SETFIELD 	0 20 4	; "OnLoadIamgeFinished"
+	41	[551]	CLOSURE  	4 15	; 000001fac8e4e260
+	42	[526]	SETFIELD 	0 21 4	; "GetLoadingGroupID"
+	43	[586]	CLOSURE  	4 16	; 000001fac8e4d690
+	44	[553]	SETFIELD 	0 22 4	; "GetUnloadGroupID"
+	45	[599]	CLOSURE  	4 17	; 000001fac8e4d570
+	46	[596]	SETFIELD 	0 23 4	; "HideLoading"
+	47	[606]	CLOSURE  	4 18	; 000001fac8e4d720
+	48	[602]	SETFIELD 	0 24 4	; "PlayOutAnimationOver"
+	49	[610]	CLOSURE  	4 19	; 000001fac8e4df90
+	50	[608]	SETFIELD 	0 25 4	; "Destruct"
+	51	[657]	CLOSURE  	4 20	; 000001fac8e4e140
+	52	[612]	SETFIELD 	0 26 4	; "CleanupLoadingResources"
+	53	[764]	CLOSURE  	4 21	; 000001fac8e4db10
+	54	[677]	SETFIELD 	0 27 4	; "RefreshLoadingInfo"
+	55	[805]	CLOSURE  	4 22	; 000001fac8e4e380
+	56	[766]	SETFIELD 	0 28 4	; "RefreshLoading"
+	57	[834]	CLOSURE  	4 23	; 000001fac8e4dba0
+	58	[807]	SETFIELD 	0 29 4	; "CheckRefreshLoadingTips"
+	59	[861]	CLOSURE  	4 24	; 000001fac8e4d8d0
+	60	[836]	SETFIELD 	0 30 4	; "CheckRefreshLoadingImages"
+	61	[916]	CLOSURE  	4 25	; 000001fac8e4d600
+	62	[863]	SETFIELD 	0 31 4	; "RefreshLoadingImages"
+	63	[926]	CLOSURE  	4 26	; 000001fac8e4e2f0
+	64	[918]	SETFIELD 	0 32 4	; "GetLoadingTipTransData"
+	65	[933]	CLOSURE  	4 27	; 000001fac8e4dcc0
+	66	[928]	SETFIELD 	0 33 4	; "RegisterLanguageTableListener"
+	67	[940]	CLOSURE  	4 28	; 000001fac8e4de70
+	68	[935]	SETFIELD 	0 34 4	; "UnregisterLanguageTableListener"
+	69	[951]	CLOSURE  	4 29	; 000001fac8e4dde0
+	70	[942]	SETFIELD 	0 35 4	; "OnLanguageTableReady"
+	71	[1013]	CLOSURE  	4 30	; 000001fac8e4df00
+	72	[953]	SETFIELD 	0 36 4	; "RefreshLoadingTips"
+	73	[1015]	RETURN   	0 2 1	; 1 out
+	74	[1015]	RETURN   	4 1 1	; 0 out
+constants (37) for 000001fac8e47b20:
+	0	S	"UnLua"
+	1	S	"Class"
+	2	S	"require"
+	3	S	"Global/GlobalSystem/MusicManager/MusicDefine"
+	4	S	"Event"
+	5	F	0.2
+	6	S	"Construct"
+	7	S	"SetLoadingUIStyle"
+	8	S	"RefreshLoadingVideoVisibility"
+	9	S	"ShowLoading"
+	10	S	"StopLoadingVideo"
+	11	S	"StartLoadingVideo"
+	12	S	"InitLoadingVideo"
+	13	S	"OnLoadingVideoOpened"
+	14	S	"OnLoadingVideoTick"
+	15	S	"FallbackToLoadingBlack"
+	16	S	"InitDataTable"
+	17	S	"HHMMToMinutes"
+	18	S	"CalcTimePeriod"
+	19	S	"LoadImagesAndGetTexts"
+	20	S	"OnLoadIamgeFinished"
+	21	S	"GetLoadingGroupID"
+	22	S	"GetUnloadGroupID"
+	23	S	"HideLoading"
+	24	S	"PlayOutAnimationOver"
+	25	S	"Destruct"
+	26	S	"CleanupLoadingResources"
+	27	S	"RefreshLoadingInfo"
+	28	S	"RefreshLoading"
+	29	S	"CheckRefreshLoadingTips"
+	30	S	"CheckRefreshLoadingImages"
+	31	S	"RefreshLoadingImages"
+	32	S	"GetLoadingTipTransData"
+	33	S	"RegisterLanguageTableListener"
+	34	S	"UnregisterLanguageTableListener"
+	35	S	"OnLanguageTableReady"
+	36	S	"RefreshLoadingTips"
+locals (4) for 000001fac8e47b20:
+	0	UMG_Common_LoadingWidget	5	75
+	1	MusicEvent	9	75
+	2	VideoOpenTimeoutSeconds	10	75
+	3	VideoHandoffSeconds	11	75
+upvalues (1) for 000001fac8e47b20:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:10,13> (4 instructions at 000001fac8e49460)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[11]	SETFIELD 	0 0 1k	; "BackgroundMode" "Hidden"
+	2	[12]	SELF     	1 0 2k	; "RefreshLoadingVideoVisibility"
+	3	[12]	CALL     	1 2 1	; 1 in 0 out
+	4	[13]	RETURN0  	
+constants (3) for 000001fac8e49460:
+	0	S	"BackgroundMode"
+	1	S	"Hidden"
+	2	S	"RefreshLoadingVideoVisibility"
+locals (1) for 000001fac8e49460:
+	0	self	1	5
+upvalues (0) for 000001fac8e49460:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:15,35> (67 instructions at 000001fac8e494f0)
+2 params, 8 slots, 1 upvalue, 4 locals, 23 constants, 0 functions
+	1	[17]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[17]	GETFIELD 	2 2 1	; "DataManager"
+	3	[17]	GETFIELD 	2 2 2	; "DataEnumTypeConfig"
+	4	[17]	GETFIELD 	2 2 3	; "LoadingUIStyle"
+	5	[17]	TEST     	2 1
+	6	[17]	JMP      	4	; to 11
+	7	[17]	NEWTABLE 	2 2 0	; 0
+	8	[17]	EXTRAARG 	0
+	9	[17]	SETFIELD 	2 4 5k	; "Normal" 1
+	10	[17]	SETFIELD 	2 6 7k	; "None" 2
+	11	[18]	EQK      	1 8 1	; nil
+	12	[18]	JMP      	2	; to 15
+	13	[18]	EQK      	1 9 0	; ""
+	14	[18]	JMP      	2	; to 17
+	15	[19]	GETFIELD 	1 2 4	; "Normal"
+	16	[19]	JMP      	18	; to 35
+	17	[20]	GETFIELD 	3 2 4	; "Normal"
+	18	[20]	EQ       	1 3 1
+	19	[20]	JMP      	15	; to 35
+	20	[20]	GETFIELD 	3 2 6	; "None"
+	21	[20]	EQ       	1 3 1
+	22	[20]	JMP      	12	; to 35
+	23	[21]	GETTABUP 	3 0 0	; _ENV "_SP"
+	24	[21]	GETFIELD 	3 3 10	; "Logger"
+	25	[21]	GETFIELD 	3 3 11	; "LogWarn"
+	26	[21]	LOADK    	4 12	; "UMG_Common_LoadingWidget: unknown UIStyle=%s, RowID=%s, use Normal"
+	27	[22]	GETTABUP 	5 0 13	; _ENV "tostring"
+	28	[22]	MOVE     	6 1
+	29	[22]	CALL     	5 2 2	; 1 in 1 out
+	30	[22]	GETTABUP 	6 0 13	; _ENV "tostring"
+	31	[22]	GETFIELD 	7 0 14	; "LoadingDataRowID"
+	32	[22]	CALL     	6 2 0	; 1 in all out
+	33	[21]	CALL     	3 0 1	; all in 0 out
+	34	[23]	GETFIELD 	1 2 4	; "Normal"
+	35	[25]	SETFIELD 	0 3 1	; "LoadingUIStyle"
+	36	[26]	GETFIELD 	3 2 6	; "None"
+	37	[26]	EQ       	1 3 1
+	38	[26]	JMP      	1	; to 40
+	39	[26]	LFALSESKIP	3
+	40	[26]	LOADTRUE 	3
+	41	[26]	SETFIELD 	0 15 3	; "HideLoadingPlayerUI"
+	42	[27]	GETFIELD 	3 0 15	; "HideLoadingPlayerUI"
+	43	[27]	TEST     	3 0
+	44	[27]	JMP      	5	; to 50
+	45	[27]	GETTABUP 	3 0 16	; _ENV "UE"
+	46	[27]	GETFIELD 	3 3 17	; "ESlateVisibility"
+	47	[27]	GETFIELD 	3 3 18	; "Collapsed"
+	48	[27]	TEST     	3 1
+	49	[27]	JMP      	3	; to 53
+	50	[27]	GETTABUP 	3 0 16	; _ENV "UE"
+	51	[27]	GETFIELD 	3 3 17	; "ESlateVisibility"
+	52	[27]	GETFIELD 	3 3 19	; "SelfHitTestInvisible"
+	53	[28]	GETFIELD 	4 0 20	; "Overlay_Text"
+	54	[28]	TEST     	4 0
+	55	[28]	JMP      	4	; to 60
+	56	[29]	GETFIELD 	4 0 20	; "Overlay_Text"
+	57	[29]	SELF     	4 4 21k	; "SetVisibility"
+	58	[29]	MOVE     	6 3
+	59	[29]	CALL     	4 3 1	; 2 in 0 out
+	60	[31]	GETFIELD 	4 0 22	; "Overlay_Perent"
+	61	[31]	TEST     	4 0
+	62	[31]	JMP      	4	; to 67
+	63	[32]	GETFIELD 	4 0 22	; "Overlay_Perent"
+	64	[32]	SELF     	4 4 21k	; "SetVisibility"
+	65	[32]	MOVE     	6 3
+	66	[32]	CALL     	4 3 1	; 2 in 0 out
+	67	[35]	RETURN0  	
+constants (23) for 000001fac8e494f0:
+	0	S	"_SP"
+	1	S	"DataManager"
+	2	S	"DataEnumTypeConfig"
+	3	S	"LoadingUIStyle"
+	4	S	"Normal"
+	5	I	1
+	6	S	"None"
+	7	I	2
+	8	N	nil
+	9	S	""
+	10	S	"Logger"
+	11	S	"LogWarn"
+	12	S	"UMG_Common_LoadingWidget: unknown UIStyle=%s, RowID=%s, use Normal"
+	13	S	"tostring"
+	14	S	"LoadingDataRowID"
+	15	S	"HideLoadingPlayerUI"
+	16	S	"UE"
+	17	S	"ESlateVisibility"
+	18	S	"Collapsed"
+	19	S	"SelfHitTestInvisible"
+	20	S	"Overlay_Text"
+	21	S	"SetVisibility"
+	22	S	"Overlay_Perent"
+locals (4) for 000001fac8e494f0:
+	0	self	1	68
+	1	UIStyle	1	68
+	2	Styles	11	68
+	3	Visibility	53	68
+upvalues (1) for 000001fac8e494f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:37,47> (59 instructions at 000001fac8e4b0b0)
+1 param, 7 slots, 1 upvalue, 4 locals, 13 constants, 0 functions
+	1	[38]	GETFIELD 	1 0 0	; "ImageInfos"
+	2	[38]	EQK      	1 1 1	; nil
+	3	[38]	JMP      	4	; to 8
+	4	[38]	GETFIELD 	1 0 0	; "ImageInfos"
+	5	[38]	LEN      	1 1
+	6	[38]	GTI      	1 0 1
+	7	[38]	JMP      	1	; to 9
+	8	[38]	LFALSESKIP	1
+	9	[38]	LOADTRUE 	1
+	10	[39]	GETFIELD 	2 0 2	; "BackgroundMode"
+	11	[39]	EQK      	2 3 1	; "Video"
+	12	[39]	JMP      	1	; to 14
+	13	[39]	LFALSESKIP	2
+	14	[39]	LOADTRUE 	2
+	15	[40]	TESTSET  	3 2 1
+	16	[40]	JMP      	10	; to 27
+	17	[40]	GETFIELD 	3 0 2	; "BackgroundMode"
+	18	[40]	EQK      	3 4 1	; "Black"
+	19	[40]	JMP      	3	; to 23
+	20	[40]	GETFIELD 	3 0 2	; "BackgroundMode"
+	21	[40]	EQK      	3 5 0	; "OpeningVideo"
+	22	[40]	JMP      	2	; to 25
+	23	[40]	NOT      	3 1
+	24	[40]	JMP      	2	; to 27
+	25	[40]	LFALSESKIP	3
+	26	[40]	LOADTRUE 	3
+	27	[41]	GETFIELD 	4 0 6	; "Overlay_LoadingVideo"
+	28	[41]	TEST     	4 0
+	29	[41]	JMP      	13	; to 43
+	30	[42]	GETFIELD 	4 0 6	; "Overlay_LoadingVideo"
+	31	[42]	SELF     	4 4 7k	; "SetVisibility"
+	32	[42]	TEST     	3 0
+	33	[42]	JMP      	5	; to 39
+	34	[42]	GETTABUP 	6 0 8	; _ENV "UE"
+	35	[42]	GETFIELD 	6 6 9	; "ESlateVisibility"
+	36	[42]	GETFIELD 	6 6 10	; "SelfHitTestInvisible"
+	37	[42]	TEST     	6 1
+	38	[42]	JMP      	3	; to 42
+	39	[42]	GETTABUP 	6 0 8	; _ENV "UE"
+	40	[42]	GETFIELD 	6 6 9	; "ESlateVisibility"
+	41	[42]	GETFIELD 	6 6 11	; "Collapsed"
+	42	[42]	CALL     	4 3 1	; 2 in 0 out
+	43	[44]	GETFIELD 	4 0 12	; "MoviePlayerPanel_LoadingMovie"
+	44	[44]	TEST     	4 0
+	45	[44]	JMP      	13	; to 59
+	46	[45]	GETFIELD 	4 0 12	; "MoviePlayerPanel_LoadingMovie"
+	47	[45]	SELF     	4 4 7k	; "SetVisibility"
+	48	[45]	TEST     	2 0
+	49	[45]	JMP      	5	; to 55
+	50	[45]	GETTABUP 	6 0 8	; _ENV "UE"
+	51	[45]	GETFIELD 	6 6 9	; "ESlateVisibility"
+	52	[45]	GETFIELD 	6 6 10	; "SelfHitTestInvisible"
+	53	[45]	TEST     	6 1
+	54	[45]	JMP      	3	; to 58
+	55	[45]	GETTABUP 	6 0 8	; _ENV "UE"
+	56	[45]	GETFIELD 	6 6 9	; "ESlateVisibility"
+	57	[45]	GETFIELD 	6 6 11	; "Collapsed"
+	58	[45]	CALL     	4 3 1	; 2 in 0 out
+	59	[47]	RETURN0  	
+constants (13) for 000001fac8e4b0b0:
+	0	S	"ImageInfos"
+	1	N	nil
+	2	S	"BackgroundMode"
+	3	S	"Video"
+	4	S	"Black"
+	5	S	"OpeningVideo"
+	6	S	"Overlay_LoadingVideo"
+	7	S	"SetVisibility"
+	8	S	"UE"
+	9	S	"ESlateVisibility"
+	10	S	"SelfHitTestInvisible"
+	11	S	"Collapsed"
+	12	S	"MoviePlayerPanel_LoadingMovie"
+locals (4) for 000001fac8e4b0b0:
+	0	self	1	60
+	1	HasLoadingImage	10	60
+	2	IsVideo	15	60
+	3	ShowVideoLayer	27	60
+upvalues (1) for 000001fac8e4b0b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:49,125> (150 instructions at 000001fac8e4b320)
+4 params, 14 slots, 2 upvalues, 8 locals, 71 constants, 0 functions
+	1	[51]	SELF     	4 0 0k	; "CleanupLoadingResources"
+	2	[51]	CALL     	4 2 1	; 1 in 0 out
+	3	[52]	TESTSET  	4 3 1
+	4	[52]	JMP      	1	; to 6
+	5	[52]	LOADI    	4 0
+	6	[52]	SETFIELD 	0 1 4	; "LoadingStartPercent"
+	7	[53]	SETFIELD 	0 2 3k	; "IsLoadingActive" true
+	8	[54]	SETFIELD 	0 4 5k	; "BackgroundMode" "Image"
+	9	[55]	SELF     	4 0 6k	; "SetLoadingUIStyle"
+	10	[55]	LOADNIL  	6 0	; 1 out
+	11	[55]	CALL     	4 3 1	; 2 in 0 out
+	12	[56]	GETFIELD 	4 0 7	; "_In"
+	13	[56]	TEST     	4 0
+	14	[56]	JMP      	3	; to 18
+	15	[57]	SELF     	4 0 8k	; "PlayAnimation"
+	16	[57]	GETFIELD 	6 0 7	; "_In"
+	17	[57]	CALL     	4 3 1	; 2 in 0 out
+	18	[63]	NEWTABLE 	4 1 0	; 0
+	19	[63]	EXTRAARG 	0
+	20	[64]	GETTABUP 	5 0 9	; _ENV "_SP"
+	21	[64]	GETFIELD 	5 5 10	; "CommonDefine"
+	22	[64]	GETFIELD 	5 5 11	; "CommonLoadingType"
+	23	[64]	GETFIELD 	5 5 12	; "SwitchModule"
+	24	[64]	SETTABLE 	4 5 13k	; "Global/GlobalSystem/UIManager/LoadingPercentCollecter/LoadingPercentCollecter_SwitchMainLevel"
+	25	[66]	GETTABLE 	5 4 1
+	26	[66]	EQK      	5 14 1	; nil
+	27	[66]	JMP      	13	; to 41
+	28	[67]	GETTABUP 	5 0 16	; _ENV "require"
+	29	[67]	GETTABLE 	6 4 1
+	30	[67]	CALL     	5 2 2	; 1 in 1 out
+	31	[67]	SETFIELD 	0 15 5	; "LoadingPercentCollector"
+	32	[68]	GETFIELD 	5 0 15	; "LoadingPercentCollector"
+	33	[68]	SELF     	5 5 17k	; "OnInitialize"
+	34	[68]	CALL     	5 2 1	; 1 in 0 out
+	35	[69]	GETFIELD 	5 0 15	; "LoadingPercentCollector"
+	36	[69]	GETFIELD 	5 5 18	; "LoadingInfoCallback"
+	37	[69]	SELF     	5 5 19k	; "Bind"
+	38	[69]	MOVE     	7 0
+	39	[69]	GETFIELD 	8 0 20	; "RefreshLoading"
+	40	[69]	CALL     	5 4 1	; 3 in 0 out
+	41	[72]	GETTABUP 	5 0 9	; _ENV "_SP"
+	42	[72]	GETFIELD 	5 5 21	; "ModuleManager"
+	43	[72]	SELF     	5 5 22k	; "GetSubModule"
+	44	[72]	LOADK    	7 23	; "WorldRegionModule"
+	45	[72]	CALL     	5 3 2	; 2 in 1 out
+	46	[73]	TEST     	5 0
+	47	[73]	JMP      	5	; to 53
+	48	[74]	SELF     	6 5 25k	; "ResolveLoadingMapID"
+	49	[74]	MOVE     	8 2
+	50	[74]	CALL     	6 3 2	; 2 in 1 out
+	51	[74]	SETFIELD 	0 24 6	; "TravelToMapID"
+	52	[74]	JMP      	1	; to 54
+	53	[76]	SETFIELD 	0 24 2	; "TravelToMapID"
+	54	[79]	SETFIELD 	0 26 14k	; "CurMapID" nil
+	55	[80]	GETTABUP 	6 0 9	; _ENV "_SP"
+	56	[80]	GETFIELD 	6 6 21	; "ModuleManager"
+	57	[80]	SELF     	6 6 22k	; "GetSubModule"
+	58	[80]	LOADK    	8 23	; "WorldRegionModule"
+	59	[80]	CALL     	6 3 2	; 2 in 1 out
+	60	[81]	TEST     	6 0
+	61	[81]	JMP      	10	; to 72
+	62	[82]	SELF     	7 6 27k	; "GetSubModuleSystem"
+	63	[82]	LOADK    	9 28	; "RegionTransition"
+	64	[82]	CALL     	7 3 2	; 2 in 1 out
+	65	[83]	TEST     	7 0
+	66	[83]	JMP      	5	; to 72
+	67	[84]	SELF     	8 6 25k	; "ResolveLoadingMapID"
+	68	[84]	SELF     	10 7 29k	; "GetCurrentMapID"
+	69	[84]	CALL     	10 2 0	; 1 in all out
+	70	[84]	CALL     	8 0 2	; all in 1 out
+	71	[84]	SETFIELD 	0 26 8	; "CurMapID"
+	72	[88]	GETTABUP 	7 0 9	; _ENV "_SP"
+	73	[88]	GETFIELD 	7 7 30	; "Logger"
+	74	[88]	GETFIELD 	7 7 31	; "Log"
+	75	[88]	GETTABUP 	8 0 32	; _ENV "string"
+	76	[88]	GETFIELD 	8 8 33	; "format"
+	77	[88]	LOADK    	9 34	; "UMG_Common_LoadingWidget:ShowLoading, OriginMapID=%s, LoadingMapID=%s\239\188\140 CurMapID=%s"
+	78	[88]	GETTABUP 	10 0 35	; _ENV "tostring"
+	79	[88]	MOVE     	11 2
+	80	[88]	CALL     	10 2 2	; 1 in 1 out
+	81	[88]	GETTABUP 	11 0 35	; _ENV "tostring"
+	82	[88]	GETFIELD 	12 0 24	; "TravelToMapID"
+	83	[88]	CALL     	11 2 2	; 1 in 1 out
+	84	[88]	GETTABUP 	12 0 35	; _ENV "tostring"
+	85	[88]	GETFIELD 	13 0 26	; "CurMapID"
+	86	[88]	CALL     	12 2 0	; 1 in all out
+	87	[88]	CALL     	8 0 0	; all in all out
+	88	[88]	CALL     	7 0 1	; all in 0 out
+	89	[89]	SETFIELD 	0 36 37k	; "CurrentShopTipIndex" -1
+	90	[90]	SETFIELD 	0 38 37k	; "CurrentShopTipTimer" -1
+	91	[91]	SETFIELD 	0 39 40k	; "LoadingStayTime" 0
+	92	[92]	NEWTABLE 	7 0 0	; 0
+	93	[92]	EXTRAARG 	0
+	94	[92]	SETFIELD 	0 41 7	; "LoadingTextureTable"
+	95	[94]	NEWTABLE 	7 0 0	; 0
+	96	[94]	EXTRAARG 	0
+	97	[94]	SETFIELD 	0 42 7	; "ImageInfos"
+	98	[95]	NEWTABLE 	7 0 0	; 0
+	99	[95]	EXTRAARG 	0
+	100	[95]	SETFIELD 	0 43 7	; "ImageInfos_Copy"
+	101	[96]	NEWTABLE 	7 0 0	; 0
+	102	[96]	EXTRAARG 	0
+	103	[96]	SETFIELD 	0 44 7	; "TextInfos"
+	104	[97]	NEWTABLE 	7 0 0	; 0
+	105	[97]	EXTRAARG 	0
+	106	[97]	SETFIELD 	0 45 7	; "TextInfos_Copy"
+	107	[98]	SETFIELD 	0 46 40k	; "RandomCount" 0
+	108	[99]	SETFIELD 	0 47 40k	; "RandomTextCount" 0
+	109	[100]	NEWTABLE 	7 0 0	; 0
+	110	[100]	EXTRAARG 	0
+	111	[100]	SETFIELD 	0 48 7	; "ImageHandlers"
+	112	[101]	SETFIELD 	0 49 50k	; "IsAllBlack" false
+	113	[102]	SETFIELD 	0 51 14k	; "LoadingVideoID" nil
+	114	[103]	SETFIELD 	0 52 14k	; "LoadingVideoPath" nil
+	115	[104]	SETFIELD 	0 53 14k	; "LoadingDataRowID" nil
+	116	[105]	SETFIELD 	0 54 50k	; "IsVideoLoading" false
+	117	[111]	SETFIELD 	0 55 37k	; "CurrentImageIndex" -1
+	118	[112]	SETFIELD 	0 56 37k	; "CurrentImageTimer" -1
+	119	[113]	NEWTABLE 	7 0 0	; 0
+	120	[113]	EXTRAARG 	0
+	121	[113]	SETFIELD 	0 57 7	; "GameTimePeriod"
+	122	[114]	SELF     	7 0 58k	; "InitDataTable"
+	123	[114]	CALL     	7 2 1	; 1 in 0 out
+	124	[115]	SELF     	7 0 59k	; "LoadImagesAndGetTexts"
+	125	[115]	CALL     	7 2 1	; 1 in 0 out
+	126	[117]	SELF     	7 0 60k	; "RegisterLanguageTableListener"
+	127	[117]	CALL     	7 2 1	; 1 in 0 out
+	128	[120]	GETTABUP 	7 0 9	; _ENV "_SP"
+	129	[120]	GETFIELD 	7 7 61	; "MusicManager"
+	130	[120]	SELF     	7 7 62k	; "BeginLoading"
+	131	[120]	CALL     	7 2 1	; 1 in 0 out
+	132	[121]	GETTABUP 	7 0 9	; _ENV "_SP"
+	133	[121]	GETFIELD 	7 7 63	; "AudioUtil"
+	134	[121]	GETFIELD 	7 7 64	; "PlayAudioAt2DSync"
+	135	[121]	GETTABUP 	8 1 65	; MusicEvent "AKE_Stop_Sys_Login_Gen_Update_LP"
+	136	[121]	CALL     	7 2 1	; 1 in 0 out
+	137	[122]	SELF     	7 0 20k	; "RefreshLoading"
+	138	[122]	NEWTABLE 	9 0 0	; 0
+	139	[122]	EXTRAARG 	0
+	140	[122]	LOADI    	10 0
+	141	[122]	LOADI    	11 0
+	142	[122]	CALL     	7 5 1	; 4 in 0 out
+	143	[123]	SELF     	7 0 66k	; "SetVisibility"
+	144	[123]	GETTABUP 	9 0 67	; _ENV "UE"
+	145	[123]	GETFIELD 	9 9 68	; "ESlateVisibility"
+	146	[123]	GETFIELD 	9 9 69	; "SelfHitTestInvisible"
+	147	[123]	CALL     	7 3 1	; 2 in 0 out
+	148	[124]	SELF     	7 0 70k	; "StartLoadingVideo"
+	149	[124]	CALL     	7 2 1	; 1 in 0 out
+	150	[125]	RETURN0  	
+constants (71) for 000001fac8e4b320:
+	0	S	"CleanupLoadingResources"
+	1	S	"LoadingStartPercent"
+	2	S	"IsLoadingActive"
+	3	B	true
+	4	S	"BackgroundMode"
+	5	S	"Image"
+	6	S	"SetLoadingUIStyle"
+	7	S	"_In"
+	8	S	"PlayAnimation"
+	9	S	"_SP"
+	10	S	"CommonDefine"
+	11	S	"CommonLoadingType"
+	12	S	"SwitchModule"
+	13	S	"Global/GlobalSystem/UIManager/LoadingPercentCollecter/LoadingPercentCollecter_SwitchMainLevel"
+	14	N	nil
+	15	S	"LoadingPercentCollector"
+	16	S	"require"
+	17	S	"OnInitialize"
+	18	S	"LoadingInfoCallback"
+	19	S	"Bind"
+	20	S	"RefreshLoading"
+	21	S	"ModuleManager"
+	22	S	"GetSubModule"
+	23	S	"WorldRegionModule"
+	24	S	"TravelToMapID"
+	25	S	"ResolveLoadingMapID"
+	26	S	"CurMapID"
+	27	S	"GetSubModuleSystem"
+	28	S	"RegionTransition"
+	29	S	"GetCurrentMapID"
+	30	S	"Logger"
+	31	S	"Log"
+	32	S	"string"
+	33	S	"format"
+	34	S	"UMG_Common_LoadingWidget:ShowLoading, OriginMapID=%s, LoadingMapID=%s\239\188\140 CurMapID=%s"
+	35	S	"tostring"
+	36	S	"CurrentShopTipIndex"
+	37	I	-1
+	38	S	"CurrentShopTipTimer"
+	39	S	"LoadingStayTime"
+	40	I	0
+	41	S	"LoadingTextureTable"
+	42	S	"ImageInfos"
+	43	S	"ImageInfos_Copy"
+	44	S	"TextInfos"
+	45	S	"TextInfos_Copy"
+	46	S	"RandomCount"
+	47	S	"RandomTextCount"
+	48	S	"ImageHandlers"
+	49	S	"IsAllBlack"
+	50	B	false
+	51	S	"LoadingVideoID"
+	52	S	"LoadingVideoPath"
+	53	S	"LoadingDataRowID"
+	54	S	"IsVideoLoading"
+	55	S	"CurrentImageIndex"
+	56	S	"CurrentImageTimer"
+	57	S	"GameTimePeriod"
+	58	S	"InitDataTable"
+	59	S	"LoadImagesAndGetTexts"
+	60	S	"RegisterLanguageTableListener"
+	61	S	"MusicManager"
+	62	S	"BeginLoading"
+	63	S	"AudioUtil"
+	64	S	"PlayAudioAt2DSync"
+	65	S	"AKE_Stop_Sys_Login_Gen_Update_LP"
+	66	S	"SetVisibility"
+	67	S	"UE"
+	68	S	"ESlateVisibility"
+	69	S	"SelfHitTestInvisible"
+	70	S	"StartLoadingVideo"
+locals (8) for 000001fac8e4b320:
+	0	self	1	151
+	1	LoadingType	1	151
+	2	MapID	1	151
+	3	StartPercent	1	151
+	4	targettbl	25	151
+	5	WorldRegionModule	46	151
+	6	WorldRegionModule	60	151
+	7	RegionTransition	65	72
+upvalues (2) for 000001fac8e4b320:
+	0	_ENV	0	0
+	1	MusicEvent	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:127,145> (42 instructions at 000001fac8e45d50)
+1 param, 4 slots, 1 upvalue, 1 local, 17 constants, 0 functions
+	1	[128]	GETFIELD 	1 0 0	; "Overlay_LoadingVideo"
+	2	[128]	TEST     	1 0
+	3	[128]	JMP      	6	; to 10
+	4	[129]	GETFIELD 	1 0 0	; "Overlay_LoadingVideo"
+	5	[129]	SELF     	1 1 1k	; "SetVisibility"
+	6	[129]	GETTABUP 	3 0 2	; _ENV "UE"
+	7	[129]	GETFIELD 	3 3 3	; "ESlateVisibility"
+	8	[129]	GETFIELD 	3 3 4	; "Collapsed"
+	9	[129]	CALL     	1 3 1	; 2 in 0 out
+	10	[131]	GETFIELD 	1 0 5	; "MovieLoadFinishBindID"
+	11	[131]	TEST     	1 0
+	12	[131]	JMP      	6	; to 19
+	13	[132]	GETTABUP 	1 0 6	; _ENV "_SP"
+	14	[132]	GETFIELD 	1 1 7	; "DelegateEntry"
+	15	[132]	SELF     	1 1 8k	; "UnRegisterCppMulticastDelegate"
+	16	[132]	GETFIELD 	3 0 5	; "MovieLoadFinishBindID"
+	17	[132]	CALL     	1 3 1	; 2 in 0 out
+	18	[133]	SETFIELD 	0 5 9k	; "MovieLoadFinishBindID" nil
+	19	[135]	GETFIELD 	1 0 10	; "VideoOpenTickHandle"
+	20	[135]	TEST     	1 0
+	21	[135]	JMP      	6	; to 28
+	22	[136]	GETTABUP 	1 0 6	; _ENV "_SP"
+	23	[136]	GETFIELD 	1 1 11	; "LuaCoreTicker"
+	24	[136]	SELF     	1 1 12k	; "UnRegisterLuaCoreTick"
+	25	[136]	GETFIELD 	3 0 10	; "VideoOpenTickHandle"
+	26	[136]	CALL     	1 3 1	; 2 in 0 out
+	27	[137]	SETFIELD 	0 10 9k	; "VideoOpenTickHandle" nil
+	28	[139]	GETFIELD 	1 0 13	; "MoviePlayerPanel_LoadingMovie"
+	29	[139]	TEST     	1 0
+	30	[139]	JMP      	9	; to 40
+	31	[140]	GETFIELD 	1 0 13	; "MoviePlayerPanel_LoadingMovie"
+	32	[140]	SELF     	1 1 1k	; "SetVisibility"
+	33	[140]	GETTABUP 	3 0 2	; _ENV "UE"
+	34	[140]	GETFIELD 	3 3 3	; "ESlateVisibility"
+	35	[140]	GETFIELD 	3 3 4	; "Collapsed"
+	36	[140]	CALL     	1 3 1	; 2 in 0 out
+	37	[141]	GETFIELD 	1 0 13	; "MoviePlayerPanel_LoadingMovie"
+	38	[141]	SELF     	1 1 14k	; "Close"
+	39	[141]	CALL     	1 2 1	; 1 in 0 out
+	40	[143]	SETFIELD 	0 15 9k	; "VideoOpenElapsed" nil
+	41	[144]	SETFIELD 	0 16 9k	; "VideoHandoffElapsed" nil
+	42	[145]	RETURN0  	
+constants (17) for 000001fac8e45d50:
+	0	S	"Overlay_LoadingVideo"
+	1	S	"SetVisibility"
+	2	S	"UE"
+	3	S	"ESlateVisibility"
+	4	S	"Collapsed"
+	5	S	"MovieLoadFinishBindID"
+	6	S	"_SP"
+	7	S	"DelegateEntry"
+	8	S	"UnRegisterCppMulticastDelegate"
+	9	N	nil
+	10	S	"VideoOpenTickHandle"
+	11	S	"LuaCoreTicker"
+	12	S	"UnRegisterLuaCoreTick"
+	13	S	"MoviePlayerPanel_LoadingMovie"
+	14	S	"Close"
+	15	S	"VideoOpenElapsed"
+	16	S	"VideoHandoffElapsed"
+locals (1) for 000001fac8e45d50:
+	0	self	1	43
+upvalues (1) for 000001fac8e45d50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:147,183> (82 instructions at 000001fac8e4cb30)
+1 param, 8 slots, 1 upvalue, 3 locals, 33 constants, 1 function
+	1	[148]	GETFIELD 	1 0 0	; "IsLoadingActive"
+	2	[148]	TEST     	1 0
+	3	[148]	JMP      	9	; to 13
+	4	[148]	GETFIELD 	1 0 1	; "IsAllBlack"
+	5	[148]	TEST     	1 1
+	6	[148]	JMP      	6	; to 13
+	7	[148]	GETFIELD 	1 0 2	; "LoadingVideoPath"
+	8	[148]	EQK      	1 3 1	; nil
+	9	[148]	JMP      	3	; to 13
+	10	[148]	GETFIELD 	1 0 2	; "LoadingVideoPath"
+	11	[148]	EQK      	1 4 0	; ""
+	12	[148]	JMP      	1	; to 14
+	13	[149]	RETURN   	1 1 0	; 0 out
+	14	[151]	GETFIELD 	1 0 5	; "MoviePlayerPanel_LoadingMovie"
+	15	[152]	GETTABUP 	2 0 6	; _ENV "type"
+	16	[152]	GETFIELD 	3 0 2	; "LoadingVideoPath"
+	17	[152]	CALL     	2 2 2	; 1 in 1 out
+	18	[152]	EQK      	2 7 0	; "string"
+	19	[152]	JMP      	5	; to 25
+	20	[152]	TEST     	1 0
+	21	[152]	JMP      	3	; to 25
+	22	[152]	GETFIELD 	2 0 8	; "Overlay_LoadingVideo"
+	23	[152]	TEST     	2 1
+	24	[152]	JMP      	4	; to 29
+	25	[153]	SELF     	2 0 9k	; "FallbackToLoadingBlack"
+	26	[153]	LOADK    	4 10	; "invalid path or missing video widget"
+	27	[153]	CALL     	2 3 1	; 2 in 0 out
+	28	[154]	RETURN   	2 1 0	; 0 out
+	29	[157]	SETFIELD 	0 11 12k	; "BackgroundMode" "OpeningVideo"
+	30	[158]	SELF     	2 0 13k	; "RefreshLoadingVideoVisibility"
+	31	[158]	CALL     	2 2 1	; 1 in 0 out
+	32	[159]	SETFIELD 	0 14 15k	; "VideoOpenElapsed" 0
+	33	[160]	GETTABUP 	2 0 17	; _ENV "_SP"
+	34	[160]	GETFIELD 	2 2 18	; "DelegateEntry"
+	35	[160]	SELF     	2 2 19k	; "RegisterMulticastCPPDelegate"
+	36	[161]	GETFIELD 	4 1 20	; "OnMovieLoadFinish"
+	37	[161]	MOVE     	5 0
+	38	[161]	GETFIELD 	6 0 21	; "OnLoadingVideoOpened"
+	39	[161]	GETFIELD 	7 0 22	; "LoadingSessionID"
+	40	[160]	CALL     	2 6 2	; 5 in 1 out
+	41	[161]	SETFIELD 	0 16 2	; "MovieLoadFinishBindID"
+	42	[162]	GETFIELD 	2 0 16	; "MovieLoadFinishBindID"
+	43	[162]	TEST     	2 1
+	44	[162]	JMP      	4	; to 49
+	45	[163]	SELF     	2 0 9k	; "FallbackToLoadingBlack"
+	46	[163]	LOADK    	4 23	; "delegate registration failed"
+	47	[163]	CALL     	2 3 1	; 2 in 0 out
+	48	[164]	RETURN   	2 1 0	; 0 out
+	49	[166]	GETFIELD 	2 0 22	; "LoadingSessionID"
+	50	[167]	GETTABUP 	3 0 17	; _ENV "_SP"
+	51	[167]	GETFIELD 	3 3 25	; "LuaCoreTicker"
+	52	[167]	SELF     	3 3 26k	; "RegisterLuaCoreTick"
+	53	[167]	MOVE     	5 0
+	54	[171]	CLOSURE  	6 0	; 000001fac8e4cf30
+	55	[167]	CALL     	3 4 2	; 3 in 1 out
+	56	[171]	SETFIELD 	0 24 3	; "VideoOpenTickHandle"
+	57	[172]	GETFIELD 	3 0 24	; "VideoOpenTickHandle"
+	58	[172]	TEST     	3 1
+	59	[172]	JMP      	4	; to 64
+	60	[173]	SELF     	3 0 9k	; "FallbackToLoadingBlack"
+	61	[173]	LOADK    	5 27	; "ticker registration failed"
+	62	[173]	CALL     	3 3 1	; 2 in 0 out
+	63	[174]	RETURN   	3 1 0	; 0 out
+	64	[176]	SELF     	3 1 28k	; "SetLooping"
+	65	[176]	LOADTRUE 	5
+	66	[176]	CALL     	3 3 1	; 2 in 0 out
+	67	[177]	SELF     	3 1 29k	; "SetPlayAudio"
+	68	[177]	LOADTRUE 	5
+	69	[177]	CALL     	3 3 1	; 2 in 0 out
+	70	[178]	SELF     	3 1 30k	; "SetAutoClearTexture"
+	71	[178]	LOADTRUE 	5
+	72	[178]	CALL     	3 3 1	; 2 in 0 out
+	73	[180]	SELF     	3 1 31k	; "OpenSourceByPath"
+	74	[180]	GETFIELD 	5 0 2	; "LoadingVideoPath"
+	75	[180]	LOADTRUE 	6
+	76	[180]	CALL     	3 4 2	; 3 in 1 out
+	77	[180]	TEST     	3 1
+	78	[180]	JMP      	3	; to 82
+	79	[181]	SELF     	3 0 9k	; "FallbackToLoadingBlack"
+	80	[181]	LOADK    	5 32	; "OpenSourceByPath returned false"
+	81	[181]	CALL     	3 3 1	; 2 in 0 out
+	82	[183]	RETURN   	3 1 0	; 0 out
+constants (33) for 000001fac8e4cb30:
+	0	S	"IsLoadingActive"
+	1	S	"IsAllBlack"
+	2	S	"LoadingVideoPath"
+	3	N	nil
+	4	S	""
+	5	S	"MoviePlayerPanel_LoadingMovie"
+	6	S	"type"
+	7	S	"string"
+	8	S	"Overlay_LoadingVideo"
+	9	S	"FallbackToLoadingBlack"
+	10	S	"invalid path or missing video widget"
+	11	S	"BackgroundMode"
+	12	S	"OpeningVideo"
+	13	S	"RefreshLoadingVideoVisibility"
+	14	S	"VideoOpenElapsed"
+	15	I	0
+	16	S	"MovieLoadFinishBindID"
+	17	S	"_SP"
+	18	S	"DelegateEntry"
+	19	S	"RegisterMulticastCPPDelegate"
+	20	S	"OnMovieLoadFinish"
+	21	S	"OnLoadingVideoOpened"
+	22	S	"LoadingSessionID"
+	23	S	"delegate registration failed"
+	24	S	"VideoOpenTickHandle"
+	25	S	"LuaCoreTicker"
+	26	S	"RegisterLuaCoreTick"
+	27	S	"ticker registration failed"
+	28	S	"SetLooping"
+	29	S	"SetPlayAudio"
+	30	S	"SetAutoClearTexture"
+	31	S	"OpenSourceByPath"
+	32	S	"OpenSourceByPath returned false"
+locals (3) for 000001fac8e4cb30:
+	0	self	1	83
+	1	MoviePanel	15	83
+	2	SessionID	50	83
+upvalues (1) for 000001fac8e4cb30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:167,171> (8 instructions at 000001fac8e4cf30)
+2 params, 5 slots, 1 upvalue, 2 locals, 2 constants, 0 functions
+	1	[168]	GETFIELD 	2 0 0	; "LoadingSessionID"
+	2	[168]	GETUPVAL 	3 0	; SessionID
+	3	[168]	EQ       	2 3 0
+	4	[168]	JMP      	3	; to 8
+	5	[169]	SELF     	2 0 1k	; "OnLoadingVideoTick"
+	6	[169]	MOVE     	4 1
+	7	[169]	CALL     	2 3 1	; 2 in 0 out
+	8	[171]	RETURN0  	
+constants (2) for 000001fac8e4cf30:
+	0	S	"LoadingSessionID"
+	1	S	"OnLoadingVideoTick"
+locals (2) for 000001fac8e4cf30:
+	0	Widget	1	9
+	1	DeltaTime	1	9
+upvalues (1) for 000001fac8e4cf30:
+	0	SessionID	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:185,220> (77 instructions at 000001fac8e4d030)
+2 params, 10 slots, 1 upvalue, 6 locals, 27 constants, 0 functions
+	1	[186]	SETFIELD 	0 0 1	; "LoadingVideoID"
+	2	[187]	SETFIELD 	0 1 2k	; "LoadingVideoPath" nil
+	3	[188]	SETFIELD 	0 3 4k	; "IsVideoLoading" false
+	4	[189]	EQK      	1 2 1	; nil
+	5	[189]	JMP      	4	; to 10
+	6	[189]	EQK      	1 5 1	; ""
+	7	[189]	JMP      	2	; to 10
+	8	[189]	EQI      	1 0 0
+	9	[189]	JMP      	1	; to 11
+	10	[190]	RETURN0  	
+	11	[192]	GETTABUP 	2 0 6	; _ENV "tonumber"
+	12	[192]	MOVE     	3 1
+	13	[192]	CALL     	2 2 2	; 1 in 1 out
+	14	[193]	EQI      	2 0 0
+	15	[193]	JMP      	1	; to 17
+	16	[194]	RETURN0  	
+	17	[196]	SETFIELD 	0 3 7k	; "IsVideoLoading" true
+	18	[197]	SETFIELD 	0 8 9k	; "BackgroundMode" "Black"
+	19	[198]	SELF     	3 0 10k	; "RefreshLoadingVideoVisibility"
+	20	[198]	CALL     	3 2 1	; 1 in 0 out
+	21	[199]	EQK      	2 2 1	; nil
+	22	[199]	JMP      	6	; to 29
+	23	[199]	LEI      	2 0 1
+	24	[199]	JMP      	4	; to 29
+	25	[199]	MODK     	3 2 11	; 1
+	26	[199]	MMBINK   	2 11 9 0	; __mod 1
+	27	[199]	EQI      	3 0 1
+	28	[199]	JMP      	4	; to 33
+	29	[200]	SELF     	3 0 12k	; "FallbackToLoadingBlack"
+	30	[200]	LOADK    	5 13	; "invalid VideoID"
+	31	[200]	CALL     	3 3 1	; 2 in 0 out
+	32	[201]	RETURN0  	
+	33	[203]	GETTABUP 	3 0 14	; _ENV "_SP"
+	34	[203]	GETFIELD 	3 3 15	; "DataManager"
+	35	[203]	SELF     	3 3 16k	; "GetTableRowByID"
+	36	[203]	GETTABUP 	5 0 14	; _ENV "_SP"
+	37	[203]	GETFIELD 	5 5 15	; "DataManager"
+	38	[203]	GETFIELD 	5 5 17	; "DBConfig"
+	39	[203]	GETFIELD 	5 5 18	; "TableType"
+	40	[203]	GETFIELD 	5 5 19	; "C_LoadingVideoConfig"
+	41	[203]	MOVE     	6 2
+	42	[203]	CALL     	3 4 2	; 3 in 1 out
+	43	[204]	EQK      	3 2 0	; nil
+	44	[204]	JMP      	4	; to 49
+	45	[205]	SELF     	4 0 12k	; "FallbackToLoadingBlack"
+	46	[205]	LOADK    	6 20	; "C_LoadingVideoConfig row not found"
+	47	[205]	CALL     	4 3 1	; 2 in 0 out
+	48	[206]	RETURN0  	
+	49	[208]	GETFIELD 	4 3 1	; "LoadingVideoPath"
+	50	[209]	GETTABUP 	5 0 21	; _ENV "type"
+	51	[209]	MOVE     	6 4
+	52	[209]	CALL     	5 2 2	; 1 in 1 out
+	53	[209]	EQK      	5 22 0	; "string"
+	54	[209]	JMP      	2	; to 57
+	55	[209]	EQK      	4 5 0	; ""
+	56	[209]	JMP      	4	; to 61
+	57	[210]	SELF     	5 0 12k	; "FallbackToLoadingBlack"
+	58	[210]	LOADK    	7 23	; "empty or invalid video path"
+	59	[210]	CALL     	5 3 1	; 2 in 0 out
+	60	[211]	RETURN0  	
+	61	[214]	GETTABUP 	5 0 14	; _ENV "_SP"
+	62	[214]	GETFIELD 	5 5 24	; "PathUtil"
+	63	[214]	GETFIELD 	5 5 25	; "GetMoviePath"
+	64	[214]	MOVE     	6 4
+	65	[214]	CALL     	5 2 2	; 1 in 1 out
+	66	[215]	EQK      	5 2 1	; nil
+	67	[215]	JMP      	2	; to 70
+	68	[215]	EQK      	5 5 0	; ""
+	69	[215]	JMP      	6	; to 76
+	70	[216]	SELF     	6 0 12k	; "FallbackToLoadingBlack"
+	71	[216]	LOADK    	8 26	; "video path resolution failed: "
+	72	[216]	MOVE     	9 4
+	73	[216]	CONCAT   	8 2
+	74	[216]	CALL     	6 3 1	; 2 in 0 out
+	75	[217]	RETURN0  	
+	76	[219]	SETFIELD 	0 1 5	; "LoadingVideoPath"
+	77	[220]	RETURN0  	
+constants (27) for 000001fac8e4d030:
+	0	S	"LoadingVideoID"
+	1	S	"LoadingVideoPath"
+	2	N	nil
+	3	S	"IsVideoLoading"
+	4	B	false
+	5	S	""
+	6	S	"tonumber"
+	7	B	true
+	8	S	"BackgroundMode"
+	9	S	"Black"
+	10	S	"RefreshLoadingVideoVisibility"
+	11	I	1
+	12	S	"FallbackToLoadingBlack"
+	13	S	"invalid VideoID"
+	14	S	"_SP"
+	15	S	"DataManager"
+	16	S	"GetTableRowByID"
+	17	S	"DBConfig"
+	18	S	"TableType"
+	19	S	"C_LoadingVideoConfig"
+	20	S	"C_LoadingVideoConfig row not found"
+	21	S	"type"
+	22	S	"string"
+	23	S	"empty or invalid video path"
+	24	S	"PathUtil"
+	25	S	"GetMoviePath"
+	26	S	"video path resolution failed: "
+locals (6) for 000001fac8e4d030:
+	0	self	1	78
+	1	VideoID	1	78
+	2	ID	14	78
+	3	VideoInfo	43	78
+	4	RelativePath	50	78
+	5	MoviePath	66	78
+upvalues (1) for 000001fac8e4d030:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:222,240> (42 instructions at 000001fac8e4dd50)
+3 params, 6 slots, 1 upvalue, 3 locals, 18 constants, 0 functions
+	1	[223]	GETFIELD 	3 0 0	; "IsLoadingActive"
+	2	[223]	TEST     	3 0
+	3	[223]	JMP      	12	; to 16
+	4	[223]	GETFIELD 	3 0 1	; "IsAllBlack"
+	5	[223]	TEST     	3 1
+	6	[223]	JMP      	9	; to 16
+	7	[223]	GETFIELD 	3 0 2	; "LoadingSessionID"
+	8	[223]	EQ       	2 3 0
+	9	[223]	JMP      	6	; to 16
+	10	[224]	GETFIELD 	3 0 3	; "MovieLoadFinishBindID"
+	11	[224]	EQ       	1 3 0
+	12	[224]	JMP      	3	; to 16
+	13	[224]	GETFIELD 	3 0 4	; "BackgroundMode"
+	14	[224]	EQK      	3 5 1	; "OpeningVideo"
+	15	[224]	JMP      	1	; to 17
+	16	[225]	RETURN0  	
+	17	[228]	GETFIELD 	3 0 6	; "CurrentImageIndex"
+	18	[228]	EQK      	3 7 1	; nil
+	19	[228]	JMP      	6	; to 26
+	20	[228]	GETFIELD 	3 0 6	; "CurrentImageIndex"
+	21	[228]	GEI      	3 0 0
+	22	[228]	JMP      	3	; to 26
+	23	[229]	SETFIELD 	0 4 8k	; "BackgroundMode" "VideoHandoff"
+	24	[230]	SETFIELD 	0 9 10k	; "VideoHandoffElapsed" 0
+	25	[230]	JMP      	1	; to 27
+	26	[232]	SETFIELD 	0 4 11k	; "BackgroundMode" "Video"
+	27	[234]	SELF     	3 0 12k	; "RefreshLoadingVideoVisibility"
+	28	[234]	CALL     	3 2 1	; 1 in 0 out
+	29	[235]	GETFIELD 	3 0 4	; "BackgroundMode"
+	30	[235]	EQK      	3 8 1	; "VideoHandoff"
+	31	[235]	JMP      	9	; to 41
+	32	[235]	GETFIELD 	3 0 13	; "VideoOpenTickHandle"
+	33	[235]	TEST     	3 0
+	34	[235]	JMP      	6	; to 41
+	35	[236]	GETTABUP 	3 0 14	; _ENV "_SP"
+	36	[236]	GETFIELD 	3 3 15	; "LuaCoreTicker"
+	37	[236]	SELF     	3 3 16k	; "UnRegisterLuaCoreTick"
+	38	[236]	GETFIELD 	5 0 13	; "VideoOpenTickHandle"
+	39	[236]	CALL     	3 3 1	; 2 in 0 out
+	40	[237]	SETFIELD 	0 13 7k	; "VideoOpenTickHandle" nil
+	41	[239]	SETFIELD 	0 17 7k	; "VideoOpenElapsed" nil
+	42	[240]	RETURN0  	
+constants (18) for 000001fac8e4dd50:
+	0	S	"IsLoadingActive"
+	1	S	"IsAllBlack"
+	2	S	"LoadingSessionID"
+	3	S	"MovieLoadFinishBindID"
+	4	S	"BackgroundMode"
+	5	S	"OpeningVideo"
+	6	S	"CurrentImageIndex"
+	7	N	nil
+	8	S	"VideoHandoff"
+	9	S	"VideoHandoffElapsed"
+	10	I	0
+	11	S	"Video"
+	12	S	"RefreshLoadingVideoVisibility"
+	13	S	"VideoOpenTickHandle"
+	14	S	"_SP"
+	15	S	"LuaCoreTicker"
+	16	S	"UnRegisterLuaCoreTick"
+	17	S	"VideoOpenElapsed"
+locals (3) for 000001fac8e4dd50:
+	0	self	1	43
+	1	DelegateID	1	43
+	2	SessionID	1	43
+upvalues (1) for 000001fac8e4dd50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:242,267> (56 instructions at 000001fac8e4e020)
+2 params, 7 slots, 3 upvalues, 3 locals, 19 constants, 0 functions
+	1	[243]	GETFIELD 	2 0 0	; "IsLoadingActive"
+	2	[243]	TEST     	2 1
+	3	[243]	JMP      	1	; to 5
+	4	[244]	RETURN0  	
+	5	[246]	GETTABUP 	2 0 1	; _ENV "math"
+	6	[246]	GETFIELD 	2 2 2	; "max"
+	7	[246]	TESTSET  	3 1 1
+	8	[246]	JMP      	1	; to 10
+	9	[246]	LOADI    	3 0
+	10	[246]	LOADI    	4 0
+	11	[246]	CALL     	2 3 2	; 2 in 1 out
+	12	[247]	GETFIELD 	3 0 3	; "BackgroundMode"
+	13	[247]	EQK      	3 4 0	; "OpeningVideo"
+	14	[247]	JMP      	12	; to 27
+	15	[248]	GETFIELD 	3 0 5	; "VideoOpenElapsed"
+	16	[248]	ADD      	3 3 2
+	17	[248]	MMBIN    	3 2 6	; __add
+	18	[248]	SETFIELD 	0 5 3	; "VideoOpenElapsed"
+	19	[249]	GETFIELD 	3 0 5	; "VideoOpenElapsed"
+	20	[249]	GETUPVAL 	4 1	; VideoOpenTimeoutSeconds
+	21	[249]	LE       	4 3 0
+	22	[249]	JMP      	3	; to 26
+	23	[250]	SELF     	3 0 6k	; "FallbackToLoadingBlack"
+	24	[250]	LOADK    	5 7	; "video open timeout"
+	25	[250]	CALL     	3 3 1	; 2 in 0 out
+	26	[252]	RETURN0  	
+	27	[254]	GETFIELD 	3 0 3	; "BackgroundMode"
+	28	[254]	EQK      	3 8 0	; "VideoHandoff"
+	29	[254]	JMP      	26	; to 56
+	30	[256]	GETFIELD 	3 0 9	; "VideoHandoffElapsed"
+	31	[256]	GETTABUP 	4 0 1	; _ENV "math"
+	32	[256]	GETFIELD 	4 4 10	; "min"
+	33	[256]	MOVE     	5 2
+	34	[256]	LOADK    	6 11	; 0.05
+	35	[256]	CALL     	4 3 2	; 2 in 1 out
+	36	[256]	ADD      	3 3 4
+	37	[256]	MMBIN    	3 4 6	; __add
+	38	[256]	SETFIELD 	0 9 3	; "VideoHandoffElapsed"
+	39	[257]	GETFIELD 	3 0 9	; "VideoHandoffElapsed"
+	40	[257]	GETUPVAL 	4 2	; VideoHandoffSeconds
+	41	[257]	LE       	4 3 0
+	42	[257]	JMP      	13	; to 56
+	43	[258]	SETFIELD 	0 3 12k	; "BackgroundMode" "Video"
+	44	[259]	SETFIELD 	0 9 13k	; "VideoHandoffElapsed" nil
+	45	[260]	SELF     	3 0 14k	; "RefreshLoadingVideoVisibility"
+	46	[260]	CALL     	3 2 1	; 1 in 0 out
+	47	[261]	GETFIELD 	3 0 15	; "VideoOpenTickHandle"
+	48	[261]	TEST     	3 0
+	49	[261]	JMP      	6	; to 56
+	50	[262]	GETTABUP 	3 0 16	; _ENV "_SP"
+	51	[262]	GETFIELD 	3 3 17	; "LuaCoreTicker"
+	52	[262]	SELF     	3 3 18k	; "UnRegisterLuaCoreTick"
+	53	[262]	GETFIELD 	5 0 15	; "VideoOpenTickHandle"
+	54	[262]	CALL     	3 3 1	; 2 in 0 out
+	55	[263]	SETFIELD 	0 15 13k	; "VideoOpenTickHandle" nil
+	56	[267]	RETURN0  	
+constants (19) for 000001fac8e4e020:
+	0	S	"IsLoadingActive"
+	1	S	"math"
+	2	S	"max"
+	3	S	"BackgroundMode"
+	4	S	"OpeningVideo"
+	5	S	"VideoOpenElapsed"
+	6	S	"FallbackToLoadingBlack"
+	7	S	"video open timeout"
+	8	S	"VideoHandoff"
+	9	S	"VideoHandoffElapsed"
+	10	S	"min"
+	11	F	0.05
+	12	S	"Video"
+	13	N	nil
+	14	S	"RefreshLoadingVideoVisibility"
+	15	S	"VideoOpenTickHandle"
+	16	S	"_SP"
+	17	S	"LuaCoreTicker"
+	18	S	"UnRegisterLuaCoreTick"
+locals (3) for 000001fac8e4e020:
+	0	self	1	57
+	1	DeltaTime	1	57
+	2	Delta	12	57
+upvalues (3) for 000001fac8e4e020:
+	0	_ENV	0	0
+	1	VideoOpenTimeoutSeconds	1	2
+	2	VideoHandoffSeconds	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:269,275> (30 instructions at 000001fac8e4e0b0)
+2 params, 9 slots, 1 upvalue, 2 locals, 14 constants, 0 functions
+	1	[270]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[270]	GETFIELD 	2 2 1	; "Logger"
+	3	[270]	GETFIELD 	2 2 2	; "LogWarn"
+	4	[270]	LOADK    	3 3	; "UMG_Common_LoadingWidget: video fallback, RowID=%s, VideoID=%s, Path=%s, Reason=%s"
+	5	[271]	GETTABUP 	4 0 4	; _ENV "tostring"
+	6	[271]	GETFIELD 	5 0 5	; "LoadingDataRowID"
+	7	[271]	CALL     	4 2 2	; 1 in 1 out
+	8	[271]	GETTABUP 	5 0 4	; _ENV "tostring"
+	9	[271]	GETFIELD 	6 0 6	; "LoadingVideoID"
+	10	[271]	CALL     	5 2 2	; 1 in 1 out
+	11	[271]	GETTABUP 	6 0 4	; _ENV "tostring"
+	12	[271]	GETFIELD 	7 0 7	; "LoadingVideoPath"
+	13	[271]	CALL     	6 2 2	; 1 in 1 out
+	14	[271]	GETTABUP 	7 0 4	; _ENV "tostring"
+	15	[271]	MOVE     	8 1
+	16	[271]	CALL     	7 2 0	; 1 in all out
+	17	[270]	CALL     	2 0 1	; all in 0 out
+	18	[272]	GETFIELD 	2 0 9	; "IsLoadingActive"
+	19	[272]	TEST     	2 0
+	20	[272]	JMP      	3	; to 24
+	21	[272]	LOADK    	2 10	; "Black"
+	22	[272]	TEST     	2 1
+	23	[272]	JMP      	1	; to 25
+	24	[272]	LOADK    	2 11	; "Hidden"
+	25	[272]	SETFIELD 	0 8 2	; "BackgroundMode"
+	26	[273]	SELF     	2 0 12k	; "StopLoadingVideo"
+	27	[273]	CALL     	2 2 1	; 1 in 0 out
+	28	[274]	SELF     	2 0 13k	; "RefreshLoadingVideoVisibility"
+	29	[274]	CALL     	2 2 1	; 1 in 0 out
+	30	[275]	RETURN0  	
+constants (14) for 000001fac8e4e0b0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"UMG_Common_LoadingWidget: video fallback, RowID=%s, VideoID=%s, Path=%s, Reason=%s"
+	4	S	"tostring"
+	5	S	"LoadingDataRowID"
+	6	S	"LoadingVideoID"
+	7	S	"LoadingVideoPath"
+	8	S	"BackgroundMode"
+	9	S	"IsLoadingActive"
+	10	S	"Black"
+	11	S	"Hidden"
+	12	S	"StopLoadingVideo"
+	13	S	"RefreshLoadingVideoVisibility"
+locals (2) for 000001fac8e4e0b0:
+	0	self	1	31
+	1	Reason	1	31
+upvalues (1) for 000001fac8e4e0b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:278,324> (142 instructions at 000001fac8e4d960)
+1 param, 20 slots, 1 upvalue, 25 locals, 25 constants, 0 functions
+	1	[279]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[279]	GETFIELD 	1 1 1	; "DataManager"
+	3	[279]	SELF     	1 1 2k	; "GetTable"
+	4	[279]	GETTABUP 	3 0 0	; _ENV "_SP"
+	5	[279]	GETFIELD 	3 3 1	; "DataManager"
+	6	[279]	GETFIELD 	3 3 3	; "DBConfig"
+	7	[279]	GETFIELD 	3 3 4	; "TableType"
+	8	[279]	GETFIELD 	3 3 5	; "P_GameTimeTable"
+	9	[279]	CALL     	1 3 2	; 2 in 1 out
+	10	[280]	GETTABUP 	2 0 6	; _ENV "pairs"
+	11	[280]	MOVE     	3 1
+	12	[280]	CALL     	2 2 5	; 1 in 4 out
+	13	[280]	TFORPREP 	2 125	; to 139
+	14	[281]	SELF     	8 0 7k	; "HHMMToMinutes"
+	15	[281]	GETFIELD 	10 7 8	; "Start"
+	16	[281]	CALL     	8 3 2	; 2 in 1 out
+	17	[281]	SELF     	9 0 7k	; "HHMMToMinutes"
+	18	[281]	GETFIELD 	11 7 9	; "End"
+	19	[281]	CALL     	9 3 2	; 2 in 1 out
+	20	[281]	LT       	9 8 0
+	21	[281]	JMP      	70	; to 92
+	22	[283]	NEWTABLE 	8 3 0	; 0
+	23	[283]	EXTRAARG 	0
+	24	[284]	GETFIELD 	9 7 10	; "ID"
+	25	[284]	SETFIELD 	8 10 9	; "ID"
+	26	[285]	SELF     	9 0 7k	; "HHMMToMinutes"
+	27	[285]	GETFIELD 	11 7 8	; "Start"
+	28	[285]	CALL     	9 3 2	; 2 in 1 out
+	29	[285]	SETFIELD 	8 11 9	; "StartTime"
+	30	[286]	SELF     	9 0 7k	; "HHMMToMinutes"
+	31	[286]	LOADK    	11 13	; "23:59"
+	32	[286]	CALL     	9 3 2	; 2 in 1 out
+	33	[286]	SETFIELD 	8 12 9	; "EndTime"
+	34	[287]	NEWTABLE 	9 0 0	; 0
+	35	[287]	EXTRAARG 	0
+	36	[287]	SETFIELD 	8 14 9	; "WeatherList"
+	37	[289]	NEWTABLE 	9 3 0	; 0
+	38	[289]	EXTRAARG 	0
+	39	[290]	GETFIELD 	10 7 10	; "ID"
+	40	[290]	SETFIELD 	9 10 10	; "ID"
+	41	[291]	SETFIELD 	9 11 15k	; "StartTime" 0
+	42	[292]	SELF     	10 0 7k	; "HHMMToMinutes"
+	43	[292]	GETFIELD 	12 7 9	; "End"
+	44	[292]	CALL     	10 3 2	; 2 in 1 out
+	45	[292]	SETFIELD 	9 12 10	; "EndTime"
+	46	[293]	NEWTABLE 	10 0 0	; 0
+	47	[293]	EXTRAARG 	0
+	48	[293]	SETFIELD 	9 14 10	; "WeatherList"
+	49	[296]	GETTABUP 	10 0 6	; _ENV "pairs"
+	50	[296]	GETFIELD 	11 7 16	; "Weather"
+	51	[296]	TEST     	11 1
+	52	[296]	JMP      	2	; to 55
+	53	[296]	NEWTABLE 	11 0 0	; 0
+	54	[296]	EXTRAARG 	0
+	55	[296]	CALL     	10 2 5	; 1 in 4 out
+	56	[296]	TFORPREP 	10 21	; to 78
+	57	[297]	GETTABUP 	16 0 17	; _ENV "string"
+	58	[297]	GETFIELD 	16 16 18	; "match"
+	59	[297]	MOVE     	17 15
+	60	[297]	LOADK    	18 19	; "^(%d+):(%d+)$"
+	61	[297]	CALL     	16 3 2	; 2 in 1 out
+	62	[298]	EQK      	16 20 1	; nil
+	63	[298]	JMP      	14	; to 78
+	64	[299]	GETTABUP 	17 0 21	; _ENV "tonumber"
+	65	[299]	MOVE     	18 16
+	66	[299]	CALL     	17 2 2	; 1 in 1 out
+	67	[299]	MOVE     	16 17
+	68	[300]	GETTABUP 	17 0 22	; _ENV "table"
+	69	[300]	GETFIELD 	17 17 23	; "insert"
+	70	[300]	GETFIELD 	18 8 14	; "WeatherList"
+	71	[300]	MOVE     	19 16
+	72	[300]	CALL     	17 3 1	; 2 in 0 out
+	73	[301]	GETTABUP 	17 0 22	; _ENV "table"
+	74	[301]	GETFIELD 	17 17 23	; "insert"
+	75	[301]	GETFIELD 	18 9 14	; "WeatherList"
+	76	[301]	MOVE     	19 16
+	77	[301]	CALL     	17 3 1	; 2 in 0 out
+	78	[296]	TFORCALL 	10 2
+	79	[296]	TFORLOOP 	10 23	; to 57
+	80	[303]	CLOSE    	10
+	81	[304]	GETTABUP 	10 0 22	; _ENV "table"
+	82	[304]	GETFIELD 	10 10 23	; "insert"
+	83	[304]	GETFIELD 	11 0 24	; "GameTimePeriod"
+	84	[304]	MOVE     	12 8
+	85	[304]	CALL     	10 3 1	; 2 in 0 out
+	86	[305]	GETTABUP 	10 0 22	; _ENV "table"
+	87	[305]	GETFIELD 	10 10 23	; "insert"
+	88	[305]	GETFIELD 	11 0 24	; "GameTimePeriod"
+	89	[305]	MOVE     	12 9
+	90	[305]	CALL     	10 3 1	; 2 in 0 out
+	91	[305]	JMP      	47	; to 139
+	92	[307]	NEWTABLE 	8 3 0	; 0
+	93	[307]	EXTRAARG 	0
+	94	[308]	GETFIELD 	9 7 10	; "ID"
+	95	[308]	SETFIELD 	8 10 9	; "ID"
+	96	[309]	SELF     	9 0 7k	; "HHMMToMinutes"
+	97	[309]	GETFIELD 	11 7 8	; "Start"
+	98	[309]	CALL     	9 3 2	; 2 in 1 out
+	99	[309]	SETFIELD 	8 11 9	; "StartTime"
+	100	[310]	SELF     	9 0 7k	; "HHMMToMinutes"
+	101	[310]	GETFIELD 	11 7 9	; "End"
+	102	[310]	CALL     	9 3 2	; 2 in 1 out
+	103	[310]	SETFIELD 	8 12 9	; "EndTime"
+	104	[311]	NEWTABLE 	9 0 0	; 0
+	105	[311]	EXTRAARG 	0
+	106	[311]	SETFIELD 	8 14 9	; "WeatherList"
+	107	[314]	GETTABUP 	9 0 6	; _ENV "pairs"
+	108	[314]	GETFIELD 	10 7 16	; "Weather"
+	109	[314]	TEST     	10 1
+	110	[314]	JMP      	2	; to 113
+	111	[314]	NEWTABLE 	10 0 0	; 0
+	112	[314]	EXTRAARG 	0
+	113	[314]	CALL     	9 2 5	; 1 in 4 out
+	114	[314]	TFORPREP 	9 16	; to 131
+	115	[315]	GETTABUP 	15 0 17	; _ENV "string"
+	116	[315]	GETFIELD 	15 15 18	; "match"
+	117	[315]	MOVE     	16 14
+	118	[315]	LOADK    	17 19	; "^(%d+):(%d+)$"
+	119	[315]	CALL     	15 3 2	; 2 in 1 out
+	120	[316]	EQK      	15 20 1	; nil
+	121	[316]	JMP      	9	; to 131
+	122	[317]	GETTABUP 	16 0 21	; _ENV "tonumber"
+	123	[317]	MOVE     	17 15
+	124	[317]	CALL     	16 2 2	; 1 in 1 out
+	125	[317]	MOVE     	15 16
+	126	[318]	GETTABUP 	16 0 22	; _ENV "table"
+	127	[318]	GETFIELD 	16 16 23	; "insert"
+	128	[318]	GETFIELD 	17 8 14	; "WeatherList"
+	129	[318]	MOVE     	18 15
+	130	[318]	CALL     	16 3 1	; 2 in 0 out
+	131	[314]	TFORCALL 	9 2
+	132	[314]	TFORLOOP 	9 18	; to 115
+	133	[320]	CLOSE    	9
+	134	[321]	GETTABUP 	9 0 22	; _ENV "table"
+	135	[321]	GETFIELD 	9 9 23	; "insert"
+	136	[321]	GETFIELD 	10 0 24	; "GameTimePeriod"
+	137	[321]	MOVE     	11 8
+	138	[321]	CALL     	9 3 1	; 2 in 0 out
+	139	[280]	TFORCALL 	2 2
+	140	[280]	TFORLOOP 	2 127	; to 14
+	141	[323]	CLOSE    	2
+	142	[324]	RETURN   	2 1 0	; 0 out
+constants (25) for 000001fac8e4d960:
+	0	S	"_SP"
+	1	S	"DataManager"
+	2	S	"GetTable"
+	3	S	"DBConfig"
+	4	S	"TableType"
+	5	S	"P_GameTimeTable"
+	6	S	"pairs"
+	7	S	"HHMMToMinutes"
+	8	S	"Start"
+	9	S	"End"
+	10	S	"ID"
+	11	S	"StartTime"
+	12	S	"EndTime"
+	13	S	"23:59"
+	14	S	"WeatherList"
+	15	I	0
+	16	S	"Weather"
+	17	S	"string"
+	18	S	"match"
+	19	S	"^(%d+):(%d+)$"
+	20	N	nil
+	21	S	"tonumber"
+	22	S	"table"
+	23	S	"insert"
+	24	S	"GameTimePeriod"
+locals (25) for 000001fac8e4d960:
+	0	self	1	143
+	1	RawGameTimeTable	10	143
+	2	(for state)	13	141
+	3	(for state)	13	141
+	4	(for state)	13	141
+	5	(for state)	13	141
+	6	_	14	139
+	7	v	14	139
+	8	TimePeriodData	37	91
+	9	TimePeriodData1	49	91
+	10	(for state)	56	80
+	11	(for state)	56	80
+	12	(for state)	56	80
+	13	(for state)	56	80
+	14	_	57	78
+	15	v2	57	78
+	16	Weather	62	78
+	17	TimePeriodData	107	139
+	18	(for state)	114	133
+	19	(for state)	114	133
+	20	(for state)	114	133
+	21	(for state)	114	133
+	22	_	115	131
+	23	v2	115	131
+	24	Weather	120	131
+upvalues (1) for 000001fac8e4d960:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:329,340> (36 instructions at 000001fac8e4da80)
+2 params, 7 slots, 1 upvalue, 4 locals, 10 constants, 0 functions
+	1	[330]	EQK      	1 0 0	; nil
+	2	[330]	JMP      	7	; to 10
+	3	[331]	GETTABUP 	2 0 1	; _ENV "_SP"
+	4	[331]	GETFIELD 	2 2 2	; "Logger"
+	5	[331]	GETFIELD 	2 2 3	; "LogWarn"
+	6	[331]	LOADK    	3 4	; "UMG_Common_LoadingWidget:HHMMToMinutes Param is nil"
+	7	[331]	CALL     	2 2 1	; 1 in 0 out
+	8	[332]	LOADI    	2 0
+	9	[332]	RETURN1  	2
+	10	[334]	SELF     	2 1 5k	; "match"
+	11	[334]	LOADK    	4 6	; "^(%d+):(%d+)$"
+	12	[334]	CALL     	2 3 3	; 2 in 2 out
+	13	[335]	TEST     	2 0
+	14	[335]	JMP      	2	; to 17
+	15	[335]	TEST     	3 1
+	16	[335]	JMP      	8	; to 25
+	17	[336]	GETTABUP 	4 0 1	; _ENV "_SP"
+	18	[336]	GETFIELD 	4 4 2	; "Logger"
+	19	[336]	GETFIELD 	4 4 3	; "LogWarn"
+	20	[336]	LOADK    	5 7	; "UMG_Common_LoadingWidget:Param Hour or Minute not found in TimeStr:%s"
+	21	[336]	MOVE     	6 1
+	22	[336]	CALL     	4 3 1	; 2 in 0 out
+	23	[337]	LOADI    	4 0
+	24	[337]	RETURN1  	4
+	25	[339]	GETTABUP 	4 0 8	; _ENV "tonumber"
+	26	[339]	MOVE     	5 2
+	27	[339]	CALL     	4 2 2	; 1 in 1 out
+	28	[339]	MULK     	4 4 9	; 60
+	29	[339]	MMBINK   	4 9 8 0	; __mul 60
+	30	[339]	GETTABUP 	5 0 8	; _ENV "tonumber"
+	31	[339]	MOVE     	6 3
+	32	[339]	CALL     	5 2 2	; 1 in 1 out
+	33	[339]	ADD      	4 4 5
+	34	[339]	MMBIN    	4 5 6	; __add
+	35	[339]	RETURN1  	4
+	36	[340]	RETURN0  	
+constants (10) for 000001fac8e4da80:
+	0	N	nil
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"UMG_Common_LoadingWidget:HHMMToMinutes Param is nil"
+	5	S	"match"
+	6	S	"^(%d+):(%d+)$"
+	7	S	"UMG_Common_LoadingWidget:Param Hour or Minute not found in TimeStr:%s"
+	8	S	"tonumber"
+	9	I	60
+locals (4) for 000001fac8e4da80:
+	0	self	1	37
+	1	TimeStr	1	37
+	2	Hour	13	37
+	3	Minute	13	37
+upvalues (1) for 000001fac8e4da80:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:345,362> (45 instructions at 000001fac8e4e1d0)
+2 params, 9 slots, 1 upvalue, 8 locals, 13 constants, 0 functions
+	1	[346]	EQK      	1 0 0	; nil
+	2	[346]	JMP      	7	; to 10
+	3	[347]	GETTABUP 	2 0 1	; _ENV "_SP"
+	4	[347]	GETFIELD 	2 2 2	; "Logger"
+	5	[347]	GETFIELD 	2 2 3	; "LogWarn"
+	6	[347]	LOADK    	3 4	; "s_BW_GBWT_GameBigWorldTime:CalcTimePeriod, Time is nil"
+	7	[347]	CALL     	2 2 1	; 1 in 0 out
+	8	[348]	LOADNIL  	2 0	; 1 out
+	9	[348]	RETURN   	2 2 0	; 1 out
+	10	[350]	MODK     	1 1 5	; 1440
+	11	[350]	MMBINK   	1 5 9 0	; __mod 1440
+	12	[351]	GETFIELD 	2 0 6	; "GameTimePeriod"
+	13	[351]	EQK      	2 0 0	; nil
+	14	[351]	JMP      	7	; to 22
+	15	[352]	GETTABUP 	2 0 1	; _ENV "_SP"
+	16	[352]	GETFIELD 	2 2 2	; "Logger"
+	17	[352]	GETFIELD 	2 2 3	; "LogWarn"
+	18	[352]	LOADK    	3 7	; "s_BW_GBWT_GameBigWorldTime:CalcTimePeriod, self.GameTimePeriod is nil"
+	19	[352]	CALL     	2 2 1	; 1 in 0 out
+	20	[353]	LOADNIL  	2 0	; 1 out
+	21	[353]	RETURN   	2 2 0	; 1 out
+	22	[355]	GETTABUP 	2 0 8	; _ENV "pairs"
+	23	[355]	GETFIELD 	3 0 6	; "GameTimePeriod"
+	24	[355]	CALL     	2 2 5	; 1 in 4 out
+	25	[355]	TFORPREP 	2 8	; to 34
+	26	[356]	GETFIELD 	8 7 9	; "StartTime"
+	27	[356]	LE       	8 1 0
+	28	[356]	JMP      	5	; to 34
+	29	[356]	GETFIELD 	8 7 10	; "EndTime"
+	30	[356]	LE       	1 8 0
+	31	[356]	JMP      	2	; to 34
+	32	[357]	GETFIELD 	8 7 11	; "ID"
+	33	[357]	RETURN   	8 2 0	; 1 out
+	34	[355]	TFORCALL 	2 2
+	35	[355]	TFORLOOP 	2 10	; to 26
+	36	[359]	CLOSE    	2
+	37	[360]	GETTABUP 	2 0 1	; _ENV "_SP"
+	38	[360]	GETFIELD 	2 2 2	; "Logger"
+	39	[360]	GETFIELD 	2 2 3	; "LogWarn"
+	40	[360]	LOADK    	3 12	; "s_BW_GBWT_GameBigWorldTime:CalcTimePeriod, TimePeriod not found, Time = %q"
+	41	[360]	MOVE     	4 1
+	42	[360]	CALL     	2 3 1	; 2 in 0 out
+	43	[361]	LOADNIL  	2 0	; 1 out
+	44	[361]	RETURN   	2 2 0	; 1 out
+	45	[362]	RETURN   	2 1 0	; 0 out
+constants (13) for 000001fac8e4e1d0:
+	0	N	nil
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"s_BW_GBWT_GameBigWorldTime:CalcTimePeriod, Time is nil"
+	5	I	1440
+	6	S	"GameTimePeriod"
+	7	S	"s_BW_GBWT_GameBigWorldTime:CalcTimePeriod, self.GameTimePeriod is nil"
+	8	S	"pairs"
+	9	S	"StartTime"
+	10	S	"EndTime"
+	11	S	"ID"
+	12	S	"s_BW_GBWT_GameBigWorldTime:CalcTimePeriod, TimePeriod not found, Time = %q"
+locals (8) for 000001fac8e4e1d0:
+	0	self	1	46
+	1	Time	1	46
+	2	(for state)	25	36
+	3	(for state)	25	36
+	4	(for state)	25	36
+	5	(for state)	25	36
+	6	_	26	34
+	7	v	26	34
+upvalues (1) for 000001fac8e4e1d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:364,505> (330 instructions at 000001fac8e4dc30)
+1 param, 23 slots, 1 upvalue, 42 locals, 71 constants, 0 functions
+	1	[365]	SETFIELD 	0 0 1k	; "TOD" -1
+	2	[366]	GETTABUP 	1 0 2	; _ENV "_SP"
+	3	[366]	GETFIELD 	1 1 3	; "ModuleManager"
+	4	[366]	SELF     	1 1 4k	; "GetSubModule"
+	5	[366]	LOADK    	3 5	; "WorldRegionModule"
+	6	[366]	CALL     	1 3 2	; 2 in 1 out
+	7	[367]	TEST     	1 0
+	8	[367]	JMP      	51	; to 60
+	9	[368]	SELF     	2 1 6k	; "GetCurrentEnterMapMsg"
+	10	[368]	CALL     	2 2 2	; 1 in 1 out
+	11	[369]	TEST     	2 0
+	12	[369]	JMP      	41	; to 54
+	13	[370]	GETFIELD 	3 2 7	; "map_info"
+	14	[371]	TEST     	3 0
+	15	[371]	JMP      	32	; to 48
+	16	[372]	SELF     	4 0 8k	; "CalcTimePeriod"
+	17	[372]	GETFIELD 	6 3 9	; "current_gametime"
+	18	[372]	CALL     	4 3 2	; 2 in 1 out
+	19	[373]	GETFIELD 	5 3 10	; "current_weather"
+	20	[374]	GETTABUP 	6 0 2	; _ENV "_SP"
+	21	[374]	GETFIELD 	6 6 11	; "DataManager"
+	22	[374]	SELF     	6 6 12k	; "GetTable"
+	23	[374]	GETTABUP 	8 0 2	; _ENV "_SP"
+	24	[374]	GETFIELD 	8 8 11	; "DataManager"
+	25	[374]	GETFIELD 	8 8 13	; "DBConfig"
+	26	[374]	GETFIELD 	8 8 14	; "TableType"
+	27	[374]	GETFIELD 	8 8 15	; "C_GameWeather"
+	28	[374]	CALL     	6 3 2	; 2 in 1 out
+	29	[375]	TEST     	6 0
+	30	[375]	JMP      	34	; to 65
+	31	[376]	GETTABUP 	7 0 16	; _ENV "pairs"
+	32	[376]	MOVE     	8 6
+	33	[376]	CALL     	7 2 5	; 1 in 4 out
+	34	[376]	TFORPREP 	7 9	; to 44
+	35	[377]	GETFIELD 	13 12 17	; "PeriodID"
+	36	[377]	EQ       	13 4 0
+	37	[377]	JMP      	6	; to 44
+	38	[377]	GETFIELD 	13 12 18	; "Weather_Type"
+	39	[377]	EQ       	13 5 0
+	40	[377]	JMP      	3	; to 44
+	41	[378]	GETFIELD 	13 12 19	; "ID"
+	42	[378]	SETFIELD 	0 0 13	; "TOD"
+	43	[379]	JMP      	2	; to 46
+	44	[376]	TFORCALL 	7 2
+	45	[376]	TFORLOOP 	7 11	; to 35
+	46	[381]	CLOSE    	7
+	47	[382]	JMP      	17	; to 65
+	48	[384]	GETTABUP 	4 0 2	; _ENV "_SP"
+	49	[384]	GETFIELD 	4 4 20	; "Logger"
+	50	[384]	GETFIELD 	4 4 21	; "LogWarn"
+	51	[384]	LOADK    	5 22	; "UMG_Common_LoadingWidget : MapInfo is nil"
+	52	[384]	CALL     	4 2 1	; 1 in 0 out
+	53	[385]	JMP      	11	; to 65
+	54	[387]	GETTABUP 	3 0 2	; _ENV "_SP"
+	55	[387]	GETFIELD 	3 3 20	; "Logger"
+	56	[387]	GETFIELD 	3 3 21	; "LogWarn"
+	57	[387]	LOADK    	4 23	; "UMG_Common_LoadingWidget : GerCurrentEnterMapMsg is nil"
+	58	[387]	CALL     	3 2 1	; 1 in 0 out
+	59	[388]	JMP      	5	; to 65
+	60	[390]	GETTABUP 	2 0 2	; _ENV "_SP"
+	61	[390]	GETFIELD 	2 2 20	; "Logger"
+	62	[390]	GETFIELD 	2 2 21	; "LogWarn"
+	63	[390]	LOADK    	3 24	; "UMG_Common_LoadingWidget : WorldRegion is nil"
+	64	[390]	CALL     	2 2 1	; 1 in 0 out
+	65	[413]	SELF     	2 0 26k	; "GetUnloadGroupID"
+	66	[413]	CALL     	2 2 2	; 1 in 1 out
+	67	[413]	SETFIELD 	0 25 2	; "UnloadingGroupID"
+	68	[414]	SETFIELD 	0 27 28k	; "IsUnload" false
+	69	[415]	SELF     	2 0 30k	; "GetLoadingGroupID"
+	70	[415]	CALL     	2 2 2	; 1 in 1 out
+	71	[415]	SETFIELD 	0 29 2	; "LoadingGroupID"
+	72	[416]	GETFIELD 	2 0 25	; "UnloadingGroupID"
+	73	[416]	EQI      	2 -1 1
+	74	[416]	JMP      	3	; to 78
+	75	[417]	GETFIELD 	2 0 25	; "UnloadingGroupID"
+	76	[417]	SETFIELD 	0 29 2	; "LoadingGroupID"
+	77	[418]	SETFIELD 	0 27 31k	; "IsUnload" true
+	78	[421]	GETFIELD 	2 0 29	; "LoadingGroupID"
+	79	[421]	EQI      	2 -1 0
+	80	[421]	JMP      	12	; to 93
+	81	[422]	GETFIELD 	2 0 32	; "TravelToMapID"
+	82	[422]	EQK      	2 33 0	; nil
+	83	[422]	JMP      	1	; to 85
+	84	[423]	SETFIELD 	0 32 1k	; "TravelToMapID" -1
+	85	[425]	GETTABUP 	2 0 2	; _ENV "_SP"
+	86	[425]	GETFIELD 	2 2 20	; "Logger"
+	87	[425]	GETFIELD 	2 2 21	; "LogWarn"
+	88	[425]	LOADK    	3 34	; "[UMG_Common_LoadingWidget] LoadingGroupID is -1, Mapid is"
+	89	[425]	GETFIELD 	4 0 32	; "TravelToMapID"
+	90	[425]	CONCAT   	3 2
+	91	[425]	CALL     	2 2 1	; 1 in 0 out
+	92	[426]	RETURN   	2 1 0	; 0 out
+	93	[428]	GETFIELD 	2 0 29	; "LoadingGroupID"
+	94	[428]	EQI      	2 111 0
+	95	[428]	JMP      	14	; to 110
+	96	[429]	SETFIELD 	0 35 31k	; "IsAllBlack" true
+	97	[430]	SELF     	2 0 36k	; "SetLoadingUIStyle"
+	98	[430]	GETTABUP 	4 0 2	; _ENV "_SP"
+	99	[430]	GETFIELD 	4 4 11	; "DataManager"
+	100	[430]	GETFIELD 	4 4 37	; "DataEnumTypeConfig"
+	101	[430]	GETFIELD 	4 4 38	; "LoadingUIStyle"
+	102	[430]	TEST     	4 1
+	103	[430]	JMP      	3	; to 107
+	104	[430]	NEWTABLE 	4 1 0	; 0
+	105	[430]	EXTRAARG 	0
+	106	[430]	SETFIELD 	4 39 40k	; "None" 2
+	107	[430]	GETFIELD 	4 4 39	; "None"
+	108	[430]	CALL     	2 3 1	; 2 in 0 out
+	109	[431]	RETURN   	2 1 0	; 0 out
+	110	[434]	GETTABUP 	2 0 2	; _ENV "_SP"
+	111	[434]	GETFIELD 	2 2 11	; "DataManager"
+	112	[434]	SELF     	2 2 12k	; "GetTable"
+	113	[434]	GETTABUP 	4 0 2	; _ENV "_SP"
+	114	[434]	GETFIELD 	4 4 11	; "DataManager"
+	115	[434]	GETFIELD 	4 4 13	; "DBConfig"
+	116	[434]	GETFIELD 	4 4 14	; "TableType"
+	117	[434]	GETFIELD 	4 4 41	; "C_LoadingGroupConfig"
+	118	[434]	CALL     	2 3 2	; 2 in 1 out
+	119	[435]	TEST     	2 0
+	120	[435]	JMP      	209	; to 330
+	121	[436]	LOADNIL  	3 2	; 3 out
+	122	[439]	GETTABUP 	6 0 16	; _ENV "pairs"
+	123	[439]	MOVE     	7 2
+	124	[439]	CALL     	6 2 5	; 1 in 4 out
+	125	[439]	TFORPREP 	6 71	; to 197
+	126	[440]	GETFIELD 	12 11 29	; "LoadingGroupID"
+	127	[440]	GETFIELD 	13 0 29	; "LoadingGroupID"
+	128	[440]	EQ       	12 13 0
+	129	[440]	JMP      	67	; to 197
+	130	[441]	GETFIELD 	12 0 27	; "IsUnload"
+	131	[441]	EQK      	12 31 0	; true
+	132	[441]	JMP      	16	; to 149
+	133	[441]	GETFIELD 	12 11 42	; "LoadingType"
+	134	[441]	GETTABUP 	13 0 2	; _ENV "_SP"
+	135	[441]	GETFIELD 	13 13 11	; "DataManager"
+	136	[441]	GETFIELD 	13 13 37	; "DataEnumTypeConfig"
+	137	[441]	GETFIELD 	13 13 42	; "LoadingType"
+	138	[441]	GETFIELD 	13 13 43	; "Unload"
+	139	[441]	EQ       	12 13 1
+	140	[441]	JMP      	30	; to 171
+	141	[441]	GETFIELD 	12 11 42	; "LoadingType"
+	142	[441]	GETTABUP 	13 0 2	; _ENV "_SP"
+	143	[441]	GETFIELD 	13 13 11	; "DataManager"
+	144	[441]	GETFIELD 	13 13 37	; "DataEnumTypeConfig"
+	145	[441]	GETFIELD 	13 13 42	; "LoadingType"
+	146	[441]	GETFIELD 	13 13 44	; "All"
+	147	[441]	EQ       	12 13 1
+	148	[441]	JMP      	22	; to 171
+	149	[442]	GETFIELD 	12 0 27	; "IsUnload"
+	150	[442]	EQK      	12 28 0	; false
+	151	[442]	JMP      	45	; to 197
+	152	[442]	GETFIELD 	12 11 42	; "LoadingType"
+	153	[442]	GETTABUP 	13 0 2	; _ENV "_SP"
+	154	[442]	GETFIELD 	13 13 11	; "DataManager"
+	155	[442]	GETFIELD 	13 13 37	; "DataEnumTypeConfig"
+	156	[442]	GETFIELD 	13 13 42	; "LoadingType"
+	157	[442]	GETFIELD 	13 13 45	; "Load"
+	158	[442]	EQ       	12 13 1
+	159	[442]	JMP      	11	; to 171
+	160	[442]	GETFIELD 	12 11 42	; "LoadingType"
+	161	[442]	GETTABUP 	13 0 2	; _ENV "_SP"
+	162	[442]	GETFIELD 	13 13 11	; "DataManager"
+	163	[442]	GETFIELD 	13 13 37	; "DataEnumTypeConfig"
+	164	[442]	GETFIELD 	13 13 42	; "LoadingType"
+	165	[442]	GETFIELD 	13 13 44	; "All"
+	166	[442]	EQ       	12 13 1
+	167	[442]	JMP      	3	; to 171
+	168	[442]	GETFIELD 	12 11 42	; "LoadingType"
+	169	[442]	EQK      	12 33 0	; nil
+	170	[442]	JMP      	26	; to 197
+	171	[443]	EQK      	5 33 1	; nil
+	172	[443]	JMP      	3	; to 176
+	173	[443]	GETFIELD 	12 11 19	; "ID"
+	174	[443]	LT       	12 5 0
+	175	[443]	JMP      	1	; to 177
+	176	[444]	GETFIELD 	5 11 19	; "ID"
+	177	[446]	GETFIELD 	12 11 46	; "Default"
+	178	[446]	EQI      	12 1 0
+	179	[446]	JMP      	1	; to 181
+	180	[447]	MOVE     	4 11
+	181	[449]	GETFIELD 	12 11 47	; "TODs"
+	182	[450]	TEST     	12 0
+	183	[450]	JMP      	13	; to 197
+	184	[451]	LOADI    	13 1
+	185	[451]	LEN      	14 12
+	186	[451]	LOADI    	15 1
+	187	[451]	FORPREP  	13 6	; to 194
+	188	[452]	GETTABLE 	17 12 16
+	189	[452]	GETFIELD 	18 0 0	; "TOD"
+	190	[452]	EQ       	17 18 0
+	191	[452]	JMP      	2	; to 194
+	192	[453]	MOVE     	3 11
+	193	[454]	JMP      	1	; to 195
+	194	[451]	FORLOOP  	13 7	; to 188
+	195	[457]	EQK      	3 33 0	; nil
+	196	[457]	JMP      	2	; to 199
+	197	[439]	TFORCALL 	6 2
+	198	[439]	TFORLOOP 	6 73	; to 126
+	199	[463]	CLOSE    	6
+	200	[464]	EQK      	3 33 0	; nil
+	201	[464]	JMP      	23	; to 225
+	202	[465]	EQK      	4 33 0	; nil
+	203	[465]	JMP      	20	; to 224
+	204	[466]	EQK      	5 33 0	; nil
+	205	[466]	JMP      	6	; to 212
+	206	[467]	GETTABUP 	6 0 2	; _ENV "_SP"
+	207	[467]	GETFIELD 	6 6 20	; "Logger"
+	208	[467]	GETFIELD 	6 6 21	; "LogWarn"
+	209	[467]	LOADK    	7 48	; "[UMG_Common_LoadingWidget] MinDataRowID is nil"
+	210	[467]	CALL     	6 2 1	; 1 in 0 out
+	211	[467]	JMP      	13	; to 225
+	212	[469]	GETTABUP 	6 0 2	; _ENV "_SP"
+	213	[469]	GETFIELD 	6 6 11	; "DataManager"
+	214	[469]	SELF     	6 6 49k	; "GetTableRowByID"
+	215	[469]	GETTABUP 	8 0 2	; _ENV "_SP"
+	216	[469]	GETFIELD 	8 8 11	; "DataManager"
+	217	[469]	GETFIELD 	8 8 13	; "DBConfig"
+	218	[469]	GETFIELD 	8 8 14	; "TableType"
+	219	[469]	GETFIELD 	8 8 41	; "C_LoadingGroupConfig"
+	220	[469]	MOVE     	9 5
+	221	[469]	CALL     	6 4 2	; 3 in 1 out
+	222	[469]	MOVE     	3 6
+	223	[470]	JMP      	1	; to 225
+	224	[472]	MOVE     	3 4
+	225	[476]	EQK      	3 33 0	; nil
+	226	[476]	JMP      	6	; to 233
+	227	[477]	GETTABUP 	6 0 2	; _ENV "_SP"
+	228	[477]	GETFIELD 	6 6 20	; "Logger"
+	229	[477]	GETFIELD 	6 6 21	; "LogWarn"
+	230	[477]	LOADK    	7 50	; "[UMG_Common_LoadingWidget] TargetDataRow is nil"
+	231	[477]	CALL     	6 2 1	; 1 in 0 out
+	232	[478]	RETURN   	6 1 0	; 0 out
+	233	[481]	GETFIELD 	6 3 19	; "ID"
+	234	[481]	SETFIELD 	0 51 6	; "LoadingDataRowID"
+	235	[482]	SELF     	6 0 36k	; "SetLoadingUIStyle"
+	236	[482]	GETFIELD 	8 3 52	; "UIStyle"
+	237	[482]	CALL     	6 3 1	; 2 in 0 out
+	238	[483]	SELF     	6 0 53k	; "InitLoadingVideo"
+	239	[483]	GETFIELD 	8 3 54	; "VideoID"
+	240	[483]	CALL     	6 3 1	; 2 in 0 out
+	241	[484]	GETFIELD 	6 3 55	; "ImageIDs"
+	242	[484]	TEST     	6 1
+	243	[484]	JMP      	2	; to 246
+	244	[484]	NEWTABLE 	6 0 0	; 0
+	245	[484]	EXTRAARG 	0
+	246	[487]	LOADI    	7 1
+	247	[487]	LEN      	8 6
+	248	[487]	LOADI    	9 1
+	249	[487]	FORPREP  	7 42	; to 292
+	250	[488]	GETTABUP 	11 0 2	; _ENV "_SP"
+	251	[488]	GETFIELD 	11 11 11	; "DataManager"
+	252	[488]	SELF     	11 11 49k	; "GetTableRowByID"
+	253	[488]	GETTABUP 	13 0 2	; _ENV "_SP"
+	254	[488]	GETFIELD 	13 13 11	; "DataManager"
+	255	[488]	GETFIELD 	13 13 13	; "DBConfig"
+	256	[488]	GETFIELD 	13 13 14	; "TableType"
+	257	[488]	GETFIELD 	13 13 56	; "C_LoadingImageConfig"
+	258	[488]	GETTABLE 	14 6 10
+	259	[488]	CALL     	11 4 2	; 3 in 1 out
+	260	[489]	NEWTABLE 	12 0 0	; 0
+	261	[489]	EXTRAARG 	0
+	262	[490]	GETTABUP 	13 0 2	; _ENV "_SP"
+	263	[490]	GETFIELD 	13 13 57	; "DeepCopyTable"
+	264	[490]	MOVE     	14 11
+	265	[490]	MOVE     	15 12
+	266	[490]	CALL     	13 3 1	; 2 in 0 out
+	267	[491]	GETFIELD 	13 0 58	; "ImageInfos"
+	268	[491]	GETFIELD 	14 0 58	; "ImageInfos"
+	269	[491]	LEN      	14 14
+	270	[491]	ADDI     	14 14 1
+	271	[491]	MMBINI   	14 1 6 0	; __add
+	272	[491]	SETTABLE 	13 14 12
+	273	[492]	GETFIELD 	13 0 59	; "ImageHandlers"
+	274	[492]	GETFIELD 	14 0 59	; "ImageHandlers"
+	275	[492]	LEN      	14 14
+	276	[492]	ADDI     	14 14 1
+	277	[492]	MMBINI   	14 1 6 0	; __add
+	278	[492]	GETTABUP 	15 0 2	; _ENV "_SP"
+	279	[492]	GETFIELD 	15 15 60	; "LoadManager"
+	280	[492]	SELF     	15 15 61k	; "AsyncLoadAsset"
+	281	[492]	GETFIELD 	17 12 62	; "LoadingImagePath"
+	282	[492]	MOVE     	18 0
+	283	[492]	GETFIELD 	19 0 63	; "OnLoadIamgeFinished"
+	284	[492]	NEWTABLE 	20 0 2	; 2
+	285	[492]	EXTRAARG 	0
+	286	[492]	MOVE     	21 10
+	287	[492]	GETFIELD 	22 0 64	; "LoadingSessionID"
+	288	[492]	SETLIST  	20 2 0
+	289	[492]	LOADK    	21 65	; "UIManager"
+	290	[492]	CALL     	15 7 2	; 6 in 1 out
+	291	[492]	SETTABLE 	13 14 15
+	292	[487]	FORLOOP  	7 43	; to 250
+	293	[495]	GETFIELD 	7 3 66	; "TextIDs"
+	294	[495]	TEST     	7 1
+	295	[495]	JMP      	2	; to 298
+	296	[495]	NEWTABLE 	7 0 0	; 0
+	297	[495]	EXTRAARG 	0
+	298	[496]	LOADI    	8 1
+	299	[496]	LEN      	9 7
+	300	[496]	LOADI    	10 1
+	301	[496]	FORPREP  	8 25	; to 327
+	302	[497]	GETTABUP 	12 0 2	; _ENV "_SP"
+	303	[497]	GETFIELD 	12 12 11	; "DataManager"
+	304	[497]	SELF     	12 12 49k	; "GetTableRowByID"
+	305	[497]	GETTABUP 	14 0 2	; _ENV "_SP"
+	306	[497]	GETFIELD 	14 14 11	; "DataManager"
+	307	[497]	GETFIELD 	14 14 13	; "DBConfig"
+	308	[497]	GETFIELD 	14 14 14	; "TableType"
+	309	[497]	GETFIELD 	14 14 67	; "C_LoadingTipsInfoConfig"
+	310	[497]	GETTABUP 	15 0 68	; _ENV "tonumber"
+	311	[497]	GETTABLE 	16 7 11
+	312	[497]	CALL     	15 2 0	; 1 in all out
+	313	[497]	CALL     	12 0 2	; all in 1 out
+	314	[498]	NEWTABLE 	13 0 0	; 0
+	315	[498]	EXTRAARG 	0
+	316	[499]	GETTABUP 	14 0 2	; _ENV "_SP"
+	317	[499]	GETFIELD 	14 14 57	; "DeepCopyTable"
+	318	[499]	MOVE     	15 12
+	319	[499]	MOVE     	16 13
+	320	[499]	CALL     	14 3 1	; 2 in 0 out
+	321	[500]	GETFIELD 	14 0 69	; "TextInfos"
+	322	[500]	GETFIELD 	15 0 69	; "TextInfos"
+	323	[500]	LEN      	15 15
+	324	[500]	ADDI     	15 15 1
+	325	[500]	MMBINI   	15 1 6 0	; __add
+	326	[500]	SETTABLE 	14 15 13
+	327	[496]	FORLOOP  	8 26	; to 302
+	328	[503]	SELF     	8 0 70k	; "RefreshLoadingVideoVisibility"
+	329	[503]	CALL     	8 2 1	; 1 in 0 out
+	330	[505]	RETURN   	3 1 0	; 0 out
+constants (71) for 000001fac8e4dc30:
+	0	S	"TOD"
+	1	I	-1
+	2	S	"_SP"
+	3	S	"ModuleManager"
+	4	S	"GetSubModule"
+	5	S	"WorldRegionModule"
+	6	S	"GetCurrentEnterMapMsg"
+	7	S	"map_info"
+	8	S	"CalcTimePeriod"
+	9	S	"current_gametime"
+	10	S	"current_weather"
+	11	S	"DataManager"
+	12	S	"GetTable"
+	13	S	"DBConfig"
+	14	S	"TableType"
+	15	S	"C_GameWeather"
+	16	S	"pairs"
+	17	S	"PeriodID"
+	18	S	"Weather_Type"
+	19	S	"ID"
+	20	S	"Logger"
+	21	S	"LogWarn"
+	22	S	"UMG_Common_LoadingWidget : MapInfo is nil"
+	23	S	"UMG_Common_LoadingWidget : GerCurrentEnterMapMsg is nil"
+	24	S	"UMG_Common_LoadingWidget : WorldRegion is nil"
+	25	S	"UnloadingGroupID"
+	26	S	"GetUnloadGroupID"
+	27	S	"IsUnload"
+	28	B	false
+	29	S	"LoadingGroupID"
+	30	S	"GetLoadingGroupID"
+	31	B	true
+	32	S	"TravelToMapID"
+	33	N	nil
+	34	S	"[UMG_Common_LoadingWidget] LoadingGroupID is -1, Mapid is"
+	35	S	"IsAllBlack"
+	36	S	"SetLoadingUIStyle"
+	37	S	"DataEnumTypeConfig"
+	38	S	"LoadingUIStyle"
+	39	S	"None"
+	40	I	2
+	41	S	"C_LoadingGroupConfig"
+	42	S	"LoadingType"
+	43	S	"Unload"
+	44	S	"All"
+	45	S	"Load"
+	46	S	"Default"
+	47	S	"TODs"
+	48	S	"[UMG_Common_LoadingWidget] MinDataRowID is nil"
+	49	S	"GetTableRowByID"
+	50	S	"[UMG_Common_LoadingWidget] TargetDataRow is nil"
+	51	S	"LoadingDataRowID"
+	52	S	"UIStyle"
+	53	S	"InitLoadingVideo"
+	54	S	"VideoID"
+	55	S	"ImageIDs"
+	56	S	"C_LoadingImageConfig"
+	57	S	"DeepCopyTable"
+	58	S	"ImageInfos"
+	59	S	"ImageHandlers"
+	60	S	"LoadManager"
+	61	S	"AsyncLoadAsset"
+	62	S	"LoadingImagePath"
+	63	S	"OnLoadIamgeFinished"
+	64	S	"LoadingSessionID"
+	65	S	"UIManager"
+	66	S	"TextIDs"
+	67	S	"C_LoadingTipsInfoConfig"
+	68	S	"tonumber"
+	69	S	"TextInfos"
+	70	S	"RefreshLoadingVideoVisibility"
+locals (42) for 000001fac8e4dc30:
+	0	self	1	331
+	1	WorldRegion	7	331
+	2	CurrentEnterMapMsg	11	59
+	3	MapInfo	14	53
+	4	CurTODPeriod	19	47
+	5	CurTODWeather	20	47
+	6	TODTable	29	47
+	7	(for state)	34	46
+	8	(for state)	34	46
+	9	(for state)	34	46
+	10	(for state)	34	46
+	11	k	35	44
+	12	v	35	44
+	13	LoadingGroupTable	119	331
+	14	TargetDataRow	122	330
+	15	DefaultDataRow	122	330
+	16	MinDataRowID	122	330
+	17	(for state)	125	199
+	18	(for state)	125	199
+	19	(for state)	125	199
+	20	(for state)	125	199
+	21	k	126	197
+	22	v	126	197
+	23	TODs	182	197
+	24	(for state)	187	195
+	25	(for state)	187	195
+	26	(for state)	187	195
+	27	i	188	194
+	28	ImageIDs	246	330
+	29	(for state)	249	293
+	30	(for state)	249	293
+	31	(for state)	249	293
+	32	i	250	292
+	33	ImageInfo	260	292
+	34	ImageInfo_Copy	262	292
+	35	TextIDs	298	330
+	36	(for state)	301	328
+	37	(for state)	301	328
+	38	(for state)	301	328
+	39	i	302	327
+	40	ImageInfo	314	327
+	41	ImageInfo_Copy	316	327
+upvalues (1) for 000001fac8e4dc30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:507,524> (52 instructions at 000001fac8e4d4e0)
+6 params, 12 slots, 1 upvalue, 6 locals, 14 constants, 0 functions
+	1	[508]	GETFIELD 	6 0 0	; "IsLoadingActive"
+	2	[508]	TEST     	6 0
+	3	[508]	JMP      	3	; to 7
+	4	[508]	GETFIELD 	6 0 1	; "LoadingSessionID"
+	5	[508]	EQ       	4 6 1
+	6	[508]	JMP      	1	; to 8
+	7	[509]	RETURN0  	
+	8	[511]	EQK      	5 2 1	; nil
+	9	[511]	JMP      	21	; to 31
+	10	[511]	GETTABUP 	6 0 3	; _ENV "_SP"
+	11	[511]	GETFIELD 	6 6 4	; "LoadManager"
+	12	[511]	GETFIELD 	6 6 5	; "LoadError"
+	13	[511]	GETFIELD 	6 6 6	; "Success"
+	14	[511]	EQ       	5 6 1
+	15	[511]	JMP      	15	; to 31
+	16	[512]	GETTABUP 	6 0 3	; _ENV "_SP"
+	17	[512]	GETFIELD 	6 6 7	; "Logger"
+	18	[512]	GETFIELD 	6 6 8	; "LogError"
+	19	[512]	LOADK    	7 9	; "UMG_Common_LoadingWidget:OnLoadIamgeFinished load failed, DelegateID=%s, Index=%s, ErrorCode=%s"
+	20	[513]	GETTABUP 	8 0 10	; _ENV "tostring"
+	21	[513]	MOVE     	9 1
+	22	[513]	CALL     	8 2 2	; 1 in 1 out
+	23	[513]	GETTABUP 	9 0 10	; _ENV "tostring"
+	24	[513]	MOVE     	10 3
+	25	[513]	CALL     	9 2 2	; 1 in 1 out
+	26	[513]	GETTABUP 	10 0 10	; _ENV "tostring"
+	27	[513]	MOVE     	11 5
+	28	[513]	CALL     	10 2 0	; 1 in all out
+	29	[512]	CALL     	6 0 1	; all in 0 out
+	30	[514]	RETURN0  	
+	31	[516]	EQK      	2 2 0	; nil
+	32	[516]	JMP      	12	; to 45
+	33	[517]	GETTABUP 	6 0 3	; _ENV "_SP"
+	34	[517]	GETFIELD 	6 6 7	; "Logger"
+	35	[517]	GETFIELD 	6 6 8	; "LogError"
+	36	[517]	LOADK    	7 11	; "UMG_Common_LoadingWidget:OnLoadIamgeFinished TargetTexture is nil, DelegateID=%s, Index=%s"
+	37	[518]	GETTABUP 	8 0 10	; _ENV "tostring"
+	38	[518]	MOVE     	9 1
+	39	[518]	CALL     	8 2 2	; 1 in 1 out
+	40	[518]	GETTABUP 	9 0 10	; _ENV "tostring"
+	41	[518]	MOVE     	10 3
+	42	[518]	CALL     	9 2 0	; 1 in all out
+	43	[517]	CALL     	6 0 1	; all in 0 out
+	44	[519]	RETURN0  	
+	45	[521]	GETFIELD 	6 0 12	; "ImageInfos"
+	46	[521]	GETTABLE 	6 6 3
+	47	[521]	TEST     	6 0
+	48	[521]	JMP      	3	; to 52
+	49	[522]	GETFIELD 	6 0 12	; "ImageInfos"
+	50	[522]	GETTABLE 	6 6 3
+	51	[522]	SETFIELD 	6 13 2	; "Texture"
+	52	[524]	RETURN0  	
+constants (14) for 000001fac8e4d4e0:
+	0	S	"IsLoadingActive"
+	1	S	"LoadingSessionID"
+	2	N	nil
+	3	S	"_SP"
+	4	S	"LoadManager"
+	5	S	"LoadError"
+	6	S	"Success"
+	7	S	"Logger"
+	8	S	"LogError"
+	9	S	"UMG_Common_LoadingWidget:OnLoadIamgeFinished load failed, DelegateID=%s, Index=%s, ErrorCode=%s"
+	10	S	"tostring"
+	11	S	"UMG_Common_LoadingWidget:OnLoadIamgeFinished TargetTexture is nil, DelegateID=%s, Index=%s"
+	12	S	"ImageInfos"
+	13	S	"Texture"
+locals (6) for 000001fac8e4d4e0:
+	0	self	1	53
+	1	DelegateID	1	53
+	2	TargetTexture	1	53
+	3	Index	1	53
+	4	SessionID	1	53
+	5	ErrorCode	1	53
+upvalues (1) for 000001fac8e4d4e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:526,551> (69 instructions at 000001fac8e4e260)
+1 param, 17 slots, 1 upvalue, 12 locals, 18 constants, 0 functions
+	1	[527]	GETFIELD 	1 0 0	; "TravelToMapID"
+	2	[527]	TEST     	1 1
+	3	[527]	JMP      	1	; to 5
+	4	[527]	LOADI    	1 0
+	5	[528]	GETTABUP 	2 0 1	; _ENV "tostring"
+	6	[528]	GETFIELD 	3 0 0	; "TravelToMapID"
+	7	[528]	CALL     	2 2 2	; 1 in 1 out
+	8	[528]	TEST     	2 1
+	9	[528]	JMP      	1	; to 11
+	10	[528]	LOADK    	2 2	; ""
+	11	[529]	GETTABUP 	3 0 3	; _ENV "math"
+	12	[529]	GETFIELD 	3 3 4	; "ceil"
+	13	[529]	LEN      	4 2
+	14	[529]	DIVK     	4 4 5	; 3
+	15	[529]	MMBINK   	4 5 11 0	; __div 3
+	16	[529]	CALL     	3 2 2	; 1 in 1 out
+	17	[531]	LOADNIL  	4 0	; 1 out
+	18	[532]	LEI      	3 0 0
+	19	[532]	JMP      	1	; to 21
+	20	[532]	JMP      	40	; to 61
+	21	[535]	LOADI    	5 1
+	22	[535]	MOVE     	6 3
+	23	[535]	LOADI    	7 1
+	24	[535]	FORPREP  	5 35	; to 60
+	25	[536]	SUB      	9 3 8
+	26	[536]	MMBIN    	3 8 7	; __sub
+	27	[536]	ADDI     	9 9 1
+	28	[536]	MMBINI   	9 1 6 0	; __add
+	29	[537]	GETTABUP 	10 0 6	; _ENV "string"
+	30	[537]	GETFIELD 	10 10 7	; "sub"
+	31	[537]	MOVE     	11 2
+	32	[537]	LOADI    	12 1
+	33	[537]	MULK     	13 9 5	; 3
+	34	[537]	MMBINK   	9 5 8 0	; __mul 3
+	35	[537]	CALL     	10 4 2	; 3 in 1 out
+	36	[537]	TEST     	10 1
+	37	[537]	JMP      	1	; to 39
+	38	[537]	LOADK    	10 2	; ""
+	39	[539]	GETTABUP 	11 0 8	; _ENV "_SP"
+	40	[539]	GETFIELD 	11 11 9	; "DataManager"
+	41	[539]	SELF     	11 11 10k	; "GetTableRowByID"
+	42	[539]	GETTABUP 	13 0 8	; _ENV "_SP"
+	43	[539]	GETFIELD 	13 13 9	; "DataManager"
+	44	[539]	GETFIELD 	13 13 11	; "DBConfig"
+	45	[539]	GETFIELD 	13 13 12	; "TableType"
+	46	[539]	GETFIELD 	13 13 13	; "P_MapDataTable"
+	47	[539]	GETTABUP 	14 0 3	; _ENV "math"
+	48	[539]	GETFIELD 	14 14 14	; "floor"
+	49	[539]	GETTABUP 	15 0 15	; _ENV "tonumber"
+	50	[539]	MOVE     	16 10
+	51	[539]	CALL     	15 2 2	; 1 in 1 out
+	52	[539]	TEST     	15 1
+	53	[539]	JMP      	1	; to 55
+	54	[539]	LOADI    	15 0
+	55	[539]	CALL     	14 2 0	; 1 in all out
+	56	[539]	CALL     	11 0 2	; all in 1 out
+	57	[539]	MOVE     	4 11
+	58	[540]	EQK      	4 16 0	; nil
+	59	[540]	JMP      	1	; to 61
+	60	[535]	FORLOOP  	5 36	; to 25
+	61	[546]	LOADI    	5 -1
+	62	[547]	EQK      	4 16 1	; nil
+	63	[547]	JMP      	4	; to 68
+	64	[548]	GETFIELD 	6 4 17	; "LoadingGroupID"
+	65	[548]	TESTSET  	5 6 1
+	66	[548]	JMP      	1	; to 68
+	67	[548]	LOADI    	5 -1
+	68	[550]	RETURN1  	5
+	69	[551]	RETURN0  	
+constants (18) for 000001fac8e4e260:
+	0	S	"TravelToMapID"
+	1	S	"tostring"
+	2	S	""
+	3	S	"math"
+	4	S	"ceil"
+	5	I	3
+	6	S	"string"
+	7	S	"sub"
+	8	S	"_SP"
+	9	S	"DataManager"
+	10	S	"GetTableRowByID"
+	11	S	"DBConfig"
+	12	S	"TableType"
+	13	S	"P_MapDataTable"
+	14	S	"floor"
+	15	S	"tonumber"
+	16	N	nil
+	17	S	"LoadingGroupID"
+locals (12) for 000001fac8e4e260:
+	0	self	1	70
+	1	TargetMapID	5	70
+	2	MapValueString	11	70
+	3	SubCount	17	70
+	4	MapLoadingConfig	18	70
+	5	(for state)	24	61
+	6	(for state)	24	61
+	7	(for state)	24	61
+	8	i	25	60
+	9	TrySubCount	29	60
+	10	SubString	39	60
+	11	RetID	62	70
+upvalues (1) for 000001fac8e4e260:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:553,586> (103 instructions at 000001fac8e4d690)
+1 param, 16 slots, 1 upvalue, 19 locals, 25 constants, 0 functions
+	1	[554]	GETTABUP 	1 0 0	; _ENV "tostring"
+	2	[554]	GETFIELD 	2 0 1	; "CurMapID"
+	3	[554]	CALL     	1 2 2	; 1 in 1 out
+	4	[554]	TEST     	1 1
+	5	[554]	JMP      	1	; to 7
+	6	[554]	LOADK    	1 2	; ""
+	7	[555]	GETTABUP 	2 0 3	; _ENV "math"
+	8	[555]	GETFIELD 	2 2 4	; "ceil"
+	9	[555]	LEN      	3 1
+	10	[555]	DIVK     	3 3 5	; 3
+	11	[555]	MMBINK   	3 5 11 0	; __div 3
+	12	[555]	CALL     	2 2 2	; 1 in 1 out
+	13	[557]	LOADNIL  	3 0	; 1 out
+	14	[558]	LEI      	2 0 0
+	15	[558]	JMP      	1	; to 17
+	16	[558]	JMP      	40	; to 57
+	17	[561]	LOADI    	4 1
+	18	[561]	MOVE     	5 2
+	19	[561]	LOADI    	6 1
+	20	[561]	FORPREP  	4 35	; to 56
+	21	[562]	SUB      	8 2 7
+	22	[562]	MMBIN    	2 7 7	; __sub
+	23	[562]	ADDI     	8 8 1
+	24	[562]	MMBINI   	8 1 6 0	; __add
+	25	[563]	GETTABUP 	9 0 6	; _ENV "string"
+	26	[563]	GETFIELD 	9 9 7	; "sub"
+	27	[563]	MOVE     	10 1
+	28	[563]	LOADI    	11 1
+	29	[563]	MULK     	12 8 5	; 3
+	30	[563]	MMBINK   	8 5 8 0	; __mul 3
+	31	[563]	CALL     	9 4 2	; 3 in 1 out
+	32	[563]	TEST     	9 1
+	33	[563]	JMP      	1	; to 35
+	34	[563]	LOADK    	9 2	; ""
+	35	[565]	GETTABUP 	10 0 8	; _ENV "_SP"
+	36	[565]	GETFIELD 	10 10 9	; "DataManager"
+	37	[565]	SELF     	10 10 10k	; "GetTableRowByID"
+	38	[565]	GETTABUP 	12 0 8	; _ENV "_SP"
+	39	[565]	GETFIELD 	12 12 9	; "DataManager"
+	40	[565]	GETFIELD 	12 12 11	; "DBConfig"
+	41	[565]	GETFIELD 	12 12 12	; "TableType"
+	42	[565]	GETFIELD 	12 12 13	; "P_MapDataTable"
+	43	[565]	GETTABUP 	13 0 3	; _ENV "math"
+	44	[565]	GETFIELD 	13 13 14	; "floor"
+	45	[565]	GETTABUP 	14 0 15	; _ENV "tonumber"
+	46	[565]	MOVE     	15 9
+	47	[565]	CALL     	14 2 2	; 1 in 1 out
+	48	[565]	TEST     	14 1
+	49	[565]	JMP      	1	; to 51
+	50	[565]	LOADI    	14 0
+	51	[565]	CALL     	13 2 0	; 1 in all out
+	52	[565]	CALL     	10 0 2	; all in 1 out
+	53	[565]	MOVE     	3 10
+	54	[566]	EQK      	3 16 0	; nil
+	55	[566]	JMP      	1	; to 57
+	56	[561]	FORLOOP  	4 36	; to 21
+	57	[572]	LOADI    	4 -1
+	58	[573]	EQK      	3 16 1	; nil
+	59	[573]	JMP      	42	; to 102
+	60	[574]	GETFIELD 	5 3 17	; "LoadingGroupID"
+	61	[574]	TEST     	5 1
+	62	[574]	JMP      	1	; to 64
+	63	[574]	LOADI    	5 -1
+	64	[575]	GETTABUP 	6 0 8	; _ENV "_SP"
+	65	[575]	GETFIELD 	6 6 9	; "DataManager"
+	66	[575]	SELF     	6 6 18k	; "GetTable"
+	67	[575]	GETTABUP 	8 0 8	; _ENV "_SP"
+	68	[575]	GETFIELD 	8 8 9	; "DataManager"
+	69	[575]	GETFIELD 	8 8 11	; "DBConfig"
+	70	[575]	GETFIELD 	8 8 12	; "TableType"
+	71	[575]	GETFIELD 	8 8 19	; "C_LoadingGroupConfig"
+	72	[575]	CALL     	6 3 2	; 2 in 1 out
+	73	[576]	TEST     	6 0
+	74	[576]	JMP      	27	; to 102
+	75	[577]	GETTABUP 	7 0 20	; _ENV "pairs"
+	76	[577]	MOVE     	8 6
+	77	[577]	CALL     	7 2 5	; 1 in 4 out
+	78	[577]	TFORPREP 	7 20	; to 99
+	79	[578]	GETFIELD 	13 12 17	; "LoadingGroupID"
+	80	[578]	EQ       	13 5 0
+	81	[578]	JMP      	17	; to 99
+	82	[578]	GETFIELD 	13 12 21	; "LoadingType"
+	83	[578]	GETTABUP 	14 0 8	; _ENV "_SP"
+	84	[578]	GETFIELD 	14 14 9	; "DataManager"
+	85	[578]	GETFIELD 	14 14 22	; "DataEnumTypeConfig"
+	86	[578]	GETFIELD 	14 14 21	; "LoadingType"
+	87	[578]	GETFIELD 	14 14 23	; "Unload"
+	88	[578]	EQ       	13 14 1
+	89	[578]	JMP      	8	; to 98
+	90	[579]	GETFIELD 	13 12 21	; "LoadingType"
+	91	[579]	GETTABUP 	14 0 8	; _ENV "_SP"
+	92	[579]	GETFIELD 	14 14 9	; "DataManager"
+	93	[579]	GETFIELD 	14 14 22	; "DataEnumTypeConfig"
+	94	[579]	GETFIELD 	14 14 21	; "LoadingType"
+	95	[579]	GETFIELD 	14 14 24	; "All"
+	96	[579]	EQ       	13 14 0
+	97	[579]	JMP      	1	; to 99
+	98	[580]	RETURN   	5 2 0	; 1 out
+	99	[577]	TFORCALL 	7 2
+	100	[577]	TFORLOOP 	7 22	; to 79
+	101	[582]	CLOSE    	7
+	102	[585]	RETURN   	4 2 0	; 1 out
+	103	[586]	RETURN   	5 1 0	; 0 out
+constants (25) for 000001fac8e4d690:
+	0	S	"tostring"
+	1	S	"CurMapID"
+	2	S	""
+	3	S	"math"
+	4	S	"ceil"
+	5	I	3
+	6	S	"string"
+	7	S	"sub"
+	8	S	"_SP"
+	9	S	"DataManager"
+	10	S	"GetTableRowByID"
+	11	S	"DBConfig"
+	12	S	"TableType"
+	13	S	"P_MapDataTable"
+	14	S	"floor"
+	15	S	"tonumber"
+	16	N	nil
+	17	S	"LoadingGroupID"
+	18	S	"GetTable"
+	19	S	"C_LoadingGroupConfig"
+	20	S	"pairs"
+	21	S	"LoadingType"
+	22	S	"DataEnumTypeConfig"
+	23	S	"Unload"
+	24	S	"All"
+locals (19) for 000001fac8e4d690:
+	0	self	1	104
+	1	MapValueString	7	104
+	2	SubCount	13	104
+	3	MapLoadingConfig	14	104
+	4	(for state)	20	57
+	5	(for state)	20	57
+	6	(for state)	20	57
+	7	i	21	56
+	8	TrySubCount	25	56
+	9	SubString	35	56
+	10	RetID	58	104
+	11	GroupID	64	102
+	12	LoadingGroupTable	73	102
+	13	(for state)	78	101
+	14	(for state)	78	101
+	15	(for state)	78	101
+	16	(for state)	78	101
+	17	k	79	99
+	18	v	79	99
+upvalues (1) for 000001fac8e4d690:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:596,599> (3 instructions at 000001fac8e4d570)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[597]	SELF     	1 0 0k	; "PlayOutAnimationOver"
+	2	[597]	CALL     	1 2 1	; 1 in 0 out
+	3	[599]	RETURN0  	
+constants (1) for 000001fac8e4d570:
+	0	S	"PlayOutAnimationOver"
+locals (1) for 000001fac8e4d570:
+	0	self	1	4
+upvalues (0) for 000001fac8e4d570:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:602,606> (19 instructions at 000001fac8e4d720)
+1 param, 5 slots, 1 upvalue, 1 local, 12 constants, 0 functions
+	1	[603]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[603]	GETFIELD 	1 1 1	; "Logger"
+	3	[603]	GETFIELD 	1 1 2	; "Log"
+	4	[603]	LOADK    	2 3	; "FrameNumber:"
+	5	[603]	GETTABUP 	3 0 4	; _ENV "UE"
+	6	[603]	GETFIELD 	3 3 5	; "USPGameLuaFunctionLibrary"
+	7	[603]	GETFIELD 	3 3 6	; "FrameNumber"
+	8	[603]	CALL     	3 1 2	; 0 in 1 out
+	9	[603]	LOADK    	4 7	; "Scenario HideLoading"
+	10	[603]	CONCAT   	2 3
+	11	[603]	CALL     	1 2 1	; 1 in 0 out
+	12	[604]	SELF     	1 0 8k	; "CleanupLoadingResources"
+	13	[604]	CALL     	1 2 1	; 1 in 0 out
+	14	[605]	SELF     	1 0 9k	; "SetVisibility"
+	15	[605]	GETTABUP 	3 0 4	; _ENV "UE"
+	16	[605]	GETFIELD 	3 3 10	; "ESlateVisibility"
+	17	[605]	GETFIELD 	3 3 11	; "Collapsed"
+	18	[605]	CALL     	1 3 1	; 2 in 0 out
+	19	[606]	RETURN0  	
+constants (12) for 000001fac8e4d720:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"FrameNumber:"
+	4	S	"UE"
+	5	S	"USPGameLuaFunctionLibrary"
+	6	S	"FrameNumber"
+	7	S	"Scenario HideLoading"
+	8	S	"CleanupLoadingResources"
+	9	S	"SetVisibility"
+	10	S	"ESlateVisibility"
+	11	S	"Collapsed"
+locals (1) for 000001fac8e4d720:
+	0	self	1	20
+upvalues (1) for 000001fac8e4d720:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:608,610> (3 instructions at 000001fac8e4df90)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[609]	SELF     	1 0 0k	; "CleanupLoadingResources"
+	2	[609]	CALL     	1 2 1	; 1 in 0 out
+	3	[610]	RETURN0  	
+constants (1) for 000001fac8e4df90:
+	0	S	"CleanupLoadingResources"
+locals (1) for 000001fac8e4df90:
+	0	self	1	4
+upvalues (0) for 000001fac8e4df90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:612,657> (82 instructions at 000001fac8e4e140)
+1 param, 8 slots, 1 upvalue, 5 locals, 36 constants, 0 functions
+	1	[613]	SETFIELD 	0 0 1k	; "IsLoadingActive" false
+	2	[614]	SETFIELD 	0 2 3k	; "LoadingStartPercent" nil
+	3	[615]	GETFIELD 	1 0 4	; "LoadingSessionID"
+	4	[615]	TEST     	1 1
+	5	[615]	JMP      	1	; to 7
+	6	[615]	LOADI    	1 0
+	7	[615]	ADDI     	1 1 1
+	8	[615]	MMBINI   	1 1 6 0	; __add
+	9	[615]	SETFIELD 	0 4 1	; "LoadingSessionID"
+	10	[616]	SETFIELD 	0 5 6k	; "BackgroundMode" "Hidden"
+	11	[617]	SELF     	1 0 7k	; "StopLoadingVideo"
+	12	[617]	CALL     	1 2 1	; 1 in 0 out
+	13	[618]	SELF     	1 0 8k	; "UnregisterLanguageTableListener"
+	14	[618]	CALL     	1 2 1	; 1 in 0 out
+	15	[622]	GETFIELD 	1 0 9	; "LoadingPercentCollector"
+	16	[622]	EQK      	1 3 1	; nil
+	17	[622]	JMP      	8	; to 26
+	18	[623]	GETFIELD 	1 0 9	; "LoadingPercentCollector"
+	19	[623]	SELF     	1 1 10k	; "OnUnInitialize"
+	20	[623]	CALL     	1 2 1	; 1 in 0 out
+	21	[624]	GETFIELD 	1 0 9	; "LoadingPercentCollector"
+	22	[624]	GETFIELD 	1 1 11	; "LoadingInfoCallback"
+	23	[624]	SELF     	1 1 12k	; "UnBind"
+	24	[624]	CALL     	1 2 1	; 1 in 0 out
+	25	[625]	SETFIELD 	0 9 3k	; "LoadingPercentCollector" nil
+	26	[627]	GETFIELD 	1 0 13	; "Image_LoadingBG_1"
+	27	[627]	TEST     	1 0
+	28	[627]	JMP      	4	; to 33
+	29	[628]	GETFIELD 	1 0 13	; "Image_LoadingBG_1"
+	30	[628]	SELF     	1 1 14k	; "SetBrushFromTexture"
+	31	[628]	LOADNIL  	3 0	; 1 out
+	32	[628]	CALL     	1 3 1	; 2 in 0 out
+	33	[630]	GETFIELD 	1 0 15	; "Image_LoadingBG"
+	34	[630]	TEST     	1 0
+	35	[630]	JMP      	4	; to 40
+	36	[631]	GETFIELD 	1 0 15	; "Image_LoadingBG"
+	37	[631]	SELF     	1 1 14k	; "SetBrushFromTexture"
+	38	[631]	LOADNIL  	3 0	; 1 out
+	39	[631]	CALL     	1 3 1	; 2 in 0 out
+	40	[633]	LOADI    	1 1
+	41	[633]	GETFIELD 	2 0 16	; "ImageHandlers"
+	42	[633]	TEST     	2 1
+	43	[633]	JMP      	2	; to 46
+	44	[633]	NEWTABLE 	2 0 0	; 0
+	45	[633]	EXTRAARG 	0
+	46	[633]	LEN      	2 2
+	47	[633]	LOADI    	3 1
+	48	[633]	FORPREP  	1 6	; to 55
+	49	[634]	GETTABUP 	5 0 17	; _ENV "_SP"
+	50	[634]	GETFIELD 	5 5 18	; "LoadManager"
+	51	[634]	SELF     	5 5 19k	; "ReleaseLoadHandle"
+	52	[634]	GETFIELD 	7 0 16	; "ImageHandlers"
+	53	[634]	GETTABLE 	7 7 4
+	54	[634]	CALL     	5 3 1	; 2 in 0 out
+	55	[633]	FORLOOP  	1 7	; to 49
+	56	[636]	NEWTABLE 	1 0 0	; 0
+	57	[636]	EXTRAARG 	0
+	58	[636]	SETFIELD 	0 16 1	; "ImageHandlers"
+	59	[637]	NEWTABLE 	1 0 0	; 0
+	60	[637]	EXTRAARG 	0
+	61	[637]	SETFIELD 	0 20 1	; "ImageInfos"
+	62	[638]	NEWTABLE 	1 0 0	; 0
+	63	[638]	EXTRAARG 	0
+	64	[638]	SETFIELD 	0 21 1	; "ImageInfos_Copy"
+	65	[639]	NEWTABLE 	1 0 0	; 0
+	66	[639]	EXTRAARG 	0
+	67	[639]	SETFIELD 	0 22 1	; "TextInfos"
+	68	[640]	NEWTABLE 	1 0 0	; 0
+	69	[640]	EXTRAARG 	0
+	70	[640]	SETFIELD 	0 23 1	; "TextInfos_Copy"
+	71	[641]	SETFIELD 	0 24 3k	; "LoadingVideoID" nil
+	72	[642]	SETFIELD 	0 25 3k	; "LoadingVideoPath" nil
+	73	[643]	SETFIELD 	0 26 3k	; "LoadingDataRowID" nil
+	74	[644]	SETFIELD 	0 27 1k	; "IsVideoLoading" false
+	75	[645]	SETFIELD 	0 28 3k	; "LoadingUIStyle" nil
+	76	[646]	SETFIELD 	0 29 1k	; "HideLoadingPlayerUI" false
+	77	[647]	SETFIELD 	0 30 31k	; "CurrentImageIndex" -1
+	78	[648]	SETFIELD 	0 32 31k	; "CurrentImageTimer" -1
+	79	[649]	SETFIELD 	0 33 31k	; "CurrentShopTipIndex" -1
+	80	[650]	SETFIELD 	0 34 31k	; "CurrentShopTipTimer" -1
+	81	[651]	SETFIELD 	0 35 1k	; "IsAllBlack" false
+	82	[657]	RETURN0  	
+constants (36) for 000001fac8e4e140:
+	0	S	"IsLoadingActive"
+	1	B	false
+	2	S	"LoadingStartPercent"
+	3	N	nil
+	4	S	"LoadingSessionID"
+	5	S	"BackgroundMode"
+	6	S	"Hidden"
+	7	S	"StopLoadingVideo"
+	8	S	"UnregisterLanguageTableListener"
+	9	S	"LoadingPercentCollector"
+	10	S	"OnUnInitialize"
+	11	S	"LoadingInfoCallback"
+	12	S	"UnBind"
+	13	S	"Image_LoadingBG_1"
+	14	S	"SetBrushFromTexture"
+	15	S	"Image_LoadingBG"
+	16	S	"ImageHandlers"
+	17	S	"_SP"
+	18	S	"LoadManager"
+	19	S	"ReleaseLoadHandle"
+	20	S	"ImageInfos"
+	21	S	"ImageInfos_Copy"
+	22	S	"TextInfos"
+	23	S	"TextInfos_Copy"
+	24	S	"LoadingVideoID"
+	25	S	"LoadingVideoPath"
+	26	S	"LoadingDataRowID"
+	27	S	"IsVideoLoading"
+	28	S	"LoadingUIStyle"
+	29	S	"HideLoadingPlayerUI"
+	30	S	"CurrentImageIndex"
+	31	I	-1
+	32	S	"CurrentImageTimer"
+	33	S	"CurrentShopTipIndex"
+	34	S	"CurrentShopTipTimer"
+	35	S	"IsAllBlack"
+locals (5) for 000001fac8e4e140:
+	0	self	1	83
+	1	(for state)	48	56
+	2	(for state)	48	56
+	3	(for state)	48	56
+	4	i	49	55
+upvalues (1) for 000001fac8e4e140:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:677,764> (341 instructions at 000001fac8e4db10)
+3 params, 24 slots, 1 upvalue, 25 locals, 66 constants, 0 functions
+	1	[678]	GETFIELD 	3 0 0	; "LoadingStayTime"
+	2	[678]	ADD      	3 3 2
+	3	[678]	MMBIN    	3 2 6	; __add
+	4	[678]	SETFIELD 	0 0 3	; "LoadingStayTime"
+	5	[681]	GETFIELD 	3 0 1	; "EnableShowTopLeftText"
+	6	[681]	EQK      	3 2 0	; nil
+	7	[681]	JMP      	12	; to 20
+	8	[682]	GETTABUP 	3 0 3	; _ENV "_SP"
+	9	[682]	GETFIELD 	3 3 4	; "CPPUtil"
+	10	[682]	GETFIELD 	3 3 5	; "GetIniInfo"
+	11	[682]	LOADK    	4 6	; "GMDebug.ini"
+	12	[682]	LOADK    	5 7	; "DebugPanel"
+	13	[682]	LOADK    	6 8	; "EnableTopLeftText"
+	14	[682]	CALL     	3 4 2	; 3 in 1 out
+	15	[682]	EQK      	3 9 1	; "True"
+	16	[682]	JMP      	1	; to 18
+	17	[682]	LFALSESKIP	3
+	18	[682]	LOADTRUE 	3
+	19	[682]	SETFIELD 	0 1 3	; "EnableShowTopLeftText"
+	20	[685]	GETFIELD 	3 0 1	; "EnableShowTopLeftText"
+	21	[685]	TEST     	3 1
+	22	[685]	JMP      	25	; to 48
+	23	[686]	GETFIELD 	3 0 10	; "TextBlock_ModuleName"
+	24	[686]	SELF     	3 3 11k	; "SetVisibility"
+	25	[686]	GETTABUP 	5 0 12	; _ENV "UE"
+	26	[686]	GETFIELD 	5 5 13	; "ESlateVisibility"
+	27	[686]	GETFIELD 	5 5 14	; "Collapsed"
+	28	[686]	CALL     	3 3 1	; 2 in 0 out
+	29	[687]	GETFIELD 	3 0 15	; "TextBlock_LevelName"
+	30	[687]	SELF     	3 3 11k	; "SetVisibility"
+	31	[687]	GETTABUP 	5 0 12	; _ENV "UE"
+	32	[687]	GETFIELD 	5 5 13	; "ESlateVisibility"
+	33	[687]	GETFIELD 	5 5 14	; "Collapsed"
+	34	[687]	CALL     	3 3 1	; 2 in 0 out
+	35	[688]	GETFIELD 	3 0 16	; "TextBlock_WaitingList"
+	36	[688]	SELF     	3 3 11k	; "SetVisibility"
+	37	[688]	GETTABUP 	5 0 12	; _ENV "UE"
+	38	[688]	GETFIELD 	5 5 13	; "ESlateVisibility"
+	39	[688]	GETFIELD 	5 5 14	; "Collapsed"
+	40	[688]	CALL     	3 3 1	; 2 in 0 out
+	41	[689]	GETFIELD 	3 0 17	; "TextBlock_LoadingState"
+	42	[689]	SELF     	3 3 11k	; "SetVisibility"
+	43	[689]	GETTABUP 	5 0 12	; _ENV "UE"
+	44	[689]	GETFIELD 	5 5 13	; "ESlateVisibility"
+	45	[689]	GETFIELD 	5 5 14	; "Collapsed"
+	46	[689]	CALL     	3 3 1	; 2 in 0 out
+	47	[690]	RETURN   	3 1 0	; 0 out
+	48	[693]	GETFIELD 	3 1 18	; "SwitchToModule"
+	49	[693]	EQK      	3 2 1	; nil
+	50	[693]	JMP      	15	; to 66
+	51	[694]	GETFIELD 	3 0 10	; "TextBlock_ModuleName"
+	52	[694]	SELF     	3 3 19k	; "SetText"
+	53	[694]	LOADK    	5 20	; "TargetModule : "
+	54	[694]	GETTABUP 	6 0 21	; _ENV "tostring"
+	55	[694]	GETFIELD 	7 1 18	; "SwitchToModule"
+	56	[694]	CALL     	6 2 2	; 1 in 1 out
+	57	[694]	CONCAT   	5 2
+	58	[694]	CALL     	3 3 1	; 2 in 0 out
+	59	[695]	GETFIELD 	3 0 10	; "TextBlock_ModuleName"
+	60	[695]	SELF     	3 3 11k	; "SetVisibility"
+	61	[695]	GETTABUP 	5 0 12	; _ENV "UE"
+	62	[695]	GETFIELD 	5 5 13	; "ESlateVisibility"
+	63	[695]	GETFIELD 	5 5 22	; "SelfHitTestInvisible"
+	64	[695]	CALL     	3 3 1	; 2 in 0 out
+	65	[695]	JMP      	6	; to 72
+	66	[697]	GETFIELD 	3 0 10	; "TextBlock_ModuleName"
+	67	[697]	SELF     	3 3 11k	; "SetVisibility"
+	68	[697]	GETTABUP 	5 0 12	; _ENV "UE"
+	69	[697]	GETFIELD 	5 5 13	; "ESlateVisibility"
+	70	[697]	GETFIELD 	5 5 14	; "Collapsed"
+	71	[697]	CALL     	3 3 1	; 2 in 0 out
+	72	[699]	GETFIELD 	3 1 23	; "SwitchToMainLevel"
+	73	[699]	EQK      	3 2 1	; nil
+	74	[699]	JMP      	19	; to 94
+	75	[700]	GETFIELD 	3 0 15	; "TextBlock_LevelName"
+	76	[700]	SELF     	3 3 19k	; "SetText"
+	77	[700]	LOADK    	5 24	; "LevelName : "
+	78	[700]	GETTABUP 	6 0 21	; _ENV "tostring"
+	79	[700]	GETFIELD 	7 1 23	; "SwitchToMainLevel"
+	80	[700]	CALL     	6 2 2	; 1 in 1 out
+	81	[700]	LOADK    	7 25	; "\nTargetMapID : "
+	82	[700]	GETTABUP 	8 0 21	; _ENV "tostring"
+	83	[700]	GETFIELD 	9 0 26	; "TravelToMapID"
+	84	[700]	CALL     	8 2 2	; 1 in 1 out
+	85	[700]	CONCAT   	5 4
+	86	[700]	CALL     	3 3 1	; 2 in 0 out
+	87	[701]	GETFIELD 	3 0 15	; "TextBlock_LevelName"
+	88	[701]	SELF     	3 3 11k	; "SetVisibility"
+	89	[701]	GETTABUP 	5 0 12	; _ENV "UE"
+	90	[701]	GETFIELD 	5 5 13	; "ESlateVisibility"
+	91	[701]	GETFIELD 	5 5 22	; "SelfHitTestInvisible"
+	92	[701]	CALL     	3 3 1	; 2 in 0 out
+	93	[701]	JMP      	6	; to 100
+	94	[703]	GETFIELD 	3 0 15	; "TextBlock_LevelName"
+	95	[703]	SELF     	3 3 11k	; "SetVisibility"
+	96	[703]	GETTABUP 	5 0 12	; _ENV "UE"
+	97	[703]	GETFIELD 	5 5 13	; "ESlateVisibility"
+	98	[703]	GETFIELD 	5 5 14	; "Collapsed"
+	99	[703]	CALL     	3 3 1	; 2 in 0 out
+	100	[705]	GETFIELD 	3 1 27	; "WaitingList"
+	101	[705]	EQK      	3 2 1	; nil
+	102	[705]	JMP      	204	; to 307
+	103	[706]	GETFIELD 	3 1 27	; "WaitingList"
+	104	[707]	LOADK    	4 28	; ""
+	105	[708]	GETTABUP 	5 0 29	; _ENV "pairs"
+	106	[708]	GETFIELD 	6 3 30	; "WaitingItemList"
+	107	[708]	CALL     	5 2 5	; 1 in 4 out
+	108	[708]	TFORPREP 	5 37	; to 146
+	109	[709]	MOVE     	11 4
+	110	[709]	MOVE     	12 9
+	111	[709]	LOADK    	13 31	; "\n"
+	112	[709]	CONCAT   	11 3
+	113	[709]	MOVE     	4 11
+	114	[710]	EQK      	9 32 0	; "LuaEventCenter"
+	115	[710]	JMP      	30	; to 146
+	116	[711]	GETTABUP 	11 0 12	; _ENV "UE"
+	117	[711]	GETFIELD 	11 11 33	; "USPGameSystemManager"
+	118	[711]	GETFIELD 	11 11 34	; "Get"
+	119	[711]	GETTABUP 	12 0 3	; _ENV "_SP"
+	120	[711]	GETFIELD 	12 12 35	; "OwningGameInstance"
+	121	[711]	CALL     	11 2 2	; 1 in 1 out
+	122	[711]	SELF     	11 11 36k	; "GetGameSystem"
+	123	[711]	GETTABUP 	13 0 12	; _ENV "UE"
+	124	[711]	GETFIELD 	13 13 37	; "ULuaEventCenter"
+	125	[711]	GETFIELD 	13 13 38	; "StaticClass"
+	126	[711]	CALL     	13 1 0	; 0 in all out
+	127	[711]	CALL     	11 0 2	; all in 1 out
+	128	[712]	EQK      	11 2 1	; nil
+	129	[712]	JMP      	16	; to 146
+	130	[713]	GETFIELD 	12 11 27	; "WaitingList"
+	131	[714]	GETFIELD 	13 12 27	; "WaitingList"
+	132	[715]	GETTABUP 	14 0 29	; _ENV "pairs"
+	133	[715]	MOVE     	15 13
+	134	[715]	CALL     	14 2 5	; 1 in 4 out
+	135	[715]	TFORPREP 	14 7	; to 143
+	136	[716]	MOVE     	20 4
+	137	[716]	LOADK    	21 39	; "  "
+	138	[716]	GETTABUP 	22 0 21	; _ENV "tostring"
+	139	[716]	MOVE     	23 18
+	140	[716]	CALL     	22 2 2	; 1 in 1 out
+	141	[716]	CONCAT   	20 3
+	142	[716]	MOVE     	4 20
+	143	[715]	TFORCALL 	14 2
+	144	[715]	TFORLOOP 	14 9	; to 136
+	145	[717]	CLOSE    	14
+	146	[708]	TFORCALL 	5 2
+	147	[708]	TFORLOOP 	5 39	; to 109
+	148	[720]	CLOSE    	5
+	149	[721]	GETFIELD 	5 1 40	; "CurrentState"
+	150	[721]	GETTABUP 	6 0 12	; _ENV "UE"
+	151	[721]	GETFIELD 	6 6 41	; "ESPGameMainLevelSwitchState"
+	152	[721]	GETFIELD 	6 6 42	; "ConstructMainModule"
+	153	[721]	EQ       	5 6 1
+	154	[721]	JMP      	12	; to 167
+	155	[722]	GETFIELD 	5 1 40	; "CurrentState"
+	156	[722]	GETTABUP 	6 0 12	; _ENV "UE"
+	157	[722]	GETFIELD 	6 6 41	; "ESPGameMainLevelSwitchState"
+	158	[722]	GETFIELD 	6 6 43	; "InitializeMainModule"
+	159	[722]	EQ       	5 6 1
+	160	[722]	JMP      	6	; to 167
+	161	[723]	GETFIELD 	5 1 40	; "CurrentState"
+	162	[723]	GETTABUP 	6 0 12	; _ENV "UE"
+	163	[723]	GETFIELD 	6 6 41	; "ESPGameMainLevelSwitchState"
+	164	[723]	GETFIELD 	6 6 44	; "OnInitNetworkData"
+	165	[723]	EQ       	5 6 0
+	166	[723]	JMP      	115	; to 282
+	167	[724]	GETTABUP 	5 0 3	; _ENV "_SP"
+	168	[724]	GETFIELD 	5 5 45	; "ModuleManager"
+	169	[724]	GETFIELD 	5 5 46	; "CurrentModule"
+	170	[725]	EQK      	5 2 1	; nil
+	171	[725]	JMP      	110	; to 282
+	172	[726]	MOVE     	6 4
+	173	[726]	GETFIELD 	7 5 47	; "WaitingList_ConstructSubModule"
+	174	[726]	SELF     	7 7 48k	; "ToString"
+	175	[726]	CALL     	7 2 2	; 1 in 1 out
+	176	[726]	CONCAT   	6 2
+	177	[726]	MOVE     	4 6
+	178	[727]	MOVE     	6 4
+	179	[727]	GETFIELD 	7 5 49	; "WaitingList_SubModuleInitialize"
+	180	[727]	SELF     	7 7 48k	; "ToString"
+	181	[727]	CALL     	7 2 2	; 1 in 1 out
+	182	[727]	CONCAT   	6 2
+	183	[727]	MOVE     	4 6
+	184	[728]	MOVE     	6 4
+	185	[728]	GETFIELD 	7 5 50	; "WaitingList_OnActiveSubModule"
+	186	[728]	SELF     	7 7 48k	; "ToString"
+	187	[728]	CALL     	7 2 2	; 1 in 1 out
+	188	[728]	CONCAT   	6 2
+	189	[728]	MOVE     	4 6
+	190	[729]	MOVE     	6 4
+	191	[729]	LOADK    	7 51	; "WaitingList_InitializeSubModuleNetworkData"
+	192	[729]	GETTABLE 	7 5 7
+	193	[729]	SELF     	7 7 48k	; "ToString"
+	194	[729]	CALL     	7 2 2	; 1 in 1 out
+	195	[729]	CONCAT   	6 2
+	196	[729]	MOVE     	4 6
+	197	[731]	LOADK    	6 52	; "Module/CommonSubModule/SubModule_TaskSystem/SM_Common_TaskSystemTaskInfoSystem"
+	198	[732]	GETFIELD 	7 5 49	; "WaitingList_SubModuleInitialize"
+	199	[732]	SELF     	7 7 53k	; "CheckIsHaveKey"
+	200	[732]	MOVE     	9 6
+	201	[732]	CALL     	7 3 2	; 2 in 1 out
+	202	[732]	TEST     	7 0
+	203	[732]	JMP      	22	; to 226
+	204	[733]	GETTABUP 	7 0 3	; _ENV "_SP"
+	205	[733]	GETFIELD 	7 7 45	; "ModuleManager"
+	206	[733]	SELF     	7 7 54k	; "GetSubModule"
+	207	[733]	LOADK    	9 55	; "GameTaskSystem"
+	208	[733]	CALL     	7 3 2	; 2 in 1 out
+	209	[734]	EQK      	7 2 1	; nil
+	210	[734]	JMP      	71	; to 282
+	211	[734]	SELF     	8 7 56k	; "GetSubModuleSystem"
+	212	[734]	LOADK    	10 57	; "TaskInfoSystem"
+	213	[734]	CALL     	8 3 2	; 2 in 1 out
+	214	[734]	EQK      	8 2 1	; nil
+	215	[734]	JMP      	66	; to 282
+	216	[735]	MOVE     	8 4
+	217	[735]	SELF     	9 7 56k	; "GetSubModuleSystem"
+	218	[735]	LOADK    	11 57	; "TaskInfoSystem"
+	219	[735]	CALL     	9 3 2	; 2 in 1 out
+	220	[735]	SELF     	9 9 58k	; "FormatCurrentLoadingActionInfo"
+	221	[735]	CALL     	9 2 2	; 1 in 1 out
+	222	[735]	LOADK    	10 31	; "\n"
+	223	[735]	CONCAT   	8 3
+	224	[735]	MOVE     	4 8
+	225	[736]	JMP      	56	; to 282
+	226	[737]	GETFIELD 	7 5 47	; "WaitingList_ConstructSubModule"
+	227	[737]	SELF     	7 7 53k	; "CheckIsHaveKey"
+	228	[737]	MOVE     	9 6
+	229	[737]	CALL     	7 3 2	; 2 in 1 out
+	230	[737]	TEST     	7 0
+	231	[737]	JMP      	22	; to 254
+	232	[738]	GETTABUP 	7 0 3	; _ENV "_SP"
+	233	[738]	GETFIELD 	7 7 45	; "ModuleManager"
+	234	[738]	SELF     	7 7 54k	; "GetSubModule"
+	235	[738]	LOADK    	9 55	; "GameTaskSystem"
+	236	[738]	CALL     	7 3 2	; 2 in 1 out
+	237	[739]	EQK      	7 2 1	; nil
+	238	[739]	JMP      	43	; to 282
+	239	[739]	SELF     	8 7 56k	; "GetSubModuleSystem"
+	240	[739]	LOADK    	10 57	; "TaskInfoSystem"
+	241	[739]	CALL     	8 3 2	; 2 in 1 out
+	242	[739]	EQK      	8 2 1	; nil
+	243	[739]	JMP      	38	; to 282
+	244	[740]	MOVE     	8 4
+	245	[740]	SELF     	9 7 56k	; "GetSubModuleSystem"
+	246	[740]	LOADK    	11 57	; "TaskInfoSystem"
+	247	[740]	CALL     	9 3 2	; 2 in 1 out
+	248	[740]	SELF     	9 9 58k	; "FormatCurrentLoadingActionInfo"
+	249	[740]	CALL     	9 2 2	; 1 in 1 out
+	250	[740]	LOADK    	10 31	; "\n"
+	251	[740]	CONCAT   	8 3
+	252	[740]	MOVE     	4 8
+	253	[741]	JMP      	28	; to 282
+	254	[742]	LOADK    	7 51	; "WaitingList_InitializeSubModuleNetworkData"
+	255	[742]	GETTABLE 	7 5 7
+	256	[742]	SELF     	7 7 53k	; "CheckIsHaveKey"
+	257	[742]	MOVE     	9 6
+	258	[742]	CALL     	7 3 2	; 2 in 1 out
+	259	[742]	TEST     	7 0
+	260	[742]	JMP      	21	; to 282
+	261	[743]	GETTABUP 	7 0 3	; _ENV "_SP"
+	262	[743]	GETFIELD 	7 7 45	; "ModuleManager"
+	263	[743]	SELF     	7 7 54k	; "GetSubModule"
+	264	[743]	LOADK    	9 55	; "GameTaskSystem"
+	265	[743]	CALL     	7 3 2	; 2 in 1 out
+	266	[744]	EQK      	7 2 1	; nil
+	267	[744]	JMP      	14	; to 282
+	268	[744]	SELF     	8 7 56k	; "GetSubModuleSystem"
+	269	[744]	LOADK    	10 57	; "TaskInfoSystem"
+	270	[744]	CALL     	8 3 2	; 2 in 1 out
+	271	[744]	EQK      	8 2 1	; nil
+	272	[744]	JMP      	9	; to 282
+	273	[745]	MOVE     	8 4
+	274	[745]	SELF     	9 7 56k	; "GetSubModuleSystem"
+	275	[745]	LOADK    	11 57	; "TaskInfoSystem"
+	276	[745]	CALL     	9 3 2	; 2 in 1 out
+	277	[745]	SELF     	9 9 58k	; "FormatCurrentLoadingActionInfo"
+	278	[745]	CALL     	9 2 2	; 1 in 1 out
+	279	[745]	LOADK    	10 31	; "\n"
+	280	[745]	CONCAT   	8 3
+	281	[745]	MOVE     	4 8
+	282	[750]	MOVE     	5 4
+	283	[750]	LOADK    	6 31	; "\n"
+	284	[750]	LOADK    	7 59	; " LoadingStayTime : "
+	285	[750]	GETTABUP 	8 0 60	; _ENV "string"
+	286	[750]	GETFIELD 	8 8 61	; "format"
+	287	[750]	LOADK    	9 62	; "%.2f s"
+	288	[750]	GETFIELD 	10 0 0	; "LoadingStayTime"
+	289	[750]	CALL     	8 3 2	; 2 in 1 out
+	290	[750]	CONCAT   	5 4
+	291	[750]	MOVE     	4 5
+	292	[752]	GETFIELD 	5 0 16	; "TextBlock_WaitingList"
+	293	[752]	SELF     	5 5 19k	; "SetText"
+	294	[752]	LOADK    	7 63	; "WaitingList : "
+	295	[752]	GETTABUP 	8 0 21	; _ENV "tostring"
+	296	[752]	MOVE     	9 4
+	297	[752]	CALL     	8 2 2	; 1 in 1 out
+	298	[752]	CONCAT   	7 2
+	299	[752]	CALL     	5 3 1	; 2 in 0 out
+	300	[753]	GETFIELD 	5 0 16	; "TextBlock_WaitingList"
+	301	[753]	SELF     	5 5 11k	; "SetVisibility"
+	302	[753]	GETTABUP 	7 0 12	; _ENV "UE"
+	303	[753]	GETFIELD 	7 7 13	; "ESlateVisibility"
+	304	[753]	GETFIELD 	7 7 22	; "SelfHitTestInvisible"
+	305	[753]	CALL     	5 3 1	; 2 in 0 out
+	306	[753]	JMP      	6	; to 313
+	307	[755]	GETFIELD 	3 0 16	; "TextBlock_WaitingList"
+	308	[755]	SELF     	3 3 11k	; "SetVisibility"
+	309	[755]	GETTABUP 	5 0 12	; _ENV "UE"
+	310	[755]	GETFIELD 	5 5 13	; "ESlateVisibility"
+	311	[755]	GETFIELD 	5 5 14	; "Collapsed"
+	312	[755]	CALL     	3 3 1	; 2 in 0 out
+	313	[758]	GETFIELD 	3 1 40	; "CurrentState"
+	314	[758]	EQK      	3 2 1	; nil
+	315	[758]	JMP      	19	; to 335
+	316	[759]	GETFIELD 	3 0 17	; "TextBlock_LoadingState"
+	317	[759]	SELF     	3 3 19k	; "SetText"
+	318	[759]	LOADK    	5 64	; "CurrentLoadingState : "
+	319	[759]	GETTABUP 	6 0 21	; _ENV "tostring"
+	320	[759]	GETTABUP 	7 0 12	; _ENV "UE"
+	321	[759]	GETFIELD 	7 7 41	; "ESPGameMainLevelSwitchState"
+	322	[759]	SELF     	7 7 65k	; "GetNameByValue"
+	323	[759]	GETFIELD 	9 1 40	; "CurrentState"
+	324	[759]	CALL     	7 3 0	; 2 in all out
+	325	[759]	CALL     	6 0 2	; all in 1 out
+	326	[759]	CONCAT   	5 2
+	327	[759]	CALL     	3 3 1	; 2 in 0 out
+	328	[760]	GETFIELD 	3 0 17	; "TextBlock_LoadingState"
+	329	[760]	SELF     	3 3 11k	; "SetVisibility"
+	330	[760]	GETTABUP 	5 0 12	; _ENV "UE"
+	331	[760]	GETFIELD 	5 5 13	; "ESlateVisibility"
+	332	[760]	GETFIELD 	5 5 22	; "SelfHitTestInvisible"
+	333	[760]	CALL     	3 3 1	; 2 in 0 out
+	334	[760]	JMP      	6	; to 341
+	335	[762]	GETFIELD 	3 0 17	; "TextBlock_LoadingState"
+	336	[762]	SELF     	3 3 11k	; "SetVisibility"
+	337	[762]	GETTABUP 	5 0 12	; _ENV "UE"
+	338	[762]	GETFIELD 	5 5 13	; "ESlateVisibility"
+	339	[762]	GETFIELD 	5 5 14	; "Collapsed"
+	340	[762]	CALL     	3 3 1	; 2 in 0 out
+	341	[764]	RETURN   	3 1 0	; 0 out
+constants (66) for 000001fac8e4db10:
+	0	S	"LoadingStayTime"
+	1	S	"EnableShowTopLeftText"
+	2	N	nil
+	3	S	"_SP"
+	4	S	"CPPUtil"
+	5	S	"GetIniInfo"
+	6	S	"GMDebug.ini"
+	7	S	"DebugPanel"
+	8	S	"EnableTopLeftText"
+	9	S	"True"
+	10	S	"TextBlock_ModuleName"
+	11	S	"SetVisibility"
+	12	S	"UE"
+	13	S	"ESlateVisibility"
+	14	S	"Collapsed"
+	15	S	"TextBlock_LevelName"
+	16	S	"TextBlock_WaitingList"
+	17	S	"TextBlock_LoadingState"
+	18	S	"SwitchToModule"
+	19	S	"SetText"
+	20	S	"TargetModule : "
+	21	S	"tostring"
+	22	S	"SelfHitTestInvisible"
+	23	S	"SwitchToMainLevel"
+	24	S	"LevelName : "
+	25	S	"\nTargetMapID : "
+	26	S	"TravelToMapID"
+	27	S	"WaitingList"
+	28	S	""
+	29	S	"pairs"
+	30	S	"WaitingItemList"
+	31	S	"\n"
+	32	S	"LuaEventCenter"
+	33	S	"USPGameSystemManager"
+	34	S	"Get"
+	35	S	"OwningGameInstance"
+	36	S	"GetGameSystem"
+	37	S	"ULuaEventCenter"
+	38	S	"StaticClass"
+	39	S	"  "
+	40	S	"CurrentState"
+	41	S	"ESPGameMainLevelSwitchState"
+	42	S	"ConstructMainModule"
+	43	S	"InitializeMainModule"
+	44	S	"OnInitNetworkData"
+	45	S	"ModuleManager"
+	46	S	"CurrentModule"
+	47	S	"WaitingList_ConstructSubModule"
+	48	S	"ToString"
+	49	S	"WaitingList_SubModuleInitialize"
+	50	S	"WaitingList_OnActiveSubModule"
+	51	S	"WaitingList_InitializeSubModuleNetworkData"
+	52	S	"Module/CommonSubModule/SubModule_TaskSystem/SM_Common_TaskSystemTaskInfoSystem"
+	53	S	"CheckIsHaveKey"
+	54	S	"GetSubModule"
+	55	S	"GameTaskSystem"
+	56	S	"GetSubModuleSystem"
+	57	S	"TaskInfoSystem"
+	58	S	"FormatCurrentLoadingActionInfo"
+	59	S	" LoadingStayTime : "
+	60	S	"string"
+	61	S	"format"
+	62	S	"%.2f s"
+	63	S	"WaitingList : "
+	64	S	"CurrentLoadingState : "
+	65	S	"GetNameByValue"
+locals (25) for 000001fac8e4db10:
+	0	self	1	342
+	1	LoadingInfo	1	342
+	2	DeltaTime	1	342
+	3	WaitingList	104	306
+	4	str	105	306
+	5	(for state)	108	148
+	6	(for state)	108	148
+	7	(for state)	108	148
+	8	(for state)	108	148
+	9	key	109	146
+	10	value	109	146
+	11	LuaEventCenter	128	146
+	12	CPPWaitingList	131	146
+	13	CPPWaitingInfo	132	146
+	14	(for state)	135	145
+	15	(for state)	135	145
+	16	(for state)	135	145
+	17	(for state)	135	145
+	18	infostr	136	143
+	19	_	136	143
+	20	CurrentModule	170	282
+	21	TaskSubModuleKey	198	282
+	22	TaskSystem	209	225
+	23	TaskSystem	237	253
+	24	TaskSystem	266	282
+upvalues (1) for 000001fac8e4db10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:766,805> (89 instructions at 000001fac8e4e380)
+4 params, 8 slots, 1 upvalue, 4 locals, 26 constants, 0 functions
+	1	[767]	GETFIELD 	4 0 0	; "IsLoadingActive"
+	2	[767]	TEST     	4 1
+	3	[767]	JMP      	1	; to 5
+	4	[768]	RETURN0  	
+	5	[775]	GETFIELD 	4 0 1	; "TextBlock_ModuleName"
+	6	[775]	SELF     	4 4 2k	; "SetVisibility"
+	7	[775]	GETTABUP 	6 0 3	; _ENV "UE"
+	8	[775]	GETFIELD 	6 6 4	; "ESlateVisibility"
+	9	[775]	GETFIELD 	6 6 5	; "Collapsed"
+	10	[775]	CALL     	4 3 1	; 2 in 0 out
+	11	[776]	GETFIELD 	4 0 6	; "TextBlock_LevelName"
+	12	[776]	SELF     	4 4 2k	; "SetVisibility"
+	13	[776]	GETTABUP 	6 0 3	; _ENV "UE"
+	14	[776]	GETFIELD 	6 6 4	; "ESlateVisibility"
+	15	[776]	GETFIELD 	6 6 5	; "Collapsed"
+	16	[776]	CALL     	4 3 1	; 2 in 0 out
+	17	[777]	GETFIELD 	4 0 7	; "TextBlock_WaitingList"
+	18	[777]	SELF     	4 4 2k	; "SetVisibility"
+	19	[777]	GETTABUP 	6 0 3	; _ENV "UE"
+	20	[777]	GETFIELD 	6 6 4	; "ESlateVisibility"
+	21	[777]	GETFIELD 	6 6 5	; "Collapsed"
+	22	[777]	CALL     	4 3 1	; 2 in 0 out
+	23	[778]	GETFIELD 	4 0 8	; "TextBlock_LoadingState"
+	24	[778]	SELF     	4 4 2k	; "SetVisibility"
+	25	[778]	GETTABUP 	6 0 3	; _ENV "UE"
+	26	[778]	GETFIELD 	6 6 4	; "ESlateVisibility"
+	27	[778]	GETFIELD 	6 6 5	; "Collapsed"
+	28	[778]	CALL     	4 3 1	; 2 in 0 out
+	29	[781]	GETFIELD 	4 0 9	; "IsAllBlack"
+	30	[781]	EQK      	4 10 0	; true
+	31	[781]	JMP      	8	; to 40
+	32	[782]	GETFIELD 	4 0 11	; "Image_Black"
+	33	[782]	SELF     	4 4 2k	; "SetVisibility"
+	34	[782]	GETTABUP 	6 0 3	; _ENV "UE"
+	35	[782]	GETFIELD 	6 6 4	; "ESlateVisibility"
+	36	[782]	GETFIELD 	6 6 12	; "SelfHitTestInvisible"
+	37	[782]	CALL     	4 3 1	; 2 in 0 out
+	38	[783]	RETURN0  	
+	39	[783]	JMP      	6	; to 46
+	40	[785]	GETFIELD 	4 0 11	; "Image_Black"
+	41	[785]	SELF     	4 4 2k	; "SetVisibility"
+	42	[785]	GETTABUP 	6 0 3	; _ENV "UE"
+	43	[785]	GETFIELD 	6 6 4	; "ESlateVisibility"
+	44	[785]	GETFIELD 	6 6 5	; "Collapsed"
+	45	[785]	CALL     	4 3 1	; 2 in 0 out
+	46	[788]	GETFIELD 	4 0 13	; "HideLoadingPlayerUI"
+	47	[788]	TEST     	4 1
+	48	[788]	JMP      	7	; to 56
+	49	[788]	GETFIELD 	4 0 14	; "TextInfos"
+	50	[788]	LEN      	4 4
+	51	[788]	GEI      	4 1 0
+	52	[788]	JMP      	3	; to 56
+	53	[789]	SELF     	4 0 15k	; "CheckRefreshLoadingTips"
+	54	[789]	MOVE     	6 3
+	55	[789]	CALL     	4 3 1	; 2 in 0 out
+	56	[791]	GETFIELD 	4 0 16	; "ImageInfos"
+	57	[791]	LEN      	4 4
+	58	[791]	GEI      	4 1 0
+	59	[791]	JMP      	3	; to 63
+	60	[792]	SELF     	4 0 17k	; "CheckRefreshLoadingImages"
+	61	[792]	MOVE     	6 3
+	62	[792]	CALL     	4 3 1	; 2 in 0 out
+	63	[795]	TEST     	2 1
+	64	[795]	JMP      	1	; to 66
+	65	[795]	LOADI    	2 1
+	66	[796]	GETFIELD 	4 0 18	; "LoadingStartPercent"
+	67	[796]	GTI      	4 0 0
+	68	[796]	JMP      	9	; to 78
+	69	[798]	GETTABUP 	4 0 19	; _ENV "math"
+	70	[798]	GETFIELD 	4 4 20	; "floor"
+	71	[798]	GETTABUP 	5 0 19	; _ENV "math"
+	72	[798]	GETFIELD 	5 5 21	; "max"
+	73	[798]	GETFIELD 	6 0 18	; "LoadingStartPercent"
+	74	[798]	MOVE     	7 2
+	75	[798]	CALL     	5 3 0	; 2 in all out
+	76	[798]	CALL     	4 0 2	; all in 1 out
+	77	[798]	MOVE     	2 4
+	78	[801]	GETFIELD 	4 0 13	; "HideLoadingPlayerUI"
+	79	[801]	TEST     	4 1
+	80	[801]	JMP      	8	; to 89
+	81	[802]	GETFIELD 	4 0 22	; "TextBlock_Percent_Style2_1"
+	82	[802]	SELF     	4 4 23k	; "SetText"
+	83	[802]	GETTABUP 	6 0 24	; _ENV "tostring"
+	84	[802]	MOVE     	7 2
+	85	[802]	CALL     	6 2 2	; 1 in 1 out
+	86	[802]	LOADK    	7 25	; "%"
+	87	[802]	CONCAT   	6 2
+	88	[802]	CALL     	4 3 1	; 2 in 0 out
+	89	[805]	RETURN0  	
+constants (26) for 000001fac8e4e380:
+	0	S	"IsLoadingActive"
+	1	S	"TextBlock_ModuleName"
+	2	S	"SetVisibility"
+	3	S	"UE"
+	4	S	"ESlateVisibility"
+	5	S	"Collapsed"
+	6	S	"TextBlock_LevelName"
+	7	S	"TextBlock_WaitingList"
+	8	S	"TextBlock_LoadingState"
+	9	S	"IsAllBlack"
+	10	B	true
+	11	S	"Image_Black"
+	12	S	"SelfHitTestInvisible"
+	13	S	"HideLoadingPlayerUI"
+	14	S	"TextInfos"
+	15	S	"CheckRefreshLoadingTips"
+	16	S	"ImageInfos"
+	17	S	"CheckRefreshLoadingImages"
+	18	S	"LoadingStartPercent"
+	19	S	"math"
+	20	S	"floor"
+	21	S	"max"
+	22	S	"TextBlock_Percent_Style2_1"
+	23	S	"SetText"
+	24	S	"tostring"
+	25	S	"%"
+locals (4) for 000001fac8e4e380:
+	0	self	1	90
+	1	LoadingInfo	1	90
+	2	percent	1	90
+	3	DeltaTime	1	90
+upvalues (1) for 000001fac8e4e380:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:807,834> (22 instructions at 000001fac8e4dba0)
+2 params, 4 slots, 0 upvalues, 2 locals, 6 constants, 0 functions
+	1	[808]	GETFIELD 	2 0 0	; "CurrentShopTipIndex"
+	2	[808]	LTI      	2 0 0
+	3	[808]	JMP      	3	; to 7
+	4	[809]	SELF     	2 0 1k	; "RefreshLoadingTips"
+	5	[809]	CALL     	2 2 1	; 1 in 0 out
+	6	[810]	RETURN0  	
+	7	[813]	GETFIELD 	2 0 2	; "TextInfos"
+	8	[813]	LEN      	2 2
+	9	[813]	EQI      	2 1 0
+	10	[813]	JMP      	1	; to 12
+	11	[814]	RETURN0  	
+	12	[817]	GETFIELD 	2 0 3	; "CurrentShopTipTimer"
+	13	[817]	SUB      	2 2 1
+	14	[817]	MMBIN    	2 1 7	; __sub
+	15	[817]	SETFIELD 	0 3 2	; "CurrentShopTipTimer"
+	16	[830]	GETFIELD 	2 0 3	; "CurrentShopTipTimer"
+	17	[830]	LEI      	2 0 0
+	18	[830]	JMP      	3	; to 22
+	19	[831]	SELF     	2 0 1k	; "RefreshLoadingTips"
+	20	[831]	CALL     	2 2 1	; 1 in 0 out
+	21	[832]	SETFIELD 	0 4 5k	; "AccTextShowTime" 0
+	22	[834]	RETURN0  	
+constants (6) for 000001fac8e4dba0:
+	0	S	"CurrentShopTipIndex"
+	1	S	"RefreshLoadingTips"
+	2	S	"TextInfos"
+	3	S	"CurrentShopTipTimer"
+	4	S	"AccTextShowTime"
+	5	I	0
+locals (2) for 000001fac8e4dba0:
+	0	self	1	23
+	1	DeltaTime	1	23
+upvalues (0) for 000001fac8e4dba0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:836,861> (22 instructions at 000001fac8e4d8d0)
+2 params, 4 slots, 0 upvalues, 2 locals, 6 constants, 0 functions
+	1	[837]	GETFIELD 	2 0 0	; "CurrentImageIndex"
+	2	[837]	LTI      	2 0 0
+	3	[837]	JMP      	3	; to 7
+	4	[838]	SELF     	2 0 1k	; "RefreshLoadingImages"
+	5	[838]	CALL     	2 2 1	; 1 in 0 out
+	6	[839]	RETURN0  	
+	7	[842]	GETFIELD 	2 0 2	; "ImageInfos"
+	8	[842]	LEN      	2 2
+	9	[842]	EQI      	2 1 0
+	10	[842]	JMP      	1	; to 12
+	11	[843]	RETURN0  	
+	12	[846]	GETFIELD 	2 0 3	; "CurrentImageTimer"
+	13	[846]	SUB      	2 2 1
+	14	[846]	MMBIN    	2 1 7	; __sub
+	15	[846]	SETFIELD 	0 3 2	; "CurrentImageTimer"
+	16	[857]	GETFIELD 	2 0 3	; "CurrentImageTimer"
+	17	[857]	LEI      	2 0 0
+	18	[857]	JMP      	3	; to 22
+	19	[858]	SELF     	2 0 1k	; "RefreshLoadingImages"
+	20	[858]	CALL     	2 2 1	; 1 in 0 out
+	21	[859]	SETFIELD 	0 4 5k	; "AccImageShowTime" 0
+	22	[861]	RETURN0  	
+constants (6) for 000001fac8e4d8d0:
+	0	S	"CurrentImageIndex"
+	1	S	"RefreshLoadingImages"
+	2	S	"ImageInfos"
+	3	S	"CurrentImageTimer"
+	4	S	"AccImageShowTime"
+	5	I	0
+locals (2) for 000001fac8e4d8d0:
+	0	self	1	23
+	1	DeltaTime	1	23
+upvalues (0) for 000001fac8e4d8d0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:863,916> (146 instructions at 000001fac8e4d600)
+1 param, 12 slots, 1 upvalue, 23 locals, 28 constants, 0 functions
+	1	[864]	GETFIELD 	1 0 0	; "ImageInfos"
+	2	[864]	TEST     	1 0
+	3	[864]	JMP      	142	; to 146
+	4	[865]	GETFIELD 	1 0 1	; "ImageInfos_Copy"
+	5	[865]	LEN      	1 1
+	6	[865]	EQI      	1 0 0
+	7	[865]	JMP      	5	; to 13
+	8	[866]	GETTABUP 	1 0 2	; _ENV "_SP"
+	9	[866]	GETFIELD 	1 1 3	; "DeepCopyTable"
+	10	[866]	GETFIELD 	2 0 0	; "ImageInfos"
+	11	[866]	GETFIELD 	3 0 1	; "ImageInfos_Copy"
+	12	[866]	CALL     	1 3 1	; 2 in 0 out
+	13	[869]	GETFIELD 	1 0 4	; "CurrentImageIndex"
+	14	[869]	GEI      	1 0 0
+	15	[869]	JMP      	31	; to 47
+	16	[869]	GETFIELD 	1 0 1	; "ImageInfos_Copy"
+	17	[869]	GETFIELD 	2 0 4	; "CurrentImageIndex"
+	18	[869]	GETTABLE 	1 1 2
+	19	[869]	TEST     	1 0
+	20	[869]	JMP      	26	; to 47
+	21	[870]	GETFIELD 	1 0 5	; "RandomCount"
+	22	[870]	ADDI     	1 1 1
+	23	[870]	MMBINI   	1 1 6 0	; __add
+	24	[870]	SETFIELD 	0 5 1	; "RandomCount"
+	25	[871]	GETFIELD 	1 0 5	; "RandomCount"
+	26	[871]	GETFIELD 	2 0 1	; "ImageInfos_Copy"
+	27	[871]	LEN      	2 2
+	28	[871]	LE       	2 1 0
+	29	[871]	JMP      	13	; to 43
+	30	[872]	LOADI    	1 1
+	31	[872]	GETFIELD 	2 0 1	; "ImageInfos_Copy"
+	32	[872]	LEN      	2 2
+	33	[872]	LOADI    	3 1
+	34	[872]	FORPREP  	1 6	; to 41
+	35	[873]	GETFIELD 	5 0 1	; "ImageInfos_Copy"
+	36	[873]	GETTABLE 	5 5 4
+	37	[873]	GETFIELD 	6 0 0	; "ImageInfos"
+	38	[873]	GETTABLE 	6 6 4
+	39	[873]	GETFIELD 	6 6 6	; "Weight"
+	40	[873]	SETFIELD 	5 6 6	; "Weight"
+	41	[872]	FORLOOP  	1 7	; to 35
+	42	[875]	SETFIELD 	0 5 7k	; "RandomCount" 1
+	43	[877]	GETFIELD 	1 0 1	; "ImageInfos_Copy"
+	44	[877]	GETFIELD 	2 0 4	; "CurrentImageIndex"
+	45	[877]	GETTABLE 	1 1 2
+	46	[877]	SETFIELD 	1 6 8k	; "Weight" 0
+	47	[880]	LOADI    	1 0
+	48	[881]	GETTABUP 	2 0 9	; _ENV "ipairs"
+	49	[881]	GETFIELD 	3 0 1	; "ImageInfos_Copy"
+	50	[881]	CALL     	2 2 5	; 1 in 4 out
+	51	[881]	TFORPREP 	2 3	; to 55
+	52	[882]	GETFIELD 	8 7 6	; "Weight"
+	53	[882]	ADD      	1 1 8
+	54	[882]	MMBIN    	1 8 6	; __add
+	55	[881]	TFORCALL 	2 2
+	56	[881]	TFORLOOP 	2 5	; to 52
+	57	[883]	CLOSE    	2
+	58	[885]	GETTABUP 	2 0 2	; _ENV "_SP"
+	59	[885]	GETFIELD 	2 2 10	; "Random"
+	60	[885]	LOADI    	3 1
+	61	[885]	MOVE     	4 1
+	62	[885]	CALL     	2 3 2	; 2 in 1 out
+	63	[886]	LOADI    	3 0
+	64	[887]	LOADI    	4 1
+	65	[888]	GETTABUP 	5 0 9	; _ENV "ipairs"
+	66	[888]	GETFIELD 	6 0 1	; "ImageInfos_Copy"
+	67	[888]	CALL     	5 2 5	; 1 in 4 out
+	68	[888]	TFORPREP 	5 7	; to 76
+	69	[889]	GETFIELD 	11 10 6	; "Weight"
+	70	[889]	ADD      	3 3 11
+	71	[889]	MMBIN    	3 11 6	; __add
+	72	[890]	LE       	2 3 0
+	73	[890]	JMP      	2	; to 76
+	74	[891]	MOVE     	4 9
+	75	[892]	JMP      	2	; to 78
+	76	[888]	TFORCALL 	5 2
+	77	[888]	TFORLOOP 	5 9	; to 69
+	78	[894]	CLOSE    	5
+	79	[896]	GETFIELD 	5 0 4	; "CurrentImageIndex"
+	80	[896]	LTI      	5 0 0
+	81	[896]	JMP      	9	; to 91
+	82	[897]	GETFIELD 	5 0 11	; "Image_LoadingBG"
+	83	[897]	SELF     	5 5 12k	; "SetRenderOpacity"
+	84	[897]	LOADI    	7 0
+	85	[897]	CALL     	5 3 1	; 2 in 0 out
+	86	[898]	GETFIELD 	5 0 13	; "Image_LoadingBG_1"
+	87	[898]	SELF     	5 5 12k	; "SetRenderOpacity"
+	88	[898]	LOADI    	7 1
+	89	[898]	CALL     	5 3 1	; 2 in 0 out
+	90	[898]	JMP      	10	; to 101
+	91	[900]	GETFIELD 	5 0 11	; "Image_LoadingBG"
+	92	[900]	SELF     	5 5 14k	; "SetBrushFromTexture"
+	93	[900]	GETFIELD 	7 0 13	; "Image_LoadingBG_1"
+	94	[900]	GETFIELD 	7 7 15	; "Brush"
+	95	[900]	GETFIELD 	7 7 16	; "ResourceObject"
+	96	[900]	LOADFALSE	8
+	97	[900]	CALL     	5 4 1	; 3 in 0 out
+	98	[901]	SELF     	5 0 17k	; "PlayAnimation"
+	99	[901]	GETFIELD 	7 0 18	; "Loading_Switch"
+	100	[901]	CALL     	5 3 1	; 2 in 0 out
+	101	[904]	GETFIELD 	5 0 0	; "ImageInfos"
+	102	[904]	GETTABLE 	5 5 4
+	103	[904]	GETFIELD 	5 5 20	; "StayTime"
+	104	[904]	TEST     	5 1
+	105	[904]	JMP      	1	; to 107
+	106	[904]	LOADI    	5 3000
+	107	[904]	DIVK     	5 5 21	; 1000
+	108	[904]	MMBINK   	5 21 11 0	; __div 1000
+	109	[904]	SETFIELD 	0 19 5	; "CurrentImageTimer"
+	110	[905]	GETFIELD 	5 0 0	; "ImageInfos"
+	111	[905]	GETTABLE 	5 5 4
+	112	[905]	GETFIELD 	5 5 22	; "Texture"
+	113	[905]	TEST     	5 0
+	114	[905]	JMP      	8	; to 123
+	115	[906]	GETFIELD 	5 0 13	; "Image_LoadingBG_1"
+	116	[906]	SELF     	5 5 14k	; "SetBrushFromTexture"
+	117	[906]	GETFIELD 	7 0 0	; "ImageInfos"
+	118	[906]	GETTABLE 	7 7 4
+	119	[906]	GETFIELD 	7 7 22	; "Texture"
+	120	[906]	LOADFALSE	8
+	121	[906]	CALL     	5 4 1	; 3 in 0 out
+	122	[906]	JMP      	22	; to 145
+	123	[908]	GETTABUP 	5 0 2	; _ENV "_SP"
+	124	[908]	GETFIELD 	5 5 23	; "LoadManager"
+	125	[908]	SELF     	5 5 24k	; "SyncLoadAsset"
+	126	[908]	GETFIELD 	7 0 0	; "ImageInfos"
+	127	[908]	GETTABLE 	7 7 4
+	128	[908]	GETFIELD 	7 7 25	; "LoadingImagePath"
+	129	[908]	LOADK    	8 26	; "UIManager"
+	130	[908]	CALL     	5 4 3	; 3 in 2 out
+	131	[909]	GETFIELD 	7 0 27	; "ImageHandlers"
+	132	[909]	GETFIELD 	8 0 27	; "ImageHandlers"
+	133	[909]	LEN      	8 8
+	134	[909]	ADDI     	8 8 1
+	135	[909]	MMBINI   	8 1 6 0	; __add
+	136	[909]	SETTABLE 	7 8 5
+	137	[910]	GETFIELD 	7 0 0	; "ImageInfos"
+	138	[910]	GETTABLE 	7 7 4
+	139	[910]	SETFIELD 	7 22 6	; "Texture"
+	140	[911]	GETFIELD 	7 0 13	; "Image_LoadingBG_1"
+	141	[911]	SELF     	7 7 14k	; "SetBrushFromTexture"
+	142	[911]	MOVE     	9 6
+	143	[911]	LOADFALSE	10
+	144	[911]	CALL     	7 4 1	; 3 in 0 out
+	145	[914]	SETFIELD 	0 4 4	; "CurrentImageIndex"
+	146	[916]	RETURN   	1 1 0	; 0 out
+constants (28) for 000001fac8e4d600:
+	0	S	"ImageInfos"
+	1	S	"ImageInfos_Copy"
+	2	S	"_SP"
+	3	S	"DeepCopyTable"
+	4	S	"CurrentImageIndex"
+	5	S	"RandomCount"
+	6	S	"Weight"
+	7	I	1
+	8	I	0
+	9	S	"ipairs"
+	10	S	"Random"
+	11	S	"Image_LoadingBG"
+	12	S	"SetRenderOpacity"
+	13	S	"Image_LoadingBG_1"
+	14	S	"SetBrushFromTexture"
+	15	S	"Brush"
+	16	S	"ResourceObject"
+	17	S	"PlayAnimation"
+	18	S	"Loading_Switch"
+	19	S	"CurrentImageTimer"
+	20	S	"StayTime"
+	21	I	1000
+	22	S	"Texture"
+	23	S	"LoadManager"
+	24	S	"SyncLoadAsset"
+	25	S	"LoadingImagePath"
+	26	S	"UIManager"
+	27	S	"ImageHandlers"
+locals (23) for 000001fac8e4d600:
+	0	self	1	147
+	1	(for state)	34	42
+	2	(for state)	34	42
+	3	(for state)	34	42
+	4	i	35	41
+	5	TotalWeight	48	146
+	6	(for state)	51	57
+	7	(for state)	51	57
+	8	(for state)	51	57
+	9	(for state)	51	57
+	10	i	52	55
+	11	v	52	55
+	12	Rand	63	146
+	13	Current	64	146
+	14	SelectIndex	65	146
+	15	(for state)	68	78
+	16	(for state)	68	78
+	17	(for state)	68	78
+	18	(for state)	68	78
+	19	i	69	76
+	20	v	69	76
+	21	DelID	131	145
+	22	AssetObject	131	145
+upvalues (1) for 000001fac8e4d600:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:918,926> (31 instructions at 000001fac8e4e2f0)
+2 params, 9 slots, 1 upvalue, 3 locals, 8 constants, 0 functions
+	1	[919]	LOADK    	2 0	; ""
+	2	[920]	GETTABUP 	3 0 1	; _ENV "_SP"
+	3	[920]	GETFIELD 	3 3 2	; "MultiLanguageManager"
+	4	[920]	GETFIELD 	3 3 3	; "LanguageTable"
+	5	[920]	TEST     	3 0
+	6	[920]	JMP      	12	; to 19
+	7	[921]	GETTABUP 	3 0 1	; _ENV "_SP"
+	8	[921]	GETFIELD 	3 3 2	; "MultiLanguageManager"
+	9	[921]	SELF     	3 3 4k	; "GetTransData"
+	10	[921]	MOVE     	5 1
+	11	[921]	GETTABUP 	6 0 1	; _ENV "_SP"
+	12	[921]	GETFIELD 	6 6 2	; "MultiLanguageManager"
+	13	[921]	GETFIELD 	6 6 3	; "LanguageTable"
+	14	[921]	LOADTRUE 	7
+	15	[921]	LOADTRUE 	8
+	16	[921]	CALL     	3 6 2	; 5 in 1 out
+	17	[921]	MOVE     	2 3
+	18	[921]	JMP      	6	; to 25
+	19	[923]	GETTABUP 	3 0 1	; _ENV "_SP"
+	20	[923]	GETFIELD 	3 3 2	; "MultiLanguageManager"
+	21	[923]	SELF     	3 3 5k	; "GetLanguageTransData"
+	22	[923]	MOVE     	5 1
+	23	[923]	CALL     	3 3 2	; 2 in 1 out
+	24	[923]	MOVE     	2 3
+	25	[925]	GETTABUP 	3 0 1	; _ENV "_SP"
+	26	[925]	GETFIELD 	3 3 6	; "RichTextUtil"
+	27	[925]	GETFIELD 	3 3 7	; "TryRichTextConversation"
+	28	[925]	MOVE     	4 2
+	29	[925]	TAILCALL 	3 2 0	; 1 in
+	30	[925]	RETURN   	3 0 0	; all out
+	31	[926]	RETURN0  	
+constants (8) for 000001fac8e4e2f0:
+	0	S	""
+	1	S	"_SP"
+	2	S	"MultiLanguageManager"
+	3	S	"LanguageTable"
+	4	S	"GetTransData"
+	5	S	"GetLanguageTransData"
+	6	S	"RichTextUtil"
+	7	S	"TryRichTextConversation"
+locals (3) for 000001fac8e4e2f0:
+	0	self	1	32
+	1	TransIndex	1	32
+	2	TransText	2	32
+upvalues (1) for 000001fac8e4e2f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:928,933> (21 instructions at 000001fac8e4dcc0)
+1 param, 5 slots, 1 upvalue, 1 local, 10 constants, 0 functions
+	1	[929]	SELF     	1 0 0k	; "UnregisterLanguageTableListener"
+	2	[929]	CALL     	1 2 1	; 1 in 0 out
+	3	[930]	GETTABUP 	1 0 1	; _ENV "_SP"
+	4	[930]	GETFIELD 	1 1 2	; "MultiLanguageManager"
+	5	[930]	GETFIELD 	1 1 3	; "IsLoginState"
+	6	[930]	CALL     	1 1 2	; 0 in 1 out
+	7	[930]	TEST     	1 0
+	8	[930]	JMP      	12	; to 21
+	9	[930]	GETTABUP 	1 0 1	; _ENV "_SP"
+	10	[930]	GETFIELD 	1 1 2	; "MultiLanguageManager"
+	11	[930]	GETFIELD 	1 1 4	; "LanguageTable"
+	12	[930]	EQK      	1 5 0	; nil
+	13	[930]	JMP      	7	; to 21
+	14	[931]	GETTABUP 	1 0 1	; _ENV "_SP"
+	15	[931]	GETFIELD 	1 1 7	; "VersionUpdateManager"
+	16	[931]	SELF     	1 1 8k	; "RegisterOnAllPakMounted"
+	17	[931]	MOVE     	3 0
+	18	[931]	GETFIELD 	4 0 9	; "OnLanguageTableReady"
+	19	[931]	CALL     	1 4 2	; 3 in 1 out
+	20	[931]	SETFIELD 	0 6 1	; "AllPakMountedBindID"
+	21	[933]	RETURN0  	
+constants (10) for 000001fac8e4dcc0:
+	0	S	"UnregisterLanguageTableListener"
+	1	S	"_SP"
+	2	S	"MultiLanguageManager"
+	3	S	"IsLoginState"
+	4	S	"LanguageTable"
+	5	N	nil
+	6	S	"AllPakMountedBindID"
+	7	S	"VersionUpdateManager"
+	8	S	"RegisterOnAllPakMounted"
+	9	S	"OnLanguageTableReady"
+locals (1) for 000001fac8e4dcc0:
+	0	self	1	22
+upvalues (1) for 000001fac8e4dcc0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:935,940> (10 instructions at 000001fac8e4de70)
+1 param, 4 slots, 1 upvalue, 1 local, 5 constants, 0 functions
+	1	[936]	GETFIELD 	1 0 0	; "AllPakMountedBindID"
+	2	[936]	TEST     	1 0
+	3	[936]	JMP      	6	; to 10
+	4	[937]	GETTABUP 	1 0 1	; _ENV "_SP"
+	5	[937]	GETFIELD 	1 1 2	; "VersionUpdateManager"
+	6	[937]	SELF     	1 1 3k	; "UnregisterOnAllPakMounted"
+	7	[937]	GETFIELD 	3 0 0	; "AllPakMountedBindID"
+	8	[937]	CALL     	1 3 1	; 2 in 0 out
+	9	[938]	SETFIELD 	0 0 4k	; "AllPakMountedBindID" nil
+	10	[940]	RETURN0  	
+constants (5) for 000001fac8e4de70:
+	0	S	"AllPakMountedBindID"
+	1	S	"_SP"
+	2	S	"VersionUpdateManager"
+	3	S	"UnregisterOnAllPakMounted"
+	4	N	nil
+locals (1) for 000001fac8e4de70:
+	0	self	1	11
+upvalues (1) for 000001fac8e4de70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:942,951> (27 instructions at 000001fac8e4dde0)
+1 param, 7 slots, 0 upvalues, 2 locals, 9 constants, 0 functions
+	1	[943]	SELF     	1 0 0k	; "UnregisterLanguageTableListener"
+	2	[943]	CALL     	1 2 1	; 1 in 0 out
+	3	[944]	GETFIELD 	1 0 1	; "TextInfos"
+	4	[944]	LEN      	1 1
+	5	[944]	GEI      	1 1 0
+	6	[944]	JMP      	20	; to 27
+	7	[944]	GETFIELD 	1 0 2	; "CurrentShopTipIndex"
+	8	[944]	GEI      	1 0 0
+	9	[944]	JMP      	17	; to 27
+	10	[945]	GETFIELD 	1 0 1	; "TextInfos"
+	11	[945]	GETFIELD 	2 0 2	; "CurrentShopTipIndex"
+	12	[945]	GETTABLE 	1 1 2
+	13	[946]	TEST     	1 0
+	14	[946]	JMP      	12	; to 27
+	15	[947]	GETFIELD 	2 0 3	; "TextBlock_LoadingTitle_1"
+	16	[947]	SELF     	2 2 4k	; "SetText"
+	17	[947]	SELF     	4 0 5k	; "GetLoadingTipTransData"
+	18	[947]	GETFIELD 	6 1 6	; "InfoHead"
+	19	[947]	CALL     	4 3 0	; 2 in all out
+	20	[947]	CALL     	2 0 1	; all in 0 out
+	21	[948]	GETFIELD 	2 0 7	; "TextBlock_LoadingText_1"
+	22	[948]	SELF     	2 2 4k	; "SetText"
+	23	[948]	SELF     	4 0 5k	; "GetLoadingTipTransData"
+	24	[948]	GETFIELD 	6 1 8	; "InfoBody"
+	25	[948]	CALL     	4 3 0	; 2 in all out
+	26	[948]	CALL     	2 0 1	; all in 0 out
+	27	[951]	RETURN0  	
+constants (9) for 000001fac8e4dde0:
+	0	S	"UnregisterLanguageTableListener"
+	1	S	"TextInfos"
+	2	S	"CurrentShopTipIndex"
+	3	S	"TextBlock_LoadingTitle_1"
+	4	S	"SetText"
+	5	S	"GetLoadingTipTransData"
+	6	S	"InfoHead"
+	7	S	"TextBlock_LoadingText_1"
+	8	S	"InfoBody"
+locals (2) for 000001fac8e4dde0:
+	0	self	1	28
+	1	TipInfo	13	27
+upvalues (0) for 000001fac8e4dde0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\UIManager\UMG_Common_LoadingWidget.lua:953,1013> (145 instructions at 000001fac8e4df00)
+1 param, 12 slots, 1 upvalue, 28 locals, 28 constants, 0 functions
+	1	[954]	GETFIELD 	1 0 0	; "TextInfos"
+	2	[954]	EQK      	1 1 1	; nil
+	3	[954]	JMP      	141	; to 145
+	4	[955]	GETFIELD 	1 0 2	; "TextInfos_Copy"
+	5	[955]	LEN      	1 1
+	6	[955]	EQI      	1 0 0
+	7	[955]	JMP      	13	; to 21
+	8	[956]	GETTABUP 	1 0 3	; _ENV "_SP"
+	9	[956]	GETFIELD 	1 1 4	; "DeepCopyTable"
+	10	[956]	GETFIELD 	2 0 0	; "TextInfos"
+	11	[956]	GETFIELD 	3 0 2	; "TextInfos_Copy"
+	12	[956]	CALL     	1 3 1	; 2 in 0 out
+	13	[957]	GETTABUP 	1 0 5	; _ENV "ipairs"
+	14	[957]	GETFIELD 	2 0 2	; "TextInfos_Copy"
+	15	[957]	CALL     	1 2 5	; 1 in 4 out
+	16	[957]	TFORPREP 	1 1	; to 18
+	17	[958]	SETFIELD 	6 6 7k	; "Weight" 1
+	18	[957]	TFORCALL 	1 2
+	19	[957]	TFORLOOP 	1 3	; to 17
+	20	[959]	CLOSE    	1
+	21	[962]	GETFIELD 	1 0 8	; "CurrentShopTipIndex"
+	22	[962]	GEI      	1 0 0
+	23	[962]	JMP      	28	; to 52
+	24	[962]	GETFIELD 	1 0 2	; "TextInfos_Copy"
+	25	[962]	GETFIELD 	2 0 8	; "CurrentShopTipIndex"
+	26	[962]	GETTABLE 	1 1 2
+	27	[962]	TEST     	1 0
+	28	[962]	JMP      	23	; to 52
+	29	[963]	GETFIELD 	1 0 9	; "RandomTextCount"
+	30	[963]	ADDI     	1 1 1
+	31	[963]	MMBINI   	1 1 6 0	; __add
+	32	[963]	SETFIELD 	0 9 1	; "RandomTextCount"
+	33	[964]	GETFIELD 	1 0 9	; "RandomTextCount"
+	34	[964]	GETFIELD 	2 0 2	; "TextInfos_Copy"
+	35	[964]	LEN      	2 2
+	36	[964]	LE       	2 1 0
+	37	[964]	JMP      	10	; to 48
+	38	[965]	LOADI    	1 1
+	39	[965]	GETFIELD 	2 0 2	; "TextInfos_Copy"
+	40	[965]	LEN      	2 2
+	41	[965]	LOADI    	3 1
+	42	[965]	FORPREP  	1 3	; to 46
+	43	[966]	GETFIELD 	5 0 2	; "TextInfos_Copy"
+	44	[966]	GETTABLE 	5 5 4
+	45	[966]	SETFIELD 	5 6 7k	; "Weight" 1
+	46	[965]	FORLOOP  	1 4	; to 43
+	47	[968]	SETFIELD 	0 9 7k	; "RandomTextCount" 1
+	48	[970]	GETFIELD 	1 0 2	; "TextInfos_Copy"
+	49	[970]	GETFIELD 	2 0 8	; "CurrentShopTipIndex"
+	50	[970]	GETTABLE 	1 1 2
+	51	[970]	SETFIELD 	1 6 10k	; "Weight" 0
+	52	[973]	LOADI    	1 0
+	53	[974]	GETTABUP 	2 0 5	; _ENV "ipairs"
+	54	[974]	GETFIELD 	3 0 2	; "TextInfos_Copy"
+	55	[974]	CALL     	2 2 5	; 1 in 4 out
+	56	[974]	TFORPREP 	2 3	; to 60
+	57	[975]	GETFIELD 	8 7 6	; "Weight"
+	58	[975]	ADD      	1 1 8
+	59	[975]	MMBIN    	1 8 6	; __add
+	60	[974]	TFORCALL 	2 2
+	61	[974]	TFORLOOP 	2 5	; to 57
+	62	[976]	CLOSE    	2
+	63	[978]	GETTABUP 	2 0 3	; _ENV "_SP"
+	64	[978]	GETFIELD 	2 2 11	; "Random"
+	65	[978]	LOADI    	3 1
+	66	[978]	MOVE     	4 1
+	67	[978]	CALL     	2 3 2	; 2 in 1 out
+	68	[979]	LOADI    	3 0
+	69	[980]	LOADI    	4 1
+	70	[981]	GETTABUP 	5 0 5	; _ENV "ipairs"
+	71	[981]	GETFIELD 	6 0 2	; "TextInfos_Copy"
+	72	[981]	CALL     	5 2 5	; 1 in 4 out
+	73	[981]	TFORPREP 	5 7	; to 81
+	74	[982]	GETFIELD 	11 10 6	; "Weight"
+	75	[982]	ADD      	3 3 11
+	76	[982]	MMBIN    	3 11 6	; __add
+	77	[983]	LE       	2 3 0
+	78	[983]	JMP      	2	; to 81
+	79	[984]	MOVE     	4 9
+	80	[985]	JMP      	2	; to 83
+	81	[981]	TFORCALL 	5 2
+	82	[981]	TFORLOOP 	5 9	; to 74
+	83	[987]	CLOSE    	5
+	84	[989]	GETFIELD 	5 0 0	; "TextInfos"
+	85	[989]	GETTABLE 	5 5 4
+	86	[990]	EQK      	5 1 1	; nil
+	87	[990]	JMP      	57	; to 145
+	88	[992]	GETFIELD 	6 0 8	; "CurrentShopTipIndex"
+	89	[992]	LTI      	6 0 0
+	90	[992]	JMP      	17	; to 108
+	91	[993]	GETFIELD 	6 0 12	; "TextBlock_LoadingTitle"
+	92	[993]	SELF     	6 6 13k	; "SetRenderOpacity"
+	93	[993]	LOADI    	8 0
+	94	[993]	CALL     	6 3 1	; 2 in 0 out
+	95	[994]	GETFIELD 	6 0 14	; "TextBlock_LoadingText"
+	96	[994]	SELF     	6 6 13k	; "SetRenderOpacity"
+	97	[994]	LOADI    	8 0
+	98	[994]	CALL     	6 3 1	; 2 in 0 out
+	99	[995]	GETFIELD 	6 0 15	; "TextBlock_LoadingTitle_1"
+	100	[995]	SELF     	6 6 13k	; "SetRenderOpacity"
+	101	[995]	LOADI    	8 1
+	102	[995]	CALL     	6 3 1	; 2 in 0 out
+	103	[996]	GETFIELD 	6 0 16	; "TextBlock_LoadingText_1"
+	104	[996]	SELF     	6 6 13k	; "SetRenderOpacity"
+	105	[996]	LOADI    	8 1
+	106	[996]	CALL     	6 3 1	; 2 in 0 out
+	107	[996]	JMP      	15	; to 123
+	108	[998]	GETFIELD 	6 0 12	; "TextBlock_LoadingTitle"
+	109	[998]	SELF     	6 6 17k	; "SetText"
+	110	[998]	GETFIELD 	8 0 15	; "TextBlock_LoadingTitle_1"
+	111	[998]	SELF     	8 8 18k	; "GetText"
+	112	[998]	CALL     	8 2 0	; 1 in all out
+	113	[998]	CALL     	6 0 1	; all in 0 out
+	114	[999]	GETFIELD 	6 0 14	; "TextBlock_LoadingText"
+	115	[999]	SELF     	6 6 17k	; "SetText"
+	116	[999]	GETFIELD 	8 0 16	; "TextBlock_LoadingText_1"
+	117	[999]	SELF     	8 8 18k	; "GetText"
+	118	[999]	CALL     	8 2 0	; 1 in all out
+	119	[999]	CALL     	6 0 1	; all in 0 out
+	120	[1000]	SELF     	6 0 19k	; "PlayAnimation"
+	121	[1000]	GETFIELD 	8 0 20	; "Loading_Text_Switch"
+	122	[1000]	CALL     	6 3 1	; 2 in 0 out
+	123	[1003]	GETFIELD 	6 0 15	; "TextBlock_LoadingTitle_1"
+	124	[1003]	SELF     	6 6 17k	; "SetText"
+	125	[1003]	SELF     	8 0 21k	; "GetLoadingTipTransData"
+	126	[1003]	GETFIELD 	10 5 22	; "InfoHead"
+	127	[1003]	CALL     	8 3 0	; 2 in all out
+	128	[1003]	CALL     	6 0 1	; all in 0 out
+	129	[1004]	GETFIELD 	6 0 16	; "TextBlock_LoadingText_1"
+	130	[1004]	SELF     	6 6 17k	; "SetText"
+	131	[1004]	SELF     	8 0 21k	; "GetLoadingTipTransData"
+	132	[1004]	GETFIELD 	10 5 23	; "InfoBody"
+	133	[1004]	CALL     	8 3 0	; 2 in all out
+	134	[1004]	CALL     	6 0 1	; all in 0 out
+	135	[1008]	GETTABUP 	6 0 25	; _ENV "tonumber"
+	136	[1008]	GETFIELD 	7 5 26	; "StayTime"
+	137	[1008]	TEST     	7 1
+	138	[1008]	JMP      	1	; to 140
+	139	[1008]	LOADI    	7 3000
+	140	[1008]	CALL     	6 2 2	; 1 in 1 out
+	141	[1008]	DIVK     	6 6 27	; 1000
+	142	[1008]	MMBINK   	6 27 11 0	; __div 1000
+	143	[1008]	SETFIELD 	0 24 6	; "CurrentShopTipTimer"
+	144	[1009]	SETFIELD 	0 8 4	; "CurrentShopTipIndex"
+	145	[1013]	RETURN   	1 1 0	; 0 out
+constants (28) for 000001fac8e4df00:
+	0	S	"TextInfos"
+	1	N	nil
+	2	S	"TextInfos_Copy"
+	3	S	"_SP"
+	4	S	"DeepCopyTable"
+	5	S	"ipairs"
+	6	S	"Weight"
+	7	I	1
+	8	S	"CurrentShopTipIndex"
+	9	S	"RandomTextCount"
+	10	I	0
+	11	S	"Random"
+	12	S	"TextBlock_LoadingTitle"
+	13	S	"SetRenderOpacity"
+	14	S	"TextBlock_LoadingText"
+	15	S	"TextBlock_LoadingTitle_1"
+	16	S	"TextBlock_LoadingText_1"
+	17	S	"SetText"
+	18	S	"GetText"
+	19	S	"PlayAnimation"
+	20	S	"Loading_Text_Switch"
+	21	S	"GetLoadingTipTransData"
+	22	S	"InfoHead"
+	23	S	"InfoBody"
+	24	S	"CurrentShopTipTimer"
+	25	S	"tonumber"
+	26	S	"StayTime"
+	27	I	1000
+locals (28) for 000001fac8e4df00:
+	0	self	1	146
+	1	(for state)	16	20
+	2	(for state)	16	20
+	3	(for state)	16	20
+	4	(for state)	16	20
+	5	i	17	18
+	6	v	17	18
+	7	(for state)	42	47
+	8	(for state)	42	47
+	9	(for state)	42	47
+	10	i	43	46
+	11	TotalWeight	53	145
+	12	(for state)	56	62
+	13	(for state)	56	62
+	14	(for state)	56	62
+	15	(for state)	56	62
+	16	i	57	60
+	17	v	57	60
+	18	Rand	68	145
+	19	Current	69	145
+	20	SelectIndex	70	145
+	21	(for state)	73	83
+	22	(for state)	73	83
+	23	(for state)	73	83
+	24	(for state)	73	83
+	25	i	74	81
+	26	v	74	81
+	27	TipInfo	86	145
+upvalues (1) for 000001fac8e4df00:
+	0	_ENV	0	0

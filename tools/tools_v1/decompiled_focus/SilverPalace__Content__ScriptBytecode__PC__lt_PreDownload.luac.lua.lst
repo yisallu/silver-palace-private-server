@@ -1,0 +1,2167 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:0,0> (57 instructions at 0000016806fc6d70)
+0+ params, 7 slots, 1 upvalue, 6 locals, 25 constants, 22 functions
+	1	[1]	VARARGPREP	0
+	2	[4]	NEWTABLE 	0 0 0	; 0
+	3	[4]	EXTRAARG 	0
+	4	[5]	SETFIELD 	0 0 0	; "__index"
+	5	[7]	GETTABUP 	1 0 1	; _ENV "require"
+	6	[7]	LOADK    	2 2	; "StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateUtils"
+	7	[7]	CALL     	1 2 2	; 1 in 1 out
+	8	[8]	GETTABUP 	2 0 1	; _ENV "require"
+	9	[8]	LOADK    	3 3	; "StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateZipInfo"
+	10	[8]	CALL     	2 2 2	; 1 in 1 out
+	11	[9]	GETTABUP 	3 0 1	; _ENV "require"
+	12	[9]	LOADK    	4 4	; "Util/Json/dkjson"
+	13	[9]	CALL     	3 2 2	; 1 in 1 out
+	14	[13]	CLOSURE  	4 0	; 0000016806fc84f0
+	15	[11]	SETFIELD 	0 5 4	; "New"
+	16	[19]	CLOSURE  	4 1	; 0000016806fc8580
+	17	[15]	SETFIELD 	0 6 4	; "Bind"
+	18	[30]	CLOSURE  	4 2	; 0000016806fc8610
+	19	[22]	SETFIELD 	0 7 4	; "BeginVersionQuery"
+	20	[35]	CLOSURE  	4 3	; 0000016806fc8f60
+	21	[33]	SETFIELD 	0 8 4	; "ClearPendingContext"
+	22	[44]	CLOSURE  	4 4	; 0000016806fc9030
+	23	[37]	SETFIELD 	0 9 4	; "Reset"
+	24	[59]	CLOSURE  	4 5	; 0000016806fc9170
+	25	[46]	SETFIELD 	0 10 4	; "SendRequest"
+	26	[67]	CLOSURE  	4 6	; 0000016806fc9360
+	27	[61]	SETFIELD 	0 11 4	; "Request"
+	28	[158]	CLOSURE  	4 7	; 0000016806fcc2f0
+	29	[74]	SETFIELD 	0 12 4	; "HandleResponse"
+	30	[167]	CLOSURE  	4 8	; 0000016806fcc530
+	31	[185]	CLOSURE  	5 9	; 0000016806fcce30
+	32	[173]	SETFIELD 	0 13 5	; "AcceptInfo"
+	33	[213]	CLOSURE  	5 10	; 0000016806fccbf0
+	34	[191]	SETFIELD 	0 14 5	; "VerifySnapshot"
+	35	[292]	CLOSURE  	5 11	; 0000016806fcc1d0
+	36	[217]	SETFIELD 	0 15 5	; "BuildPreDownloadContext"
+	37	[303]	CLOSURE  	5 12	; 0000016806fcc9b0
+	38	[294]	SETFIELD 	0 16 5	; "RefreshPreDownloadSelection"
+	39	[329]	CLOSURE  	5 13	; 0000016806fcc890
+	40	[306]	SETFIELD 	0 17 5	; "GetLocalCheckPaksInfo"
+	41	[334]	CLOSURE  	5 14	; 0000016806fcc4a0
+	42	[383]	CLOSURE  	6 15	; 0000016806fcc020
+	43	[337]	SETFIELD 	0 18 6	; "ValidateResourceCompatibility"
+	44	[445]	CLOSURE  	6 16	; 0000016806fcc0b0
+	45	[390]	SETFIELD 	0 19 6	; "GetPreDownloadProgress"
+	46	[454]	CLOSURE  	6 17	; 0000016806fcc800
+	47	[447]	SETFIELD 	0 20 6	; "SetPhase"
+	48	[465]	CLOSURE  	6 18	; 0000016806fccda0
+	49	[456]	SETFIELD 	0 21 6	; "RefreshProgress"
+	50	[471]	CLOSURE  	6 19	; 0000016806fcc410
+	51	[467]	SETFIELD 	0 22 6	; "OnLanguageChanged"
+	52	[480]	CLOSURE  	6 20	; 0000016806fcc5c0
+	53	[473]	SETFIELD 	0 23 6	; "Fail"
+	54	[492]	CLOSURE  	6 21	; 0000016806fccad0
+	55	[482]	SETFIELD 	0 24 6	; "Finish"
+	56	[494]	RETURN   	0 2 1	; 1 out
+	57	[494]	RETURN   	6 1 1	; 0 out
+constants (25) for 0000016806fc6d70:
+	0	S	"__index"
+	1	S	"require"
+	2	S	"StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateUtils"
+	3	S	"StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateZipInfo"
+	4	S	"Util/Json/dkjson"
+	5	S	"New"
+	6	S	"Bind"
+	7	S	"BeginVersionQuery"
+	8	S	"ClearPendingContext"
+	9	S	"Reset"
+	10	S	"SendRequest"
+	11	S	"Request"
+	12	S	"HandleResponse"
+	13	S	"AcceptInfo"
+	14	S	"VerifySnapshot"
+	15	S	"BuildPreDownloadContext"
+	16	S	"RefreshPreDownloadSelection"
+	17	S	"GetLocalCheckPaksInfo"
+	18	S	"ValidateResourceCompatibility"
+	19	S	"GetPreDownloadProgress"
+	20	S	"SetPhase"
+	21	S	"RefreshProgress"
+	22	S	"OnLanguageChanged"
+	23	S	"Fail"
+	24	S	"Finish"
+locals (6) for 0000016806fc6d70:
+	0	lt_PreDownload	4	58
+	1	Utils	8	58
+	2	HotUpdateZipInfo	11	58
+	3	json	14	58
+	4	ReadVersionData	31	58
+	5	SameContent	42	58
+upvalues (1) for 0000016806fc6d70:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:11,13> (8 instructions at 0000016806fc84f0)
+0 params, 3 slots, 2 upvalues, 0 locals, 3 constants, 0 functions
+	1	[12]	GETTABUP 	0 0 0	; _ENV "setmetatable"
+	2	[12]	NEWTABLE 	1 1 0	; 0
+	3	[12]	EXTRAARG 	0
+	4	[12]	SETFIELD 	1 1 2k	; "SnapshotRetryCount" 0
+	5	[12]	GETUPVAL 	2 1	; lt_PreDownload
+	6	[12]	TAILCALL 	0 3 0	; 2 in
+	7	[12]	RETURN   	0 0 0	; all out
+	8	[13]	RETURN0  	
+constants (3) for 0000016806fc84f0:
+	0	S	"setmetatable"
+	1	S	"SnapshotRetryCount"
+	2	I	0
+locals (0) for 0000016806fc84f0:
+upvalues (2) for 0000016806fc84f0:
+	0	_ENV	0	0
+	1	lt_PreDownload	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:15,19> (5 instructions at 0000016806fc8580)
+3 params, 4 slots, 0 upvalues, 3 locals, 3 constants, 0 functions
+	1	[16]	SETFIELD 	0 0 1	; "Manager"
+	2	[17]	SETFIELD 	0 1 2	; "Downloader"
+	3	[18]	GETFIELD 	3 2 2	; "ErrorCodes"
+	4	[18]	SETFIELD 	0 2 3	; "ErrorCodes"
+	5	[19]	RETURN0  	
+constants (3) for 0000016806fc8580:
+	0	S	"Manager"
+	1	S	"Downloader"
+	2	S	"ErrorCodes"
+locals (3) for 0000016806fc8580:
+	0	self	1	6
+	1	manager	1	6
+	2	downloader	1	6
+upvalues (0) for 0000016806fc8580:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:22,30> (8 instructions at 0000016806fc8610)
+3 params, 3 slots, 0 upvalues, 3 locals, 8 constants, 0 functions
+	1	[23]	SETFIELD 	0 0 1k	; "RequestUUID" nil
+	2	[24]	SETFIELD 	0 2 1k	; "RequestKind" nil
+	3	[25]	SETFIELD 	0 3 1k	; "RequestUrl" nil
+	4	[26]	SETFIELD 	0 4 1k	; "PendingContext" nil
+	5	[27]	SETFIELD 	0 5 1k	; "FormalInfo" nil
+	6	[28]	SETFIELD 	0 6 1	; "FormalUrl"
+	7	[29]	SETFIELD 	0 7 2	; "PersistentPath"
+	8	[30]	RETURN0  	
+constants (8) for 0000016806fc8610:
+	0	S	"RequestUUID"
+	1	N	nil
+	2	S	"RequestKind"
+	3	S	"RequestUrl"
+	4	S	"PendingContext"
+	5	S	"FormalInfo"
+	6	S	"FormalUrl"
+	7	S	"PersistentPath"
+locals (3) for 0000016806fc8610:
+	0	self	1	9
+	1	formalUrl	1	9
+	2	persistentPath	1	9
+upvalues (0) for 0000016806fc8610:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:33,35> (2 instructions at 0000016806fc8f60)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[34]	SETFIELD 	0 0 1k	; "PendingContext" nil
+	2	[35]	RETURN0  	
+constants (2) for 0000016806fc8f60:
+	0	S	"PendingContext"
+	1	N	nil
+locals (1) for 0000016806fc8f60:
+	0	self	1	3
+upvalues (0) for 0000016806fc8f60:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:37,44> (7 instructions at 0000016806fc9030)
+1 param, 2 slots, 0 upvalues, 1 local, 8 constants, 0 functions
+	1	[38]	SETFIELD 	0 0 1k	; "PendingContext" nil
+	2	[39]	SETFIELD 	0 2 3k	; "SnapshotRetryCount" 0
+	3	[40]	SETFIELD 	0 4 1k	; "RequestUUID" nil
+	4	[41]	SETFIELD 	0 5 1k	; "RequestKind" nil
+	5	[42]	SETFIELD 	0 6 1k	; "RequestUrl" nil
+	6	[43]	SETFIELD 	0 7 1k	; "FormalInfo" nil
+	7	[44]	RETURN0  	
+constants (8) for 0000016806fc9030:
+	0	S	"PendingContext"
+	1	N	nil
+	2	S	"SnapshotRetryCount"
+	3	I	0
+	4	S	"RequestUUID"
+	5	S	"RequestKind"
+	6	S	"RequestUrl"
+	7	S	"FormalInfo"
+locals (1) for 0000016806fc9030:
+	0	self	1	8
+upvalues (0) for 0000016806fc9030:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:46,59> (27 instructions at 0000016806fc9170)
+3 params, 7 slots, 1 upvalue, 4 locals, 13 constants, 0 functions
+	1	[47]	SETFIELD 	0 0 1k	; "RequestUUID" nil
+	2	[48]	SETFIELD 	0 2 1k	; "RequestKind" nil
+	3	[49]	SETFIELD 	0 3 1k	; "RequestUrl" nil
+	4	[50]	GETTABUP 	3 0 4	; _ENV "UE"
+	5	[50]	GETFIELD 	3 3 5	; "UHttpExt"
+	6	[50]	GETFIELD 	3 3 6	; "Get"
+	7	[50]	CALL     	3 1 2	; 0 in 1 out
+	8	[50]	SELF     	3 3 7k	; "SendRequest"
+	9	[50]	MOVE     	5 2
+	10	[50]	LOADI    	6 10
+	11	[50]	CALL     	3 4 2	; 3 in 1 out
+	12	[51]	EQK      	3 1 1	; nil
+	13	[51]	JMP      	2	; to 16
+	14	[51]	LTI      	3 0 0
+	15	[51]	JMP      	8	; to 24
+	16	[52]	LOADK    	4 8	; "version request could not be started"
+	17	[52]	NEWTABLE 	5 2 0	; 0
+	18	[52]	EXTRAARG 	0
+	19	[53]	GETFIELD 	6 0 10	; "ErrorCodes"
+	20	[53]	GETFIELD 	6 6 11	; "PreDownloadRequestFailed"
+	21	[53]	SETFIELD 	5 9 6	; "error_code"
+	22	[53]	SETFIELD 	5 12 2	; "url"
+	23	[54]	RETURN   	4 3 0	; 2 out
+	24	[56]	SETFIELD 	0 0 3	; "RequestUUID"
+	25	[57]	SETFIELD 	0 2 1	; "RequestKind"
+	26	[58]	SETFIELD 	0 3 2	; "RequestUrl"
+	27	[59]	RETURN0  	
+constants (13) for 0000016806fc9170:
+	0	S	"RequestUUID"
+	1	N	nil
+	2	S	"RequestKind"
+	3	S	"RequestUrl"
+	4	S	"UE"
+	5	S	"UHttpExt"
+	6	S	"Get"
+	7	S	"SendRequest"
+	8	S	"version request could not be started"
+	9	S	"error_code"
+	10	S	"ErrorCodes"
+	11	S	"PreDownloadRequestFailed"
+	12	S	"url"
+locals (4) for 0000016806fc9170:
+	0	self	1	28
+	1	kind	1	28
+	2	url	1	28
+	3	uuid	12	28
+upvalues (1) for 0000016806fc9170:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:61,67> (13 instructions at 0000016806fc9360)
+2 params, 7 slots, 0 upvalues, 2 locals, 9 constants, 0 functions
+	1	[62]	SETFIELD 	0 0 1k	; "PendingContext" nil
+	2	[63]	SETFIELD 	0 2 1	; "FormalInfo"
+	3	[64]	SELF     	2 0 3k	; "SetPhase"
+	4	[64]	LOADK    	4 4	; "Querying"
+	5	[64]	CALL     	2 3 1	; 2 in 0 out
+	6	[66]	SELF     	2 0 5k	; "SendRequest"
+	7	[66]	LOADK    	4 6	; "PreDownload"
+	8	[66]	GETFIELD 	5 0 7	; "FormalUrl"
+	9	[66]	LOADK    	6 8	; "&preDownload=1"
+	10	[66]	CONCAT   	5 2
+	11	[66]	TAILCALL 	2 4 0	; 3 in
+	12	[66]	RETURN   	2 0 0	; all out
+	13	[67]	RETURN0  	
+constants (9) for 0000016806fc9360:
+	0	S	"PendingContext"
+	1	N	nil
+	2	S	"FormalInfo"
+	3	S	"SetPhase"
+	4	S	"Querying"
+	5	S	"SendRequest"
+	6	S	"PreDownload"
+	7	S	"FormalUrl"
+	8	S	"&preDownload=1"
+locals (2) for 0000016806fc9360:
+	0	self	1	14
+	1	formalInfo	1	14
+upvalues (0) for 0000016806fc9360:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:74,158> (286 instructions at 0000016806fcc2f0)
+2 params, 22 slots, 3 upvalues, 25 locals, 73 constants, 0 functions
+	1	[75]	GETFIELD 	2 0 0	; "RequestUUID"
+	2	[75]	EQK      	2 1 1	; nil
+	3	[75]	JMP      	3	; to 7
+	4	[75]	GETFIELD 	2 0 0	; "RequestUUID"
+	5	[75]	EQ       	1 2 1
+	6	[75]	JMP      	2	; to 9
+	7	[75]	LOADFALSE	2
+	8	[75]	RETURN   	2 2 0	; 1 out
+	9	[76]	GETFIELD 	2 0 2	; "RequestKind"
+	10	[77]	GETFIELD 	3 0 3	; "RequestUrl"
+	11	[78]	SETFIELD 	0 0 1k	; "RequestUUID" nil
+	12	[79]	SETFIELD 	0 2 1k	; "RequestKind" nil
+	13	[80]	SETFIELD 	0 3 1k	; "RequestUrl" nil
+	14	[81]	GETTABUP 	4 0 4	; _ENV "UE"
+	15	[81]	GETFIELD 	4 4 5	; "UHttpExt"
+	16	[81]	GETFIELD 	4 4 6	; "Get"
+	17	[81]	CALL     	4 1 2	; 0 in 1 out
+	18	[82]	SELF     	5 4 7k	; "GetState"
+	19	[82]	MOVE     	7 1
+	20	[82]	CALL     	5 3 2	; 2 in 1 out
+	21	[82]	GETTABUP 	6 0 4	; _ENV "UE"
+	22	[82]	GETFIELD 	6 6 8	; "EHttpState"
+	23	[82]	GETFIELD 	6 6 9	; "Succeeded"
+	24	[82]	EQ       	5 6 1
+	25	[82]	JMP      	36	; to 62
+	26	[83]	NEWTABLE 	5 2 0	; 0
+	27	[83]	EXTRAARG 	0
+	28	[84]	GETFIELD 	6 0 11	; "ErrorCodes"
+	29	[84]	GETFIELD 	6 6 12	; "PreDownloadRequestFailed"
+	30	[84]	SETFIELD 	5 10 6	; "error_code"
+	31	[84]	SETFIELD 	5 13 3	; "url"
+	32	[86]	GETTABUP 	6 0 14	; _ENV "_SP"
+	33	[86]	GETFIELD 	6 6 15	; "TrackSystem"
+	34	[86]	SELF     	6 6 16k	; "ActiveAppLifecycleTrack"
+	35	[86]	NEWTABLE 	8 4 0	; 0
+	36	[86]	EXTRAARG 	0
+	37	[87]	SETFIELD 	8 17 18k	; "result" 1
+	38	[87]	SETFIELD 	8 19 20k	; "message" "version request failed or timed out"
+	39	[88]	GETTABUP 	9 0 21	; _ENV "tostring"
+	40	[88]	GETFIELD 	10 5 10	; "error_code"
+	41	[88]	CALL     	9 2 2	; 1 in 1 out
+	42	[88]	SETFIELD 	8 10 9	; "error_code"
+	43	[89]	GETTABUP 	9 0 21	; _ENV "tostring"
+	44	[89]	MOVE     	10 1
+	45	[89]	CALL     	9 2 2	; 1 in 1 out
+	46	[89]	SETFIELD 	8 22 9	; "request_id"
+	47	[89]	EQK      	2 24 0	; "PreDownload"
+	48	[89]	JMP      	3	; to 52
+	49	[89]	LOADK    	9 25	; "predownload"
+	50	[89]	TEST     	9 1
+	51	[89]	JMP      	1	; to 53
+	52	[89]	LOADK    	9 26	; "verify_formal"
+	53	[89]	SETFIELD 	8 23 9	; "request_kind"
+	54	[90]	SETFIELD 	8 13 3	; "url"
+	55	[91]	LOADI    	9 105
+	56	[86]	CALL     	6 4 1	; 3 in 0 out
+	57	[92]	LOADTRUE 	6
+	58	[92]	LOADK    	7 27	; "Failed"
+	59	[92]	LOADK    	8 20	; "version request failed or timed out"
+	60	[92]	MOVE     	9 5
+	61	[92]	RETURN   	6 5 0	; 4 out
+	62	[94]	GETTABUP 	5 1 28	; json "decode"
+	63	[94]	SELF     	6 4 29k	; "GetResponseContent"
+	64	[94]	MOVE     	8 1
+	65	[94]	CALL     	6 3 2	; 2 in 1 out
+	66	[94]	LOADI    	7 1
+	67	[94]	GETTABUP 	8 1 30	; json "null"
+	68	[94]	CALL     	5 4 2	; 3 in 1 out
+	69	[95]	GETTABUP 	6 2 31	; Utils "GetVersionResponseTrackData"
+	70	[95]	MOVE     	7 5
+	71	[95]	CALL     	6 2 2	; 1 in 1 out
+	72	[96]	SETFIELD 	6 13 3	; "url"
+	73	[97]	EQK      	2 24 0	; "PreDownload"
+	74	[97]	JMP      	4	; to 79
+	75	[97]	GETFIELD 	7 0 11	; "ErrorCodes"
+	76	[97]	GETFIELD 	7 7 32	; "PreDownloadResponseInvalid"
+	77	[97]	TEST     	7 1
+	78	[97]	JMP      	2	; to 81
+	79	[97]	GETFIELD 	7 0 11	; "ErrorCodes"
+	80	[97]	GETFIELD 	7 7 33	; "FormalVerificationFailed"
+	81	[97]	SETFIELD 	6 10 7	; "error_code"
+	82	[98]	GETFIELD 	7 6 34	; "req_result"
+	83	[98]	EQK      	7 27 1	; "Failed"
+	84	[98]	JMP      	1	; to 86
+	85	[98]	LFALSESKIP	7
+	86	[98]	LOADTRUE 	7
+	87	[99]	TEST     	7 0
+	88	[99]	JMP      	8	; to 97
+	89	[99]	GETFIELD 	8 6 35	; "raw_error_code"
+	90	[99]	TEST     	8 0
+	91	[99]	JMP      	5	; to 97
+	92	[99]	GETFIELD 	8 6 35	; "raw_error_code"
+	93	[99]	EQK      	8 36 1	; "NotInCdnWhitelist"
+	94	[99]	JMP      	2	; to 97
+	95	[100]	GETFIELD 	8 6 35	; "raw_error_code"
+	96	[100]	SETFIELD 	6 10 8	; "error_code"
+	97	[102]	GETTABUP 	8 0 14	; _ENV "_SP"
+	98	[102]	GETFIELD 	8 8 37	; "Logger"
+	99	[102]	GETFIELD 	8 8 38	; "Log"
+	100	[102]	LOADK    	9 39	; "PreDownload: response UUID:"
+	101	[102]	GETTABUP 	10 0 21	; _ENV "tostring"
+	102	[102]	MOVE     	11 1
+	103	[102]	CALL     	10 2 2	; 1 in 1 out
+	104	[103]	LOADK    	11 40	; ", Version:"
+	105	[103]	GETTABUP 	12 2 41	; Utils "BuildRedactedVersionInfoLog"
+	106	[103]	MOVE     	13 5
+	107	[103]	CALL     	12 2 2	; 1 in 1 out
+	108	[103]	CONCAT   	9 4
+	109	[102]	CALL     	8 2 1	; 1 in 0 out
+	110	[104]	GETTABUP 	8 2 31	; Utils "GetVersionResponseTrackData"
+	111	[104]	MOVE     	9 5
+	112	[104]	CALL     	8 2 2	; 1 in 1 out
+	113	[105]	LOADI    	9 0
+	114	[105]	SETFIELD 	8 19 42k	; "message" "Success"
+	115	[105]	SETFIELD 	8 17 9	; "result"
+	116	[106]	GETTABUP 	9 0 21	; _ENV "tostring"
+	117	[106]	MOVE     	10 1
+	118	[106]	CALL     	9 2 2	; 1 in 1 out
+	119	[106]	SETFIELD 	8 22 9	; "request_id"
+	120	[107]	EQK      	2 24 0	; "PreDownload"
+	121	[107]	JMP      	3	; to 125
+	122	[107]	LOADK    	9 25	; "predownload"
+	123	[107]	TEST     	9 1
+	124	[107]	JMP      	1	; to 126
+	125	[107]	LOADK    	9 26	; "verify_formal"
+	126	[107]	SETFIELD 	8 23 9	; "request_kind"
+	127	[108]	GETFIELD 	9 8 35	; "raw_error_code"
+	128	[108]	EQK      	9 1 1	; nil
+	129	[108]	JMP      	4	; to 134
+	130	[108]	GETTABUP 	9 0 21	; _ENV "tostring"
+	131	[108]	GETFIELD 	10 8 35	; "raw_error_code"
+	132	[108]	CALL     	9 2 2	; 1 in 1 out
+	133	[108]	SETFIELD 	8 35 9	; "raw_error_code"
+	134	[109]	GETTABUP 	9 0 14	; _ENV "_SP"
+	135	[109]	GETFIELD 	9 9 15	; "TrackSystem"
+	136	[109]	SELF     	9 9 16k	; "ActiveAppLifecycleTrack"
+	137	[109]	MOVE     	11 8
+	138	[109]	LOADI    	12 105
+	139	[109]	CALL     	9 4 1	; 3 in 0 out
+	140	[111]	TEST     	7 1
+	141	[111]	JMP      	1	; to 143
+	142	[111]	SETFIELD 	6 35 1k	; "raw_error_code" nil
+	143	[112]	GETTABUP 	9 0 43	; _ENV "type"
+	144	[112]	MOVE     	10 5
+	145	[112]	CALL     	9 2 2	; 1 in 1 out
+	146	[112]	EQK      	9 44 1	; "table"
+	147	[112]	JMP      	5	; to 153
+	148	[113]	LOADTRUE 	9
+	149	[113]	LOADK    	10 27	; "Failed"
+	150	[113]	LOADK    	11 45	; "invalid version response"
+	151	[113]	MOVE     	12 6
+	152	[113]	RETURN   	9 5 0	; 4 out
+	153	[115]	GETTABUP 	9 0 43	; _ENV "type"
+	154	[115]	GETFIELD 	10 5 46	; "Data"
+	155	[115]	CALL     	9 2 2	; 1 in 1 out
+	156	[115]	EQK      	9 44 0	; "table"
+	157	[115]	JMP      	17	; to 175
+	158	[115]	GETFIELD 	9 5 46	; "Data"
+	159	[115]	GETTABUP 	10 1 30	; json "null"
+	160	[115]	EQ       	9 10 1
+	161	[115]	JMP      	13	; to 175
+	162	[115]	GETTABUP 	9 2 47	; Utils "IsCdnWhitelistBlocked"
+	163	[115]	MOVE     	10 5
+	164	[115]	CALL     	9 2 2	; 1 in 1 out
+	165	[115]	TEST     	9 0
+	166	[115]	JMP      	8	; to 175
+	167	[116]	SETFIELD 	6 10 36k	; "error_code" "NotInCdnWhitelist"
+	168	[117]	GETFIELD 	9 5 48	; "ErrorCode"
+	169	[117]	SETFIELD 	6 35 9	; "raw_error_code"
+	170	[118]	LOADTRUE 	9
+	171	[118]	LOADK    	10 27	; "Failed"
+	172	[118]	LOADK    	11 49	; "CDN whitelist blocked"
+	173	[118]	MOVE     	12 6
+	174	[118]	RETURN   	9 5 0	; 4 out
+	175	[120]	GETFIELD 	9 5 48	; "ErrorCode"
+	176	[120]	EQK      	9 36 0	; "NotInCdnWhitelist"
+	177	[120]	JMP      	5	; to 183
+	178	[121]	GETTABUP 	9 0 14	; _ENV "_SP"
+	179	[121]	GETFIELD 	9 9 37	; "Logger"
+	180	[121]	GETFIELD 	9 9 50	; "LogError"
+	181	[121]	LOADK    	10 51	; "PreDownload: inconsistent CDN whitelist response"
+	182	[121]	CALL     	9 2 1	; 1 in 0 out
+	183	[123]	EQK      	2 24 0	; "PreDownload"
+	184	[123]	JMP      	37	; to 222
+	185	[124]	SELF     	9 0 52k	; "AcceptInfo"
+	186	[124]	MOVE     	11 5
+	187	[124]	GETFIELD 	12 0 53	; "FormalInfo"
+	188	[124]	NEWTABLE 	13 2 0	; 0
+	189	[124]	EXTRAARG 	0
+	190	[125]	GETFIELD 	14 0 55	; "PersistentPath"
+	191	[125]	SETFIELD 	13 54 14	; "persistentPath"
+	192	[125]	GETFIELD 	14 0 57	; "Manager"
+	193	[125]	GETFIELD 	14 14 58	; "MultiLanguage"
+	194	[125]	SETFIELD 	13 56 14	; "multiLanguage"
+	195	[124]	CALL     	9 5 4	; 4 in 3 out
+	196	[127]	TEST     	9 1
+	197	[127]	JMP      	8	; to 206
+	198	[128]	TEST     	7 1
+	199	[128]	JMP      	1	; to 201
+	200	[128]	SETFIELD 	6 10 11	; "error_code"
+	201	[129]	LOADTRUE 	12
+	202	[129]	LOADK    	13 27	; "Failed"
+	203	[129]	MOVE     	14 10
+	204	[129]	MOVE     	15 6
+	205	[129]	RETURN   	12 5 0	; 4 out
+	206	[131]	LOADNIL  	12 0	; 1 out
+	207	[132]	SELF     	13 0 59k	; "SendRequest"
+	208	[132]	LOADK    	15 60	; "VerifyFormal"
+	209	[132]	GETFIELD 	16 0 61	; "FormalUrl"
+	210	[132]	CALL     	13 4 3	; 3 in 2 out
+	211	[132]	MOVE     	12 14
+	212	[132]	MOVE     	10 13
+	213	[133]	TEST     	10 0
+	214	[133]	JMP      	5	; to 220
+	215	[133]	LOADTRUE 	13
+	216	[133]	LOADK    	14 27	; "Failed"
+	217	[133]	MOVE     	15 10
+	218	[133]	MOVE     	16 12
+	219	[133]	RETURN   	13 5 0	; 4 out
+	220	[134]	LOADTRUE 	13
+	221	[134]	RETURN   	13 2 0	; 1 out
+	222	[136]	SELF     	9 0 62k	; "VerifySnapshot"
+	223	[136]	MOVE     	11 5
+	224	[136]	GETFIELD 	12 0 53	; "FormalInfo"
+	225	[136]	CALL     	9 4 4	; 3 in 3 out
+	226	[137]	EQK      	9 63 0	; "Ready"
+	227	[137]	JMP      	44	; to 272
+	228	[138]	GETFIELD 	12 0 57	; "Manager"
+	229	[138]	GETFIELD 	12 12 64	; "PreDownloadContext"
+	230	[139]	TEST     	12 0
+	231	[139]	JMP      	32	; to 264
+	232	[139]	GETFIELD 	13 12 65	; "version"
+	233	[139]	GETFIELD 	14 10 65	; "version"
+	234	[139]	EQ       	13 14 0
+	235	[139]	JMP      	28	; to 264
+	236	[141]	NEWTABLE 	13 0 0	; 0
+	237	[141]	EXTRAARG 	0
+	238	[141]	SETFIELD 	10 66 13	; "DownloadProgressZips"
+	239	[142]	GETTABUP 	13 0 67	; _ENV "pairs"
+	240	[142]	GETFIELD 	14 12 66	; "DownloadProgressZips"
+	241	[142]	TEST     	14 1
+	242	[142]	JMP      	2	; to 245
+	243	[142]	NEWTABLE 	14 0 0	; 0
+	244	[142]	EXTRAARG 	0
+	245	[142]	CALL     	13 2 5	; 1 in 4 out
+	246	[142]	TFORPREP 	13 14	; to 261
+	247	[143]	GETFIELD 	19 10 68	; "ZipsInfo"
+	248	[143]	GETTABLE 	19 19 17
+	249	[144]	TEST     	19 0
+	250	[144]	JMP      	10	; to 261
+	251	[144]	GETFIELD 	20 19 69	; "size"
+	252	[144]	GETFIELD 	21 18 69	; "size"
+	253	[144]	EQ       	20 21 0
+	254	[144]	JMP      	6	; to 261
+	255	[144]	GETFIELD 	20 19 70	; "fullMD5"
+	256	[144]	GETFIELD 	21 18 70	; "fullMD5"
+	257	[144]	EQ       	20 21 0
+	258	[144]	JMP      	2	; to 261
+	259	[145]	GETFIELD 	20 10 66	; "DownloadProgressZips"
+	260	[145]	SETTABLE 	20 17 18
+	261	[142]	TFORCALL 	13 2
+	262	[142]	TFORLOOP 	13 16	; to 247
+	263	[147]	CLOSE    	13
+	264	[149]	GETFIELD 	13 0 57	; "Manager"
+	265	[149]	SETFIELD 	13 64 10	; "PreDownloadContext"
+	266	[150]	SELF     	13 0 71k	; "SetPhase"
+	267	[150]	LOADK    	15 72	; "Checking"
+	268	[150]	CALL     	13 3 1	; 2 in 0 out
+	269	[151]	LOADTRUE 	13
+	270	[151]	MOVE     	14 9
+	271	[151]	RETURN   	13 3 0	; 2 out
+	272	[153]	EQK      	9 27 0	; "Failed"
+	273	[153]	JMP      	8	; to 282
+	274	[154]	TEST     	7 1
+	275	[154]	JMP      	1	; to 277
+	276	[154]	SETFIELD 	6 10 11	; "error_code"
+	277	[155]	LOADTRUE 	12
+	278	[155]	MOVE     	13 9
+	279	[155]	MOVE     	14 10
+	280	[155]	MOVE     	15 6
+	281	[155]	RETURN   	12 5 0	; 4 out
+	282	[157]	LOADTRUE 	12
+	283	[157]	MOVE     	13 9
+	284	[157]	MOVE     	14 10
+	285	[157]	RETURN   	12 4 0	; 3 out
+	286	[158]	RETURN   	12 1 0	; 0 out
+constants (73) for 0000016806fcc2f0:
+	0	S	"RequestUUID"
+	1	N	nil
+	2	S	"RequestKind"
+	3	S	"RequestUrl"
+	4	S	"UE"
+	5	S	"UHttpExt"
+	6	S	"Get"
+	7	S	"GetState"
+	8	S	"EHttpState"
+	9	S	"Succeeded"
+	10	S	"error_code"
+	11	S	"ErrorCodes"
+	12	S	"PreDownloadRequestFailed"
+	13	S	"url"
+	14	S	"_SP"
+	15	S	"TrackSystem"
+	16	S	"ActiveAppLifecycleTrack"
+	17	S	"result"
+	18	I	1
+	19	S	"message"
+	20	S	"version request failed or timed out"
+	21	S	"tostring"
+	22	S	"request_id"
+	23	S	"request_kind"
+	24	S	"PreDownload"
+	25	S	"predownload"
+	26	S	"verify_formal"
+	27	S	"Failed"
+	28	S	"decode"
+	29	S	"GetResponseContent"
+	30	S	"null"
+	31	S	"GetVersionResponseTrackData"
+	32	S	"PreDownloadResponseInvalid"
+	33	S	"FormalVerificationFailed"
+	34	S	"req_result"
+	35	S	"raw_error_code"
+	36	S	"NotInCdnWhitelist"
+	37	S	"Logger"
+	38	S	"Log"
+	39	S	"PreDownload: response UUID:"
+	40	S	", Version:"
+	41	S	"BuildRedactedVersionInfoLog"
+	42	S	"Success"
+	43	S	"type"
+	44	S	"table"
+	45	S	"invalid version response"
+	46	S	"Data"
+	47	S	"IsCdnWhitelistBlocked"
+	48	S	"ErrorCode"
+	49	S	"CDN whitelist blocked"
+	50	S	"LogError"
+	51	S	"PreDownload: inconsistent CDN whitelist response"
+	52	S	"AcceptInfo"
+	53	S	"FormalInfo"
+	54	S	"persistentPath"
+	55	S	"PersistentPath"
+	56	S	"multiLanguage"
+	57	S	"Manager"
+	58	S	"MultiLanguage"
+	59	S	"SendRequest"
+	60	S	"VerifyFormal"
+	61	S	"FormalUrl"
+	62	S	"VerifySnapshot"
+	63	S	"Ready"
+	64	S	"PreDownloadContext"
+	65	S	"version"
+	66	S	"DownloadProgressZips"
+	67	S	"pairs"
+	68	S	"ZipsInfo"
+	69	S	"size"
+	70	S	"fullMD5"
+	71	S	"SetPhase"
+	72	S	"Checking"
+locals (25) for 0000016806fcc2f0:
+	0	self	1	287
+	1	uuid	1	287
+	2	kind	10	287
+	3	requestUrl	11	287
+	4	http	18	287
+	5	errorInfo	32	62
+	6	data	69	287
+	7	errorInfo	72	287
+	8	responseFailed	87	287
+	9	trackData	113	287
+	10	accepted	196	222
+	11	reason	196	222
+	12	errorCode	196	222
+	13	requestError	207	222
+	14	outcome	226	287
+	15	result	226	287
+	16	errorCode	226	287
+	17	previous	230	272
+	18	(for state)	246	263
+	19	(for state)	246	263
+	20	(for state)	246	263
+	21	(for state)	246	263
+	22	path	247	261
+	23	entry	247	261
+	24	zip	249	261
+upvalues (3) for 0000016806fcc2f0:
+	0	_ENV	0	0
+	1	json	1	3
+	2	Utils	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:160,167> (36 instructions at 0000016806fcc530)
+1 param, 3 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[161]	GETTABUP 	1 0 0	; _ENV "type"
+	2	[161]	MOVE     	2 0
+	3	[161]	CALL     	1 2 2	; 1 in 1 out
+	4	[161]	EQK      	1 1 0	; "table"
+	5	[161]	JMP      	25	; to 31
+	6	[161]	GETFIELD 	1 0 2	; "ReqResult"
+	7	[161]	EQK      	1 3 0	; "OK"
+	8	[161]	JMP      	22	; to 31
+	9	[161]	GETTABUP 	1 0 0	; _ENV "type"
+	10	[161]	GETFIELD 	2 0 4	; "Data"
+	11	[161]	CALL     	1 2 2	; 1 in 1 out
+	12	[161]	EQK      	1 1 0	; "table"
+	13	[161]	JMP      	17	; to 31
+	14	[162]	GETFIELD 	1 0 4	; "Data"
+	15	[162]	LEN      	1 1
+	16	[162]	EQI      	1 1 0
+	17	[162]	JMP      	13	; to 31
+	18	[162]	GETTABUP 	1 0 0	; _ENV "type"
+	19	[162]	GETFIELD 	2 0 4	; "Data"
+	20	[162]	GETI     	2 2 1
+	21	[162]	CALL     	1 2 2	; 1 in 1 out
+	22	[162]	EQK      	1 1 0	; "table"
+	23	[162]	JMP      	7	; to 31
+	24	[163]	GETTABUP 	1 0 0	; _ENV "type"
+	25	[163]	GETFIELD 	2 0 4	; "Data"
+	26	[163]	GETI     	2 2 1
+	27	[163]	GETFIELD 	2 2 5	; "ver"
+	28	[163]	CALL     	1 2 2	; 1 in 1 out
+	29	[163]	EQK      	1 6 1	; "string"
+	30	[163]	JMP      	2	; to 33
+	31	[164]	LOADNIL  	1 0	; 1 out
+	32	[164]	RETURN1  	1
+	33	[166]	GETFIELD 	1 0 4	; "Data"
+	34	[166]	GETI     	1 1 1
+	35	[166]	RETURN1  	1
+	36	[167]	RETURN0  	
+constants (7) for 0000016806fcc530:
+	0	S	"type"
+	1	S	"table"
+	2	S	"ReqResult"
+	3	S	"OK"
+	4	S	"Data"
+	5	S	"ver"
+	6	S	"string"
+locals (1) for 0000016806fcc530:
+	0	data	1	37
+upvalues (1) for 0000016806fcc530:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:173,185> (41 instructions at 0000016806fcce30)
+4 params, 11 slots, 2 upvalues, 8 locals, 10 constants, 0 functions
+	1	[174]	SETFIELD 	0 0 1k	; "PendingContext" nil
+	2	[175]	GETUPVAL 	4 0	; ReadVersionData
+	3	[175]	MOVE     	5 1
+	4	[175]	CALL     	4 2 2	; 1 in 1 out
+	5	[176]	TEST     	4 1
+	6	[176]	JMP      	5	; to 12
+	7	[176]	LOADFALSE	5
+	8	[176]	LOADK    	6 2	; "invalid predownload response"
+	9	[176]	GETFIELD 	7 0 3	; "ErrorCodes"
+	10	[176]	GETFIELD 	7 7 4	; "PreDownloadResponseInvalid"
+	11	[176]	RETURN   	5 4 0	; 3 out
+	12	[177]	GETTABUP 	5 1 5	; lt_PreDownload "BuildPreDownloadContext"
+	13	[177]	MOVE     	6 4
+	14	[178]	GETFIELD 	7 3 6	; "persistentPath"
+	15	[178]	GETFIELD 	8 3 7	; "multiLanguage"
+	16	[177]	CALL     	5 4 3	; 3 in 2 out
+	17	[179]	TEST     	5 1
+	18	[179]	JMP      	5	; to 24
+	19	[179]	LOADFALSE	7
+	20	[179]	MOVE     	8 6
+	21	[179]	GETFIELD 	9 0 3	; "ErrorCodes"
+	22	[179]	GETFIELD 	9 9 4	; "PreDownloadResponseInvalid"
+	23	[179]	RETURN   	7 4 0	; 3 out
+	24	[180]	LOADNIL  	7 0	; 1 out
+	25	[181]	GETTABUP 	8 1 8	; lt_PreDownload "ValidateResourceCompatibility"
+	26	[181]	MOVE     	9 2
+	27	[181]	MOVE     	10 4
+	28	[181]	CALL     	8 3 3	; 2 in 2 out
+	29	[181]	MOVE     	6 9
+	30	[181]	MOVE     	7 8
+	31	[182]	TEST     	7 1
+	32	[182]	JMP      	5	; to 38
+	33	[182]	LOADFALSE	8
+	34	[182]	MOVE     	9 6
+	35	[182]	GETFIELD 	10 0 3	; "ErrorCodes"
+	36	[182]	GETFIELD 	10 10 9	; "PreDownloadCompatibilityFailed"
+	37	[182]	RETURN   	8 4 0	; 3 out
+	38	[183]	SETFIELD 	0 0 5	; "PendingContext"
+	39	[184]	LOADTRUE 	8
+	40	[184]	RETURN1  	8
+	41	[185]	RETURN0  	
+constants (10) for 0000016806fcce30:
+	0	S	"PendingContext"
+	1	N	nil
+	2	S	"invalid predownload response"
+	3	S	"ErrorCodes"
+	4	S	"PreDownloadResponseInvalid"
+	5	S	"BuildPreDownloadContext"
+	6	S	"persistentPath"
+	7	S	"multiLanguage"
+	8	S	"ValidateResourceCompatibility"
+	9	S	"PreDownloadCompatibilityFailed"
+locals (8) for 0000016806fcce30:
+	0	self	1	42
+	1	data	1	42
+	2	formalInfo	1	42
+	3	options	1	42
+	4	info	5	42
+	5	context	17	42
+	6	reason	17	42
+	7	valid	25	42
+upvalues (2) for 0000016806fcce30:
+	0	ReadVersionData	1	4
+	1	lt_PreDownload	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:191,213> (59 instructions at 0000016806fccbf0)
+3 params, 8 slots, 1 upvalue, 5 locals, 18 constants, 0 functions
+	1	[192]	GETUPVAL 	3 0	; ReadVersionData
+	2	[192]	MOVE     	4 1
+	3	[192]	CALL     	3 2 2	; 1 in 1 out
+	4	[193]	TEST     	3 1
+	5	[193]	JMP      	7	; to 13
+	6	[194]	SELF     	4 0 0k	; "ClearPendingContext"
+	7	[194]	CALL     	4 2 1	; 1 in 0 out
+	8	[195]	LOADK    	4 1	; "Failed"
+	9	[195]	LOADK    	5 2	; "invalid formal version verification response"
+	10	[195]	GETFIELD 	6 0 3	; "ErrorCodes"
+	11	[195]	GETFIELD 	6 6 4	; "FormalVerificationFailed"
+	12	[195]	RETURN   	4 4 0	; 3 out
+	13	[197]	GETFIELD 	4 3 5	; "ver"
+	14	[197]	GETFIELD 	5 2 5	; "ver"
+	15	[197]	EQ       	4 5 0
+	16	[197]	JMP      	12	; to 29
+	17	[197]	GETFIELD 	4 3 6	; "hasPreDownload"
+	18	[197]	GETFIELD 	5 2 6	; "hasPreDownload"
+	19	[197]	EQ       	4 5 0
+	20	[197]	JMP      	8	; to 29
+	21	[198]	GETFIELD 	4 3 7	; "audit"
+	22	[198]	GETFIELD 	5 2 7	; "audit"
+	23	[198]	EQ       	4 5 0
+	24	[198]	JMP      	4	; to 29
+	25	[198]	GETFIELD 	4 3 8	; "hot_update"
+	26	[198]	GETFIELD 	5 2 8	; "hot_update"
+	27	[198]	EQ       	4 5 1
+	28	[198]	JMP      	16	; to 45
+	29	[199]	SELF     	4 0 0k	; "ClearPendingContext"
+	30	[199]	CALL     	4 2 1	; 1 in 0 out
+	31	[200]	GETFIELD 	4 0 9	; "SnapshotRetryCount"
+	32	[200]	ADDI     	4 4 1
+	33	[200]	MMBINI   	4 1 6 0	; __add
+	34	[200]	SETFIELD 	0 9 4	; "SnapshotRetryCount"
+	35	[201]	GETFIELD 	4 0 9	; "SnapshotRetryCount"
+	36	[201]	GTI      	4 3 0
+	37	[201]	JMP      	5	; to 43
+	38	[202]	LOADK    	4 1	; "Failed"
+	39	[202]	LOADK    	5 10	; "release state kept changing"
+	40	[202]	GETFIELD 	6 0 3	; "ErrorCodes"
+	41	[202]	GETFIELD 	6 6 11	; "ReleaseStateChanging"
+	42	[202]	RETURN   	4 4 0	; 3 out
+	43	[204]	LOADK    	4 12	; "Requery"
+	44	[204]	RETURN1  	4
+	45	[206]	GETFIELD 	4 0 13	; "PendingContext"
+	46	[207]	SELF     	5 0 0k	; "ClearPendingContext"
+	47	[207]	CALL     	5 2 1	; 1 in 0 out
+	48	[208]	TEST     	4 1
+	49	[208]	JMP      	5	; to 55
+	50	[209]	LOADK    	5 1	; "Failed"
+	51	[209]	LOADK    	6 14	; "predownload context is unavailable"
+	52	[209]	GETFIELD 	7 0 3	; "ErrorCodes"
+	53	[209]	GETFIELD 	7 7 15	; "PreDownloadContextMissing"
+	54	[209]	RETURN   	5 4 0	; 3 out
+	55	[211]	SETFIELD 	0 9 16k	; "SnapshotRetryCount" 0
+	56	[212]	LOADK    	5 17	; "Ready"
+	57	[212]	MOVE     	6 4
+	58	[212]	RETURN   	5 3 0	; 2 out
+	59	[213]	RETURN0  	
+constants (18) for 0000016806fccbf0:
+	0	S	"ClearPendingContext"
+	1	S	"Failed"
+	2	S	"invalid formal version verification response"
+	3	S	"ErrorCodes"
+	4	S	"FormalVerificationFailed"
+	5	S	"ver"
+	6	S	"hasPreDownload"
+	7	S	"audit"
+	8	S	"hot_update"
+	9	S	"SnapshotRetryCount"
+	10	S	"release state kept changing"
+	11	S	"ReleaseStateChanging"
+	12	S	"Requery"
+	13	S	"PendingContext"
+	14	S	"predownload context is unavailable"
+	15	S	"PreDownloadContextMissing"
+	16	I	0
+	17	S	"Ready"
+locals (5) for 0000016806fccbf0:
+	0	self	1	60
+	1	data	1	60
+	2	formalInfo	1	60
+	3	info	4	60
+	4	context	46	60
+upvalues (1) for 0000016806fccbf0:
+	0	ReadVersionData	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:217,292> (277 instructions at 0000016806fcc1d0)
+3 params, 25 slots, 3 upvalues, 30 locals, 68 constants, 0 functions
+	1	[218]	GETTABUP 	3 0 0	; _ENV "type"
+	2	[218]	MOVE     	4 0
+	3	[218]	CALL     	3 2 2	; 1 in 1 out
+	4	[218]	EQK      	3 1 0	; "table"
+	5	[218]	JMP      	29	; to 35
+	6	[218]	GETTABUP 	3 0 0	; _ENV "type"
+	7	[218]	GETFIELD 	4 0 2	; "ver"
+	8	[218]	CALL     	3 2 2	; 1 in 1 out
+	9	[218]	EQK      	3 3 0	; "string"
+	10	[218]	JMP      	24	; to 35
+	11	[219]	GETFIELD 	3 0 2	; "ver"
+	12	[219]	SELF     	3 3 4k	; "match"
+	13	[219]	LOADK    	5 5	; "^%d+%.%d+%.%d+%.%d+$"
+	14	[219]	CALL     	3 3 2	; 2 in 1 out
+	15	[220]	TEST     	3 0
+	16	[220]	JMP      	18	; to 35
+	17	[220]	GETTABUP 	3 0 0	; _ENV "type"
+	18	[220]	GETFIELD 	4 0 6	; "addr"
+	19	[220]	CALL     	3 2 2	; 1 in 1 out
+	20	[220]	EQK      	3 3 0	; "string"
+	21	[220]	JMP      	13	; to 35
+	22	[220]	GETFIELD 	3 0 6	; "addr"
+	23	[220]	EQK      	3 7 1	; ""
+	24	[220]	JMP      	10	; to 35
+	25	[221]	GETTABUP 	3 0 0	; _ENV "type"
+	26	[221]	GETFIELD 	4 0 8	; "fileinfo"
+	27	[221]	CALL     	3 2 2	; 1 in 1 out
+	28	[221]	EQK      	3 1 0	; "table"
+	29	[221]	JMP      	5	; to 35
+	30	[221]	GETTABUP 	3 0 9	; _ENV "next"
+	31	[221]	GETFIELD 	4 0 8	; "fileinfo"
+	32	[221]	CALL     	3 2 2	; 1 in 1 out
+	33	[221]	EQK      	3 10 0	; nil
+	34	[221]	JMP      	3	; to 38
+	35	[222]	LOADNIL  	3 0	; 1 out
+	36	[222]	LOADK    	4 11	; "invalid predownload version information"
+	37	[222]	RETURN   	3 3 0	; 2 out
+	38	[224]	GETTABUP 	3 1 12	; HotUpdateZipInfo "ParseMembership"
+	39	[224]	GETFIELD 	4 0 13	; "zipinfo"
+	40	[224]	CALL     	3 2 3	; 1 in 2 out
+	41	[225]	EQK      	3 10 0	; nil
+	42	[225]	JMP      	3	; to 46
+	43	[226]	LOADNIL  	5 0	; 1 out
+	44	[226]	MOVE     	6 4
+	45	[226]	RETURN   	5 3 0	; 2 out
+	46	[229]	GETTABUP 	5 0 14	; _ENV "setmetatable"
+	47	[229]	NEWTABLE 	6 4 0	; 0
+	48	[229]	EXTRAARG 	0
+	49	[230]	NEWTABLE 	7 0 0	; 0
+	50	[230]	EXTRAARG 	0
+	51	[230]	SETFIELD 	6 15 7	; "TagMap"
+	52	[231]	GETFIELD 	7 2 16	; "TextLanguageType"
+	53	[231]	SETFIELD 	6 16 7	; "TextLanguageType"
+	54	[232]	GETFIELD 	7 2 17	; "AudioLanguageType"
+	55	[232]	SETFIELD 	6 17 7	; "AudioLanguageType"
+	56	[233]	GETFIELD 	7 2 18	; "ChapterLanguageType"
+	57	[233]	SETFIELD 	6 18 7	; "ChapterLanguageType"
+	58	[234]	GETFIELD 	7 2 19	; "ChapterNumbers"
+	59	[234]	SETFIELD 	6 19 7	; "ChapterNumbers"
+	60	[235]	NEWTABLE 	7 1 0	; 0
+	61	[235]	EXTRAARG 	0
+	62	[235]	SETFIELD 	7 20 2	; "__index"
+	63	[229]	CALL     	5 3 2	; 2 in 1 out
+	64	[236]	NEWTABLE 	6 0 0	; 0
+	65	[236]	EXTRAARG 	0
+	66	[236]	NEWTABLE 	7 0 0	; 0
+	67	[236]	EXTRAARG 	0
+	68	[236]	NEWTABLE 	8 0 0	; 0
+	69	[236]	EXTRAARG 	0
+	70	[237]	GETTABUP 	9 0 21	; _ENV "pairs"
+	71	[237]	GETFIELD 	10 0 8	; "fileinfo"
+	72	[237]	CALL     	9 2 5	; 1 in 4 out
+	73	[237]	TFORPREP 	9 148	; to 222
+	74	[238]	GETTABUP 	15 0 0	; _ENV "type"
+	75	[238]	MOVE     	16 14
+	76	[238]	CALL     	15 2 2	; 1 in 1 out
+	77	[238]	EQK      	15 1 1	; "table"
+	78	[238]	JMP      	3	; to 82
+	79	[239]	LOADNIL  	15 0	; 1 out
+	80	[239]	LOADK    	16 22	; "invalid predownload fileinfo entry"
+	81	[239]	RETURN   	15 3 0	; 2 out
+	82	[241]	GETFIELD 	15 14 23	; "filename"
+	83	[242]	GETTABUP 	16 0 0	; _ENV "type"
+	84	[242]	MOVE     	17 15
+	85	[242]	CALL     	16 2 2	; 1 in 1 out
+	86	[242]	EQK      	16 3 0	; "string"
+	87	[242]	JMP      	7	; to 95
+	88	[242]	EQK      	15 7 1	; ""
+	89	[242]	JMP      	5	; to 95
+	90	[242]	SELF     	16 15 24k	; "find"
+	91	[242]	LOADK    	18 25	; "[/\\]"
+	92	[242]	CALL     	16 3 2	; 2 in 1 out
+	93	[242]	TEST     	16 0
+	94	[242]	JMP      	3	; to 98
+	95	[243]	LOADNIL  	16 0	; 1 out
+	96	[243]	LOADK    	17 26	; "invalid predownload filename"
+	97	[243]	RETURN   	16 3 0	; 2 out
+	98	[245]	SELF     	16 15 27k	; "lower"
+	99	[245]	CALL     	16 2 2	; 1 in 1 out
+	100	[245]	GETTABLE 	16 7 16
+	101	[245]	TEST     	16 0
+	102	[245]	JMP      	5	; to 108
+	103	[246]	LOADNIL  	16 0	; 1 out
+	104	[246]	LOADK    	17 28	; "repeated predownload filename: "
+	105	[246]	MOVE     	18 15
+	106	[246]	CONCAT   	17 2
+	107	[246]	RETURN   	16 3 0	; 2 out
+	108	[248]	SELF     	16 15 27k	; "lower"
+	109	[248]	CALL     	16 2 2	; 1 in 1 out
+	110	[248]	SETTABLE 	7 16 29k	; true
+	111	[249]	SELF     	16 15 4k	; "match"
+	112	[249]	LOADK    	18 30	; "^(.*)%.([^.]+)$"
+	113	[249]	CALL     	16 3 3	; 2 in 2 out
+	114	[250]	TEST     	17 0
+	115	[250]	JMP      	3	; to 119
+	116	[250]	SELF     	18 17 27k	; "lower"
+	117	[250]	CALL     	18 2 2	; 1 in 1 out
+	118	[250]	MOVE     	17 18
+	119	[251]	EQK      	17 31 1	; "pak"
+	120	[251]	JMP      	4	; to 125
+	121	[251]	EQK      	17 32 1	; "utoc"
+	122	[251]	JMP      	2	; to 125
+	123	[251]	EQK      	17 33 0	; "ucas"
+	124	[251]	JMP      	14	; to 139
+	125	[252]	GETTABUP 	18 0 34	; _ENV "tostring"
+	126	[252]	GETFIELD 	19 14 35	; "language"
+	127	[252]	CALL     	18 2 2	; 1 in 1 out
+	128	[252]	LOADK    	19 36	; "::"
+	129	[252]	MOVE     	20 16
+	130	[252]	CONCAT   	18 3
+	131	[253]	GETTABLE 	19 8 18
+	132	[253]	TEST     	19 1
+	133	[253]	JMP      	2	; to 136
+	134	[253]	NEWTABLE 	19 0 0	; 0
+	135	[253]	EXTRAARG 	0
+	136	[253]	SETTABLE 	8 18 19
+	137	[254]	GETTABLE 	19 8 18
+	138	[254]	SETTABLE 	19 17 29k	; true
+	139	[256]	GETTABLE 	18 3 15
+	140	[256]	EQK      	18 10 0	; nil
+	141	[256]	JMP      	5	; to 147
+	142	[257]	LOADNIL  	18 0	; 1 out
+	143	[257]	LOADK    	19 37	; "predownload pak not in any zip: "
+	144	[257]	MOVE     	20 15
+	145	[257]	CONCAT   	19 2
+	146	[257]	RETURN   	18 3 0	; 2 out
+	147	[259]	GETTABUP 	18 0 38	; _ENV "tonumber"
+	148	[259]	GETFIELD 	19 14 39	; "size"
+	149	[259]	CALL     	18 2 2	; 1 in 1 out
+	150	[260]	GETTABUP 	19 0 0	; _ENV "type"
+	151	[260]	GETFIELD 	20 14 40	; "full_md5"
+	152	[260]	CALL     	19 2 2	; 1 in 1 out
+	153	[260]	EQK      	19 3 0	; "string"
+	154	[260]	JMP      	25	; to 180
+	155	[260]	GETFIELD 	19 14 40	; "full_md5"
+	156	[260]	LEN      	19 19
+	157	[260]	EQI      	19 32 0
+	158	[260]	JMP      	21	; to 180
+	159	[261]	GETFIELD 	19 14 40	; "full_md5"
+	160	[261]	SELF     	19 19 24k	; "find"
+	161	[261]	LOADK    	21 41	; "[^%da-fA-F]"
+	162	[261]	CALL     	19 3 2	; 2 in 1 out
+	163	[262]	TEST     	19 1
+	164	[262]	JMP      	15	; to 180
+	165	[262]	TEST     	18 0
+	166	[262]	JMP      	13	; to 180
+	167	[262]	EQ       	18 18 0
+	168	[262]	JMP      	11	; to 180
+	169	[262]	LTI      	18 0 1
+	170	[262]	JMP      	9	; to 180
+	171	[262]	LOADK    	19 42	; 9.2233720368548e+18
+	172	[262]	LE       	19 18 1
+	173	[262]	JMP      	6	; to 180
+	174	[263]	GETTABUP 	19 0 43	; _ENV "math"
+	175	[263]	GETFIELD 	19 19 44	; "floor"
+	176	[263]	MOVE     	20 18
+	177	[263]	CALL     	19 2 2	; 1 in 1 out
+	178	[263]	EQ       	18 19 1
+	179	[263]	JMP      	5	; to 185
+	180	[264]	LOADNIL  	19 0	; 1 out
+	181	[264]	LOADK    	20 45	; "invalid predownload file hash or size: "
+	182	[264]	MOVE     	21 15
+	183	[264]	CONCAT   	20 2
+	184	[264]	RETURN   	19 3 0	; 2 out
+	185	[266]	SELF     	19 5 46k	; "TryParseLanguageTag"
+	186	[266]	GETFIELD 	21 14 35	; "language"
+	187	[266]	CALL     	19 3 1	; 2 in 0 out
+	188	[267]	GETTABLE 	19 3 15
+	189	[267]	LOADK    	20 47	; "/"
+	190	[267]	MOVE     	21 15
+	191	[267]	CONCAT   	19 3
+	192	[268]	GETTABUP 	20 2 48	; Utils "NormalizeLocalPath"
+	193	[268]	MOVE     	21 1
+	194	[268]	LOADK    	22 47	; "/"
+	195	[268]	MOVE     	23 19
+	196	[268]	CONCAT   	21 3
+	197	[268]	CALL     	20 2 2	; 1 in 1 out
+	198	[269]	NEWTABLE 	21 5 0	; 0
+	199	[269]	EXTRAARG 	0
+	200	[270]	SETFIELD 	21 23 15	; "filename"
+	201	[270]	SETFIELD 	21 49 20	; "localPath"
+	202	[270]	SETFIELD 	21 50 19	; "downloadPath"
+	203	[271]	GETFIELD 	22 14 40	; "full_md5"
+	204	[271]	SETFIELD 	21 51 22	; "fullMD5"
+	205	[271]	GETFIELD 	22 14 52	; "hash"
+	206	[271]	SETFIELD 	21 52 22	; "hash"
+	207	[271]	SETFIELD 	21 39 18	; "size"
+	208	[272]	GETFIELD 	22 14 53	; "id"
+	209	[272]	SETFIELD 	21 53 22	; "id"
+	210	[272]	GETFIELD 	22 14 35	; "language"
+	211	[272]	SETFIELD 	21 54 22	; "languageTag"
+	212	[272]	GETFIELD 	22 14 55	; "tag"
+	213	[272]	SETFIELD 	21 55 22	; "tag"
+	214	[273]	SETFIELD 	21 56 57k	; "isValid" false
+	215	[273]	SETFIELD 	21 58 57k	; "isMounted" false
+	216	[275]	GETTABUP 	22 2 60	; Utils "ShouldDownloadPakInfo"
+	217	[275]	MOVE     	23 21
+	218	[275]	MOVE     	24 5
+	219	[275]	CALL     	22 3 2	; 2 in 1 out
+	220	[275]	SETFIELD 	21 59 22	; "shouldDownload"
+	221	[276]	SETTABLE 	6 20 21
+	222	[237]	TFORCALL 	9 2
+	223	[237]	TFORLOOP 	9 150	; to 74
+	224	[277]	CLOSE    	9
+	225	[278]	GETTABUP 	9 0 21	; _ENV "pairs"
+	226	[278]	MOVE     	10 8
+	227	[278]	CALL     	9 2 5	; 1 in 4 out
+	228	[278]	TFORPREP 	9 20	; to 249
+	229	[279]	GETFIELD 	15 14 32	; "utoc"
+	230	[279]	TEST     	15 1
+	231	[279]	JMP      	3	; to 235
+	232	[279]	GETFIELD 	15 14 33	; "ucas"
+	233	[280]	TEST     	15 0
+	234	[280]	JMP      	14	; to 249
+	235	[280]	GETFIELD 	15 14 31	; "pak"
+	236	[280]	TEST     	15 0
+	237	[280]	JMP      	6	; to 244
+	238	[280]	GETFIELD 	15 14 32	; "utoc"
+	239	[280]	TEST     	15 0
+	240	[280]	JMP      	3	; to 244
+	241	[280]	GETFIELD 	15 14 33	; "ucas"
+	242	[280]	TEST     	15 1
+	243	[280]	JMP      	5	; to 249
+	244	[281]	LOADNIL  	15 0	; 1 out
+	245	[281]	LOADK    	16 61	; "incomplete predownload IoStore group: "
+	246	[281]	MOVE     	17 13
+	247	[281]	CONCAT   	16 2
+	248	[281]	RETURN   	15 3 0	; 2 out
+	249	[278]	TFORCALL 	9 2
+	250	[278]	TFORLOOP 	9 22	; to 229
+	251	[283]	CLOSE    	9
+	252	[284]	LOADNIL  	9 0	; 1 out
+	253	[285]	GETTABUP 	10 1 62	; HotUpdateZipInfo "Build"
+	254	[285]	GETFIELD 	11 0 13	; "zipinfo"
+	255	[285]	MOVE     	12 6
+	256	[285]	NEWTABLE 	13 0 0	; 0
+	257	[285]	EXTRAARG 	0
+	258	[286]	MOVE     	14 1
+	259	[286]	MOVE     	15 5
+	260	[285]	CALL     	10 6 3	; 5 in 2 out
+	261	[286]	MOVE     	4 11
+	262	[286]	MOVE     	9 10
+	263	[287]	EQK      	9 10 0	; nil
+	264	[287]	JMP      	3	; to 268
+	265	[288]	LOADNIL  	10 0	; 1 out
+	266	[288]	MOVE     	11 4
+	267	[288]	RETURN   	10 3 0	; 2 out
+	268	[290]	NEWTABLE 	10 4 0	; 0
+	269	[290]	EXTRAARG 	0
+	270	[290]	GETFIELD 	11 0 2	; "ver"
+	271	[290]	SETFIELD 	10 63 11	; "version"
+	272	[290]	SETFIELD 	10 64 0	; "versionInfo"
+	273	[290]	SETFIELD 	10 65 6	; "PaksInfo"
+	274	[290]	SETFIELD 	10 66 9	; "ZipsInfo"
+	275	[291]	SETFIELD 	10 67 5	; "MultiLanguage"
+	276	[291]	RETURN   	10 2 0	; 1 out
+	277	[292]	RETURN   	10 1 0	; 0 out
+constants (68) for 0000016806fcc1d0:
+	0	S	"type"
+	1	S	"table"
+	2	S	"ver"
+	3	S	"string"
+	4	S	"match"
+	5	S	"^%d+%.%d+%.%d+%.%d+$"
+	6	S	"addr"
+	7	S	""
+	8	S	"fileinfo"
+	9	S	"next"
+	10	N	nil
+	11	S	"invalid predownload version information"
+	12	S	"ParseMembership"
+	13	S	"zipinfo"
+	14	S	"setmetatable"
+	15	S	"TagMap"
+	16	S	"TextLanguageType"
+	17	S	"AudioLanguageType"
+	18	S	"ChapterLanguageType"
+	19	S	"ChapterNumbers"
+	20	S	"__index"
+	21	S	"pairs"
+	22	S	"invalid predownload fileinfo entry"
+	23	S	"filename"
+	24	S	"find"
+	25	S	"[/\\]"
+	26	S	"invalid predownload filename"
+	27	S	"lower"
+	28	S	"repeated predownload filename: "
+	29	B	true
+	30	S	"^(.*)%.([^.]+)$"
+	31	S	"pak"
+	32	S	"utoc"
+	33	S	"ucas"
+	34	S	"tostring"
+	35	S	"language"
+	36	S	"::"
+	37	S	"predownload pak not in any zip: "
+	38	S	"tonumber"
+	39	S	"size"
+	40	S	"full_md5"
+	41	S	"[^%da-fA-F]"
+	42	F	9.2233720368548e+18
+	43	S	"math"
+	44	S	"floor"
+	45	S	"invalid predownload file hash or size: "
+	46	S	"TryParseLanguageTag"
+	47	S	"/"
+	48	S	"NormalizeLocalPath"
+	49	S	"localPath"
+	50	S	"downloadPath"
+	51	S	"fullMD5"
+	52	S	"hash"
+	53	S	"id"
+	54	S	"languageTag"
+	55	S	"tag"
+	56	S	"isValid"
+	57	B	false
+	58	S	"isMounted"
+	59	S	"shouldDownload"
+	60	S	"ShouldDownloadPakInfo"
+	61	S	"incomplete predownload IoStore group: "
+	62	S	"Build"
+	63	S	"version"
+	64	S	"versionInfo"
+	65	S	"PaksInfo"
+	66	S	"ZipsInfo"
+	67	S	"MultiLanguage"
+locals (30) for 0000016806fcc1d0:
+	0	data	1	278
+	1	persistentPath	1	278
+	2	multiLanguage	1	278
+	3	membership	41	278
+	4	errorMessage	41	278
+	5	languages	64	278
+	6	paksInfo	70	278
+	7	names	70	278
+	8	chunks	70	278
+	9	(for state)	73	224
+	10	(for state)	73	224
+	11	(for state)	73	224
+	12	(for state)	73	224
+	13	_	74	222
+	14	file	74	222
+	15	name	83	222
+	16	base	114	222
+	17	extension	114	222
+	18	chunkKey	131	139
+	19	size	150	222
+	20	downloadPath	192	222
+	21	localPath	198	222
+	22	pak	216	222
+	23	(for state)	228	251
+	24	(for state)	228	251
+	25	(for state)	228	251
+	26	(for state)	228	251
+	27	chunk	229	249
+	28	extensions	229	249
+	29	zipsInfo	253	278
+upvalues (3) for 0000016806fcc1d0:
+	0	_ENV	0	0
+	1	HotUpdateZipInfo	1	2
+	2	Utils	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:294,303> (22 instructions at 0000016806fcc9b0)
+2 params, 12 slots, 2 upvalues, 9 locals, 9 constants, 0 functions
+	1	[295]	GETFIELD 	2 0 0	; "MultiLanguage"
+	2	[296]	GETFIELD 	3 1 1	; "TextLanguageType"
+	3	[296]	SETFIELD 	2 1 3	; "TextLanguageType"
+	4	[297]	GETFIELD 	3 1 2	; "AudioLanguageType"
+	5	[297]	SETFIELD 	2 2 3	; "AudioLanguageType"
+	6	[298]	GETFIELD 	3 1 3	; "ChapterLanguageType"
+	7	[298]	SETFIELD 	2 3 3	; "ChapterLanguageType"
+	8	[299]	GETFIELD 	3 1 4	; "ChapterNumbers"
+	9	[299]	SETFIELD 	2 4 3	; "ChapterNumbers"
+	10	[300]	GETTABUP 	3 0 5	; _ENV "pairs"
+	11	[300]	GETFIELD 	4 0 6	; "PaksInfo"
+	12	[300]	CALL     	3 2 5	; 1 in 4 out
+	13	[300]	TFORPREP 	3 5	; to 19
+	14	[301]	GETTABUP 	9 1 8	; Utils "ShouldDownloadPakInfo"
+	15	[301]	MOVE     	10 8
+	16	[301]	MOVE     	11 2
+	17	[301]	CALL     	9 3 2	; 2 in 1 out
+	18	[301]	SETFIELD 	8 7 9	; "shouldDownload"
+	19	[300]	TFORCALL 	3 2
+	20	[300]	TFORLOOP 	3 7	; to 14
+	21	[302]	CLOSE    	3
+	22	[303]	RETURN   	3 1 0	; 0 out
+constants (9) for 0000016806fcc9b0:
+	0	S	"MultiLanguage"
+	1	S	"TextLanguageType"
+	2	S	"AudioLanguageType"
+	3	S	"ChapterLanguageType"
+	4	S	"ChapterNumbers"
+	5	S	"pairs"
+	6	S	"PaksInfo"
+	7	S	"shouldDownload"
+	8	S	"ShouldDownloadPakInfo"
+locals (9) for 0000016806fcc9b0:
+	0	context	1	23
+	1	multiLanguage	1	23
+	2	languages	2	23
+	3	(for state)	13	21
+	4	(for state)	13	21
+	5	(for state)	13	21
+	6	(for state)	13	21
+	7	_	14	19
+	8	pak	14	19
+upvalues (2) for 0000016806fcc9b0:
+	0	_ENV	0	0
+	1	Utils	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:306,329> (66 instructions at 0000016806fcc890)
+1 param, 17 slots, 1 upvalue, 13 locals, 18 constants, 0 functions
+	1	[307]	NEWTABLE 	1 0 0	; 0
+	2	[307]	EXTRAARG 	0
+	3	[308]	LOADI    	2 0
+	4	[308]	LOADI    	3 0
+	5	[308]	LOADI    	4 0
+	6	[309]	GETTABUP 	5 0 0	; _ENV "UE"
+	7	[309]	GETFIELD 	5 5 1	; "UVersionUpdateExt"
+	8	[309]	GETFIELD 	5 5 2	; "Get"
+	9	[309]	CALL     	5 1 2	; 0 in 1 out
+	10	[310]	GETTABUP 	6 0 3	; _ENV "pairs"
+	11	[310]	GETFIELD 	7 0 4	; "Manager"
+	12	[310]	GETFIELD 	7 7 5	; "PreDownloadContext"
+	13	[310]	GETFIELD 	7 7 6	; "PaksInfo"
+	14	[310]	CALL     	6 2 5	; 1 in 4 out
+	15	[310]	TFORPREP 	6 35	; to 51
+	16	[311]	GETFIELD 	12 11 7	; "shouldDownload"
+	17	[311]	TEST     	12 0
+	18	[311]	JMP      	32	; to 51
+	19	[312]	ADDI     	2 2 1
+	20	[312]	MMBINI   	2 1 6 0	; __add
+	21	[313]	GETFIELD 	12 0 4	; "Manager"
+	22	[313]	GETFIELD 	12 12 6	; "PaksInfo"
+	23	[313]	GETTABLE 	12 12 10
+	24	[314]	TEST     	12 0
+	25	[314]	JMP      	19	; to 45
+	26	[314]	GETFIELD 	13 12 8	; "isValid"
+	27	[314]	TEST     	13 0
+	28	[314]	JMP      	16	; to 45
+	29	[314]	SELF     	13 5 9k	; "GetFileSize"
+	30	[314]	MOVE     	15 10
+	31	[314]	CALL     	13 3 2	; 2 in 1 out
+	32	[314]	GETFIELD 	14 11 10	; "size"
+	33	[314]	EQ       	13 14 0
+	34	[314]	JMP      	10	; to 45
+	35	[316]	GETFIELD 	13 0 4	; "Manager"
+	36	[316]	SELF     	13 13 11k	; "SetPakValidity"
+	37	[316]	MOVE     	15 12
+	38	[316]	LOADTRUE 	16
+	39	[316]	CALL     	13 4 1	; 3 in 0 out
+	40	[317]	GETFIELD 	13 11 8	; "isValid"
+	41	[317]	TEST     	13 0
+	42	[317]	JMP      	2	; to 45
+	43	[317]	ADDI     	3 3 1
+	44	[317]	MMBINI   	3 1 6 0	; __add
+	45	[319]	GETFIELD 	13 11 8	; "isValid"
+	46	[319]	TEST     	13 1
+	47	[319]	JMP      	3	; to 51
+	48	[320]	SETTABLE 	1 10 11
+	49	[321]	ADDI     	4 4 1
+	50	[321]	MMBINI   	4 1 6 0	; __add
+	51	[310]	TFORCALL 	6 2
+	52	[310]	TFORLOOP 	6 37	; to 16
+	53	[324]	CLOSE    	6
+	54	[325]	GETTABUP 	6 0 12	; _ENV "_SP"
+	55	[325]	GETFIELD 	6 6 13	; "Logger"
+	56	[325]	GETFIELD 	6 6 14	; "Log"
+	57	[325]	GETTABUP 	7 0 15	; _ENV "string"
+	58	[325]	GETFIELD 	7 7 16	; "format"
+	59	[326]	LOADK    	8 17	; "PreDownload: local check selected=%d reusedFormal=%d unverified=%d"
+	60	[327]	MOVE     	9 2
+	61	[327]	MOVE     	10 3
+	62	[327]	MOVE     	11 4
+	63	[325]	CALL     	7 5 0	; 4 in all out
+	64	[325]	CALL     	6 0 1	; all in 0 out
+	65	[328]	RETURN   	1 2 0	; 1 out
+	66	[329]	RETURN   	6 1 0	; 0 out
+constants (18) for 0000016806fcc890:
+	0	S	"UE"
+	1	S	"UVersionUpdateExt"
+	2	S	"Get"
+	3	S	"pairs"
+	4	S	"Manager"
+	5	S	"PreDownloadContext"
+	6	S	"PaksInfo"
+	7	S	"shouldDownload"
+	8	S	"isValid"
+	9	S	"GetFileSize"
+	10	S	"size"
+	11	S	"SetPakValidity"
+	12	S	"_SP"
+	13	S	"Logger"
+	14	S	"Log"
+	15	S	"string"
+	16	S	"format"
+	17	S	"PreDownload: local check selected=%d reusedFormal=%d unverified=%d"
+locals (13) for 0000016806fcc890:
+	0	self	1	67
+	1	checkPaks	3	67
+	2	selectedCount	6	67
+	3	reusedCount	6	67
+	4	uncheckedCount	6	67
+	5	versionExt	10	67
+	6	(for state)	15	53
+	7	(for state)	15	53
+	8	(for state)	15	53
+	9	(for state)	15	53
+	10	path	16	51
+	11	pak	16	51
+	12	formalPak	24	51
+upvalues (1) for 0000016806fcc890:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:331,334> (34 instructions at 0000016806fcc4a0)
+2 params, 5 slots, 1 upvalue, 2 locals, 6 constants, 0 functions
+	1	[332]	TESTSET  	2 0 0
+	2	[332]	JMP      	30	; to 33
+	3	[332]	TESTSET  	2 1 0
+	4	[332]	JMP      	28	; to 33
+	5	[332]	GETTABUP 	2 0 0	; _ENV "type"
+	6	[332]	GETFIELD 	3 0 1	; "full_md5"
+	7	[332]	CALL     	2 2 2	; 1 in 1 out
+	8	[332]	EQK      	2 2 0	; "string"
+	9	[332]	JMP      	21	; to 31
+	10	[332]	GETTABUP 	2 0 0	; _ENV "type"
+	11	[332]	GETFIELD 	3 1 1	; "full_md5"
+	12	[332]	CALL     	2 2 2	; 1 in 1 out
+	13	[332]	EQK      	2 2 0	; "string"
+	14	[332]	JMP      	16	; to 31
+	15	[333]	GETFIELD 	2 0 1	; "full_md5"
+	16	[333]	SELF     	2 2 3k	; "lower"
+	17	[333]	CALL     	2 2 2	; 1 in 1 out
+	18	[333]	GETFIELD 	3 1 1	; "full_md5"
+	19	[333]	SELF     	3 3 3k	; "lower"
+	20	[333]	CALL     	3 2 2	; 1 in 1 out
+	21	[333]	EQ       	2 3 0
+	22	[333]	JMP      	8	; to 31
+	23	[333]	GETTABUP 	2 0 4	; _ENV "tonumber"
+	24	[333]	GETFIELD 	3 0 5	; "size"
+	25	[333]	CALL     	2 2 2	; 1 in 1 out
+	26	[333]	GETTABUP 	3 0 4	; _ENV "tonumber"
+	27	[333]	GETFIELD 	4 1 5	; "size"
+	28	[333]	CALL     	3 2 2	; 1 in 1 out
+	29	[333]	EQ       	2 3 1
+	30	[333]	JMP      	1	; to 32
+	31	[333]	LFALSESKIP	2
+	32	[333]	LOADTRUE 	2
+	33	[333]	RETURN1  	2
+	34	[334]	RETURN0  	
+constants (6) for 0000016806fcc4a0:
+	0	S	"type"
+	1	S	"full_md5"
+	2	S	"string"
+	3	S	"lower"
+	4	S	"tonumber"
+	5	S	"size"
+locals (2) for 0000016806fcc4a0:
+	0	a	1	35
+	1	b	1	35
+upvalues (1) for 0000016806fcc4a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:337,383> (172 instructions at 0000016806fcc020)
+2 params, 24 slots, 4 upvalues, 46 locals, 22 constants, 0 functions
+	1	[338]	GETTABUP 	2 0 0	; Utils "IsNewVersion"
+	2	[338]	GETFIELD 	3 0 1	; "ver"
+	3	[338]	GETFIELD 	4 1 1	; "ver"
+	4	[338]	CALL     	2 3 2	; 2 in 1 out
+	5	[338]	TEST     	2 1
+	6	[338]	JMP      	3	; to 10
+	7	[339]	LOADFALSE	2
+	8	[339]	LOADK    	3 2	; "predownload target is not newer than formal version"
+	9	[339]	RETURN   	2 3 0	; 2 out
+	10	[341]	GETTABUP 	2 1 3	; HotUpdateZipInfo "ParseMembership"
+	11	[341]	GETFIELD 	3 0 4	; "zipinfo"
+	12	[341]	CALL     	2 2 3	; 1 in 2 out
+	13	[342]	TEST     	2 1
+	14	[342]	JMP      	3	; to 18
+	15	[342]	LOADFALSE	4
+	16	[342]	MOVE     	5 3
+	17	[342]	RETURN   	4 3 0	; 2 out
+	18	[343]	LOADNIL  	4 0	; 1 out
+	19	[344]	GETTABUP 	5 1 3	; HotUpdateZipInfo "ParseMembership"
+	20	[344]	GETFIELD 	6 1 4	; "zipinfo"
+	21	[344]	CALL     	5 2 3	; 1 in 2 out
+	22	[344]	MOVE     	3 6
+	23	[344]	MOVE     	4 5
+	24	[345]	TEST     	4 1
+	25	[345]	JMP      	3	; to 29
+	26	[345]	LOADFALSE	5
+	27	[345]	MOVE     	6 3
+	28	[345]	RETURN   	5 3 0	; 2 out
+	29	[346]	NEWTABLE 	5 0 0	; 0
+	30	[346]	EXTRAARG 	0
+	31	[347]	GETTABUP 	6 2 5	; _ENV "ipairs"
+	32	[347]	NEWTABLE 	7 0 2	; 2
+	33	[347]	EXTRAARG 	0
+	34	[347]	MOVE     	8 0
+	35	[347]	MOVE     	9 1
+	36	[347]	SETLIST  	7 2 0
+	37	[347]	CALL     	6 2 5	; 1 in 4 out
+	38	[347]	TFORPREP 	6 37	; to 76
+	39	[348]	GETTABUP 	12 2 6	; _ENV "type"
+	40	[348]	GETFIELD 	13 11 7	; "fileinfo"
+	41	[348]	CALL     	12 2 2	; 1 in 1 out
+	42	[348]	EQK      	12 8 1	; "table"
+	43	[348]	JMP      	3	; to 47
+	44	[348]	LOADFALSE	12
+	45	[348]	LOADK    	13 9	; "invalid version fileinfo"
+	46	[348]	RETURN   	12 3 0	; 2 out
+	47	[349]	NEWTABLE 	12 0 0	; 0
+	48	[349]	EXTRAARG 	0
+	49	[350]	GETTABUP 	13 2 10	; _ENV "pairs"
+	50	[350]	GETFIELD 	14 11 7	; "fileinfo"
+	51	[350]	CALL     	13 2 5	; 1 in 4 out
+	52	[350]	TFORPREP 	13 19	; to 72
+	53	[351]	GETTABUP 	19 2 6	; _ENV "type"
+	54	[351]	MOVE     	20 18
+	55	[351]	CALL     	19 2 2	; 1 in 1 out
+	56	[351]	EQK      	19 8 0	; "table"
+	57	[351]	JMP      	9	; to 67
+	58	[351]	GETTABUP 	19 2 6	; _ENV "type"
+	59	[351]	GETFIELD 	20 18 11	; "filename"
+	60	[351]	CALL     	19 2 2	; 1 in 1 out
+	61	[351]	EQK      	19 12 0	; "string"
+	62	[351]	JMP      	4	; to 67
+	63	[351]	GETFIELD 	19 18 11	; "filename"
+	64	[351]	GETTABLE 	19 12 19
+	65	[351]	TEST     	19 0
+	66	[351]	JMP      	3	; to 70
+	67	[352]	LOADFALSE	19
+	68	[352]	LOADK    	20 13	; "invalid or repeated version filename"
+	69	[352]	RETURN   	19 3 0	; 2 out
+	70	[354]	GETFIELD 	19 18 11	; "filename"
+	71	[354]	SETTABLE 	12 19 18
+	72	[350]	TFORCALL 	13 2
+	73	[350]	TFORLOOP 	13 21	; to 53
+	74	[355]	CLOSE    	13
+	75	[356]	SETTABLE 	5 10 12
+	76	[347]	TFORCALL 	6 2
+	77	[347]	TFORLOOP 	6 39	; to 39
+	78	[357]	CLOSE    	6
+	79	[358]	NEWTABLE 	6 0 0	; 0
+	80	[358]	EXTRAARG 	0
+	81	[359]	GETTABUP 	7 2 10	; _ENV "pairs"
+	82	[359]	GETFIELD 	8 0 4	; "zipinfo"
+	83	[359]	CALL     	7 2 5	; 1 in 4 out
+	84	[359]	TFORPREP 	7 8	; to 93
+	85	[360]	GETFIELD 	13 12 14	; "zip_name"
+	86	[360]	SELF     	13 13 15k	; "gsub"
+	87	[360]	LOADK    	15 16	; "%.[^.]+$"
+	88	[360]	LOADK    	16 17	; ""
+	89	[360]	CALL     	13 4 2	; 3 in 1 out
+	90	[360]	SELF     	13 13 18k	; "lower"
+	91	[360]	CALL     	13 2 2	; 1 in 1 out
+	92	[360]	SETTABLE 	6 13 12
+	93	[359]	TFORCALL 	7 2
+	94	[359]	TFORLOOP 	7 10	; to 85
+	95	[361]	CLOSE    	7
+	96	[362]	GETTABUP 	7 2 10	; _ENV "pairs"
+	97	[362]	GETFIELD 	8 1 4	; "zipinfo"
+	98	[362]	CALL     	7 2 5	; 1 in 4 out
+	99	[362]	TFORPREP 	7 67	; to 167
+	100	[363]	GETFIELD 	13 12 14	; "zip_name"
+	101	[363]	SELF     	13 13 15k	; "gsub"
+	102	[363]	LOADK    	15 16	; "%.[^.]+$"
+	103	[363]	LOADK    	16 17	; ""
+	104	[363]	CALL     	13 4 2	; 3 in 1 out
+	105	[364]	SELF     	14 13 18k	; "lower"
+	106	[364]	CALL     	14 2 2	; 1 in 1 out
+	107	[364]	GETTABLE 	14 6 14
+	108	[365]	TEST     	14 0
+	109	[365]	JMP      	57	; to 167
+	110	[366]	GETFIELD 	15 14 14	; "zip_name"
+	111	[366]	GETFIELD 	16 12 14	; "zip_name"
+	112	[366]	EQ       	15 16 0
+	113	[366]	JMP      	6	; to 120
+	114	[366]	GETUPVAL 	15 3	; SameContent
+	115	[366]	MOVE     	16 14
+	116	[366]	MOVE     	17 12
+	117	[366]	CALL     	15 3 2	; 2 in 1 out
+	118	[366]	TEST     	15 1
+	119	[366]	JMP      	5	; to 125
+	120	[367]	LOADFALSE	15
+	121	[367]	LOADK    	16 19	; "shared zip content or name conflicts: "
+	122	[367]	GETFIELD 	17 12 14	; "zip_name"
+	123	[367]	CONCAT   	16 2
+	124	[367]	RETURN   	15 3 0	; 2 out
+	125	[369]	GETTABUP 	15 2 10	; _ENV "pairs"
+	126	[369]	MOVE     	16 2
+	127	[369]	CALL     	15 2 5	; 1 in 4 out
+	128	[369]	TFORPREP 	15 10	; to 139
+	129	[370]	EQ       	20 13 0
+	130	[370]	JMP      	8	; to 139
+	131	[370]	GETTABLE 	21 4 19
+	132	[370]	EQ       	21 13 1
+	133	[370]	JMP      	5	; to 139
+	134	[371]	LOADFALSE	21
+	135	[371]	LOADK    	22 20	; "shared zip members differ: "
+	136	[371]	GETFIELD 	23 12 14	; "zip_name"
+	137	[371]	CONCAT   	22 2
+	138	[371]	RETURN   	21 3 0	; 2 out
+	139	[369]	TFORCALL 	15 2
+	140	[369]	TFORLOOP 	15 12	; to 129
+	141	[373]	CLOSE    	15
+	142	[374]	GETTABUP 	15 2 10	; _ENV "pairs"
+	143	[374]	MOVE     	16 4
+	144	[374]	CALL     	15 2 5	; 1 in 4 out
+	145	[374]	TFORPREP 	15 18	; to 164
+	146	[375]	EQ       	20 13 0
+	147	[375]	JMP      	16	; to 164
+	148	[375]	GETTABLE 	21 2 19
+	149	[375]	EQ       	21 13 0
+	150	[375]	JMP      	8	; to 159
+	151	[376]	GETUPVAL 	21 3	; SameContent
+	152	[376]	GETI     	22 5 1
+	153	[376]	GETTABLE 	22 22 19
+	154	[376]	GETI     	23 5 2
+	155	[376]	GETTABLE 	23 23 19
+	156	[376]	CALL     	21 3 2	; 2 in 1 out
+	157	[376]	TEST     	21 1
+	158	[376]	JMP      	5	; to 164
+	159	[377]	LOADFALSE	21
+	160	[377]	LOADK    	22 21	; "shared zip file content differs: "
+	161	[377]	MOVE     	23 19
+	162	[377]	CONCAT   	22 2
+	163	[377]	RETURN   	21 3 0	; 2 out
+	164	[374]	TFORCALL 	15 2
+	165	[374]	TFORLOOP 	15 20	; to 146
+	166	[379]	CLOSE    	15
+	167	[362]	TFORCALL 	7 2
+	168	[362]	TFORLOOP 	7 69	; to 100
+	169	[381]	CLOSE    	7
+	170	[382]	LOADTRUE 	7
+	171	[382]	RETURN   	7 2 0	; 1 out
+	172	[383]	RETURN   	7 1 0	; 0 out
+constants (22) for 0000016806fcc020:
+	0	S	"IsNewVersion"
+	1	S	"ver"
+	2	S	"predownload target is not newer than formal version"
+	3	S	"ParseMembership"
+	4	S	"zipinfo"
+	5	S	"ipairs"
+	6	S	"type"
+	7	S	"fileinfo"
+	8	S	"table"
+	9	S	"invalid version fileinfo"
+	10	S	"pairs"
+	11	S	"filename"
+	12	S	"string"
+	13	S	"invalid or repeated version filename"
+	14	S	"zip_name"
+	15	S	"gsub"
+	16	S	"%.[^.]+$"
+	17	S	""
+	18	S	"lower"
+	19	S	"shared zip content or name conflicts: "
+	20	S	"shared zip members differ: "
+	21	S	"shared zip file content differs: "
+locals (46) for 0000016806fcc020:
+	0	formalInfo	1	173
+	1	preInfo	1	173
+	2	formalMembers	13	173
+	3	reason	13	173
+	4	preMembers	19	173
+	5	filesByVersion	31	173
+	6	(for state)	38	78
+	7	(for state)	38	78
+	8	(for state)	38	78
+	9	(for state)	38	78
+	10	index	39	76
+	11	info	39	76
+	12	files	49	76
+	13	(for state)	52	74
+	14	(for state)	52	74
+	15	(for state)	52	74
+	16	(for state)	52	74
+	17	_	53	72
+	18	file	53	72
+	19	formalDirectories	81	173
+	20	(for state)	84	95
+	21	(for state)	84	95
+	22	(for state)	84	95
+	23	(for state)	84	95
+	24	_	85	93
+	25	zip	85	93
+	26	(for state)	99	169
+	27	(for state)	99	169
+	28	(for state)	99	169
+	29	(for state)	99	169
+	30	_	100	167
+	31	zip	100	167
+	32	dir	105	167
+	33	formalZip	108	167
+	34	(for state)	128	141
+	35	(for state)	128	141
+	36	(for state)	128	141
+	37	(for state)	128	141
+	38	name	129	139
+	39	owner	129	139
+	40	(for state)	145	166
+	41	(for state)	145	166
+	42	(for state)	145	166
+	43	(for state)	145	166
+	44	name	146	164
+	45	owner	146	164
+upvalues (4) for 0000016806fcc020:
+	0	Utils	1	1
+	1	HotUpdateZipInfo	1	2
+	2	_ENV	0	0
+	3	SameContent	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:390,445> (172 instructions at 0000016806fcc0b0)
+3 params, 23 slots, 2 upvalues, 29 locals, 33 constants, 0 functions
+	1	[392]	NEWTABLE 	3 4 0	; 0
+	2	[392]	EXTRAARG 	0
+	3	[393]	SETFIELD 	3 0 1k	; "hasPreDownload" true
+	4	[393]	GETFIELD 	4 0 3	; "version"
+	5	[393]	SETFIELD 	3 2 4	; "targetVersion"
+	6	[393]	SETFIELD 	3 4 1k	; "planReady" true
+	7	[394]	SETFIELD 	3 5 6k	; "downloadedBytes" 0
+	8	[394]	SETFIELD 	3 7 6k	; "totalBytes" 0
+	9	[394]	SETFIELD 	3 8 6k	; "downloadProgress" 0
+	10	[395]	SETFIELD 	3 9 6k	; "verifyProgress" 0
+	11	[395]	SETFIELD 	3 10 6k	; "speedBytesPerSec" 0
+	12	[397]	NEWTABLE 	4 0 0	; 0
+	13	[397]	EXTRAARG 	0
+	14	[398]	TEST     	2 0
+	15	[398]	JMP      	13	; to 29
+	16	[399]	GETTABUP 	5 0 11	; _ENV "ipairs"
+	17	[399]	GETFIELD 	6 2 12	; "PlannedZips"
+	18	[399]	TEST     	6 1
+	19	[399]	JMP      	2	; to 22
+	20	[399]	NEWTABLE 	6 0 0	; 0
+	21	[399]	EXTRAARG 	0
+	22	[399]	CALL     	5 2 5	; 1 in 4 out
+	23	[399]	TFORPREP 	5 2	; to 26
+	24	[400]	GETFIELD 	11 10 13	; "localPath"
+	25	[400]	SETTABLE 	4 11 1k	; true
+	26	[399]	TFORCALL 	5 2
+	27	[399]	TFORLOOP 	5 4	; to 24
+	28	[401]	CLOSE    	5
+	29	[403]	LOADTRUE 	5
+	30	[404]	LOADI    	6 0
+	31	[404]	LOADI    	7 0
+	32	[406]	GETFIELD 	8 0 14	; "DownloadProgressZips"
+	33	[406]	TEST     	8 1
+	34	[406]	JMP      	2	; to 37
+	35	[406]	NEWTABLE 	8 0 0	; 0
+	36	[406]	EXTRAARG 	0
+	37	[406]	SETFIELD 	0 14 8	; "DownloadProgressZips"
+	38	[407]	GETTABUP 	8 0 15	; _ENV "pairs"
+	39	[407]	GETFIELD 	9 0 16	; "ZipsInfo"
+	40	[407]	CALL     	8 2 5	; 1 in 4 out
+	41	[407]	TFORPREP 	8 79	; to 121
+	42	[408]	LOADFALSE	14
+	43	[409]	GETTABUP 	15 0 11	; _ENV "ipairs"
+	44	[409]	GETFIELD 	16 13 17	; "paks"
+	45	[409]	CALL     	15 2 5	; 1 in 4 out
+	46	[409]	TFORPREP 	15 13	; to 60
+	47	[410]	TEST     	14 1
+	48	[410]	JMP      	1	; to 50
+	49	[410]	GETFIELD 	14 20 18	; "shouldDownload"
+	50	[411]	GETFIELD 	21 20 18	; "shouldDownload"
+	51	[411]	TEST     	21 0
+	52	[411]	JMP      	7	; to 60
+	53	[412]	ADDI     	6 6 1
+	54	[412]	MMBINI   	6 1 6 0	; __add
+	55	[413]	GETFIELD 	21 20 19	; "isValid"
+	56	[413]	TEST     	21 0
+	57	[413]	JMP      	2	; to 60
+	58	[413]	ADDI     	7 7 1
+	59	[413]	MMBINI   	7 1 6 0	; __add
+	60	[409]	TFORCALL 	15 2
+	61	[409]	TFORLOOP 	15 15	; to 47
+	62	[415]	CLOSE    	15
+	63	[416]	TEST     	14 0
+	64	[416]	JMP      	56	; to 121
+	65	[417]	GETTABUP 	15 1 20	; HotUpdateZipInfo "NeedsDownload"
+	66	[417]	MOVE     	16 13
+	67	[417]	CALL     	15 2 2	; 1 in 1 out
+	68	[418]	TEST     	5 0
+	69	[418]	JMP      	1	; to 71
+	70	[418]	NOT      	5 15
+	71	[419]	TEST     	15 0
+	72	[419]	JMP      	8	; to 81
+	73	[420]	GETFIELD 	16 0 14	; "DownloadProgressZips"
+	74	[420]	NEWTABLE 	17 2 0	; 0
+	75	[420]	EXTRAARG 	0
+	76	[420]	GETFIELD 	18 13 21	; "size"
+	77	[420]	SETFIELD 	17 21 18	; "size"
+	78	[420]	GETFIELD 	18 13 22	; "fullMD5"
+	79	[420]	SETFIELD 	17 22 18	; "fullMD5"
+	80	[420]	SETTABLE 	16 12 17
+	81	[422]	GETFIELD 	16 0 14	; "DownloadProgressZips"
+	82	[422]	GETTABLE 	16 16 12
+	83	[422]	TEST     	16 0
+	84	[422]	JMP      	36	; to 121
+	85	[423]	GETFIELD 	16 3 7	; "totalBytes"
+	86	[423]	GETFIELD 	17 13 21	; "size"
+	87	[423]	ADD      	16 16 17
+	88	[423]	MMBIN    	16 17 6	; __add
+	89	[423]	SETFIELD 	3 7 16	; "totalBytes"
+	90	[424]	GETTABLE 	16 4 12
+	91	[424]	TEST     	16 1
+	92	[424]	JMP      	28	; to 121
+	93	[425]	TEST     	15 1
+	94	[425]	JMP      	6	; to 101
+	95	[426]	GETFIELD 	16 3 5	; "downloadedBytes"
+	96	[426]	GETFIELD 	17 13 21	; "size"
+	97	[426]	ADD      	16 16 17
+	98	[426]	MMBIN    	16 17 6	; __add
+	99	[426]	SETFIELD 	3 5 16	; "downloadedBytes"
+	100	[426]	JMP      	20	; to 121
+	101	[427]	TEST     	1 0
+	102	[427]	JMP      	18	; to 121
+	103	[428]	SELF     	16 1 23k	; "GetFileSize"
+	104	[428]	MOVE     	18 12
+	105	[428]	LOADK    	19 24	; ".temp"
+	106	[428]	CONCAT   	18 2
+	107	[428]	CALL     	16 3 2	; 2 in 1 out
+	108	[429]	GETFIELD 	17 3 5	; "downloadedBytes"
+	109	[429]	GETTABUP 	18 0 25	; _ENV "math"
+	110	[429]	GETFIELD 	18 18 26	; "min"
+	111	[429]	GETFIELD 	19 13 21	; "size"
+	112	[429]	GETTABUP 	20 0 25	; _ENV "math"
+	113	[429]	GETFIELD 	20 20 27	; "max"
+	114	[429]	LOADI    	21 0
+	115	[429]	MOVE     	22 16
+	116	[429]	CALL     	20 3 0	; 2 in all out
+	117	[429]	CALL     	18 0 2	; all in 1 out
+	118	[429]	ADD      	17 17 18
+	119	[429]	MMBIN    	17 18 6	; __add
+	120	[429]	SETFIELD 	3 5 17	; "downloadedBytes"
+	121	[407]	TFORCALL 	8 2
+	122	[407]	TFORLOOP 	8 81	; to 42
+	123	[434]	CLOSE    	8
+	124	[435]	TEST     	2 0
+	125	[435]	JMP      	13	; to 139
+	126	[436]	GETFIELD 	8 3 5	; "downloadedBytes"
+	127	[436]	SELF     	9 2 28k	; "GetPlannedDownloadedSize"
+	128	[436]	CALL     	9 2 2	; 1 in 1 out
+	129	[436]	ADD      	8 8 9
+	130	[436]	MMBIN    	8 9 6	; __add
+	131	[436]	SETFIELD 	3 5 8	; "downloadedBytes"
+	132	[437]	GETTABUP 	8 0 25	; _ENV "math"
+	133	[437]	GETFIELD 	8 8 27	; "max"
+	134	[437]	LOADI    	9 0
+	135	[437]	SELF     	10 2 29k	; "GetSpeed"
+	136	[437]	CALL     	10 2 0	; 1 in all out
+	137	[437]	CALL     	8 0 2	; all in 1 out
+	138	[437]	SETFIELD 	3 10 8	; "speedBytesPerSec"
+	139	[439]	GETTABUP 	8 0 25	; _ENV "math"
+	140	[439]	GETFIELD 	8 8 26	; "min"
+	141	[439]	GETFIELD 	9 3 7	; "totalBytes"
+	142	[439]	GETFIELD 	10 3 5	; "downloadedBytes"
+	143	[439]	CALL     	8 3 2	; 2 in 1 out
+	144	[439]	SETFIELD 	3 5 8	; "downloadedBytes"
+	145	[440]	GETFIELD 	8 3 7	; "totalBytes"
+	146	[440]	GTI      	8 0 0
+	147	[440]	JMP      	6	; to 154
+	148	[441]	GETFIELD 	8 3 5	; "downloadedBytes"
+	149	[441]	GETFIELD 	9 3 7	; "totalBytes"
+	150	[441]	DIV      	8 8 9
+	151	[441]	MMBIN    	8 9 11	; __div
+	152	[441]	TEST     	8 1
+	153	[441]	JMP      	1	; to 155
+	154	[441]	LOADI    	8 1
+	155	[441]	SETFIELD 	3 8 8	; "downloadProgress"
+	156	[442]	GTI      	6 0 0
+	157	[442]	JMP      	4	; to 162
+	158	[442]	DIV      	8 7 6
+	159	[442]	MMBIN    	7 6 11	; __div
+	160	[442]	TEST     	8 1
+	161	[442]	JMP      	1	; to 163
+	162	[442]	LOADI    	8 1
+	163	[442]	SETFIELD 	3 9 8	; "verifyProgress"
+	164	[443]	TEST     	5 0
+	165	[443]	JMP      	3	; to 169
+	166	[443]	LOADK    	8 31	; "Ready"
+	167	[443]	TEST     	8 1
+	168	[443]	JMP      	1	; to 170
+	169	[443]	LOADK    	8 32	; "Idle"
+	170	[443]	SETFIELD 	3 30 8	; "state"
+	171	[444]	RETURN   	3 2 0	; 1 out
+	172	[445]	RETURN   	8 1 0	; 0 out
+constants (33) for 0000016806fcc0b0:
+	0	S	"hasPreDownload"
+	1	B	true
+	2	S	"targetVersion"
+	3	S	"version"
+	4	S	"planReady"
+	5	S	"downloadedBytes"
+	6	I	0
+	7	S	"totalBytes"
+	8	S	"downloadProgress"
+	9	S	"verifyProgress"
+	10	S	"speedBytesPerSec"
+	11	S	"ipairs"
+	12	S	"PlannedZips"
+	13	S	"localPath"
+	14	S	"DownloadProgressZips"
+	15	S	"pairs"
+	16	S	"ZipsInfo"
+	17	S	"paks"
+	18	S	"shouldDownload"
+	19	S	"isValid"
+	20	S	"NeedsDownload"
+	21	S	"size"
+	22	S	"fullMD5"
+	23	S	"GetFileSize"
+	24	S	".temp"
+	25	S	"math"
+	26	S	"min"
+	27	S	"max"
+	28	S	"GetPlannedDownloadedSize"
+	29	S	"GetSpeed"
+	30	S	"state"
+	31	S	"Ready"
+	32	S	"Idle"
+locals (29) for 0000016806fcc0b0:
+	0	context	1	173
+	1	versionExt	1	173
+	2	downloader	1	173
+	3	snapshot	12	173
+	4	planned	14	173
+	5	(for state)	23	28
+	6	(for state)	23	28
+	7	(for state)	23	28
+	8	(for state)	23	28
+	9	_	24	26
+	10	zip	24	26
+	11	ready	30	173
+	12	selectedCount	32	173
+	13	verifiedCount	32	173
+	14	(for state)	41	123
+	15	(for state)	41	123
+	16	(for state)	41	123
+	17	(for state)	41	123
+	18	path	42	121
+	19	zip	42	121
+	20	selected	43	121
+	21	(for state)	46	62
+	22	(for state)	46	62
+	23	(for state)	46	62
+	24	(for state)	46	62
+	25	_	47	60
+	26	pak	47	60
+	27	missing	68	121
+	28	size	108	121
+upvalues (2) for 0000016806fcc0b0:
+	0	_ENV	0	0
+	1	HotUpdateZipInfo	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:447,454> (18 instructions at 0000016806fcc800)
+3 params, 7 slots, 0 upvalues, 4 locals, 9 constants, 0 functions
+	1	[448]	GETFIELD 	3 0 0	; "Manager"
+	2	[448]	SELF     	3 3 1k	; "GetPreDownloadProgress"
+	3	[448]	CALL     	3 2 2	; 1 in 1 out
+	4	[449]	SETFIELD 	3 2 1	; "state"
+	5	[450]	SETFIELD 	3 3 2	; "errorCode"
+	6	[451]	TEST     	2 0
+	7	[451]	JMP      	3	; to 11
+	8	[451]	LOADK    	4 5	; "predownload failed"
+	9	[451]	TEST     	4 1
+	10	[451]	JMP      	1	; to 12
+	11	[451]	LOADNIL  	4 0	; 1 out
+	12	[451]	SETFIELD 	3 4 4	; "errorMessage"
+	13	[452]	SETFIELD 	3 6 7k	; "speedBytesPerSec" 0
+	14	[453]	GETFIELD 	4 0 0	; "Manager"
+	15	[453]	SELF     	4 4 8k	; "SetPreDownloadProgress"
+	16	[453]	MOVE     	6 3
+	17	[453]	CALL     	4 3 1	; 2 in 0 out
+	18	[454]	RETURN0  	
+constants (9) for 0000016806fcc800:
+	0	S	"Manager"
+	1	S	"GetPreDownloadProgress"
+	2	S	"state"
+	3	S	"errorCode"
+	4	S	"errorMessage"
+	5	S	"predownload failed"
+	6	S	"speedBytesPerSec"
+	7	I	0
+	8	S	"SetPreDownloadProgress"
+locals (4) for 0000016806fcc800:
+	0	self	1	19
+	1	state	1	19
+	2	errorCode	1	19
+	3	snapshot	4	19
+upvalues (0) for 0000016806fcc800:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:456,465> (40 instructions at 0000016806fccda0)
+2 params, 7 slots, 2 upvalues, 4 locals, 12 constants, 0 functions
+	1	[457]	GETFIELD 	2 0 0	; "Manager"
+	2	[457]	GETFIELD 	2 2 1	; "PreDownloadContext"
+	3	[458]	TEST     	2 1
+	4	[458]	JMP      	1	; to 6
+	5	[458]	RETURN0  	
+	6	[459]	GETTABUP 	3 0 2	; lt_PreDownload "GetPreDownloadProgress"
+	7	[459]	MOVE     	4 2
+	8	[460]	TEST     	1 1
+	9	[460]	JMP      	6	; to 16
+	10	[460]	GETTABUP 	5 1 3	; _ENV "UE"
+	11	[460]	GETFIELD 	5 5 4	; "UVersionUpdateExt"
+	12	[460]	GETFIELD 	5 5 5	; "Get"
+	13	[460]	CALL     	5 1 2	; 0 in 1 out
+	14	[460]	TEST     	5 1
+	15	[460]	JMP      	1	; to 17
+	16	[460]	LOADNIL  	5 0	; 1 out
+	17	[460]	TEST     	1 0
+	18	[460]	JMP      	3	; to 22
+	19	[460]	GETFIELD 	6 0 6	; "Downloader"
+	20	[460]	TEST     	6 1
+	21	[460]	JMP      	1	; to 23
+	22	[460]	LOADNIL  	6 0	; 1 out
+	23	[459]	CALL     	3 4 2	; 3 in 1 out
+	24	[461]	TEST     	1 0
+	25	[461]	JMP      	10	; to 36
+	26	[462]	GETFIELD 	4 0 6	; "Downloader"
+	27	[462]	SELF     	4 4 8k	; "IsTailProcessing"
+	28	[462]	CALL     	4 2 2	; 1 in 1 out
+	29	[462]	TEST     	4 0
+	30	[462]	JMP      	3	; to 34
+	31	[462]	LOADK    	4 9	; "Verifying"
+	32	[462]	TEST     	4 1
+	33	[462]	JMP      	1	; to 35
+	34	[462]	LOADK    	4 10	; "Downloading"
+	35	[462]	SETFIELD 	3 7 4	; "state"
+	36	[464]	GETFIELD 	4 0 0	; "Manager"
+	37	[464]	SELF     	4 4 11k	; "SetPreDownloadProgress"
+	38	[464]	MOVE     	6 3
+	39	[464]	CALL     	4 3 1	; 2 in 0 out
+	40	[465]	RETURN0  	
+constants (12) for 0000016806fccda0:
+	0	S	"Manager"
+	1	S	"PreDownloadContext"
+	2	S	"GetPreDownloadProgress"
+	3	S	"UE"
+	4	S	"UVersionUpdateExt"
+	5	S	"Get"
+	6	S	"Downloader"
+	7	S	"state"
+	8	S	"IsTailProcessing"
+	9	S	"Verifying"
+	10	S	"Downloading"
+	11	S	"SetPreDownloadProgress"
+locals (4) for 0000016806fccda0:
+	0	self	1	41
+	1	downloading	1	41
+	2	context	3	41
+	3	snapshot	24	41
+upvalues (2) for 0000016806fccda0:
+	0	lt_PreDownload	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:467,471> (14 instructions at 0000016806fcc410)
+1 param, 4 slots, 1 upvalue, 1 local, 5 constants, 0 functions
+	1	[468]	GETFIELD 	1 0 0	; "Manager"
+	2	[468]	GETFIELD 	1 1 1	; "PreDownloadContext"
+	3	[468]	TEST     	1 1
+	4	[468]	JMP      	1	; to 6
+	5	[468]	RETURN0  	
+	6	[469]	GETTABUP 	1 0 2	; lt_PreDownload "RefreshPreDownloadSelection"
+	7	[469]	GETFIELD 	2 0 0	; "Manager"
+	8	[469]	GETFIELD 	2 2 1	; "PreDownloadContext"
+	9	[469]	GETFIELD 	3 0 0	; "Manager"
+	10	[469]	GETFIELD 	3 3 3	; "MultiLanguage"
+	11	[469]	CALL     	1 3 1	; 2 in 0 out
+	12	[470]	SELF     	1 0 4k	; "RefreshProgress"
+	13	[470]	CALL     	1 2 1	; 1 in 0 out
+	14	[471]	RETURN0  	
+constants (5) for 0000016806fcc410:
+	0	S	"Manager"
+	1	S	"PreDownloadContext"
+	2	S	"RefreshPreDownloadSelection"
+	3	S	"MultiLanguage"
+	4	S	"RefreshProgress"
+locals (1) for 0000016806fcc410:
+	0	self	1	15
+upvalues (1) for 0000016806fcc410:
+	0	lt_PreDownload	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:473,480> (18 instructions at 0000016806fcc5c0)
+3 params, 7 slots, 1 upvalue, 3 locals, 13 constants, 0 functions
+	1	[474]	GETTABUP 	3 0 0	; _ENV "_SP"
+	2	[474]	GETFIELD 	3 3 1	; "Logger"
+	3	[474]	GETFIELD 	3 3 2	; "LogError"
+	4	[474]	LOADK    	4 3	; "PreDownload: "
+	5	[474]	GETTABUP 	5 0 4	; _ENV "tostring"
+	6	[474]	MOVE     	6 1
+	7	[474]	CALL     	5 2 2	; 1 in 1 out
+	8	[474]	CONCAT   	4 2
+	9	[474]	CALL     	3 2 1	; 1 in 0 out
+	10	[475]	SETFIELD 	0 5 6k	; "RequestUUID" nil
+	11	[476]	SETFIELD 	0 7 6k	; "RequestKind" nil
+	12	[477]	SETFIELD 	0 8 6k	; "RequestUrl" nil
+	13	[478]	SETFIELD 	0 9 6k	; "PendingContext" nil
+	14	[479]	SELF     	3 0 10k	; "SetPhase"
+	15	[479]	LOADK    	5 11	; "Failed"
+	16	[479]	GETFIELD 	6 2 12	; "error_code"
+	17	[479]	CALL     	3 4 1	; 3 in 0 out
+	18	[480]	RETURN0  	
+constants (13) for 0000016806fcc5c0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogError"
+	3	S	"PreDownload: "
+	4	S	"tostring"
+	5	S	"RequestUUID"
+	6	N	nil
+	7	S	"RequestKind"
+	8	S	"RequestUrl"
+	9	S	"PendingContext"
+	10	S	"SetPhase"
+	11	S	"Failed"
+	12	S	"error_code"
+locals (3) for 0000016806fcc5c0:
+	0	self	1	19
+	1	reason	1	19
+	2	errorInfo	1	19
+upvalues (1) for 0000016806fcc5c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_PreDownload.lua:482,492> (29 instructions at 0000016806fccad0)
+1 param, 6 slots, 1 upvalue, 3 locals, 12 constants, 0 functions
+	1	[483]	GETFIELD 	1 0 0	; "Manager"
+	2	[483]	GETFIELD 	1 1 1	; "PreDownloadContext"
+	3	[484]	TEST     	1 1
+	4	[484]	JMP      	7	; to 12
+	5	[485]	LOADK    	2 2	; "predownload context disappeared"
+	6	[485]	NEWTABLE 	3 1 0	; 0
+	7	[485]	EXTRAARG 	0
+	8	[485]	GETFIELD 	4 0 4	; "ErrorCodes"
+	9	[485]	GETFIELD 	4 4 5	; "PreDownloadContextMissing"
+	10	[485]	SETFIELD 	3 3 4	; "error_code"
+	11	[485]	RETURN   	2 3 0	; 2 out
+	12	[487]	GETTABUP 	2 0 6	; lt_PreDownload "GetPreDownloadProgress"
+	13	[487]	MOVE     	3 1
+	14	[487]	CALL     	2 2 2	; 1 in 1 out
+	15	[488]	GETFIELD 	3 2 7	; "state"
+	16	[488]	EQK      	3 8 1	; "Ready"
+	17	[488]	JMP      	7	; to 25
+	18	[489]	LOADK    	3 9	; "predownload resources are not verified"
+	19	[489]	NEWTABLE 	4 1 0	; 0
+	20	[489]	EXTRAARG 	0
+	21	[489]	GETFIELD 	5 0 4	; "ErrorCodes"
+	22	[489]	GETFIELD 	5 5 10	; "PreDownloadNotReady"
+	23	[489]	SETFIELD 	4 3 5	; "error_code"
+	24	[489]	RETURN   	3 3 0	; 2 out
+	25	[491]	GETFIELD 	3 0 0	; "Manager"
+	26	[491]	SELF     	3 3 11k	; "SetPreDownloadProgress"
+	27	[491]	MOVE     	5 2
+	28	[491]	CALL     	3 3 1	; 2 in 0 out
+	29	[492]	RETURN0  	
+constants (12) for 0000016806fccad0:
+	0	S	"Manager"
+	1	S	"PreDownloadContext"
+	2	S	"predownload context disappeared"
+	3	S	"error_code"
+	4	S	"ErrorCodes"
+	5	S	"PreDownloadContextMissing"
+	6	S	"GetPreDownloadProgress"
+	7	S	"state"
+	8	S	"Ready"
+	9	S	"predownload resources are not verified"
+	10	S	"PreDownloadNotReady"
+	11	S	"SetPreDownloadProgress"
+locals (3) for 0000016806fccad0:
+	0	self	1	30
+	1	context	3	30
+	2	snapshot	15	30
+upvalues (1) for 0000016806fccad0:
+	0	lt_PreDownload	1	0

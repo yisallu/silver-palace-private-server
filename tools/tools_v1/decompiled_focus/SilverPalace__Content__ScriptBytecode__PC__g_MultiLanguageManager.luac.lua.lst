@@ -1,0 +1,3342 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:0,0> (192 instructions at 0000023a37287b20)
+0+ params, 5 slots, 1 upvalue, 4 locals, 108 constants, 53 functions
+	1	[1]	VARARGPREP	0
+	2	[10]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[10]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[10]	LOADK    	1 2	; "Global/GlobalSystem/GlobalSystemBase"
+	5	[10]	CALL     	0 2 2	; 1 in 1 out
+	6	[11]	GETTABUP 	1 0 4	; _ENV "require"
+	7	[11]	LOADK    	2 5	; "Global.GlobalSystem.MultiLanguageManager.MultiLanguageManagerConfig"
+	8	[11]	CALL     	1 2 2	; 1 in 1 out
+	9	[11]	SETFIELD 	0 3 1	; "Config"
+	10	[13]	NEWTABLE 	1 5 0	; 0
+	11	[13]	EXTRAARG 	0
+	12	[14]	GETFIELD 	2 0 3	; "Config"
+	13	[14]	GETFIELD 	2 2 6	; "LanguageType"
+	14	[14]	GETFIELD 	2 2 8	; "c_zh"
+	15	[14]	SETFIELD 	1 7 2	; "zh_CN"
+	16	[15]	GETFIELD 	2 0 3	; "Config"
+	17	[15]	GETFIELD 	2 2 6	; "LanguageType"
+	18	[15]	GETFIELD 	2 2 10	; "c_en"
+	19	[15]	SETFIELD 	1 9 2	; "en_US"
+	20	[16]	GETFIELD 	2 0 3	; "Config"
+	21	[16]	GETFIELD 	2 2 6	; "LanguageType"
+	22	[16]	GETFIELD 	2 2 12	; "c_ja"
+	23	[16]	SETFIELD 	1 11 2	; "ja_JP"
+	24	[17]	GETFIELD 	2 0 3	; "Config"
+	25	[17]	GETFIELD 	2 2 6	; "LanguageType"
+	26	[17]	GETFIELD 	2 2 14	; "c_ko"
+	27	[17]	SETFIELD 	1 13 2	; "ko_KR"
+	28	[18]	GETFIELD 	2 0 3	; "Config"
+	29	[18]	GETFIELD 	2 2 6	; "LanguageType"
+	30	[18]	GETFIELD 	2 2 16	; "c_zhtw"
+	31	[18]	SETFIELD 	1 15 2	; "zh_TW"
+	32	[19]	GETFIELD 	2 0 3	; "Config"
+	33	[19]	GETFIELD 	2 2 6	; "LanguageType"
+	34	[19]	GETFIELD 	2 2 18	; "c_de"
+	35	[19]	SETFIELD 	1 17 2	; "de_DE"
+	36	[20]	GETFIELD 	2 0 3	; "Config"
+	37	[20]	GETFIELD 	2 2 6	; "LanguageType"
+	38	[20]	GETFIELD 	2 2 20	; "c_fr"
+	39	[20]	SETFIELD 	1 19 2	; "fr_FR"
+	40	[21]	GETFIELD 	2 0 3	; "Config"
+	41	[21]	GETFIELD 	2 2 6	; "LanguageType"
+	42	[21]	GETFIELD 	2 2 22	; "c_ru"
+	43	[21]	SETFIELD 	1 21 2	; "ru_RU"
+	44	[22]	GETFIELD 	2 0 3	; "Config"
+	45	[22]	GETFIELD 	2 2 6	; "LanguageType"
+	46	[22]	GETFIELD 	2 2 24	; "c_th"
+	47	[22]	SETFIELD 	1 23 2	; "th_TH"
+	48	[23]	GETFIELD 	2 0 3	; "Config"
+	49	[23]	GETFIELD 	2 2 6	; "LanguageType"
+	50	[23]	GETFIELD 	2 2 26	; "c_es"
+	51	[23]	SETFIELD 	1 25 2	; "es_LA"
+	52	[24]	GETFIELD 	2 0 3	; "Config"
+	53	[24]	GETFIELD 	2 2 6	; "LanguageType"
+	54	[24]	GETFIELD 	2 2 28	; "c_id"
+	55	[24]	SETFIELD 	1 27 2	; "id_ID"
+	56	[25]	GETFIELD 	2 0 3	; "Config"
+	57	[25]	GETFIELD 	2 2 6	; "LanguageType"
+	58	[25]	GETFIELD 	2 2 30	; "c_pt"
+	59	[25]	SETFIELD 	1 29 2	; "pt_BR"
+	60	[26]	SETFIELD 	0 6 1	; "LanguageType"
+	61	[53]	CLOSURE  	1 0	; 0000023a37285d50
+	62	[28]	SETFIELD 	0 31 1	; "OnInitialize"
+	63	[57]	CLOSURE  	1 1	; 0000023a37285ed0
+	64	[55]	SETFIELD 	0 32 1	; "OnPostInitialize"
+	65	[82]	CLOSURE  	1 2	; 0000023a3728c4b0
+	66	[59]	SETFIELD 	0 33 1	; "OnUnInitialize"
+	67	[106]	CLOSURE  	1 3	; 0000023a3728c760
+	68	[84]	SETFIELD 	0 34 1	; "OnVersionUpdateFinished"
+	69	[116]	CLOSURE  	1 4	; 0000023a3728cb40
+	70	[108]	SETFIELD 	0 35 1	; "OnLanguageTypeChanged"
+	71	[119]	NEWTABLE 	1 5 0	; 0
+	72	[119]	EXTRAARG 	0
+	73	[120]	SETFIELD 	1 8 36k	; "c_zh" "zh-CN"
+	74	[120]	SETFIELD 	1 16 37k	; "c_zhtw" "zh-TW"
+	75	[120]	SETFIELD 	1 38 39k	; "c_zhhk" "zh-HK"
+	76	[120]	SETFIELD 	1 10 40k	; "c_en" "en-US"
+	77	[121]	SETFIELD 	1 12 41k	; "c_ja" "ja-JP"
+	78	[121]	SETFIELD 	1 14 42k	; "c_ko" "ko-KR"
+	79	[121]	SETFIELD 	1 20 43k	; "c_fr" "fr-FR"
+	80	[121]	SETFIELD 	1 18 44k	; "c_de" "de-DE"
+	81	[122]	SETFIELD 	1 22 45k	; "c_ru" "ru-RU"
+	82	[122]	SETFIELD 	1 24 46k	; "c_th" "th-TH"
+	83	[122]	SETFIELD 	1 26 47k	; "c_es" "es-419"
+	84	[122]	SETFIELD 	1 30 48k	; "c_pt" "pt-BR"
+	85	[123]	SETFIELD 	1 28 49k	; "c_id" "id-ID"
+	86	[123]	SETFIELD 	1 50 51k	; "c_vi" "vi-VN"
+	87	[131]	CLOSURE  	2 5	; 0000023a3728cc30
+	88	[138]	CLOSURE  	3 6	; 0000023a3728cdc0
+	89	[133]	SETFIELD 	0 52 3	; "LoadStartUpLanguageTable"
+	90	[150]	CLOSURE  	3 7	; 0000023a3728d860
+	91	[141]	SETFIELD 	0 53 3	; "LanguageChangeTrack"
+	92	[187]	CLOSURE  	3 8	; 0000023a3728d980
+	93	[153]	SETFIELD 	0 54 3	; "LoadLanguageTable"
+	94	[211]	CLOSURE  	3 9	; 0000023a3728dbc0
+	95	[189]	SETFIELD 	0 55 3	; "UnLoadLanguageFile"
+	96	[253]	CLOSURE  	3 10	; 0000023a3728da10
+	97	[213]	SETFIELD 	0 56 3	; "GetTransData"
+	98	[269]	CLOSURE  	3 11	; 0000023a3728daa0
+	99	[257]	SETFIELD 	0 57 3	; "BuildScenarioChapterTables"
+	100	[278]	CLOSURE  	3 12	; 0000023a3728d8f0
+	101	[272]	SETFIELD 	0 58 3	; "GetScenarioChapterTables"
+	102	[297]	CLOSURE  	3 13	; 0000023a3728dd70
+	103	[283]	SETFIELD 	0 59 3	; "IsScenarioChapterTableExported"
+	104	[316]	CLOSURE  	3 14	; 0000023a3728db30
+	105	[300]	SETFIELD 	0 60 3	; "PreloadScenarioChapterTables"
+	106	[328]	CLOSURE  	3 15	; 0000023a3728dc50
+	107	[319]	SETFIELD 	0 61 3	; "OnScenarioChapterTableLoaded"
+	108	[344]	CLOSURE  	3 16	; 0000023a3728e280
+	109	[332]	SETFIELD 	0 62 3	; "IsCurrentScenarioChapterTable"
+	110	[349]	CLOSURE  	3 17	; 0000023a3728df20
+	111	[346]	SETFIELD 	0 63 3	; "IsStartUpState"
+	112	[353]	CLOSURE  	3 18	; 0000023a3728dce0
+	113	[351]	SETFIELD 	0 64 3	; "IsLoginState"
+	114	[374]	CLOSURE  	3 19	; 0000023a3728d7d0
+	115	[357]	SETFIELD 	0 65 3	; "GetLanguageTransData"
+	116	[394]	CLOSURE  	3 20	; 0000023a3728e550
+	117	[377]	SETFIELD 	0 66 3	; "GetScenarioTransData"
+	118	[399]	CLOSURE  	3 21	; 0000023a3728de90
+	119	[396]	SETFIELD 	0 67 3	; "SetLanguageTypeToID"
+	120	[406]	CLOSURE  	3 22	; 0000023a3728dfb0
+	121	[404]	SETFIELD 	0 68 3	; "SetLanguageType"
+	122	[410]	CLOSURE  	3 23	; 0000023a3728d740
+	123	[408]	SETFIELD 	0 69 3	; "RegisterLanguageChangedDelegate"
+	124	[414]	CLOSURE  	3 24	; 0000023a3728e040
+	125	[412]	SETFIELD 	0 70 3	; "UnRegisterLanguageChangedDelegate"
+	126	[427]	CLOSURE  	3 25	; 0000023a3728e160
+	127	[419]	SETFIELD 	0 71 3	; "GetLanguageType"
+	128	[454]	CLOSURE  	3 26	; 0000023a3728e3a0
+	129	[434]	SETFIELD 	0 72 3	; "GetLanguageKey"
+	130	[480]	CLOSURE  	3 27	; 0000023a3728e5e0
+	131	[463]	SETFIELD 	0 73 3	; "GetLanguageByHeSDKCode"
+	132	[505]	CLOSURE  	3 28	; 0000023a3728e1f0
+	133	[488]	SETFIELD 	0 74 3	; "GetHeSDKCodeByLanguageType"
+	134	[517]	CLOSURE  	3 29	; 0000023a3728e4c0
+	135	[509]	SETFIELD 	0 75 3	; "GetVoiceType"
+	136	[526]	CLOSURE  	3 30	; 0000023a37294d60
+	137	[519]	SETFIELD 	0 76 3	; "GetVoiceIndex"
+	138	[545]	CLOSURE  	3 31	; 0000023a372942b0
+	139	[532]	SETFIELD 	0 77 3	; "IsAudioPakDownloaded"
+	140	[564]	CLOSURE  	3 32	; 0000023a37295e40
+	141	[551]	SETFIELD 	0 78 3	; "GetAudioPakDownloadSize"
+	142	[573]	CLOSURE  	3 33	; 0000023a372944f0
+	143	[569]	SETFIELD 	0 79 3	; "CanDownloadAudioPak"
+	144	[575]	NEWTABLE 	3 3 0	; 0
+	145	[575]	EXTRAARG 	0
+	146	[576]	SETFIELD 	3 81 82k	; "InUse" 1
+	147	[577]	SETFIELD 	3 83 84k	; "NotInstalled" 2
+	148	[578]	SETFIELD 	3 85 86k	; "DeleteFailed" 3
+	149	[579]	SETFIELD 	0 80 3	; "EAudioPakUninstallError"
+	150	[583]	CLOSURE  	3 34	; 0000023a37294850
+	151	[581]	SETFIELD 	0 87 3	; "GetCurrentVoiceType"
+	152	[587]	CLOSURE  	3 35	; 0000023a37295390
+	153	[585]	SETFIELD 	0 88 3	; "IsVoiceInUse"
+	154	[607]	CLOSURE  	3 36	; 0000023a37294460
+	155	[589]	SETFIELD 	0 89 3	; "GetInstalledAudioPakList"
+	156	[630]	CLOSURE  	3 37	; 0000023a37295d20
+	157	[609]	SETFIELD 	0 90 3	; "UninstallAudioPak"
+	158	[641]	CLOSURE  	3 38	; 0000023a37294f10
+	159	[635]	SETFIELD 	0 91 3	; "SetVoiceSetting"
+	160	[649]	CLOSURE  	3 39	; 0000023a37295f60
+	161	[644]	SETFIELD 	0 92 3	; "SetVoiceSettingPendingDownload"
+	162	[671]	CLOSURE  	3 40	; 0000023a372948e0
+	163	[658]	SETFIELD 	0 93 3	; "SwitchAudioPak"
+	164	[693]	CLOSURE  	3 41	; 0000023a37294bb0
+	165	[676]	SETFIELD 	0 94 3	; "DownLoadAudioPak"
+	166	[704]	CLOSURE  	3 42	; 0000023a372954b0
+	167	[695]	SETFIELD 	0 95 3	; "SetAudioTypeInLogin"
+	168	[714]	CLOSURE  	3 43	; 0000023a372943d0
+	169	[708]	SETFIELD 	0 96 3	; "OnGameSettingChanged"
+	170	[809]	CLOSURE  	3 44	; 0000023a37294970
+	171	[720]	SETFIELD 	0 97 3	; "OnGameSettingCalOption"
+	172	[822]	CLOSURE  	3 45	; 0000023a37294610
+	173	[813]	SETFIELD 	0 98 3	; "GetEmptySetting"
+	174	[826]	CLOSURE  	3 46	; 0000023a37294220
+	175	[824]	SETFIELD 	0 99 3	; "GetEmptyMultiLanguageSettingItem"
+	176	[830]	CLOSURE  	3 47	; 0000023a37294a00
+	177	[828]	SETFIELD 	0 100 3	; "GetEmptyMultiVoiceSettingItem"
+	178	[853]	CLOSURE  	3 48	; 0000023a37294a90
+	179	[834]	SETFIELD 	0 101 3	; "OnLanguageSettingChanged"
+	180	[866]	CLOSURE  	3 49	; 0000023a37295930
+	181	[857]	SETFIELD 	0 102 3	; "OnVoiceSettingChanged"
+	182	[868]	NEWTABLE 	3 1 0	; 0
+	183	[868]	EXTRAARG 	0
+	184	[868]	SETFIELD 	3 103 104k	; "n" 0
+	185	[895]	CLOSURE  	4 50	; 0000023a372956f0
+	186	[869]	SETFIELD 	0 105 4	; "TryGetLocalizedText"
+	187	[923]	CLOSURE  	4 51	; 0000023a37294b20
+	188	[897]	SETFIELD 	0 106 4	; "TryGetLocalizedTextForVM"
+	189	[939]	CLOSURE  	4 52	; 0000023a37294580
+	190	[930]	SETFIELD 	0 107 4	; "GetFormattedTransText"
+	191	[941]	RETURN   	0 2 1	; 1 out
+	192	[941]	RETURN   	4 1 1	; 0 out
+constants (108) for 0000023a37287b20:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"Global/GlobalSystem/GlobalSystemBase"
+	3	S	"Config"
+	4	S	"require"
+	5	S	"Global.GlobalSystem.MultiLanguageManager.MultiLanguageManagerConfig"
+	6	S	"LanguageType"
+	7	S	"zh_CN"
+	8	S	"c_zh"
+	9	S	"en_US"
+	10	S	"c_en"
+	11	S	"ja_JP"
+	12	S	"c_ja"
+	13	S	"ko_KR"
+	14	S	"c_ko"
+	15	S	"zh_TW"
+	16	S	"c_zhtw"
+	17	S	"de_DE"
+	18	S	"c_de"
+	19	S	"fr_FR"
+	20	S	"c_fr"
+	21	S	"ru_RU"
+	22	S	"c_ru"
+	23	S	"th_TH"
+	24	S	"c_th"
+	25	S	"es_LA"
+	26	S	"c_es"
+	27	S	"id_ID"
+	28	S	"c_id"
+	29	S	"pt_BR"
+	30	S	"c_pt"
+	31	S	"OnInitialize"
+	32	S	"OnPostInitialize"
+	33	S	"OnUnInitialize"
+	34	S	"OnVersionUpdateFinished"
+	35	S	"OnLanguageTypeChanged"
+	36	S	"zh-CN"
+	37	S	"zh-TW"
+	38	S	"c_zhhk"
+	39	S	"zh-HK"
+	40	S	"en-US"
+	41	S	"ja-JP"
+	42	S	"ko-KR"
+	43	S	"fr-FR"
+	44	S	"de-DE"
+	45	S	"ru-RU"
+	46	S	"th-TH"
+	47	S	"es-419"
+	48	S	"pt-BR"
+	49	S	"id-ID"
+	50	S	"c_vi"
+	51	S	"vi-VN"
+	52	S	"LoadStartUpLanguageTable"
+	53	S	"LanguageChangeTrack"
+	54	S	"LoadLanguageTable"
+	55	S	"UnLoadLanguageFile"
+	56	S	"GetTransData"
+	57	S	"BuildScenarioChapterTables"
+	58	S	"GetScenarioChapterTables"
+	59	S	"IsScenarioChapterTableExported"
+	60	S	"PreloadScenarioChapterTables"
+	61	S	"OnScenarioChapterTableLoaded"
+	62	S	"IsCurrentScenarioChapterTable"
+	63	S	"IsStartUpState"
+	64	S	"IsLoginState"
+	65	S	"GetLanguageTransData"
+	66	S	"GetScenarioTransData"
+	67	S	"SetLanguageTypeToID"
+	68	S	"SetLanguageType"
+	69	S	"RegisterLanguageChangedDelegate"
+	70	S	"UnRegisterLanguageChangedDelegate"
+	71	S	"GetLanguageType"
+	72	S	"GetLanguageKey"
+	73	S	"GetLanguageByHeSDKCode"
+	74	S	"GetHeSDKCodeByLanguageType"
+	75	S	"GetVoiceType"
+	76	S	"GetVoiceIndex"
+	77	S	"IsAudioPakDownloaded"
+	78	S	"GetAudioPakDownloadSize"
+	79	S	"CanDownloadAudioPak"
+	80	S	"EAudioPakUninstallError"
+	81	S	"InUse"
+	82	I	1
+	83	S	"NotInstalled"
+	84	I	2
+	85	S	"DeleteFailed"
+	86	I	3
+	87	S	"GetCurrentVoiceType"
+	88	S	"IsVoiceInUse"
+	89	S	"GetInstalledAudioPakList"
+	90	S	"UninstallAudioPak"
+	91	S	"SetVoiceSetting"
+	92	S	"SetVoiceSettingPendingDownload"
+	93	S	"SwitchAudioPak"
+	94	S	"DownLoadAudioPak"
+	95	S	"SetAudioTypeInLogin"
+	96	S	"OnGameSettingChanged"
+	97	S	"OnGameSettingCalOption"
+	98	S	"GetEmptySetting"
+	99	S	"GetEmptyMultiLanguageSettingItem"
+	100	S	"GetEmptyMultiVoiceSettingItem"
+	101	S	"OnLanguageSettingChanged"
+	102	S	"OnVoiceSettingChanged"
+	103	S	"n"
+	104	I	0
+	105	S	"TryGetLocalizedText"
+	106	S	"TryGetLocalizedTextForVM"
+	107	S	"GetFormattedTransText"
+locals (4) for 0000023a37287b20:
+	0	MultiLanguageManager	6	193
+	1	TextCultures	87	193
+	2	ApplyTextCulture	88	193
+	3	VMLocalizeArgs	185	193
+upvalues (1) for 0000023a37287b20:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:28,53> (57 instructions at 0000023a37285d50)
+1 param, 5 slots, 1 upvalue, 1 local, 36 constants, 0 functions
+	1	[29]	SETFIELD 	0 0 1k	; "profileName" "g_MultiLanguageManager"
+	2	[31]	SETFIELD 	0 2 3k	; "LanguageTable" nil
+	3	[33]	SETFIELD 	0 4 3k	; "ScenarioChapterTables" nil
+	4	[34]	SETFIELD 	0 5 3k	; "ScenarioChapterTablesLang" nil
+	5	[35]	SETFIELD 	0 6 3k	; "TableRef" nil
+	6	[36]	SETFIELD 	0 7 3k	; "CallBack" nil
+	7	[38]	SETFIELD 	0 8 9k	; "LanguageTypeIsID" false
+	8	[40]	GETTABUP 	1 0 11	; _ENV "_SP"
+	9	[40]	GETFIELD 	1 1 12	; "DeclarationUtil"
+	10	[40]	GETFIELD 	1 1 13	; "LuaMultiCastDelegate"
+	11	[40]	CALL     	1 1 2	; 0 in 1 out
+	12	[40]	SETFIELD 	0 10 1	; "OnLanguageChangedDelegate"
+	13	[42]	GETTABUP 	1 0 11	; _ENV "_SP"
+	14	[42]	GETFIELD 	1 1 15	; "VersionUpdateManager"
+	15	[42]	SELF     	1 1 16k	; "RegisterOnAllPakMounted"
+	16	[42]	MOVE     	3 0
+	17	[42]	GETFIELD 	4 0 17	; "OnVersionUpdateFinished"
+	18	[42]	CALL     	1 4 2	; 3 in 1 out
+	19	[42]	SETFIELD 	0 14 1	; "AllPakMountedHandle"
+	20	[44]	SETFIELD 	0 18 19k	; "StartUpTable" "c_startup_zh"
+	21	[45]	GETTABUP 	1 0 11	; _ENV "_SP"
+	22	[45]	GETFIELD 	1 1 20	; "DataManager"
+	23	[45]	SELF     	1 1 21k	; "LoadTable"
+	24	[45]	GETFIELD 	3 0 18	; "StartUpTable"
+	25	[45]	CALL     	1 3 1	; 2 in 0 out
+	26	[47]	GETTABUP 	1 0 11	; _ENV "_SP"
+	27	[47]	GETFIELD 	1 1 23	; "GameSettingSystem"
+	28	[47]	SELF     	1 1 24k	; "RegisterGameSettingChangedDelegate"
+	29	[47]	MOVE     	3 0
+	30	[47]	GETFIELD 	4 0 25	; "OnGameSettingChanged"
+	31	[47]	CALL     	1 4 2	; 3 in 1 out
+	32	[47]	SETFIELD 	0 22 1	; "GameSettingChangedBindID"
+	33	[48]	GETTABUP 	1 0 11	; _ENV "_SP"
+	34	[48]	GETFIELD 	1 1 23	; "GameSettingSystem"
+	35	[48]	SELF     	1 1 27k	; "RegisterGameSettingCalOptionDelegate"
+	36	[48]	MOVE     	3 0
+	37	[48]	GETFIELD 	4 0 28	; "OnGameSettingCalOption"
+	38	[48]	CALL     	1 4 2	; 3 in 1 out
+	39	[48]	SETFIELD 	0 26 1	; "GameSettingCalOptionBindId"
+	40	[49]	NEWTABLE 	1 2 0	; 0
+	41	[49]	EXTRAARG 	0
+	42	[50]	GETTABUP 	2 0 11	; _ENV "_SP"
+	43	[50]	GETFIELD 	2 2 20	; "DataManager"
+	44	[50]	GETFIELD 	2 2 30	; "DataEnumTypeConfig"
+	45	[50]	GETFIELD 	2 2 31	; "ESettingID"
+	46	[50]	GETFIELD 	2 2 32	; "TextLanguage"
+	47	[50]	GETFIELD 	3 0 33	; "OnLanguageSettingChanged"
+	48	[50]	SETTABLE 	1 2 3
+	49	[51]	GETTABUP 	2 0 11	; _ENV "_SP"
+	50	[51]	GETFIELD 	2 2 20	; "DataManager"
+	51	[51]	GETFIELD 	2 2 30	; "DataEnumTypeConfig"
+	52	[51]	GETFIELD 	2 2 31	; "ESettingID"
+	53	[51]	GETFIELD 	2 2 34	; "VoiceLanguage"
+	54	[51]	GETFIELD 	3 0 35	; "OnVoiceSettingChanged"
+	55	[51]	SETTABLE 	1 2 3
+	56	[52]	SETFIELD 	0 29 1	; "SettingChangedFunctionTable"
+	57	[53]	RETURN0  	
+constants (36) for 0000023a37285d50:
+	0	S	"profileName"
+	1	S	"g_MultiLanguageManager"
+	2	S	"LanguageTable"
+	3	N	nil
+	4	S	"ScenarioChapterTables"
+	5	S	"ScenarioChapterTablesLang"
+	6	S	"TableRef"
+	7	S	"CallBack"
+	8	S	"LanguageTypeIsID"
+	9	B	false
+	10	S	"OnLanguageChangedDelegate"
+	11	S	"_SP"
+	12	S	"DeclarationUtil"
+	13	S	"LuaMultiCastDelegate"
+	14	S	"AllPakMountedHandle"
+	15	S	"VersionUpdateManager"
+	16	S	"RegisterOnAllPakMounted"
+	17	S	"OnVersionUpdateFinished"
+	18	S	"StartUpTable"
+	19	S	"c_startup_zh"
+	20	S	"DataManager"
+	21	S	"LoadTable"
+	22	S	"GameSettingChangedBindID"
+	23	S	"GameSettingSystem"
+	24	S	"RegisterGameSettingChangedDelegate"
+	25	S	"OnGameSettingChanged"
+	26	S	"GameSettingCalOptionBindId"
+	27	S	"RegisterGameSettingCalOptionDelegate"
+	28	S	"OnGameSettingCalOption"
+	29	S	"SettingChangedFunctionTable"
+	30	S	"DataEnumTypeConfig"
+	31	S	"ESettingID"
+	32	S	"TextLanguage"
+	33	S	"OnLanguageSettingChanged"
+	34	S	"VoiceLanguage"
+	35	S	"OnVoiceSettingChanged"
+locals (1) for 0000023a37285d50:
+	0	self	1	58
+upvalues (1) for 0000023a37285d50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:55,57> (1 instruction at 0000023a37285ed0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[57]	RETURN0  	
+constants (0) for 0000023a37285ed0:
+locals (1) for 0000023a37285ed0:
+	0	self	1	2
+upvalues (0) for 0000023a37285ed0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:59,82> (43 instructions at 0000023a3728c4b0)
+1 param, 4 slots, 1 upvalue, 1 local, 21 constants, 0 functions
+	1	[60]	SELF     	1 0 0k	; "UnLoadLanguageFile"
+	2	[60]	LOADTRUE 	3
+	3	[60]	CALL     	1 3 1	; 2 in 0 out
+	4	[61]	SETFIELD 	0 1 2k	; "LanguageTable" nil
+	5	[62]	SETFIELD 	0 3 2k	; "ScenarioChapterTables" nil
+	6	[63]	SETFIELD 	0 4 2k	; "ScenarioChapterTablesLang" nil
+	7	[64]	SETFIELD 	0 5 6k	; "LanguageTypeIsID" false
+	8	[65]	SETFIELD 	0 7 2k	; "StartUpTable" nil
+	9	[66]	SETFIELD 	0 8 2k	; "TableRef" nil
+	10	[67]	SETFIELD 	0 9 2k	; "CallBack" nil
+	11	[68]	GETFIELD 	1 0 10	; "OnLanguageChangedDelegate"
+	12	[68]	EQK      	1 2 1	; nil
+	13	[68]	JMP      	4	; to 18
+	14	[69]	GETFIELD 	1 0 10	; "OnLanguageChangedDelegate"
+	15	[69]	SELF     	1 1 11k	; "RemoveAll"
+	16	[69]	CALL     	1 2 1	; 1 in 0 out
+	17	[70]	SETFIELD 	0 10 2k	; "OnLanguageChangedDelegate" nil
+	18	[72]	GETFIELD 	1 0 12	; "GameSettingChangedBindID"
+	19	[72]	TEST     	1 0
+	20	[72]	JMP      	5	; to 26
+	21	[73]	GETTABUP 	1 0 13	; _ENV "_SP"
+	22	[73]	GETFIELD 	1 1 14	; "GameSettingSystem"
+	23	[73]	SELF     	1 1 15k	; "UnRegisterGameSettingChangedDelegate"
+	24	[73]	GETFIELD 	3 0 12	; "GameSettingChangedBindID"
+	25	[73]	CALL     	1 3 1	; 2 in 0 out
+	26	[75]	GETFIELD 	1 0 16	; "GameSettingCalOptionBindId"
+	27	[75]	TEST     	1 0
+	28	[75]	JMP      	5	; to 34
+	29	[76]	GETTABUP 	1 0 13	; _ENV "_SP"
+	30	[76]	GETFIELD 	1 1 14	; "GameSettingSystem"
+	31	[76]	SELF     	1 1 17k	; "UnRegisterGameSettingCalOptionDelegate"
+	32	[76]	GETFIELD 	3 0 16	; "GameSettingCalOptionBindId"
+	33	[76]	CALL     	1 3 1	; 2 in 0 out
+	34	[78]	GETFIELD 	1 0 18	; "AllPakMountedHandle"
+	35	[78]	TEST     	1 0
+	36	[78]	JMP      	6	; to 43
+	37	[79]	GETTABUP 	1 0 13	; _ENV "_SP"
+	38	[79]	GETFIELD 	1 1 19	; "VersionUpdateManager"
+	39	[79]	SELF     	1 1 20k	; "UnregisterOnAllPakMounted"
+	40	[79]	GETFIELD 	3 0 18	; "AllPakMountedHandle"
+	41	[79]	CALL     	1 3 1	; 2 in 0 out
+	42	[80]	SETFIELD 	0 18 2k	; "AllPakMountedHandle" nil
+	43	[82]	RETURN0  	
+constants (21) for 0000023a3728c4b0:
+	0	S	"UnLoadLanguageFile"
+	1	S	"LanguageTable"
+	2	N	nil
+	3	S	"ScenarioChapterTables"
+	4	S	"ScenarioChapterTablesLang"
+	5	S	"LanguageTypeIsID"
+	6	B	false
+	7	S	"StartUpTable"
+	8	S	"TableRef"
+	9	S	"CallBack"
+	10	S	"OnLanguageChangedDelegate"
+	11	S	"RemoveAll"
+	12	S	"GameSettingChangedBindID"
+	13	S	"_SP"
+	14	S	"GameSettingSystem"
+	15	S	"UnRegisterGameSettingChangedDelegate"
+	16	S	"GameSettingCalOptionBindId"
+	17	S	"UnRegisterGameSettingCalOptionDelegate"
+	18	S	"AllPakMountedHandle"
+	19	S	"VersionUpdateManager"
+	20	S	"UnregisterOnAllPakMounted"
+locals (1) for 0000023a3728c4b0:
+	0	self	1	44
+upvalues (1) for 0000023a3728c4b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:84,106> (65 instructions at 0000023a3728c760)
+1 param, 13 slots, 1 upvalue, 5 locals, 22 constants, 0 functions
+	1	[85]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[85]	GETFIELD 	1 1 1	; "GameSettingSystem"
+	3	[85]	SELF     	1 1 2k	; "GetSettingValue"
+	4	[85]	GETTABUP 	3 0 0	; _ENV "_SP"
+	5	[85]	GETFIELD 	3 3 3	; "DataManager"
+	6	[85]	GETFIELD 	3 3 4	; "DataEnumTypeConfig"
+	7	[85]	GETFIELD 	3 3 5	; "ESettingID"
+	8	[85]	GETFIELD 	3 3 6	; "TextLanguage"
+	9	[85]	CALL     	1 3 2	; 2 in 1 out
+	10	[86]	SELF     	2 0 7k	; "GetLanguageType"
+	11	[86]	MOVE     	4 1
+	12	[86]	CALL     	2 3 2	; 2 in 1 out
+	13	[87]	SELF     	3 0 8k	; "LoadLanguageTable"
+	14	[87]	MOVE     	5 2
+	15	[87]	CALL     	3 3 1	; 2 in 0 out
+	16	[91]	GETTABUP 	3 0 0	; _ENV "_SP"
+	17	[91]	GETFIELD 	3 3 1	; "GameSettingSystem"
+	18	[91]	SELF     	3 3 2k	; "GetSettingValue"
+	19	[91]	GETTABUP 	5 0 0	; _ENV "_SP"
+	20	[91]	GETFIELD 	5 5 3	; "DataManager"
+	21	[91]	GETFIELD 	5 5 4	; "DataEnumTypeConfig"
+	22	[91]	GETFIELD 	5 5 5	; "ESettingID"
+	23	[91]	GETFIELD 	5 5 9	; "VoiceLanguage"
+	24	[91]	CALL     	3 3 2	; 2 in 1 out
+	25	[92]	GETTABUP 	4 0 0	; _ENV "_SP"
+	26	[92]	GETFIELD 	4 4 1	; "GameSettingSystem"
+	27	[92]	SELF     	4 4 10k	; "SetSettingValue"
+	28	[92]	GETTABUP 	6 0 0	; _ENV "_SP"
+	29	[92]	GETFIELD 	6 6 3	; "DataManager"
+	30	[92]	GETFIELD 	6 6 4	; "DataEnumTypeConfig"
+	31	[92]	GETFIELD 	6 6 5	; "ESettingID"
+	32	[92]	GETFIELD 	6 6 9	; "VoiceLanguage"
+	33	[92]	MOVE     	7 3
+	34	[92]	LOADTRUE 	8
+	35	[92]	CALL     	4 5 1	; 4 in 0 out
+	36	[95]	SELF     	4 0 11k	; "GetVoiceType"
+	37	[95]	MOVE     	6 3
+	38	[95]	CALL     	4 3 2	; 2 in 1 out
+	39	[96]	EQK      	4 12 1	; nil
+	40	[96]	JMP      	5	; to 46
+	41	[97]	GETTABUP 	5 0 0	; _ENV "_SP"
+	42	[97]	GETFIELD 	5 5 13	; "AudioUtil"
+	43	[97]	GETFIELD 	5 5 14	; "SetLanguage"
+	44	[97]	MOVE     	6 4
+	45	[97]	CALL     	5 2 1	; 1 in 0 out
+	46	[100]	GETTABUP 	5 0 0	; _ENV "_SP"
+	47	[100]	GETFIELD 	5 5 15	; "Logger"
+	48	[100]	GETFIELD 	5 5 16	; "Log"
+	49	[100]	LOADK    	6 17	; "MultiLanguageManager:OnVersionUpdateFinished() is called, Language setting is: "
+	50	[100]	GETTABUP 	7 0 18	; _ENV "tostring"
+	51	[100]	MOVE     	8 1
+	52	[100]	CALL     	7 2 2	; 1 in 1 out
+	53	[101]	LOADK    	8 19	; " Voice Setting is: "
+	54	[101]	GETTABUP 	9 0 18	; _ENV "tostring"
+	55	[101]	MOVE     	10 3
+	56	[101]	CALL     	9 2 2	; 1 in 1 out
+	57	[102]	LOADK    	10 20	; " Voice type is: "
+	58	[102]	GETTABUP 	11 0 18	; _ENV "tostring"
+	59	[102]	MOVE     	12 4
+	60	[102]	CALL     	11 2 2	; 1 in 1 out
+	61	[102]	CONCAT   	6 6
+	62	[100]	CALL     	5 2 1	; 1 in 0 out
+	63	[105]	SELF     	5 0 21k	; "PreloadScenarioChapterTables"
+	64	[105]	CALL     	5 2 1	; 1 in 0 out
+	65	[106]	RETURN0  	
+constants (22) for 0000023a3728c760:
+	0	S	"_SP"
+	1	S	"GameSettingSystem"
+	2	S	"GetSettingValue"
+	3	S	"DataManager"
+	4	S	"DataEnumTypeConfig"
+	5	S	"ESettingID"
+	6	S	"TextLanguage"
+	7	S	"GetLanguageType"
+	8	S	"LoadLanguageTable"
+	9	S	"VoiceLanguage"
+	10	S	"SetSettingValue"
+	11	S	"GetVoiceType"
+	12	N	nil
+	13	S	"AudioUtil"
+	14	S	"SetLanguage"
+	15	S	"Logger"
+	16	S	"Log"
+	17	S	"MultiLanguageManager:OnVersionUpdateFinished() is called, Language setting is: "
+	18	S	"tostring"
+	19	S	" Voice Setting is: "
+	20	S	" Voice type is: "
+	21	S	"PreloadScenarioChapterTables"
+locals (5) for 0000023a3728c760:
+	0	self	1	66
+	1	language_setting	10	66
+	2	language_type	13	66
+	3	voice_setting	25	66
+	4	audio_lang_type	39	66
+upvalues (1) for 0000023a3728c760:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:108,116> (18 instructions at 0000023a3728cb40)
+3 params, 7 slots, 0 upvalues, 3 locals, 5 constants, 0 functions
+	1	[109]	GETFIELD 	3 0 0	; "OnLanguageChangedDelegate"
+	2	[109]	SELF     	3 3 1k	; "Broadcast"
+	3	[109]	MOVE     	5 1
+	4	[109]	CALL     	3 3 1	; 2 in 0 out
+	5	[110]	GETFIELD 	3 0 2	; "TableRef"
+	6	[110]	EQK      	3 3 1	; nil
+	7	[110]	JMP      	8	; to 16
+	8	[110]	GETFIELD 	3 0 4	; "CallBack"
+	9	[110]	EQK      	3 3 1	; nil
+	10	[110]	JMP      	5	; to 16
+	11	[111]	GETFIELD 	3 0 4	; "CallBack"
+	12	[111]	GETFIELD 	4 0 2	; "TableRef"
+	13	[111]	MOVE     	5 1
+	14	[111]	MOVE     	6 2
+	15	[111]	CALL     	3 4 1	; 3 in 0 out
+	16	[114]	SETFIELD 	0 2 3k	; "TableRef" nil
+	17	[115]	SETFIELD 	0 4 3k	; "CallBack" nil
+	18	[116]	RETURN0  	
+constants (5) for 0000023a3728cb40:
+	0	S	"OnLanguageChangedDelegate"
+	1	S	"Broadcast"
+	2	S	"TableRef"
+	3	N	nil
+	4	S	"CallBack"
+locals (3) for 0000023a3728cb40:
+	0	self	1	19
+	1	table_type	1	19
+	2	is_succeed	1	19
+upvalues (0) for 0000023a3728cb40:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:126,131> (23 instructions at 0000023a3728cc30)
+1 param, 5 slots, 2 upvalues, 2 locals, 8 constants, 0 functions
+	1	[127]	GETUPVAL 	1 0	; TextCultures
+	2	[127]	GETTABLE 	1 1 0
+	3	[128]	GETTABUP 	2 1 0	; _ENV "_SP"
+	4	[128]	GETFIELD 	2 2 1	; "IsEditor"
+	5	[128]	TEST     	2 1
+	6	[128]	JMP      	16	; to 23
+	7	[128]	TEST     	1 0
+	8	[128]	JMP      	14	; to 23
+	9	[128]	GETTABUP 	2 1 2	; _ENV "UE"
+	10	[128]	GETFIELD 	2 2 3	; "UKismetInternationalizationLibrary"
+	11	[128]	GETFIELD 	2 2 4	; "SetCurrentLanguageAndLocale"
+	12	[128]	MOVE     	3 1
+	13	[128]	LOADFALSE	4
+	14	[128]	CALL     	2 3 2	; 2 in 1 out
+	15	[128]	TEST     	2 1
+	16	[128]	JMP      	6	; to 23
+	17	[129]	GETTABUP 	2 1 0	; _ENV "_SP"
+	18	[129]	GETFIELD 	2 2 5	; "Logger"
+	19	[129]	GETFIELD 	2 2 6	; "LogWarn"
+	20	[129]	LOADK    	3 7	; "[MultiLang] Failed to apply text culture: %s"
+	21	[129]	MOVE     	4 1
+	22	[129]	CALL     	2 3 1	; 2 in 0 out
+	23	[131]	RETURN0  	
+constants (8) for 0000023a3728cc30:
+	0	S	"_SP"
+	1	S	"IsEditor"
+	2	S	"UE"
+	3	S	"UKismetInternationalizationLibrary"
+	4	S	"SetCurrentLanguageAndLocale"
+	5	S	"Logger"
+	6	S	"LogWarn"
+	7	S	"[MultiLang] Failed to apply text culture: %s"
+locals (2) for 0000023a3728cc30:
+	0	language_type	1	24
+	1	culture	3	24
+upvalues (2) for 0000023a3728cc30:
+	0	TextCultures	1	1
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:133,138> (21 instructions at 0000023a3728cdc0)
+2 params, 7 slots, 2 upvalues, 3 locals, 8 constants, 0 functions
+	1	[134]	SELF     	2 0 0k	; "GetLanguageType"
+	2	[134]	MOVE     	4 1
+	3	[134]	CALL     	2 3 2	; 2 in 1 out
+	4	[134]	TEST     	2 1
+	5	[134]	JMP      	1	; to 7
+	6	[134]	LOADK    	2 1	; "c_zh"
+	7	[135]	GETUPVAL 	3 0	; ApplyTextCulture
+	8	[135]	MOVE     	4 2
+	9	[135]	CALL     	3 2 1	; 1 in 0 out
+	10	[136]	LOADK    	3 3	; "c_startup_"
+	11	[136]	SELF     	4 2 4k	; "sub"
+	12	[136]	LOADI    	6 3
+	13	[136]	CALL     	4 3 2	; 2 in 1 out
+	14	[136]	CONCAT   	3 2
+	15	[136]	SETFIELD 	0 2 3	; "StartUpTable"
+	16	[137]	GETTABUP 	3 1 5	; _ENV "_SP"
+	17	[137]	GETFIELD 	3 3 6	; "DataManager"
+	18	[137]	SELF     	3 3 7k	; "GetTable"
+	19	[137]	GETFIELD 	5 0 2	; "StartUpTable"
+	20	[137]	CALL     	3 3 1	; 2 in 0 out
+	21	[138]	RETURN0  	
+constants (8) for 0000023a3728cdc0:
+	0	S	"GetLanguageType"
+	1	S	"c_zh"
+	2	S	"StartUpTable"
+	3	S	"c_startup_"
+	4	S	"sub"
+	5	S	"_SP"
+	6	S	"DataManager"
+	7	S	"GetTable"
+locals (3) for 0000023a3728cdc0:
+	0	self	1	22
+	1	language_setting	1	22
+	2	language_type	7	22
+upvalues (2) for 0000023a3728cdc0:
+	0	ApplyTextCulture	1	2
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:141,150> (20 instructions at 0000023a3728d860)
+3 params, 11 slots, 1 upvalue, 5 locals, 13 constants, 0 functions
+	1	[142]	NEWTABLE 	3 0 0	; 0
+	2	[142]	EXTRAARG 	0
+	3	[144]	SETFIELD 	3 0 1k	; "result" 0
+	4	[145]	SETFIELD 	3 2 2	; "language_before"
+	5	[146]	SETFIELD 	3 3 1	; "language"
+	6	[148]	GETTABUP 	4 0 4	; _ENV "_SP"
+	7	[148]	GETFIELD 	4 4 5	; "TrackSystem"
+	8	[148]	GETFIELD 	4 4 6	; "Config"
+	9	[149]	GETTABUP 	5 0 4	; _ENV "_SP"
+	10	[149]	GETFIELD 	5 5 5	; "TrackSystem"
+	11	[149]	SELF     	5 5 7k	; "ActiveFunctionalTrack"
+	12	[149]	GETFIELD 	7 4 8	; "Event_ID"
+	13	[149]	GETFIELD 	7 7 9	; "User_Event"
+	14	[149]	GETFIELD 	8 4 10	; "CategoryType"
+	15	[149]	GETFIELD 	8 8 11	; "Language_Text_Change"
+	16	[149]	GETFIELD 	9 4 12	; "SubCategoryType"
+	17	[149]	GETFIELD 	9 9 11	; "Language_Text_Change"
+	18	[149]	MOVE     	10 3
+	19	[149]	CALL     	5 6 1	; 5 in 0 out
+	20	[150]	RETURN0  	
+constants (13) for 0000023a3728d860:
+	0	S	"result"
+	1	I	0
+	2	S	"language_before"
+	3	S	"language"
+	4	S	"_SP"
+	5	S	"TrackSystem"
+	6	S	"Config"
+	7	S	"ActiveFunctionalTrack"
+	8	S	"Event_ID"
+	9	S	"User_Event"
+	10	S	"CategoryType"
+	11	S	"Language_Text_Change"
+	12	S	"SubCategoryType"
+locals (5) for 0000023a3728d860:
+	0	self	1	21
+	1	NewLanguage	1	21
+	2	OldLanguage	1	21
+	3	event_data	3	21
+	4	config	9	21
+upvalues (1) for 0000023a3728d860:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:153,187> (65 instructions at 0000023a3728d980)
+4 params, 11 slots, 2 upvalues, 8 locals, 19 constants, 0 functions
+	1	[154]	GETFIELD 	4 0 0	; "LanguageTable"
+	2	[154]	EQ       	4 1 1
+	3	[154]	JMP      	61	; to 65
+	4	[155]	SETFIELD 	0 1 2	; "TableRef"
+	5	[156]	SETFIELD 	0 2 3	; "CallBack"
+	6	[159]	GETFIELD 	4 0 0	; "LanguageTable"
+	7	[161]	SELF     	5 0 3k	; "UnLoadLanguageFile"
+	8	[161]	CALL     	5 2 1	; 1 in 0 out
+	9	[162]	SETFIELD 	0 0 1	; "LanguageTable"
+	10	[163]	GETUPVAL 	5 0	; ApplyTextCulture
+	11	[163]	MOVE     	6 1
+	12	[163]	CALL     	5 2 1	; 1 in 0 out
+	13	[164]	GETTABUP 	5 1 4	; _ENV "_SP"
+	14	[164]	GETFIELD 	5 5 5	; "DataManager"
+	15	[164]	SELF     	5 5 6k	; "GetTable"
+	16	[164]	GETFIELD 	7 0 0	; "LanguageTable"
+	17	[164]	CALL     	5 3 1	; 2 in 0 out
+	18	[165]	SELF     	5 0 7k	; "OnLanguageTypeChanged"
+	19	[165]	GETFIELD 	7 0 0	; "LanguageTable"
+	20	[165]	LOADTRUE 	8
+	21	[165]	CALL     	5 4 1	; 3 in 0 out
+	22	[167]	GETTABUP 	5 1 8	; _ENV "string"
+	23	[167]	GETFIELD 	5 5 9	; "match"
+	24	[167]	GETFIELD 	6 0 0	; "LanguageTable"
+	25	[167]	LOADK    	7 10	; "([^_]+)_([^_]+)"
+	26	[167]	CALL     	5 3 3	; 2 in 2 out
+	27	[170]	EQK      	6 11 0	; "zh"
+	28	[170]	JMP      	8	; to 37
+	29	[172]	LOADK    	7 12	; "c_task_"
+	30	[172]	MOVE     	8 6
+	31	[172]	CONCAT   	7 2
+	32	[173]	GETTABUP 	8 1 4	; _ENV "_SP"
+	33	[173]	GETFIELD 	8 8 5	; "DataManager"
+	34	[173]	SELF     	8 8 6k	; "GetTable"
+	35	[173]	MOVE     	10 7
+	36	[173]	CALL     	8 3 1	; 2 in 0 out
+	37	[177]	SELF     	7 0 13k	; "LanguageChangeTrack"
+	38	[177]	MOVE     	9 1
+	39	[177]	MOVE     	10 4
+	40	[177]	CALL     	7 4 1	; 3 in 0 out
+	41	[179]	TEST     	5 0
+	42	[179]	JMP      	20	; to 63
+	43	[179]	TEST     	6 0
+	44	[179]	JMP      	18	; to 63
+	45	[180]	GETTABUP 	7 1 15	; _ENV "table"
+	46	[180]	GETFIELD 	7 7 16	; "concat"
+	47	[180]	NEWTABLE 	8 0 2	; 2
+	48	[180]	EXTRAARG 	0
+	49	[180]	LOADK    	9 17	; "c_startup_"
+	50	[180]	MOVE     	10 6
+	51	[180]	SETLIST  	8 2 0
+	52	[180]	CALL     	7 2 2	; 1 in 1 out
+	53	[180]	SETFIELD 	0 14 7	; "StartUpTable"
+	54	[181]	GETTABUP 	7 1 4	; _ENV "_SP"
+	55	[181]	GETFIELD 	7 7 5	; "DataManager"
+	56	[181]	SELF     	7 7 6k	; "GetTable"
+	57	[181]	GETFIELD 	9 0 14	; "StartUpTable"
+	58	[181]	CALL     	7 3 1	; 2 in 0 out
+	59	[182]	SELF     	7 0 7k	; "OnLanguageTypeChanged"
+	60	[182]	GETFIELD 	9 0 14	; "StartUpTable"
+	61	[182]	LOADTRUE 	10
+	62	[182]	CALL     	7 4 1	; 3 in 0 out
+	63	[185]	SELF     	7 0 18k	; "PreloadScenarioChapterTables"
+	64	[185]	CALL     	7 2 1	; 1 in 0 out
+	65	[187]	RETURN0  	
+constants (19) for 0000023a3728d980:
+	0	S	"LanguageTable"
+	1	S	"TableRef"
+	2	S	"CallBack"
+	3	S	"UnLoadLanguageFile"
+	4	S	"_SP"
+	5	S	"DataManager"
+	6	S	"GetTable"
+	7	S	"OnLanguageTypeChanged"
+	8	S	"string"
+	9	S	"match"
+	10	S	"([^_]+)_([^_]+)"
+	11	S	"zh"
+	12	S	"c_task_"
+	13	S	"LanguageChangeTrack"
+	14	S	"StartUpTable"
+	15	S	"table"
+	16	S	"concat"
+	17	S	"c_startup_"
+	18	S	"PreloadScenarioChapterTables"
+locals (8) for 0000023a3728d980:
+	0	self	1	66
+	1	LanguageType	1	66
+	2	InTableRef	1	66
+	3	InCallBack	1	66
+	4	OldLanguage	7	65
+	5	part1	27	65
+	6	part2	27	65
+	7	taskLanguageTable	32	37
+upvalues (2) for 0000023a3728d980:
+	0	ApplyTextCulture	1	2
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:189,211> (37 instructions at 0000023a3728dbc0)
+2 params, 13 slots, 1 upvalue, 10 locals, 10 constants, 0 functions
+	1	[192]	SELF     	2 0 0k	; "GetScenarioChapterTables"
+	2	[192]	CALL     	2 2 2	; 1 in 1 out
+	3	[193]	GETFIELD 	3 0 1	; "LanguageTable"
+	4	[194]	EQK      	3 2 1	; nil
+	5	[194]	JMP      	6	; to 12
+	6	[195]	GETTABUP 	4 0 3	; _ENV "_SP"
+	7	[195]	GETFIELD 	4 4 4	; "DataManager"
+	8	[195]	SELF     	4 4 5k	; "UnLoadTable"
+	9	[195]	MOVE     	6 3
+	10	[195]	CALL     	4 3 1	; 2 in 0 out
+	11	[196]	SETFIELD 	0 1 2k	; "LanguageTable" nil
+	12	[199]	GETTABUP 	4 0 6	; _ENV "ipairs"
+	13	[199]	MOVE     	5 2
+	14	[199]	CALL     	4 2 5	; 1 in 4 out
+	15	[199]	TFORPREP 	4 5	; to 21
+	16	[200]	GETTABUP 	10 0 3	; _ENV "_SP"
+	17	[200]	GETFIELD 	10 10 4	; "DataManager"
+	18	[200]	SELF     	10 10 5k	; "UnLoadTable"
+	19	[200]	MOVE     	12 9
+	20	[200]	CALL     	10 3 1	; 2 in 0 out
+	21	[199]	TFORCALL 	4 2
+	22	[199]	TFORLOOP 	4 7	; to 16
+	23	[201]	CLOSE    	4
+	24	[202]	SETFIELD 	0 7 2k	; "ScenarioChapterTables" nil
+	25	[203]	SETFIELD 	0 8 2k	; "ScenarioChapterTablesLang" nil
+	26	[205]	TEST     	1 0
+	27	[205]	JMP      	9	; to 37
+	28	[206]	GETFIELD 	4 0 9	; "StartUpTable"
+	29	[206]	TEST     	4 0
+	30	[206]	JMP      	6	; to 37
+	31	[207]	GETTABUP 	4 0 3	; _ENV "_SP"
+	32	[207]	GETFIELD 	4 4 4	; "DataManager"
+	33	[207]	SELF     	4 4 5k	; "UnLoadTable"
+	34	[207]	GETFIELD 	6 0 9	; "StartUpTable"
+	35	[207]	CALL     	4 3 1	; 2 in 0 out
+	36	[208]	SETFIELD 	0 9 2k	; "StartUpTable" nil
+	37	[211]	RETURN   	4 1 0	; 0 out
+constants (10) for 0000023a3728dbc0:
+	0	S	"GetScenarioChapterTables"
+	1	S	"LanguageTable"
+	2	N	nil
+	3	S	"_SP"
+	4	S	"DataManager"
+	5	S	"UnLoadTable"
+	6	S	"ipairs"
+	7	S	"ScenarioChapterTables"
+	8	S	"ScenarioChapterTablesLang"
+	9	S	"StartUpTable"
+locals (10) for 0000023a3728dbc0:
+	0	self	1	38
+	1	is_unload_all	1	38
+	2	chapter_tables	3	38
+	3	old_language	4	38
+	4	(for state)	15	23
+	5	(for state)	15	23
+	6	(for state)	15	23
+	7	(for state)	15	23
+	8	_	16	21
+	9	table_name	16	21
+upvalues (1) for 0000023a3728dbc0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:213,253> (65 instructions at 0000023a3728da10)
+5 params, 15 slots, 1 upvalue, 9 locals, 20 constants, 0 functions
+	1	[214]	EQK      	1 0 0	; nil
+	2	[214]	JMP      	2	; to 5
+	3	[215]	LOADK    	5 1	; "TransIndex is nil, please check!!!"
+	4	[215]	RETURN1  	5
+	5	[218]	EQK      	2 0 0	; nil
+	6	[218]	JMP      	2	; to 9
+	7	[219]	LOADK    	5 2	; "TransTable is nil, please check!!!"
+	8	[219]	RETURN1  	5
+	9	[222]	GETFIELD 	5 0 3	; "LanguageTypeIsID"
+	10	[222]	EQK      	5 4 0	; true
+	11	[222]	JMP      	4	; to 16
+	12	[223]	GETTABUP 	5 0 5	; _ENV "tostring"
+	13	[223]	MOVE     	6 1
+	14	[223]	TAILCALL 	5 2 0	; 1 in
+	15	[223]	RETURN   	5 0 0	; all out
+	16	[226]	GETTABUP 	5 0 6	; _ENV "_SP"
+	17	[226]	GETFIELD 	5 5 7	; "DataManager"
+	18	[226]	SELF     	5 5 8k	; "GetTableRowByID"
+	19	[226]	MOVE     	7 2
+	20	[226]	MOVE     	8 1
+	21	[226]	CALL     	5 4 2	; 3 in 1 out
+	22	[228]	EQK      	5 0 1	; nil
+	23	[228]	JMP      	3	; to 27
+	24	[228]	GETFIELD 	6 5 9	; "TransInfo"
+	25	[228]	EQK      	6 0 0	; nil
+	26	[228]	JMP      	36	; to 63
+	27	[229]	TEST     	3 0
+	28	[229]	JMP      	7	; to 36
+	29	[230]	SELF     	6 0 10k	; "GetTransData"
+	30	[230]	MOVE     	8 1
+	31	[230]	GETFIELD 	9 0 11	; "StartUpTable"
+	32	[230]	LOADFALSE	10
+	33	[230]	LOADTRUE 	11
+	34	[230]	TAILCALL 	6 6 0	; 5 in
+	35	[230]	RETURN   	6 0 0	; all out
+	36	[234]	TEST     	4 0
+	37	[234]	JMP      	17	; to 55
+	38	[235]	GETTABUP 	6 0 12	; _ENV "string"
+	39	[235]	GETFIELD 	6 6 13	; "match"
+	40	[235]	GETFIELD 	7 0 14	; "LanguageTable"
+	41	[235]	LOADK    	8 15	; "([^_]+)_([^_]+)"
+	42	[235]	CALL     	6 3 3	; 2 in 2 out
+	43	[238]	EQK      	7 16 0	; "zh"
+	44	[238]	JMP      	10	; to 55
+	45	[239]	LOADK    	8 17	; "c_task_"
+	46	[239]	MOVE     	9 7
+	47	[239]	CONCAT   	8 2
+	48	[240]	SELF     	9 0 10k	; "GetTransData"
+	49	[240]	MOVE     	11 1
+	50	[240]	MOVE     	12 8
+	51	[240]	LOADFALSE	13
+	52	[240]	LOADFALSE	14
+	53	[240]	TAILCALL 	9 6 0	; 5 in
+	54	[240]	RETURN   	9 0 0	; all out
+	55	[244]	GETTABUP 	6 0 12	; _ENV "string"
+	56	[244]	GETFIELD 	6 6 18	; "format"
+	57	[244]	LOADK    	7 19	; "TransInfo(%s) is empty, please check!!!"
+	58	[244]	GETTABUP 	8 0 5	; _ENV "tostring"
+	59	[244]	MOVE     	9 1
+	60	[244]	CALL     	8 2 0	; 1 in all out
+	61	[244]	TAILCALL 	6 0 0	; -1 in
+	62	[244]	RETURN   	6 0 0	; all out
+	63	[252]	GETFIELD 	6 5 9	; "TransInfo"
+	64	[252]	RETURN1  	6
+	65	[253]	RETURN0  	
+constants (20) for 0000023a3728da10:
+	0	N	nil
+	1	S	"TransIndex is nil, please check!!!"
+	2	S	"TransTable is nil, please check!!!"
+	3	S	"LanguageTypeIsID"
+	4	B	true
+	5	S	"tostring"
+	6	S	"_SP"
+	7	S	"DataManager"
+	8	S	"GetTableRowByID"
+	9	S	"TransInfo"
+	10	S	"GetTransData"
+	11	S	"StartUpTable"
+	12	S	"string"
+	13	S	"match"
+	14	S	"LanguageTable"
+	15	S	"([^_]+)_([^_]+)"
+	16	S	"zh"
+	17	S	"c_task_"
+	18	S	"format"
+	19	S	"TransInfo(%s) is empty, please check!!!"
+locals (9) for 0000023a3728da10:
+	0	self	1	66
+	1	TransIndex	1	66
+	2	TransTable	1	66
+	3	need_find_startup	1	66
+	4	need_find_task	1	66
+	5	row_data	22	66
+	6	_	43	55
+	7	part2	43	55
+	8	taskLanguageTable	48	55
+upvalues (1) for 0000023a3728da10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:257,269> (35 instructions at 0000023a3728daa0)
+2 params, 18 slots, 1 upvalue, 12 locals, 12 constants, 0 functions
+	1	[258]	NEWTABLE 	2 0 0	; 0
+	2	[258]	EXTRAARG 	0
+	3	[259]	GETTABUP 	3 0 0	; _ENV "string"
+	4	[259]	GETFIELD 	3 3 1	; "match"
+	5	[259]	TESTSET  	4 1 1
+	6	[259]	JMP      	1	; to 8
+	7	[259]	LOADK    	4 2	; ""
+	8	[259]	LOADK    	5 3	; "([^_]+)_([^_]+)"
+	9	[259]	CALL     	3 3 3	; 2 in 2 out
+	10	[260]	EQK      	4 4 0	; nil
+	11	[260]	JMP      	1	; to 13
+	12	[261]	RETURN   	2 2 0	; 1 out
+	13	[264]	GETFIELD 	5 0 5	; "Config"
+	14	[264]	GETFIELD 	5 5 6	; "ScenarioChapterTablePrefix"
+	15	[265]	GETTABUP 	6 0 7	; _ENV "ipairs"
+	16	[265]	GETFIELD 	7 0 5	; "Config"
+	17	[265]	GETFIELD 	7 7 8	; "ScenarioChapterIds"
+	18	[265]	CALL     	6 2 5	; 1 in 4 out
+	19	[265]	TFORPREP 	6 11	; to 31
+	20	[266]	GETTABUP 	12 0 9	; _ENV "table"
+	21	[266]	GETFIELD 	12 12 10	; "concat"
+	22	[266]	NEWTABLE 	13 0 4	; 4
+	23	[266]	EXTRAARG 	0
+	24	[266]	MOVE     	14 5
+	25	[266]	MOVE     	15 11
+	26	[266]	LOADK    	16 11	; "_"
+	27	[266]	MOVE     	17 4
+	28	[266]	SETLIST  	13 4 0
+	29	[266]	CALL     	12 2 2	; 1 in 1 out
+	30	[266]	SETTABLE 	2 10 12
+	31	[265]	TFORCALL 	6 2
+	32	[265]	TFORLOOP 	6 13	; to 20
+	33	[267]	CLOSE    	6
+	34	[268]	RETURN   	2 2 0	; 1 out
+	35	[269]	RETURN   	6 1 0	; 0 out
+constants (12) for 0000023a3728daa0:
+	0	S	"string"
+	1	S	"match"
+	2	S	""
+	3	S	"([^_]+)_([^_]+)"
+	4	N	nil
+	5	S	"Config"
+	6	S	"ScenarioChapterTablePrefix"
+	7	S	"ipairs"
+	8	S	"ScenarioChapterIds"
+	9	S	"table"
+	10	S	"concat"
+	11	S	"_"
+locals (12) for 0000023a3728daa0:
+	0	self	1	36
+	1	LanguageType	1	36
+	2	table_names	3	36
+	3	_	10	36
+	4	part2	10	36
+	5	prefix	15	36
+	6	(for state)	19	33
+	7	(for state)	19	33
+	8	(for state)	19	33
+	9	(for state)	19	33
+	10	i	20	31
+	11	chapter	20	31
+upvalues (1) for 0000023a3728daa0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:272,278> (16 instructions at 0000023a3728d8f0)
+1 param, 4 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[273]	GETFIELD 	1 0 0	; "ScenarioChapterTables"
+	2	[273]	EQK      	1 1 1	; nil
+	3	[273]	JMP      	4	; to 8
+	4	[273]	GETFIELD 	1 0 2	; "ScenarioChapterTablesLang"
+	5	[273]	GETFIELD 	2 0 3	; "LanguageTable"
+	6	[273]	EQ       	1 2 1
+	7	[273]	JMP      	6	; to 14
+	8	[274]	SELF     	1 0 4k	; "BuildScenarioChapterTables"
+	9	[274]	GETFIELD 	3 0 3	; "LanguageTable"
+	10	[274]	CALL     	1 3 2	; 2 in 1 out
+	11	[274]	SETFIELD 	0 0 1	; "ScenarioChapterTables"
+	12	[275]	GETFIELD 	1 0 3	; "LanguageTable"
+	13	[275]	SETFIELD 	0 2 1	; "ScenarioChapterTablesLang"
+	14	[277]	GETFIELD 	1 0 0	; "ScenarioChapterTables"
+	15	[277]	RETURN1  	1
+	16	[278]	RETURN0  	
+constants (5) for 0000023a3728d8f0:
+	0	S	"ScenarioChapterTables"
+	1	N	nil
+	2	S	"ScenarioChapterTablesLang"
+	3	S	"LanguageTable"
+	4	S	"BuildScenarioChapterTables"
+locals (1) for 0000023a3728d8f0:
+	0	self	1	17
+upvalues (0) for 0000023a3728d8f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:283,297> (35 instructions at 0000023a3728dd70)
+2 params, 8 slots, 1 upvalue, 6 locals, 13 constants, 0 functions
+	1	[284]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[284]	GETFIELD 	2 2 1	; "DataManager"
+	3	[285]	EQK      	2 2 1	; nil
+	4	[285]	JMP      	3	; to 8
+	5	[285]	GETFIELD 	3 2 3	; "TableGroup"
+	6	[285]	EQK      	3 2 0	; nil
+	7	[285]	JMP      	2	; to 10
+	8	[286]	LOADFALSE	3
+	9	[286]	RETURN1  	3
+	10	[289]	SELF     	3 2 4k	; "GetDBPath"
+	11	[289]	MOVE     	5 1
+	12	[289]	GETFIELD 	6 2 3	; "TableGroup"
+	13	[289]	GETFIELD 	6 6 5	; "Client"
+	14	[289]	CALL     	3 4 2	; 3 in 1 out
+	15	[290]	EQK      	3 2 0	; nil
+	16	[290]	JMP      	2	; to 19
+	17	[291]	LOADFALSE	4
+	18	[291]	RETURN1  	4
+	19	[294]	GETTABUP 	4 0 6	; _ENV "UE"
+	20	[294]	GETFIELD 	4 4 7	; "UKismetSystemLibrary"
+	21	[294]	GETFIELD 	4 4 8	; "GetProjectContentDirectory"
+	22	[294]	CALL     	4 1 2	; 0 in 1 out
+	23	[295]	GETTABUP 	5 0 6	; _ENV "UE"
+	24	[295]	GETFIELD 	5 5 9	; "USPFunctionLibrary"
+	25	[295]	GETFIELD 	5 5 10	; "CombinePath_CPP"
+	26	[295]	MOVE     	6 4
+	27	[295]	MOVE     	7 3
+	28	[295]	CALL     	5 3 2	; 2 in 1 out
+	29	[296]	GETTABUP 	6 0 6	; _ENV "UE"
+	30	[296]	GETFIELD 	6 6 11	; "UBlueprintPathsLibrary"
+	31	[296]	GETFIELD 	6 6 12	; "FileExists"
+	32	[296]	MOVE     	7 5
+	33	[296]	TAILCALL 	6 2 0	; 1 in
+	34	[296]	RETURN   	6 0 0	; all out
+	35	[297]	RETURN0  	
+constants (13) for 0000023a3728dd70:
+	0	S	"_SP"
+	1	S	"DataManager"
+	2	N	nil
+	3	S	"TableGroup"
+	4	S	"GetDBPath"
+	5	S	"Client"
+	6	S	"UE"
+	7	S	"UKismetSystemLibrary"
+	8	S	"GetProjectContentDirectory"
+	9	S	"USPFunctionLibrary"
+	10	S	"CombinePath_CPP"
+	11	S	"UBlueprintPathsLibrary"
+	12	S	"FileExists"
+locals (6) for 0000023a3728dd70:
+	0	self	1	36
+	1	TableName	1	36
+	2	data_manager	3	36
+	3	dbpath	15	36
+	4	content_dir	23	36
+	5	full_path	29	36
+upvalues (1) for 0000023a3728dd70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:300,316> (47 instructions at 0000023a3728db30)
+1 param, 14 slots, 1 upvalue, 9 locals, 15 constants, 0 functions
+	1	[301]	SELF     	1 0 0k	; "GetScenarioChapterTables"
+	2	[301]	CALL     	1 2 2	; 1 in 1 out
+	3	[302]	NEWTABLE 	2 0 0	; 0
+	4	[302]	EXTRAARG 	0
+	5	[303]	GETTABUP 	3 0 1	; _ENV "ipairs"
+	6	[303]	MOVE     	4 1
+	7	[303]	CALL     	3 2 5	; 1 in 4 out
+	8	[303]	TFORPREP 	3 17	; to 26
+	9	[304]	SELF     	9 0 2k	; "IsScenarioChapterTableExported"
+	10	[304]	MOVE     	11 8
+	11	[304]	CALL     	9 3 2	; 2 in 1 out
+	12	[304]	TEST     	9 0
+	13	[304]	JMP      	8	; to 22
+	14	[305]	GETTABUP 	9 0 3	; _ENV "_SP"
+	15	[305]	GETFIELD 	9 9 4	; "DataManager"
+	16	[305]	SELF     	9 9 5k	; "LoadTable"
+	17	[305]	MOVE     	11 8
+	18	[305]	MOVE     	12 0
+	19	[305]	GETFIELD 	13 0 6	; "OnScenarioChapterTableLoaded"
+	20	[305]	CALL     	9 5 1	; 4 in 0 out
+	21	[305]	JMP      	4	; to 26
+	22	[307]	LEN      	9 2
+	23	[307]	ADDI     	9 9 1
+	24	[307]	MMBINI   	9 1 6 0	; __add
+	25	[307]	SETTABLE 	2 9 8
+	26	[303]	TFORCALL 	3 2
+	27	[303]	TFORLOOP 	3 19	; to 9
+	28	[309]	CLOSE    	3
+	29	[311]	LEN      	3 2
+	30	[311]	GTI      	3 0 0
+	31	[311]	JMP      	15	; to 47
+	32	[313]	GETTABUP 	3 0 3	; _ENV "_SP"
+	33	[313]	GETFIELD 	3 3 7	; "Logger"
+	34	[313]	GETFIELD 	3 3 8	; "Log"
+	35	[313]	GETTABUP 	4 0 9	; _ENV "string"
+	36	[313]	GETFIELD 	4 4 10	; "format"
+	37	[313]	LOADK    	5 11	; "[MultiLang] scenario chapter tables not exported, skipped %d/%d: %s"
+	38	[314]	LEN      	6 2
+	39	[314]	LEN      	7 1
+	40	[314]	GETTABUP 	8 0 12	; _ENV "table"
+	41	[314]	GETFIELD 	8 8 13	; "concat"
+	42	[314]	MOVE     	9 2
+	43	[314]	LOADK    	10 14	; ", "
+	44	[314]	CALL     	8 3 0	; 2 in all out
+	45	[313]	CALL     	4 0 0	; all in all out
+	46	[313]	CALL     	3 0 1	; all in 0 out
+	47	[316]	RETURN   	3 1 0	; 0 out
+constants (15) for 0000023a3728db30:
+	0	S	"GetScenarioChapterTables"
+	1	S	"ipairs"
+	2	S	"IsScenarioChapterTableExported"
+	3	S	"_SP"
+	4	S	"DataManager"
+	5	S	"LoadTable"
+	6	S	"OnScenarioChapterTableLoaded"
+	7	S	"Logger"
+	8	S	"Log"
+	9	S	"string"
+	10	S	"format"
+	11	S	"[MultiLang] scenario chapter tables not exported, skipped %d/%d: %s"
+	12	S	"table"
+	13	S	"concat"
+	14	S	", "
+locals (9) for 0000023a3728db30:
+	0	self	1	48
+	1	all_tables	3	48
+	2	missing_tables	5	48
+	3	(for state)	8	28
+	4	(for state)	8	28
+	5	(for state)	8	28
+	6	(for state)	8	28
+	7	_	9	26
+	8	table_name	9	26
+upvalues (1) for 0000023a3728db30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:319,328> (19 instructions at 0000023a3728dc50)
+3 params, 6 slots, 1 upvalue, 3 locals, 7 constants, 0 functions
+	1	[320]	TEST     	2 1
+	2	[320]	JMP      	6	; to 9
+	3	[322]	GETTABUP 	3 0 0	; _ENV "_SP"
+	4	[322]	GETFIELD 	3 3 1	; "Logger"
+	5	[322]	GETFIELD 	3 3 2	; "Log"
+	6	[322]	LOADK    	4 3	; "[MultiLang] scenario chapter table missing: %s"
+	7	[322]	MOVE     	5 1
+	8	[322]	CALL     	3 3 1	; 2 in 0 out
+	9	[325]	SELF     	3 0 4k	; "IsCurrentScenarioChapterTable"
+	10	[325]	MOVE     	5 1
+	11	[325]	CALL     	3 3 2	; 2 in 1 out
+	12	[325]	TEST     	3 1
+	13	[325]	JMP      	5	; to 19
+	14	[326]	GETTABUP 	3 0 0	; _ENV "_SP"
+	15	[326]	GETFIELD 	3 3 5	; "DataManager"
+	16	[326]	SELF     	3 3 6k	; "UnLoadTable"
+	17	[326]	MOVE     	5 1
+	18	[326]	CALL     	3 3 1	; 2 in 0 out
+	19	[328]	RETURN0  	
+constants (7) for 0000023a3728dc50:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[MultiLang] scenario chapter table missing: %s"
+	4	S	"IsCurrentScenarioChapterTable"
+	5	S	"DataManager"
+	6	S	"UnLoadTable"
+locals (3) for 0000023a3728dc50:
+	0	self	1	20
+	1	TableName	1	20
+	2	bSucceed	1	20
+upvalues (1) for 0000023a3728dc50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:332,344> (22 instructions at 0000023a3728e280)
+2 params, 8 slots, 0 upvalues, 7 locals, 4 constants, 0 functions
+	1	[333]	GETFIELD 	2 0 0	; "ScenarioChapterTables"
+	2	[334]	EQK      	2 1 1	; nil
+	3	[334]	JMP      	4	; to 8
+	4	[334]	GETFIELD 	3 0 2	; "ScenarioChapterTablesLang"
+	5	[334]	GETFIELD 	4 0 3	; "LanguageTable"
+	6	[334]	EQ       	3 4 1
+	7	[334]	JMP      	2	; to 10
+	8	[335]	LOADFALSE	3
+	9	[335]	RETURN1  	3
+	10	[338]	LOADI    	3 1
+	11	[338]	LEN      	4 2
+	12	[338]	LOADI    	5 1
+	13	[338]	FORPREP  	3 5	; to 19
+	14	[339]	GETTABLE 	7 2 6
+	15	[339]	EQ       	7 1 0
+	16	[339]	JMP      	2	; to 19
+	17	[340]	LOADTRUE 	7
+	18	[340]	RETURN1  	7
+	19	[338]	FORLOOP  	3 6	; to 14
+	20	[343]	LOADFALSE	3
+	21	[343]	RETURN1  	3
+	22	[344]	RETURN0  	
+constants (4) for 0000023a3728e280:
+	0	S	"ScenarioChapterTables"
+	1	N	nil
+	2	S	"ScenarioChapterTablesLang"
+	3	S	"LanguageTable"
+locals (7) for 0000023a3728e280:
+	0	self	1	23
+	1	TableName	1	23
+	2	table_names	2	23
+	3	(for state)	13	20
+	4	(for state)	13	20
+	5	(for state)	13	20
+	6	i	14	19
+upvalues (0) for 0000023a3728e280:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:346,349> (13 instructions at 0000023a3728df20)
+0 params, 2 slots, 1 upvalue, 0 locals, 6 constants, 0 functions
+	1	[347]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[347]	GETFIELD 	0 0 1	; "ModuleManager"
+	3	[347]	GETFIELD 	0 0 2	; "CurrentModuleType"
+	4	[347]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[347]	GETFIELD 	1 1 3	; "CommonDefine"
+	6	[347]	GETFIELD 	1 1 4	; "ModuleType"
+	7	[347]	GETFIELD 	1 1 5	; "VersionUpdate"
+	8	[347]	EQ       	0 1 1
+	9	[347]	JMP      	1	; to 11
+	10	[347]	LFALSESKIP	0
+	11	[347]	LOADTRUE 	0
+	12	[347]	RETURN1  	0
+	13	[349]	RETURN0  	
+constants (6) for 0000023a3728df20:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModuleType"
+	3	S	"CommonDefine"
+	4	S	"ModuleType"
+	5	S	"VersionUpdate"
+locals (0) for 0000023a3728df20:
+upvalues (1) for 0000023a3728df20:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:351,353> (13 instructions at 0000023a3728dce0)
+0 params, 2 slots, 1 upvalue, 0 locals, 6 constants, 0 functions
+	1	[352]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[352]	GETFIELD 	0 0 1	; "ModuleManager"
+	3	[352]	GETFIELD 	0 0 2	; "CurrentModuleType"
+	4	[352]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[352]	GETFIELD 	1 1 3	; "CommonDefine"
+	6	[352]	GETFIELD 	1 1 4	; "ModuleType"
+	7	[352]	GETFIELD 	1 1 5	; "LoginV1"
+	8	[352]	EQ       	0 1 1
+	9	[352]	JMP      	1	; to 11
+	10	[352]	LFALSESKIP	0
+	11	[352]	LOADTRUE 	0
+	12	[352]	RETURN1  	0
+	13	[353]	RETURN0  	
+constants (6) for 0000023a3728dce0:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModuleType"
+	3	S	"CommonDefine"
+	4	S	"ModuleType"
+	5	S	"LoginV1"
+locals (0) for 0000023a3728dce0:
+upvalues (1) for 0000023a3728dce0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:357,374> (50 instructions at 0000023a3728d7d0)
+3 params, 9 slots, 1 upvalue, 8 locals, 13 constants, 0 functions
+	1	[359]	GETFIELD 	3 0 0	; "IsStartUpState"
+	2	[359]	CALL     	3 1 2	; 0 in 1 out
+	3	[359]	TEST     	3 1
+	4	[359]	JMP      	4	; to 9
+	5	[359]	GETFIELD 	3 0 1	; "IsLoginState"
+	6	[359]	CALL     	3 1 2	; 0 in 1 out
+	7	[359]	TEST     	3 0
+	8	[359]	JMP      	16	; to 25
+	9	[360]	SELF     	3 0 2k	; "GetTransData"
+	10	[360]	MOVE     	5 1
+	11	[360]	GETFIELD 	6 0 3	; "StartUpTable"
+	12	[360]	LOADFALSE	7
+	13	[360]	LOADTRUE 	8
+	14	[360]	CALL     	3 6 2	; 5 in 1 out
+	15	[361]	TEST     	2 0
+	16	[361]	JMP      	1	; to 18
+	17	[362]	RETURN1  	3
+	18	[364]	GETTABUP 	4 0 4	; _ENV "_SP"
+	19	[364]	GETFIELD 	4 4 5	; "RichTextUtil"
+	20	[364]	GETFIELD 	4 4 6	; "TryRichTextConversation"
+	21	[364]	MOVE     	5 3
+	22	[364]	LOADTRUE 	6
+	23	[364]	CALL     	4 3 2	; 2 in 1 out
+	24	[365]	RETURN1  	4
+	25	[367]	SELF     	3 0 2k	; "GetTransData"
+	26	[367]	MOVE     	5 1
+	27	[367]	GETFIELD 	6 0 7	; "LanguageTable"
+	28	[367]	LOADTRUE 	7
+	29	[367]	LOADTRUE 	8
+	30	[367]	CALL     	3 6 2	; 5 in 1 out
+	31	[368]	TEST     	2 0
+	32	[368]	JMP      	1	; to 34
+	33	[369]	RETURN1  	3
+	34	[371]	GETTABUP 	4 0 8	; _ENV "UE"
+	35	[371]	GETFIELD 	4 4 9	; "USPFunctionLibrary"
+	36	[371]	GETFIELD 	4 4 10	; "NamedFormatText_CPP"
+	37	[371]	MOVE     	5 3
+	38	[371]	GETTABUP 	6 0 4	; _ENV "_SP"
+	39	[371]	GETFIELD 	6 6 11	; "LocalizeUtil"
+	40	[371]	GETFIELD 	6 6 12	; "GetScenarioArgs"
+	41	[371]	CALL     	6 1 0	; 0 in all out
+	42	[371]	CALL     	4 0 2	; all in 1 out
+	43	[372]	GETTABUP 	5 0 4	; _ENV "_SP"
+	44	[372]	GETFIELD 	5 5 5	; "RichTextUtil"
+	45	[372]	GETFIELD 	5 5 6	; "TryRichTextConversation"
+	46	[372]	MOVE     	6 4
+	47	[372]	LOADTRUE 	7
+	48	[372]	CALL     	5 3 2	; 2 in 1 out
+	49	[373]	RETURN1  	5
+	50	[374]	RETURN0  	
+constants (13) for 0000023a3728d7d0:
+	0	S	"IsStartUpState"
+	1	S	"IsLoginState"
+	2	S	"GetTransData"
+	3	S	"StartUpTable"
+	4	S	"_SP"
+	5	S	"RichTextUtil"
+	6	S	"TryRichTextConversation"
+	7	S	"LanguageTable"
+	8	S	"UE"
+	9	S	"USPFunctionLibrary"
+	10	S	"NamedFormatText_CPP"
+	11	S	"LocalizeUtil"
+	12	S	"GetScenarioArgs"
+locals (8) for 0000023a3728d7d0:
+	0	self	1	51
+	1	TransIndex	1	51
+	2	bIgnoreRichTextConversion	1	51
+	3	TransData	15	25
+	4	RichTextConversion	24	25
+	5	TransData	31	51
+	6	FormatTransText	43	51
+	7	RichTextConversion	49	51
+upvalues (1) for 0000023a3728d7d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:377,394> (30 instructions at 0000023a3728e550)
+2 params, 12 slots, 1 upvalue, 9 locals, 11 constants, 0 functions
+	1	[380]	GETTABUP 	2 0 0	; _ENV "ipairs"
+	2	[380]	SELF     	3 0 1k	; "GetScenarioChapterTables"
+	3	[380]	CALL     	3 2 0	; 1 in all out
+	4	[380]	CALL     	2 0 5	; all in 4 out
+	5	[380]	TFORPREP 	2 13	; to 19
+	6	[381]	GETTABUP 	8 0 2	; _ENV "_SP"
+	7	[381]	GETFIELD 	8 8 3	; "DataManager"
+	8	[381]	SELF     	8 8 4k	; "GetTableRowByID"
+	9	[381]	MOVE     	10 7
+	10	[381]	MOVE     	11 1
+	11	[381]	CALL     	8 4 2	; 3 in 1 out
+	12	[382]	EQK      	8 5 1	; nil
+	13	[382]	JMP      	5	; to 19
+	14	[382]	GETFIELD 	9 8 6	; "TransInfo"
+	15	[382]	EQK      	9 5 1	; nil
+	16	[382]	JMP      	2	; to 19
+	17	[389]	GETFIELD 	9 8 6	; "TransInfo"
+	18	[389]	RETURN   	9 2 0	; 1 out
+	19	[380]	TFORCALL 	2 2
+	20	[380]	TFORLOOP 	2 15	; to 6
+	21	[391]	CLOSE    	2
+	22	[393]	GETTABUP 	2 0 7	; _ENV "string"
+	23	[393]	GETFIELD 	2 2 8	; "format"
+	24	[393]	LOADK    	3 9	; "TransInfo(%s) is empty, please check!!!"
+	25	[393]	GETTABUP 	4 0 10	; _ENV "tostring"
+	26	[393]	MOVE     	5 1
+	27	[393]	CALL     	4 2 0	; 1 in all out
+	28	[393]	TAILCALL 	2 0 0	; -1 in
+	29	[393]	RETURN   	2 0 0	; all out
+	30	[394]	RETURN   	2 1 0	; 0 out
+constants (11) for 0000023a3728e550:
+	0	S	"ipairs"
+	1	S	"GetScenarioChapterTables"
+	2	S	"_SP"
+	3	S	"DataManager"
+	4	S	"GetTableRowByID"
+	5	N	nil
+	6	S	"TransInfo"
+	7	S	"string"
+	8	S	"format"
+	9	S	"TransInfo(%s) is empty, please check!!!"
+	10	S	"tostring"
+locals (9) for 0000023a3728e550:
+	0	self	1	31
+	1	TransIndex	1	31
+	2	(for state)	5	21
+	3	(for state)	5	21
+	4	(for state)	5	21
+	5	(for state)	5	21
+	6	_	6	19
+	7	table_name	6	19
+	8	row_data	12	19
+upvalues (1) for 0000023a3728e550:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:396,399> (8 instructions at 0000023a3728de90)
+1 param, 4 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[397]	GETFIELD 	1 0 0	; "LanguageTypeIsID"
+	2	[397]	NOT      	1 1
+	3	[397]	SETFIELD 	0 0 1	; "LanguageTypeIsID"
+	4	[398]	GETFIELD 	1 0 1	; "OnLanguageChangedDelegate"
+	5	[398]	SELF     	1 1 2k	; "Broadcast"
+	6	[398]	GETFIELD 	3 0 3	; "LanguageTable"
+	7	[398]	CALL     	1 3 1	; 2 in 0 out
+	8	[399]	RETURN0  	
+constants (4) for 0000023a3728de90:
+	0	S	"LanguageTypeIsID"
+	1	S	"OnLanguageChangedDelegate"
+	2	S	"Broadcast"
+	3	S	"LanguageTable"
+locals (1) for 0000023a3728de90:
+	0	self	1	9
+upvalues (0) for 0000023a3728de90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:404,406> (6 instructions at 0000023a3728dfb0)
+4 params, 9 slots, 0 upvalues, 4 locals, 1 constant, 0 functions
+	1	[405]	SELF     	4 0 0k	; "LoadLanguageTable"
+	2	[405]	MOVE     	6 1
+	3	[405]	MOVE     	7 2
+	4	[405]	MOVE     	8 3
+	5	[405]	CALL     	4 5 1	; 4 in 0 out
+	6	[406]	RETURN0  	
+constants (1) for 0000023a3728dfb0:
+	0	S	"LoadLanguageTable"
+locals (4) for 0000023a3728dfb0:
+	0	self	1	7
+	1	LanguageType	1	7
+	2	InTableRef	1	7
+	3	InCallBack	1	7
+upvalues (0) for 0000023a3728dfb0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:408,410> (9 instructions at 0000023a3728d740)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[408]	VARARGPREP	3
+	2	[409]	GETFIELD 	3 0 0	; "OnLanguageChangedDelegate"
+	3	[409]	SELF     	3 3 1k	; "Register"
+	4	[409]	MOVE     	5 1
+	5	[409]	MOVE     	6 2
+	6	[409]	VARARG   	7 0	; all out
+	7	[409]	TAILCALL 	3 0 4	; -1 in
+	8	[409]	RETURN   	3 0 4	; all out
+	9	[410]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000023a3728d740:
+	0	S	"OnLanguageChangedDelegate"
+	1	S	"Register"
+locals (3) for 0000023a3728d740:
+	0	self	1	10
+	1	luaobject	1	10
+	2	callback	1	10
+upvalues (0) for 0000023a3728d740:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:412,414> (5 instructions at 0000023a3728e040)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[413]	GETFIELD 	2 0 0	; "OnLanguageChangedDelegate"
+	2	[413]	SELF     	2 2 1k	; "UnRegister"
+	3	[413]	MOVE     	4 1
+	4	[413]	CALL     	2 3 1	; 2 in 0 out
+	5	[414]	RETURN0  	
+constants (2) for 0000023a3728e040:
+	0	S	"OnLanguageChangedDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000023a3728e040:
+	0	self	1	6
+	1	BindID	1	6
+upvalues (0) for 0000023a3728e040:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:419,427> (24 instructions at 0000023a3728e160)
+2 params, 10 slots, 1 upvalue, 8 locals, 9 constants, 0 functions
+	1	[420]	GETTABUP 	2 0 0	; _ENV "pairs"
+	2	[420]	GETTABUP 	3 0 1	; _ENV "_SP"
+	3	[420]	GETFIELD 	3 3 2	; "DataManager"
+	4	[420]	GETFIELD 	3 3 3	; "DataEnumTypeConfig"
+	5	[420]	GETFIELD 	3 3 4	; "LanguageTypeEnum"
+	6	[420]	CALL     	2 2 5	; 1 in 4 out
+	7	[420]	TFORPREP 	2 6	; to 14
+	8	[421]	EQ       	7 1 0
+	9	[421]	JMP      	4	; to 14
+	10	[422]	GETTABUP 	8 0 5	; _ENV "tostring"
+	11	[422]	MOVE     	9 6
+	12	[422]	CALL     	8 2 0	; 1 in all out
+	13	[422]	RETURN   	8 0 0	; all out
+	14	[420]	TFORCALL 	2 2
+	15	[420]	TFORLOOP 	2 8	; to 8
+	16	[424]	CLOSE    	2
+	17	[425]	GETTABUP 	2 0 1	; _ENV "_SP"
+	18	[425]	GETFIELD 	2 2 6	; "Logger"
+	19	[425]	GETFIELD 	2 2 7	; "Log"
+	20	[425]	LOADK    	3 8	; "MultiLanguageManager:GetLanguageType: language is nil"
+	21	[425]	CALL     	2 2 1	; 1 in 0 out
+	22	[426]	LOADNIL  	2 0	; 1 out
+	23	[426]	RETURN   	2 2 0	; 1 out
+	24	[427]	RETURN   	2 1 0	; 0 out
+constants (9) for 0000023a3728e160:
+	0	S	"pairs"
+	1	S	"_SP"
+	2	S	"DataManager"
+	3	S	"DataEnumTypeConfig"
+	4	S	"LanguageTypeEnum"
+	5	S	"tostring"
+	6	S	"Logger"
+	7	S	"Log"
+	8	S	"MultiLanguageManager:GetLanguageType: language is nil"
+locals (8) for 0000023a3728e160:
+	0	self	1	25
+	1	index	1	25
+	2	(for state)	7	16
+	3	(for state)	7	16
+	4	(for state)	7	16
+	5	(for state)	7	16
+	6	k	8	14
+	7	v	8	14
+upvalues (1) for 0000023a3728e160:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:434,454> (36 instructions at 0000023a3728e3a0)
+2 params, 10 slots, 1 upvalue, 9 locals, 11 constants, 0 functions
+	1	[435]	EQK      	1 0 0	; nil
+	2	[435]	JMP      	10	; to 13
+	3	[436]	GETTABUP 	2 0 1	; _ENV "_SP"
+	4	[436]	GETFIELD 	2 2 2	; "GameSettingSystem"
+	5	[436]	SELF     	2 2 3k	; "GetSettingValue"
+	6	[437]	GETTABUP 	4 0 1	; _ENV "_SP"
+	7	[437]	GETFIELD 	4 4 4	; "DataManager"
+	8	[437]	GETFIELD 	4 4 5	; "DataEnumTypeConfig"
+	9	[437]	GETFIELD 	4 4 6	; "ESettingID"
+	10	[437]	GETFIELD 	4 4 7	; "TextLanguage"
+	11	[436]	CALL     	2 3 2	; 2 in 1 out
+	12	[437]	MOVE     	1 2
+	13	[439]	EQK      	1 0 0	; nil
+	14	[439]	JMP      	2	; to 17
+	15	[440]	LOADNIL  	2 0	; 1 out
+	16	[440]	RETURN   	2 2 0	; 1 out
+	17	[443]	SELF     	2 0 8k	; "GetLanguageType"
+	18	[443]	MOVE     	4 1
+	19	[443]	CALL     	2 3 2	; 2 in 1 out
+	20	[444]	EQK      	2 0 0	; nil
+	21	[444]	JMP      	2	; to 24
+	22	[445]	LOADNIL  	3 0	; 1 out
+	23	[445]	RETURN   	3 2 0	; 1 out
+	24	[448]	GETTABUP 	3 0 9	; _ENV "pairs"
+	25	[448]	GETFIELD 	4 0 10	; "LanguageType"
+	26	[448]	CALL     	3 2 5	; 1 in 4 out
+	27	[448]	TFORPREP 	3 3	; to 31
+	28	[449]	EQ       	8 2 0
+	29	[449]	JMP      	1	; to 31
+	30	[450]	RETURN   	7 2 0	; 1 out
+	31	[448]	TFORCALL 	3 2
+	32	[448]	TFORLOOP 	3 5	; to 28
+	33	[452]	CLOSE    	3
+	34	[453]	LOADNIL  	3 0	; 1 out
+	35	[453]	RETURN   	3 2 0	; 1 out
+	36	[454]	RETURN   	3 1 0	; 0 out
+constants (11) for 0000023a3728e3a0:
+	0	N	nil
+	1	S	"_SP"
+	2	S	"GameSettingSystem"
+	3	S	"GetSettingValue"
+	4	S	"DataManager"
+	5	S	"DataEnumTypeConfig"
+	6	S	"ESettingID"
+	7	S	"TextLanguage"
+	8	S	"GetLanguageType"
+	9	S	"pairs"
+	10	S	"LanguageType"
+locals (9) for 0000023a3728e3a0:
+	0	self	1	37
+	1	language_setting	1	37
+	2	language_type	20	37
+	3	(for state)	27	33
+	4	(for state)	27	33
+	5	(for state)	27	33
+	6	(for state)	27	33
+	7	key	28	31
+	8	value	28	31
+upvalues (1) for 0000023a3728e3a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:463,480> (76 instructions at 0000023a3728e5e0)
+2 params, 4 slots, 1 upvalue, 3 locals, 26 constants, 0 functions
+	1	[464]	GETTABUP 	2 0 0	; _ENV "UE"
+	2	[464]	GETFIELD 	2 2 1	; "EHeSDKLanguageCode"
+	3	[465]	GETFIELD 	3 2 2	; "zh_Hans"
+	4	[465]	EQ       	1 3 0
+	5	[465]	JMP      	3	; to 9
+	6	[465]	LOADK    	3 3	; "c_zh"
+	7	[465]	RETURN1  	3
+	8	[465]	JMP      	65	; to 74
+	9	[466]	GETFIELD 	3 2 4	; "zh_Hant"
+	10	[466]	EQ       	1 3 0
+	11	[466]	JMP      	3	; to 15
+	12	[466]	LOADK    	3 5	; "c_zhtw"
+	13	[466]	RETURN1  	3
+	14	[466]	JMP      	59	; to 74
+	15	[467]	GETFIELD 	3 2 6	; "en"
+	16	[467]	EQ       	1 3 0
+	17	[467]	JMP      	3	; to 21
+	18	[467]	LOADK    	3 7	; "c_en"
+	19	[467]	RETURN1  	3
+	20	[467]	JMP      	53	; to 74
+	21	[468]	GETFIELD 	3 2 8	; "ja"
+	22	[468]	EQ       	1 3 0
+	23	[468]	JMP      	3	; to 27
+	24	[468]	LOADK    	3 9	; "c_ja"
+	25	[468]	RETURN1  	3
+	26	[468]	JMP      	47	; to 74
+	27	[469]	GETFIELD 	3 2 10	; "ko"
+	28	[469]	EQ       	1 3 0
+	29	[469]	JMP      	3	; to 33
+	30	[469]	LOADK    	3 11	; "c_ko"
+	31	[469]	RETURN1  	3
+	32	[469]	JMP      	41	; to 74
+	33	[470]	GETFIELD 	3 2 12	; "fr"
+	34	[470]	EQ       	1 3 0
+	35	[470]	JMP      	3	; to 39
+	36	[470]	LOADK    	3 13	; "c_fr"
+	37	[470]	RETURN1  	3
+	38	[470]	JMP      	35	; to 74
+	39	[471]	GETFIELD 	3 2 14	; "de"
+	40	[471]	EQ       	1 3 0
+	41	[471]	JMP      	3	; to 45
+	42	[471]	LOADK    	3 15	; "c_de"
+	43	[471]	RETURN1  	3
+	44	[471]	JMP      	29	; to 74
+	45	[472]	GETFIELD 	3 2 16	; "ru"
+	46	[472]	EQ       	1 3 0
+	47	[472]	JMP      	3	; to 51
+	48	[472]	LOADK    	3 17	; "c_ru"
+	49	[472]	RETURN1  	3
+	50	[472]	JMP      	23	; to 74
+	51	[473]	GETFIELD 	3 2 18	; "th"
+	52	[473]	EQ       	1 3 0
+	53	[473]	JMP      	3	; to 57
+	54	[473]	LOADK    	3 19	; "c_th"
+	55	[473]	RETURN1  	3
+	56	[473]	JMP      	17	; to 74
+	57	[474]	GETFIELD 	3 2 20	; "esla"
+	58	[474]	EQ       	1 3 0
+	59	[474]	JMP      	3	; to 63
+	60	[474]	LOADK    	3 21	; "c_es"
+	61	[474]	RETURN1  	3
+	62	[474]	JMP      	11	; to 74
+	63	[475]	GETFIELD 	3 2 22	; "pt_br"
+	64	[475]	EQ       	1 3 0
+	65	[475]	JMP      	3	; to 69
+	66	[475]	LOADK    	3 23	; "c_pt"
+	67	[475]	RETURN1  	3
+	68	[475]	JMP      	5	; to 74
+	69	[476]	GETFIELD 	3 2 24	; "id"
+	70	[476]	EQ       	1 3 0
+	71	[476]	JMP      	2	; to 74
+	72	[476]	LOADK    	3 25	; "c_id"
+	73	[476]	RETURN1  	3
+	74	[479]	LOADNIL  	3 0	; 1 out
+	75	[479]	RETURN1  	3
+	76	[480]	RETURN0  	
+constants (26) for 0000023a3728e5e0:
+	0	S	"UE"
+	1	S	"EHeSDKLanguageCode"
+	2	S	"zh_Hans"
+	3	S	"c_zh"
+	4	S	"zh_Hant"
+	5	S	"c_zhtw"
+	6	S	"en"
+	7	S	"c_en"
+	8	S	"ja"
+	9	S	"c_ja"
+	10	S	"ko"
+	11	S	"c_ko"
+	12	S	"fr"
+	13	S	"c_fr"
+	14	S	"de"
+	15	S	"c_de"
+	16	S	"ru"
+	17	S	"c_ru"
+	18	S	"th"
+	19	S	"c_th"
+	20	S	"esla"
+	21	S	"c_es"
+	22	S	"pt_br"
+	23	S	"c_pt"
+	24	S	"id"
+	25	S	"c_id"
+locals (3) for 0000023a3728e5e0:
+	0	self	1	77
+	1	language_code	1	77
+	2	EHeSDKLang	3	77
+upvalues (1) for 0000023a3728e5e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:488,505> (64 instructions at 0000023a3728e1f0)
+2 params, 4 slots, 1 upvalue, 3 locals, 26 constants, 0 functions
+	1	[489]	GETTABUP 	2 0 0	; _ENV "UE"
+	2	[489]	GETFIELD 	2 2 1	; "EHeSDKLanguageCode"
+	3	[490]	EQK      	1 2 0	; "c_zh"
+	4	[490]	JMP      	3	; to 8
+	5	[490]	GETFIELD 	3 2 3	; "zh_Hans"
+	6	[490]	RETURN1  	3
+	7	[490]	JMP      	54	; to 62
+	8	[491]	EQK      	1 4 0	; "c_zhtw"
+	9	[491]	JMP      	3	; to 13
+	10	[491]	GETFIELD 	3 2 5	; "zh_Hant"
+	11	[491]	RETURN1  	3
+	12	[491]	JMP      	49	; to 62
+	13	[492]	EQK      	1 6 0	; "c_en"
+	14	[492]	JMP      	3	; to 18
+	15	[492]	GETFIELD 	3 2 7	; "en"
+	16	[492]	RETURN1  	3
+	17	[492]	JMP      	44	; to 62
+	18	[493]	EQK      	1 8 0	; "c_ja"
+	19	[493]	JMP      	3	; to 23
+	20	[493]	GETFIELD 	3 2 9	; "ja"
+	21	[493]	RETURN1  	3
+	22	[493]	JMP      	39	; to 62
+	23	[494]	EQK      	1 10 0	; "c_ko"
+	24	[494]	JMP      	3	; to 28
+	25	[494]	GETFIELD 	3 2 11	; "ko"
+	26	[494]	RETURN1  	3
+	27	[494]	JMP      	34	; to 62
+	28	[495]	EQK      	1 12 0	; "c_fr"
+	29	[495]	JMP      	3	; to 33
+	30	[495]	GETFIELD 	3 2 13	; "fr"
+	31	[495]	RETURN1  	3
+	32	[495]	JMP      	29	; to 62
+	33	[496]	EQK      	1 14 0	; "c_de"
+	34	[496]	JMP      	3	; to 38
+	35	[496]	GETFIELD 	3 2 15	; "de"
+	36	[496]	RETURN1  	3
+	37	[496]	JMP      	24	; to 62
+	38	[497]	EQK      	1 16 0	; "c_ru"
+	39	[497]	JMP      	3	; to 43
+	40	[497]	GETFIELD 	3 2 17	; "ru"
+	41	[497]	RETURN1  	3
+	42	[497]	JMP      	19	; to 62
+	43	[498]	EQK      	1 18 0	; "c_th"
+	44	[498]	JMP      	3	; to 48
+	45	[498]	GETFIELD 	3 2 19	; "th"
+	46	[498]	RETURN1  	3
+	47	[498]	JMP      	14	; to 62
+	48	[499]	EQK      	1 20 0	; "c_es"
+	49	[499]	JMP      	3	; to 53
+	50	[499]	GETFIELD 	3 2 21	; "esla"
+	51	[499]	RETURN1  	3
+	52	[499]	JMP      	9	; to 62
+	53	[500]	EQK      	1 22 0	; "c_pt"
+	54	[500]	JMP      	3	; to 58
+	55	[500]	GETFIELD 	3 2 23	; "pt_br"
+	56	[500]	RETURN1  	3
+	57	[500]	JMP      	4	; to 62
+	58	[501]	EQK      	1 24 0	; "c_id"
+	59	[501]	JMP      	2	; to 62
+	60	[501]	GETFIELD 	3 2 25	; "id"
+	61	[501]	RETURN1  	3
+	62	[504]	LOADNIL  	3 0	; 1 out
+	63	[504]	RETURN1  	3
+	64	[505]	RETURN0  	
+constants (26) for 0000023a3728e1f0:
+	0	S	"UE"
+	1	S	"EHeSDKLanguageCode"
+	2	S	"c_zh"
+	3	S	"zh_Hans"
+	4	S	"c_zhtw"
+	5	S	"zh_Hant"
+	6	S	"c_en"
+	7	S	"en"
+	8	S	"c_ja"
+	9	S	"ja"
+	10	S	"c_ko"
+	11	S	"ko"
+	12	S	"c_fr"
+	13	S	"fr"
+	14	S	"c_de"
+	15	S	"de"
+	16	S	"c_ru"
+	17	S	"ru"
+	18	S	"c_th"
+	19	S	"th"
+	20	S	"c_es"
+	21	S	"esla"
+	22	S	"c_pt"
+	23	S	"pt_br"
+	24	S	"c_id"
+	25	S	"id"
+locals (3) for 0000023a3728e1f0:
+	0	self	1	65
+	1	language_type	1	65
+	2	EHeSDKLang	3	65
+upvalues (1) for 0000023a3728e1f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:509,517> (24 instructions at 0000023a3728e4c0)
+2 params, 10 slots, 1 upvalue, 8 locals, 9 constants, 0 functions
+	1	[510]	GETTABUP 	2 0 0	; _ENV "pairs"
+	2	[510]	GETTABUP 	3 0 1	; _ENV "_SP"
+	3	[510]	GETFIELD 	3 3 2	; "DataManager"
+	4	[510]	GETFIELD 	3 3 3	; "DataEnumTypeConfig"
+	5	[510]	GETFIELD 	3 3 4	; "VoiceTypeEnum"
+	6	[510]	CALL     	2 2 5	; 1 in 4 out
+	7	[510]	TFORPREP 	2 6	; to 14
+	8	[511]	EQ       	7 1 0
+	9	[511]	JMP      	4	; to 14
+	10	[512]	GETTABUP 	8 0 5	; _ENV "tostring"
+	11	[512]	MOVE     	9 6
+	12	[512]	CALL     	8 2 0	; 1 in all out
+	13	[512]	RETURN   	8 0 0	; all out
+	14	[510]	TFORCALL 	2 2
+	15	[510]	TFORLOOP 	2 8	; to 8
+	16	[514]	CLOSE    	2
+	17	[515]	GETTABUP 	2 0 1	; _ENV "_SP"
+	18	[515]	GETFIELD 	2 2 6	; "Logger"
+	19	[515]	GETFIELD 	2 2 7	; "Log"
+	20	[515]	LOADK    	3 8	; "MultiLanguageManager:GetVoiceType: voice is nil"
+	21	[515]	CALL     	2 2 1	; 1 in 0 out
+	22	[516]	LOADNIL  	2 0	; 1 out
+	23	[516]	RETURN   	2 2 0	; 1 out
+	24	[517]	RETURN   	2 1 0	; 0 out
+constants (9) for 0000023a3728e4c0:
+	0	S	"pairs"
+	1	S	"_SP"
+	2	S	"DataManager"
+	3	S	"DataEnumTypeConfig"
+	4	S	"VoiceTypeEnum"
+	5	S	"tostring"
+	6	S	"Logger"
+	7	S	"Log"
+	8	S	"MultiLanguageManager:GetVoiceType: voice is nil"
+locals (8) for 0000023a3728e4c0:
+	0	self	1	25
+	1	index	1	25
+	2	(for state)	7	16
+	3	(for state)	7	16
+	4	(for state)	7	16
+	5	(for state)	7	16
+	6	k	8	14
+	7	v	8	14
+upvalues (1) for 0000023a3728e4c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:519,526> (16 instructions at 0000023a37294d60)
+2 params, 5 slots, 1 upvalue, 3 locals, 7 constants, 0 functions
+	1	[520]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[520]	GETFIELD 	2 2 1	; "DataManager"
+	3	[520]	GETFIELD 	2 2 2	; "DataEnumTypeConfig"
+	4	[520]	GETFIELD 	2 2 3	; "VoiceTypeEnum"
+	5	[520]	GETTABLE 	2 2 1
+	6	[521]	TEST     	2 1
+	7	[521]	JMP      	7	; to 15
+	8	[522]	GETTABUP 	3 0 0	; _ENV "_SP"
+	9	[522]	GETFIELD 	3 3 4	; "Logger"
+	10	[522]	GETFIELD 	3 3 5	; "Log"
+	11	[522]	LOADK    	4 6	; "MultiLanguageManager:GetVoiceIndex: index is nil"
+	12	[522]	CALL     	3 2 1	; 1 in 0 out
+	13	[523]	LOADNIL  	3 0	; 1 out
+	14	[523]	RETURN1  	3
+	15	[525]	RETURN1  	2
+	16	[526]	RETURN0  	
+constants (7) for 0000023a37294d60:
+	0	S	"_SP"
+	1	S	"DataManager"
+	2	S	"DataEnumTypeConfig"
+	3	S	"VoiceTypeEnum"
+	4	S	"Logger"
+	5	S	"Log"
+	6	S	"MultiLanguageManager:GetVoiceIndex: index is nil"
+locals (3) for 0000023a37294d60:
+	0	self	1	17
+	1	VoiceType	1	17
+	2	VoiceIndex	6	17
+upvalues (1) for 0000023a37294d60:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:532,545> (28 instructions at 0000023a372942b0)
+2 params, 7 slots, 1 upvalue, 5 locals, 10 constants, 0 functions
+	1	[533]	SELF     	2 0 0k	; "GetVoiceType"
+	2	[533]	MOVE     	4 1
+	3	[533]	CALL     	2 3 2	; 2 in 1 out
+	4	[534]	TEST     	2 1
+	5	[534]	JMP      	7	; to 13
+	6	[535]	GETTABUP 	3 0 1	; _ENV "_SP"
+	7	[535]	GETFIELD 	3 3 2	; "Logger"
+	8	[535]	GETFIELD 	3 3 3	; "Log"
+	9	[535]	LOADK    	4 4	; "MultiLanguageManager:IsAudioPakDownloaded: voice is nil"
+	10	[535]	CALL     	3 2 1	; 1 in 0 out
+	11	[536]	LOADFALSE	3
+	12	[536]	RETURN1  	3
+	13	[539]	GETTABUP 	3 0 1	; _ENV "_SP"
+	14	[539]	GETFIELD 	3 3 5	; "VersionUpdateManager"
+	15	[539]	GETFIELD 	3 3 6	; "Authentic"
+	16	[540]	SELF     	4 3 7k	; "IsInAudit"
+	17	[540]	CALL     	4 2 2	; 1 in 1 out
+	18	[540]	EQK      	4 8 0	; true
+	19	[540]	JMP      	2	; to 22
+	20	[541]	LOADTRUE 	4
+	21	[541]	RETURN1  	4
+	22	[543]	GETTABUP 	4 0 1	; _ENV "_SP"
+	23	[543]	GETFIELD 	4 4 5	; "VersionUpdateManager"
+	24	[543]	SELF     	4 4 9k	; "IsAudioPakDownloaded"
+	25	[543]	MOVE     	6 2
+	26	[543]	CALL     	4 3 2	; 2 in 1 out
+	27	[544]	RETURN1  	4
+	28	[545]	RETURN0  	
+constants (10) for 0000023a372942b0:
+	0	S	"GetVoiceType"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"MultiLanguageManager:IsAudioPakDownloaded: voice is nil"
+	5	S	"VersionUpdateManager"
+	6	S	"Authentic"
+	7	S	"IsInAudit"
+	8	B	true
+	9	S	"IsAudioPakDownloaded"
+locals (5) for 0000023a372942b0:
+	0	self	1	29
+	1	VoiceType	1	29
+	2	language	4	29
+	3	authentic	16	29
+	4	ret	27	29
+upvalues (1) for 0000023a372942b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:551,564> (28 instructions at 0000023a37295e40)
+2 params, 7 slots, 1 upvalue, 5 locals, 10 constants, 0 functions
+	1	[552]	SELF     	2 0 0k	; "GetVoiceType"
+	2	[552]	MOVE     	4 1
+	3	[552]	CALL     	2 3 2	; 2 in 1 out
+	4	[553]	TEST     	2 1
+	5	[553]	JMP      	7	; to 13
+	6	[554]	GETTABUP 	3 0 1	; _ENV "_SP"
+	7	[554]	GETFIELD 	3 3 2	; "Logger"
+	8	[554]	GETFIELD 	3 3 3	; "Log"
+	9	[554]	LOADK    	4 4	; "MultiLanguageManager:GetAudioPakDownloadSize: voice is nil"
+	10	[554]	CALL     	3 2 1	; 1 in 0 out
+	11	[555]	LOADFALSE	3
+	12	[555]	RETURN1  	3
+	13	[558]	GETTABUP 	3 0 1	; _ENV "_SP"
+	14	[558]	GETFIELD 	3 3 5	; "VersionUpdateManager"
+	15	[558]	GETFIELD 	3 3 6	; "Authentic"
+	16	[559]	SELF     	4 3 7k	; "IsInAudit"
+	17	[559]	CALL     	4 2 2	; 1 in 1 out
+	18	[559]	EQK      	4 8 0	; true
+	19	[559]	JMP      	2	; to 22
+	20	[560]	LOADI    	4 0
+	21	[560]	RETURN1  	4
+	22	[562]	GETTABUP 	4 0 1	; _ENV "_SP"
+	23	[562]	GETFIELD 	4 4 5	; "VersionUpdateManager"
+	24	[562]	SELF     	4 4 9k	; "GetAudioPakDownloadSize"
+	25	[562]	MOVE     	6 2
+	26	[562]	CALL     	4 3 2	; 2 in 1 out
+	27	[563]	RETURN1  	4
+	28	[564]	RETURN0  	
+constants (10) for 0000023a37295e40:
+	0	S	"GetVoiceType"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"MultiLanguageManager:GetAudioPakDownloadSize: voice is nil"
+	5	S	"VersionUpdateManager"
+	6	S	"Authentic"
+	7	S	"IsInAudit"
+	8	B	true
+	9	S	"GetAudioPakDownloadSize"
+locals (5) for 0000023a37295e40:
+	0	self	1	29
+	1	VoiceType	1	29
+	2	voice	4	29
+	3	authentic	16	29
+	4	ret	27	29
+upvalues (1) for 0000023a37295e40:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:569,573> (13 instructions at 0000023a372944f0)
+2 params, 6 slots, 1 upvalue, 4 locals, 4 constants, 0 functions
+	1	[570]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[570]	GETFIELD 	2 2 1	; "VersionUpdateManager"
+	3	[570]	SELF     	2 2 2k	; "GetAudioPakFreeSpace"
+	4	[570]	CALL     	2 2 2	; 1 in 1 out
+	5	[571]	SELF     	3 0 3k	; "GetAudioPakDownloadSize"
+	6	[571]	MOVE     	5 1
+	7	[571]	CALL     	3 3 2	; 2 in 1 out
+	8	[572]	LE       	3 2 1
+	9	[572]	JMP      	1	; to 11
+	10	[572]	LFALSESKIP	4
+	11	[572]	LOADTRUE 	4
+	12	[572]	RETURN1  	4
+	13	[573]	RETURN0  	
+constants (4) for 0000023a372944f0:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"GetAudioPakFreeSpace"
+	3	S	"GetAudioPakDownloadSize"
+locals (4) for 0000023a372944f0:
+	0	self	1	14
+	1	voice	1	14
+	2	free	5	14
+	3	size	8	14
+upvalues (1) for 0000023a372944f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:581,583> (11 instructions at 0000023a37294850)
+1 param, 4 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[582]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[582]	GETFIELD 	1 1 1	; "GameSettingSystem"
+	3	[582]	SELF     	1 1 2k	; "GetSettingValue"
+	4	[582]	GETTABUP 	3 0 0	; _ENV "_SP"
+	5	[582]	GETFIELD 	3 3 3	; "DataManager"
+	6	[582]	GETFIELD 	3 3 4	; "DataEnumTypeConfig"
+	7	[582]	GETFIELD 	3 3 5	; "ESettingID"
+	8	[582]	GETFIELD 	3 3 6	; "VoiceLanguage"
+	9	[582]	TAILCALL 	1 3 0	; 2 in
+	10	[582]	RETURN   	1 0 0	; all out
+	11	[583]	RETURN0  	
+constants (7) for 0000023a37294850:
+	0	S	"_SP"
+	1	S	"GameSettingSystem"
+	2	S	"GetSettingValue"
+	3	S	"DataManager"
+	4	S	"DataEnumTypeConfig"
+	5	S	"ESettingID"
+	6	S	"VoiceLanguage"
+locals (1) for 0000023a37294850:
+	0	self	1	12
+upvalues (1) for 0000023a37294850:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:585,587> (8 instructions at 0000023a37295390)
+2 params, 4 slots, 0 upvalues, 2 locals, 1 constant, 0 functions
+	1	[586]	SELF     	2 0 0k	; "GetCurrentVoiceType"
+	2	[586]	CALL     	2 2 2	; 1 in 1 out
+	3	[586]	EQ       	2 1 1
+	4	[586]	JMP      	1	; to 6
+	5	[586]	LFALSESKIP	2
+	6	[586]	LOADTRUE 	2
+	7	[586]	RETURN1  	2
+	8	[587]	RETURN0  	
+constants (1) for 0000023a37295390:
+	0	S	"GetCurrentVoiceType"
+locals (2) for 0000023a37295390:
+	0	self	1	9
+	1	VoiceType	1	9
+upvalues (0) for 0000023a37295390:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:589,607> (44 instructions at 0000023a37294460)
+1 param, 15 slots, 1 upvalue, 11 locals, 14 constants, 1 function
+	1	[590]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[590]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	3	[590]	SELF     	1 1 2k	; "CollectAudioPakStates"
+	4	[590]	CALL     	1 2 2	; 1 in 1 out
+	5	[591]	SELF     	2 0 3k	; "GetCurrentVoiceType"
+	6	[591]	CALL     	2 2 2	; 1 in 1 out
+	7	[592]	NEWTABLE 	3 0 0	; 0
+	8	[592]	EXTRAARG 	0
+	9	[593]	GETTABUP 	4 0 4	; _ENV "pairs"
+	10	[593]	MOVE     	5 1
+	11	[593]	CALL     	4 2 5	; 1 in 4 out
+	12	[593]	TFORPREP 	4 22	; to 35
+	13	[594]	GETFIELD 	10 9 5	; "Installed"
+	14	[594]	TEST     	10 0
+	15	[594]	JMP      	19	; to 35
+	16	[595]	SELF     	10 0 6k	; "GetVoiceIndex"
+	17	[595]	MOVE     	12 8
+	18	[595]	CALL     	10 3 2	; 2 in 1 out
+	19	[596]	TEST     	10 0
+	20	[596]	JMP      	14	; to 35
+	21	[597]	GETTABUP 	11 0 7	; _ENV "table"
+	22	[597]	GETFIELD 	11 11 8	; "insert"
+	23	[597]	MOVE     	12 3
+	24	[597]	NEWTABLE 	13 3 0	; 0
+	25	[597]	EXTRAARG 	0
+	26	[598]	SETFIELD 	13 9 10	; "VoiceType"
+	27	[599]	GETFIELD 	14 9 11	; "DiskSize"
+	28	[599]	SETFIELD 	13 10 14	; "SizeBytes"
+	29	[600]	EQ       	10 2 1
+	30	[600]	JMP      	1	; to 32
+	31	[600]	LFALSESKIP	14
+	32	[600]	LOADTRUE 	14
+	33	[600]	SETFIELD 	13 12 14	; "InUse"
+	34	[597]	CALL     	11 3 1	; 2 in 0 out
+	35	[593]	TFORCALL 	4 2
+	36	[593]	TFORLOOP 	4 24	; to 13
+	37	[604]	CLOSE    	4
+	38	[605]	GETTABUP 	4 0 7	; _ENV "table"
+	39	[605]	GETFIELD 	4 4 13	; "sort"
+	40	[605]	MOVE     	5 3
+	41	[605]	CLOSURE  	6 0	; 0000023a37294df0
+	42	[605]	CALL     	4 3 1	; 2 in 0 out
+	43	[606]	RETURN   	3 2 0	; 1 out
+	44	[607]	RETURN   	4 1 0	; 0 out
+constants (14) for 0000023a37294460:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"CollectAudioPakStates"
+	3	S	"GetCurrentVoiceType"
+	4	S	"pairs"
+	5	S	"Installed"
+	6	S	"GetVoiceIndex"
+	7	S	"table"
+	8	S	"insert"
+	9	S	"VoiceType"
+	10	S	"SizeBytes"
+	11	S	"DiskSize"
+	12	S	"InUse"
+	13	S	"sort"
+locals (11) for 0000023a37294460:
+	0	self	1	45
+	1	states	5	45
+	2	currentVoice	7	45
+	3	result	9	45
+	4	(for state)	12	37
+	5	(for state)	12	37
+	6	(for state)	12	37
+	7	(for state)	12	37
+	8	shortName	13	35
+	9	state	13	35
+	10	VoiceIndex	19	35
+upvalues (1) for 0000023a37294460:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:605,605> (8 instructions at 0000023a37294df0)
+2 params, 4 slots, 0 upvalues, 2 locals, 1 constant, 0 functions
+	1	[605]	GETFIELD 	2 0 0	; "VoiceType"
+	2	[605]	GETFIELD 	3 1 0	; "VoiceType"
+	3	[605]	LT       	2 3 1
+	4	[605]	JMP      	1	; to 6
+	5	[605]	LFALSESKIP	2
+	6	[605]	LOADTRUE 	2
+	7	[605]	RETURN1  	2
+	8	[605]	RETURN0  	
+constants (1) for 0000023a37294df0:
+	0	S	"VoiceType"
+locals (2) for 0000023a37294df0:
+	0	a	1	9
+	1	b	1	9
+upvalues (0) for 0000023a37294df0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:609,630> (49 instructions at 0000023a37295d20)
+2 params, 8 slots, 1 upvalue, 6 locals, 13 constants, 0 functions
+	1	[611]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[611]	GETFIELD 	2 2 1	; "VersionUpdateManager"
+	3	[611]	GETFIELD 	2 2 2	; "Authentic"
+	4	[612]	SELF     	3 2 3k	; "IsInAudit"
+	5	[612]	CALL     	3 2 2	; 1 in 1 out
+	6	[612]	EQK      	3 4 0	; true
+	7	[612]	JMP      	4	; to 12
+	8	[613]	LOADFALSE	3
+	9	[613]	GETFIELD 	4 0 5	; "EAudioPakUninstallError"
+	10	[613]	GETFIELD 	4 4 6	; "NotInstalled"
+	11	[613]	RETURN   	3 3 0	; 2 out
+	12	[615]	SELF     	3 0 7k	; "IsVoiceInUse"
+	13	[615]	MOVE     	5 1
+	14	[615]	CALL     	3 3 2	; 2 in 1 out
+	15	[615]	TEST     	3 0
+	16	[615]	JMP      	4	; to 21
+	17	[616]	LOADFALSE	3
+	18	[616]	GETFIELD 	4 0 5	; "EAudioPakUninstallError"
+	19	[616]	GETFIELD 	4 4 8	; "InUse"
+	20	[616]	RETURN   	3 3 0	; 2 out
+	21	[618]	SELF     	3 0 9k	; "GetVoiceType"
+	22	[618]	MOVE     	5 1
+	23	[618]	CALL     	3 3 2	; 2 in 1 out
+	24	[619]	TEST     	3 1
+	25	[619]	JMP      	4	; to 30
+	26	[620]	LOADFALSE	4
+	27	[620]	GETFIELD 	5 0 5	; "EAudioPakUninstallError"
+	28	[620]	GETFIELD 	5 5 6	; "NotInstalled"
+	29	[620]	RETURN   	4 3 0	; 2 out
+	30	[622]	GETTABUP 	4 0 0	; _ENV "_SP"
+	31	[622]	GETFIELD 	4 4 1	; "VersionUpdateManager"
+	32	[622]	SELF     	4 4 10k	; "UninstallAudioPak"
+	33	[622]	MOVE     	6 3
+	34	[622]	CALL     	4 3 3	; 2 in 2 out
+	35	[623]	TEST     	4 1
+	36	[623]	JMP      	10	; to 47
+	37	[624]	EQK      	5 11 0	; false
+	38	[624]	JMP      	4	; to 43
+	39	[625]	LOADFALSE	6
+	40	[625]	GETFIELD 	7 0 5	; "EAudioPakUninstallError"
+	41	[625]	GETFIELD 	7 7 6	; "NotInstalled"
+	42	[625]	RETURN   	6 3 0	; 2 out
+	43	[627]	LOADFALSE	6
+	44	[627]	GETFIELD 	7 0 5	; "EAudioPakUninstallError"
+	45	[627]	GETFIELD 	7 7 12	; "DeleteFailed"
+	46	[627]	RETURN   	6 3 0	; 2 out
+	47	[629]	LOADTRUE 	6
+	48	[629]	RETURN1  	6
+	49	[630]	RETURN0  	
+constants (13) for 0000023a37295d20:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"Authentic"
+	3	S	"IsInAudit"
+	4	B	true
+	5	S	"EAudioPakUninstallError"
+	6	S	"NotInstalled"
+	7	S	"IsVoiceInUse"
+	8	S	"InUse"
+	9	S	"GetVoiceType"
+	10	S	"UninstallAudioPak"
+	11	B	false
+	12	S	"DeleteFailed"
+locals (6) for 0000023a37295d20:
+	0	self	1	50
+	1	VoiceType	1	50
+	2	authentic	4	50
+	3	voice	24	50
+	4	success	35	50
+	5	hadFiles	35	50
+upvalues (1) for 0000023a37295d20:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:635,641> (29 instructions at 0000023a37294f10)
+3 params, 9 slots, 1 upvalue, 5 locals, 11 constants, 0 functions
+	1	[636]	GETTABUP 	3 0 0	; _ENV "_SP"
+	2	[636]	GETFIELD 	3 3 1	; "GameSettingSystem"
+	3	[636]	SELF     	3 3 2k	; "GetSettingValue"
+	4	[636]	GETTABUP 	5 0 0	; _ENV "_SP"
+	5	[636]	GETFIELD 	5 5 3	; "DataManager"
+	6	[636]	GETFIELD 	5 5 4	; "DataEnumTypeConfig"
+	7	[636]	GETFIELD 	5 5 5	; "ESettingID"
+	8	[636]	GETFIELD 	5 5 6	; "VoiceLanguage"
+	9	[636]	CALL     	3 3 2	; 2 in 1 out
+	10	[637]	SELF     	4 0 7k	; "GetVoiceType"
+	11	[637]	MOVE     	6 3
+	12	[637]	CALL     	4 3 2	; 2 in 1 out
+	13	[639]	GETTABUP 	5 0 0	; _ENV "_SP"
+	14	[639]	GETFIELD 	5 5 1	; "GameSettingSystem"
+	15	[639]	SELF     	5 5 8k	; "SetSettingValue"
+	16	[639]	GETTABUP 	7 0 0	; _ENV "_SP"
+	17	[639]	GETFIELD 	7 7 3	; "DataManager"
+	18	[639]	GETFIELD 	7 7 4	; "DataEnumTypeConfig"
+	19	[639]	GETFIELD 	7 7 5	; "ESettingID"
+	20	[639]	GETFIELD 	7 7 6	; "VoiceLanguage"
+	21	[639]	MOVE     	8 1
+	22	[639]	CALL     	5 4 1	; 3 in 0 out
+	23	[640]	GETTABUP 	5 0 0	; _ENV "_SP"
+	24	[640]	GETFIELD 	5 5 9	; "AudioUtil"
+	25	[640]	GETFIELD 	5 5 10	; "SetLanguage"
+	26	[640]	MOVE     	6 2
+	27	[640]	MOVE     	7 4
+	28	[640]	CALL     	5 3 1	; 2 in 0 out
+	29	[641]	RETURN0  	
+constants (11) for 0000023a37294f10:
+	0	S	"_SP"
+	1	S	"GameSettingSystem"
+	2	S	"GetSettingValue"
+	3	S	"DataManager"
+	4	S	"DataEnumTypeConfig"
+	5	S	"ESettingID"
+	6	S	"VoiceLanguage"
+	7	S	"GetVoiceType"
+	8	S	"SetSettingValue"
+	9	S	"AudioUtil"
+	10	S	"SetLanguage"
+locals (5) for 0000023a37294f10:
+	0	self	1	30
+	1	VoiceType	1	30
+	2	voice	1	30
+	3	old_audio_setting_val	10	30
+	4	old_audio_lang_type	13	30
+upvalues (1) for 0000023a37294f10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:644,649> (21 instructions at 0000023a37295f60)
+3 params, 8 slots, 1 upvalue, 4 locals, 11 constants, 0 functions
+	1	[645]	SELF     	3 0 0k	; "GetVoiceType"
+	2	[645]	SELF     	5 0 1k	; "GetCurrentVoiceType"
+	3	[645]	CALL     	5 2 0	; 1 in all out
+	4	[645]	CALL     	3 0 2	; all in 1 out
+	5	[647]	GETTABUP 	4 0 2	; _ENV "_SP"
+	6	[647]	GETFIELD 	4 4 3	; "GameSettingSystem"
+	7	[647]	SELF     	4 4 4k	; "SetSettingValue"
+	8	[647]	GETTABUP 	6 0 2	; _ENV "_SP"
+	9	[647]	GETFIELD 	6 6 5	; "DataManager"
+	10	[647]	GETFIELD 	6 6 6	; "DataEnumTypeConfig"
+	11	[647]	GETFIELD 	6 6 7	; "ESettingID"
+	12	[647]	GETFIELD 	6 6 8	; "VoiceLanguage"
+	13	[647]	MOVE     	7 1
+	14	[647]	CALL     	4 4 1	; 3 in 0 out
+	15	[648]	GETTABUP 	4 0 2	; _ENV "_SP"
+	16	[648]	GETFIELD 	4 4 9	; "AudioUtil"
+	17	[648]	GETFIELD 	4 4 10	; "TrackVoiceLanguageChange"
+	18	[648]	MOVE     	5 2
+	19	[648]	MOVE     	6 3
+	20	[648]	CALL     	4 3 1	; 2 in 0 out
+	21	[649]	RETURN0  	
+constants (11) for 0000023a37295f60:
+	0	S	"GetVoiceType"
+	1	S	"GetCurrentVoiceType"
+	2	S	"_SP"
+	3	S	"GameSettingSystem"
+	4	S	"SetSettingValue"
+	5	S	"DataManager"
+	6	S	"DataEnumTypeConfig"
+	7	S	"ESettingID"
+	8	S	"VoiceLanguage"
+	9	S	"AudioUtil"
+	10	S	"TrackVoiceLanguageChange"
+locals (4) for 0000023a37295f60:
+	0	self	1	22
+	1	VoiceType	1	22
+	2	voice	1	22
+	3	old_audio_lang_type	5	22
+upvalues (1) for 0000023a37295f60:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:658,671> (26 instructions at 0000023a372948e0)
+2 params, 7 slots, 1 upvalue, 3 locals, 8 constants, 0 functions
+	1	[659]	SELF     	2 0 0k	; "GetVoiceType"
+	2	[659]	MOVE     	4 1
+	3	[659]	CALL     	2 3 2	; 2 in 1 out
+	4	[660]	TEST     	2 1
+	5	[660]	JMP      	7	; to 13
+	6	[661]	GETTABUP 	3 0 1	; _ENV "_SP"
+	7	[661]	GETFIELD 	3 3 2	; "Logger"
+	8	[661]	GETFIELD 	3 3 3	; "Log"
+	9	[661]	LOADK    	4 4	; "MultiLanguageManager:SwitchAudioPak: voice is nil"
+	10	[661]	CALL     	3 2 1	; 1 in 0 out
+	11	[662]	LOADFALSE	3
+	12	[662]	RETURN1  	3
+	13	[664]	SELF     	3 0 5k	; "IsAudioPakDownloaded"
+	14	[664]	MOVE     	5 1
+	15	[664]	CALL     	3 3 2	; 2 in 1 out
+	16	[664]	EQK      	3 6 0	; true
+	17	[664]	JMP      	6	; to 24
+	18	[666]	SELF     	3 0 7k	; "SetVoiceSetting"
+	19	[666]	MOVE     	5 1
+	20	[666]	MOVE     	6 2
+	21	[666]	CALL     	3 4 1	; 3 in 0 out
+	22	[667]	LOADTRUE 	3
+	23	[667]	RETURN1  	3
+	24	[670]	LOADFALSE	3
+	25	[670]	RETURN1  	3
+	26	[671]	RETURN0  	
+constants (8) for 0000023a372948e0:
+	0	S	"GetVoiceType"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"MultiLanguageManager:SwitchAudioPak: voice is nil"
+	5	S	"IsAudioPakDownloaded"
+	6	B	true
+	7	S	"SetVoiceSetting"
+locals (3) for 0000023a372948e0:
+	0	self	1	27
+	1	VoiceType	1	27
+	2	voice	4	27
+upvalues (1) for 0000023a372948e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:676,693> (31 instructions at 0000023a37294bb0)
+2 params, 7 slots, 1 upvalue, 3 locals, 11 constants, 0 functions
+	1	[677]	SELF     	2 0 0k	; "GetVoiceType"
+	2	[677]	MOVE     	4 1
+	3	[677]	CALL     	2 3 2	; 2 in 1 out
+	4	[678]	TEST     	2 1
+	5	[678]	JMP      	7	; to 13
+	6	[679]	GETTABUP 	3 0 1	; _ENV "_SP"
+	7	[679]	GETFIELD 	3 3 2	; "Logger"
+	8	[679]	GETFIELD 	3 3 3	; "Log"
+	9	[679]	LOADK    	4 4	; "MultiLanguageManager:DownLoadAudioPak: voice is nil"
+	10	[679]	CALL     	3 2 1	; 1 in 0 out
+	11	[680]	LOADFALSE	3
+	12	[680]	RETURN1  	3
+	13	[683]	SELF     	3 0 5k	; "IsAudioPakDownloaded"
+	14	[683]	MOVE     	5 1
+	15	[683]	CALL     	3 3 2	; 2 in 1 out
+	16	[683]	EQK      	3 6 0	; true
+	17	[683]	JMP      	4	; to 22
+	18	[684]	SELF     	3 0 7k	; "SwitchAudioPak"
+	19	[684]	MOVE     	5 1
+	20	[684]	CALL     	3 3 1	; 2 in 0 out
+	21	[685]	RETURN0  	
+	22	[689]	SELF     	3 0 8k	; "SetVoiceSettingPendingDownload"
+	23	[689]	MOVE     	5 1
+	24	[689]	MOVE     	6 2
+	25	[689]	CALL     	3 4 1	; 3 in 0 out
+	26	[691]	GETTABUP 	3 0 1	; _ENV "_SP"
+	27	[691]	GETFIELD 	3 3 9	; "VersionUpdateManager"
+	28	[691]	SELF     	3 3 10k	; "JumpToVersionUpdate"
+	29	[691]	MOVE     	5 2
+	30	[691]	CALL     	3 3 1	; 2 in 0 out
+	31	[693]	RETURN0  	
+constants (11) for 0000023a37294bb0:
+	0	S	"GetVoiceType"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"MultiLanguageManager:DownLoadAudioPak: voice is nil"
+	5	S	"IsAudioPakDownloaded"
+	6	B	true
+	7	S	"SwitchAudioPak"
+	8	S	"SetVoiceSettingPendingDownload"
+	9	S	"VersionUpdateManager"
+	10	S	"JumpToVersionUpdate"
+locals (3) for 0000023a37294bb0:
+	0	self	1	32
+	1	VoiceType	1	32
+	2	voice	4	32
+upvalues (1) for 0000023a37294bb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:695,704> (17 instructions at 0000023a372954b0)
+2 params, 7 slots, 1 upvalue, 3 locals, 6 constants, 0 functions
+	1	[696]	SELF     	2 0 0k	; "GetVoiceType"
+	2	[696]	MOVE     	4 1
+	3	[696]	CALL     	2 3 2	; 2 in 1 out
+	4	[697]	TEST     	2 1
+	5	[697]	JMP      	7	; to 13
+	6	[698]	GETTABUP 	3 0 1	; _ENV "_SP"
+	7	[698]	GETFIELD 	3 3 2	; "Logger"
+	8	[698]	GETFIELD 	3 3 3	; "Log"
+	9	[698]	LOADK    	4 4	; "MultiLanguageManager:SetAudioTypeInLogin: voice is nil"
+	10	[698]	CALL     	3 2 1	; 1 in 0 out
+	11	[699]	LOADFALSE	3
+	12	[699]	RETURN1  	3
+	13	[702]	SELF     	3 0 5k	; "SetVoiceSetting"
+	14	[702]	MOVE     	5 1
+	15	[702]	MOVE     	6 2
+	16	[702]	CALL     	3 4 1	; 3 in 0 out
+	17	[704]	RETURN0  	
+constants (6) for 0000023a372954b0:
+	0	S	"GetVoiceType"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"MultiLanguageManager:SetAudioTypeInLogin: voice is nil"
+	5	S	"SetVoiceSetting"
+locals (3) for 0000023a372954b0:
+	0	self	1	18
+	1	VoiceType	1	18
+	2	voice	4	18
+upvalues (1) for 0000023a372954b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:708,714> (19 instructions at 0000023a372943d0)
+2 params, 11 slots, 1 upvalue, 8 locals, 2 constants, 0 functions
+	1	[709]	GETTABUP 	2 0 0	; _ENV "pairs"
+	2	[709]	MOVE     	3 1
+	3	[709]	CALL     	2 2 5	; 1 in 4 out
+	4	[709]	TFORPREP 	2 11	; to 16
+	5	[710]	GETFIELD 	8 0 1	; "SettingChangedFunctionTable"
+	6	[710]	GETTABLE 	8 8 6
+	7	[710]	TEST     	8 0
+	8	[710]	JMP      	7	; to 16
+	9	[710]	TEST     	7 0
+	10	[710]	JMP      	5	; to 16
+	11	[711]	GETFIELD 	8 0 1	; "SettingChangedFunctionTable"
+	12	[711]	GETTABLE 	8 8 6
+	13	[711]	MOVE     	9 0
+	14	[711]	MOVE     	10 6
+	15	[711]	CALL     	8 3 1	; 2 in 0 out
+	16	[709]	TFORCALL 	2 2
+	17	[709]	TFORLOOP 	2 13	; to 5
+	18	[713]	CLOSE    	2
+	19	[714]	RETURN   	2 1 0	; 0 out
+constants (2) for 0000023a372943d0:
+	0	S	"pairs"
+	1	S	"SettingChangedFunctionTable"
+locals (8) for 0000023a372943d0:
+	0	self	1	20
+	1	ChangedSettingId	1	20
+	2	(for state)	4	18
+	3	(for state)	4	18
+	4	(for state)	4	18
+	5	(for state)	4	18
+	6	EachKey	5	16
+	7	bIsChanged	5	16
+upvalues (1) for 0000023a372943d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:720,809> (193 instructions at 0000023a37294970)
+4 params, 24 slots, 1 upvalue, 42 locals, 47 constants, 0 functions
+	1	[722]	TEST     	3 1
+	2	[722]	JMP      	1	; to 4
+	3	[723]	RETURN   	4 1 0	; 0 out
+	4	[726]	GETTABUP 	4 0 0	; _ENV "_SP"
+	5	[726]	GETFIELD 	4 4 1	; "DataManager"
+	6	[726]	GETFIELD 	4 4 2	; "DataEnumTypeConfig"
+	7	[726]	GETFIELD 	4 4 3	; "ESubSystemType"
+	8	[726]	GETFIELD 	4 4 4	; "MultiLanguage"
+	9	[727]	NEWTABLE 	5 0 0	; 0
+	10	[727]	EXTRAARG 	0
+	11	[728]	NEWTABLE 	6 0 0	; 0
+	12	[728]	EXTRAARG 	0
+	13	[730]	GETTABUP 	7 0 0	; _ENV "_SP"
+	14	[730]	GETFIELD 	7 7 1	; "DataManager"
+	15	[730]	GETFIELD 	7 7 2	; "DataEnumTypeConfig"
+	16	[730]	GETFIELD 	7 7 5	; "LanguageTypeEnum"
+	17	[731]	GETTABUP 	8 0 0	; _ENV "_SP"
+	18	[731]	GETFIELD 	8 8 1	; "DataManager"
+	19	[731]	GETFIELD 	8 8 2	; "DataEnumTypeConfig"
+	20	[731]	GETFIELD 	8 8 6	; "VoiceTypeEnum"
+	21	[733]	GETFIELD 	9 7 7	; "c_zh"
+	22	[734]	GETFIELD 	10 8 7	; "c_zh"
+	23	[736]	GETTABUP 	11 0 0	; _ENV "_SP"
+	24	[736]	GETFIELD 	11 11 8	; "CPPUtil"
+	25	[736]	GETFIELD 	11 11 9	; "IsCNRegion"
+	26	[736]	CALL     	11 1 2	; 0 in 1 out
+	27	[736]	TEST     	11 1
+	28	[736]	JMP      	2	; to 31
+	29	[737]	GETFIELD 	9 7 10	; "c_en"
+	30	[738]	GETFIELD 	10 8 10	; "c_en"
+	31	[741]	NEWTABLE 	11 0 0	; 0
+	32	[741]	EXTRAARG 	0
+	33	[742]	GETTABUP 	12 0 11	; _ENV "pairs"
+	34	[742]	MOVE     	13 7
+	35	[742]	CALL     	12 2 5	; 1 in 4 out
+	36	[742]	TFORPREP 	12 1	; to 38
+	37	[743]	SETTABLE 	11 17 12k	; 1
+	38	[742]	TFORCALL 	12 2
+	39	[742]	TFORLOOP 	12 3	; to 37
+	40	[744]	CLOSE    	12
+	41	[746]	GETTABUP 	12 0 0	; _ENV "_SP"
+	42	[746]	GETFIELD 	12 12 8	; "CPPUtil"
+	43	[746]	GETFIELD 	12 12 13	; "GetIniInfo"
+	44	[746]	LOADK    	13 14	; "LanguageEnabled.ini"
+	45	[746]	LOADK    	14 15	; "Language"
+	46	[746]	LOADK    	15 16	; "Enabled"
+	47	[746]	CALL     	12 4 2	; 3 in 1 out
+	48	[746]	TEST     	12 1
+	49	[746]	JMP      	1	; to 51
+	50	[746]	LOADK    	12 17	; ""
+	51	[747]	GETFIELD 	13 0 18	; "_languageEnabledConfig"
+	52	[747]	EQ       	12 13 1
+	53	[747]	JMP      	17	; to 71
+	54	[748]	GETTABUP 	13 0 0	; _ENV "_SP"
+	55	[748]	GETFIELD 	13 13 19	; "PathUtil"
+	56	[748]	GETFIELD 	13 13 20	; "CombinePathByType"
+	57	[748]	LOADK    	14 14	; "LanguageEnabled.ini"
+	58	[748]	GETTABUP 	15 0 0	; _ENV "_SP"
+	59	[748]	GETFIELD 	15 15 19	; "PathUtil"
+	60	[748]	GETFIELD 	15 15 21	; "DirectoryType"
+	61	[748]	GETFIELD 	15 15 22	; "Configs"
+	62	[748]	CALL     	13 3 2	; 2 in 1 out
+	63	[749]	GETTABUP 	14 0 0	; _ENV "_SP"
+	64	[749]	GETFIELD 	14 14 23	; "Logger"
+	65	[749]	GETFIELD 	14 14 24	; "LogFormat"
+	66	[749]	LOADK    	15 25	; "\232\175\173\232\168\128\229\188\128\229\133\179\232\175\187\229\143\150\239\188\154\232\183\175\229\190\132=%s\239\188\140Enabled=[%s]"
+	67	[749]	MOVE     	16 13
+	68	[749]	MOVE     	17 12
+	69	[749]	CALL     	14 4 1	; 3 in 0 out
+	70	[750]	SETFIELD 	0 18 12	; "_languageEnabledConfig"
+	71	[752]	SELF     	13 12 26k	; "match"
+	72	[752]	LOADK    	15 27	; "%S"
+	73	[752]	CALL     	13 3 2	; 2 in 1 out
+	74	[752]	TEST     	13 0
+	75	[752]	JMP      	65	; to 141
+	76	[753]	NEWTABLE 	13 0 0	; 0
+	77	[753]	EXTRAARG 	0
+	78	[754]	LOADNIL  	14 0	; 1 out
+	79	[756]	MOVE     	15 12
+	80	[756]	LOADK    	16 28	; ","
+	81	[756]	CONCAT   	15 2
+	82	[756]	SELF     	15 15 29k	; "gmatch"
+	83	[756]	LOADK    	17 30	; "(.-),"
+	84	[756]	CALL     	15 3 5	; 2 in 4 out
+	85	[756]	TFORPREP 	15 28	; to 114
+	86	[757]	GETTABUP 	20 0 31	; _ENV "tonumber"
+	87	[757]	SELF     	21 19 26k	; "match"
+	88	[757]	LOADK    	23 32	; "^%s*(%d+)%s*$"
+	89	[757]	CALL     	21 3 0	; 2 in all out
+	90	[757]	CALL     	20 0 2	; all in 1 out
+	91	[759]	TEST     	20 0
+	92	[759]	JMP      	15	; to 108
+	93	[759]	GETTABLE 	21 11 20
+	94	[759]	EQK      	21 33 1	; nil
+	95	[759]	JMP      	12	; to 108
+	96	[760]	SETTABLE 	13 20 12k	; 1
+	97	[761]	TEST     	14 0
+	98	[761]	JMP      	7	; to 106
+	99	[761]	GETTABUP 	21 0 34	; _ENV "math"
+	100	[761]	GETFIELD 	21 21 35	; "min"
+	101	[761]	MOVE     	22 14
+	102	[761]	MOVE     	23 20
+	103	[761]	CALL     	21 3 2	; 2 in 1 out
+	104	[761]	TESTSET  	14 21 1
+	105	[761]	JMP      	8	; to 114
+	106	[761]	MOVE     	14 20
+	107	[761]	JMP      	6	; to 114
+	108	[763]	GETTABUP 	21 0 0	; _ENV "_SP"
+	109	[763]	GETFIELD 	21 21 23	; "Logger"
+	110	[763]	GETFIELD 	21 21 36	; "LogWarn"
+	111	[763]	LOADK    	22 37	; "\232\175\173\232\168\128\229\188\128\229\133\179\233\133\141\231\189\174\229\140\133\229\144\171\230\151\160\230\149\136\231\188\150\229\143\183\239\188\154%s"
+	112	[763]	MOVE     	23 19
+	113	[763]	CALL     	21 3 1	; 2 in 0 out
+	114	[756]	TFORCALL 	15 1
+	115	[756]	TFORLOOP 	15 30	; to 86
+	116	[765]	CLOSE    	15
+	117	[767]	TEST     	14 0
+	118	[767]	JMP      	17	; to 136
+	119	[768]	GETTABUP 	15 0 11	; _ENV "pairs"
+	120	[768]	MOVE     	16 11
+	121	[768]	CALL     	15 2 5	; 1 in 4 out
+	122	[768]	TFORPREP 	15 5	; to 128
+	123	[769]	GETTABLE 	20 13 19
+	124	[769]	TEST     	20 1
+	125	[769]	JMP      	1	; to 127
+	126	[769]	LOADI    	20 0
+	127	[769]	SETTABLE 	11 19 20
+	128	[768]	TFORCALL 	15 1
+	129	[768]	TFORLOOP 	15 7	; to 123
+	130	[770]	CLOSE    	15
+	131	[772]	GETTABLE 	15 11 9
+	132	[772]	EQI      	15 1 1
+	133	[772]	JMP      	7	; to 141
+	134	[773]	MOVE     	9 14
+	135	[774]	JMP      	5	; to 141
+	136	[776]	GETTABUP 	15 0 0	; _ENV "_SP"
+	137	[776]	GETFIELD 	15 15 23	; "Logger"
+	138	[776]	GETFIELD 	15 15 36	; "LogWarn"
+	139	[776]	LOADK    	16 38	; "\232\175\173\232\168\128\229\188\128\229\133\179\233\133\141\231\189\174\230\151\160\230\149\136\239\188\140\228\189\191\231\148\168\229\142\159\233\133\141\231\189\174"
+	140	[776]	CALL     	15 2 1	; 1 in 0 out
+	141	[780]	NEWTABLE 	13 0 0	; 0
+	142	[780]	EXTRAARG 	0
+	143	[781]	GETTABUP 	14 0 11	; _ENV "pairs"
+	144	[781]	MOVE     	15 8
+	145	[781]	CALL     	14 2 5	; 1 in 4 out
+	146	[781]	TFORPREP 	14 1	; to 148
+	147	[782]	SETTABLE 	13 19 12k	; 1
+	148	[781]	TFORCALL 	14 2
+	149	[781]	TFORLOOP 	14 3	; to 147
+	150	[783]	CLOSE    	14
+	151	[785]	NEWTABLE 	14 0 0	; 0
+	152	[785]	EXTRAARG 	0
+	153	[786]	NEWTABLE 	15 3 0	; 0
+	154	[786]	EXTRAARG 	0
+	155	[787]	SETFIELD 	15 39 12k	; "bEnable" 1
+	156	[788]	SETFIELD 	15 40 12k	; "bValid" 1
+	157	[789]	SETFIELD 	15 41 9	; "Default"
+	158	[790]	SETFIELD 	15 42 11	; "Option"
+	159	[791]	MOVE     	14 15
+	160	[793]	NEWTABLE 	15 0 0	; 0
+	161	[793]	EXTRAARG 	0
+	162	[795]	NEWTABLE 	16 3 0	; 0
+	163	[795]	EXTRAARG 	0
+	164	[796]	SETFIELD 	16 39 12k	; "bEnable" 1
+	165	[797]	SETFIELD 	16 40 12k	; "bValid" 1
+	166	[798]	SETFIELD 	16 41 10	; "Default"
+	167	[799]	SETFIELD 	16 42 13	; "Option"
+	168	[800]	MOVE     	15 16
+	169	[802]	NEWTABLE 	16 2 0	; 0
+	170	[802]	EXTRAARG 	0
+	171	[803]	GETTABUP 	17 0 0	; _ENV "_SP"
+	172	[803]	GETFIELD 	17 17 1	; "DataManager"
+	173	[803]	GETFIELD 	17 17 2	; "DataEnumTypeConfig"
+	174	[803]	GETFIELD 	17 17 43	; "ESettingID"
+	175	[803]	GETFIELD 	17 17 44	; "TextLanguage"
+	176	[803]	SETTABLE 	16 17 14
+	177	[804]	GETTABUP 	17 0 0	; _ENV "_SP"
+	178	[804]	GETFIELD 	17 17 1	; "DataManager"
+	179	[804]	GETFIELD 	17 17 2	; "DataEnumTypeConfig"
+	180	[804]	GETFIELD 	17 17 43	; "ESettingID"
+	181	[804]	GETFIELD 	17 17 45	; "VoiceLanguage"
+	182	[804]	SETTABLE 	16 17 15
+	183	[805]	MOVE     	5 16
+	184	[807]	SELF     	16 0 46k	; "GetEmptySetting"
+	185	[807]	CALL     	16 2 2	; 1 in 1 out
+	186	[807]	MOVE     	6 16
+	187	[808]	MOVE     	16 3
+	188	[808]	MOVE     	17 2
+	189	[808]	MOVE     	18 4
+	190	[808]	MOVE     	19 5
+	191	[808]	MOVE     	20 6
+	192	[808]	CALL     	16 5 1	; 4 in 0 out
+	193	[809]	RETURN   	16 1 0	; 0 out
+constants (47) for 0000023a37294970:
+	0	S	"_SP"
+	1	S	"DataManager"
+	2	S	"DataEnumTypeConfig"
+	3	S	"ESubSystemType"
+	4	S	"MultiLanguage"
+	5	S	"LanguageTypeEnum"
+	6	S	"VoiceTypeEnum"
+	7	S	"c_zh"
+	8	S	"CPPUtil"
+	9	S	"IsCNRegion"
+	10	S	"c_en"
+	11	S	"pairs"
+	12	I	1
+	13	S	"GetIniInfo"
+	14	S	"LanguageEnabled.ini"
+	15	S	"Language"
+	16	S	"Enabled"
+	17	S	""
+	18	S	"_languageEnabledConfig"
+	19	S	"PathUtil"
+	20	S	"CombinePathByType"
+	21	S	"DirectoryType"
+	22	S	"Configs"
+	23	S	"Logger"
+	24	S	"LogFormat"
+	25	S	"\232\175\173\232\168\128\229\188\128\229\133\179\232\175\187\229\143\150\239\188\154\232\183\175\229\190\132=%s\239\188\140Enabled=[%s]"
+	26	S	"match"
+	27	S	"%S"
+	28	S	","
+	29	S	"gmatch"
+	30	S	"(.-),"
+	31	S	"tonumber"
+	32	S	"^%s*(%d+)%s*$"
+	33	N	nil
+	34	S	"math"
+	35	S	"min"
+	36	S	"LogWarn"
+	37	S	"\232\175\173\232\168\128\229\188\128\229\133\179\233\133\141\231\189\174\229\140\133\229\144\171\230\151\160\230\149\136\231\188\150\229\143\183\239\188\154%s"
+	38	S	"\232\175\173\232\168\128\229\188\128\229\133\179\233\133\141\231\189\174\230\151\160\230\149\136\239\188\140\228\189\191\231\148\168\229\142\159\233\133\141\231\189\174"
+	39	S	"bEnable"
+	40	S	"bValid"
+	41	S	"Default"
+	42	S	"Option"
+	43	S	"ESettingID"
+	44	S	"TextLanguage"
+	45	S	"VoiceLanguage"
+	46	S	"GetEmptySetting"
+locals (42) for 0000023a37294970:
+	0	self	1	194
+	1	DefaultOption	1	194
+	2	LuaObj	1	194
+	3	OptionCallBack	1	194
+	4	Type	9	194
+	5	Options	11	194
+	6	Changes	13	194
+	7	LanguageEnum	17	194
+	8	VoiceEnum	21	194
+	9	DefaultLanguage	22	194
+	10	DefaultVoice	23	194
+	11	LanguageOption	33	194
+	12	(for state)	36	40
+	13	(for state)	36	40
+	14	(for state)	36	40
+	15	(for state)	36	40
+	16	_	37	38
+	17	LanguageIndex	37	38
+	18	config	51	194
+	19	path	63	71
+	20	enabled	78	141
+	21	firstEnabled	79	141
+	22	(for state)	85	116
+	23	(for state)	85	116
+	24	(for state)	85	116
+	25	(for state)	85	116
+	26	token	86	114
+	27	index	91	114
+	28	(for state)	122	130
+	29	(for state)	122	130
+	30	(for state)	122	130
+	31	(for state)	122	130
+	32	index	123	128
+	33	VoiceOption	143	194
+	34	(for state)	146	150
+	35	(for state)	146	150
+	36	(for state)	146	150
+	37	(for state)	146	150
+	38	_	147	148
+	39	VoiceIndex	147	148
+	40	langue	153	194
+	41	voice	162	194
+upvalues (1) for 0000023a37294970:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:813,822> (24 instructions at 0000023a37294610)
+1 param, 6 slots, 1 upvalue, 2 locals, 11 constants, 0 functions
+	1	[814]	NEWTABLE 	1 2 0	; 0
+	2	[814]	EXTRAARG 	0
+	3	[815]	SETFIELD 	1 0 1k	; "sub_version" 1
+	4	[816]	NEWTABLE 	2 2 0	; 0
+	5	[816]	EXTRAARG 	0
+	6	[817]	GETTABUP 	3 0 3	; _ENV "_SP"
+	7	[817]	GETFIELD 	3 3 4	; "DataManager"
+	8	[817]	GETFIELD 	3 3 5	; "DataEnumTypeConfig"
+	9	[817]	GETFIELD 	3 3 6	; "ESettingID"
+	10	[817]	GETFIELD 	3 3 7	; "TextLanguage"
+	11	[817]	SELF     	4 0 8k	; "GetEmptyMultiLanguageSettingItem"
+	12	[817]	CALL     	4 2 2	; 1 in 1 out
+	13	[817]	SETTABLE 	2 3 4
+	14	[818]	GETTABUP 	3 0 3	; _ENV "_SP"
+	15	[818]	GETFIELD 	3 3 4	; "DataManager"
+	16	[818]	GETFIELD 	3 3 5	; "DataEnumTypeConfig"
+	17	[818]	GETFIELD 	3 3 6	; "ESettingID"
+	18	[818]	GETFIELD 	3 3 9	; "VoiceLanguage"
+	19	[818]	SELF     	4 0 10k	; "GetEmptyMultiVoiceSettingItem"
+	20	[818]	CALL     	4 2 2	; 1 in 1 out
+	21	[818]	SETTABLE 	2 3 4
+	22	[819]	SETFIELD 	1 2 2	; "setting_list"
+	23	[821]	RETURN1  	1
+	24	[822]	RETURN0  	
+constants (11) for 0000023a37294610:
+	0	S	"sub_version"
+	1	I	1
+	2	S	"setting_list"
+	3	S	"_SP"
+	4	S	"DataManager"
+	5	S	"DataEnumTypeConfig"
+	6	S	"ESettingID"
+	7	S	"TextLanguage"
+	8	S	"GetEmptyMultiLanguageSettingItem"
+	9	S	"VoiceLanguage"
+	10	S	"GetEmptyMultiVoiceSettingItem"
+locals (2) for 0000023a37294610:
+	0	self	1	25
+	1	EmptySetting	23	25
+upvalues (1) for 0000023a37294610:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:824,826> (3 instructions at 0000023a37294220)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[825]	LOADI    	1 1
+	2	[825]	RETURN1  	1
+	3	[826]	RETURN0  	
+constants (0) for 0000023a37294220:
+locals (1) for 0000023a37294220:
+	0	self	1	4
+upvalues (0) for 0000023a37294220:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:828,830> (3 instructions at 0000023a37294a00)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[829]	LOADI    	1 1
+	2	[829]	RETURN1  	1
+	3	[830]	RETURN0  	
+constants (0) for 0000023a37294a00:
+locals (1) for 0000023a37294a00:
+	0	self	1	4
+upvalues (0) for 0000023a37294a00:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:834,853> (45 instructions at 0000023a37294a90)
+2 params, 9 slots, 1 upvalue, 5 locals, 17 constants, 0 functions
+	1	[835]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[835]	GETFIELD 	2 2 1	; "GameSettingSystem"
+	3	[835]	SELF     	2 2 2k	; "GetSettingValue"
+	4	[835]	MOVE     	4 1
+	5	[835]	CALL     	2 3 2	; 2 in 1 out
+	6	[836]	TEST     	2 1
+	7	[836]	JMP      	7	; to 15
+	8	[837]	GETTABUP 	3 0 0	; _ENV "_SP"
+	9	[837]	GETFIELD 	3 3 3	; "Logger"
+	10	[837]	GETFIELD 	3 3 4	; "Log"
+	11	[837]	LOADK    	4 5	; "MultiLanguageManager:OnLanguageSettingChanged: SettingValue is nil"
+	12	[837]	CALL     	3 2 1	; 1 in 0 out
+	13	[838]	LOADFALSE	3
+	14	[838]	RETURN1  	3
+	15	[841]	SELF     	3 0 6k	; "GetLanguageType"
+	16	[841]	MOVE     	5 2
+	17	[841]	CALL     	3 3 2	; 2 in 1 out
+	18	[842]	GETTABUP 	4 0 0	; _ENV "_SP"
+	19	[842]	GETFIELD 	4 4 7	; "UIManager"
+	20	[842]	SELF     	4 4 8k	; "SwitchLanguageType"
+	21	[842]	MOVE     	6 3
+	22	[842]	CALL     	4 3 1	; 2 in 0 out
+	23	[846]	SELF     	4 0 9k	; "GetHeSDKCodeByLanguageType"
+	24	[846]	MOVE     	6 3
+	25	[846]	CALL     	4 3 2	; 2 in 1 out
+	26	[847]	EQK      	4 10 1	; nil
+	27	[847]	JMP      	6	; to 34
+	28	[848]	GETTABUP 	5 0 11	; _ENV "UE"
+	29	[848]	GETFIELD 	5 5 12	; "FTrackLibrary"
+	30	[848]	GETFIELD 	5 5 13	; "SetHeSDKDefaultLanguage"
+	31	[848]	MOVE     	6 4
+	32	[848]	CALL     	5 2 1	; 1 in 0 out
+	33	[848]	JMP      	9	; to 43
+	34	[850]	GETTABUP 	5 0 0	; _ENV "_SP"
+	35	[850]	GETFIELD 	5 5 3	; "Logger"
+	36	[850]	GETFIELD 	5 5 14	; "LogWarn"
+	37	[850]	LOADK    	6 15	; "MultiLanguageManager:OnLanguageSettingChanged: skip HeSDK sync, unsupported LanguageType: "
+	38	[850]	GETTABUP 	7 0 16	; _ENV "tostring"
+	39	[850]	MOVE     	8 3
+	40	[850]	CALL     	7 2 2	; 1 in 1 out
+	41	[850]	CONCAT   	6 2
+	42	[850]	CALL     	5 2 1	; 1 in 0 out
+	43	[852]	LOADTRUE 	5
+	44	[852]	RETURN1  	5
+	45	[853]	RETURN0  	
+constants (17) for 0000023a37294a90:
+	0	S	"_SP"
+	1	S	"GameSettingSystem"
+	2	S	"GetSettingValue"
+	3	S	"Logger"
+	4	S	"Log"
+	5	S	"MultiLanguageManager:OnLanguageSettingChanged: SettingValue is nil"
+	6	S	"GetLanguageType"
+	7	S	"UIManager"
+	8	S	"SwitchLanguageType"
+	9	S	"GetHeSDKCodeByLanguageType"
+	10	N	nil
+	11	S	"UE"
+	12	S	"FTrackLibrary"
+	13	S	"SetHeSDKDefaultLanguage"
+	14	S	"LogWarn"
+	15	S	"MultiLanguageManager:OnLanguageSettingChanged: skip HeSDK sync, unsupported LanguageType: "
+	16	S	"tostring"
+locals (5) for 0000023a37294a90:
+	0	self	1	46
+	1	SettingKey	1	46
+	2	SettingValue	6	46
+	3	language_type	18	46
+	4	hesdk_code	26	46
+upvalues (1) for 0000023a37294a90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:857,866> (17 instructions at 0000023a37295930)
+2 params, 5 slots, 1 upvalue, 3 locals, 6 constants, 0 functions
+	1	[858]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[858]	GETFIELD 	2 2 1	; "GameSettingSystem"
+	3	[858]	SELF     	2 2 2k	; "GetSettingValue"
+	4	[858]	MOVE     	4 1
+	5	[858]	CALL     	2 3 2	; 2 in 1 out
+	6	[859]	TEST     	2 1
+	7	[859]	JMP      	7	; to 15
+	8	[860]	GETTABUP 	3 0 0	; _ENV "_SP"
+	9	[860]	GETFIELD 	3 3 3	; "Logger"
+	10	[860]	GETFIELD 	3 3 4	; "Log"
+	11	[860]	LOADK    	4 5	; "MultiLanguageManager:OnVoiceSettingChanged: SettingValue is nil"
+	12	[860]	CALL     	3 2 1	; 1 in 0 out
+	13	[861]	LOADFALSE	3
+	14	[861]	RETURN1  	3
+	15	[865]	LOADTRUE 	3
+	16	[865]	RETURN1  	3
+	17	[866]	RETURN0  	
+constants (6) for 0000023a37295930:
+	0	S	"_SP"
+	1	S	"GameSettingSystem"
+	2	S	"GetSettingValue"
+	3	S	"Logger"
+	4	S	"Log"
+	5	S	"MultiLanguageManager:OnVoiceSettingChanged: SettingValue is nil"
+locals (3) for 0000023a37295930:
+	0	self	1	18
+	1	SettingKey	1	18
+	2	SettingValue	6	18
+upvalues (1) for 0000023a37295930:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:869,895> (73 instructions at 0000023a372956f0)
+3+ params, 14 slots, 2 upvalues, 15 locals, 11 constants, 0 functions
+	1	[869]	VARARGPREP	3
+	2	[870]	GETTABUP 	3 0 0	; _ENV "_SP"
+	3	[870]	GETFIELD 	3 3 1	; "LocalizeUtil"
+	4	[870]	GETFIELD 	3 3 2	; "GetLocalizeText"
+	5	[870]	MOVE     	4 1
+	6	[870]	CALL     	3 2 2	; 1 in 1 out
+	7	[871]	GETTABUP 	4 0 3	; _ENV "select"
+	8	[871]	LOADK    	5 4	; "#"
+	9	[871]	VARARG   	6 0	; all out
+	10	[871]	CALL     	4 0 2	; all in 1 out
+	11	[872]	GTI      	4 0 0
+	12	[872]	JMP      	59	; to 72
+	13	[873]	TEST     	2 1
+	14	[873]	JMP      	8	; to 23
+	15	[875]	GETTABUP 	5 0 0	; _ENV "_SP"
+	16	[875]	GETFIELD 	5 5 1	; "LocalizeUtil"
+	17	[875]	GETFIELD 	5 5 5	; "FormatText"
+	18	[875]	MOVE     	6 3
+	19	[875]	VARARG   	7 0	; all out
+	20	[875]	CALL     	5 0 2	; all in 1 out
+	21	[875]	MOVE     	3 5
+	22	[875]	JMP      	49	; to 72
+	23	[877]	LOADI    	5 1
+	24	[877]	MOVE     	6 4
+	25	[877]	LOADI    	7 1
+	26	[877]	FORPREP  	5 23	; to 50
+	27	[878]	GETTABUP 	9 0 3	; _ENV "select"
+	28	[878]	MOVE     	10 8
+	29	[878]	VARARG   	11 0	; all out
+	30	[878]	CALL     	9 0 2	; all in 1 out
+	31	[880]	GETTABUP 	10 0 0	; _ENV "_SP"
+	32	[880]	GETFIELD 	10 10 1	; "LocalizeUtil"
+	33	[880]	GETFIELD 	10 10 6	; "IsMarkedLocalize"
+	34	[880]	MOVE     	11 2
+	35	[880]	ADDI     	12 8 -1
+	36	[880]	MMBINI   	8 1 7 0	; __sub
+	37	[880]	CALL     	10 3 2	; 2 in 1 out
+	38	[881]	GETUPVAL 	11 1	; VMLocalizeArgs
+	39	[881]	TEST     	10 0
+	40	[881]	JMP      	7	; to 48
+	41	[881]	GETTABUP 	12 0 0	; _ENV "_SP"
+	42	[881]	GETFIELD 	12 12 1	; "LocalizeUtil"
+	43	[881]	GETFIELD 	12 12 2	; "GetLocalizeText"
+	44	[881]	MOVE     	13 9
+	45	[881]	CALL     	12 2 2	; 1 in 1 out
+	46	[881]	TEST     	12 1
+	47	[881]	JMP      	1	; to 49
+	48	[881]	MOVE     	12 9
+	49	[881]	SETTABLE 	11 8 12
+	50	[877]	FORLOOP  	5 24	; to 27
+	51	[885]	ADDI     	5 4 1
+	52	[885]	MMBINI   	4 1 6 0	; __add
+	53	[885]	GETTABUP 	6 1 7	; VMLocalizeArgs "n"
+	54	[885]	LOADI    	7 1
+	55	[885]	FORPREP  	5 2	; to 58
+	56	[886]	GETUPVAL 	9 1	; VMLocalizeArgs
+	57	[886]	SETTABLE 	9 8 8k	; nil
+	58	[885]	FORLOOP  	5 3	; to 56
+	59	[889]	SETTABUP 	1 7 4	; VMLocalizeArgs "n"
+	60	[891]	GETTABUP 	5 0 0	; _ENV "_SP"
+	61	[891]	GETFIELD 	5 5 1	; "LocalizeUtil"
+	62	[891]	GETFIELD 	5 5 5	; "FormatText"
+	63	[891]	MOVE     	6 3
+	64	[891]	GETTABUP 	7 0 9	; _ENV "table"
+	65	[891]	GETFIELD 	7 7 10	; "unpack"
+	66	[891]	GETUPVAL 	8 1	; VMLocalizeArgs
+	67	[891]	LOADI    	9 1
+	68	[891]	GETTABUP 	10 1 7	; VMLocalizeArgs "n"
+	69	[891]	CALL     	7 4 0	; 3 in all out
+	70	[891]	CALL     	5 0 2	; all in 1 out
+	71	[891]	MOVE     	3 5
+	72	[894]	RETURN   	3 2 4	; 1 out
+	73	[895]	RETURN   	5 1 4	; 0 out
+constants (11) for 0000023a372956f0:
+	0	S	"_SP"
+	1	S	"LocalizeUtil"
+	2	S	"GetLocalizeText"
+	3	S	"select"
+	4	S	"#"
+	5	S	"FormatText"
+	6	S	"IsMarkedLocalize"
+	7	S	"n"
+	8	N	nil
+	9	S	"table"
+	10	S	"unpack"
+locals (15) for 0000023a372956f0:
+	0	self	1	74
+	1	LocalizeID	1	74
+	2	LocalizeMark	1	74
+	3	LocalizedText	7	74
+	4	ArgsLength	11	74
+	5	(for state)	26	51
+	6	(for state)	26	51
+	7	(for state)	26	51
+	8	i	27	50
+	9	Arg	31	50
+	10	bNeedLocalize	38	50
+	11	(for state)	55	59
+	12	(for state)	55	59
+	13	(for state)	55	59
+	14	i	56	58
+upvalues (2) for 0000023a372956f0:
+	0	_ENV	0	0
+	1	VMLocalizeArgs	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:897,923> (75 instructions at 0000023a37294b20)
+4+ params, 17 slots, 2 upvalues, 16 locals, 12 constants, 0 functions
+	1	[897]	VARARGPREP	4
+	2	[898]	GETTABUP 	4 0 0	; _ENV "_SP"
+	3	[898]	GETFIELD 	4 4 1	; "MultiLanguageManager"
+	4	[898]	SELF     	4 4 2k	; "GetLanguageTransData"
+	5	[898]	MOVE     	6 1
+	6	[898]	MOVE     	7 3
+	7	[898]	CALL     	4 4 2	; 3 in 1 out
+	8	[899]	GETTABUP 	5 0 3	; _ENV "select"
+	9	[899]	LOADK    	6 4	; "#"
+	10	[899]	VARARG   	7 0	; all out
+	11	[899]	CALL     	5 0 2	; all in 1 out
+	12	[900]	GTI      	5 0 0
+	13	[900]	JMP      	60	; to 74
+	14	[901]	TEST     	2 1
+	15	[901]	JMP      	8	; to 24
+	16	[903]	GETTABUP 	6 0 0	; _ENV "_SP"
+	17	[903]	GETFIELD 	6 6 5	; "LocalizeUtil"
+	18	[903]	GETFIELD 	6 6 6	; "FormatText"
+	19	[903]	MOVE     	7 4
+	20	[903]	VARARG   	8 0	; all out
+	21	[903]	CALL     	6 0 2	; all in 1 out
+	22	[903]	MOVE     	4 6
+	23	[903]	JMP      	50	; to 74
+	24	[905]	LOADI    	6 1
+	25	[905]	MOVE     	7 5
+	26	[905]	LOADI    	8 1
+	27	[905]	FORPREP  	6 24	; to 52
+	28	[906]	GETTABUP 	10 0 3	; _ENV "select"
+	29	[906]	MOVE     	11 9
+	30	[906]	VARARG   	12 0	; all out
+	31	[906]	CALL     	10 0 2	; all in 1 out
+	32	[908]	GETTABUP 	11 0 0	; _ENV "_SP"
+	33	[908]	GETFIELD 	11 11 5	; "LocalizeUtil"
+	34	[908]	GETFIELD 	11 11 7	; "IsMarkedLocalize"
+	35	[908]	MOVE     	12 2
+	36	[908]	ADDI     	13 9 -1
+	37	[908]	MMBINI   	9 1 7 0	; __sub
+	38	[908]	CALL     	11 3 2	; 2 in 1 out
+	39	[909]	GETUPVAL 	12 1	; VMLocalizeArgs
+	40	[909]	TEST     	11 0
+	41	[909]	JMP      	8	; to 50
+	42	[909]	GETTABUP 	13 0 0	; _ENV "_SP"
+	43	[909]	GETFIELD 	13 13 1	; "MultiLanguageManager"
+	44	[909]	SELF     	13 13 2k	; "GetLanguageTransData"
+	45	[909]	MOVE     	15 10
+	46	[909]	MOVE     	16 3
+	47	[909]	CALL     	13 4 2	; 3 in 1 out
+	48	[909]	TEST     	13 1
+	49	[909]	JMP      	1	; to 51
+	50	[909]	MOVE     	13 10
+	51	[909]	SETTABLE 	12 9 13
+	52	[905]	FORLOOP  	6 25	; to 28
+	53	[913]	ADDI     	6 5 1
+	54	[913]	MMBINI   	5 1 6 0	; __add
+	55	[913]	GETTABUP 	7 1 8	; VMLocalizeArgs "n"
+	56	[913]	LOADI    	8 1
+	57	[913]	FORPREP  	6 2	; to 60
+	58	[914]	GETUPVAL 	10 1	; VMLocalizeArgs
+	59	[914]	SETTABLE 	10 9 9k	; nil
+	60	[913]	FORLOOP  	6 3	; to 58
+	61	[917]	SETTABUP 	1 8 5	; VMLocalizeArgs "n"
+	62	[919]	GETTABUP 	6 0 0	; _ENV "_SP"
+	63	[919]	GETFIELD 	6 6 5	; "LocalizeUtil"
+	64	[919]	GETFIELD 	6 6 6	; "FormatText"
+	65	[919]	MOVE     	7 4
+	66	[919]	GETTABUP 	8 0 10	; _ENV "table"
+	67	[919]	GETFIELD 	8 8 11	; "unpack"
+	68	[919]	GETUPVAL 	9 1	; VMLocalizeArgs
+	69	[919]	LOADI    	10 1
+	70	[919]	GETTABUP 	11 1 8	; VMLocalizeArgs "n"
+	71	[919]	CALL     	8 4 0	; 3 in all out
+	72	[919]	CALL     	6 0 2	; all in 1 out
+	73	[919]	MOVE     	4 6
+	74	[922]	RETURN   	4 2 5	; 1 out
+	75	[923]	RETURN   	6 1 5	; 0 out
+constants (12) for 0000023a37294b20:
+	0	S	"_SP"
+	1	S	"MultiLanguageManager"
+	2	S	"GetLanguageTransData"
+	3	S	"select"
+	4	S	"#"
+	5	S	"LocalizeUtil"
+	6	S	"FormatText"
+	7	S	"IsMarkedLocalize"
+	8	S	"n"
+	9	N	nil
+	10	S	"table"
+	11	S	"unpack"
+locals (16) for 0000023a37294b20:
+	0	self	1	76
+	1	LocalizeID	1	76
+	2	LocalizeMark	1	76
+	3	bIgnoreMultiLanRichTextConversion	1	76
+	4	LocalizedText	8	76
+	5	ArgsLength	12	76
+	6	(for state)	27	53
+	7	(for state)	27	53
+	8	(for state)	27	53
+	9	i	28	52
+	10	Arg	32	52
+	11	bNeedLocalize	39	52
+	12	(for state)	57	61
+	13	(for state)	57	61
+	14	(for state)	57	61
+	15	i	58	60
+upvalues (2) for 0000023a37294b20:
+	0	_ENV	0	0
+	1	VMLocalizeArgs	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:930,939> (29 instructions at 0000023a37294580)
+2+ params, 8 slots, 1 upvalue, 4 locals, 6 constants, 1 function
+	1	[930]	VARARGPREP	2
+	2	[931]	SELF     	2 0 0k	; "GetLanguageTransData"
+	3	[931]	MOVE     	4 1
+	4	[931]	CALL     	2 3 2	; 2 in 1 out
+	5	[932]	GETTABUP 	3 0 1	; _ENV "type"
+	6	[932]	MOVE     	4 2
+	7	[932]	CALL     	3 2 2	; 1 in 1 out
+	8	[932]	EQK      	3 2 1	; "string"
+	9	[932]	JMP      	4	; to 14
+	10	[932]	GETTABUP 	3 0 3	; _ENV "tostring"
+	11	[932]	MOVE     	4 1
+	12	[932]	TAILCALL 	3 2 3	; 1 in
+	13	[932]	RETURN   	3 0 3	; all out
+	14	[933]	NEWTABLE 	3 0 0	; 0
+	15	[933]	EXTRAARG 	0
+	16	[933]	VARARG   	4 0	; all out
+	17	[933]	SETLIST  	3 0 0
+	18	[934]	LEN      	4 3
+	19	[934]	EQI      	4 0 0
+	20	[934]	JMP      	1	; to 22
+	21	[934]	RETURN   	2 2 3	; 1 out
+	22	[935]	GETTABUP 	4 0 2	; _ENV "string"
+	23	[935]	GETFIELD 	4 4 4	; "gsub"
+	24	[935]	MOVE     	5 2
+	25	[935]	LOADK    	6 5	; "{(%d+)}"
+	26	[938]	CLOSURE  	7 0	; 0000023a37294cd0
+	27	[935]	CALL     	4 4 2	; 3 in 1 out
+	28	[938]	RETURN   	4 2 3	; 1 out
+	29	[939]	RETURN   	4 1 3	; 0 out
+constants (6) for 0000023a37294580:
+	0	S	"GetLanguageTransData"
+	1	S	"type"
+	2	S	"string"
+	3	S	"tostring"
+	4	S	"gsub"
+	5	S	"{(%d+)}"
+locals (4) for 0000023a37294580:
+	0	self	1	30
+	1	TransID	1	30
+	2	SourceStr	5	30
+	3	Args	18	30
+upvalues (1) for 0000023a37294580:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MultiLanguageManager\g_MultiLanguageManager.lua:935,938> (20 instructions at 0000023a37294cd0)
+1 param, 5 slots, 2 upvalues, 2 locals, 5 constants, 0 functions
+	1	[936]	GETTABUP 	1 1 0	; _ENV "tonumber"
+	2	[936]	MOVE     	2 0
+	3	[936]	CALL     	1 2 2	; 1 in 1 out
+	4	[936]	ADDI     	2 1 1
+	5	[936]	MMBINI   	1 1 6 0	; __add
+	6	[936]	GETUPVAL 	1 0	; Args
+	7	[936]	GETTABLE 	1 1 2
+	8	[937]	EQK      	1 1 1	; nil
+	9	[937]	JMP      	5	; to 15
+	10	[937]	GETTABUP 	2 1 2	; _ENV "tostring"
+	11	[937]	MOVE     	3 1
+	12	[937]	CALL     	2 2 2	; 1 in 1 out
+	13	[937]	TEST     	2 1
+	14	[937]	JMP      	4	; to 19
+	15	[937]	LOADK    	2 3	; "{"
+	16	[937]	MOVE     	3 0
+	17	[937]	LOADK    	4 4	; "}"
+	18	[937]	CONCAT   	2 3
+	19	[937]	RETURN1  	2
+	20	[938]	RETURN0  	
+constants (5) for 0000023a37294cd0:
+	0	S	"tonumber"
+	1	N	nil
+	2	S	"tostring"
+	3	S	"{"
+	4	S	"}"
+locals (2) for 0000023a37294cd0:
+	0	Key	1	21
+	1	Val	8	21
+upvalues (2) for 0000023a37294cd0:
+	0	Args	1	3
+	1	_ENV	0	0

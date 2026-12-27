@@ -1,0 +1,27 @@
+# ---- 运行/构建产物（可重新生成）----
+__pycache__/
+*.py[cod]
+.zig-cache/
+zig-out/
+.direnv/
+*.pdb.tmp
+
+# ---- 运行时与调试产物 ----
+loader/logs/
+loader/ClientInstance/
+helper/_shots/
+helper/config.json
+helper/waypoints.json
+helper/STOP_AGENT
+*.log
+
+# ---- 大体积解包数据（见 README「未包含在仓库中的大体积内容」）----
+tools/tools_v1/bin/
+tools/tools_v1/unpacked_project/
+tools/tools_v1/unpacked_tables/
+toolchain/
+
+# ---- 系统文件 ----
+Thumbs.db
+desktop.ini
+.DS_Store

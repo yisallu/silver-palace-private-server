@@ -1,0 +1,54 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\SL_LV1_LoginV1.lua:0,0> (30 instructions at 00000175165e7260)
+0+ params, 6 slots, 1 upvalue, 1 local, 16 constants, 0 functions
+	1	[1]	VARARGPREP	0
+	2	[2]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[2]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[2]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[2]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[2]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[2]	GETFIELD 	1 1 4	; "SubModuleSystemList"
+	8	[2]	CALL     	0 2 2	; 1 in 1 out
+	9	[4]	NEWTABLE 	1 0 4	; 4
+	10	[4]	EXTRAARG 	0
+	11	[5]	NEWTABLE 	2 2 0	; 0
+	12	[5]	EXTRAARG 	0
+	13	[7]	SETFIELD 	2 6 7k	; "SystemName" "SystemV1"
+	14	[8]	SETFIELD 	2 8 9k	; "SystemPath" "/Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/s_Login_Login_SystemV1"
+	15	[9]	NEWTABLE 	3 2 0	; 0
+	16	[9]	EXTRAARG 	0
+	17	[11]	SETFIELD 	3 6 10k	; "SystemName" "FlowAbortSystem"
+	18	[12]	SETFIELD 	3 8 11k	; "SystemPath" "/Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/s_Login_FlowAbort_System"
+	19	[13]	NEWTABLE 	4 2 0	; 0
+	20	[13]	EXTRAARG 	0
+	21	[15]	SETFIELD 	4 6 12k	; "SystemName" "QueueSystem"
+	22	[16]	SETFIELD 	4 8 13k	; "SystemPath" "/Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/s_Login_Queue_System"
+	23	[17]	NEWTABLE 	5 2 0	; 0
+	24	[17]	EXTRAARG 	0
+	25	[19]	SETFIELD 	5 6 14k	; "SystemName" "EnterGameSystem"
+	26	[20]	SETFIELD 	5 8 15k	; "SystemPath" "/Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/s_Login_EnterGame_System"
+	27	[22]	SETLIST  	1 4 0
+	28	[22]	SETFIELD 	0 5 1	; "value"
+	29	[24]	RETURN   	0 2 1	; 1 out
+	30	[24]	RETURN   	1 1 1	; 0 out
+constants (16) for 00000175165e7260:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleSystemList"
+	5	S	"value"
+	6	S	"SystemName"
+	7	S	"SystemV1"
+	8	S	"SystemPath"
+	9	S	"/Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/s_Login_Login_SystemV1"
+	10	S	"FlowAbortSystem"
+	11	S	"/Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/s_Login_FlowAbort_System"
+	12	S	"QueueSystem"
+	13	S	"/Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/s_Login_Queue_System"
+	14	S	"EnterGameSystem"
+	15	S	"/Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/s_Login_EnterGame_System"
+locals (1) for 00000175165e7260:
+	0	SL_LV1_LoginV1	9	31
+upvalues (1) for 00000175165e7260:
+	0	_ENV	1	0

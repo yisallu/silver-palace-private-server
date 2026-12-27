@@ -1,0 +1,168 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SubModuleList_LoginV1.lua:0,0> (106 instructions at 000002a931c462d0)
+0+ params, 25 slots, 1 upvalue, 1 local, 54 constants, 0 functions
+	1	[1]	VARARGPREP	0
+	2	[2]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[2]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[2]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[2]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[2]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[2]	GETFIELD 	1 1 4	; "MainModuleSubModuleList"
+	8	[2]	CALL     	0 2 2	; 1 in 1 out
+	9	[4]	NEWTABLE 	1 0 23	; 23
+	10	[4]	EXTRAARG 	0
+	11	[5]	NEWTABLE 	2 2 0	; 0
+	12	[5]	EXTRAARG 	0
+	13	[7]	SETFIELD 	2 6 7k	; "SubModuleName" "GameSettingCenter"
+	14	[8]	SETFIELD 	2 8 9k	; "SubModulePath" "/Module/CommonSubModule/SubModule_GameSettingCenter/SM_Common_GameSettingCenter"
+	15	[9]	NEWTABLE 	3 2 0	; 0
+	16	[9]	EXTRAARG 	0
+	17	[11]	SETFIELD 	3 6 10k	; "SubModuleName" "GameSettingSubModule"
+	18	[12]	SETFIELD 	3 8 11k	; "SubModulePath" "/Module/CommonSubModule/SubModule_GameSettingSubModule/SM_Common_GameSettingSubModule"
+	19	[13]	NEWTABLE 	4 2 0	; 0
+	20	[13]	EXTRAARG 	0
+	21	[15]	SETFIELD 	4 6 12k	; "SubModuleName" "InputSystem"
+	22	[16]	SETFIELD 	4 8 13k	; "SubModulePath" "Module/CommonSubModule/SubModule_InputSystem/SM_Common_InputSystem"
+	23	[17]	NEWTABLE 	5 2 0	; 0
+	24	[17]	EXTRAARG 	0
+	25	[19]	SETFIELD 	5 6 14k	; "SubModuleName" "UINavigation"
+	26	[20]	SETFIELD 	5 8 15k	; "SubModulePath" "/Module/CommonSubModule/SubModule_UINavigation/SM_Common_UINavigation"
+	27	[21]	NEWTABLE 	6 2 0	; 0
+	28	[21]	EXTRAARG 	0
+	29	[23]	SETFIELD 	6 6 16k	; "SubModuleName" "UIManager"
+	30	[24]	SETFIELD 	6 8 17k	; "SubModulePath" "/Module/CommonSubModule/SubModule_UIManager/SM_Common_UIManager"
+	31	[25]	NEWTABLE 	7 2 0	; 0
+	32	[25]	EXTRAARG 	0
+	33	[27]	SETFIELD 	7 6 18k	; "SubModuleName" "LoginV1"
+	34	[28]	SETFIELD 	7 8 19k	; "SubModulePath" "Module/MainModule_LoginV1/SM_LoginV1_LoginV1/SM_LoginV1_LoginV1"
+	35	[29]	NEWTABLE 	8 2 0	; 0
+	36	[29]	EXTRAARG 	0
+	37	[31]	SETFIELD 	8 6 20k	; "SubModuleName" "PlatformUIModule"
+	38	[32]	SETFIELD 	8 8 21k	; "SubModulePath" "/Module/CommonSubModule/SubModule_PlatformUI/SM_Common_PlatformUI"
+	39	[33]	NEWTABLE 	9 2 0	; 0
+	40	[33]	EXTRAARG 	0
+	41	[35]	SETFIELD 	9 6 22k	; "SubModuleName" "UINavigationActionBar"
+	42	[36]	SETFIELD 	9 8 23k	; "SubModulePath" "/Module/CommonSubModule/SubModule_UINavigationActionBar/SM_Common_UINavigationActionBar"
+	43	[37]	NEWTABLE 	10 2 0	; 0
+	44	[37]	EXTRAARG 	0
+	45	[39]	SETFIELD 	10 6 24k	; "SubModuleName" "LocationPointModule"
+	46	[40]	SETFIELD 	10 8 25k	; "SubModulePath" "Module/CommonSubModule/SubModule_LocationPoint/SM_Common_LocationPoint"
+	47	[41]	NEWTABLE 	11 2 0	; 0
+	48	[41]	EXTRAARG 	0
+	49	[43]	SETFIELD 	11 6 26k	; "SubModuleName" "Popup"
+	50	[44]	SETFIELD 	11 8 27k	; "SubModulePath" "/Module/CommonSubModule/SubModule_Popup/SM_Common_Popup"
+	51	[45]	NEWTABLE 	12 2 0	; 0
+	52	[45]	EXTRAARG 	0
+	53	[47]	SETFIELD 	12 6 28k	; "SubModuleName" "RedDotUI"
+	54	[48]	SETFIELD 	12 8 29k	; "SubModulePath" "Module/CommonSubModule/SubModule_RedDotUI/SM_Common_RedDotUI"
+	55	[49]	NEWTABLE 	13 2 0	; 0
+	56	[49]	EXTRAARG 	0
+	57	[51]	SETFIELD 	13 6 30k	; "SubModuleName" "AnnounceData"
+	58	[52]	SETFIELD 	13 8 31k	; "SubModulePath" "/Module/CommonSubModule/SubModule_Announcement/SM_Common_AnnounceData"
+	59	[53]	NEWTABLE 	14 2 0	; 0
+	60	[53]	EXTRAARG 	0
+	61	[55]	SETFIELD 	14 6 32k	; "SubModuleName" "Announcement"
+	62	[56]	SETFIELD 	14 8 33k	; "SubModulePath" "/Module/CommonSubModule/SubModule_Announcement/SM_Common_Announcement"
+	63	[57]	NEWTABLE 	15 2 0	; 0
+	64	[57]	EXTRAARG 	0
+	65	[59]	SETFIELD 	15 6 34k	; "SubModuleName" "SensitiveWord"
+	66	[60]	SETFIELD 	15 8 35k	; "SubModulePath" "/Module/CommonSubModule/SubModule_SensitiveWord/SM_Common_SensitiveWord"
+	67	[61]	NEWTABLE 	16 2 0	; 0
+	68	[61]	EXTRAARG 	0
+	69	[63]	SETFIELD 	16 6 36k	; "SubModuleName" "GameSettingUI"
+	70	[64]	SETFIELD 	16 8 37k	; "SubModulePath" "/Module/CommonSubModule/SubModule_GameSettingUI/SM_Common_GameSettingUI"
+	71	[65]	NEWTABLE 	17 2 0	; 0
+	72	[65]	EXTRAARG 	0
+	73	[67]	SETFIELD 	17 6 38k	; "SubModuleName" "UserLogin"
+	74	[68]	SETFIELD 	17 8 39k	; "SubModulePath" "/Module/MainModule_LoginV1/SM_LV1_UserLogin/SM_LV1_UserLogin"
+	75	[69]	NEWTABLE 	18 2 0	; 0
+	76	[69]	EXTRAARG 	0
+	77	[71]	SETFIELD 	18 6 40k	; "SubModuleName" "WidgetParser"
+	78	[72]	SETFIELD 	18 8 41k	; "SubModulePath" "/Module/CommonSubModule/SubModule_WidgetParser/SM_Common_WidgetParser"
+	79	[73]	NEWTABLE 	19 2 0	; 0
+	80	[73]	EXTRAARG 	0
+	81	[75]	SETFIELD 	19 6 42k	; "SubModuleName" "LoadingIndicator"
+	82	[76]	SETFIELD 	19 8 43k	; "SubModulePath" "/Module/CommonSubModule/SubModule_LoadingIndicator/SM_Common_LoadingIndicator"
+	83	[77]	NEWTABLE 	20 2 0	; 0
+	84	[77]	EXTRAARG 	0
+	85	[80]	SETFIELD 	20 6 44k	; "SubModuleName" "AudioSystem"
+	86	[81]	SETFIELD 	20 8 45k	; "SubModulePath" "/Module/CommonSubModule/SubModule_AudioSystem/SM_Common_AudioSystem"
+	87	[82]	NEWTABLE 	21 2 0	; 0
+	88	[82]	EXTRAARG 	0
+	89	[86]	SETFIELD 	21 6 46k	; "SubModuleName" "UITests"
+	90	[87]	SETFIELD 	21 8 47k	; "SubModulePath" "/Module/CommonSubModule/SubModule_UITests/SM_Common_UITests"
+	91	[88]	NEWTABLE 	22 2 0	; 0
+	92	[88]	EXTRAARG 	0
+	93	[93]	SETFIELD 	22 6 48k	; "SubModuleName" "WorldRegionModule"
+	94	[94]	SETFIELD 	22 8 49k	; "SubModulePath" "Module/CommonSubModule/SubModule_WorldRegion/SM_Common_WorldRegion"
+	95	[95]	NEWTABLE 	23 2 0	; 0
+	96	[95]	EXTRAARG 	0
+	97	[97]	SETFIELD 	23 6 50k	; "SubModuleName" "GlobalFloatingPrompt"
+	98	[98]	SETFIELD 	23 8 51k	; "SubModulePath" "Module/CommonSubModule/SubModule_GlobalFloatingPrompt/SM_Common_GlobalFloatingPrompt"
+	99	[99]	NEWTABLE 	24 2 0	; 0
+	100	[99]	EXTRAARG 	0
+	101	[101]	SETFIELD 	24 6 52k	; "SubModuleName" "FilterCommon"
+	102	[102]	SETFIELD 	24 8 53k	; "SubModulePath" "/Module/CommonSubModule/SubModule_FilterCommon/SM_Common_FilterCommon"
+	103	[122]	SETLIST  	1 23 0
+	104	[122]	SETFIELD 	0 5 1	; "value"
+	105	[124]	RETURN   	0 2 1	; 1 out
+	106	[124]	RETURN   	1 1 1	; 0 out
+constants (54) for 000002a931c462d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"MainModuleSubModuleList"
+	5	S	"value"
+	6	S	"SubModuleName"
+	7	S	"GameSettingCenter"
+	8	S	"SubModulePath"
+	9	S	"/Module/CommonSubModule/SubModule_GameSettingCenter/SM_Common_GameSettingCenter"
+	10	S	"GameSettingSubModule"
+	11	S	"/Module/CommonSubModule/SubModule_GameSettingSubModule/SM_Common_GameSettingSubModule"
+	12	S	"InputSystem"
+	13	S	"Module/CommonSubModule/SubModule_InputSystem/SM_Common_InputSystem"
+	14	S	"UINavigation"
+	15	S	"/Module/CommonSubModule/SubModule_UINavigation/SM_Common_UINavigation"
+	16	S	"UIManager"
+	17	S	"/Module/CommonSubModule/SubModule_UIManager/SM_Common_UIManager"
+	18	S	"LoginV1"
+	19	S	"Module/MainModule_LoginV1/SM_LoginV1_LoginV1/SM_LoginV1_LoginV1"
+	20	S	"PlatformUIModule"
+	21	S	"/Module/CommonSubModule/SubModule_PlatformUI/SM_Common_PlatformUI"
+	22	S	"UINavigationActionBar"
+	23	S	"/Module/CommonSubModule/SubModule_UINavigationActionBar/SM_Common_UINavigationActionBar"
+	24	S	"LocationPointModule"
+	25	S	"Module/CommonSubModule/SubModule_LocationPoint/SM_Common_LocationPoint"
+	26	S	"Popup"
+	27	S	"/Module/CommonSubModule/SubModule_Popup/SM_Common_Popup"
+	28	S	"RedDotUI"
+	29	S	"Module/CommonSubModule/SubModule_RedDotUI/SM_Common_RedDotUI"
+	30	S	"AnnounceData"
+	31	S	"/Module/CommonSubModule/SubModule_Announcement/SM_Common_AnnounceData"
+	32	S	"Announcement"
+	33	S	"/Module/CommonSubModule/SubModule_Announcement/SM_Common_Announcement"
+	34	S	"SensitiveWord"
+	35	S	"/Module/CommonSubModule/SubModule_SensitiveWord/SM_Common_SensitiveWord"
+	36	S	"GameSettingUI"
+	37	S	"/Module/CommonSubModule/SubModule_GameSettingUI/SM_Common_GameSettingUI"
+	38	S	"UserLogin"
+	39	S	"/Module/MainModule_LoginV1/SM_LV1_UserLogin/SM_LV1_UserLogin"
+	40	S	"WidgetParser"
+	41	S	"/Module/CommonSubModule/SubModule_WidgetParser/SM_Common_WidgetParser"
+	42	S	"LoadingIndicator"
+	43	S	"/Module/CommonSubModule/SubModule_LoadingIndicator/SM_Common_LoadingIndicator"
+	44	S	"AudioSystem"
+	45	S	"/Module/CommonSubModule/SubModule_AudioSystem/SM_Common_AudioSystem"
+	46	S	"UITests"
+	47	S	"/Module/CommonSubModule/SubModule_UITests/SM_Common_UITests"
+	48	S	"WorldRegionModule"
+	49	S	"Module/CommonSubModule/SubModule_WorldRegion/SM_Common_WorldRegion"
+	50	S	"GlobalFloatingPrompt"
+	51	S	"Module/CommonSubModule/SubModule_GlobalFloatingPrompt/SM_Common_GlobalFloatingPrompt"
+	52	S	"FilterCommon"
+	53	S	"/Module/CommonSubModule/SubModule_FilterCommon/SM_Common_FilterCommon"
+locals (1) for 000002a931c462d0:
+	0	SubModuleList_LoginV1	9	107
+upvalues (1) for 000002a931c462d0:
+	0	_ENV	1	0

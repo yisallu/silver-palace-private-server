@@ -1,0 +1,24 @@
+.{
+    .{
+        .id = 101,
+        .identity_type = 1,
+        .element_type = 4,
+        .rare_type = 4,
+        .develop_attribute_id = 1001,
+        .fixed_attribute_id = 1001,
+        .break_up_template_id = 1001,
+        .awaken_item_id = 11801001,
+        .init_silver_creature = null,
+    },
+    .{
+        .id = 1504,
+        .identity_type = 2,
+        .element_type = 1,
+        .rare_type = 5,
+        .develop_attribute_id = 1504,
+        .fixed_attribute_id = 1504,
+        .break_up_template_id = 1002,
+        .awaken_item_id = 11801504,
+        .init_silver_creature = 2001,
+    },
+}

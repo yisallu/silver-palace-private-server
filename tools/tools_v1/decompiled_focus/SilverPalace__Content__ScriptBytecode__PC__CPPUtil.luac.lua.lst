@@ -1,0 +1,1919 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:0,0> (101 instructions at 0000023b5b286d50)
+0+ params, 5 slots, 1 upvalue, 3 locals, 47 constants, 45 functions
+	1	[1]	VARARGPREP	0
+	2	[2]	NEWTABLE 	0 0 0	; 0
+	3	[2]	EXTRAARG 	0
+	4	[5]	LOADFALSE	1
+	5	[11]	NEWTABLE 	2 0 2	; 2
+	6	[11]	EXTRAARG 	0
+	7	[12]	LOADK    	3 0	; "com.happyelements.silverpalace.pc.bilibili"
+	8	[14]	LOADK    	4 1	; "com.happyelements.silverpalace.bilibili"
+	9	[14]	SETLIST  	2 2 0
+	10	[19]	CLOSURE  	3 0	; 0000023b5b288630
+	11	[16]	SETFIELD 	0 2 3	; "RegisterCPPSystem"
+	12	[24]	CLOSURE  	3 1	; 0000023b5b289750
+	13	[21]	SETFIELD 	0 3 3	; "UnRegisterCPPSystem"
+	14	[42]	CLOSURE  	3 2	; 0000023b5b289860
+	15	[33]	SETFIELD 	0 4 3	; "GetModuleTypeOnGameInitialize"
+	16	[47]	CLOSURE  	3 3	; 0000023b5b289a80
+	17	[45]	SETFIELD 	0 5 3	; "GetP4UserInfo"
+	18	[65]	CLOSURE  	3 4	; 0000023b5b289b80
+	19	[50]	SETFIELD 	0 6 3	; "UploadMemInfo"
+	20	[74]	CLOSURE  	3 5	; 0000023b5b286170
+	21	[68]	SETFIELD 	0 7 3	; "GetIniInfo"
+	22	[79]	CLOSURE  	3 6	; 0000023b5b28d290
+	23	[76]	SETFIELD 	0 8 3	; "TargetType"
+	24	[90]	CLOSURE  	3 7	; 0000023b5b28d320
+	25	[81]	SETFIELD 	0 9 3	; "GetPackageType"
+	26	[96]	CLOSURE  	3 8	; 0000023b5b28df80
+	27	[93]	SETFIELD 	0 10 3	; "IsInternalPackage"
+	28	[119]	CLOSURE  	3 9	; 0000023b5b28dcb0
+	29	[101]	SETFIELD 	0 11 3	; "ReadPackageName"
+	30	[134]	CLOSURE  	3 10	; 0000023b5b28d9e0
+	31	[124]	SETFIELD 	0 12 3	; "IsOfficialPackage"
+	32	[149]	CLOSURE  	3 11	; 0000023b5b28d680
+	33	[136]	SETFIELD 	0 13 3	; "GetServerFilterEnvs"
+	34	[164]	CLOSURE  	3 12	; 0000023b5b28d560
+	35	[151]	SETFIELD 	0 14 3	; "GetServerFilterBranches"
+	36	[177]	CLOSURE  	3 13	; 0000023b5b28d3b0
+	37	[169]	SETFIELD 	0 15 3	; "GetRegionType"
+	38	[187]	CLOSURE  	3 14	; 0000023b5b28d440
+	39	[179]	SETFIELD 	0 16 3	; "IsCNRegion"
+	40	[197]	CLOSURE  	3 15	; 0000023b5b28d200
+	41	[189]	SETFIELD 	0 17 3	; "AuthRequired"
+	42	[220]	CLOSURE  	3 16	; 0000023b5b28d170
+	43	[206]	SETFIELD 	0 18 3	; "GetMappedChannelName"
+	44	[225]	CLOSURE  	3 17	; 0000023b5b28d4d0
+	45	[223]	SETFIELD 	0 19 3	; "GetLoginChannelName"
+	46	[230]	CLOSURE  	3 18	; 0000023b5b28d5f0
+	47	[228]	SETFIELD 	0 20 3	; "GetPaymentChannelName"
+	48	[237]	CLOSURE  	3 19	; 0000023b5b28da70
+	49	[235]	SETFIELD 	0 21 3	; "GetStartUpProjectCL"
+	50	[246]	CLOSURE  	3 20	; 0000023b5b28d710
+	51	[241]	SETFIELD 	0 22 3	; "GetProjectCL"
+	52	[255]	CLOSURE  	3 21	; 0000023b5b28d7a0
+	53	[250]	SETFIELD 	0 23 3	; "GetEngineCL"
+	54	[270]	CLOSURE  	3 22	; 0000023b5b28d830
+	55	[258]	SETFIELD 	0 24 3	; "GetStream"
+	56	[278]	CLOSURE  	3 23	; 0000023b5b28d8c0
+	57	[276]	SETFIELD 	0 25 3	; "IsServiceUrlPrefixEnabled"
+	58	[287]	CLOSURE  	3 24	; 0000023b5b28d950
+	59	[281]	SETFIELD 	0 26 3	; "SplitVersion"
+	60	[309]	CLOSURE  	3 25	; 0000023b5b28db00
+	61	[290]	SETFIELD 	0 27 3	; "GetHigherVersion"
+	62	[321]	CLOSURE  	3 26	; 0000023b5b28db90
+	63	[316]	SETFIELD 	0 28 3	; "GetServiceUrlPrefix"
+	64	[352]	CLOSURE  	3 27	; 0000023b5b28dc20
+	65	[329]	SETFIELD 	0 29 3	; "InsertServicePrefix"
+	66	[358]	CLOSURE  	3 28	; 0000023b5b28dd40
+	67	[356]	SETFIELD 	0 30 3	; "GetStartUpVersion"
+	68	[363]	CLOSURE  	3 29	; 0000023b5b293bd0
+	69	[361]	SETFIELD 	0 31 3	; "GetConfigVersion"
+	70	[371]	CLOSURE  	3 30	; 0000023b5b294b00
+	71	[366]	SETFIELD 	0 32 3	; "GetLastestVersion"
+	72	[380]	CLOSURE  	3 31	; 0000023b5b293000
+	73	[373]	SETFIELD 	0 33 3	; "IsHotUpdate"
+	74	[409]	CLOSURE  	3 32	; 0000023b5b293fc0
+	75	[385]	SETFIELD 	0 34 3	; "GetHotUpdateUrl"
+	76	[417]	CLOSURE  	3 33	; 0000023b5b294c20
+	77	[413]	SETFIELD 	0 35 3	; "IsWindowsLauncher"
+	78	[422]	CLOSURE  	3 34	; 0000023b5b293510
+	79	[420]	SETFIELD 	0 36 3	; "IsEarlyAccess"
+	80	[428]	CLOSURE  	3 35	; 0000023b5b2935a0
+	81	[426]	SETFIELD 	0 37 3	; "IsCE"
+	82	[433]	CLOSURE  	3 36	; 0000023b5b293870
+	83	[431]	SETFIELD 	0 38 3	; "IsServerSelectEnabled"
+	84	[455]	CLOSURE  	3 37	; 0000023b5b294830
+	85	[452]	SETFIELD 	0 39 3	; "GetServerUrl"
+	86	[460]	CLOSURE  	3 38	; 0000023b5b293ea0
+	87	[457]	SETFIELD 	0 40 3	; "GetAnnouncementUrl"
+	88	[465]	CLOSURE  	3 39	; 0000023b5b293240
+	89	[463]	SETFIELD 	0 41 3	; "GetGachaRecordUrl"
+	90	[470]	CLOSURE  	3 40	; 0000023b5b293ab0
+	91	[467]	SETFIELD 	0 42 3	; "ExecuteConsoleCommand"
+	92	[474]	CLOSURE  	3 41	; 0000023b5b293c60
+	93	[472]	SETFIELD 	0 43 3	; "RemoveDir"
+	94	[490]	CLOSURE  	3 42	; 0000023b5b292f70
+	95	[482]	SETFIELD 	0 44 3	; "GetClientUrlQueryUrl"
+	96	[518]	CLOSURE  	3 43	; 0000023b5b293f30
+	97	[496]	SETFIELD 	0 45 3	; "GetURLWithRegion"
+	98	[525]	CLOSURE  	3 44	; 0000023b5b294050
+	99	[522]	SETFIELD 	0 46 3	; "IsMobilePlatform"
+	100	[527]	RETURN   	0 2 1	; 1 out
+	101	[527]	RETURN   	3 1 1	; 0 out
+constants (47) for 0000023b5b286d50:
+	0	S	"com.happyelements.silverpalace.pc.bilibili"
+	1	S	"com.happyelements.silverpalace.bilibili"
+	2	S	"RegisterCPPSystem"
+	3	S	"UnRegisterCPPSystem"
+	4	S	"GetModuleTypeOnGameInitialize"
+	5	S	"GetP4UserInfo"
+	6	S	"UploadMemInfo"
+	7	S	"GetIniInfo"
+	8	S	"TargetType"
+	9	S	"GetPackageType"
+	10	S	"IsInternalPackage"
+	11	S	"ReadPackageName"
+	12	S	"IsOfficialPackage"
+	13	S	"GetServerFilterEnvs"
+	14	S	"GetServerFilterBranches"
+	15	S	"GetRegionType"
+	16	S	"IsCNRegion"
+	17	S	"AuthRequired"
+	18	S	"GetMappedChannelName"
+	19	S	"GetLoginChannelName"
+	20	S	"GetPaymentChannelName"
+	21	S	"GetStartUpProjectCL"
+	22	S	"GetProjectCL"
+	23	S	"GetEngineCL"
+	24	S	"GetStream"
+	25	S	"IsServiceUrlPrefixEnabled"
+	26	S	"SplitVersion"
+	27	S	"GetHigherVersion"
+	28	S	"GetServiceUrlPrefix"
+	29	S	"InsertServicePrefix"
+	30	S	"GetStartUpVersion"
+	31	S	"GetConfigVersion"
+	32	S	"GetLastestVersion"
+	33	S	"IsHotUpdate"
+	34	S	"GetHotUpdateUrl"
+	35	S	"IsWindowsLauncher"
+	36	S	"IsEarlyAccess"
+	37	S	"IsCE"
+	38	S	"IsServerSelectEnabled"
+	39	S	"GetServerUrl"
+	40	S	"GetAnnouncementUrl"
+	41	S	"GetGachaRecordUrl"
+	42	S	"ExecuteConsoleCommand"
+	43	S	"RemoveDir"
+	44	S	"GetClientUrlQueryUrl"
+	45	S	"GetURLWithRegion"
+	46	S	"IsMobilePlatform"
+locals (3) for 0000023b5b286d50:
+	0	CPPUtil	4	102
+	1	useServiceUrlDebugConfig	5	102
+	2	NonOfficialPackageNames	10	102
+upvalues (1) for 0000023b5b286d50:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:16,19> (14 instructions at 0000023b5b288630)
+1 param, 5 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[17]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[17]	GETFIELD 	1 1 1	; "LoadClass"
+	3	[17]	MOVE     	2 0
+	4	[17]	CALL     	1 2 2	; 1 in 1 out
+	5	[18]	GETTABUP 	2 0 0	; _ENV "UE"
+	6	[18]	GETFIELD 	2 2 2	; "USPGameSystemManager"
+	7	[18]	GETFIELD 	2 2 3	; "Get"
+	8	[18]	GETTABUP 	3 0 4	; _ENV "_SP"
+	9	[18]	GETFIELD 	3 3 5	; "OwningGameInstance"
+	10	[18]	CALL     	2 2 2	; 1 in 1 out
+	11	[18]	SELF     	2 2 6k	; "RegisterGameSystemFromLua"
+	12	[18]	MOVE     	4 1
+	13	[18]	CALL     	2 3 1	; 2 in 0 out
+	14	[19]	RETURN0  	
+constants (7) for 0000023b5b288630:
+	0	S	"UE"
+	1	S	"LoadClass"
+	2	S	"USPGameSystemManager"
+	3	S	"Get"
+	4	S	"_SP"
+	5	S	"OwningGameInstance"
+	6	S	"RegisterGameSystemFromLua"
+locals (2) for 0000023b5b288630:
+	0	SystemPath	1	15
+	1	SystemClass	5	15
+upvalues (1) for 0000023b5b288630:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:21,24> (14 instructions at 0000023b5b289750)
+1 param, 5 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[22]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[22]	GETFIELD 	1 1 1	; "LoadClass"
+	3	[22]	MOVE     	2 0
+	4	[22]	CALL     	1 2 2	; 1 in 1 out
+	5	[23]	GETTABUP 	2 0 0	; _ENV "UE"
+	6	[23]	GETFIELD 	2 2 2	; "USPGameSystemManager"
+	7	[23]	GETFIELD 	2 2 3	; "Get"
+	8	[23]	GETTABUP 	3 0 4	; _ENV "_SP"
+	9	[23]	GETFIELD 	3 3 5	; "OwningGameInstance"
+	10	[23]	CALL     	2 2 2	; 1 in 1 out
+	11	[23]	SELF     	2 2 6k	; "UnregisterGameSystem"
+	12	[23]	MOVE     	4 1
+	13	[23]	CALL     	2 3 1	; 2 in 0 out
+	14	[24]	RETURN0  	
+constants (7) for 0000023b5b289750:
+	0	S	"UE"
+	1	S	"LoadClass"
+	2	S	"USPGameSystemManager"
+	3	S	"Get"
+	4	S	"_SP"
+	5	S	"OwningGameInstance"
+	6	S	"UnregisterGameSystem"
+locals (2) for 0000023b5b289750:
+	0	SystemPath	1	15
+	1	SystemClass	5	15
+upvalues (1) for 0000023b5b289750:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:33,42> (32 instructions at 0000023b5b289860)
+0 params, 4 slots, 1 upvalue, 2 locals, 15 constants, 0 functions
+	1	[34]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[34]	GETFIELD 	0 0 1	; "GetWorld"
+	3	[34]	CALL     	0 1 2	; 0 in 1 out
+	4	[35]	GETTABUP 	1 0 2	; _ENV "UE"
+	5	[35]	GETFIELD 	1 1 3	; "USPGameLuaFunctionLibrary"
+	6	[35]	GETFIELD 	1 1 4	; "GetCurrentLevelName"
+	7	[35]	MOVE     	2 0
+	8	[35]	CALL     	1 2 2	; 1 in 1 out
+	9	[36]	GETTABUP 	2 0 0	; _ENV "_SP"
+	10	[36]	GETFIELD 	2 2 5	; "Logger"
+	11	[36]	GETFIELD 	2 2 6	; "Log"
+	12	[36]	GETTABUP 	3 0 7	; _ENV "name"
+	13	[36]	CALL     	2 2 1	; 1 in 0 out
+	14	[37]	GETTABUP 	2 0 0	; _ENV "_SP"
+	15	[37]	GETFIELD 	2 2 8	; "GDevSetting"
+	16	[37]	GETFIELD 	2 2 9	; "LevelModuleTypeConfig"
+	17	[37]	GETTABLE 	2 2 1
+	18	[37]	EQK      	2 10 1	; nil
+	19	[37]	JMP      	6	; to 26
+	20	[38]	GETTABUP 	2 0 0	; _ENV "_SP"
+	21	[38]	GETFIELD 	2 2 8	; "GDevSetting"
+	22	[38]	GETFIELD 	2 2 9	; "LevelModuleTypeConfig"
+	23	[38]	GETTABLE 	2 2 1
+	24	[38]	RETURN1  	2
+	25	[38]	JMP      	6	; to 32
+	26	[40]	GETTABUP 	2 0 11	; _ENV "require"
+	27	[40]	LOADK    	3 12	; "Global/Common/CommonDefine"
+	28	[40]	CALL     	2 2 2	; 1 in 1 out
+	29	[40]	GETFIELD 	2 2 13	; "ModuleType"
+	30	[40]	GETFIELD 	2 2 14	; "BigWorld"
+	31	[40]	RETURN1  	2
+	32	[42]	RETURN0  	
+constants (15) for 0000023b5b289860:
+	0	S	"_SP"
+	1	S	"GetWorld"
+	2	S	"UE"
+	3	S	"USPGameLuaFunctionLibrary"
+	4	S	"GetCurrentLevelName"
+	5	S	"Logger"
+	6	S	"Log"
+	7	S	"name"
+	8	S	"GDevSetting"
+	9	S	"LevelModuleTypeConfig"
+	10	N	nil
+	11	S	"require"
+	12	S	"Global/Common/CommonDefine"
+	13	S	"ModuleType"
+	14	S	"BigWorld"
+locals (2) for 0000023b5b289860:
+	0	world	4	33
+	1	LevelPath	9	33
+upvalues (1) for 0000023b5b289860:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:45,47> (12 instructions at 0000023b5b289a80)
+2 params, 7 slots, 1 upvalue, 2 locals, 6 constants, 0 functions
+	1	[46]	GETTABUP 	2 0 0	; _ENV "UE"
+	2	[46]	GETFIELD 	2 2 1	; "USPHttpHelper"
+	3	[46]	GETFIELD 	2 2 2	; "GetInst"
+	4	[46]	CALL     	2 1 2	; 0 in 1 out
+	5	[46]	SELF     	2 2 3k	; "HttpPost_CPP"
+	6	[46]	LOADK    	4 4	; "http://10.160.2.66:8266/GetP4User?FileName="
+	7	[46]	MOVE     	5 0
+	8	[46]	CONCAT   	4 2
+	9	[46]	LOADK    	5 5	; "66666"
+	10	[46]	MOVE     	6 1
+	11	[46]	CALL     	2 5 1	; 4 in 0 out
+	12	[47]	RETURN0  	
+constants (6) for 0000023b5b289a80:
+	0	S	"UE"
+	1	S	"USPHttpHelper"
+	2	S	"GetInst"
+	3	S	"HttpPost_CPP"
+	4	S	"http://10.160.2.66:8266/GetP4User?FileName="
+	5	S	"66666"
+locals (2) for 0000023b5b289a80:
+	0	fileName	1	13
+	1	Delegate	1	13
+upvalues (1) for 0000023b5b289a80:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:50,65> (33 instructions at 0000023b5b289b80)
+0 params, 7 slots, 2 upvalues, 2 locals, 18 constants, 1 function
+	1	[51]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[51]	GETFIELD 	0 0 1	; "CPPUtil"
+	3	[51]	GETFIELD 	0 0 2	; "ExecuteConsoleCommand"
+	4	[51]	LOADK    	1 3	; "memreport -full -csv"
+	5	[51]	CALL     	0 2 1	; 1 in 0 out
+	6	[53]	GETTABUP 	0 0 0	; _ENV "_SP"
+	7	[53]	GETFIELD 	0 0 4	; "LoadManager"
+	8	[53]	SELF     	0 0 5k	; "FindFiles"
+	9	[53]	LOADK    	2 6	; "Profiling/MemReports/"
+	10	[53]	LOADK    	3 7	; "*.memreport"
+	11	[53]	GETTABUP 	4 0 0	; _ENV "_SP"
+	12	[53]	GETFIELD 	4 4 8	; "PathUtil"
+	13	[53]	GETFIELD 	4 4 9	; "DirectoryType"
+	14	[53]	GETFIELD 	4 4 10	; "Saved"
+	15	[53]	CALL     	0 5 2	; 4 in 1 out
+	16	[55]	LOADK    	1 11	; "*"
+	17	[56]	GETTABUP 	2 0 12	; _ENV "string"
+	18	[56]	GETFIELD 	2 2 13	; "gsub"
+	19	[57]	MOVE     	3 0
+	20	[58]	LOADK    	4 14	; "[^"
+	21	[58]	MOVE     	5 1
+	22	[58]	LOADK    	6 15	; "]+"
+	23	[58]	CONCAT   	4 3
+	24	[61]	CLOSURE  	5 0	; 0000023b5b286050
+	25	[56]	CALL     	2 4 1	; 3 in 0 out
+	26	[64]	GETTABUP 	2 1 16	; CPPUtil "RemoveDir"
+	27	[64]	LOADK    	3 6	; "Profiling/MemReports/"
+	28	[64]	GETTABUP 	4 0 17	; _ENV "_SP"
+	29	[64]	GETFIELD 	4 4 8	; "PathUtil"
+	30	[64]	GETFIELD 	4 4 9	; "DirectoryType"
+	31	[64]	GETFIELD 	4 4 10	; "Saved"
+	32	[64]	CALL     	2 3 1	; 2 in 0 out
+	33	[65]	RETURN0  	
+constants (18) for 0000023b5b289b80:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"ExecuteConsoleCommand"
+	3	S	"memreport -full -csv"
+	4	S	"LoadManager"
+	5	S	"FindFiles"
+	6	S	"Profiling/MemReports/"
+	7	S	"*.memreport"
+	8	S	"PathUtil"
+	9	S	"DirectoryType"
+	10	S	"Saved"
+	11	S	"*"
+	12	S	"string"
+	13	S	"gsub"
+	14	S	"[^"
+	15	S	"]+"
+	16	S	"RemoveDir"
+	17	S	"_SP"
+locals (2) for 0000023b5b289b80:
+	0	protoFilesStr	16	34
+	1	splitFlag	17	34
+upvalues (2) for 0000023b5b289b80:
+	0	_ENV	0	0
+	1	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:59,61> (13 instructions at 0000023b5b286050)
+1 param, 6 slots, 1 upvalue, 1 local, 8 constants, 0 functions
+	1	[60]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[60]	GETFIELD 	1 1 1	; "FNetExtension"
+	3	[60]	GETFIELD 	1 1 2	; "SendHttpPost_CPP"
+	4	[60]	MOVE     	2 0
+	5	[60]	LOADK    	3 3	; "http://10.160.2.66:8266/MemoryCheck?version="
+	6	[60]	GETTABUP 	4 0 4	; _ENV "tostring"
+	7	[60]	GETTABUP 	5 0 5	; _ENV "_SP"
+	8	[60]	GETFIELD 	5 5 6	; "VersionUpdateManager"
+	9	[60]	GETFIELD 	5 5 7	; "Version"
+	10	[60]	CALL     	4 2 2	; 1 in 1 out
+	11	[60]	CONCAT   	3 2
+	12	[60]	CALL     	1 3 1	; 2 in 0 out
+	13	[61]	RETURN0  	
+constants (8) for 0000023b5b286050:
+	0	S	"UE"
+	1	S	"FNetExtension"
+	2	S	"SendHttpPost_CPP"
+	3	S	"http://10.160.2.66:8266/MemoryCheck?version="
+	4	S	"tostring"
+	5	S	"_SP"
+	6	S	"VersionUpdateManager"
+	7	S	"Version"
+locals (1) for 0000023b5b286050:
+	0	w	1	14
+upvalues (1) for 0000023b5b286050:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:68,74> (16 instructions at 0000023b5b286170)
+4 params, 9 slots, 1 upvalue, 4 locals, 8 constants, 0 functions
+	1	[69]	EQK      	3 0 0	; nil
+	2	[69]	JMP      	4	; to 7
+	3	[70]	GETTABUP 	4 0 1	; _ENV "_SP"
+	4	[70]	GETFIELD 	4 4 2	; "PathUtil"
+	5	[70]	GETFIELD 	4 4 3	; "DirectoryType"
+	6	[70]	GETFIELD 	3 4 4	; "Configs"
+	7	[72]	GETTABUP 	4 0 5	; _ENV "UE"
+	8	[72]	GETFIELD 	4 4 6	; "USPFunctionLibrary"
+	9	[72]	GETFIELD 	4 4 7	; "GetIniConfig"
+	10	[72]	MOVE     	5 0
+	11	[72]	MOVE     	6 1
+	12	[72]	MOVE     	7 2
+	13	[72]	MOVE     	8 3
+	14	[72]	TAILCALL 	4 5 0	; 4 in
+	15	[72]	RETURN   	4 0 0	; all out
+	16	[74]	RETURN0  	
+constants (8) for 0000023b5b286170:
+	0	N	nil
+	1	S	"_SP"
+	2	S	"PathUtil"
+	3	S	"DirectoryType"
+	4	S	"Configs"
+	5	S	"UE"
+	6	S	"USPFunctionLibrary"
+	7	S	"GetIniConfig"
+locals (4) for 0000023b5b286170:
+	0	configName	1	17
+	1	Section	1	17
+	2	Key	1	17
+	3	DirectoryType	1	17
+upvalues (1) for 0000023b5b286170:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:76,79> (9 instructions at 0000023b5b28d290)
+0 params, 4 slots, 1 upvalue, 1 local, 6 constants, 0 functions
+	1	[77]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[77]	GETFIELD 	0 0 1	; "CPPUtil"
+	3	[77]	GETFIELD 	0 0 2	; "GetIniInfo"
+	4	[77]	LOADK    	1 3	; "BaseVersion.ini"
+	5	[77]	LOADK    	2 4	; "ClientVersion"
+	6	[77]	LOADK    	3 5	; "TargetType"
+	7	[77]	CALL     	0 4 2	; 3 in 1 out
+	8	[78]	RETURN1  	0
+	9	[79]	RETURN0  	
+constants (6) for 0000023b5b28d290:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"GetIniInfo"
+	3	S	"BaseVersion.ini"
+	4	S	"ClientVersion"
+	5	S	"TargetType"
+locals (1) for 0000023b5b28d290:
+	0	Platform	8	10
+upvalues (1) for 0000023b5b28d290:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:81,90> (14 instructions at 0000023b5b28d320)
+0 params, 4 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[82]	GETTABUP 	0 0 0	; CPPUtil "GetIniInfo"
+	2	[82]	LOADK    	1 1	; "BaseVersion.ini"
+	3	[82]	LOADK    	2 2	; "ClientVersion"
+	4	[82]	LOADK    	3 3	; "PackageEnv"
+	5	[82]	CALL     	0 4 2	; 3 in 1 out
+	6	[84]	EQK      	0 4 1	; nil
+	7	[84]	JMP      	2	; to 10
+	8	[84]	EQK      	0 5 0	; ""
+	9	[84]	JMP      	3	; to 13
+	10	[85]	LOADK    	1 6	; "Daily"
+	11	[85]	RETURN1  	1
+	12	[85]	JMP      	1	; to 14
+	13	[87]	RETURN1  	0
+	14	[90]	RETURN0  	
+constants (7) for 0000023b5b28d320:
+	0	S	"GetIniInfo"
+	1	S	"BaseVersion.ini"
+	2	S	"ClientVersion"
+	3	S	"PackageEnv"
+	4	N	nil
+	5	S	""
+	6	S	"Daily"
+locals (1) for 0000023b5b28d320:
+	0	env	6	15
+upvalues (1) for 0000023b5b28d320:
+	0	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:93,96> (10 instructions at 0000023b5b28df80)
+0 params, 2 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[94]	GETTABUP 	0 0 0	; CPPUtil "GetPackageType"
+	2	[94]	CALL     	0 1 2	; 0 in 1 out
+	3	[95]	EQK      	0 1 1	; "Beta"
+	4	[95]	JMP      	2	; to 7
+	5	[95]	EQK      	0 2 0	; "Release"
+	6	[95]	JMP      	1	; to 8
+	7	[95]	LFALSESKIP	1
+	8	[95]	LOADTRUE 	1
+	9	[95]	RETURN1  	1
+	10	[96]	RETURN0  	
+constants (3) for 0000023b5b28df80:
+	0	S	"GetPackageType"
+	1	S	"Beta"
+	2	S	"Release"
+locals (1) for 0000023b5b28df80:
+	0	packageType	3	11
+upvalues (1) for 0000023b5b28df80:
+	0	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:101,119> (17 instructions at 0000023b5b28dcb0)
+0 params, 5 slots, 2 upvalues, 1 local, 10 constants, 0 functions
+	1	[102]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[102]	GETFIELD 	0 0 1	; "GEnv"
+	3	[102]	GETFIELD 	0 0 2	; "Platform"
+	4	[104]	EQK      	0 3 1	; "Win64"
+	5	[104]	JMP      	2	; to 8
+	6	[104]	EQK      	0 4 0	; "Editor"
+	7	[104]	JMP      	6	; to 14
+	8	[105]	GETTABUP 	1 1 5	; CPPUtil "GetIniInfo"
+	9	[105]	LOADK    	2 6	; "BaseVersion.ini"
+	10	[105]	LOADK    	3 7	; "ClientVersion"
+	11	[105]	LOADK    	4 8	; "PackageName"
+	12	[105]	TAILCALL 	1 4 0	; 3 in
+	13	[105]	RETURN   	1 0 0	; all out
+	14	[118]	LOADNIL  	1 0	; 1 out
+	15	[118]	LOADK    	2 9	; "unsupported platform"
+	16	[118]	RETURN   	1 3 0	; 2 out
+	17	[119]	RETURN0  	
+constants (10) for 0000023b5b28dcb0:
+	0	S	"_SP"
+	1	S	"GEnv"
+	2	S	"Platform"
+	3	S	"Win64"
+	4	S	"Editor"
+	5	S	"GetIniInfo"
+	6	S	"BaseVersion.ini"
+	7	S	"ClientVersion"
+	8	S	"PackageName"
+	9	S	"unsupported platform"
+locals (1) for 0000023b5b28dcb0:
+	0	platform	4	18
+upvalues (2) for 0000023b5b28dcb0:
+	0	_ENV	0	0
+	1	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:124,134> (36 instructions at 0000023b5b28d9e0)
+0 params, 8 slots, 3 upvalues, 2 locals, 15 constants, 0 functions
+	1	[125]	GETTABUP 	0 0 0	; CPPUtil "ReadPackageName"
+	2	[125]	CALL     	0 1 3	; 0 in 2 out
+	3	[126]	GETTABUP 	2 1 1	; _ENV "type"
+	4	[126]	MOVE     	3 0
+	5	[126]	CALL     	2 2 2	; 1 in 1 out
+	6	[126]	EQK      	2 2 0	; "string"
+	7	[126]	JMP      	2	; to 10
+	8	[126]	EQK      	0 3 0	; ""
+	9	[126]	JMP      	18	; to 28
+	10	[127]	GETTABUP 	2 1 4	; _ENV "_SP"
+	11	[127]	GETFIELD 	2 2 5	; "Logger"
+	12	[127]	GETFIELD 	2 2 6	; "LogError"
+	13	[127]	GETTABUP 	3 1 2	; _ENV "string"
+	14	[127]	GETFIELD 	3 3 7	; "format"
+	15	[128]	LOADK    	4 8	; "CPPUtil.IsOfficialPackage: %s, platform=%s"
+	16	[129]	TESTSET  	5 1 1
+	17	[129]	JMP      	1	; to 19
+	18	[129]	LOADK    	5 9	; "package name is missing or invalid"
+	19	[129]	GETTABUP 	6 1 10	; _ENV "tostring"
+	20	[129]	GETTABUP 	7 1 4	; _ENV "_SP"
+	21	[129]	GETFIELD 	7 7 11	; "GEnv"
+	22	[129]	GETFIELD 	7 7 12	; "Platform"
+	23	[129]	CALL     	6 2 0	; 1 in all out
+	24	[127]	CALL     	3 0 0	; all in all out
+	25	[127]	CALL     	2 0 1	; all in 0 out
+	26	[130]	LOADFALSE	2
+	27	[130]	RETURN1  	2
+	28	[133]	GETTABUP 	2 1 4	; _ENV "_SP"
+	29	[133]	GETFIELD 	2 2 13	; "SPUtil"
+	30	[133]	GETFIELD 	2 2 14	; "TableContains"
+	31	[133]	GETUPVAL 	3 2	; NonOfficialPackageNames
+	32	[133]	MOVE     	4 0
+	33	[133]	CALL     	2 3 2	; 2 in 1 out
+	34	[133]	NOT      	2 2
+	35	[133]	RETURN1  	2
+	36	[134]	RETURN0  	
+constants (15) for 0000023b5b28d9e0:
+	0	S	"ReadPackageName"
+	1	S	"type"
+	2	S	"string"
+	3	S	""
+	4	S	"_SP"
+	5	S	"Logger"
+	6	S	"LogError"
+	7	S	"format"
+	8	S	"CPPUtil.IsOfficialPackage: %s, platform=%s"
+	9	S	"package name is missing or invalid"
+	10	S	"tostring"
+	11	S	"GEnv"
+	12	S	"Platform"
+	13	S	"SPUtil"
+	14	S	"TableContains"
+locals (2) for 0000023b5b28d9e0:
+	0	packageName	3	37
+	1	errorMessage	3	37
+upvalues (3) for 0000023b5b28d9e0:
+	0	CPPUtil	1	0
+	1	_ENV	0	0
+	2	NonOfficialPackageNames	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:136,149> (31 instructions at 0000023b5b28d680)
+0 params, 12 slots, 2 upvalues, 9 locals, 12 constants, 0 functions
+	1	[137]	GETTABUP 	0 0 0	; CPPUtil "GetIniInfo"
+	2	[137]	LOADK    	1 1	; "BaseVersion.ini"
+	3	[137]	LOADK    	2 2	; "ClientVersion"
+	4	[137]	LOADK    	3 3	; "ServerFilterEnvs"
+	5	[137]	CALL     	0 4 2	; 3 in 1 out
+	6	[138]	NEWTABLE 	1 0 0	; 0
+	7	[138]	EXTRAARG 	0
+	8	[139]	EQK      	0 4 1	; nil
+	9	[139]	JMP      	20	; to 30
+	10	[140]	GETTABUP 	2 1 5	; _ENV "_SP"
+	11	[140]	GETFIELD 	2 2 6	; "SPUtil"
+	12	[140]	GETFIELD 	2 2 7	; "split"
+	13	[140]	MOVE     	3 0
+	14	[140]	LOADK    	4 8	; ";"
+	15	[140]	CALL     	2 3 2	; 2 in 1 out
+	16	[141]	EQK      	2 4 1	; nil
+	17	[141]	JMP      	12	; to 30
+	18	[142]	GETTABUP 	3 1 9	; _ENV "pairs"
+	19	[142]	MOVE     	4 2
+	20	[142]	CALL     	3 2 5	; 1 in 4 out
+	21	[142]	TFORPREP 	3 5	; to 27
+	22	[143]	GETTABUP 	9 1 10	; _ENV "table"
+	23	[143]	GETFIELD 	9 9 11	; "insert"
+	24	[143]	MOVE     	10 1
+	25	[143]	MOVE     	11 8
+	26	[143]	CALL     	9 3 1	; 2 in 0 out
+	27	[142]	TFORCALL 	3 2
+	28	[142]	TFORLOOP 	3 7	; to 22
+	29	[144]	CLOSE    	3
+	30	[148]	RETURN   	1 2 0	; 1 out
+	31	[149]	RETURN   	2 1 0	; 0 out
+constants (12) for 0000023b5b28d680:
+	0	S	"GetIniInfo"
+	1	S	"BaseVersion.ini"
+	2	S	"ClientVersion"
+	3	S	"ServerFilterEnvs"
+	4	N	nil
+	5	S	"_SP"
+	6	S	"SPUtil"
+	7	S	"split"
+	8	S	";"
+	9	S	"pairs"
+	10	S	"table"
+	11	S	"insert"
+locals (9) for 0000023b5b28d680:
+	0	cfg	6	32
+	1	res	8	32
+	2	splited	16	30
+	3	(for state)	21	29
+	4	(for state)	21	29
+	5	(for state)	21	29
+	6	(for state)	21	29
+	7	_	22	27
+	8	v	22	27
+upvalues (2) for 0000023b5b28d680:
+	0	CPPUtil	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:151,164> (31 instructions at 0000023b5b28d560)
+0 params, 12 slots, 2 upvalues, 9 locals, 12 constants, 0 functions
+	1	[152]	GETTABUP 	0 0 0	; CPPUtil "GetIniInfo"
+	2	[152]	LOADK    	1 1	; "BaseVersion.ini"
+	3	[152]	LOADK    	2 2	; "ClientVersion"
+	4	[152]	LOADK    	3 3	; "ServerFilterBranch"
+	5	[152]	CALL     	0 4 2	; 3 in 1 out
+	6	[153]	NEWTABLE 	1 0 0	; 0
+	7	[153]	EXTRAARG 	0
+	8	[154]	EQK      	0 4 1	; nil
+	9	[154]	JMP      	20	; to 30
+	10	[155]	GETTABUP 	2 1 5	; _ENV "_SP"
+	11	[155]	GETFIELD 	2 2 6	; "SPUtil"
+	12	[155]	GETFIELD 	2 2 7	; "split"
+	13	[155]	MOVE     	3 0
+	14	[155]	LOADK    	4 8	; ";"
+	15	[155]	CALL     	2 3 2	; 2 in 1 out
+	16	[156]	EQK      	2 4 1	; nil
+	17	[156]	JMP      	12	; to 30
+	18	[157]	GETTABUP 	3 1 9	; _ENV "pairs"
+	19	[157]	MOVE     	4 2
+	20	[157]	CALL     	3 2 5	; 1 in 4 out
+	21	[157]	TFORPREP 	3 5	; to 27
+	22	[158]	GETTABUP 	9 1 10	; _ENV "table"
+	23	[158]	GETFIELD 	9 9 11	; "insert"
+	24	[158]	MOVE     	10 1
+	25	[158]	MOVE     	11 8
+	26	[158]	CALL     	9 3 1	; 2 in 0 out
+	27	[157]	TFORCALL 	3 2
+	28	[157]	TFORLOOP 	3 7	; to 22
+	29	[159]	CLOSE    	3
+	30	[163]	RETURN   	1 2 0	; 1 out
+	31	[164]	RETURN   	2 1 0	; 0 out
+constants (12) for 0000023b5b28d560:
+	0	S	"GetIniInfo"
+	1	S	"BaseVersion.ini"
+	2	S	"ClientVersion"
+	3	S	"ServerFilterBranch"
+	4	N	nil
+	5	S	"_SP"
+	6	S	"SPUtil"
+	7	S	"split"
+	8	S	";"
+	9	S	"pairs"
+	10	S	"table"
+	11	S	"insert"
+locals (9) for 0000023b5b28d560:
+	0	cfg	6	32
+	1	res	8	32
+	2	splited	16	30
+	3	(for state)	21	29
+	4	(for state)	21	29
+	5	(for state)	21	29
+	6	(for state)	21	29
+	7	_	22	27
+	8	v	22	27
+upvalues (2) for 0000023b5b28d560:
+	0	CPPUtil	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:169,177> (19 instructions at 0000023b5b28d3b0)
+0 params, 4 slots, 2 upvalues, 1 local, 11 constants, 0 functions
+	1	[170]	GETTABUP 	0 0 0	; CPPUtil "GetIniInfo"
+	2	[170]	LOADK    	1 1	; "BaseVersion.ini"
+	3	[170]	LOADK    	2 2	; "ClientVersion"
+	4	[170]	LOADK    	3 3	; "Region"
+	5	[170]	CALL     	0 4 2	; 3 in 1 out
+	6	[171]	EQK      	0 4 1	; nil
+	7	[171]	JMP      	2	; to 10
+	8	[171]	EQK      	0 5 0	; ""
+	9	[171]	JMP      	8	; to 18
+	10	[172]	GETTABUP 	1 1 6	; _ENV "_SP"
+	11	[172]	GETFIELD 	1 1 7	; "Logger"
+	12	[172]	GETFIELD 	1 1 8	; "LogError"
+	13	[172]	LOADK    	2 9	; "CPPUtil.GetRegionType: region is nil or \"\" "
+	14	[172]	CALL     	1 2 1	; 1 in 0 out
+	15	[173]	LOADK    	1 10	; "CN"
+	16	[173]	RETURN1  	1
+	17	[173]	JMP      	1	; to 19
+	18	[175]	RETURN1  	0
+	19	[177]	RETURN0  	
+constants (11) for 0000023b5b28d3b0:
+	0	S	"GetIniInfo"
+	1	S	"BaseVersion.ini"
+	2	S	"ClientVersion"
+	3	S	"Region"
+	4	N	nil
+	5	S	""
+	6	S	"_SP"
+	7	S	"Logger"
+	8	S	"LogError"
+	9	S	"CPPUtil.GetRegionType: region is nil or \"\" "
+	10	S	"CN"
+locals (1) for 0000023b5b28d3b0:
+	0	region	6	20
+upvalues (2) for 0000023b5b28d3b0:
+	0	CPPUtil	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:179,187> (19 instructions at 0000023b5b28d440)
+0 params, 4 slots, 2 upvalues, 1 local, 8 constants, 0 functions
+	1	[180]	GETTABUP 	0 0 0	; CPPUtil "GetIniInfo"
+	2	[180]	LOADK    	1 1	; "BaseVersion.ini"
+	3	[180]	LOADK    	2 2	; "ClientVersion"
+	4	[180]	LOADK    	3 3	; "IsCNRegion"
+	5	[180]	CALL     	0 4 2	; 3 in 1 out
+	6	[182]	EQK      	0 4 1	; nil
+	7	[182]	JMP      	9	; to 17
+	8	[182]	GETTABUP 	1 1 5	; _ENV "string"
+	9	[182]	GETFIELD 	1 1 6	; "upper"
+	10	[182]	MOVE     	2 0
+	11	[182]	CALL     	1 2 2	; 1 in 1 out
+	12	[182]	EQK      	1 7 0	; "TRUE"
+	13	[182]	JMP      	3	; to 17
+	14	[183]	LOADTRUE 	1
+	15	[183]	RETURN1  	1
+	16	[183]	JMP      	2	; to 19
+	17	[185]	LOADFALSE	1
+	18	[185]	RETURN1  	1
+	19	[187]	RETURN0  	
+constants (8) for 0000023b5b28d440:
+	0	S	"GetIniInfo"
+	1	S	"BaseVersion.ini"
+	2	S	"ClientVersion"
+	3	S	"IsCNRegion"
+	4	N	nil
+	5	S	"string"
+	6	S	"upper"
+	7	S	"TRUE"
+locals (1) for 0000023b5b28d440:
+	0	IsCN	6	20
+upvalues (2) for 0000023b5b28d440:
+	0	CPPUtil	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:189,197> (17 instructions at 0000023b5b28d200)
+0 params, 4 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[190]	GETTABUP 	0 0 0	; CPPUtil "GetIniInfo"
+	2	[190]	LOADK    	1 1	; "BaseVersion.ini"
+	3	[190]	LOADK    	2 2	; "ClientVersion"
+	4	[190]	LOADK    	3 3	; "IsAuth"
+	5	[190]	CALL     	0 4 2	; 3 in 1 out
+	6	[192]	EQK      	0 4 1	; "False"
+	7	[192]	JMP      	4	; to 12
+	8	[192]	EQK      	0 5 1	; nil
+	9	[192]	JMP      	2	; to 12
+	10	[192]	EQK      	0 6 0	; ""
+	11	[192]	JMP      	3	; to 15
+	12	[193]	LOADFALSE	1
+	13	[193]	RETURN1  	1
+	14	[193]	JMP      	2	; to 17
+	15	[195]	LOADTRUE 	1
+	16	[195]	RETURN1  	1
+	17	[197]	RETURN0  	
+constants (7) for 0000023b5b28d200:
+	0	S	"GetIniInfo"
+	1	S	"BaseVersion.ini"
+	2	S	"ClientVersion"
+	3	S	"IsAuth"
+	4	S	"False"
+	5	N	nil
+	6	S	""
+locals (1) for 0000023b5b28d200:
+	0	env	6	18
+upvalues (1) for 0000023b5b28d200:
+	0	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:206,220> (41 instructions at 0000023b5b28d170)
+2 params, 11 slots, 2 upvalues, 4 locals, 14 constants, 0 functions
+	1	[207]	GETTABUP 	2 0 0	; _ENV "UE"
+	2	[207]	GETFIELD 	2 2 1	; "FTrackLibrary"
+	3	[207]	GETFIELD 	2 2 2	; "GetDcPlatform"
+	4	[207]	CALL     	2 1 2	; 0 in 1 out
+	5	[208]	GETTABUP 	3 1 3	; CPPUtil "GetIniInfo"
+	6	[208]	LOADK    	4 4	; "ChannelNameMapping.ini"
+	7	[208]	MOVE     	5 0
+	8	[208]	MOVE     	6 2
+	9	[208]	CALL     	3 4 2	; 3 in 1 out
+	10	[209]	EQK      	3 5 1	; nil
+	11	[209]	JMP      	2	; to 14
+	12	[209]	EQK      	3 6 0	; ""
+	13	[209]	JMP      	24	; to 38
+	14	[210]	EQK      	1 5 1	; nil
+	15	[210]	JMP      	4	; to 20
+	16	[210]	EQK      	1 6 1	; ""
+	17	[210]	JMP      	2	; to 20
+	18	[211]	MOVE     	3 1
+	19	[211]	JMP      	1	; to 21
+	20	[213]	MOVE     	3 2
+	21	[215]	GETTABUP 	4 0 7	; _ENV "_SP"
+	22	[215]	GETFIELD 	4 4 8	; "Logger"
+	23	[215]	GETFIELD 	4 4 9	; "LogError"
+	24	[215]	GETTABUP 	5 0 10	; _ENV "string"
+	25	[215]	GETFIELD 	5 5 11	; "format"
+	26	[216]	LOADK    	6 12	; "CPPUtil.GetMappedChannelName missing config, Section = %s, BuildChannel = %s, fallback = %s"
+	27	[217]	GETTABUP 	7 0 13	; _ENV "tostring"
+	28	[217]	MOVE     	8 0
+	29	[217]	CALL     	7 2 2	; 1 in 1 out
+	30	[217]	GETTABUP 	8 0 13	; _ENV "tostring"
+	31	[217]	MOVE     	9 2
+	32	[217]	CALL     	8 2 2	; 1 in 1 out
+	33	[217]	GETTABUP 	9 0 13	; _ENV "tostring"
+	34	[217]	MOVE     	10 3
+	35	[217]	CALL     	9 2 0	; 1 in all out
+	36	[215]	CALL     	5 0 0	; all in all out
+	37	[215]	CALL     	4 0 1	; all in 0 out
+	38	[219]	MOVE     	4 3
+	39	[219]	MOVE     	5 2
+	40	[219]	RETURN   	4 3 0	; 2 out
+	41	[220]	RETURN0  	
+constants (14) for 0000023b5b28d170:
+	0	S	"UE"
+	1	S	"FTrackLibrary"
+	2	S	"GetDcPlatform"
+	3	S	"GetIniInfo"
+	4	S	"ChannelNameMapping.ini"
+	5	N	nil
+	6	S	""
+	7	S	"_SP"
+	8	S	"Logger"
+	9	S	"LogError"
+	10	S	"string"
+	11	S	"format"
+	12	S	"CPPUtil.GetMappedChannelName missing config, Section = %s, BuildChannel = %s, fallback = %s"
+	13	S	"tostring"
+locals (4) for 0000023b5b28d170:
+	0	section	1	42
+	1	fallback	1	42
+	2	buildChannel	5	42
+	3	channelName	10	42
+upvalues (2) for 0000023b5b28d170:
+	0	_ENV	0	0
+	1	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:223,225> (6 instructions at 0000023b5b28d4d0)
+0 params, 3 slots, 1 upvalue, 0 locals, 3 constants, 0 functions
+	1	[224]	GETTABUP 	0 0 0	; CPPUtil "GetMappedChannelName"
+	2	[224]	LOADK    	1 1	; "LoginChannel"
+	3	[224]	LOADK    	2 2	; "onekey"
+	4	[224]	TAILCALL 	0 3 0	; 2 in
+	5	[224]	RETURN   	0 0 0	; all out
+	6	[225]	RETURN0  	
+constants (3) for 0000023b5b28d4d0:
+	0	S	"GetMappedChannelName"
+	1	S	"LoginChannel"
+	2	S	"onekey"
+locals (0) for 0000023b5b28d4d0:
+upvalues (1) for 0000023b5b28d4d0:
+	0	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:228,230> (6 instructions at 0000023b5b28d5f0)
+0 params, 3 slots, 1 upvalue, 0 locals, 3 constants, 0 functions
+	1	[229]	GETTABUP 	0 0 0	; CPPUtil "GetMappedChannelName"
+	2	[229]	LOADK    	1 1	; "PaymentChannel"
+	3	[229]	LOADK    	2 2	; "he"
+	4	[229]	TAILCALL 	0 3 0	; 2 in
+	5	[229]	RETURN   	0 0 0	; all out
+	6	[230]	RETURN0  	
+constants (3) for 0000023b5b28d5f0:
+	0	S	"GetMappedChannelName"
+	1	S	"PaymentChannel"
+	2	S	"he"
+locals (0) for 0000023b5b28d5f0:
+upvalues (1) for 0000023b5b28d5f0:
+	0	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:235,237> (13 instructions at 0000023b5b28da70)
+0 params, 5 slots, 1 upvalue, 0 locals, 10 constants, 0 functions
+	1	[236]	GETTABUP 	0 0 0	; _ENV "UE"
+	2	[236]	GETFIELD 	0 0 1	; "USPFunctionLibrary"
+	3	[236]	GETFIELD 	0 0 2	; "GetIniConfig"
+	4	[236]	LOADK    	1 3	; "StartUpDev/Version.ini"
+	5	[236]	LOADK    	2 4	; "ClientVersion"
+	6	[236]	LOADK    	3 5	; "ProjectChangelist"
+	7	[236]	GETTABUP 	4 0 6	; _ENV "_SP"
+	8	[236]	GETFIELD 	4 4 7	; "PathUtil"
+	9	[236]	GETFIELD 	4 4 8	; "DirectoryType"
+	10	[236]	GETFIELD 	4 4 9	; "Content"
+	11	[236]	TAILCALL 	0 5 0	; 4 in
+	12	[236]	RETURN   	0 0 0	; all out
+	13	[237]	RETURN0  	
+constants (10) for 0000023b5b28da70:
+	0	S	"UE"
+	1	S	"USPFunctionLibrary"
+	2	S	"GetIniConfig"
+	3	S	"StartUpDev/Version.ini"
+	4	S	"ClientVersion"
+	5	S	"ProjectChangelist"
+	6	S	"_SP"
+	7	S	"PathUtil"
+	8	S	"DirectoryType"
+	9	S	"Content"
+locals (0) for 0000023b5b28da70:
+upvalues (1) for 0000023b5b28da70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:241,246> (18 instructions at 0000023b5b28d710)
+0 params, 4 slots, 2 upvalues, 0 locals, 10 constants, 0 functions
+	1	[242]	GETTABUP 	0 0 0	; CPPUtil "TargetType"
+	2	[242]	CALL     	0 1 2	; 0 in 1 out
+	3	[242]	EQK      	0 1 0	; "Editor"
+	4	[242]	JMP      	6	; to 11
+	5	[243]	GETTABUP 	0 0 2	; CPPUtil "GetIniInfo"
+	6	[243]	LOADK    	1 3	; "EditorVersion.ini"
+	7	[243]	LOADK    	2 4	; "EditorVersion"
+	8	[243]	LOADK    	3 5	; "ProjectChangelist"
+	9	[243]	TAILCALL 	0 4 0	; 3 in
+	10	[243]	RETURN   	0 0 0	; all out
+	11	[245]	GETTABUP 	0 1 6	; _ENV "UE"
+	12	[245]	GETFIELD 	0 0 7	; "USPVersionConfigManager"
+	13	[245]	GETFIELD 	0 0 8	; "GetConfig"
+	14	[245]	LOADK    	1 9	; "ClientVersion"
+	15	[245]	LOADK    	2 5	; "ProjectChangelist"
+	16	[245]	TAILCALL 	0 3 0	; 2 in
+	17	[245]	RETURN   	0 0 0	; all out
+	18	[246]	RETURN0  	
+constants (10) for 0000023b5b28d710:
+	0	S	"TargetType"
+	1	S	"Editor"
+	2	S	"GetIniInfo"
+	3	S	"EditorVersion.ini"
+	4	S	"EditorVersion"
+	5	S	"ProjectChangelist"
+	6	S	"UE"
+	7	S	"USPVersionConfigManager"
+	8	S	"GetConfig"
+	9	S	"ClientVersion"
+locals (0) for 0000023b5b28d710:
+upvalues (2) for 0000023b5b28d710:
+	0	CPPUtil	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:250,255> (18 instructions at 0000023b5b28d7a0)
+0 params, 4 slots, 2 upvalues, 0 locals, 10 constants, 0 functions
+	1	[251]	GETTABUP 	0 0 0	; CPPUtil "TargetType"
+	2	[251]	CALL     	0 1 2	; 0 in 1 out
+	3	[251]	EQK      	0 1 0	; "Editor"
+	4	[251]	JMP      	6	; to 11
+	5	[252]	GETTABUP 	0 0 2	; CPPUtil "GetIniInfo"
+	6	[252]	LOADK    	1 3	; "EditorVersion.ini"
+	7	[252]	LOADK    	2 4	; "EditorVersion"
+	8	[252]	LOADK    	3 5	; "EngineChangelist"
+	9	[252]	TAILCALL 	0 4 0	; 3 in
+	10	[252]	RETURN   	0 0 0	; all out
+	11	[254]	GETTABUP 	0 1 6	; _ENV "UE"
+	12	[254]	GETFIELD 	0 0 7	; "USPVersionConfigManager"
+	13	[254]	GETFIELD 	0 0 8	; "GetConfig"
+	14	[254]	LOADK    	1 9	; "ClientVersion"
+	15	[254]	LOADK    	2 5	; "EngineChangelist"
+	16	[254]	TAILCALL 	0 3 0	; 2 in
+	17	[254]	RETURN   	0 0 0	; all out
+	18	[255]	RETURN0  	
+constants (10) for 0000023b5b28d7a0:
+	0	S	"TargetType"
+	1	S	"Editor"
+	2	S	"GetIniInfo"
+	3	S	"EditorVersion.ini"
+	4	S	"EditorVersion"
+	5	S	"EngineChangelist"
+	6	S	"UE"
+	7	S	"USPVersionConfigManager"
+	8	S	"GetConfig"
+	9	S	"ClientVersion"
+locals (0) for 0000023b5b28d7a0:
+upvalues (2) for 0000023b5b28d7a0:
+	0	CPPUtil	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:258,270> (27 instructions at 0000023b5b28d830)
+0 params, 5 slots, 2 upvalues, 1 local, 13 constants, 0 functions
+	1	[259]	LOADNIL  	0 0	; 1 out
+	2	[260]	GETTABUP 	1 0 0	; CPPUtil "TargetType"
+	3	[260]	CALL     	1 1 2	; 0 in 1 out
+	4	[260]	EQK      	1 1 0	; "Editor"
+	5	[260]	JMP      	7	; to 13
+	6	[261]	GETTABUP 	1 0 2	; CPPUtil "GetIniInfo"
+	7	[261]	LOADK    	2 3	; "EditorVersion.ini"
+	8	[261]	LOADK    	3 4	; "EditorVersion"
+	9	[261]	LOADK    	4 5	; "Stream"
+	10	[261]	CALL     	1 4 2	; 3 in 1 out
+	11	[261]	MOVE     	0 1
+	12	[261]	JMP      	7	; to 20
+	13	[263]	GETTABUP 	1 1 6	; _ENV "UE"
+	14	[263]	GETFIELD 	1 1 7	; "USPVersionConfigManager"
+	15	[263]	GETFIELD 	1 1 8	; "GetConfig"
+	16	[263]	LOADK    	2 9	; "ClientVersion"
+	17	[263]	LOADK    	3 5	; "Stream"
+	18	[263]	CALL     	1 3 2	; 2 in 1 out
+	19	[263]	MOVE     	0 1
+	20	[265]	EQK      	0 10 1	; nil
+	21	[265]	JMP      	4	; to 26
+	22	[267]	SELF     	1 0 11k	; "match"
+	23	[267]	LOADK    	3 12	; "^\"?(.-)\"?$"
+	24	[267]	CALL     	1 3 2	; 2 in 1 out
+	25	[267]	MOVE     	0 1
+	26	[269]	RETURN1  	0
+	27	[270]	RETURN0  	
+constants (13) for 0000023b5b28d830:
+	0	S	"TargetType"
+	1	S	"Editor"
+	2	S	"GetIniInfo"
+	3	S	"EditorVersion.ini"
+	4	S	"EditorVersion"
+	5	S	"Stream"
+	6	S	"UE"
+	7	S	"USPVersionConfigManager"
+	8	S	"GetConfig"
+	9	S	"ClientVersion"
+	10	N	nil
+	11	S	"match"
+	12	S	"^\"?(.-)\"?$"
+locals (1) for 0000023b5b28d830:
+	0	stream	2	28
+upvalues (2) for 0000023b5b28d830:
+	0	CPPUtil	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:276,278> (11 instructions at 0000023b5b28d8c0)
+0 params, 4 slots, 1 upvalue, 0 locals, 5 constants, 0 functions
+	1	[277]	GETTABUP 	0 0 0	; CPPUtil "GetIniInfo"
+	2	[277]	LOADK    	1 1	; "ServiceUrlPrefix.ini"
+	3	[277]	LOADK    	2 2	; "Control"
+	4	[277]	LOADK    	3 3	; "NoCLEnabled"
+	5	[277]	CALL     	0 4 2	; 3 in 1 out
+	6	[277]	EQK      	0 4 1	; "True"
+	7	[277]	JMP      	1	; to 9
+	8	[277]	LFALSESKIP	0
+	9	[277]	LOADTRUE 	0
+	10	[277]	RETURN1  	0
+	11	[278]	RETURN0  	
+constants (5) for 0000023b5b28d8c0:
+	0	S	"GetIniInfo"
+	1	S	"ServiceUrlPrefix.ini"
+	2	S	"Control"
+	3	S	"NoCLEnabled"
+	4	S	"True"
+locals (0) for 0000023b5b28d8c0:
+upvalues (1) for 0000023b5b28d8c0:
+	0	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:281,287> (21 instructions at 0000023b5b28d950)
+1 param, 10 slots, 1 upvalue, 7 locals, 4 constants, 0 functions
+	1	[282]	NEWTABLE 	1 0 0	; 0
+	2	[282]	EXTRAARG 	0
+	3	[283]	GETTABUP 	2 0 0	; _ENV "tostring"
+	4	[283]	MOVE     	3 0
+	5	[283]	CALL     	2 2 2	; 1 in 1 out
+	6	[283]	SELF     	2 2 1k	; "gmatch"
+	7	[283]	LOADK    	4 2	; "%d+"
+	8	[283]	CALL     	2 3 5	; 2 in 4 out
+	9	[283]	TFORPREP 	2 7	; to 17
+	10	[284]	LEN      	7 1
+	11	[284]	ADDI     	7 7 1
+	12	[284]	MMBINI   	7 1 6 0	; __add
+	13	[284]	GETTABUP 	8 0 3	; _ENV "tonumber"
+	14	[284]	MOVE     	9 6
+	15	[284]	CALL     	8 2 2	; 1 in 1 out
+	16	[284]	SETTABLE 	1 7 8
+	17	[283]	TFORCALL 	2 1
+	18	[283]	TFORLOOP 	2 9	; to 10
+	19	[285]	CLOSE    	2
+	20	[286]	RETURN   	1 2 0	; 1 out
+	21	[287]	RETURN   	2 1 0	; 0 out
+constants (4) for 0000023b5b28d950:
+	0	S	"tostring"
+	1	S	"gmatch"
+	2	S	"%d+"
+	3	S	"tonumber"
+locals (7) for 0000023b5b28d950:
+	0	version	1	22
+	1	parts	3	22
+	2	(for state)	9	19
+	3	(for state)	9	19
+	4	(for state)	9	19
+	5	(for state)	9	19
+	6	part	10	17
+upvalues (1) for 0000023b5b28d950:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:290,309> (43 instructions at 0000023b5b28db00)
+2 params, 11 slots, 2 upvalues, 10 locals, 5 constants, 0 functions
+	1	[291]	EQK      	0 0 1	; nil
+	2	[291]	JMP      	2	; to 5
+	3	[291]	EQK      	0 1 0	; ""
+	4	[291]	JMP      	1	; to 6
+	5	[292]	RETURN1  	1
+	6	[294]	EQK      	1 0 1	; nil
+	7	[294]	JMP      	2	; to 10
+	8	[294]	EQK      	1 1 0	; ""
+	9	[294]	JMP      	1	; to 11
+	10	[295]	RETURN1  	0
+	11	[298]	GETTABUP 	2 0 2	; CPPUtil "SplitVersion"
+	12	[298]	MOVE     	3 0
+	13	[298]	CALL     	2 2 2	; 1 in 1 out
+	14	[299]	GETTABUP 	3 0 2	; CPPUtil "SplitVersion"
+	15	[299]	MOVE     	4 1
+	16	[299]	CALL     	3 2 2	; 1 in 1 out
+	17	[300]	LOADI    	4 1
+	18	[300]	GETTABUP 	5 1 3	; _ENV "math"
+	19	[300]	GETFIELD 	5 5 4	; "max"
+	20	[300]	LEN      	6 2
+	21	[300]	LEN      	7 3
+	22	[300]	CALL     	5 3 2	; 2 in 1 out
+	23	[300]	LOADI    	6 1
+	24	[300]	FORPREP  	4 16	; to 41
+	25	[301]	GETTABLE 	8 2 7
+	26	[301]	TEST     	8 1
+	27	[301]	JMP      	1	; to 29
+	28	[301]	LOADI    	8 0
+	29	[302]	GETTABLE 	9 3 7
+	30	[302]	TEST     	9 1
+	31	[302]	JMP      	1	; to 33
+	32	[302]	LOADI    	9 0
+	33	[303]	EQ       	8 9 1
+	34	[303]	JMP      	6	; to 41
+	35	[304]	LT       	8 9 0
+	36	[304]	JMP      	2	; to 39
+	37	[304]	TESTSET  	10 1 1
+	38	[304]	JMP      	1	; to 40
+	39	[304]	MOVE     	10 0
+	40	[304]	RETURN1  	10
+	41	[300]	FORLOOP  	4 17	; to 25
+	42	[308]	RETURN1  	0
+	43	[309]	RETURN0  	
+constants (5) for 0000023b5b28db00:
+	0	N	nil
+	1	S	""
+	2	S	"SplitVersion"
+	3	S	"math"
+	4	S	"max"
+locals (10) for 0000023b5b28db00:
+	0	baseVersion	1	44
+	1	targetVersion	1	44
+	2	baseParts	14	44
+	3	targetParts	17	44
+	4	(for state)	24	42
+	5	(for state)	24	42
+	6	(for state)	24	42
+	7	index	25	41
+	8	basePart	29	41
+	9	targetPart	33	41
+upvalues (2) for 0000023b5b28db00:
+	0	CPPUtil	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:316,321> (21 instructions at 0000023b5b28db90)
+1 param, 5 slots, 2 upvalues, 3 locals, 5 constants, 0 functions
+	1	[318]	EQK      	0 0 0	; ""
+	2	[318]	JMP      	3	; to 6
+	3	[318]	LOADK    	1 1	; "0"
+	4	[318]	TEST     	1 1
+	5	[318]	JMP      	3	; to 9
+	6	[318]	TESTSET  	1 0 1
+	7	[318]	JMP      	1	; to 9
+	8	[318]	LOADK    	1 0	; ""
+	9	[319]	GETTABUP 	2 0 2	; _ENV "UE"
+	10	[319]	GETFIELD 	2 2 3	; "USPFunctionLibrary"
+	11	[319]	GETFIELD 	2 2 4	; "GetServiceUrlPrefix"
+	12	[319]	MOVE     	3 1
+	13	[319]	GETUPVAL 	4 1	; useServiceUrlDebugConfig
+	14	[319]	CALL     	2 3 2	; 2 in 1 out
+	15	[320]	EQK      	2 0 1	; ""
+	16	[320]	JMP      	2	; to 19
+	17	[320]	TESTSET  	3 2 1
+	18	[320]	JMP      	1	; to 20
+	19	[320]	LOADNIL  	3 0	; 1 out
+	20	[320]	RETURN1  	3
+	21	[321]	RETURN0  	
+constants (5) for 0000023b5b28db90:
+	0	S	""
+	1	S	"0"
+	2	S	"UE"
+	3	S	"USPFunctionLibrary"
+	4	S	"GetServiceUrlPrefix"
+locals (3) for 0000023b5b28db90:
+	0	overrideCL	1	22
+	1	cl	9	22
+	2	prefix	15	22
+upvalues (2) for 0000023b5b28db90:
+	0	_ENV	0	0
+	1	useServiceUrlDebugConfig	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:329,352> (46 instructions at 0000023b5b28dc20)
+2 params, 10 slots, 1 upvalue, 5 locals, 7 constants, 0 functions
+	1	[330]	EQK      	0 0 1	; nil
+	2	[330]	JMP      	2	; to 5
+	3	[330]	EQK      	0 1 0	; ""
+	4	[330]	JMP      	1	; to 6
+	5	[331]	RETURN1  	0
+	6	[333]	GETTABUP 	2 0 2	; CPPUtil "GetServiceUrlPrefix"
+	7	[333]	MOVE     	3 1
+	8	[333]	CALL     	2 2 2	; 1 in 1 out
+	9	[334]	EQK      	2 0 0	; nil
+	10	[334]	JMP      	2	; to 13
+	11	[335]	LOADNIL  	3 0	; 1 out
+	12	[335]	RETURN1  	3
+	13	[338]	SELF     	3 0 3k	; "find"
+	14	[338]	LOADK    	5 4	; "://"
+	15	[338]	CALL     	3 3 2	; 2 in 1 out
+	16	[339]	TEST     	3 0
+	17	[339]	JMP      	24	; to 42
+	18	[340]	SELF     	4 0 3k	; "find"
+	19	[340]	LOADK    	6 5	; "/"
+	20	[340]	ADDI     	7 3 3
+	21	[340]	MMBINI   	3 3 6 0	; __add
+	22	[340]	CALL     	4 4 2	; 3 in 1 out
+	23	[341]	TEST     	4 0
+	24	[341]	JMP      	12	; to 37
+	25	[343]	SELF     	5 0 6k	; "sub"
+	26	[343]	LOADI    	7 1
+	27	[343]	ADDI     	8 4 -1
+	28	[343]	MMBINI   	4 1 7 0	; __sub
+	29	[343]	CALL     	5 4 2	; 3 in 1 out
+	30	[343]	MOVE     	6 2
+	31	[343]	SELF     	7 0 6k	; "sub"
+	32	[343]	MOVE     	9 4
+	33	[343]	CALL     	7 3 2	; 2 in 1 out
+	34	[343]	CONCAT   	5 3
+	35	[343]	RETURN1  	5
+	36	[343]	JMP      	9	; to 46
+	37	[346]	MOVE     	5 0
+	38	[346]	MOVE     	6 2
+	39	[346]	CONCAT   	5 2
+	40	[346]	RETURN1  	5
+	41	[347]	JMP      	4	; to 46
+	42	[350]	MOVE     	4 0
+	43	[350]	MOVE     	5 2
+	44	[350]	CONCAT   	4 2
+	45	[350]	RETURN1  	4
+	46	[352]	RETURN0  	
+constants (7) for 0000023b5b28dc20:
+	0	N	nil
+	1	S	""
+	2	S	"GetServiceUrlPrefix"
+	3	S	"find"
+	4	S	"://"
+	5	S	"/"
+	6	S	"sub"
+locals (5) for 0000023b5b28dc20:
+	0	url	1	47
+	1	overrideCL	1	47
+	2	prefix	9	47
+	3	protocolEnd	16	47
+	4	pathStart	23	41
+upvalues (1) for 0000023b5b28dc20:
+	0	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:356,358> (13 instructions at 0000023b5b28dd40)
+0 params, 5 slots, 1 upvalue, 0 locals, 10 constants, 0 functions
+	1	[357]	GETTABUP 	0 0 0	; _ENV "UE"
+	2	[357]	GETFIELD 	0 0 1	; "USPFunctionLibrary"
+	3	[357]	GETFIELD 	0 0 2	; "GetIniConfig"
+	4	[357]	LOADK    	1 3	; "StartUpDev/Version.ini"
+	5	[357]	LOADK    	2 4	; "ClientVersion"
+	6	[357]	LOADK    	3 5	; "Version"
+	7	[357]	GETTABUP 	4 0 6	; _ENV "_SP"
+	8	[357]	GETFIELD 	4 4 7	; "PathUtil"
+	9	[357]	GETFIELD 	4 4 8	; "DirectoryType"
+	10	[357]	GETFIELD 	4 4 9	; "Content"
+	11	[357]	TAILCALL 	0 5 0	; 4 in
+	12	[357]	RETURN   	0 0 0	; all out
+	13	[358]	RETURN0  	
+constants (10) for 0000023b5b28dd40:
+	0	S	"UE"
+	1	S	"USPFunctionLibrary"
+	2	S	"GetIniConfig"
+	3	S	"StartUpDev/Version.ini"
+	4	S	"ClientVersion"
+	5	S	"Version"
+	6	S	"_SP"
+	7	S	"PathUtil"
+	8	S	"DirectoryType"
+	9	S	"Content"
+locals (0) for 0000023b5b28dd40:
+upvalues (1) for 0000023b5b28dd40:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:361,363> (8 instructions at 0000023b5b293bd0)
+0 params, 3 slots, 1 upvalue, 0 locals, 5 constants, 0 functions
+	1	[362]	GETTABUP 	0 0 0	; _ENV "UE"
+	2	[362]	GETFIELD 	0 0 1	; "USPVersionConfigManager"
+	3	[362]	GETFIELD 	0 0 2	; "GetConfig"
+	4	[362]	LOADK    	1 3	; "ClientVersion"
+	5	[362]	LOADK    	2 4	; "Version"
+	6	[362]	TAILCALL 	0 3 0	; 2 in
+	7	[362]	RETURN   	0 0 0	; all out
+	8	[363]	RETURN0  	
+constants (5) for 0000023b5b293bd0:
+	0	S	"UE"
+	1	S	"USPVersionConfigManager"
+	2	S	"GetConfig"
+	3	S	"ClientVersion"
+	4	S	"Version"
+locals (0) for 0000023b5b293bd0:
+upvalues (1) for 0000023b5b293bd0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:366,371> (13 instructions at 0000023b5b294b00)
+0 params, 2 slots, 2 upvalues, 0 locals, 5 constants, 0 functions
+	1	[367]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[367]	GETFIELD 	0 0 1	; "VersionUpdateManager"
+	3	[367]	GETFIELD 	0 0 2	; "Version"
+	4	[367]	EQK      	0 3 0	; nil
+	5	[367]	JMP      	3	; to 9
+	6	[368]	GETTABUP 	0 1 4	; CPPUtil "GetConfigVersion"
+	7	[368]	TAILCALL 	0 1 0	; 0 in
+	8	[368]	RETURN   	0 0 0	; all out
+	9	[370]	GETTABUP 	0 0 0	; _ENV "_SP"
+	10	[370]	GETFIELD 	0 0 1	; "VersionUpdateManager"
+	11	[370]	GETFIELD 	0 0 2	; "Version"
+	12	[370]	RETURN1  	0
+	13	[371]	RETURN0  	
+constants (5) for 0000023b5b294b00:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"Version"
+	3	N	nil
+	4	S	"GetConfigVersion"
+locals (0) for 0000023b5b294b00:
+upvalues (2) for 0000023b5b294b00:
+	0	_ENV	0	0
+	1	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:373,380> (17 instructions at 0000023b5b293000)
+0 params, 4 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[374]	GETTABUP 	0 0 0	; CPPUtil "GetIniInfo"
+	2	[374]	LOADK    	1 1	; "BaseVersion.ini"
+	3	[374]	LOADK    	2 2	; "ClientVersion"
+	4	[374]	LOADK    	3 3	; "IsHotUpdate"
+	5	[374]	CALL     	0 4 2	; 3 in 1 out
+	6	[375]	EQK      	0 4 1	; "False"
+	7	[375]	JMP      	4	; to 12
+	8	[375]	EQK      	0 5 1	; nil
+	9	[375]	JMP      	2	; to 12
+	10	[375]	EQK      	0 6 0	; ""
+	11	[375]	JMP      	3	; to 15
+	12	[376]	LOADFALSE	1
+	13	[376]	RETURN1  	1
+	14	[376]	JMP      	2	; to 17
+	15	[378]	LOADTRUE 	1
+	16	[378]	RETURN1  	1
+	17	[380]	RETURN0  	
+constants (7) for 0000023b5b293000:
+	0	S	"GetIniInfo"
+	1	S	"BaseVersion.ini"
+	2	S	"ClientVersion"
+	3	S	"IsHotUpdate"
+	4	S	"False"
+	5	N	nil
+	6	S	""
+locals (1) for 0000023b5b293000:
+	0	isHotUpdate	6	18
+upvalues (1) for 0000023b5b293000:
+	0	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:385,409> (80 instructions at 0000023b5b293fc0)
+0 params, 11 slots, 2 upvalues, 8 locals, 22 constants, 0 functions
+	1	[388]	GETTABUP 	0 0 0	; CPPUtil "GetStartUpProjectCL"
+	2	[388]	CALL     	0 1 2	; 0 in 1 out
+	3	[389]	GETTABUP 	1 0 1	; CPPUtil "GetProjectCL"
+	4	[389]	CALL     	1 1 2	; 0 in 1 out
+	5	[390]	GETTABUP 	2 1 2	; _ENV "tonumber"
+	6	[390]	MOVE     	3 0
+	7	[390]	CALL     	2 2 2	; 1 in 1 out
+	8	[390]	TEST     	2 1
+	9	[390]	JMP      	1	; to 11
+	10	[390]	LOADK    	2 3	; 581700
+	11	[391]	GETTABUP 	3 1 2	; _ENV "tonumber"
+	12	[391]	MOVE     	4 1
+	13	[391]	CALL     	3 2 2	; 1 in 1 out
+	14	[391]	TEST     	3 1
+	15	[391]	JMP      	1	; to 17
+	16	[391]	LOADK    	3 3	; 581700
+	17	[392]	LT       	2 3 0
+	18	[392]	JMP      	5	; to 24
+	19	[392]	GETTABUP 	4 1 4	; _ENV "tostring"
+	20	[392]	MOVE     	5 3
+	21	[392]	CALL     	4 2 2	; 1 in 1 out
+	22	[392]	TEST     	4 1
+	23	[392]	JMP      	3	; to 27
+	24	[392]	GETTABUP 	4 1 4	; _ENV "tostring"
+	25	[392]	MOVE     	5 2
+	26	[392]	CALL     	4 2 2	; 1 in 1 out
+	27	[393]	GETTABUP 	5 1 5	; _ENV "_SP"
+	28	[393]	GETFIELD 	5 5 6	; "Logger"
+	29	[393]	GETFIELD 	5 5 7	; "Log"
+	30	[393]	GETTABUP 	6 1 8	; _ENV "string"
+	31	[393]	GETFIELD 	6 6 9	; "format"
+	32	[393]	LOADK    	7 10	; "CPPUtil.GetHotUpdateUrl: startupCL=%s configCL=%s -> hotUpdateCL=%s"
+	33	[394]	GETTABUP 	8 1 4	; _ENV "tostring"
+	34	[394]	MOVE     	9 0
+	35	[394]	CALL     	8 2 2	; 1 in 1 out
+	36	[394]	GETTABUP 	9 1 4	; _ENV "tostring"
+	37	[394]	MOVE     	10 1
+	38	[394]	CALL     	9 2 2	; 1 in 1 out
+	39	[394]	MOVE     	10 4
+	40	[393]	CALL     	6 5 0	; 4 in all out
+	41	[393]	CALL     	5 0 1	; all in 0 out
+	42	[396]	GETTABUP 	5 1 5	; _ENV "_SP"
+	43	[396]	GETFIELD 	5 5 11	; "VersionUpdateManager"
+	44	[396]	GETFIELD 	5 5 12	; "RegionUtil"
+	45	[396]	SELF     	5 5 13k	; "GetHotUpdateRegion"
+	46	[396]	CALL     	5 2 2	; 1 in 1 out
+	47	[397]	TEST     	5 1
+	48	[397]	JMP      	3	; to 52
+	49	[398]	LOADNIL  	6 0	; 1 out
+	50	[398]	LOADK    	7 14	; "invalid hot-update region from backend area"
+	51	[398]	RETURN   	6 3 0	; 2 out
+	52	[400]	GETTABUP 	6 0 15	; CPPUtil "GetURLWithRegion"
+	53	[400]	MOVE     	7 5
+	54	[400]	LOADK    	8 16	; "HotUpdate"
+	55	[400]	CALL     	6 3 2	; 2 in 1 out
+	56	[401]	GETTABUP 	7 1 17	; _ENV "type"
+	57	[401]	MOVE     	8 6
+	58	[401]	CALL     	7 2 2	; 1 in 1 out
+	59	[401]	EQK      	7 8 0	; "string"
+	60	[401]	JMP      	2	; to 63
+	61	[401]	EQK      	6 18 0	; ""
+	62	[401]	JMP      	5	; to 68
+	63	[402]	LOADNIL  	7 0	; 1 out
+	64	[402]	LOADK    	8 19	; "missing hot-update URL for region: "
+	65	[402]	MOVE     	9 5
+	66	[402]	CONCAT   	8 2
+	67	[402]	RETURN   	7 3 0	; 2 out
+	68	[404]	GETTABUP 	7 0 20	; CPPUtil "InsertServicePrefix"
+	69	[404]	MOVE     	8 6
+	70	[404]	MOVE     	9 4
+	71	[404]	CALL     	7 3 2	; 2 in 1 out
+	72	[405]	TEST     	7 1
+	73	[405]	JMP      	5	; to 79
+	74	[406]	LOADNIL  	8 0	; 1 out
+	75	[406]	LOADK    	9 21	; "failed to build hot-update service prefix for region: "
+	76	[406]	MOVE     	10 5
+	77	[406]	CONCAT   	9 2
+	78	[406]	RETURN   	8 3 0	; 2 out
+	79	[408]	RETURN1  	7
+	80	[409]	RETURN0  	
+constants (22) for 0000023b5b293fc0:
+	0	S	"GetStartUpProjectCL"
+	1	S	"GetProjectCL"
+	2	S	"tonumber"
+	3	I	581700
+	4	S	"tostring"
+	5	S	"_SP"
+	6	S	"Logger"
+	7	S	"Log"
+	8	S	"string"
+	9	S	"format"
+	10	S	"CPPUtil.GetHotUpdateUrl: startupCL=%s configCL=%s -> hotUpdateCL=%s"
+	11	S	"VersionUpdateManager"
+	12	S	"RegionUtil"
+	13	S	"GetHotUpdateRegion"
+	14	S	"invalid hot-update region from backend area"
+	15	S	"GetURLWithRegion"
+	16	S	"HotUpdate"
+	17	S	"type"
+	18	S	""
+	19	S	"missing hot-update URL for region: "
+	20	S	"InsertServicePrefix"
+	21	S	"failed to build hot-update service prefix for region: "
+locals (8) for 0000023b5b293fc0:
+	0	rawStartupCL	3	81
+	1	rawConfigCL	5	81
+	2	startupNum	11	81
+	3	configNum	17	81
+	4	hotUpdateCL	27	81
+	5	region	47	81
+	6	url	56	81
+	7	hotUpdateUrl	72	81
+upvalues (2) for 0000023b5b293fc0:
+	0	CPPUtil	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:413,417> (20 instructions at 0000023b5b294c20)
+0 params, 5 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[414]	GETTABUP 	0 0 0	; CPPUtil "TargetType"
+	2	[414]	CALL     	0 1 2	; 0 in 1 out
+	3	[414]	EQK      	0 1 1	; "Win64"
+	4	[414]	JMP      	1	; to 6
+	5	[414]	LFALSESKIP	0
+	6	[414]	LOADTRUE 	0
+	7	[415]	GETTABUP 	1 0 2	; CPPUtil "GetIniInfo"
+	8	[415]	LOADK    	2 3	; "WindowsLauncher.ini"
+	9	[415]	LOADK    	3 4	; "Control"
+	10	[415]	LOADK    	4 5	; "Enable"
+	11	[415]	CALL     	1 4 2	; 3 in 1 out
+	12	[415]	EQK      	1 6 1	; "True"
+	13	[415]	JMP      	1	; to 15
+	14	[415]	LFALSESKIP	1
+	15	[415]	LOADTRUE 	1
+	16	[416]	TESTSET  	2 0 0
+	17	[416]	JMP      	1	; to 19
+	18	[416]	MOVE     	2 1
+	19	[416]	RETURN1  	2
+	20	[417]	RETURN0  	
+constants (7) for 0000023b5b294c20:
+	0	S	"TargetType"
+	1	S	"Win64"
+	2	S	"GetIniInfo"
+	3	S	"WindowsLauncher.ini"
+	4	S	"Control"
+	5	S	"Enable"
+	6	S	"True"
+locals (2) for 0000023b5b294c20:
+	0	isWindows	7	21
+	1	isLauncher	16	21
+upvalues (1) for 0000023b5b294c20:
+	0	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:420,422> (11 instructions at 0000023b5b293510)
+0 params, 4 slots, 1 upvalue, 0 locals, 5 constants, 0 functions
+	1	[421]	GETTABUP 	0 0 0	; CPPUtil "GetIniInfo"
+	2	[421]	LOADK    	1 1	; "EarlyAccess.ini"
+	3	[421]	LOADK    	2 2	; "Control"
+	4	[421]	LOADK    	3 3	; "Enable"
+	5	[421]	CALL     	0 4 2	; 3 in 1 out
+	6	[421]	EQK      	0 4 1	; "True"
+	7	[421]	JMP      	1	; to 9
+	8	[421]	LFALSESKIP	0
+	9	[421]	LOADTRUE 	0
+	10	[421]	RETURN1  	0
+	11	[422]	RETURN0  	
+constants (5) for 0000023b5b293510:
+	0	S	"GetIniInfo"
+	1	S	"EarlyAccess.ini"
+	2	S	"Control"
+	3	S	"Enable"
+	4	S	"True"
+locals (0) for 0000023b5b293510:
+upvalues (1) for 0000023b5b293510:
+	0	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:426,428> (11 instructions at 0000023b5b2935a0)
+0 params, 4 slots, 1 upvalue, 0 locals, 5 constants, 0 functions
+	1	[427]	GETTABUP 	0 0 0	; CPPUtil "GetIniInfo"
+	2	[427]	LOADK    	1 1	; "EarlyAccess.ini"
+	3	[427]	LOADK    	2 2	; "Control"
+	4	[427]	LOADK    	3 3	; "CE"
+	5	[427]	CALL     	0 4 2	; 3 in 1 out
+	6	[427]	EQK      	0 4 1	; "True"
+	7	[427]	JMP      	1	; to 9
+	8	[427]	LFALSESKIP	0
+	9	[427]	LOADTRUE 	0
+	10	[427]	RETURN1  	0
+	11	[428]	RETURN0  	
+constants (5) for 0000023b5b2935a0:
+	0	S	"GetIniInfo"
+	1	S	"EarlyAccess.ini"
+	2	S	"Control"
+	3	S	"CE"
+	4	S	"True"
+locals (0) for 0000023b5b2935a0:
+upvalues (1) for 0000023b5b2935a0:
+	0	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:431,433> (14 instructions at 0000023b5b293870)
+0 params, 5 slots, 2 upvalues, 0 locals, 7 constants, 0 functions
+	1	[432]	GETTABUP 	0 0 0	; _ENV "string"
+	2	[432]	GETFIELD 	0 0 1	; "lower"
+	3	[432]	GETTABUP 	1 1 2	; CPPUtil "GetIniInfo"
+	4	[432]	LOADK    	2 3	; "ServerSelect.ini"
+	5	[432]	LOADK    	3 4	; "Control"
+	6	[432]	LOADK    	4 5	; "Enable"
+	7	[432]	CALL     	1 4 0	; 3 in all out
+	8	[432]	CALL     	0 0 2	; all in 1 out
+	9	[432]	EQK      	0 6 1	; "true"
+	10	[432]	JMP      	1	; to 12
+	11	[432]	LFALSESKIP	0
+	12	[432]	LOADTRUE 	0
+	13	[432]	RETURN1  	0
+	14	[433]	RETURN0  	
+constants (7) for 0000023b5b293870:
+	0	S	"string"
+	1	S	"lower"
+	2	S	"GetIniInfo"
+	3	S	"ServerSelect.ini"
+	4	S	"Control"
+	5	S	"Enable"
+	6	S	"true"
+locals (0) for 0000023b5b293870:
+upvalues (2) for 0000023b5b293870:
+	0	_ENV	0	0
+	1	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:452,455> (16 instructions at 0000023b5b294830)
+1 param, 5 slots, 2 upvalues, 1 local, 7 constants, 0 functions
+	1	[453]	TEST     	0 1
+	2	[453]	JMP      	6	; to 9
+	3	[453]	GETTABUP 	1 0 0	; _ENV "_SP"
+	4	[453]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	5	[453]	GETFIELD 	1 1 2	; "RegionUtil"
+	6	[453]	SELF     	1 1 3k	; "GetUserRegion"
+	7	[453]	CALL     	1 2 2	; 1 in 1 out
+	8	[453]	MOVE     	0 1
+	9	[454]	GETTABUP 	1 1 4	; CPPUtil "InsertServicePrefix"
+	10	[454]	GETTABUP 	2 1 5	; CPPUtil "GetURLWithRegion"
+	11	[454]	MOVE     	3 0
+	12	[454]	LOADK    	4 6	; "Server"
+	13	[454]	CALL     	2 3 0	; 2 in all out
+	14	[454]	TAILCALL 	1 0 0	; -1 in
+	15	[454]	RETURN   	1 0 0	; all out
+	16	[455]	RETURN0  	
+constants (7) for 0000023b5b294830:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"RegionUtil"
+	3	S	"GetUserRegion"
+	4	S	"InsertServicePrefix"
+	5	S	"GetURLWithRegion"
+	6	S	"Server"
+locals (1) for 0000023b5b294830:
+	0	region	1	17
+upvalues (2) for 0000023b5b294830:
+	0	_ENV	0	0
+	1	CPPUtil	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:457,460> (13 instructions at 0000023b5b293ea0)
+0 params, 3 slots, 2 upvalues, 1 local, 7 constants, 0 functions
+	1	[458]	GETTABUP 	0 0 0	; CPPUtil "GetURLWithRegion"
+	2	[458]	GETTABUP 	1 1 1	; _ENV "_SP"
+	3	[458]	GETFIELD 	1 1 2	; "VersionUpdateManager"
+	4	[458]	GETFIELD 	1 1 3	; "RegionUtil"
+	5	[458]	SELF     	1 1 4k	; "GetUserRegion"
+	6	[458]	CALL     	1 2 2	; 1 in 1 out
+	7	[458]	LOADK    	2 5	; "Announcement"
+	8	[458]	CALL     	0 3 2	; 2 in 1 out
+	9	[459]	GETTABUP 	1 0 6	; CPPUtil "InsertServicePrefix"
+	10	[459]	MOVE     	2 0
+	11	[459]	TAILCALL 	1 2 0	; 1 in
+	12	[459]	RETURN   	1 0 0	; all out
+	13	[460]	RETURN0  	
+constants (7) for 0000023b5b293ea0:
+	0	S	"GetURLWithRegion"
+	1	S	"_SP"
+	2	S	"VersionUpdateManager"
+	3	S	"RegionUtil"
+	4	S	"GetUserRegion"
+	5	S	"Announcement"
+	6	S	"InsertServicePrefix"
+locals (1) for 0000023b5b293ea0:
+	0	url	9	14
+upvalues (2) for 0000023b5b293ea0:
+	0	CPPUtil	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:463,465> (10 instructions at 0000023b5b293240)
+0 params, 3 slots, 2 upvalues, 0 locals, 6 constants, 0 functions
+	1	[464]	GETTABUP 	0 0 0	; CPPUtil "GetURLWithRegion"
+	2	[464]	GETTABUP 	1 1 1	; _ENV "_SP"
+	3	[464]	GETFIELD 	1 1 2	; "VersionUpdateManager"
+	4	[464]	GETFIELD 	1 1 3	; "RegionUtil"
+	5	[464]	SELF     	1 1 4k	; "GetUserRegion"
+	6	[464]	CALL     	1 2 2	; 1 in 1 out
+	7	[464]	LOADK    	2 5	; "GachaRecord"
+	8	[464]	TAILCALL 	0 3 0	; 2 in
+	9	[464]	RETURN   	0 0 0	; all out
+	10	[465]	RETURN0  	
+constants (6) for 0000023b5b293240:
+	0	S	"GetURLWithRegion"
+	1	S	"_SP"
+	2	S	"VersionUpdateManager"
+	3	S	"RegionUtil"
+	4	S	"GetUserRegion"
+	5	S	"GachaRecord"
+locals (0) for 0000023b5b293240:
+upvalues (2) for 0000023b5b293240:
+	0	CPPUtil	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:467,470> (16 instructions at 0000023b5b293ab0)
+1 param, 8 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[468]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[468]	GETFIELD 	1 1 1	; "GetWorld"
+	3	[468]	CALL     	1 1 2	; 0 in 1 out
+	4	[469]	GETTABUP 	2 0 2	; _ENV "UE"
+	5	[469]	GETFIELD 	2 2 3	; "UKismetSystemLibrary"
+	6	[469]	GETFIELD 	2 2 4	; "ExecuteConsoleCommand"
+	7	[469]	MOVE     	3 1
+	8	[469]	MOVE     	4 0
+	9	[469]	GETTABUP 	5 0 2	; _ENV "UE"
+	10	[469]	GETFIELD 	5 5 5	; "UGameplayStatics"
+	11	[469]	GETFIELD 	5 5 6	; "GetPlayerController"
+	12	[469]	MOVE     	6 1
+	13	[469]	LOADI    	7 0
+	14	[469]	CALL     	5 3 0	; 2 in all out
+	15	[469]	CALL     	2 0 1	; all in 0 out
+	16	[470]	RETURN0  	
+constants (7) for 0000023b5b293ab0:
+	0	S	"_SP"
+	1	S	"GetWorld"
+	2	S	"UE"
+	3	S	"UKismetSystemLibrary"
+	4	S	"ExecuteConsoleCommand"
+	5	S	"UGameplayStatics"
+	6	S	"GetPlayerController"
+locals (2) for 0000023b5b293ab0:
+	0	command	1	17
+	1	world	4	17
+upvalues (1) for 0000023b5b293ab0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:472,474> (7 instructions at 0000023b5b293c60)
+2 params, 6 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[473]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[473]	GETFIELD 	2 2 1	; "LoadManager"
+	3	[473]	SELF     	2 2 2k	; "DeleteDirectoryRecursively"
+	4	[473]	MOVE     	4 0
+	5	[473]	MOVE     	5 1
+	6	[473]	CALL     	2 4 1	; 3 in 0 out
+	7	[474]	RETURN0  	
+constants (3) for 0000023b5b293c60:
+	0	S	"_SP"
+	1	S	"LoadManager"
+	2	S	"DeleteDirectoryRecursively"
+locals (2) for 0000023b5b293c60:
+	0	path	1	8
+	1	directoryType	1	8
+upvalues (1) for 0000023b5b293c60:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:482,490> (19 instructions at 0000023b5b292f70)
+1 param, 6 slots, 3 upvalues, 2 locals, 8 constants, 0 functions
+	1	[483]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[483]	GETFIELD 	1 1 1	; "USPFunctionLibrary"
+	3	[483]	GETFIELD 	1 1 2	; "GetClientUrlEndpoint"
+	4	[484]	TESTSET  	2 0 1
+	5	[484]	JMP      	2	; to 8
+	6	[484]	GETTABUP 	2 1 3	; CPPUtil "GetPackageType"
+	7	[484]	CALL     	2 1 2	; 0 in 1 out
+	8	[484]	GETTABUP 	3 1 4	; CPPUtil "IsEarlyAccess"
+	9	[484]	CALL     	3 1 2	; 0 in 1 out
+	10	[484]	LOADK    	4 5	; "/query_client_url"
+	11	[484]	GETUPVAL 	5 2	; useServiceUrlDebugConfig
+	12	[483]	CALL     	1 5 2	; 4 in 1 out
+	13	[485]	EQK      	1 6 0	; ""
+	14	[485]	JMP      	3	; to 18
+	15	[487]	LOADNIL  	2 0	; 1 out
+	16	[487]	LOADK    	3 7	; "invalid client URL endpoint configuration"
+	17	[487]	RETURN   	2 3 0	; 2 out
+	18	[489]	RETURN1  	1
+	19	[490]	RETURN0  	
+constants (8) for 0000023b5b292f70:
+	0	S	"UE"
+	1	S	"USPFunctionLibrary"
+	2	S	"GetClientUrlEndpoint"
+	3	S	"GetPackageType"
+	4	S	"IsEarlyAccess"
+	5	S	"/query_client_url"
+	6	S	""
+	7	S	"invalid client URL endpoint configuration"
+locals (2) for 0000023b5b292f70:
+	0	env	1	20
+	1	endpoint	13	20
+upvalues (3) for 0000023b5b292f70:
+	0	_ENV	0	0
+	1	CPPUtil	1	0
+	2	useServiceUrlDebugConfig	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:496,518> (53 instructions at 0000023b5b293f30)
+2 params, 13 slots, 1 upvalue, 5 locals, 15 constants, 0 functions
+	1	[497]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[497]	GETFIELD 	2 2 1	; "VersionUpdateManager"
+	3	[497]	GETFIELD 	2 2 2	; "ClientUrlMap"
+	4	[510]	TESTSET  	3 2 0
+	5	[510]	JMP      	1	; to 7
+	6	[510]	GETTABLE 	3 2 0
+	7	[511]	TESTSET  	4 3 0
+	8	[511]	JMP      	4	; to 13
+	9	[511]	MOVE     	4 1
+	10	[511]	LOADK    	5 3	; "Url"
+	11	[511]	CONCAT   	4 2
+	12	[511]	GETTABLE 	4 3 4
+	13	[512]	GETTABUP 	5 0 4	; _ENV "type"
+	14	[512]	MOVE     	6 4
+	15	[512]	CALL     	5 2 2	; 1 in 1 out
+	16	[512]	EQK      	5 5 0	; "string"
+	17	[512]	JMP      	2	; to 20
+	18	[512]	EQK      	4 6 0	; ""
+	19	[512]	JMP      	15	; to 35
+	20	[513]	GETTABUP 	5 0 0	; _ENV "_SP"
+	21	[513]	GETFIELD 	5 5 7	; "Logger"
+	22	[513]	GETFIELD 	5 5 8	; "LogError"
+	23	[513]	LOADK    	6 9	; "CPPUtil.GetURLWithRegion: URL missing, regionName="
+	24	[513]	GETTABUP 	7 0 10	; _ENV "tostring"
+	25	[513]	MOVE     	8 0
+	26	[513]	CALL     	7 2 2	; 1 in 1 out
+	27	[513]	LOADK    	8 11	; ", urlType="
+	28	[513]	GETTABUP 	9 0 10	; _ENV "tostring"
+	29	[513]	MOVE     	10 1
+	30	[513]	CALL     	9 2 2	; 1 in 1 out
+	31	[513]	CONCAT   	6 4
+	32	[513]	CALL     	5 2 1	; 1 in 0 out
+	33	[514]	LOADK    	5 6	; ""
+	34	[514]	RETURN1  	5
+	35	[516]	GETTABUP 	5 0 0	; _ENV "_SP"
+	36	[516]	GETFIELD 	5 5 7	; "Logger"
+	37	[516]	GETFIELD 	5 5 12	; "Log"
+	38	[516]	LOADK    	6 13	; "CPPUtil.GetURLWithRegion: regionName="
+	39	[516]	GETTABUP 	7 0 10	; _ENV "tostring"
+	40	[516]	MOVE     	8 0
+	41	[516]	CALL     	7 2 2	; 1 in 1 out
+	42	[516]	LOADK    	8 11	; ", urlType="
+	43	[516]	GETTABUP 	9 0 10	; _ENV "tostring"
+	44	[516]	MOVE     	10 1
+	45	[516]	CALL     	9 2 2	; 1 in 1 out
+	46	[516]	LOADK    	10 14	; ", url="
+	47	[516]	GETTABUP 	11 0 10	; _ENV "tostring"
+	48	[516]	MOVE     	12 4
+	49	[516]	CALL     	11 2 2	; 1 in 1 out
+	50	[516]	CONCAT   	6 6
+	51	[516]	CALL     	5 2 1	; 1 in 0 out
+	52	[517]	RETURN1  	4
+	53	[518]	RETURN0  	
+constants (15) for 0000023b5b293f30:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"ClientUrlMap"
+	3	S	"Url"
+	4	S	"type"
+	5	S	"string"
+	6	S	""
+	7	S	"Logger"
+	8	S	"LogError"
+	9	S	"CPPUtil.GetURLWithRegion: URL missing, regionName="
+	10	S	"tostring"
+	11	S	", urlType="
+	12	S	"Log"
+	13	S	"CPPUtil.GetURLWithRegion: regionName="
+	14	S	", url="
+locals (5) for 0000023b5b293f30:
+	0	regionName	1	54
+	1	urlType	1	54
+	2	urlMap	4	54
+	3	regionUrls	7	54
+	4	url	13	54
+upvalues (1) for 0000023b5b293f30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Util\CPPUtil.lua:522,525> (11 instructions at 0000023b5b294050)
+0 params, 2 slots, 1 upvalue, 1 local, 5 constants, 0 functions
+	1	[523]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[523]	GETFIELD 	0 0 1	; "GEnv"
+	3	[523]	GETFIELD 	0 0 2	; "Platform"
+	4	[524]	EQK      	0 3 1	; "IOS"
+	5	[524]	JMP      	3	; to 9
+	6	[524]	EQK      	0 4 1	; "Android"
+	7	[524]	JMP      	1	; to 9
+	8	[524]	LFALSESKIP	1
+	9	[524]	LOADTRUE 	1
+	10	[524]	RETURN1  	1
+	11	[525]	RETURN0  	
+constants (5) for 0000023b5b294050:
+	0	S	"_SP"
+	1	S	"GEnv"
+	2	S	"Platform"
+	3	S	"IOS"
+	4	S	"Android"
+locals (1) for 0000023b5b294050:
+	0	platform	4	12
+upvalues (1) for 0000023b5b294050:
+	0	_ENV	0	0

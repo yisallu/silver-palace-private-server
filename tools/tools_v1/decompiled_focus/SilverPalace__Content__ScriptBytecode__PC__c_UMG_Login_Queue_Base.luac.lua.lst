@@ -1,0 +1,107 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_Login_Queue_Base.lua:0,0> (18 instructions at 0000015d286e62d0)
+0+ params, 2 slots, 1 upvalue, 1 local, 9 constants, 4 functions
+	1	[1]	VARARGPREP	0
+	2	[4]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[4]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[4]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[4]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[4]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[4]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[4]	CALL     	0 2 2	; 1 in 1 out
+	9	[18]	CLOSURE  	1 0	; 0000015d286e76a0
+	10	[16]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[22]	CLOSURE  	1 1	; 0000015d286e77a0
+	12	[20]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[26]	CLOSURE  	1 2	; 0000015d286e78b0
+	14	[24]	SETFIELD 	0 7 1	; "OnShow"
+	15	[30]	CLOSURE  	1 3	; 0000015d286e79b0
+	16	[28]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[34]	RETURN   	0 2 1	; 1 out
+	18	[34]	RETURN   	1 1 1	; 0 out
+constants (9) for 0000015d286e62d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+locals (1) for 0000015d286e62d0:
+	0	c_UMG_Login_Queue_Base	9	19
+upvalues (1) for 0000015d286e62d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_Login_Queue_Base.lua:16,18> (6 instructions at 0000015d286e76a0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[17]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[17]	GETFIELD 	1 1 1	; "Logger"
+	3	[17]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[17]	LOADK    	2 3	; "c_UMG_Login_Queue_Base:OnInitialize Please override this function on Controller"
+	5	[17]	CALL     	1 2 1	; 1 in 0 out
+	6	[18]	RETURN0  	
+constants (4) for 0000015d286e76a0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_Queue_Base:OnInitialize Please override this function on Controller"
+locals (1) for 0000015d286e76a0:
+	0	self	1	7
+upvalues (1) for 0000015d286e76a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_Login_Queue_Base.lua:20,22> (6 instructions at 0000015d286e77a0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[21]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[21]	GETFIELD 	1 1 1	; "Logger"
+	3	[21]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[21]	LOADK    	2 3	; "c_UMG_Login_Queue_Base:OnUnInitialize Please override this function on Controller"
+	5	[21]	CALL     	1 2 1	; 1 in 0 out
+	6	[22]	RETURN0  	
+constants (4) for 0000015d286e77a0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_Queue_Base:OnUnInitialize Please override this function on Controller"
+locals (1) for 0000015d286e77a0:
+	0	self	1	7
+upvalues (1) for 0000015d286e77a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_Login_Queue_Base.lua:24,26> (6 instructions at 0000015d286e78b0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[25]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[25]	GETFIELD 	1 1 1	; "Logger"
+	3	[25]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[25]	LOADK    	2 3	; "c_UMG_Login_Queue_Base:OnShow Please override this function on Controller"
+	5	[25]	CALL     	1 2 1	; 1 in 0 out
+	6	[26]	RETURN0  	
+constants (4) for 0000015d286e78b0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_Queue_Base:OnShow Please override this function on Controller"
+locals (1) for 0000015d286e78b0:
+	0	self	1	7
+upvalues (1) for 0000015d286e78b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_Login_Queue_Base.lua:28,30> (6 instructions at 0000015d286e79b0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[29]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[29]	GETFIELD 	1 1 1	; "Logger"
+	3	[29]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[29]	LOADK    	2 3	; "c_UMG_Login_Queue_Base:OnHidden Please override this function on Controller"
+	5	[29]	CALL     	1 2 1	; 1 in 0 out
+	6	[30]	RETURN0  	
+constants (4) for 0000015d286e79b0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_Queue_Base:OnHidden Please override this function on Controller"
+locals (1) for 0000015d286e79b0:
+	0	self	1	7
+upvalues (1) for 0000015d286e79b0:
+	0	_ENV	0	0

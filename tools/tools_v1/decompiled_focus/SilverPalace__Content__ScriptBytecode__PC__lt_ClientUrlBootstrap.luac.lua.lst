@@ -1,0 +1,916 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_ClientUrlBootstrap.lua:0,0> (47 instructions at 00000224359f5820)
+0+ params, 12 slots, 1 upvalue, 9 locals, 24 constants, 9 functions
+	1	[1]	VARARGPREP	0
+	2	[3]	NEWTABLE 	0 0 0	; 0
+	3	[3]	EXTRAARG 	0
+	4	[5]	GETTABUP 	1 0 0	; _ENV "require"
+	5	[5]	LOADK    	2 1	; "Util/Json/dkjson"
+	6	[5]	CALL     	1 2 2	; 1 in 1 out
+	7	[6]	GETTABUP 	2 0 0	; _ENV "require"
+	8	[6]	LOADK    	3 2	; "Global/GlobalSystem/VersionSystem/RegionUtil"
+	9	[6]	CALL     	2 2 2	; 1 in 1 out
+	10	[7]	GETTABUP 	3 0 0	; _ENV "require"
+	11	[7]	LOADK    	4 3	; "StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateUtils"
+	12	[7]	CALL     	3 2 2	; 1 in 1 out
+	13	[10]	LOADI    	4 10
+	14	[11]	LOADI    	5 3
+	15	[13]	GETFIELD 	6 2 4	; "RegionOrder"
+	16	[14]	NEWTABLE 	7 0 4	; 4
+	17	[14]	EXTRAARG 	0
+	18	[14]	LOADK    	8 5	; "HotUpdateUrl"
+	19	[14]	LOADK    	9 6	; "ServerUrl"
+	20	[14]	LOADK    	10 7	; "AnnouncementUrl"
+	21	[14]	LOADK    	11 8	; "GachaRecordUrl"
+	22	[14]	SETLIST  	7 4 0
+	23	[15]	SETFIELD 	0 9 10k	; "InvalidAreaReason" "invalid hot-update area"
+	24	[17]	NEWTABLE 	8 2 0	; 0
+	25	[17]	EXTRAARG 	0
+	26	[18]	SETFIELD 	8 12 13k	; "Configuration" 1
+	27	[19]	SETFIELD 	8 14 15k	; "Network" 2
+	28	[20]	SETFIELD 	0 11 8	; "ErrorKind"
+	29	[50]	CLOSURE  	8 0	; 00000224359f6e30
+	30	[56]	CLOSURE  	9 1	; 00000224359f7bb0
+	31	[52]	SETFIELD 	0 16 9	; "OnConstruct"
+	32	[62]	CLOSURE  	9 2	; 00000224359f7cb0
+	33	[59]	SETFIELD 	0 17 9	; "Invalidate"
+	34	[67]	CLOSURE  	9 3	; 00000224359f7d40
+	35	[64]	SETFIELD 	0 18 9	; "Reset"
+	36	[71]	CLOSURE  	9 4	; 00000224359f7dd0
+	37	[69]	SETFIELD 	0 19 9	; "CanRetry"
+	38	[80]	CLOSURE  	9 5	; 00000224359f7e80
+	39	[73]	SETFIELD 	0 20 9	; "Pause"
+	40	[86]	CLOSURE  	9 6	; 00000224359f7f10
+	41	[82]	SETFIELD 	0 21 9	; "Resume"
+	42	[131]	CLOSURE  	9 7	; 00000224359f7fc0
+	43	[95]	SETFIELD 	0 22 9	; "Request"
+	44	[209]	CLOSURE  	9 8	; 00000224359f4cf0
+	45	[138]	SETFIELD 	0 23 9	; "HandleResponse"
+	46	[211]	RETURN   	0 2 1	; 1 out
+	47	[211]	RETURN   	9 1 1	; 0 out
+constants (24) for 00000224359f5820:
+	0	S	"require"
+	1	S	"Util/Json/dkjson"
+	2	S	"Global/GlobalSystem/VersionSystem/RegionUtil"
+	3	S	"StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateUtils"
+	4	S	"RegionOrder"
+	5	S	"HotUpdateUrl"
+	6	S	"ServerUrl"
+	7	S	"AnnouncementUrl"
+	8	S	"GachaRecordUrl"
+	9	S	"InvalidAreaReason"
+	10	S	"invalid hot-update area"
+	11	S	"ErrorKind"
+	12	S	"Configuration"
+	13	I	1
+	14	S	"Network"
+	15	I	2
+	16	S	"OnConstruct"
+	17	S	"Invalidate"
+	18	S	"Reset"
+	19	S	"CanRetry"
+	20	S	"Pause"
+	21	S	"Resume"
+	22	S	"Request"
+	23	S	"HandleResponse"
+locals (9) for 00000224359f5820:
+	0	lt_ClientUrlBootstrap	4	48
+	1	json	7	48
+	2	RegionUtil	10	48
+	3	Utils	13	48
+	4	RequestTimeoutSeconds	14	48
+	5	MaxAttempts	15	48
+	6	RequiredUrlRegions	16	48
+	7	RequiredUrlTypes	23	48
+	8	ParseRegionUrls	30	48
+upvalues (1) for 00000224359f5820:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_ClientUrlBootstrap.lua:23,50> (114 instructions at 00000224359f6e30)
+2 params, 17 slots, 2 upvalues, 18 locals, 21 constants, 0 functions
+	1	[24]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[24]	MOVE     	3 1
+	3	[24]	CALL     	2 2 2	; 1 in 1 out
+	4	[24]	EQK      	2 1 0	; "table"
+	5	[24]	JMP      	10	; to 16
+	6	[24]	GETTABUP 	2 0 0	; _ENV "type"
+	7	[24]	GETFIELD 	3 1 2	; "urls"
+	8	[24]	CALL     	2 2 2	; 1 in 1 out
+	9	[24]	EQK      	2 1 0	; "table"
+	10	[24]	JMP      	5	; to 16
+	11	[24]	GETTABUP 	2 0 0	; _ENV "type"
+	12	[24]	GETFIELD 	3 1 3	; "worlds"
+	13	[24]	CALL     	2 2 2	; 1 in 1 out
+	14	[24]	EQK      	2 1 1	; "table"
+	15	[24]	JMP      	5	; to 21
+	16	[25]	LOADNIL  	2 0	; 1 out
+	17	[25]	LOADK    	3 4	; "missing region or worlds: "
+	18	[25]	MOVE     	4 0
+	19	[25]	CONCAT   	3 2
+	20	[25]	RETURN   	2 3 0	; 2 out
+	21	[28]	GETFIELD 	2 1 3	; "worlds"
+	22	[29]	GETTABUP 	3 0 5	; _ENV "getmetatable"
+	23	[29]	MOVE     	4 2
+	24	[29]	CALL     	3 2 2	; 1 in 1 out
+	25	[30]	GETTABUP 	4 0 0	; _ENV "type"
+	26	[30]	MOVE     	5 3
+	27	[30]	CALL     	4 2 2	; 1 in 1 out
+	28	[30]	EQK      	4 1 0	; "table"
+	29	[30]	JMP      	3	; to 33
+	30	[30]	GETFIELD 	4 3 6	; "__jsontype"
+	31	[30]	EQK      	4 7 1	; "array"
+	32	[30]	JMP      	5	; to 38
+	33	[31]	LOADNIL  	4 0	; 1 out
+	34	[31]	LOADK    	5 8	; "invalid worlds array: "
+	35	[31]	MOVE     	6 0
+	36	[31]	CONCAT   	5 2
+	37	[31]	RETURN   	4 3 0	; 2 out
+	38	[33]	GETTABUP 	4 0 9	; _ENV "ipairs"
+	39	[33]	MOVE     	5 2
+	40	[33]	CALL     	4 2 5	; 1 in 4 out
+	41	[33]	TFORPREP 	4 38	; to 80
+	42	[35]	GETTABUP 	10 0 0	; _ENV "type"
+	43	[35]	MOVE     	11 9
+	44	[35]	CALL     	10 2 2	; 1 in 1 out
+	45	[35]	EQK      	10 1 0	; "table"
+	46	[35]	JMP      	24	; to 71
+	47	[35]	GETTABUP 	10 0 0	; _ENV "type"
+	48	[35]	GETFIELD 	11 9 10	; "world"
+	49	[35]	CALL     	10 2 2	; 1 in 1 out
+	50	[35]	EQK      	10 11 0	; "number"
+	51	[35]	JMP      	19	; to 71
+	52	[36]	GETFIELD 	10 9 10	; "world"
+	53	[36]	LEI      	10 0 1
+	54	[36]	JMP      	16	; to 71
+	55	[36]	GETFIELD 	10 9 10	; "world"
+	56	[36]	MODK     	10 10 12	; 1
+	57	[36]	MMBINK   	10 12 9 0	; __mod 1
+	58	[36]	EQI      	10 0 0
+	59	[36]	JMP      	11	; to 71
+	60	[37]	GETTABUP 	10 0 0	; _ENV "type"
+	61	[37]	GETFIELD 	11 9 13	; "name"
+	62	[37]	CALL     	10 2 2	; 1 in 1 out
+	63	[37]	EQK      	10 14 0	; "string"
+	64	[37]	JMP      	6	; to 71
+	65	[37]	GETFIELD 	10 9 13	; "name"
+	66	[37]	SELF     	10 10 15k	; "match"
+	67	[37]	LOADK    	12 16	; "^%s*$"
+	68	[37]	CALL     	10 3 2	; 2 in 1 out
+	69	[37]	TEST     	10 0
+	70	[37]	JMP      	9	; to 80
+	71	[38]	LOADNIL  	10 0	; 1 out
+	72	[38]	LOADK    	11 17	; "invalid world: "
+	73	[38]	MOVE     	12 0
+	74	[38]	LOADK    	13 18	; "/"
+	75	[38]	GETTABUP 	14 0 19	; _ENV "tostring"
+	76	[38]	MOVE     	15 8
+	77	[38]	CALL     	14 2 2	; 1 in 1 out
+	78	[38]	CONCAT   	11 4
+	79	[38]	RETURN   	10 3 0	; 2 out
+	80	[33]	TFORCALL 	4 2
+	81	[33]	TFORLOOP 	4 40	; to 42
+	82	[40]	CLOSE    	4
+	83	[41]	NEWTABLE 	4 1 0	; 0
+	84	[41]	EXTRAARG 	0
+	85	[41]	SETFIELD 	4 3 2	; "worlds"
+	86	[42]	GETTABUP 	5 0 9	; _ENV "ipairs"
+	87	[42]	GETUPVAL 	6 1	; RequiredUrlTypes
+	88	[42]	CALL     	5 2 5	; 1 in 4 out
+	89	[42]	TFORPREP 	5 20	; to 110
+	90	[43]	GETFIELD 	11 1 2	; "urls"
+	91	[43]	GETTABLE 	11 11 10
+	92	[44]	GETTABUP 	12 0 0	; _ENV "type"
+	93	[44]	MOVE     	13 11
+	94	[44]	CALL     	12 2 2	; 1 in 1 out
+	95	[44]	EQK      	12 14 0	; "string"
+	96	[44]	JMP      	5	; to 102
+	97	[44]	SELF     	12 11 15k	; "match"
+	98	[44]	LOADK    	14 16	; "^%s*$"
+	99	[44]	CALL     	12 3 2	; 2 in 1 out
+	100	[44]	TEST     	12 0
+	101	[44]	JMP      	7	; to 109
+	102	[45]	LOADNIL  	12 0	; 1 out
+	103	[45]	LOADK    	13 20	; "missing URL: "
+	104	[45]	MOVE     	14 0
+	105	[45]	LOADK    	15 18	; "/"
+	106	[45]	MOVE     	16 10
+	107	[45]	CONCAT   	13 4
+	108	[45]	RETURN   	12 3 0	; 2 out
+	109	[47]	SETTABLE 	4 10 11
+	110	[42]	TFORCALL 	5 2
+	111	[42]	TFORLOOP 	5 22	; to 90
+	112	[48]	CLOSE    	5
+	113	[49]	RETURN   	4 2 0	; 1 out
+	114	[50]	RETURN   	5 1 0	; 0 out
+constants (21) for 00000224359f6e30:
+	0	S	"type"
+	1	S	"table"
+	2	S	"urls"
+	3	S	"worlds"
+	4	S	"missing region or worlds: "
+	5	S	"getmetatable"
+	6	S	"__jsontype"
+	7	S	"array"
+	8	S	"invalid worlds array: "
+	9	S	"ipairs"
+	10	S	"world"
+	11	S	"number"
+	12	I	1
+	13	S	"name"
+	14	S	"string"
+	15	S	"match"
+	16	S	"^%s*$"
+	17	S	"invalid world: "
+	18	S	"/"
+	19	S	"tostring"
+	20	S	"missing URL: "
+locals (18) for 00000224359f6e30:
+	0	region	1	115
+	1	entry	1	115
+	2	worlds	22	115
+	3	worldsMeta	25	115
+	4	(for state)	41	82
+	5	(for state)	41	82
+	6	(for state)	41	82
+	7	(for state)	41	82
+	8	index	42	80
+	9	worldInfo	42	80
+	10	urls	86	115
+	11	(for state)	89	112
+	12	(for state)	89	112
+	13	(for state)	89	112
+	14	(for state)	89	112
+	15	_	90	110
+	16	urlType	90	110
+	17	value	92	110
+upvalues (2) for 00000224359f6e30:
+	0	_ENV	0	0
+	1	RequiredUrlTypes	1	7
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_ClientUrlBootstrap.lua:52,56> (4 instructions at 00000224359f7bb0)
+1 param, 2 slots, 0 upvalues, 1 local, 6 constants, 0 functions
+	1	[53]	SETFIELD 	0 0 1k	; "RequestCount" 0
+	2	[54]	SETFIELD 	0 2 3k	; "RequestUUID" nil
+	3	[55]	SETFIELD 	0 4 5k	; "Paused" false
+	4	[56]	RETURN0  	
+constants (6) for 00000224359f7bb0:
+	0	S	"RequestCount"
+	1	I	0
+	2	S	"RequestUUID"
+	3	N	nil
+	4	S	"Paused"
+	5	B	false
+locals (1) for 00000224359f7bb0:
+	0	self	1	5
+upvalues (0) for 00000224359f7bb0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_ClientUrlBootstrap.lua:59,62> (3 instructions at 00000224359f7cb0)
+1 param, 2 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[60]	SETFIELD 	0 0 1k	; "RequestUUID" nil
+	2	[61]	SETFIELD 	0 2 3k	; "Paused" false
+	3	[62]	RETURN0  	
+constants (4) for 00000224359f7cb0:
+	0	S	"RequestUUID"
+	1	N	nil
+	2	S	"Paused"
+	3	B	false
+locals (1) for 00000224359f7cb0:
+	0	self	1	4
+upvalues (0) for 00000224359f7cb0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_ClientUrlBootstrap.lua:64,67> (4 instructions at 00000224359f7d40)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[65]	SELF     	1 0 0k	; "Invalidate"
+	2	[65]	CALL     	1 2 1	; 1 in 0 out
+	3	[66]	SETFIELD 	0 1 2k	; "RequestCount" 0
+	4	[67]	RETURN0  	
+constants (3) for 00000224359f7d40:
+	0	S	"Invalidate"
+	1	S	"RequestCount"
+	2	I	0
+locals (1) for 00000224359f7d40:
+	0	self	1	5
+upvalues (0) for 00000224359f7d40:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_ClientUrlBootstrap.lua:69,71> (8 instructions at 00000224359f7dd0)
+1 param, 3 slots, 1 upvalue, 1 local, 1 constant, 0 functions
+	1	[70]	GETFIELD 	1 0 0	; "RequestCount"
+	2	[70]	GETUPVAL 	2 0	; MaxAttempts
+	3	[70]	LT       	1 2 1
+	4	[70]	JMP      	1	; to 6
+	5	[70]	LFALSESKIP	1
+	6	[70]	LOADTRUE 	1
+	7	[70]	RETURN1  	1
+	8	[71]	RETURN0  	
+constants (1) for 00000224359f7dd0:
+	0	S	"RequestCount"
+locals (1) for 00000224359f7dd0:
+	0	self	1	9
+upvalues (1) for 00000224359f7dd0:
+	0	MaxAttempts	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_ClientUrlBootstrap.lua:73,80> (11 instructions at 00000224359f7e80)
+1 param, 3 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[74]	GETFIELD 	1 0 0	; "RequestUUID"
+	2	[74]	TEST     	1 1
+	3	[74]	JMP      	2	; to 6
+	4	[75]	LOADFALSE	1
+	5	[75]	RETURN1  	1
+	6	[77]	SELF     	1 0 1k	; "Invalidate"
+	7	[77]	CALL     	1 2 1	; 1 in 0 out
+	8	[78]	SETFIELD 	0 2 3k	; "Paused" true
+	9	[79]	LOADTRUE 	1
+	10	[79]	RETURN1  	1
+	11	[80]	RETURN0  	
+constants (4) for 00000224359f7e80:
+	0	S	"RequestUUID"
+	1	S	"Invalidate"
+	2	S	"Paused"
+	3	B	true
+locals (1) for 00000224359f7e80:
+	0	self	1	12
+upvalues (0) for 00000224359f7e80:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_ClientUrlBootstrap.lua:82,86> (4 instructions at 00000224359f7f10)
+1 param, 2 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[83]	GETFIELD 	1 0 0	; "Paused"
+	2	[84]	SETFIELD 	0 0 1k	; "Paused" false
+	3	[85]	RETURN1  	1
+	4	[86]	RETURN0  	
+constants (2) for 00000224359f7f10:
+	0	S	"Paused"
+	1	B	false
+locals (2) for 00000224359f7f10:
+	0	self	1	5
+	1	wasPaused	2	5
+upvalues (0) for 00000224359f7f10:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_ClientUrlBootstrap.lua:95,131> (142 instructions at 00000224359f7fc0)
+5 params, 21 slots, 3 upvalues, 13 locals, 43 constants, 0 functions
+	1	[96]	GETFIELD 	5 0 0	; "RequestCount"
+	2	[96]	ADDI     	5 5 1
+	3	[96]	MMBINI   	5 1 6 0	; __add
+	4	[96]	SETFIELD 	0 0 5	; "RequestCount"
+	5	[97]	SETFIELD 	0 1 2k	; "RequestUUID" nil
+	6	[99]	GETTABUP 	5 0 3	; _ENV "type"
+	7	[99]	MOVE     	6 3
+	8	[99]	CALL     	5 2 2	; 1 in 1 out
+	9	[99]	EQK      	5 4 0	; "string"
+	10	[99]	JMP      	4	; to 15
+	11	[99]	SELF     	5 3 5k	; "match"
+	12	[99]	LOADK    	7 6	; "^(%d+%.%d+%.%d+)%.%d+$"
+	13	[99]	CALL     	5 3 2	; 2 in 1 out
+	14	[99]	JMP      	2	; to 17
+	15	[99]	LFALSESKIP	5
+	16	[99]	LOADTRUE 	5
+	17	[100]	TEST     	5 1
+	18	[100]	JMP      	9	; to 28
+	19	[101]	GETFIELD 	6 0 7	; "ErrorKind"
+	20	[101]	GETFIELD 	6 6 8	; "Configuration"
+	21	[101]	LOADK    	7 9	; "invalid config version"
+	22	[101]	NEWTABLE 	8 1 0	; 0
+	23	[101]	EXTRAARG 	0
+	24	[101]	GETFIELD 	9 0 11	; "ErrorCodes"
+	25	[101]	GETFIELD 	9 9 12	; "ClientUrlConfigInvalid"
+	26	[101]	SETFIELD 	8 10 9	; "error_code"
+	27	[101]	RETURN   	6 4 0	; 3 out
+	28	[103]	GETTABUP 	6 0 13	; _ENV "_SP"
+	29	[103]	GETFIELD 	6 6 14	; "CPPUtil"
+	30	[103]	GETFIELD 	6 6 15	; "GetClientUrlQueryUrl"
+	31	[103]	MOVE     	7 2
+	32	[103]	CALL     	6 2 3	; 1 in 2 out
+	33	[104]	TEST     	6 1
+	34	[104]	JMP      	9	; to 44
+	35	[105]	GETFIELD 	8 0 7	; "ErrorKind"
+	36	[105]	GETFIELD 	8 8 8	; "Configuration"
+	37	[105]	MOVE     	9 7
+	38	[105]	NEWTABLE 	10 1 0	; 0
+	39	[105]	EXTRAARG 	0
+	40	[105]	GETFIELD 	11 0 11	; "ErrorCodes"
+	41	[105]	GETFIELD 	11 11 12	; "ClientUrlConfigInvalid"
+	42	[105]	SETFIELD 	10 10 11	; "error_code"
+	43	[105]	RETURN   	8 4 0	; 3 out
+	44	[107]	MOVE     	8 5
+	45	[107]	LOADK    	9 16	; ".0"
+	46	[107]	CONCAT   	8 2
+	47	[107]	EQ       	3 8 1
+	48	[107]	JMP      	10	; to 59
+	49	[108]	GETTABUP 	8 0 13	; _ENV "_SP"
+	50	[108]	GETFIELD 	8 8 17	; "Logger"
+	51	[108]	GETFIELD 	8 8 18	; "LogWarn"
+	52	[108]	LOADK    	9 19	; "lt_ClientUrlBootstrap:Request config version last part is not 0: %s"
+	53	[108]	MOVE     	10 3
+	54	[108]	CALL     	8 3 1	; 2 in 0 out
+	55	[109]	MOVE     	8 5
+	56	[109]	LOADK    	9 16	; ".0"
+	57	[109]	CONCAT   	8 2
+	58	[109]	MOVE     	3 8
+	59	[112]	SELF     	8 3 5k	; "match"
+	60	[112]	LOADK    	10 20	; "^(%d+%.%d+)%."
+	61	[112]	CALL     	8 3 2	; 2 in 1 out
+	62	[114]	GETTABUP 	9 1 21	; json "decode"
+	63	[114]	GETTABUP 	10 0 22	; _ENV "UE"
+	64	[114]	GETFIELD 	10 10 23	; "FTrackLibrary"
+	65	[114]	GETFIELD 	10 10 24	; "GetCommonInfo"
+	66	[114]	CALL     	10 1 0	; 0 in all out
+	67	[114]	CALL     	9 0 2	; all in 1 out
+	68	[115]	GETTABUP 	10 0 3	; _ENV "type"
+	69	[115]	MOVE     	11 9
+	70	[115]	CALL     	10 2 2	; 1 in 1 out
+	71	[115]	EQK      	10 25 0	; "table"
+	72	[115]	JMP      	2	; to 75
+	73	[115]	GETFIELD 	10 9 26	; "user_platform"
+	74	[115]	JMP      	2	; to 77
+	75	[115]	LFALSESKIP	10
+	76	[115]	LOADTRUE 	10
+	77	[116]	GETTABUP 	11 0 3	; _ENV "type"
+	78	[116]	MOVE     	12 10
+	79	[116]	CALL     	11 2 2	; 1 in 1 out
+	80	[116]	EQK      	11 4 0	; "string"
+	81	[116]	JMP      	2	; to 84
+	82	[116]	TEST     	10 1
+	83	[116]	JMP      	1	; to 85
+	84	[116]	LOADK    	10 27	; ""
+	85	[118]	GETTABUP 	11 0 4	; _ENV "string"
+	86	[118]	GETFIELD 	11 11 28	; "format"
+	87	[118]	LOADK    	12 29	; "%s?branch=%s&tag=%s&plat=%s&env=%s&ver=%s&region=%s&platform=%s"
+	88	[119]	MOVE     	13 6
+	89	[119]	MOVE     	14 8
+	90	[119]	MOVE     	15 2
+	91	[119]	MOVE     	16 1
+	92	[119]	MOVE     	17 2
+	93	[119]	MOVE     	18 3
+	94	[119]	MOVE     	19 4
+	95	[119]	MOVE     	20 10
+	96	[118]	CALL     	11 10 2	; 9 in 1 out
+	97	[121]	GETTABUP 	12 0 13	; _ENV "_SP"
+	98	[121]	GETFIELD 	12 12 14	; "CPPUtil"
+	99	[121]	GETFIELD 	12 12 30	; "IsEarlyAccess"
+	100	[121]	CALL     	12 1 2	; 0 in 1 out
+	101	[121]	TEST     	12 0
+	102	[121]	JMP      	4	; to 107
+	103	[122]	MOVE     	12 11
+	104	[122]	LOADK    	13 31	; "&EA=1"
+	105	[122]	CONCAT   	12 2
+	106	[122]	MOVE     	11 12
+	107	[124]	GETTABUP 	12 0 22	; _ENV "UE"
+	108	[124]	GETFIELD 	12 12 32	; "UHttpExt"
+	109	[124]	GETFIELD 	12 12 33	; "Get"
+	110	[124]	CALL     	12 1 2	; 0 in 1 out
+	111	[124]	SELF     	12 12 34k	; "SendRequest"
+	112	[124]	MOVE     	14 11
+	113	[124]	GETUPVAL 	15 2	; RequestTimeoutSeconds
+	114	[124]	CALL     	12 4 2	; 3 in 1 out
+	115	[125]	GETTABUP 	13 0 13	; _ENV "_SP"
+	116	[125]	GETFIELD 	13 13 17	; "Logger"
+	117	[125]	GETFIELD 	13 13 35	; "Log"
+	118	[125]	LOADK    	14 36	; "lt_ClientUrlBootstrap:Request UUID:"
+	119	[125]	GETTABUP 	15 0 37	; _ENV "tostring"
+	120	[125]	MOVE     	16 12
+	121	[125]	CALL     	15 2 2	; 1 in 1 out
+	122	[125]	LOADK    	16 38	; ", attempt:"
+	123	[125]	GETFIELD 	17 0 0	; "RequestCount"
+	124	[125]	LOADK    	18 39	; ", Url:"
+	125	[125]	MOVE     	19 11
+	126	[125]	CONCAT   	14 6
+	127	[125]	CALL     	13 2 1	; 1 in 0 out
+	128	[126]	LTI      	12 0 0
+	129	[126]	JMP      	9	; to 139
+	130	[127]	GETFIELD 	13 0 7	; "ErrorKind"
+	131	[127]	GETFIELD 	13 13 40	; "Network"
+	132	[127]	LOADK    	14 41	; "request could not be started"
+	133	[127]	NEWTABLE 	15 1 0	; 0
+	134	[127]	EXTRAARG 	0
+	135	[127]	GETFIELD 	16 0 11	; "ErrorCodes"
+	136	[127]	GETFIELD 	16 16 42	; "ClientUrlRequestFailed"
+	137	[127]	SETFIELD 	15 10 16	; "error_code"
+	138	[127]	RETURN   	13 4 0	; 3 out
+	139	[129]	SETFIELD 	0 1 12	; "RequestUUID"
+	140	[130]	LOADNIL  	13 0	; 1 out
+	141	[130]	RETURN1  	13
+	142	[131]	RETURN0  	
+constants (43) for 00000224359f7fc0:
+	0	S	"RequestCount"
+	1	S	"RequestUUID"
+	2	N	nil
+	3	S	"type"
+	4	S	"string"
+	5	S	"match"
+	6	S	"^(%d+%.%d+%.%d+)%.%d+$"
+	7	S	"ErrorKind"
+	8	S	"Configuration"
+	9	S	"invalid config version"
+	10	S	"error_code"
+	11	S	"ErrorCodes"
+	12	S	"ClientUrlConfigInvalid"
+	13	S	"_SP"
+	14	S	"CPPUtil"
+	15	S	"GetClientUrlQueryUrl"
+	16	S	".0"
+	17	S	"Logger"
+	18	S	"LogWarn"
+	19	S	"lt_ClientUrlBootstrap:Request config version last part is not 0: %s"
+	20	S	"^(%d+%.%d+)%."
+	21	S	"decode"
+	22	S	"UE"
+	23	S	"FTrackLibrary"
+	24	S	"GetCommonInfo"
+	25	S	"table"
+	26	S	"user_platform"
+	27	S	""
+	28	S	"format"
+	29	S	"%s?branch=%s&tag=%s&plat=%s&env=%s&ver=%s&region=%s&platform=%s"
+	30	S	"IsEarlyAccess"
+	31	S	"&EA=1"
+	32	S	"UHttpExt"
+	33	S	"Get"
+	34	S	"SendRequest"
+	35	S	"Log"
+	36	S	"lt_ClientUrlBootstrap:Request UUID:"
+	37	S	"tostring"
+	38	S	", attempt:"
+	39	S	", Url:"
+	40	S	"Network"
+	41	S	"request could not be started"
+	42	S	"ClientUrlRequestFailed"
+locals (13) for 00000224359f7fc0:
+	0	self	1	143
+	1	plat	1	143
+	2	env	1	143
+	3	packageVersion	1	143
+	4	region	1	143
+	5	versionPrefix	17	143
+	6	endpoint	33	143
+	7	endpointReason	33	143
+	8	branch	62	143
+	9	commonInfo	68	143
+	10	userPlatform	77	143
+	11	url	97	143
+	12	uuid	115	143
+upvalues (3) for 00000224359f7fc0:
+	0	_ENV	0	0
+	1	json	1	1
+	2	RequestTimeoutSeconds	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_ClientUrlBootstrap.lua:138,209> (274 instructions at 00000224359f4cf0)
+2 params, 25 slots, 6 upvalues, 21 locals, 56 constants, 0 functions
+	1	[139]	GETFIELD 	2 0 0	; "RequestUUID"
+	2	[139]	EQ       	1 2 1
+	3	[139]	JMP      	2	; to 6
+	4	[140]	LOADFALSE	2
+	5	[140]	RETURN   	2 2 0	; 1 out
+	6	[142]	SETFIELD 	0 0 1k	; "RequestUUID" nil
+	7	[143]	NEWTABLE 	2 1 0	; 0
+	8	[143]	EXTRAARG 	0
+	9	[143]	GETFIELD 	3 0 3	; "ErrorCodes"
+	10	[143]	GETFIELD 	3 3 4	; "ClientUrlRequestFailed"
+	11	[143]	SETFIELD 	2 2 3	; "error_code"
+	12	[144]	GETTABUP 	3 0 5	; _ENV "UE"
+	13	[144]	GETFIELD 	3 3 6	; "UHttpExt"
+	14	[144]	GETFIELD 	3 3 7	; "Get"
+	15	[144]	CALL     	3 1 2	; 0 in 1 out
+	16	[145]	SELF     	4 3 8k	; "GetState"
+	17	[145]	MOVE     	6 1
+	18	[145]	CALL     	4 3 2	; 2 in 1 out
+	19	[145]	GETTABUP 	5 0 5	; _ENV "UE"
+	20	[145]	GETFIELD 	5 5 9	; "EHttpState"
+	21	[145]	GETFIELD 	5 5 10	; "Succeeded"
+	22	[145]	EQ       	4 5 1
+	23	[145]	JMP      	7	; to 31
+	24	[146]	LOADTRUE 	4
+	25	[146]	LOADNIL  	5 0	; 1 out
+	26	[146]	LOADK    	6 11	; "network error"
+	27	[146]	GETFIELD 	7 0 12	; "ErrorKind"
+	28	[146]	GETFIELD 	7 7 13	; "Network"
+	29	[146]	MOVE     	8 2
+	30	[146]	RETURN   	4 6 0	; 5 out
+	31	[149]	GETTABUP 	4 1 14	; json "decode"
+	32	[149]	SELF     	5 3 15k	; "GetResponseContent"
+	33	[149]	MOVE     	7 1
+	34	[149]	CALL     	5 3 2	; 2 in 1 out
+	35	[149]	LOADI    	6 1
+	36	[149]	GETTABUP 	7 1 16	; json "null"
+	37	[149]	CALL     	4 4 2	; 3 in 1 out
+	38	[150]	GETTABUP 	5 2 17	; Utils "GetVersionResponseTrackData"
+	39	[150]	MOVE     	6 4
+	40	[150]	CALL     	5 2 2	; 1 in 1 out
+	41	[150]	MOVE     	2 5
+	42	[151]	GETFIELD 	5 2 18	; "raw_error_code"
+	43	[151]	TEST     	5 1
+	44	[151]	JMP      	2	; to 47
+	45	[151]	GETFIELD 	5 0 3	; "ErrorCodes"
+	46	[151]	GETFIELD 	5 5 19	; "ClientUrlResponseInvalid"
+	47	[151]	SETFIELD 	2 2 5	; "error_code"
+	48	[152]	GETTABUP 	5 0 20	; _ENV "type"
+	49	[152]	MOVE     	6 4
+	50	[152]	CALL     	5 2 2	; 1 in 1 out
+	51	[152]	EQK      	5 21 0	; "table"
+	52	[152]	JMP      	3	; to 56
+	53	[152]	GETFIELD 	5 4 22	; "ReqResult"
+	54	[152]	EQK      	5 23 1	; "OK"
+	55	[152]	JMP      	6	; to 62
+	56	[153]	LOADTRUE 	5
+	57	[153]	LOADNIL  	6 0	; 1 out
+	58	[153]	LOADK    	7 24	; "invalid response"
+	59	[153]	LOADNIL  	8 0	; 1 out
+	60	[153]	MOVE     	9 2
+	61	[153]	RETURN   	5 6 0	; 5 out
+	62	[155]	GETFIELD 	5 4 25	; "Data"
+	63	[156]	GETTABUP 	6 0 20	; _ENV "type"
+	64	[156]	MOVE     	7 5
+	65	[156]	CALL     	6 2 2	; 1 in 1 out
+	66	[156]	EQK      	6 21 0	; "table"
+	67	[156]	JMP      	5	; to 73
+	68	[156]	GETTABUP 	6 0 20	; _ENV "type"
+	69	[156]	GETFIELD 	7 5 26	; "audit"
+	70	[156]	CALL     	6 2 2	; 1 in 1 out
+	71	[156]	EQK      	6 27 1	; "boolean"
+	72	[156]	JMP      	7	; to 80
+	73	[157]	LOADTRUE 	6
+	74	[157]	LOADNIL  	7 0	; 1 out
+	75	[157]	LOADK    	8 28	; "invalid response Data or audit"
+	76	[157]	GETFIELD 	9 0 12	; "ErrorKind"
+	77	[157]	GETFIELD 	9 9 29	; "Configuration"
+	78	[157]	MOVE     	10 2
+	79	[157]	RETURN   	6 6 0	; 5 out
+	80	[159]	GETTABUP 	6 0 30	; _ENV "_SP"
+	81	[159]	GETFIELD 	6 6 31	; "CPPUtil"
+	82	[159]	GETFIELD 	6 6 32	; "IsCNRegion"
+	83	[159]	CALL     	6 1 2	; 0 in 1 out
+	84	[160]	GETTABUP 	7 0 30	; _ENV "_SP"
+	85	[160]	GETFIELD 	7 7 31	; "CPPUtil"
+	86	[160]	GETFIELD 	7 7 33	; "IsInternalPackage"
+	87	[160]	CALL     	7 1 2	; 0 in 1 out
+	88	[161]	GETFIELD 	8 5 34	; "area"
+	89	[162]	GETTABUP 	9 0 35	; _ENV "rawequal"
+	90	[162]	MOVE     	10 8
+	91	[162]	GETTABUP 	11 1 16	; json "null"
+	92	[162]	CALL     	9 3 2	; 2 in 1 out
+	93	[162]	TEST     	9 1
+	94	[162]	JMP      	7	; to 102
+	95	[162]	TEST     	6 0
+	96	[162]	JMP      	6	; to 103
+	97	[162]	GETTABUP 	9 0 20	; _ENV "type"
+	98	[162]	MOVE     	10 8
+	99	[162]	CALL     	9 2 2	; 1 in 1 out
+	100	[162]	EQK      	9 36 1	; "string"
+	101	[162]	JMP      	1	; to 103
+	102	[163]	LOADNIL  	8 0	; 1 out
+	103	[166]	GETFIELD 	9 5 26	; "audit"
+	104	[166]	TEST     	9 0
+	105	[166]	JMP      	6	; to 112
+	106	[166]	EQK      	8 1 1	; nil
+	107	[166]	JMP      	3	; to 111
+	108	[166]	EQK      	8 37 1	; ""
+	109	[166]	JMP      	1	; to 111
+	110	[166]	LFALSESKIP	9
+	111	[166]	LOADTRUE 	9
+	112	[167]	GETFIELD 	10 2 18	; "raw_error_code"
+	113	[167]	TEST     	10 1
+	114	[167]	JMP      	2	; to 117
+	115	[167]	GETFIELD 	10 0 3	; "ErrorCodes"
+	116	[167]	GETFIELD 	10 10 38	; "ClientUrlRegionInvalid"
+	117	[167]	SETFIELD 	2 2 10	; "error_code"
+	118	[168]	TEST     	6 1
+	119	[168]	JMP      	28	; to 148
+	120	[168]	EQK      	8 39 0	; "CN"
+	121	[168]	JMP      	2	; to 124
+	122	[168]	TEST     	7 0
+	123	[168]	JMP      	8	; to 132
+	124	[168]	TEST     	9 1
+	125	[168]	JMP      	22	; to 148
+	126	[168]	GETUPVAL 	10 3	; RegionUtil
+	127	[168]	SELF     	10 10 40k	; "CheckRegionValid"
+	128	[168]	MOVE     	12 8
+	129	[168]	CALL     	10 3 2	; 2 in 1 out
+	130	[168]	TEST     	10 1
+	131	[168]	JMP      	16	; to 148
+	132	[169]	GETTABUP 	10 0 30	; _ENV "_SP"
+	133	[169]	GETFIELD 	10 10 41	; "Logger"
+	134	[169]	GETFIELD 	10 10 42	; "LogError"
+	135	[169]	LOADK    	11 43	; "lt_ClientUrlBootstrap: invalid overseas hot-update area: "
+	136	[169]	GETTABUP 	12 0 44	; _ENV "tostring"
+	137	[169]	MOVE     	13 8
+	138	[169]	CALL     	12 2 2	; 1 in 1 out
+	139	[169]	CONCAT   	11 2
+	140	[169]	CALL     	10 2 1	; 1 in 0 out
+	141	[170]	LOADTRUE 	10
+	142	[170]	LOADNIL  	11 0	; 1 out
+	143	[170]	GETFIELD 	12 0 45	; "InvalidAreaReason"
+	144	[170]	GETFIELD 	13 0 12	; "ErrorKind"
+	145	[170]	GETFIELD 	13 13 29	; "Configuration"
+	146	[170]	MOVE     	14 2
+	147	[170]	RETURN   	10 6 0	; 5 out
+	148	[172]	GETFIELD 	10 2 18	; "raw_error_code"
+	149	[172]	TEST     	10 1
+	150	[172]	JMP      	2	; to 153
+	151	[172]	GETFIELD 	10 0 3	; "ErrorCodes"
+	152	[172]	GETFIELD 	10 10 46	; "ClientUrlConfigInvalid"
+	153	[172]	SETFIELD 	2 2 10	; "error_code"
+	154	[173]	GETTABUP 	10 0 20	; _ENV "type"
+	155	[173]	GETFIELD 	11 5 47	; "urls"
+	156	[173]	CALL     	10 2 2	; 1 in 1 out
+	157	[173]	EQK      	10 21 1	; "table"
+	158	[173]	JMP      	7	; to 166
+	159	[174]	LOADTRUE 	10
+	160	[174]	LOADNIL  	11 0	; 1 out
+	161	[174]	LOADK    	12 48	; "invalid urls"
+	162	[174]	GETFIELD 	13 0 12	; "ErrorKind"
+	163	[174]	GETFIELD 	13 13 29	; "Configuration"
+	164	[174]	MOVE     	14 2
+	165	[174]	RETURN   	10 6 0	; 5 out
+	166	[176]	NEWTABLE 	10 0 0	; 0
+	167	[176]	EXTRAARG 	0
+	168	[177]	GETTABUP 	11 0 49	; _ENV "ipairs"
+	169	[177]	GETUPVAL 	12 4	; RequiredUrlRegions
+	170	[177]	CALL     	11 2 5	; 1 in 4 out
+	171	[177]	TFORPREP 	11 18	; to 190
+	172	[178]	GETFIELD 	17 5 47	; "urls"
+	173	[178]	GETTABLE 	17 17 16
+	174	[179]	EQK      	17 1 1	; nil
+	175	[179]	JMP      	14	; to 190
+	176	[180]	GETUPVAL 	18 5	; ParseRegionUrls
+	177	[180]	MOVE     	19 16
+	178	[180]	MOVE     	20 17
+	179	[180]	CALL     	18 3 3	; 2 in 2 out
+	180	[181]	TEST     	18 1
+	181	[181]	JMP      	7	; to 189
+	182	[182]	LOADTRUE 	20
+	183	[182]	LOADNIL  	21 0	; 1 out
+	184	[182]	MOVE     	22 19
+	185	[182]	GETFIELD 	23 0 12	; "ErrorKind"
+	186	[182]	GETFIELD 	23 23 29	; "Configuration"
+	187	[182]	MOVE     	24 2
+	188	[182]	RETURN   	20 6 0	; 5 out
+	189	[184]	SETTABLE 	10 16 18
+	190	[177]	TFORCALL 	11 2
+	191	[177]	TFORLOOP 	11 20	; to 172
+	192	[186]	CLOSE    	11
+	193	[190]	TEST     	6 1
+	194	[190]	JMP      	29	; to 224
+	195	[190]	GETFIELD 	11 5 26	; "audit"
+	196	[190]	TEST     	11 0
+	197	[190]	JMP      	26	; to 224
+	198	[190]	EQK      	8 39 1	; "CN"
+	199	[190]	JMP      	24	; to 224
+	200	[190]	GETTABLE 	11 10 8
+	201	[190]	EQK      	11 1 0	; nil
+	202	[190]	JMP      	21	; to 224
+	203	[191]	GETUPVAL 	11 3	; RegionUtil
+	204	[191]	SELF     	11 11 50k	; "ResolveUserRegion"
+	205	[191]	MOVE     	13 8
+	206	[191]	MOVE     	14 10
+	207	[191]	CALL     	11 4 2	; 3 in 1 out
+	208	[192]	EQ       	11 8 1
+	209	[192]	JMP      	13	; to 223
+	210	[193]	GETTABUP 	12 0 30	; _ENV "_SP"
+	211	[193]	GETFIELD 	12 12 41	; "Logger"
+	212	[193]	GETFIELD 	12 12 51	; "LogWarn"
+	213	[193]	LOADK    	13 52	; "lt_ClientUrlBootstrap: audit area fallback: "
+	214	[193]	GETTABUP 	14 0 44	; _ENV "tostring"
+	215	[193]	MOVE     	15 8
+	216	[193]	CALL     	14 2 2	; 1 in 1 out
+	217	[193]	LOADK    	15 53	; " -> "
+	218	[193]	GETTABUP 	16 0 44	; _ENV "tostring"
+	219	[193]	MOVE     	17 11
+	220	[193]	CALL     	16 2 2	; 1 in 1 out
+	221	[193]	CONCAT   	13 4
+	222	[193]	CALL     	12 2 1	; 1 in 0 out
+	223	[195]	MOVE     	8 11
+	224	[198]	TEST     	6 1
+	225	[198]	JMP      	25	; to 251
+	226	[198]	GETTABLE 	11 10 8
+	227	[198]	EQK      	11 1 0	; nil
+	228	[198]	JMP      	22	; to 251
+	229	[199]	GETTABUP 	11 0 30	; _ENV "_SP"
+	230	[199]	GETFIELD 	11 11 41	; "Logger"
+	231	[199]	GETFIELD 	11 11 42	; "LogError"
+	232	[199]	LOADK    	12 54	; "lt_ClientUrlBootstrap: hot-update area not delivered: "
+	233	[199]	GETTABUP 	13 0 44	; _ENV "tostring"
+	234	[199]	MOVE     	14 8
+	235	[199]	CALL     	13 2 2	; 1 in 1 out
+	236	[199]	CONCAT   	12 2
+	237	[199]	CALL     	11 2 1	; 1 in 0 out
+	238	[200]	GETFIELD 	11 2 18	; "raw_error_code"
+	239	[200]	TEST     	11 1
+	240	[200]	JMP      	2	; to 243
+	241	[200]	GETFIELD 	11 0 3	; "ErrorCodes"
+	242	[200]	GETFIELD 	11 11 38	; "ClientUrlRegionInvalid"
+	243	[200]	SETFIELD 	2 2 11	; "error_code"
+	244	[201]	LOADTRUE 	11
+	245	[201]	LOADNIL  	12 0	; 1 out
+	246	[201]	GETFIELD 	13 0 45	; "InvalidAreaReason"
+	247	[201]	GETFIELD 	14 0 12	; "ErrorKind"
+	248	[201]	GETFIELD 	14 14 29	; "Configuration"
+	249	[201]	MOVE     	15 2
+	250	[201]	RETURN   	11 6 0	; 5 out
+	251	[204]	TEST     	6 0
+	252	[204]	JMP      	10	; to 263
+	253	[204]	GETFIELD 	11 10 39	; "CN"
+	254	[204]	EQK      	11 1 0	; nil
+	255	[204]	JMP      	7	; to 263
+	256	[205]	LOADTRUE 	11
+	257	[205]	LOADNIL  	12 0	; 1 out
+	258	[205]	LOADK    	13 55	; "no available URL region for package"
+	259	[205]	GETFIELD 	14 0 12	; "ErrorKind"
+	260	[205]	GETFIELD 	14 14 29	; "Configuration"
+	261	[205]	MOVE     	15 2
+	262	[205]	RETURN   	11 6 0	; 5 out
+	263	[207]	SETFIELD 	2 2 1k	; "error_code" nil
+	264	[208]	LOADTRUE 	11
+	265	[208]	NEWTABLE 	12 3 0	; 0
+	266	[208]	EXTRAARG 	0
+	267	[208]	GETFIELD 	13 5 26	; "audit"
+	268	[208]	SETFIELD 	12 26 13	; "audit"
+	269	[208]	SETFIELD 	12 34 8	; "area"
+	270	[208]	SETFIELD 	12 47 10	; "urls"
+	271	[208]	LOADNIL  	13 1	; 2 out
+	272	[208]	MOVE     	15 2
+	273	[208]	RETURN   	11 6 0	; 5 out
+	274	[209]	RETURN   	11 1 0	; 0 out
+constants (56) for 00000224359f4cf0:
+	0	S	"RequestUUID"
+	1	N	nil
+	2	S	"error_code"
+	3	S	"ErrorCodes"
+	4	S	"ClientUrlRequestFailed"
+	5	S	"UE"
+	6	S	"UHttpExt"
+	7	S	"Get"
+	8	S	"GetState"
+	9	S	"EHttpState"
+	10	S	"Succeeded"
+	11	S	"network error"
+	12	S	"ErrorKind"
+	13	S	"Network"
+	14	S	"decode"
+	15	S	"GetResponseContent"
+	16	S	"null"
+	17	S	"GetVersionResponseTrackData"
+	18	S	"raw_error_code"
+	19	S	"ClientUrlResponseInvalid"
+	20	S	"type"
+	21	S	"table"
+	22	S	"ReqResult"
+	23	S	"OK"
+	24	S	"invalid response"
+	25	S	"Data"
+	26	S	"audit"
+	27	S	"boolean"
+	28	S	"invalid response Data or audit"
+	29	S	"Configuration"
+	30	S	"_SP"
+	31	S	"CPPUtil"
+	32	S	"IsCNRegion"
+	33	S	"IsInternalPackage"
+	34	S	"area"
+	35	S	"rawequal"
+	36	S	"string"
+	37	S	""
+	38	S	"ClientUrlRegionInvalid"
+	39	S	"CN"
+	40	S	"CheckRegionValid"
+	41	S	"Logger"
+	42	S	"LogError"
+	43	S	"lt_ClientUrlBootstrap: invalid overseas hot-update area: "
+	44	S	"tostring"
+	45	S	"InvalidAreaReason"
+	46	S	"ClientUrlConfigInvalid"
+	47	S	"urls"
+	48	S	"invalid urls"
+	49	S	"ipairs"
+	50	S	"ResolveUserRegion"
+	51	S	"LogWarn"
+	52	S	"lt_ClientUrlBootstrap: audit area fallback: "
+	53	S	" -> "
+	54	S	"lt_ClientUrlBootstrap: hot-update area not delivered: "
+	55	S	"no available URL region for package"
+locals (21) for 00000224359f4cf0:
+	0	self	1	275
+	1	UUID	1	275
+	2	errorInfo	12	275
+	3	httpExt	16	275
+	4	response	38	275
+	5	data	63	275
+	6	isCN	84	275
+	7	isInternal	88	275
+	8	area	89	275
+	9	auditAreaMissing	112	275
+	10	urlMap	168	275
+	11	(for state)	171	192
+	12	(for state)	171	192
+	13	(for state)	171	192
+	14	(for state)	171	192
+	15	_	172	190
+	16	region	172	190
+	17	entry	174	190
+	18	urls	180	190
+	19	reason	180	190
+	20	resolvedArea	208	224
+upvalues (6) for 00000224359f4cf0:
+	0	_ENV	0	0
+	1	json	1	1
+	2	Utils	1	3
+	3	RegionUtil	1	2
+	4	RequiredUrlRegions	1	6
+	5	ParseRegionUrls	1	8

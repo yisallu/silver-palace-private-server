@@ -1,0 +1,43 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameDefines.lua:0,0> (24 instructions at 0000028e6ea76d70)
+0+ params, 4 slots, 1 upvalue, 1 local, 11 constants, 0 functions
+	1	[1]	VARARGPREP	0
+	2	[3]	NEWTABLE 	0 0 0	; 0
+	3	[3]	EXTRAARG 	0
+	4	[8]	NEWTABLE 	1 2 0	; 0
+	5	[8]	EXTRAARG 	0
+	6	[10]	SETFIELD 	1 1 1k	; "VersionCheck" "VersionCheck"
+	7	[12]	SETFIELD 	1 2 2k	; "PakKey" "PakKey"
+	8	[13]	SETFIELD 	0 0 1	; "StepName"
+	9	[17]	NEWTABLE 	1 0 2	; 2
+	10	[17]	EXTRAARG 	0
+	11	[18]	GETFIELD 	2 0 0	; "StepName"
+	12	[18]	GETFIELD 	2 2 1	; "VersionCheck"
+	13	[19]	GETFIELD 	3 0 0	; "StepName"
+	14	[20]	GETFIELD 	3 3 2	; "PakKey"
+	15	[20]	SETLIST  	1 2 0
+	16	[20]	SETFIELD 	0 3 1	; "StepOrder"
+	17	[27]	SETFIELD 	0 4 5k	; "PakKeyWaitTimeoutSec" 10
+	18	[34]	NEWTABLE 	1 2 0	; 0
+	19	[34]	EXTRAARG 	0
+	20	[36]	SETFIELD 	1 7 8k	; "PakKeyIncomplete" 1010000118
+	21	[38]	SETFIELD 	1 9 10k	; "Disconnected" 1010000120
+	22	[39]	SETFIELD 	0 6 1	; "TextId"
+	23	[43]	RETURN   	0 2 1	; 1 out
+	24	[43]	RETURN   	1 1 1	; 0 out
+constants (11) for 0000028e6ea76d70:
+	0	S	"StepName"
+	1	S	"VersionCheck"
+	2	S	"PakKey"
+	3	S	"StepOrder"
+	4	S	"PakKeyWaitTimeoutSec"
+	5	I	10
+	6	S	"TextId"
+	7	S	"PakKeyIncomplete"
+	8	I	1010000118
+	9	S	"Disconnected"
+	10	I	1010000120
+locals (1) for 0000028e6ea76d70:
+	0	EnterGameDefines	4	25
+upvalues (1) for 0000028e6ea76d70:
+	0	_ENV	1	0

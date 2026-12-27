@@ -1,0 +1,5125 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:0,0> (174 instructions at 000001ea8f8f6860)
+0+ params, 11 slots, 1 upvalue, 9 locals, 75 constants, 64 functions
+	1	[1]	VARARGPREP	0
+	2	[18]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[18]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[18]	LOADK    	1 2	; "Global/GlobalSystem/GlobalSystemBase"
+	5	[18]	CALL     	0 2 2	; 1 in 1 out
+	6	[19]	GETTABUP 	1 0 4	; _ENV "require"
+	7	[19]	LOADK    	2 5	; "Global/GlobalSystem/DataManager/DataManagerConfig"
+	8	[19]	CALL     	1 2 2	; 1 in 1 out
+	9	[19]	SETFIELD 	0 3 1	; "DataManagerConfig"
+	10	[20]	GETTABUP 	1 0 4	; _ENV "require"
+	11	[20]	LOADK    	2 7	; "Global/GlobalSystem/DataManager/DataEnumTypeConfig"
+	12	[20]	CALL     	1 2 2	; 1 in 1 out
+	13	[20]	SETFIELD 	0 6 1	; "DataEnumTypeConfig"
+	14	[21]	GETTABUP 	1 0 4	; _ENV "require"
+	15	[21]	LOADK    	2 9	; "Global/GlobalSystem/DataManager/DataTableFallback"
+	16	[21]	CALL     	1 2 2	; 1 in 1 out
+	17	[21]	SETFIELD 	0 8 1	; "DataTableFallback"
+	18	[22]	GETTABUP 	1 0 4	; _ENV "require"
+	19	[22]	LOADK    	2 10	; "Util/Json/dkjson"
+	20	[22]	CALL     	1 2 2	; 1 in 1 out
+	21	[74]	CLOSURE  	2 0	; 000001ea8f8fba50
+	22	[26]	SETFIELD 	0 11 2	; "OnInitialize"
+	23	[77]	CLOSURE  	2 1	; 000001ea8f8f5be0
+	24	[76]	SETFIELD 	0 12 2	; "OnPostInitialize"
+	25	[116]	CLOSURE  	2 2	; 000001ea8f8f5c70
+	26	[79]	SETFIELD 	0 13 2	; "OnUnInitialize"
+	27	[141]	CLOSURE  	2 3	; 000001ea8f8f5eb0
+	28	[118]	SETFIELD 	0 14 2	; "OnFastCoreTick"
+	29	[163]	CLOSURE  	2 4	; 000001ea8f8fd310
+	30	[148]	SETFIELD 	0 15 2	; "OnVersionUpdateFinished"
+	31	[187]	CLOSURE  	2 5	; 000001ea8f8fd570
+	32	[166]	SETFIELD 	0 16 2	; "OnVersionLoadFinished"
+	33	[193]	CLOSURE  	2 6	; 000001ea8f8fd9a0
+	34	[189]	SETFIELD 	0 17 2	; "OnAllPakMounted"
+	35	[208]	CLOSURE  	2 7	; 000001ea8f8fdb20
+	36	[196]	SETFIELD 	0 18 2	; "InitDataFilesVersion"
+	37	[228]	CLOSURE  	2 8	; 000001ea8f8fe3b0
+	38	[210]	SETFIELD 	0 19 2	; "InitDataFilesVersion_Internal"
+	39	[256]	CLOSURE  	2 9	; 000001ea8f8fe290
+	40	[231]	SETFIELD 	0 20 2	; "InitPatchVersion"
+	41	[302]	CLOSURE  	2 10	; 000001ea8f8fdf30
+	42	[259]	SETFIELD 	0 21 2	; "OnMainModuleSwitched"
+	43	[338]	CLOSURE  	2 11	; 000001ea8f8fe680
+	44	[309]	SETFIELD 	0 22 2	; "SortVersions"
+	45	[349]	CLOSURE  	2 12	; 000001ea8f8fe170
+	46	[341]	SETFIELD 	0 23 2	; "GetLastFolderName"
+	47	[366]	CLOSURE  	2 13	; 000001ea8f8fec20
+	48	[360]	SETFIELD 	0 24 2	; "CreateReverseLookupTable"
+	49	[382]	CLOSURE  	2 14	; 000001ea8f8fe4d0
+	50	[373]	SETFIELD 	0 25 2	; "CreateEnumNameList"
+	51	[398]	CLOSURE  	2 15	; 000001ea8f8fe200
+	52	[389]	SETFIELD 	0 26 2	; "CreateEnumValueList"
+	53	[428]	CLOSURE  	2 16	; 000001ea8f8fe0e0
+	54	[405]	SETFIELD 	0 27 2	; "IsValidEnumValue"
+	55	[450]	CLOSURE  	2 17	; 000001ea8f8fe5f0
+	56	[434]	SETFIELD 	0 28 2	; "InitProtoc"
+	57	[457]	CLOSURE  	2 18	; 000001ea8f8fe560
+	58	[452]	SETFIELD 	0 29 2	; "unknown_import"
+	59	[465]	CLOSURE  	2 19	; 000001ea8f8feb90
+	60	[459]	SETFIELD 	0 30 2	; "unknown_type"
+	61	[485]	CLOSURE  	2 20	; 000001ea8f8fdea0
+	62	[472]	SETFIELD 	0 31 2	; "PopLoadingTableByLoadId"
+	63	[650]	CLOSURE  	2 21	; 000001ea8f8fe950
+	64	[488]	SETFIELD 	0 32 2	; "HandleDBFile"
+	65	[667]	CLOSURE  	2 22	; 000001ea8f8fe440
+	66	[655]	SETFIELD 	0 33 2	; "FinalizeAsyncTable"
+	67	[699]	CLOSURE  	2 23	; 000001ea8f8fecb0
+	68	[674]	SETFIELD 	0 34 2	; "DBLoadDone"
+	69	[704]	CLOSURE  	2 24	; 000001ea8f8fe830
+	70	[702]	SETFIELD 	0 35 2	; "CanLoadTable"
+	71	[723]	CLOSURE  	2 25	; 000001ea8f8fed40
+	72	[707]	SETFIELD 	0 36 2	; "OnTableLoaded"
+	73	[736]	CLOSURE  	2 26	; 000001ea8f8fdfc0
+	74	[726]	SETFIELD 	0 37 2	; "BindCallBack"
+	75	[831]	CLOSURE  	2 27	; 000001ea8f8fe8c0
+	76	[744]	SETFIELD 	0 38 2	; "LoadTableInternal"
+	77	[877]	CLOSURE  	2 28	; 000001ea8f8fe9e0
+	78	[836]	SETFIELD 	0 39 2	; "SyncLoadTable"
+	79	[924]	CLOSURE  	2 29	; 000001ea8f8fea70
+	80	[884]	SETFIELD 	0 40 2	; "MergeAndCacheTable"
+	81	[947]	CLOSURE  	2 30	; 000001ea8f8feb00
+	82	[934]	SETFIELD 	0 41 2	; "GetConstTableResult"
+	83	[949]	GETTABUP 	2 0 42	; _ENV "setmetatable"
+	84	[949]	NEWTABLE 	3 0 0	; 0
+	85	[949]	EXTRAARG 	0
+	86	[949]	NEWTABLE 	4 1 0	; 0
+	87	[949]	EXTRAARG 	0
+	88	[949]	SETFIELD 	4 43 44k	; "__mode" "k"
+	89	[949]	CALL     	2 3 2	; 2 in 1 out
+	90	[950]	GETTABUP 	3 0 42	; _ENV "setmetatable"
+	91	[950]	NEWTABLE 	4 0 0	; 0
+	92	[950]	EXTRAARG 	0
+	93	[950]	NEWTABLE 	5 1 0	; 0
+	94	[950]	EXTRAARG 	0
+	95	[950]	SETFIELD 	5 43 44k	; "__mode" "k"
+	96	[950]	CALL     	3 3 2	; 2 in 1 out
+	97	[967]	CLOSURE  	4 31	; 000001ea8f907150
+	98	[969]	NEWTABLE 	5 3 0	; 0
+	99	[969]	EXTRAARG 	0
+	100	[975]	CLOSURE  	6 32	; 000001ea8f9063d0
+	101	[975]	SETFIELD 	5 45 6	; "__index"
+	102	[978]	CLOSURE  	6 33	; 000001ea8f9064f0
+	103	[978]	SETFIELD 	5 46 6	; "__len"
+	104	[981]	CLOSURE  	6 34	; 000001ea8f907660
+	105	[981]	SETFIELD 	5 47 6	; "__pairs"
+	106	[984]	CLOSURE  	6 35	; 000001ea8f9062b0
+	107	[984]	SETFIELD 	5 48 6	; "__newindex"
+	108	[1009]	CLOSURE  	6 36	; 000001ea8f906b20
+	109	[1081]	CLOSURE  	7 37	; 000001ea8f906d60
+	110	[1018]	SETFIELD 	0 49 7	; "BiToTable"
+	111	[1086]	NEWTABLE 	7 1 0	; 0
+	112	[1086]	EXTRAARG 	0
+	113	[1086]	SETFIELD 	7 50 51k	; "__metatable" false
+	114	[1090]	CLOSURE  	8 38	; 000001ea8f906340
+	115	[1090]	SETFIELD 	7 52 8	; "__const_cast"
+	116	[1098]	CLOSURE  	8 39	; 000001ea8f907270
+	117	[1098]	SETFIELD 	7 45 8	; "__index"
+	118	[1102]	CLOSURE  	8 40	; 000001ea8f906df0
+	119	[1102]	SETFIELD 	7 48 8	; "__newindex"
+	120	[1106]	CLOSURE  	8 41	; 000001ea8f9076f0
+	121	[1106]	SETFIELD 	7 47 8	; "__pairs"
+	122	[1110]	CLOSURE  	8 42	; 000001ea8f906cd0
+	123	[1110]	SETFIELD 	7 53 8	; "__ipairs"
+	124	[1114]	CLOSURE  	8 43	; 000001ea8f907a50
+	125	[1114]	SETFIELD 	7 46 8	; "__len"
+	126	[1116]	GETTABUP 	8 0 54	; _ENV "setmetatable"
+	127	[1116]	NEWTABLE 	9 0 0	; 0
+	128	[1116]	EXTRAARG 	0
+	129	[1116]	NEWTABLE 	10 1 0	; 0
+	130	[1116]	EXTRAARG 	0
+	131	[1116]	SETFIELD 	10 43 44k	; "__mode" "k"
+	132	[1116]	CALL     	8 3 2	; 2 in 1 out
+	133	[1150]	CLOSURE  	9 44	; 000001ea8f905da0
+	134	[1123]	SETFIELD 	0 55 9	; "MakeDeepConstInner"
+	135	[1158]	CLOSURE  	9 45	; 000001ea8f9066a0
+	136	[1156]	SETFIELD 	0 56 9	; "MakeDeepConst"
+	137	[1195]	CLOSURE  	9 46	; 000001ea8f907ae0
+	138	[1168]	SETFIELD 	0 57 9	; "IsConstTable"
+	139	[1329]	CLOSURE  	9 47	; 000001ea8f905f50
+	140	[1202]	SETFIELD 	0 58 9	; "DecodeMessage"
+	141	[1370]	CLOSURE  	9 48	; 000001ea8f906460
+	142	[1334]	SETFIELD 	0 59 9	; "GetTableMsgSync"
+	143	[1379]	CLOSURE  	9 49	; 000001ea8f907030
+	144	[1377]	SETFIELD 	0 60 9	; "GetEditorTableMsg"
+	145	[1406]	CLOSURE  	9 50	; 000001ea8f906580
+	146	[1391]	SETFIELD 	0 61 9	; "CoverMessageByID"
+	147	[1434]	CLOSURE  	9 51	; 000001ea8f907780
+	148	[1414]	SETFIELD 	0 62 9	; "MergeMessageByID"
+	149	[1486]	CLOSURE  	9 52	; 000001ea8f905fe0
+	150	[1443]	SETFIELD 	0 63 9	; "GetAllPatchTableMsg"
+	151	[1535]	CLOSURE  	9 53	; 000001ea8f905bf0
+	152	[1500]	SETFIELD 	0 64 9	; "GetDBPath"
+	153	[1554]	CLOSURE  	9 54	; 000001ea8f9070c0
+	154	[1544]	SETFIELD 	0 65 9	; "GetTablePairValue"
+	155	[1618]	CLOSURE  	9 55	; 000001ea8f905c80
+	156	[1563]	SETFIELD 	0 66 9	; "GetTableInternal"
+	157	[1639]	CLOSURE  	9 56	; 000001ea8f906a00
+	158	[1627]	SETFIELD 	0 67 9	; "GetTableRowByIDInternal"
+	159	[1650]	CLOSURE  	9 57	; 000001ea8f905d10
+	160	[1648]	SETFIELD 	0 68 9	; "GetTable"
+	161	[1658]	CLOSURE  	9 58	; 000001ea8f906e80
+	162	[1656]	SETFIELD 	0 69 9	; "GetTableRowByID"
+	163	[1670]	CLOSURE  	9 59	; 000001ea8f906610
+	164	[1665]	SETFIELD 	0 70 9	; "LoadTable"
+	165	[1679]	CLOSURE  	9 60	; 000001ea8f906bb0
+	166	[1675]	SETFIELD 	0 71 9	; "UnLoadTable"
+	167	[1699]	CLOSURE  	9 61	; 000001ea8f907540
+	168	[1687]	SETFIELD 	0 72 9	; "CancelLoadTable"
+	169	[1721]	CLOSURE  	9 62	; 000001ea8f906c40
+	170	[1705]	SETFIELD 	0 73 9	; "GetTableRowsForCpp"
+	171	[1734]	CLOSURE  	9 63	; 000001ea8f905ec0
+	172	[1725]	SETFIELD 	0 74 9	; "GetServerTableReader"
+	173	[1736]	RETURN   	0 2 1	; 1 out
+	174	[1736]	RETURN   	9 1 1	; 0 out
+constants (75) for 000001ea8f8f6860:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"Global/GlobalSystem/GlobalSystemBase"
+	3	S	"DataManagerConfig"
+	4	S	"require"
+	5	S	"Global/GlobalSystem/DataManager/DataManagerConfig"
+	6	S	"DataEnumTypeConfig"
+	7	S	"Global/GlobalSystem/DataManager/DataEnumTypeConfig"
+	8	S	"DataTableFallback"
+	9	S	"Global/GlobalSystem/DataManager/DataTableFallback"
+	10	S	"Util/Json/dkjson"
+	11	S	"OnInitialize"
+	12	S	"OnPostInitialize"
+	13	S	"OnUnInitialize"
+	14	S	"OnFastCoreTick"
+	15	S	"OnVersionUpdateFinished"
+	16	S	"OnVersionLoadFinished"
+	17	S	"OnAllPakMounted"
+	18	S	"InitDataFilesVersion"
+	19	S	"InitDataFilesVersion_Internal"
+	20	S	"InitPatchVersion"
+	21	S	"OnMainModuleSwitched"
+	22	S	"SortVersions"
+	23	S	"GetLastFolderName"
+	24	S	"CreateReverseLookupTable"
+	25	S	"CreateEnumNameList"
+	26	S	"CreateEnumValueList"
+	27	S	"IsValidEnumValue"
+	28	S	"InitProtoc"
+	29	S	"unknown_import"
+	30	S	"unknown_type"
+	31	S	"PopLoadingTableByLoadId"
+	32	S	"HandleDBFile"
+	33	S	"FinalizeAsyncTable"
+	34	S	"DBLoadDone"
+	35	S	"CanLoadTable"
+	36	S	"OnTableLoaded"
+	37	S	"BindCallBack"
+	38	S	"LoadTableInternal"
+	39	S	"SyncLoadTable"
+	40	S	"MergeAndCacheTable"
+	41	S	"GetConstTableResult"
+	42	S	"setmetatable"
+	43	S	"__mode"
+	44	S	"k"
+	45	S	"__index"
+	46	S	"__len"
+	47	S	"__pairs"
+	48	S	"__newindex"
+	49	S	"BiToTable"
+	50	S	"__metatable"
+	51	B	false
+	52	S	"__const_cast"
+	53	S	"__ipairs"
+	54	S	"setmetatable"
+	55	S	"MakeDeepConstInner"
+	56	S	"MakeDeepConst"
+	57	S	"IsConstTable"
+	58	S	"DecodeMessage"
+	59	S	"GetTableMsgSync"
+	60	S	"GetEditorTableMsg"
+	61	S	"CoverMessageByID"
+	62	S	"MergeMessageByID"
+	63	S	"GetAllPatchTableMsg"
+	64	S	"GetDBPath"
+	65	S	"GetTablePairValue"
+	66	S	"GetTableInternal"
+	67	S	"GetTableRowByIDInternal"
+	68	S	"GetTable"
+	69	S	"GetTableRowByID"
+	70	S	"LoadTable"
+	71	S	"UnLoadTable"
+	72	S	"CancelLoadTable"
+	73	S	"GetTableRowsForCpp"
+	74	S	"GetServerTableReader"
+locals (9) for 000001ea8f8f6860:
+	0	DataManager	6	175
+	1	json	21	175
+	2	PackedStructArrays	90	175
+	3	PackedStructTables	97	175
+	4	MaterializeStructArray	98	175
+	5	StructArrayMeta	108	175
+	6	PackStructArray	109	175
+	7	PUBLIC_METATABLE	114	175
+	8	SharedMetatables	133	175
+upvalues (1) for 000001ea8f8f6860:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:26,74> (85 instructions at 000001ea8f8fba50)
+1 param, 5 slots, 1 upvalue, 2 locals, 43 constants, 1 function
+	1	[27]	SETFIELD 	0 0 1k	; "profileName" "g_DataManager"
+	2	[29]	NEWTABLE 	1 0 0	; 0
+	3	[29]	EXTRAARG 	0
+	4	[29]	SETFIELD 	0 2 1	; "DataTableMap"
+	5	[30]	NEWTABLE 	1 0 0	; 0
+	6	[30]	EXTRAARG 	0
+	7	[30]	SETFIELD 	0 3 1	; "ConstDataTableMap"
+	8	[31]	NEWTABLE 	1 0 0	; 0
+	9	[31]	EXTRAARG 	0
+	10	[31]	SETFIELD 	0 4 1	; "LoadDic"
+	11	[32]	NEWTABLE 	1 0 0	; 0
+	12	[32]	EXTRAARG 	0
+	13	[32]	SETFIELD 	0 5 1	; "DataFilesVersion"
+	14	[33]	NEWTABLE 	1 0 0	; 0
+	15	[33]	EXTRAARG 	0
+	16	[33]	SETFIELD 	0 6 1	; "TableMessage"
+	17	[34]	NEWTABLE 	1 0 0	; 0
+	18	[34]	EXTRAARG 	0
+	19	[34]	SETFIELD 	0 7 1	; "NeedReleaseHandle"
+	20	[35]	NEWTABLE 	1 0 0	; 0
+	21	[35]	EXTRAARG 	0
+	22	[35]	SETFIELD 	0 8 1	; "LoadedPBArr"
+	23	[36]	SETFIELD 	0 9 10k	; "LoadedPBindex" 1
+	24	[37]	NEWTABLE 	1 0 0	; 0
+	25	[37]	EXTRAARG 	0
+	26	[37]	SETFIELD 	0 11 1	; "AsyncLoadTable"
+	27	[38]	SETFIELD 	0 12 13k	; "CurMainModuleType" nil
+	28	[39]	SETFIELD 	0 14 15k	; "InitPatchVersionFinished" false
+	29	[40]	NEWTABLE 	1 0 0	; 0
+	30	[40]	EXTRAARG 	0
+	31	[40]	SETFIELD 	0 16 1	; "PatchDataLoadId"
+	32	[44]	GETFIELD 	1 0 17	; "DataTableFallback"
+	33	[44]	SELF     	1 1 18k	; "Reset"
+	34	[44]	MOVE     	3 0
+	35	[44]	CALL     	1 3 1	; 2 in 0 out
+	36	[47]	NEWTABLE 	1 3 0	; 0
+	37	[47]	EXTRAARG 	0
+	38	[48]	SETFIELD 	1 20 20k	; "Client" "Client"
+	39	[49]	SETFIELD 	1 21 21k	; "Editor" "Editor"
+	40	[50]	SETFIELD 	1 22 22k	; "Server" "Server"
+	41	[51]	SETFIELD 	0 19 1	; "TableGroup"
+	42	[54]	GETTABUP 	1 0 24	; _ENV "_SP"
+	43	[54]	GETFIELD 	1 1 25	; "LuaCoreTicker"
+	44	[54]	SELF     	1 1 26k	; "RegisterLuaCoreTick_FastTick"
+	45	[54]	MOVE     	3 0
+	46	[54]	GETFIELD 	4 0 27	; "OnFastCoreTick"
+	47	[54]	CALL     	1 4 2	; 3 in 1 out
+	48	[54]	SETFIELD 	0 23 1	; "FastCoreTickHandle"
+	49	[55]	GETTABUP 	1 0 24	; _ENV "_SP"
+	50	[55]	GETFIELD 	1 1 29	; "DeclarationUtil"
+	51	[55]	GETFIELD 	1 1 30	; "LuaMultiCastDelegate"
+	52	[55]	CALL     	1 1 2	; 0 in 1 out
+	53	[55]	SETFIELD 	0 28 1	; "OnInitPatchFinished"
+	54	[56]	GETTABUP 	1 0 24	; _ENV "_SP"
+	55	[56]	GETFIELD 	1 1 32	; "VersionUpdateManager"
+	56	[56]	SELF     	1 1 33k	; "RegisterOnVersionUpdateFinished"
+	57	[56]	MOVE     	3 0
+	58	[56]	GETFIELD 	4 0 34	; "OnVersionUpdateFinished"
+	59	[56]	CALL     	1 4 2	; 3 in 1 out
+	60	[56]	SETFIELD 	0 31 1	; "DelegateHandle_VersionUpdateFinished"
+	61	[58]	GETTABUP 	1 0 24	; _ENV "_SP"
+	62	[58]	GETFIELD 	1 1 32	; "VersionUpdateManager"
+	63	[58]	SELF     	1 1 36k	; "RegisterOnAllPakMounted"
+	64	[58]	MOVE     	3 0
+	65	[58]	GETFIELD 	4 0 37	; "OnAllPakMounted"
+	66	[58]	CALL     	1 4 2	; 3 in 1 out
+	67	[58]	SETFIELD 	0 35 1	; "DelegateHandle_AllPakMounted"
+	68	[62]	NEWTABLE 	1 1 0	; 0
+	69	[62]	EXTRAARG 	0
+	70	[63]	NEWTABLE 	2 0 0	; 0
+	71	[63]	EXTRAARG 	0
+	72	[63]	SETFIELD 	1 39 2	; "TableType"
+	73	[64]	SETFIELD 	0 38 1	; "DBConfig"
+	74	[65]	NEWTABLE 	1 1 0	; 0
+	75	[65]	EXTRAARG 	0
+	76	[68]	CLOSURE  	2 0	; 000001ea8f8f5b50
+	77	[68]	SETFIELD 	1 40 2	; "__index"
+	78	[70]	GETTABUP 	2 0 41	; _ENV "setmetatable"
+	79	[70]	GETFIELD 	3 0 38	; "DBConfig"
+	80	[70]	GETFIELD 	3 3 39	; "TableType"
+	81	[70]	MOVE     	4 1
+	82	[70]	CALL     	2 3 1	; 2 in 0 out
+	83	[73]	SELF     	2 0 42k	; "InitProtoc"
+	84	[73]	CALL     	2 2 1	; 1 in 0 out
+	85	[74]	RETURN0  	
+constants (43) for 000001ea8f8fba50:
+	0	S	"profileName"
+	1	S	"g_DataManager"
+	2	S	"DataTableMap"
+	3	S	"ConstDataTableMap"
+	4	S	"LoadDic"
+	5	S	"DataFilesVersion"
+	6	S	"TableMessage"
+	7	S	"NeedReleaseHandle"
+	8	S	"LoadedPBArr"
+	9	S	"LoadedPBindex"
+	10	I	1
+	11	S	"AsyncLoadTable"
+	12	S	"CurMainModuleType"
+	13	N	nil
+	14	S	"InitPatchVersionFinished"
+	15	B	false
+	16	S	"PatchDataLoadId"
+	17	S	"DataTableFallback"
+	18	S	"Reset"
+	19	S	"TableGroup"
+	20	S	"Client"
+	21	S	"Editor"
+	22	S	"Server"
+	23	S	"FastCoreTickHandle"
+	24	S	"_SP"
+	25	S	"LuaCoreTicker"
+	26	S	"RegisterLuaCoreTick_FastTick"
+	27	S	"OnFastCoreTick"
+	28	S	"OnInitPatchFinished"
+	29	S	"DeclarationUtil"
+	30	S	"LuaMultiCastDelegate"
+	31	S	"DelegateHandle_VersionUpdateFinished"
+	32	S	"VersionUpdateManager"
+	33	S	"RegisterOnVersionUpdateFinished"
+	34	S	"OnVersionUpdateFinished"
+	35	S	"DelegateHandle_AllPakMounted"
+	36	S	"RegisterOnAllPakMounted"
+	37	S	"OnAllPakMounted"
+	38	S	"DBConfig"
+	39	S	"TableType"
+	40	S	"__index"
+	41	S	"setmetatable"
+	42	S	"InitProtoc"
+locals (2) for 000001ea8f8fba50:
+	0	self	1	86
+	1	dbconfig_mt	78	86
+upvalues (1) for 000001ea8f8fba50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:66,68> (2 instructions at 000001ea8f8f5b50)
+2 params, 2 slots, 0 upvalues, 2 locals, 0 constants, 0 functions
+	1	[67]	RETURN1  	1
+	2	[68]	RETURN0  	
+constants (0) for 000001ea8f8f5b50:
+locals (2) for 000001ea8f8f5b50:
+	0	t	1	3
+	1	k	1	3
+upvalues (0) for 000001ea8f8f5b50:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:76,77> (1 instruction at 000001ea8f8f5be0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[77]	RETURN0  	
+constants (0) for 000001ea8f8f5be0:
+locals (1) for 000001ea8f8f5be0:
+	0	self	1	2
+upvalues (0) for 000001ea8f8f5be0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:79,116> (74 instructions at 000001ea8f8f5c70)
+1 param, 9 slots, 1 upvalue, 7 locals, 23 constants, 0 functions
+	1	[80]	GETFIELD 	1 0 0	; "ServerTableReader"
+	2	[80]	EQK      	1 1 1	; nil
+	3	[80]	JMP      	4	; to 8
+	4	[81]	GETFIELD 	1 0 0	; "ServerTableReader"
+	5	[81]	SELF     	1 1 2k	; "Dispose"
+	6	[81]	CALL     	1 2 1	; 1 in 0 out
+	7	[82]	SETFIELD 	0 0 1k	; "ServerTableReader" nil
+	8	[85]	GETTABUP 	1 0 3	; _ENV "pairs"
+	9	[85]	GETFIELD 	2 0 4	; "AsyncLoadTable"
+	10	[85]	CALL     	1 2 5	; 1 in 4 out
+	11	[85]	TFORPREP 	1 2	; to 14
+	12	[86]	SELF     	7 6 5k	; "RemoveAll"
+	13	[86]	CALL     	7 2 1	; 1 in 0 out
+	14	[85]	TFORCALL 	1 2
+	15	[85]	TFORLOOP 	1 4	; to 12
+	16	[87]	CLOSE    	1
+	17	[88]	NEWTABLE 	1 0 0	; 0
+	18	[88]	EXTRAARG 	0
+	19	[88]	SETFIELD 	0 4 1	; "AsyncLoadTable"
+	20	[90]	GETFIELD 	1 0 6	; "OnInitPatchFinished"
+	21	[90]	EQK      	1 1 1	; nil
+	22	[90]	JMP      	4	; to 27
+	23	[91]	GETFIELD 	1 0 6	; "OnInitPatchFinished"
+	24	[91]	SELF     	1 1 5k	; "RemoveAll"
+	25	[91]	CALL     	1 2 1	; 1 in 0 out
+	26	[92]	SETFIELD 	0 6 1k	; "OnInitPatchFinished" nil
+	27	[95]	NEWTABLE 	1 0 0	; 0
+	28	[95]	EXTRAARG 	0
+	29	[95]	SETFIELD 	0 7 1	; "LoadDic"
+	30	[96]	NEWTABLE 	1 0 0	; 0
+	31	[96]	EXTRAARG 	0
+	32	[96]	SETFIELD 	0 8 1	; "LoadedPBArr"
+	33	[97]	GETFIELD 	1 0 9	; "DataTableFallback"
+	34	[97]	SELF     	1 1 10k	; "Reset"
+	35	[97]	MOVE     	3 0
+	36	[97]	CALL     	1 3 1	; 2 in 0 out
+	37	[98]	SETFIELD 	0 11 12k	; "InitPatchVersionFinished" false
+	38	[100]	GETFIELD 	1 0 13	; "FastCoreTickHandle"
+	39	[100]	EQK      	1 1 1	; nil
+	40	[100]	JMP      	6	; to 47
+	41	[101]	GETTABUP 	1 0 14	; _ENV "_SP"
+	42	[101]	GETFIELD 	1 1 15	; "LuaCoreTicker"
+	43	[101]	SELF     	1 1 16k	; "UnRegisterLuaCoreTick_FastTick"
+	44	[101]	GETFIELD 	3 0 13	; "FastCoreTickHandle"
+	45	[101]	CALL     	1 3 1	; 2 in 0 out
+	46	[102]	SETFIELD 	0 13 1k	; "FastCoreTickHandle" nil
+	47	[105]	GETFIELD 	1 0 17	; "DelegateHandle_VersionUpdateFinished"
+	48	[105]	TEST     	1 0
+	49	[105]	JMP      	6	; to 56
+	50	[106]	GETTABUP 	1 0 14	; _ENV "_SP"
+	51	[106]	GETFIELD 	1 1 18	; "VersionUpdateManager"
+	52	[106]	SELF     	1 1 19k	; "UnregisterOnVersionUpdateFinished"
+	53	[106]	GETFIELD 	3 0 17	; "DelegateHandle_VersionUpdateFinished"
+	54	[106]	CALL     	1 3 1	; 2 in 0 out
+	55	[107]	SETFIELD 	0 17 1k	; "DelegateHandle_VersionUpdateFinished" nil
+	56	[110]	GETFIELD 	1 0 20	; "DelegateHandle_AllPakMounted"
+	57	[110]	TEST     	1 0
+	58	[110]	JMP      	15	; to 74
+	59	[111]	GETTABUP 	1 0 14	; _ENV "_SP"
+	60	[111]	GETFIELD 	1 1 18	; "VersionUpdateManager"
+	61	[111]	EQK      	1 1 1	; nil
+	62	[111]	JMP      	10	; to 73
+	63	[111]	GETTABUP 	1 0 14	; _ENV "_SP"
+	64	[111]	GETFIELD 	1 1 18	; "VersionUpdateManager"
+	65	[111]	GETFIELD 	1 1 21	; "OnAllPakMounted"
+	66	[111]	EQK      	1 1 1	; nil
+	67	[111]	JMP      	5	; to 73
+	68	[112]	GETTABUP 	1 0 14	; _ENV "_SP"
+	69	[112]	GETFIELD 	1 1 18	; "VersionUpdateManager"
+	70	[112]	SELF     	1 1 22k	; "UnregisterOnAllPakMounted"
+	71	[112]	GETFIELD 	3 0 20	; "DelegateHandle_AllPakMounted"
+	72	[112]	CALL     	1 3 1	; 2 in 0 out
+	73	[114]	SETFIELD 	0 20 1k	; "DelegateHandle_AllPakMounted" nil
+	74	[116]	RETURN   	1 1 0	; 0 out
+constants (23) for 000001ea8f8f5c70:
+	0	S	"ServerTableReader"
+	1	N	nil
+	2	S	"Dispose"
+	3	S	"pairs"
+	4	S	"AsyncLoadTable"
+	5	S	"RemoveAll"
+	6	S	"OnInitPatchFinished"
+	7	S	"LoadDic"
+	8	S	"LoadedPBArr"
+	9	S	"DataTableFallback"
+	10	S	"Reset"
+	11	S	"InitPatchVersionFinished"
+	12	B	false
+	13	S	"FastCoreTickHandle"
+	14	S	"_SP"
+	15	S	"LuaCoreTicker"
+	16	S	"UnRegisterLuaCoreTick_FastTick"
+	17	S	"DelegateHandle_VersionUpdateFinished"
+	18	S	"VersionUpdateManager"
+	19	S	"UnregisterOnVersionUpdateFinished"
+	20	S	"DelegateHandle_AllPakMounted"
+	21	S	"OnAllPakMounted"
+	22	S	"UnregisterOnAllPakMounted"
+locals (7) for 000001ea8f8f5c70:
+	0	self	1	75
+	1	(for state)	11	16
+	2	(for state)	11	16
+	3	(for state)	11	16
+	4	(for state)	11	16
+	5	_	12	14
+	6	v	12	14
+upvalues (1) for 000001ea8f8f5c70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:118,141> (48 instructions at 000001ea8f8f5eb0)
+2 params, 11 slots, 1 upvalue, 13 locals, 11 constants, 0 functions
+	1	[122]	GETFIELD 	2 0 0	; "LoadedPBindex"
+	2	[122]	GETFIELD 	3 0 1	; "LoadedPBArr"
+	3	[122]	LEN      	3 3
+	4	[122]	LE       	2 3 0
+	5	[122]	JMP      	23	; to 29
+	6	[123]	GETTABUP 	2 0 2	; _ENV "math"
+	7	[123]	GETFIELD 	2 2 3	; "min"
+	8	[123]	GETFIELD 	3 0 0	; "LoadedPBindex"
+	9	[123]	ADDI     	3 3 1
+	10	[123]	MMBINI   	3 1 6 0	; __add
+	11	[123]	GETFIELD 	4 0 1	; "LoadedPBArr"
+	12	[123]	LEN      	4 4
+	13	[123]	CALL     	2 3 2	; 2 in 1 out
+	14	[124]	GETFIELD 	3 0 0	; "LoadedPBindex"
+	15	[124]	MOVE     	4 2
+	16	[124]	LOADI    	5 1
+	17	[124]	FORPREP  	3 7	; to 25
+	18	[125]	SELF     	7 0 4k	; "HandleDBFile"
+	19	[125]	GETFIELD 	9 0 1	; "LoadedPBArr"
+	20	[125]	GETTABLE 	9 9 6
+	21	[125]	CALL     	7 3 1	; 2 in 0 out
+	22	[126]	GETFIELD 	7 0 1	; "LoadedPBArr"
+	23	[126]	GETTABLE 	7 7 6
+	24	[126]	SETI     	7 2 5k	; nil
+	25	[124]	FORLOOP  	3 8	; to 18
+	26	[128]	ADDI     	3 2 1
+	27	[128]	MMBINI   	2 1 6 0	; __add
+	28	[128]	SETFIELD 	0 0 3	; "LoadedPBindex"
+	29	[132]	GETFIELD 	2 0 6	; "NeedReleaseHandle"
+	30	[132]	LEN      	2 2
+	31	[132]	GTI      	2 0 0
+	32	[132]	JMP      	15	; to 48
+	33	[133]	GETTABUP 	2 0 7	; _ENV "pairs"
+	34	[133]	GETFIELD 	3 0 6	; "NeedReleaseHandle"
+	35	[133]	CALL     	2 2 5	; 1 in 4 out
+	36	[133]	TFORPREP 	2 5	; to 42
+	37	[134]	GETTABUP 	8 0 8	; _ENV "_SP"
+	38	[134]	GETFIELD 	8 8 9	; "LoadManager"
+	39	[134]	SELF     	8 8 10k	; "ReleaseLoadHandle"
+	40	[134]	MOVE     	10 7
+	41	[134]	CALL     	8 3 1	; 2 in 0 out
+	42	[133]	TFORCALL 	2 2
+	43	[133]	TFORLOOP 	2 7	; to 37
+	44	[135]	CLOSE    	2
+	45	[137]	NEWTABLE 	2 0 0	; 0
+	46	[137]	EXTRAARG 	0
+	47	[137]	SETFIELD 	0 6 2	; "NeedReleaseHandle"
+	48	[141]	RETURN   	2 1 0	; 0 out
+constants (11) for 000001ea8f8f5eb0:
+	0	S	"LoadedPBindex"
+	1	S	"LoadedPBArr"
+	2	S	"math"
+	3	S	"min"
+	4	S	"HandleDBFile"
+	5	N	nil
+	6	S	"NeedReleaseHandle"
+	7	S	"pairs"
+	8	S	"_SP"
+	9	S	"LoadManager"
+	10	S	"ReleaseLoadHandle"
+locals (13) for 000001ea8f8f5eb0:
+	0	self	1	49
+	1	DeltaTime	1	49
+	2	endpos	14	29
+	3	(for state)	17	26
+	4	(for state)	17	26
+	5	(for state)	17	26
+	6	i	18	25
+	7	(for state)	36	44
+	8	(for state)	36	44
+	9	(for state)	36	44
+	10	(for state)	36	44
+	11	key	37	42
+	12	value	37	42
+upvalues (1) for 000001ea8f8f5eb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:148,163> (37 instructions at 000001ea8f8fd310)
+1 param, 5 slots, 1 upvalue, 2 locals, 18 constants, 0 functions
+	1	[149]	NEWTABLE 	1 0 0	; 0
+	2	[149]	EXTRAARG 	0
+	3	[149]	SETFIELD 	0 0 1	; "DataFilesVersion"
+	4	[151]	GETTABUP 	1 0 1	; _ENV "_SP"
+	5	[151]	GETFIELD 	1 1 2	; "CPPUtil"
+	6	[151]	GETFIELD 	1 1 3	; "GetIniInfo"
+	7	[151]	LOADK    	2 4	; "DataManager.ini"
+	8	[151]	LOADK    	3 5	; "DataManager"
+	9	[151]	LOADK    	4 6	; "DisableVersionUpdate"
+	10	[151]	CALL     	1 4 2	; 3 in 1 out
+	11	[151]	EQK      	1 7 1	; "True"
+	12	[151]	JMP      	1	; to 14
+	13	[151]	LFALSESKIP	1
+	14	[151]	LOADTRUE 	1
+	15	[152]	TEST     	1 0
+	16	[152]	JMP      	8	; to 25
+	17	[153]	GETTABUP 	2 0 1	; _ENV "_SP"
+	18	[153]	GETFIELD 	2 2 8	; "Logger"
+	19	[153]	GETFIELD 	2 2 9	; "Log"
+	20	[153]	LOADK    	3 10	; "DataManager:OnVersionUpdateFinished disableVersionUpdate"
+	21	[153]	CALL     	2 2 1	; 1 in 0 out
+	22	[155]	SELF     	2 0 11k	; "OnVersionLoadFinished"
+	23	[155]	CALL     	2 2 1	; 1 in 0 out
+	24	[155]	JMP      	8	; to 33
+	25	[157]	GETTABUP 	2 0 1	; _ENV "_SP"
+	26	[157]	GETFIELD 	2 2 8	; "Logger"
+	27	[157]	GETFIELD 	2 2 9	; "Log"
+	28	[157]	LOADK    	3 12	; "DataManager:OnVersionUpdateFinished InitPatchVersion"
+	29	[157]	CALL     	2 2 1	; 1 in 0 out
+	30	[158]	SETFIELD 	0 13 14k	; "InitPatchVersionFinished" false
+	31	[159]	SELF     	2 0 15k	; "InitPatchVersion"
+	32	[159]	CALL     	2 2 1	; 1 in 0 out
+	33	[162]	GETTABUP 	2 0 1	; _ENV "_SP"
+	34	[162]	GETFIELD 	2 2 16	; "MultiLanguageManager"
+	35	[162]	SELF     	2 2 17k	; "OnVersionUpdateFinished"
+	36	[162]	CALL     	2 2 1	; 1 in 0 out
+	37	[163]	RETURN0  	
+constants (18) for 000001ea8f8fd310:
+	0	S	"DataFilesVersion"
+	1	S	"_SP"
+	2	S	"CPPUtil"
+	3	S	"GetIniInfo"
+	4	S	"DataManager.ini"
+	5	S	"DataManager"
+	6	S	"DisableVersionUpdate"
+	7	S	"True"
+	8	S	"Logger"
+	9	S	"Log"
+	10	S	"DataManager:OnVersionUpdateFinished disableVersionUpdate"
+	11	S	"OnVersionLoadFinished"
+	12	S	"DataManager:OnVersionUpdateFinished InitPatchVersion"
+	13	S	"InitPatchVersionFinished"
+	14	B	false
+	15	S	"InitPatchVersion"
+	16	S	"MultiLanguageManager"
+	17	S	"OnVersionUpdateFinished"
+locals (2) for 000001ea8f8fd310:
+	0	self	1	38
+	1	disableVersionUpdate	15	38
+upvalues (1) for 000001ea8f8fd310:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:166,187> (57 instructions at 000001ea8f8fd570)
+1 param, 11 slots, 1 upvalue, 26 locals, 15 constants, 0 functions
+	1	[167]	SETFIELD 	0 0 1k	; "InitPatchVersionFinished" true
+	2	[170]	NEWTABLE 	1 0 0	; 0
+	3	[170]	EXTRAARG 	0
+	4	[171]	GETTABUP 	2 0 2	; _ENV "pairs"
+	5	[171]	GETFIELD 	3 0 3	; "DataTableMap"
+	6	[171]	CALL     	2 2 5	; 1 in 4 out
+	7	[171]	TFORPREP 	2 5	; to 13
+	8	[172]	GETTABUP 	8 0 4	; _ENV "table"
+	9	[172]	GETFIELD 	8 8 5	; "insert"
+	10	[172]	MOVE     	9 1
+	11	[172]	MOVE     	10 6
+	12	[172]	CALL     	8 3 1	; 2 in 0 out
+	13	[171]	TFORCALL 	2 2
+	14	[171]	TFORLOOP 	2 7	; to 8
+	15	[173]	CLOSE    	2
+	16	[174]	GETTABUP 	2 0 2	; _ENV "pairs"
+	17	[174]	GETFIELD 	3 0 6	; "ConstDataTableMap"
+	18	[174]	CALL     	2 2 5	; 1 in 4 out
+	19	[174]	TFORPREP 	2 5	; to 25
+	20	[175]	GETTABUP 	8 0 4	; _ENV "table"
+	21	[175]	GETFIELD 	8 8 5	; "insert"
+	22	[175]	MOVE     	9 1
+	23	[175]	MOVE     	10 6
+	24	[175]	CALL     	8 3 1	; 2 in 0 out
+	25	[174]	TFORCALL 	2 2
+	26	[174]	TFORLOOP 	2 7	; to 20
+	27	[176]	CLOSE    	2
+	28	[177]	GETTABUP 	2 0 2	; _ENV "pairs"
+	29	[177]	MOVE     	3 1
+	30	[177]	CALL     	2 2 5	; 1 in 4 out
+	31	[177]	TFORPREP 	2 6	; to 38
+	32	[178]	SELF     	8 0 7k	; "UnLoadTable"
+	33	[178]	MOVE     	10 7
+	34	[178]	CALL     	8 3 1	; 2 in 0 out
+	35	[179]	SELF     	8 0 8k	; "LoadTable"
+	36	[179]	MOVE     	10 7
+	37	[179]	CALL     	8 3 1	; 2 in 0 out
+	38	[177]	TFORCALL 	2 2
+	39	[177]	TFORLOOP 	2 8	; to 32
+	40	[180]	CLOSE    	2
+	41	[182]	GETTABUP 	2 0 2	; _ENV "pairs"
+	42	[182]	GETFIELD 	3 0 9	; "DataManagerConfig"
+	43	[182]	GETFIELD 	3 3 10	; "StartUpTable"
+	44	[182]	CALL     	2 2 5	; 1 in 4 out
+	45	[182]	TFORPREP 	2 5	; to 51
+	46	[183]	SELF     	8 0 8k	; "LoadTable"
+	47	[183]	GETFIELD 	10 0 11	; "DBConfig"
+	48	[183]	GETFIELD 	10 10 12	; "TableType"
+	49	[183]	GETTABLE 	10 10 7
+	50	[183]	CALL     	8 3 1	; 2 in 0 out
+	51	[182]	TFORCALL 	2 2
+	52	[182]	TFORLOOP 	2 7	; to 46
+	53	[184]	CLOSE    	2
+	54	[186]	GETFIELD 	2 0 13	; "OnInitPatchFinished"
+	55	[186]	SELF     	2 2 14k	; "Broadcast"
+	56	[186]	CALL     	2 2 1	; 1 in 0 out
+	57	[187]	RETURN   	2 1 0	; 0 out
+constants (15) for 000001ea8f8fd570:
+	0	S	"InitPatchVersionFinished"
+	1	B	true
+	2	S	"pairs"
+	3	S	"DataTableMap"
+	4	S	"table"
+	5	S	"insert"
+	6	S	"ConstDataTableMap"
+	7	S	"UnLoadTable"
+	8	S	"LoadTable"
+	9	S	"DataManagerConfig"
+	10	S	"StartUpTable"
+	11	S	"DBConfig"
+	12	S	"TableType"
+	13	S	"OnInitPatchFinished"
+	14	S	"Broadcast"
+locals (26) for 000001ea8f8fd570:
+	0	self	1	58
+	1	loaded_tables	4	58
+	2	(for state)	7	15
+	3	(for state)	7	15
+	4	(for state)	7	15
+	5	(for state)	7	15
+	6	k	8	13
+	7	_	8	13
+	8	(for state)	19	27
+	9	(for state)	19	27
+	10	(for state)	19	27
+	11	(for state)	19	27
+	12	k	20	25
+	13	_	20	25
+	14	(for state)	31	40
+	15	(for state)	31	40
+	16	(for state)	31	40
+	17	(for state)	31	40
+	18	_	32	38
+	19	v	32	38
+	20	(for state)	45	53
+	21	(for state)	45	53
+	22	(for state)	45	53
+	23	(for state)	45	53
+	24	_	46	51
+	25	value	46	51
+upvalues (1) for 000001ea8f8fd570:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:189,193> (14 instructions at 000001ea8f8fd9a0)
+1 param, 10 slots, 1 upvalue, 7 locals, 6 constants, 0 functions
+	1	[190]	GETTABUP 	1 0 0	; _ENV "pairs"
+	2	[190]	GETFIELD 	2 0 1	; "DataManagerConfig"
+	3	[190]	GETFIELD 	2 2 2	; "WorldPakTable"
+	4	[190]	CALL     	1 2 5	; 1 in 4 out
+	5	[190]	TFORPREP 	1 5	; to 11
+	6	[191]	SELF     	7 0 3k	; "LoadTable"
+	7	[191]	GETFIELD 	9 0 4	; "DBConfig"
+	8	[191]	GETFIELD 	9 9 5	; "TableType"
+	9	[191]	GETTABLE 	9 9 6
+	10	[191]	CALL     	7 3 1	; 2 in 0 out
+	11	[190]	TFORCALL 	1 2
+	12	[190]	TFORLOOP 	1 7	; to 6
+	13	[192]	CLOSE    	1
+	14	[193]	RETURN   	1 1 0	; 0 out
+constants (6) for 000001ea8f8fd9a0:
+	0	S	"pairs"
+	1	S	"DataManagerConfig"
+	2	S	"WorldPakTable"
+	3	S	"LoadTable"
+	4	S	"DBConfig"
+	5	S	"TableType"
+locals (7) for 000001ea8f8fd9a0:
+	0	self	1	15
+	1	(for state)	5	13
+	2	(for state)	5	13
+	3	(for state)	5	13
+	4	(for state)	5	13
+	5	_	6	11
+	6	value	6	11
+upvalues (1) for 000001ea8f8fd9a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:196,208> (40 instructions at 000001ea8f8fdb20)
+2 params, 14 slots, 1 upvalue, 10 locals, 19 constants, 0 functions
+	1	[197]	GETTABUP 	2 0 0	; _ENV "next"
+	2	[197]	MOVE     	3 1
+	3	[197]	CALL     	2 2 2	; 1 in 1 out
+	4	[197]	EQK      	2 1 0	; nil
+	5	[197]	JMP      	3	; to 9
+	6	[198]	SELF     	2 0 2k	; "OnVersionLoadFinished"
+	7	[198]	CALL     	2 2 1	; 1 in 0 out
+	8	[199]	RETURN   	2 1 0	; 0 out
+	9	[202]	GETTABUP 	2 0 3	; _ENV "pairs"
+	10	[202]	MOVE     	3 1
+	11	[202]	CALL     	2 2 5	; 1 in 4 out
+	12	[202]	TFORPREP 	2 22	; to 35
+	13	[203]	GETTABUP 	8 0 4	; _ENV "UE"
+	14	[203]	GETFIELD 	8 8 5	; "USPFunctionLibrary"
+	15	[203]	GETFIELD 	8 8 6	; "CombinePath_CPP"
+	16	[203]	LOADK    	9 7	; "TableData"
+	17	[203]	LOADK    	10 8	; "Binary"
+	18	[203]	LOADK    	11 9	; "Patch"
+	19	[203]	MOVE     	12 7
+	20	[203]	LOADK    	13 10	; "DataFilesVersion.json"
+	21	[203]	CALL     	8 6 2	; 5 in 1 out
+	22	[204]	GETTABUP 	9 0 11	; _ENV "_SP"
+	23	[204]	GETFIELD 	9 9 12	; "LoadManager"
+	24	[204]	SELF     	9 9 13k	; "SyncLoadFile"
+	25	[204]	MOVE     	11 8
+	26	[204]	LOADK    	12 14	; "DataManager"
+	27	[204]	GETTABUP 	13 0 11	; _ENV "_SP"
+	28	[204]	GETFIELD 	13 13 15	; "PathUtil"
+	29	[204]	GETFIELD 	13 13 16	; "DirectoryType"
+	30	[204]	GETFIELD 	13 13 17	; "Content"
+	31	[204]	CALL     	9 5 2	; 4 in 1 out
+	32	[205]	SELF     	10 0 18k	; "InitDataFilesVersion_Internal"
+	33	[205]	MOVE     	12 9
+	34	[205]	CALL     	10 3 1	; 2 in 0 out
+	35	[202]	TFORCALL 	2 2
+	36	[202]	TFORLOOP 	2 24	; to 13
+	37	[206]	CLOSE    	2
+	38	[207]	SELF     	2 0 2k	; "OnVersionLoadFinished"
+	39	[207]	CALL     	2 2 1	; 1 in 0 out
+	40	[208]	RETURN   	2 1 0	; 0 out
+constants (19) for 000001ea8f8fdb20:
+	0	S	"next"
+	1	N	nil
+	2	S	"OnVersionLoadFinished"
+	3	S	"pairs"
+	4	S	"UE"
+	5	S	"USPFunctionLibrary"
+	6	S	"CombinePath_CPP"
+	7	S	"TableData"
+	8	S	"Binary"
+	9	S	"Patch"
+	10	S	"DataFilesVersion.json"
+	11	S	"_SP"
+	12	S	"LoadManager"
+	13	S	"SyncLoadFile"
+	14	S	"DataManager"
+	15	S	"PathUtil"
+	16	S	"DirectoryType"
+	17	S	"Content"
+	18	S	"InitDataFilesVersion_Internal"
+locals (10) for 000001ea8f8fdb20:
+	0	self	1	41
+	1	versions	1	41
+	2	(for state)	12	37
+	3	(for state)	12	37
+	4	(for state)	12	37
+	5	(for state)	12	37
+	6	_	13	35
+	7	v	13	35
+	8	file_path	22	35
+	9	loadId	32	35
+upvalues (1) for 000001ea8f8fdb20:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:210,228> (56 instructions at 000001ea8f8fe3b0)
+3 params, 27 slots, 2 upvalues, 24 locals, 11 constants, 0 functions
+	1	[211]	GETTABUP 	3 0 0	; _ENV "_SP"
+	2	[211]	GETFIELD 	3 3 1	; "LoadManager"
+	3	[211]	SELF     	3 3 2k	; "GetLoadedFileWithString"
+	4	[211]	MOVE     	5 1
+	5	[211]	CALL     	3 3 2	; 2 in 1 out
+	6	[212]	GETTABUP 	4 0 3	; _ENV "table"
+	7	[212]	GETFIELD 	4 4 4	; "insert"
+	8	[212]	GETFIELD 	5 0 5	; "NeedReleaseHandle"
+	9	[212]	MOVE     	6 1
+	10	[212]	CALL     	4 3 1	; 2 in 0 out
+	11	[213]	GETTABUP 	4 1 6	; json "decode"
+	12	[213]	MOVE     	5 3
+	13	[213]	CALL     	4 2 2	; 1 in 1 out
+	14	[214]	EQK      	4 7 1	; nil
+	15	[214]	JMP      	40	; to 56
+	16	[215]	GETTABUP 	5 0 8	; _ENV "pairs"
+	17	[215]	MOVE     	6 4
+	18	[215]	CALL     	5 2 5	; 1 in 4 out
+	19	[215]	TFORPREP 	5 33	; to 53
+	20	[216]	GETTABUP 	11 0 9	; _ENV "ipairs"
+	21	[216]	MOVE     	12 10
+	22	[216]	CALL     	11 2 5	; 1 in 4 out
+	23	[216]	TFORPREP 	11 26	; to 50
+	24	[217]	GETTABUP 	17 0 8	; _ENV "pairs"
+	25	[217]	MOVE     	18 16
+	26	[217]	CALL     	17 2 5	; 1 in 4 out
+	27	[217]	TFORPREP 	17 19	; to 47
+	28	[218]	GETFIELD 	23 0 10	; "DataFilesVersion"
+	29	[218]	GETTABLE 	23 23 21
+	30	[218]	EQK      	23 7 0	; nil
+	31	[218]	JMP      	4	; to 36
+	32	[219]	GETFIELD 	23 0 10	; "DataFilesVersion"
+	33	[219]	NEWTABLE 	24 0 0	; 0
+	34	[219]	EXTRAARG 	0
+	35	[219]	SETTABLE 	23 21 24
+	36	[221]	NEWTABLE 	23 0 2	; 2
+	37	[221]	EXTRAARG 	0
+	38	[221]	MOVE     	24 9
+	39	[221]	MOVE     	25 22
+	40	[221]	SETLIST  	23 2 0
+	41	[222]	GETTABUP 	24 0 3	; _ENV "table"
+	42	[222]	GETFIELD 	24 24 4	; "insert"
+	43	[222]	GETFIELD 	25 0 10	; "DataFilesVersion"
+	44	[222]	GETTABLE 	25 25 21
+	45	[222]	MOVE     	26 23
+	46	[222]	CALL     	24 3 1	; 2 in 0 out
+	47	[217]	TFORCALL 	17 2
+	48	[217]	TFORLOOP 	17 21	; to 28
+	49	[223]	CLOSE    	17
+	50	[216]	TFORCALL 	11 2
+	51	[216]	TFORLOOP 	11 28	; to 24
+	52	[224]	CLOSE    	11
+	53	[215]	TFORCALL 	5 2
+	54	[215]	TFORLOOP 	5 35	; to 20
+	55	[225]	CLOSE    	5
+	56	[228]	RETURN   	5 1 0	; 0 out
+constants (11) for 000001ea8f8fe3b0:
+	0	S	"_SP"
+	1	S	"LoadManager"
+	2	S	"GetLoadedFileWithString"
+	3	S	"table"
+	4	S	"insert"
+	5	S	"NeedReleaseHandle"
+	6	S	"decode"
+	7	N	nil
+	8	S	"pairs"
+	9	S	"ipairs"
+	10	S	"DataFilesVersion"
+locals (24) for 000001ea8f8fe3b0:
+	0	self	1	57
+	1	loadid	1	57
+	2	data	1	57
+	3	json_info	6	57
+	4	json_data	14	57
+	5	(for state)	19	55
+	6	(for state)	19	55
+	7	(for state)	19	55
+	8	(for state)	19	55
+	9	version	20	53
+	10	items	20	53
+	11	(for state)	23	52
+	12	(for state)	23	52
+	13	(for state)	23	52
+	14	(for state)	23	52
+	15	_	24	50
+	16	item	24	50
+	17	(for state)	27	49
+	18	(for state)	27	49
+	19	(for state)	27	49
+	20	(for state)	27	49
+	21	k	28	47
+	22	v	28	47
+	23	version_info	41	47
+upvalues (2) for 000001ea8f8fe3b0:
+	0	_ENV	0	0
+	1	json	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:231,256> (86 instructions at 000001ea8f8fe290)
+1 param, 17 slots, 1 upvalue, 20 locals, 23 constants, 0 functions
+	1	[232]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[232]	GETFIELD 	1 1 1	; "UKismetSystemLibrary"
+	3	[232]	GETFIELD 	1 1 2	; "GetProjectContentDirectory"
+	4	[232]	CALL     	1 1 2	; 0 in 1 out
+	5	[233]	GETTABUP 	2 0 0	; _ENV "UE"
+	6	[233]	GETFIELD 	2 2 3	; "USPFunctionLibrary"
+	7	[233]	GETFIELD 	2 2 4	; "CombinePath_CPP"
+	8	[233]	MOVE     	3 1
+	9	[233]	LOADK    	4 5	; "TableData/Binary/Patch"
+	10	[233]	CALL     	2 3 2	; 2 in 1 out
+	11	[234]	GETTABUP 	3 0 6	; _ENV "_SP"
+	12	[234]	GETFIELD 	3 3 7	; "Logger"
+	13	[234]	GETFIELD 	3 3 8	; "Log"
+	14	[234]	LOADK    	4 9	; "DataManager:Search path: "
+	15	[234]	MOVE     	5 2
+	16	[234]	CONCAT   	4 2
+	17	[234]	CALL     	3 2 1	; 1 in 0 out
+	18	[235]	GETTABUP 	3 0 0	; _ENV "UE"
+	19	[235]	GETFIELD 	3 3 3	; "USPFunctionLibrary"
+	20	[235]	GETFIELD 	3 3 10	; "GetSubdirectories_CPP"
+	21	[235]	MOVE     	4 2
+	22	[235]	LOADFALSE	5
+	23	[235]	CALL     	3 3 2	; 2 in 1 out
+	24	[236]	GETTABUP 	4 0 6	; _ENV "_SP"
+	25	[236]	GETFIELD 	4 4 7	; "Logger"
+	26	[236]	GETFIELD 	4 4 8	; "Log"
+	27	[236]	LOADK    	5 11	; "DataManager:Sub dirs str: "
+	28	[236]	MOVE     	6 3
+	29	[236]	CONCAT   	5 2
+	30	[236]	CALL     	4 2 1	; 1 in 0 out
+	31	[237]	GETTABUP 	4 0 6	; _ENV "_SP"
+	32	[237]	GETFIELD 	4 4 12	; "SPUtil"
+	33	[237]	GETFIELD 	4 4 13	; "split"
+	34	[237]	MOVE     	5 3
+	35	[237]	LOADK    	6 14	; ";"
+	36	[237]	CALL     	4 3 2	; 2 in 1 out
+	37	[238]	NEWTABLE 	5 0 0	; 0
+	38	[238]	EXTRAARG 	0
+	39	[239]	EQK      	4 15 1	; nil
+	40	[239]	JMP      	22	; to 63
+	41	[240]	GETTABUP 	6 0 16	; _ENV "pairs"
+	42	[240]	MOVE     	7 4
+	43	[240]	CALL     	6 2 5	; 1 in 4 out
+	44	[240]	TFORPREP 	6 15	; to 60
+	45	[241]	LEN      	12 11
+	46	[241]	GTI      	12 0 0
+	47	[241]	JMP      	12	; to 60
+	48	[242]	GETTABUP 	12 0 17	; _ENV "table"
+	49	[242]	GETFIELD 	12 12 18	; "insert"
+	50	[242]	MOVE     	13 5
+	51	[242]	MOVE     	14 11
+	52	[242]	CALL     	12 3 1	; 2 in 0 out
+	53	[243]	GETTABUP 	12 0 6	; _ENV "_SP"
+	54	[243]	GETFIELD 	12 12 7	; "Logger"
+	55	[243]	GETFIELD 	12 12 8	; "Log"
+	56	[243]	LOADK    	13 19	; "DataManager:Sub dir: "
+	57	[243]	MOVE     	14 11
+	58	[243]	CONCAT   	13 2
+	59	[243]	CALL     	12 2 1	; 1 in 0 out
+	60	[240]	TFORCALL 	6 2
+	61	[240]	TFORLOOP 	6 17	; to 45
+	62	[245]	CLOSE    	6
+	63	[248]	NEWTABLE 	6 0 0	; 0
+	64	[248]	EXTRAARG 	0
+	65	[249]	GETTABUP 	7 0 20	; _ENV "ipairs"
+	66	[249]	MOVE     	8 5
+	67	[249]	CALL     	7 2 5	; 1 in 4 out
+	68	[249]	TFORPREP 	7 11	; to 80
+	69	[250]	LEN      	13 12
+	70	[250]	GTI      	13 0 0
+	71	[250]	JMP      	8	; to 80
+	72	[251]	GETFIELD 	13 0 21	; "GetLastFolderName"
+	73	[251]	MOVE     	14 12
+	74	[251]	CALL     	13 2 2	; 1 in 1 out
+	75	[252]	GETTABUP 	14 0 17	; _ENV "table"
+	76	[252]	GETFIELD 	14 14 18	; "insert"
+	77	[252]	MOVE     	15 6
+	78	[252]	MOVE     	16 13
+	79	[252]	CALL     	14 3 1	; 2 in 0 out
+	80	[249]	TFORCALL 	7 2
+	81	[249]	TFORLOOP 	7 13	; to 69
+	82	[254]	CLOSE    	7
+	83	[255]	SELF     	7 0 22k	; "InitDataFilesVersion"
+	84	[255]	MOVE     	9 6
+	85	[255]	CALL     	7 3 1	; 2 in 0 out
+	86	[256]	RETURN   	7 1 0	; 0 out
+constants (23) for 000001ea8f8fe290:
+	0	S	"UE"
+	1	S	"UKismetSystemLibrary"
+	2	S	"GetProjectContentDirectory"
+	3	S	"USPFunctionLibrary"
+	4	S	"CombinePath_CPP"
+	5	S	"TableData/Binary/Patch"
+	6	S	"_SP"
+	7	S	"Logger"
+	8	S	"Log"
+	9	S	"DataManager:Search path: "
+	10	S	"GetSubdirectories_CPP"
+	11	S	"DataManager:Sub dirs str: "
+	12	S	"SPUtil"
+	13	S	"split"
+	14	S	";"
+	15	N	nil
+	16	S	"pairs"
+	17	S	"table"
+	18	S	"insert"
+	19	S	"DataManager:Sub dir: "
+	20	S	"ipairs"
+	21	S	"GetLastFolderName"
+	22	S	"InitDataFilesVersion"
+locals (20) for 000001ea8f8fe290:
+	0	self	1	87
+	1	content_dir	5	87
+	2	path	11	87
+	3	sub_dirs_str	24	87
+	4	split_arr	37	87
+	5	sub_dirs	39	87
+	6	(for state)	44	62
+	7	(for state)	44	62
+	8	(for state)	44	62
+	9	(for state)	44	62
+	10	_	45	60
+	11	item	45	60
+	12	patch_versions	65	87
+	13	(for state)	68	82
+	14	(for state)	68	82
+	15	(for state)	68	82
+	16	(for state)	68	82
+	17	_	69	80
+	18	sub_dir	69	80
+	19	patch_version	75	80
+upvalues (1) for 000001ea8f8fe290:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:259,302> (104 instructions at 000001ea8f8fdf30)
+1 param, 15 slots, 1 upvalue, 42 locals, 12 constants, 0 functions
+	1	[260]	GETFIELD 	1 0 0	; "CurMainModuleType"
+	2	[261]	GETTABUP 	2 0 1	; _ENV "_SP"
+	3	[261]	GETFIELD 	2 2 2	; "ModuleManager"
+	4	[261]	GETFIELD 	2 2 3	; "CurrentModuleType"
+	5	[261]	SETFIELD 	0 0 2	; "CurMainModuleType"
+	6	[263]	NEWTABLE 	2 0 0	; 0
+	7	[263]	EXTRAARG 	0
+	8	[264]	GETFIELD 	3 0 4	; "DataManagerConfig"
+	9	[264]	GETTABLE 	3 3 1
+	10	[264]	EQK      	3 5 1	; nil
+	11	[264]	JMP      	9	; to 21
+	12	[265]	GETTABUP 	3 0 6	; _ENV "pairs"
+	13	[265]	GETFIELD 	4 0 4	; "DataManagerConfig"
+	14	[265]	GETTABLE 	4 4 1
+	15	[265]	CALL     	3 2 5	; 1 in 4 out
+	16	[265]	TFORPREP 	3 1	; to 18
+	17	[266]	SETTABLE 	2 8 7k	; true
+	18	[265]	TFORCALL 	3 2
+	19	[265]	TFORLOOP 	3 3	; to 17
+	20	[267]	CLOSE    	3
+	21	[270]	NEWTABLE 	3 0 0	; 0
+	22	[270]	EXTRAARG 	0
+	23	[271]	GETFIELD 	4 0 4	; "DataManagerConfig"
+	24	[271]	GETFIELD 	5 0 0	; "CurMainModuleType"
+	25	[271]	GETTABLE 	4 4 5
+	26	[271]	EQK      	4 5 1	; nil
+	27	[271]	JMP      	10	; to 38
+	28	[272]	GETTABUP 	4 0 6	; _ENV "pairs"
+	29	[272]	GETFIELD 	5 0 4	; "DataManagerConfig"
+	30	[272]	GETFIELD 	6 0 0	; "CurMainModuleType"
+	31	[272]	GETTABLE 	5 5 6
+	32	[272]	CALL     	4 2 5	; 1 in 4 out
+	33	[272]	TFORPREP 	4 1	; to 35
+	34	[273]	SETTABLE 	3 9 7k	; true
+	35	[272]	TFORCALL 	4 2
+	36	[272]	TFORLOOP 	4 3	; to 34
+	37	[274]	CLOSE    	4
+	38	[277]	NEWTABLE 	4 0 0	; 0
+	39	[277]	EXTRAARG 	0
+	40	[278]	NEWTABLE 	5 0 0	; 0
+	41	[278]	EXTRAARG 	0
+	42	[279]	GETFIELD 	6 0 4	; "DataManagerConfig"
+	43	[279]	GETTABLE 	6 6 1
+	44	[279]	EQK      	6 5 1	; nil
+	45	[279]	JMP      	16	; to 62
+	46	[280]	GETTABUP 	6 0 6	; _ENV "pairs"
+	47	[280]	GETFIELD 	7 0 4	; "DataManagerConfig"
+	48	[280]	GETTABLE 	7 7 1
+	49	[280]	CALL     	6 2 5	; 1 in 4 out
+	50	[280]	TFORPREP 	6 8	; to 59
+	51	[281]	GETTABLE 	12 3 11
+	52	[281]	TEST     	12 1
+	53	[281]	JMP      	5	; to 59
+	54	[282]	GETTABUP 	12 0 8	; _ENV "table"
+	55	[282]	GETFIELD 	12 12 9	; "insert"
+	56	[282]	MOVE     	13 5
+	57	[282]	MOVE     	14 11
+	58	[282]	CALL     	12 3 1	; 2 in 0 out
+	59	[280]	TFORCALL 	6 2
+	60	[280]	TFORLOOP 	6 10	; to 51
+	61	[284]	CLOSE    	6
+	62	[287]	GETFIELD 	6 0 4	; "DataManagerConfig"
+	63	[287]	GETFIELD 	7 0 0	; "CurMainModuleType"
+	64	[287]	GETTABLE 	6 6 7
+	65	[287]	EQK      	6 5 1	; nil
+	66	[287]	JMP      	17	; to 84
+	67	[288]	GETTABUP 	6 0 6	; _ENV "pairs"
+	68	[288]	GETFIELD 	7 0 4	; "DataManagerConfig"
+	69	[288]	GETFIELD 	8 0 0	; "CurMainModuleType"
+	70	[288]	GETTABLE 	7 7 8
+	71	[288]	CALL     	6 2 5	; 1 in 4 out
+	72	[288]	TFORPREP 	6 8	; to 81
+	73	[289]	GETTABLE 	12 2 11
+	74	[289]	TEST     	12 1
+	75	[289]	JMP      	5	; to 81
+	76	[290]	GETTABUP 	12 0 8	; _ENV "table"
+	77	[290]	GETFIELD 	12 12 9	; "insert"
+	78	[290]	MOVE     	13 4
+	79	[290]	MOVE     	14 11
+	80	[290]	CALL     	12 3 1	; 2 in 0 out
+	81	[288]	TFORCALL 	6 2
+	82	[288]	TFORLOOP 	6 10	; to 73
+	83	[292]	CLOSE    	6
+	84	[295]	GETTABUP 	6 0 6	; _ENV "pairs"
+	85	[295]	MOVE     	7 5
+	86	[295]	CALL     	6 2 5	; 1 in 4 out
+	87	[295]	TFORPREP 	6 3	; to 91
+	88	[296]	SELF     	12 0 10k	; "UnLoadTable"
+	89	[296]	MOVE     	14 11
+	90	[296]	CALL     	12 3 1	; 2 in 0 out
+	91	[295]	TFORCALL 	6 2
+	92	[295]	TFORLOOP 	6 5	; to 88
+	93	[297]	CLOSE    	6
+	94	[299]	GETTABUP 	6 0 6	; _ENV "pairs"
+	95	[299]	MOVE     	7 4
+	96	[299]	CALL     	6 2 5	; 1 in 4 out
+	97	[299]	TFORPREP 	6 3	; to 101
+	98	[300]	SELF     	12 0 11k	; "LoadTable"
+	99	[300]	MOVE     	14 11
+	100	[300]	CALL     	12 3 1	; 2 in 0 out
+	101	[299]	TFORCALL 	6 2
+	102	[299]	TFORLOOP 	6 5	; to 98
+	103	[301]	CLOSE    	6
+	104	[302]	RETURN   	6 1 0	; 0 out
+constants (12) for 000001ea8f8fdf30:
+	0	S	"CurMainModuleType"
+	1	S	"_SP"
+	2	S	"ModuleManager"
+	3	S	"CurrentModuleType"
+	4	S	"DataManagerConfig"
+	5	N	nil
+	6	S	"pairs"
+	7	B	true
+	8	S	"table"
+	9	S	"insert"
+	10	S	"UnLoadTable"
+	11	S	"LoadTable"
+locals (42) for 000001ea8f8fdf30:
+	0	self	1	105
+	1	pre_main_module	2	105
+	2	pre_hash_table	8	105
+	3	(for state)	16	20
+	4	(for state)	16	20
+	5	(for state)	16	20
+	6	(for state)	16	20
+	7	_	17	18
+	8	v	17	18
+	9	cur_hash_table	23	105
+	10	(for state)	33	37
+	11	(for state)	33	37
+	12	(for state)	33	37
+	13	(for state)	33	37
+	14	_	34	35
+	15	v	34	35
+	16	load_tables	40	105
+	17	unload_tables	42	105
+	18	(for state)	50	61
+	19	(for state)	50	61
+	20	(for state)	50	61
+	21	(for state)	50	61
+	22	_	51	59
+	23	v	51	59
+	24	(for state)	72	83
+	25	(for state)	72	83
+	26	(for state)	72	83
+	27	(for state)	72	83
+	28	_	73	81
+	29	v	73	81
+	30	(for state)	87	93
+	31	(for state)	87	93
+	32	(for state)	87	93
+	33	(for state)	87	93
+	34	_	88	91
+	35	v	88	91
+	36	(for state)	97	103
+	37	(for state)	97	103
+	38	(for state)	97	103
+	39	(for state)	97	103
+	40	_	98	101
+	41	v	98	101
+upvalues (1) for 000001ea8f8fdf30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:309,338> (54 instructions at 000001ea8f8fe680)
+1 param, 18 slots, 1 upvalue, 21 locals, 9 constants, 1 function
+	1	[310]	NEWTABLE 	1 0 0	; 0
+	2	[310]	EXTRAARG 	0
+	3	[311]	GETTABUP 	2 0 0	; _ENV "ipairs"
+	4	[311]	MOVE     	3 0
+	5	[311]	CALL     	2 2 5	; 1 in 4 out
+	6	[311]	TFORPREP 	2 24	; to 31
+	7	[312]	NEWTABLE 	8 0 0	; 0
+	8	[312]	EXTRAARG 	0
+	9	[313]	SELF     	9 7 1k	; "gmatch"
+	10	[313]	LOADK    	11 2	; "%d+"
+	11	[313]	CALL     	9 3 5	; 2 in 4 out
+	12	[313]	TFORPREP 	9 7	; to 20
+	13	[314]	GETTABUP 	14 0 3	; _ENV "table"
+	14	[314]	GETFIELD 	14 14 4	; "insert"
+	15	[314]	MOVE     	15 8
+	16	[314]	GETTABUP 	16 0 5	; _ENV "tonumber"
+	17	[314]	MOVE     	17 13
+	18	[314]	CALL     	16 2 0	; 1 in all out
+	19	[314]	CALL     	14 0 1	; all in 0 out
+	20	[313]	TFORCALL 	9 1
+	21	[313]	TFORLOOP 	9 9	; to 13
+	22	[315]	CLOSE    	9
+	23	[316]	LEN      	9 1
+	24	[316]	ADDI     	9 9 1
+	25	[316]	MMBINI   	9 1 6 0	; __add
+	26	[316]	NEWTABLE 	10 2 0	; 0
+	27	[316]	EXTRAARG 	0
+	28	[317]	SETFIELD 	10 6 7	; "original"
+	29	[318]	SETFIELD 	10 7 8	; "parts"
+	30	[319]	SETTABLE 	1 9 10
+	31	[311]	TFORCALL 	2 2
+	32	[311]	TFORLOOP 	2 26	; to 7
+	33	[320]	CLOSE    	2
+	34	[322]	GETTABUP 	2 0 3	; _ENV "table"
+	35	[322]	GETFIELD 	2 2 8	; "sort"
+	36	[322]	MOVE     	3 1
+	37	[331]	CLOSURE  	4 0	; 000001ea8f8fe7a0
+	38	[322]	CALL     	2 3 1	; 2 in 0 out
+	39	[333]	NEWTABLE 	2 0 0	; 0
+	40	[333]	EXTRAARG 	0
+	41	[334]	GETTABUP 	3 0 0	; _ENV "ipairs"
+	42	[334]	MOVE     	4 1
+	43	[334]	CALL     	3 2 5	; 1 in 4 out
+	44	[334]	TFORPREP 	3 5	; to 50
+	45	[335]	GETTABUP 	9 0 3	; _ENV "table"
+	46	[335]	GETFIELD 	9 9 4	; "insert"
+	47	[335]	MOVE     	10 2
+	48	[335]	GETFIELD 	11 8 6	; "original"
+	49	[335]	CALL     	9 3 1	; 2 in 0 out
+	50	[334]	TFORCALL 	3 2
+	51	[334]	TFORLOOP 	3 7	; to 45
+	52	[336]	CLOSE    	3
+	53	[337]	RETURN   	2 2 0	; 1 out
+	54	[338]	RETURN   	3 1 0	; 0 out
+constants (9) for 000001ea8f8fe680:
+	0	S	"ipairs"
+	1	S	"gmatch"
+	2	S	"%d+"
+	3	S	"table"
+	4	S	"insert"
+	5	S	"tonumber"
+	6	S	"original"
+	7	S	"parts"
+	8	S	"sort"
+locals (21) for 000001ea8f8fe680:
+	0	versions	1	55
+	1	processed	3	55
+	2	(for state)	6	33
+	3	(for state)	6	33
+	4	(for state)	6	33
+	5	(for state)	6	33
+	6	_	7	31
+	7	version_str	7	31
+	8	parts	9	31
+	9	(for state)	12	22
+	10	(for state)	12	22
+	11	(for state)	12	22
+	12	(for state)	12	22
+	13	num	13	20
+	14	sorted	41	55
+	15	(for state)	44	52
+	16	(for state)	44	52
+	17	(for state)	44	52
+	18	(for state)	44	52
+	19	_	45	50
+	20	item	45	50
+upvalues (1) for 000001ea8f8fe680:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:322,331> (25 instructions at 000001ea8f8fe7a0)
+2 params, 8 slots, 0 upvalues, 6 locals, 1 constant, 0 functions
+	1	[323]	LOADI    	2 1
+	2	[323]	LOADI    	3 4
+	3	[323]	LOADI    	4 1
+	4	[323]	FORPREP  	2 17	; to 22
+	5	[324]	GETFIELD 	6 0 0	; "parts"
+	6	[324]	GETTABLE 	6 6 5
+	7	[324]	GETFIELD 	7 1 0	; "parts"
+	8	[324]	GETTABLE 	7 7 5
+	9	[324]	LT       	6 7 0
+	10	[324]	JMP      	3	; to 14
+	11	[325]	LOADTRUE 	6
+	12	[325]	RETURN1  	6
+	13	[325]	JMP      	8	; to 22
+	14	[326]	GETFIELD 	6 0 0	; "parts"
+	15	[326]	GETTABLE 	6 6 5
+	16	[326]	GETFIELD 	7 1 0	; "parts"
+	17	[326]	GETTABLE 	7 7 5
+	18	[326]	LT       	7 6 0
+	19	[326]	JMP      	2	; to 22
+	20	[327]	LOADFALSE	6
+	21	[327]	RETURN1  	6
+	22	[323]	FORLOOP  	2 18	; to 5
+	23	[330]	LOADFALSE	2
+	24	[330]	RETURN1  	2
+	25	[331]	RETURN0  	
+constants (1) for 000001ea8f8fe7a0:
+	0	S	"parts"
+locals (6) for 000001ea8f8fe7a0:
+	0	a	1	26
+	1	b	1	26
+	2	(for state)	4	23
+	3	(for state)	4	23
+	4	(for state)	4	23
+	5	i	5	22
+upvalues (0) for 000001ea8f8fe7a0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:341,349> (18 instructions at 000001ea8f8fe170)
+1 param, 5 slots, 0 upvalues, 2 locals, 6 constants, 0 functions
+	1	[342]	SELF     	1 0 0k	; "gsub"
+	2	[342]	LOADK    	3 1	; "/+$"
+	3	[342]	LOADK    	4 2	; ""
+	4	[342]	CALL     	1 4 2	; 3 in 1 out
+	5	[342]	MOVE     	0 1
+	6	[343]	SELF     	1 0 3k	; "match"
+	7	[343]	LOADK    	3 4	; ".*()/"
+	8	[343]	CALL     	1 3 2	; 2 in 1 out
+	9	[344]	TEST     	1 0
+	10	[344]	JMP      	6	; to 17
+	11	[345]	SELF     	2 0 5k	; "sub"
+	12	[345]	ADDI     	4 1 1
+	13	[345]	MMBINI   	1 1 6 0	; __add
+	14	[345]	TAILCALL 	2 3 0	; 2 in
+	15	[345]	RETURN   	2 0 0	; all out
+	16	[345]	JMP      	1	; to 18
+	17	[347]	RETURN1  	0
+	18	[349]	RETURN0  	
+constants (6) for 000001ea8f8fe170:
+	0	S	"gsub"
+	1	S	"/+$"
+	2	S	""
+	3	S	"match"
+	4	S	".*()/"
+	5	S	"sub"
+locals (2) for 000001ea8f8fe170:
+	0	path	1	19
+	1	last_slash_index	9	19
+upvalues (0) for 000001ea8f8fe170:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:360,366> (12 instructions at 000001ea8f8fec20)
+2 params, 10 slots, 1 upvalue, 9 locals, 1 constant, 0 functions
+	1	[361]	NEWTABLE 	2 0 0	; 0
+	2	[361]	EXTRAARG 	0
+	3	[362]	GETTABUP 	3 0 0	; _ENV "pairs"
+	4	[362]	MOVE     	4 1
+	5	[362]	CALL     	3 2 5	; 1 in 4 out
+	6	[362]	TFORPREP 	3 1	; to 8
+	7	[363]	SETTABLE 	2 8 7
+	8	[362]	TFORCALL 	3 2
+	9	[362]	TFORLOOP 	3 3	; to 7
+	10	[364]	CLOSE    	3
+	11	[365]	RETURN   	2 2 0	; 1 out
+	12	[366]	RETURN   	3 1 0	; 0 out
+constants (1) for 000001ea8f8fec20:
+	0	S	"pairs"
+locals (9) for 000001ea8f8fec20:
+	0	self	1	13
+	1	enumTable	1	13
+	2	reverseTable	3	13
+	3	(for state)	6	10
+	4	(for state)	6	10
+	5	(for state)	6	10
+	6	(for state)	6	10
+	7	key	7	8
+	8	value	7	8
+upvalues (1) for 000001ea8f8fec20:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:373,382> (22 instructions at 000001ea8f8fe4d0)
+3 params, 11 slots, 1 upvalue, 10 locals, 4 constants, 0 functions
+	1	[374]	NEWTABLE 	3 0 0	; 0
+	2	[374]	EXTRAARG 	0
+	3	[375]	GETTABUP 	4 0 0	; _ENV "pairs"
+	4	[375]	MOVE     	5 1
+	5	[375]	CALL     	4 2 5	; 1 in 4 out
+	6	[375]	TFORPREP 	4 4	; to 11
+	7	[376]	LEN      	10 3
+	8	[376]	ADDI     	10 10 1
+	9	[376]	MMBINI   	10 1 6 0	; __add
+	10	[376]	SETTABLE 	3 10 8
+	11	[375]	TFORCALL 	4 2
+	12	[375]	TFORLOOP 	4 6	; to 7
+	13	[377]	CLOSE    	4
+	14	[378]	EQK      	2 1 1	; nil
+	15	[378]	JMP      	5	; to 21
+	16	[379]	GETTABUP 	4 0 2	; _ENV "table"
+	17	[379]	GETFIELD 	4 4 3	; "sort"
+	18	[379]	MOVE     	5 3
+	19	[379]	MOVE     	6 2
+	20	[379]	CALL     	4 3 1	; 2 in 0 out
+	21	[381]	RETURN   	3 2 0	; 1 out
+	22	[382]	RETURN   	4 1 0	; 0 out
+constants (4) for 000001ea8f8fe4d0:
+	0	S	"pairs"
+	1	N	nil
+	2	S	"table"
+	3	S	"sort"
+locals (10) for 000001ea8f8fe4d0:
+	0	self	1	23
+	1	enum_table	1	23
+	2	sorter	1	23
+	3	list	3	23
+	4	(for state)	6	13
+	5	(for state)	6	13
+	6	(for state)	6	13
+	7	(for state)	6	13
+	8	name	7	11
+	9	_	7	11
+upvalues (1) for 000001ea8f8fe4d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:389,398> (22 instructions at 000001ea8f8fe200)
+3 params, 11 slots, 1 upvalue, 10 locals, 4 constants, 0 functions
+	1	[390]	NEWTABLE 	3 0 0	; 0
+	2	[390]	EXTRAARG 	0
+	3	[391]	GETTABUP 	4 0 0	; _ENV "pairs"
+	4	[391]	MOVE     	5 1
+	5	[391]	CALL     	4 2 5	; 1 in 4 out
+	6	[391]	TFORPREP 	4 4	; to 11
+	7	[392]	LEN      	10 3
+	8	[392]	ADDI     	10 10 1
+	9	[392]	MMBINI   	10 1 6 0	; __add
+	10	[392]	SETTABLE 	3 10 9
+	11	[391]	TFORCALL 	4 2
+	12	[391]	TFORLOOP 	4 6	; to 7
+	13	[393]	CLOSE    	4
+	14	[394]	EQK      	2 1 1	; nil
+	15	[394]	JMP      	5	; to 21
+	16	[395]	GETTABUP 	4 0 2	; _ENV "table"
+	17	[395]	GETFIELD 	4 4 3	; "sort"
+	18	[395]	MOVE     	5 3
+	19	[395]	MOVE     	6 2
+	20	[395]	CALL     	4 3 1	; 2 in 0 out
+	21	[397]	RETURN   	3 2 0	; 1 out
+	22	[398]	RETURN   	4 1 0	; 0 out
+constants (4) for 000001ea8f8fe200:
+	0	S	"pairs"
+	1	N	nil
+	2	S	"table"
+	3	S	"sort"
+locals (10) for 000001ea8f8fe200:
+	0	self	1	23
+	1	enum_table	1	23
+	2	sorter	1	23
+	3	list	3	23
+	4	(for state)	6	13
+	5	(for state)	6	13
+	6	(for state)	6	13
+	7	(for state)	6	13
+	8	_	7	11
+	9	value	7	11
+upvalues (1) for 000001ea8f8fe200:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:405,428> (49 instructions at 000001ea8f8fe0e0)
+3 params, 11 slots, 1 upvalue, 10 locals, 11 constants, 0 functions
+	1	[406]	GETTABUP 	3 0 0	; _ENV "type"
+	2	[406]	MOVE     	4 2
+	3	[406]	CALL     	3 2 2	; 1 in 1 out
+	4	[406]	EQK      	3 1 1	; "number"
+	5	[406]	JMP      	2	; to 8
+	6	[407]	LOADFALSE	3
+	7	[407]	RETURN   	3 2 0	; 1 out
+	8	[410]	LOADNIL  	3 0	; 1 out
+	9	[411]	GETTABUP 	4 0 0	; _ENV "type"
+	10	[411]	MOVE     	5 1
+	11	[411]	CALL     	4 2 2	; 1 in 1 out
+	12	[411]	EQK      	4 2 0	; "string"
+	13	[411]	JMP      	13	; to 27
+	14	[412]	GETFIELD 	4 0 3	; "DataEnumTypeConfig"
+	15	[412]	GETTABLE 	3 4 1
+	16	[413]	EQK      	3 4 0	; nil
+	17	[413]	JMP      	18	; to 36
+	18	[414]	GETTABUP 	4 0 5	; _ENV "_SP"
+	19	[414]	GETFIELD 	4 4 6	; "Logger"
+	20	[414]	GETFIELD 	4 4 7	; "LogWarn"
+	21	[414]	LOADK    	5 8	; "DataManager:IsValidEnumValue: DataEnumTypeConfig[%q] is nil !"
+	22	[414]	MOVE     	6 1
+	23	[414]	CALL     	4 3 1	; 2 in 0 out
+	24	[415]	LOADFALSE	4
+	25	[415]	RETURN   	4 2 0	; 1 out
+	26	[416]	JMP      	9	; to 36
+	27	[417]	GETTABUP 	4 0 0	; _ENV "type"
+	28	[417]	MOVE     	5 1
+	29	[417]	CALL     	4 2 2	; 1 in 1 out
+	30	[417]	EQK      	4 9 0	; "table"
+	31	[417]	JMP      	2	; to 34
+	32	[418]	MOVE     	3 1
+	33	[418]	JMP      	2	; to 36
+	34	[420]	LOADFALSE	4
+	35	[420]	RETURN   	4 2 0	; 1 out
+	36	[422]	GETTABUP 	4 0 10	; _ENV "pairs"
+	37	[422]	MOVE     	5 3
+	38	[422]	CALL     	4 2 5	; 1 in 4 out
+	39	[422]	TFORPREP 	4 4	; to 44
+	40	[423]	EQ       	9 2 0
+	41	[423]	JMP      	2	; to 44
+	42	[424]	LOADTRUE 	10
+	43	[424]	RETURN   	10 2 0	; 1 out
+	44	[422]	TFORCALL 	4 2
+	45	[422]	TFORLOOP 	4 6	; to 40
+	46	[426]	CLOSE    	4
+	47	[427]	LOADFALSE	4
+	48	[427]	RETURN   	4 2 0	; 1 out
+	49	[428]	RETURN   	4 1 0	; 0 out
+constants (11) for 000001ea8f8fe0e0:
+	0	S	"type"
+	1	S	"number"
+	2	S	"string"
+	3	S	"DataEnumTypeConfig"
+	4	N	nil
+	5	S	"_SP"
+	6	S	"Logger"
+	7	S	"LogWarn"
+	8	S	"DataManager:IsValidEnumValue: DataEnumTypeConfig[%q] is nil !"
+	9	S	"table"
+	10	S	"pairs"
+locals (10) for 000001ea8f8fe0e0:
+	0	self	1	50
+	1	enum_table	1	50
+	2	enum_value	1	50
+	3	real_enum_table	9	50
+	4	(for state)	39	46
+	5	(for state)	39	46
+	6	(for state)	39	46
+	7	(for state)	39	46
+	8	_	40	44
+	9	value	40	44
+upvalues (1) for 000001ea8f8fe0e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:434,450> (20 instructions at 000001ea8f8fe5f0)
+1 param, 5 slots, 1 upvalue, 2 locals, 12 constants, 0 functions
+	1	[435]	GETTABUP 	1 0 1	; _ENV "_SP"
+	2	[435]	GETFIELD 	1 1 2	; "protobuf"
+	3	[435]	GETFIELD 	1 1 3	; "new"
+	4	[435]	CALL     	1 1 2	; 0 in 1 out
+	5	[435]	SETFIELD 	0 0 1	; "protoc"
+	6	[437]	GETFIELD 	1 0 0	; "protoc"
+	7	[437]	GETFIELD 	2 0 4	; "unknown_import"
+	8	[437]	SETFIELD 	1 4 2	; "unknown_import"
+	9	[438]	GETFIELD 	1 0 0	; "protoc"
+	10	[438]	GETFIELD 	2 0 5	; "unknown_type"
+	11	[438]	SETFIELD 	1 5 2	; "unknown_type"
+	12	[439]	GETFIELD 	1 0 0	; "protoc"
+	13	[439]	SETFIELD 	1 6 7k	; "include_imports" true
+	14	[447]	LOADK    	1 8	; "        message publicmessage {\n            optional bytes message = 1;\n            optional bytes body = 2;\n            repeated bytes basetypes = 3;\n        }\n    "
+	15	[448]	GETFIELD 	2 0 0	; "protoc"
+	16	[448]	SELF     	2 2 9k	; "load"
+	17	[448]	MOVE     	4 1
+	18	[448]	CALL     	2 3 1	; 2 in 0 out
+	19	[449]	SETFIELD 	0 10 11k	; "public_message" "publicmessage"
+	20	[450]	RETURN0  	
+constants (12) for 000001ea8f8fe5f0:
+	0	S	"protoc"
+	1	S	"_SP"
+	2	S	"protobuf"
+	3	S	"new"
+	4	S	"unknown_import"
+	5	S	"unknown_type"
+	6	S	"include_imports"
+	7	B	true
+	8	S	"        message publicmessage {\n            optional bytes message = 1;\n            optional bytes body = 2;\n            repeated bytes basetypes = 3;\n        }\n    "
+	9	S	"load"
+	10	S	"public_message"
+	11	S	"publicmessage"
+locals (2) for 000001ea8f8fe5f0:
+	0	self	1	21
+	1	public_message_str	15	21
+upvalues (1) for 000001ea8f8fe5f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:452,457> (10 instructions at 000001ea8f8fe560)
+2 params, 5 slots, 1 upvalue, 2 locals, 4 constants, 0 functions
+	1	[455]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[455]	GETFIELD 	2 2 1	; "Logger"
+	3	[455]	GETFIELD 	2 2 2	; "Log"
+	4	[455]	LOADK    	3 3	; "DataManager:unknown_import error , name is "
+	5	[455]	MOVE     	4 1
+	6	[455]	CONCAT   	3 2
+	7	[455]	CALL     	2 2 1	; 1 in 0 out
+	8	[456]	LOADFALSE	2
+	9	[456]	RETURN1  	2
+	10	[457]	RETURN0  	
+constants (4) for 000001ea8f8fe560:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"DataManager:unknown_import error , name is "
+locals (2) for 000001ea8f8fe560:
+	0	self	1	11
+	1	name	1	11
+upvalues (1) for 000001ea8f8fe560:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:459,465> (10 instructions at 000001ea8f8feb90)
+2 params, 5 slots, 1 upvalue, 2 locals, 4 constants, 0 functions
+	1	[462]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[462]	GETFIELD 	2 2 1	; "Logger"
+	3	[462]	GETFIELD 	2 2 2	; "Log"
+	4	[462]	LOADK    	3 3	; "DataManager:unknown_type error , name is "
+	5	[462]	MOVE     	4 1
+	6	[462]	CONCAT   	3 2
+	7	[462]	CALL     	2 2 1	; 1 in 0 out
+	8	[464]	LOADFALSE	2
+	9	[464]	RETURN1  	2
+	10	[465]	RETURN0  	
+constants (4) for 000001ea8f8feb90:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"DataManager:unknown_type error , name is "
+locals (2) for 000001ea8f8feb90:
+	0	self	1	11
+	1	name	1	11
+upvalues (1) for 000001ea8f8feb90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:472,485> (19 instructions at 000001ea8f8fdea0)
+2 params, 9 slots, 1 upvalue, 8 locals, 3 constants, 0 functions
+	1	[473]	EQK      	1 0 0	; nil
+	2	[473]	JMP      	2	; to 5
+	3	[474]	LOADNIL  	2 0	; 1 out
+	4	[474]	RETURN   	2 2 0	; 1 out
+	5	[477]	GETTABUP 	2 0 1	; _ENV "pairs"
+	6	[477]	GETFIELD 	3 0 2	; "LoadDic"
+	7	[477]	CALL     	2 2 5	; 1 in 4 out
+	8	[477]	TFORPREP 	2 5	; to 14
+	9	[478]	EQ       	7 1 0
+	10	[478]	JMP      	3	; to 14
+	11	[479]	GETFIELD 	8 0 2	; "LoadDic"
+	12	[479]	SETTABLE 	8 6 0k	; nil
+	13	[480]	RETURN   	6 2 0	; 1 out
+	14	[477]	TFORCALL 	2 2
+	15	[477]	TFORLOOP 	2 7	; to 9
+	16	[482]	CLOSE    	2
+	17	[484]	LOADNIL  	2 0	; 1 out
+	18	[484]	RETURN   	2 2 0	; 1 out
+	19	[485]	RETURN   	2 1 0	; 0 out
+constants (3) for 000001ea8f8fdea0:
+	0	N	nil
+	1	S	"pairs"
+	2	S	"LoadDic"
+locals (8) for 000001ea8f8fdea0:
+	0	self	1	20
+	1	loadid	1	20
+	2	(for state)	8	16
+	3	(for state)	8	16
+	4	(for state)	8	16
+	5	(for state)	8	16
+	6	table_type	9	14
+	7	pending_loadid	9	14
+upvalues (1) for 000001ea8f8fdea0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:488,650> (104 instructions at 000001ea8f8fe950)
+2 params, 16 slots, 1 upvalue, 8 locals, 24 constants, 0 functions
+	1	[489]	SELF     	2 0 0k	; "PopLoadingTableByLoadId"
+	2	[489]	GETI     	4 1 1
+	3	[489]	CALL     	2 3 2	; 2 in 1 out
+	4	[490]	EQK      	2 1 1	; nil
+	5	[490]	JMP      	5	; to 11
+	6	[491]	GETTABUP 	3 0 2	; _ENV "table"
+	7	[491]	GETFIELD 	3 3 3	; "insert"
+	8	[491]	GETFIELD 	4 0 4	; "NeedReleaseHandle"
+	9	[491]	GETI     	5 1 1
+	10	[491]	CALL     	3 3 1	; 2 in 0 out
+	11	[514]	EQK      	2 1 0	; nil
+	12	[514]	JMP      	1	; to 14
+	13	[515]	RETURN0  	
+	14	[518]	GETI     	3 1 2
+	15	[518]	EQK      	3 1 1	; nil
+	16	[518]	JMP      	4	; to 21
+	17	[518]	GETI     	3 1 2
+	18	[518]	LEN      	3 3
+	19	[518]	EQI      	3 0 0
+	20	[518]	JMP      	15	; to 36
+	21	[519]	GETTABUP 	3 0 5	; _ENV "_SP"
+	22	[519]	GETFIELD 	3 3 6	; "Logger"
+	23	[519]	GETFIELD 	3 3 7	; "LogWarn"
+	24	[519]	GETTABUP 	4 0 8	; _ENV "string"
+	25	[519]	GETFIELD 	4 4 9	; "lower"
+	26	[519]	MOVE     	5 2
+	27	[519]	CALL     	4 2 2	; 1 in 1 out
+	28	[519]	LOADK    	5 10	; ".data file info is nil"
+	29	[519]	CONCAT   	4 2
+	30	[519]	CALL     	3 2 1	; 1 in 0 out
+	31	[521]	SELF     	3 0 11k	; "OnTableLoaded"
+	32	[521]	MOVE     	5 2
+	33	[521]	LOADFALSE	6
+	34	[521]	CALL     	3 4 1	; 3 in 0 out
+	35	[522]	RETURN0  	
+	36	[525]	GETTABUP 	3 0 12	; _ENV "pcall"
+	37	[525]	GETFIELD 	4 0 13	; "DecodeMessage"
+	38	[525]	MOVE     	5 0
+	39	[525]	GETI     	6 1 2
+	40	[525]	CALL     	3 4 6	; 3 in 5 out
+	41	[526]	TEST     	3 1
+	42	[526]	JMP      	19	; to 62
+	43	[527]	GETTABUP 	8 0 5	; _ENV "_SP"
+	44	[527]	GETFIELD 	8 8 6	; "Logger"
+	45	[527]	GETFIELD 	8 8 14	; "LogError"
+	46	[528]	LOADK    	9 15	; "DataManager:HandleDBFile decode message failed, table_type=%s, loadid=%s, error=%s"
+	47	[529]	GETTABUP 	10 0 16	; _ENV "tostring"
+	48	[529]	MOVE     	11 2
+	49	[529]	CALL     	10 2 2	; 1 in 1 out
+	50	[530]	GETTABUP 	11 0 16	; _ENV "tostring"
+	51	[530]	GETI     	12 1 1
+	52	[530]	CALL     	11 2 2	; 1 in 1 out
+	53	[531]	GETTABUP 	12 0 16	; _ENV "tostring"
+	54	[531]	MOVE     	13 4
+	55	[531]	CALL     	12 2 0	; 1 in all out
+	56	[527]	CALL     	8 0 1	; all in 0 out
+	57	[534]	SELF     	8 0 11k	; "OnTableLoaded"
+	58	[534]	MOVE     	10 2
+	59	[534]	LOADFALSE	11
+	60	[534]	CALL     	8 4 1	; 3 in 0 out
+	61	[535]	RETURN0  	
+	62	[538]	EQK      	4 1 1	; nil
+	63	[538]	JMP      	3	; to 67
+	64	[538]	GETFIELD 	8 4 17	; "items"
+	65	[538]	EQK      	8 1 0	; nil
+	66	[538]	JMP      	16	; to 83
+	67	[539]	GETTABUP 	8 0 5	; _ENV "_SP"
+	68	[539]	GETFIELD 	8 8 6	; "Logger"
+	69	[539]	GETFIELD 	8 8 14	; "LogError"
+	70	[540]	LOADK    	9 18	; "DataManager:HandleDBFile decoded message is invalid, table_type=%s, loadid=%s"
+	71	[541]	GETTABUP 	10 0 16	; _ENV "tostring"
+	72	[541]	MOVE     	11 2
+	73	[541]	CALL     	10 2 2	; 1 in 1 out
+	74	[542]	GETTABUP 	11 0 16	; _ENV "tostring"
+	75	[542]	GETI     	12 1 1
+	76	[542]	CALL     	11 2 0	; 1 in all out
+	77	[539]	CALL     	8 0 1	; all in 0 out
+	78	[545]	SELF     	8 0 11k	; "OnTableLoaded"
+	79	[545]	MOVE     	10 2
+	80	[545]	LOADFALSE	11
+	81	[545]	CALL     	8 4 1	; 3 in 0 out
+	82	[546]	RETURN0  	
+	83	[644]	GETFIELD 	8 0 19	; "DataTableFallback"
+	84	[644]	SELF     	8 8 20k	; "OnMainReady"
+	85	[644]	MOVE     	10 2
+	86	[644]	MOVE     	11 4
+	87	[644]	MOVE     	12 5
+	88	[644]	MOVE     	13 6
+	89	[644]	MOVE     	14 7
+	90	[644]	CALL     	8 7 2	; 6 in 1 out
+	91	[644]	MOVE     	4 8
+	92	[645]	EQK      	4 1 0	; nil
+	93	[645]	JMP      	1	; to 95
+	94	[646]	RETURN0  	
+	95	[649]	SELF     	8 0 21k	; "FinalizeAsyncTable"
+	96	[649]	MOVE     	10 2
+	97	[649]	GETFIELD 	11 0 22	; "TableGroup"
+	98	[649]	GETFIELD 	11 11 23	; "Client"
+	99	[649]	MOVE     	12 4
+	100	[649]	MOVE     	13 5
+	101	[649]	MOVE     	14 6
+	102	[649]	MOVE     	15 7
+	103	[649]	CALL     	8 8 1	; 7 in 0 out
+	104	[650]	RETURN0  	
+constants (24) for 000001ea8f8fe950:
+	0	S	"PopLoadingTableByLoadId"
+	1	N	nil
+	2	S	"table"
+	3	S	"insert"
+	4	S	"NeedReleaseHandle"
+	5	S	"_SP"
+	6	S	"Logger"
+	7	S	"LogWarn"
+	8	S	"string"
+	9	S	"lower"
+	10	S	".data file info is nil"
+	11	S	"OnTableLoaded"
+	12	S	"pcall"
+	13	S	"DecodeMessage"
+	14	S	"LogError"
+	15	S	"DataManager:HandleDBFile decode message failed, table_type=%s, loadid=%s, error=%s"
+	16	S	"tostring"
+	17	S	"items"
+	18	S	"DataManager:HandleDBFile decoded message is invalid, table_type=%s, loadid=%s"
+	19	S	"DataTableFallback"
+	20	S	"OnMainReady"
+	21	S	"FinalizeAsyncTable"
+	22	S	"TableGroup"
+	23	S	"Client"
+locals (8) for 000001ea8f8fe950:
+	0	self	1	105
+	1	fileInfo	1	105
+	2	table_type	4	105
+	3	decode_ok	41	105
+	4	msg	41	105
+	5	proto	41	105
+	6	decode_type	41	105
+	7	base_types	41	105
+upvalues (1) for 000001ea8f8fe950:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:655,667> (35 instructions at 000001ea8f8fe440)
+7 params, 15 slots, 1 upvalue, 8 locals, 11 constants, 0 functions
+	1	[656]	SELF     	7 0 0k	; "MergeAndCacheTable"
+	2	[656]	MOVE     	9 1
+	3	[656]	MOVE     	10 2
+	4	[656]	MOVE     	11 3
+	5	[656]	MOVE     	12 4
+	6	[656]	MOVE     	13 5
+	7	[656]	MOVE     	14 6
+	8	[656]	CALL     	7 8 2	; 7 in 1 out
+	9	[658]	TEST     	7 0
+	10	[658]	JMP      	8	; to 19
+	11	[659]	GETTABUP 	8 0 1	; _ENV "_SP"
+	12	[659]	GETFIELD 	8 8 2	; "Logger"
+	13	[659]	GETFIELD 	8 8 3	; "Log"
+	14	[659]	LOADK    	9 4	; "Async loaded table: "
+	15	[659]	MOVE     	10 1
+	16	[659]	CONCAT   	9 2
+	17	[659]	CALL     	8 2 1	; 1 in 0 out
+	18	[659]	JMP      	7	; to 26
+	19	[661]	GETTABUP 	8 0 1	; _ENV "_SP"
+	20	[661]	GETFIELD 	8 8 2	; "Logger"
+	21	[661]	GETFIELD 	8 8 5	; "LogWarn"
+	22	[661]	LOADK    	9 6	; "Async load table failed: "
+	23	[661]	MOVE     	10 1
+	24	[661]	CONCAT   	9 2
+	25	[661]	CALL     	8 2 1	; 1 in 0 out
+	26	[663]	GETFIELD 	8 0 7	; "TableMessage"
+	27	[663]	SETTABLE 	8 1 8k	; nil
+	28	[666]	SELF     	8 0 9k	; "OnTableLoaded"
+	29	[666]	MOVE     	10 1
+	30	[666]	EQK      	7 10 1	; true
+	31	[666]	JMP      	1	; to 33
+	32	[666]	LFALSESKIP	11
+	33	[666]	LOADTRUE 	11
+	34	[666]	CALL     	8 4 1	; 3 in 0 out
+	35	[667]	RETURN0  	
+constants (11) for 000001ea8f8fe440:
+	0	S	"MergeAndCacheTable"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"Async loaded table: "
+	5	S	"LogWarn"
+	6	S	"Async load table failed: "
+	7	S	"TableMessage"
+	8	N	nil
+	9	S	"OnTableLoaded"
+	10	B	true
+locals (8) for 000001ea8f8fe440:
+	0	self	1	36
+	1	TableType	1	36
+	2	TableGroup	1	36
+	3	msg	1	36
+	4	proto	1	36
+	5	decode_type	1	36
+	6	base_types	1	36
+	7	async_load_success	9	36
+upvalues (1) for 000001ea8f8fe440:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:674,699> (82 instructions at 000001ea8f8fecb0)
+3 params, 10 slots, 1 upvalue, 6 locals, 18 constants, 0 functions
+	1	[675]	EQK      	2 0 1	; nil
+	2	[675]	JMP      	35	; to 38
+	3	[675]	GETTABUP 	3 0 1	; _ENV "_SP"
+	4	[675]	GETFIELD 	3 3 2	; "LoadManager"
+	5	[675]	GETFIELD 	3 3 3	; "LoadError"
+	6	[675]	GETFIELD 	3 3 4	; "Success"
+	7	[675]	EQ       	2 3 1
+	8	[675]	JMP      	29	; to 38
+	9	[676]	SELF     	3 0 5k	; "PopLoadingTableByLoadId"
+	10	[676]	MOVE     	5 1
+	11	[676]	CALL     	3 3 2	; 2 in 1 out
+	12	[677]	GETTABUP 	4 0 1	; _ENV "_SP"
+	13	[677]	GETFIELD 	4 4 6	; "Logger"
+	14	[677]	GETFIELD 	4 4 7	; "LogWarn"
+	15	[677]	LOADK    	5 8	; "DataManager:DBLoadDone load failed, table=%s, loadid=%s, ErrorCode=%s"
+	16	[678]	GETTABUP 	6 0 9	; _ENV "tostring"
+	17	[678]	MOVE     	7 3
+	18	[678]	CALL     	6 2 2	; 1 in 1 out
+	19	[678]	GETTABUP 	7 0 9	; _ENV "tostring"
+	20	[678]	MOVE     	8 1
+	21	[678]	CALL     	7 2 2	; 1 in 1 out
+	22	[678]	GETTABUP 	8 0 9	; _ENV "tostring"
+	23	[678]	MOVE     	9 2
+	24	[678]	CALL     	8 2 0	; 1 in all out
+	25	[677]	CALL     	4 0 1	; all in 0 out
+	26	[679]	EQK      	3 0 1	; nil
+	27	[679]	JMP      	9	; to 37
+	28	[680]	GETTABUP 	4 0 10	; _ENV "table"
+	29	[680]	GETFIELD 	4 4 11	; "insert"
+	30	[680]	GETFIELD 	5 0 12	; "NeedReleaseHandle"
+	31	[680]	MOVE     	6 1
+	32	[680]	CALL     	4 3 1	; 2 in 0 out
+	33	[682]	SELF     	4 0 13k	; "OnTableLoaded"
+	34	[682]	MOVE     	6 3
+	35	[682]	LOADFALSE	7
+	36	[682]	CALL     	4 4 1	; 3 in 0 out
+	37	[684]	RETURN0  	
+	38	[686]	GETTABUP 	3 0 1	; _ENV "_SP"
+	39	[686]	GETFIELD 	3 3 2	; "LoadManager"
+	40	[686]	SELF     	3 3 14k	; "GetLoadedFileWithString"
+	41	[686]	MOVE     	5 1
+	42	[686]	CALL     	3 3 2	; 2 in 1 out
+	43	[687]	EQK      	3 0 0	; nil
+	44	[687]	JMP      	26	; to 71
+	45	[688]	SELF     	4 0 5k	; "PopLoadingTableByLoadId"
+	46	[688]	MOVE     	6 1
+	47	[688]	CALL     	4 3 2	; 2 in 1 out
+	48	[689]	GETTABUP 	5 0 1	; _ENV "_SP"
+	49	[689]	GETFIELD 	5 5 6	; "Logger"
+	50	[689]	GETFIELD 	5 5 15	; "LogError"
+	51	[689]	LOADK    	6 16	; "DataManager:DBLoadDone file content is nil, table=%s, loadid=%s"
+	52	[690]	GETTABUP 	7 0 9	; _ENV "tostring"
+	53	[690]	MOVE     	8 4
+	54	[690]	CALL     	7 2 2	; 1 in 1 out
+	55	[690]	GETTABUP 	8 0 9	; _ENV "tostring"
+	56	[690]	MOVE     	9 1
+	57	[690]	CALL     	8 2 0	; 1 in all out
+	58	[689]	CALL     	5 0 1	; all in 0 out
+	59	[691]	EQK      	4 0 1	; nil
+	60	[691]	JMP      	9	; to 70
+	61	[692]	GETTABUP 	5 0 10	; _ENV "table"
+	62	[692]	GETFIELD 	5 5 11	; "insert"
+	63	[692]	GETFIELD 	6 0 12	; "NeedReleaseHandle"
+	64	[692]	MOVE     	7 1
+	65	[692]	CALL     	5 3 1	; 2 in 0 out
+	66	[694]	SELF     	5 0 13k	; "OnTableLoaded"
+	67	[694]	MOVE     	7 4
+	68	[694]	LOADFALSE	8
+	69	[694]	CALL     	5 4 1	; 3 in 0 out
+	70	[696]	RETURN0  	
+	71	[698]	GETFIELD 	4 0 17	; "LoadedPBArr"
+	72	[698]	GETFIELD 	5 0 17	; "LoadedPBArr"
+	73	[698]	LEN      	5 5
+	74	[698]	ADDI     	5 5 1
+	75	[698]	MMBINI   	5 1 6 0	; __add
+	76	[698]	NEWTABLE 	6 0 2	; 2
+	77	[698]	EXTRAARG 	0
+	78	[698]	MOVE     	7 1
+	79	[698]	MOVE     	8 3
+	80	[698]	SETLIST  	6 2 0
+	81	[698]	SETTABLE 	4 5 6
+	82	[699]	RETURN0  	
+constants (18) for 000001ea8f8fecb0:
+	0	N	nil
+	1	S	"_SP"
+	2	S	"LoadManager"
+	3	S	"LoadError"
+	4	S	"Success"
+	5	S	"PopLoadingTableByLoadId"
+	6	S	"Logger"
+	7	S	"LogWarn"
+	8	S	"DataManager:DBLoadDone load failed, table=%s, loadid=%s, ErrorCode=%s"
+	9	S	"tostring"
+	10	S	"table"
+	11	S	"insert"
+	12	S	"NeedReleaseHandle"
+	13	S	"OnTableLoaded"
+	14	S	"GetLoadedFileWithString"
+	15	S	"LogError"
+	16	S	"DataManager:DBLoadDone file content is nil, table=%s, loadid=%s"
+	17	S	"LoadedPBArr"
+locals (6) for 000001ea8f8fecb0:
+	0	self	1	83
+	1	loadid	1	83
+	2	ErrorCode	1	83
+	3	table_type	12	38
+	4	FileContent	43	83
+	5	table_type	48	71
+upvalues (1) for 000001ea8f8fecb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:702,704> (7 instructions at 000001ea8f8fe830)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[703]	GETFIELD 	1 0 0	; "InitPatchVersionFinished"
+	2	[703]	EQK      	1 1 1	; true
+	3	[703]	JMP      	1	; to 5
+	4	[703]	LFALSESKIP	1
+	5	[703]	LOADTRUE 	1
+	6	[703]	RETURN1  	1
+	7	[704]	RETURN0  	
+constants (2) for 000001ea8f8fe830:
+	0	S	"InitPatchVersionFinished"
+	1	B	true
+locals (1) for 000001ea8f8fe830:
+	0	self	1	8
+upvalues (0) for 000001ea8f8fe830:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:707,723> (19 instructions at 000001ea8f8fed40)
+3 params, 8 slots, 0 upvalues, 4 locals, 6 constants, 0 functions
+	1	[712]	GETFIELD 	3 0 0	; "DataTableFallback"
+	2	[712]	SELF     	3 3 1k	; "Cancel"
+	3	[712]	MOVE     	5 1
+	4	[712]	CALL     	3 3 1	; 2 in 0 out
+	5	[714]	GETFIELD 	3 0 2	; "AsyncLoadTable"
+	6	[714]	GETTABLE 	3 3 1
+	7	[714]	EQK      	3 3 1	; nil
+	8	[714]	JMP      	10	; to 19
+	9	[715]	GETFIELD 	3 0 2	; "AsyncLoadTable"
+	10	[715]	GETTABLE 	3 3 1
+	11	[716]	GETFIELD 	4 0 2	; "AsyncLoadTable"
+	12	[716]	SETTABLE 	4 1 3k	; nil
+	13	[719]	SELF     	4 3 4k	; "Broadcast"
+	14	[719]	MOVE     	6 1
+	15	[719]	MOVE     	7 2
+	16	[719]	CALL     	4 4 1	; 3 in 0 out
+	17	[721]	SELF     	4 3 5k	; "RemoveAll"
+	18	[721]	CALL     	4 2 1	; 1 in 0 out
+	19	[723]	RETURN0  	
+constants (6) for 000001ea8f8fed40:
+	0	S	"DataTableFallback"
+	1	S	"Cancel"
+	2	S	"AsyncLoadTable"
+	3	N	nil
+	4	S	"Broadcast"
+	5	S	"RemoveAll"
+locals (4) for 000001ea8f8fed40:
+	0	self	1	20
+	1	TableName	1	20
+	2	succeed	1	20
+	3	multi_delegate	11	19
+upvalues (0) for 000001ea8f8fed40:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:726,736> (26 instructions at 000001ea8f8fdfc0)
+4 params, 8 slots, 1 upvalue, 4 locals, 6 constants, 0 functions
+	1	[727]	EQK      	1 0 1	; nil
+	2	[727]	JMP      	4	; to 7
+	3	[727]	EQK      	2 0 1	; nil
+	4	[727]	JMP      	2	; to 7
+	5	[727]	EQK      	3 0 0	; nil
+	6	[727]	JMP      	2	; to 9
+	7	[728]	LOADI    	4 -1
+	8	[728]	RETURN1  	4
+	9	[731]	GETFIELD 	4 0 1	; "AsyncLoadTable"
+	10	[731]	GETTABLE 	4 4 1
+	11	[731]	EQK      	4 0 0	; nil
+	12	[731]	JMP      	6	; to 19
+	13	[732]	GETFIELD 	4 0 1	; "AsyncLoadTable"
+	14	[732]	GETTABUP 	5 0 2	; _ENV "_SP"
+	15	[732]	GETFIELD 	5 5 3	; "DeclarationUtil"
+	16	[732]	GETFIELD 	5 5 4	; "LuaMultiCastDelegate"
+	17	[732]	CALL     	5 1 2	; 0 in 1 out
+	18	[732]	SETTABLE 	4 1 5
+	19	[735]	GETFIELD 	4 0 1	; "AsyncLoadTable"
+	20	[735]	GETTABLE 	4 4 1
+	21	[735]	SELF     	4 4 5k	; "Register"
+	22	[735]	MOVE     	6 2
+	23	[735]	MOVE     	7 3
+	24	[735]	TAILCALL 	4 4 0	; 3 in
+	25	[735]	RETURN   	4 0 0	; all out
+	26	[736]	RETURN0  	
+constants (6) for 000001ea8f8fdfc0:
+	0	N	nil
+	1	S	"AsyncLoadTable"
+	2	S	"_SP"
+	3	S	"DeclarationUtil"
+	4	S	"LuaMultiCastDelegate"
+	5	S	"Register"
+locals (4) for 000001ea8f8fdfc0:
+	0	self	1	27
+	1	TableName	1	27
+	2	TableRef	1	27
+	3	Callback	1	27
+upvalues (1) for 000001ea8f8fdfc0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:744,831> (172 instructions at 000001ea8f8fe8c0)
+5 params, 14 slots, 1 upvalue, 9 locals, 34 constants, 0 functions
+	1	[745]	EQK      	1 0 0	; nil
+	2	[745]	JMP      	7	; to 10
+	3	[746]	GETTABUP 	5 0 1	; _ENV "_SP"
+	4	[746]	GETFIELD 	5 5 2	; "Logger"
+	5	[746]	GETFIELD 	5 5 3	; "LogWarn"
+	6	[746]	LOADK    	6 4	; "DataManager:LoadTable try async load a nil table"
+	7	[746]	CALL     	5 2 1	; 1 in 0 out
+	8	[747]	LOADI    	5 -1
+	9	[747]	RETURN1  	5
+	10	[751]	GETFIELD 	5 0 5	; "DataTableMap"
+	11	[751]	GETTABLE 	5 5 1
+	12	[751]	EQK      	5 0 0	; nil
+	13	[751]	JMP      	4	; to 18
+	14	[751]	GETFIELD 	5 0 6	; "ConstDataTableMap"
+	15	[751]	GETTABLE 	5 5 1
+	16	[751]	TEST     	5 0
+	17	[751]	JMP      	11	; to 29
+	18	[752]	SELF     	5 0 7k	; "BindCallBack"
+	19	[752]	MOVE     	7 1
+	20	[752]	MOVE     	8 2
+	21	[752]	MOVE     	9 3
+	22	[752]	CALL     	5 5 1	; 4 in 0 out
+	23	[753]	SELF     	5 0 8k	; "OnTableLoaded"
+	24	[753]	MOVE     	7 1
+	25	[753]	LOADTRUE 	8
+	26	[753]	CALL     	5 4 1	; 3 in 0 out
+	27	[754]	LOADI    	5 -1
+	28	[754]	RETURN1  	5
+	29	[758]	GETFIELD 	5 0 9	; "LoadDic"
+	30	[758]	GETTABLE 	5 5 1
+	31	[758]	EQK      	5 0 1	; nil
+	32	[758]	JMP      	6	; to 39
+	33	[759]	SELF     	5 0 7k	; "BindCallBack"
+	34	[759]	MOVE     	7 1
+	35	[759]	MOVE     	8 2
+	36	[759]	MOVE     	9 3
+	37	[759]	TAILCALL 	5 5 0	; 4 in
+	38	[759]	RETURN   	5 0 0	; all out
+	39	[762]	SELF     	5 0 10k	; "CanLoadTable"
+	40	[762]	CALL     	5 2 2	; 1 in 1 out
+	41	[762]	TEST     	5 1
+	42	[762]	JMP      	11	; to 54
+	43	[763]	GETTABUP 	5 0 1	; _ENV "_SP"
+	44	[763]	GETFIELD 	5 5 2	; "Logger"
+	45	[763]	GETFIELD 	5 5 11	; "Log"
+	46	[763]	GETTABUP 	6 0 12	; _ENV "string"
+	47	[763]	GETFIELD 	6 6 13	; "format"
+	48	[763]	LOADK    	7 14	; "DataManager: Can not load table %s before hot update finish"
+	49	[763]	GETTABUP 	8 0 15	; _ENV "tostring"
+	50	[763]	MOVE     	9 1
+	51	[763]	CALL     	8 2 0	; 1 in all out
+	52	[763]	CALL     	6 0 0	; all in all out
+	53	[763]	CALL     	5 0 1	; all in 0 out
+	54	[768]	GETFIELD 	5 0 16	; "DataTableFallback"
+	55	[768]	SELF     	5 5 17k	; "IsComposite"
+	56	[768]	MOVE     	7 1
+	57	[768]	CALL     	5 3 2	; 2 in 1 out
+	58	[768]	TEST     	5 0
+	59	[768]	JMP      	24	; to 84
+	60	[769]	SELF     	5 0 18k	; "SyncLoadTable"
+	61	[769]	MOVE     	7 1
+	62	[769]	MOVE     	8 4
+	63	[769]	CALL     	5 4 1	; 3 in 0 out
+	64	[770]	SELF     	5 0 7k	; "BindCallBack"
+	65	[770]	MOVE     	7 1
+	66	[770]	MOVE     	8 2
+	67	[770]	MOVE     	9 3
+	68	[770]	CALL     	5 5 1	; 4 in 0 out
+	69	[771]	SELF     	5 0 8k	; "OnTableLoaded"
+	70	[771]	MOVE     	7 1
+	71	[771]	GETFIELD 	8 0 5	; "DataTableMap"
+	72	[771]	GETTABLE 	8 8 1
+	73	[771]	EQK      	8 0 0	; nil
+	74	[771]	JMP      	5	; to 80
+	75	[771]	GETFIELD 	8 0 6	; "ConstDataTableMap"
+	76	[771]	GETTABLE 	8 8 1
+	77	[771]	EQK      	8 0 0	; nil
+	78	[771]	JMP      	1	; to 80
+	79	[771]	LFALSESKIP	8
+	80	[771]	LOADTRUE 	8
+	81	[771]	CALL     	5 4 1	; 3 in 0 out
+	82	[772]	LOADI    	5 -1
+	83	[772]	RETURN1  	5
+	84	[775]	SELF     	5 0 19k	; "GetDBPath"
+	85	[775]	MOVE     	7 1
+	86	[775]	MOVE     	8 4
+	87	[775]	CALL     	5 4 2	; 3 in 1 out
+	88	[776]	EQK      	5 0 1	; nil
+	89	[776]	JMP      	35	; to 125
+	90	[777]	GETTABUP 	6 0 1	; _ENV "_SP"
+	91	[777]	GETFIELD 	6 6 2	; "Logger"
+	92	[777]	GETFIELD 	6 6 11	; "Log"
+	93	[777]	LOADK    	7 20	; "DataManager:LoadTableInternal "
+	94	[777]	MOVE     	8 5
+	95	[777]	CONCAT   	7 2
+	96	[777]	CALL     	6 2 1	; 1 in 0 out
+	97	[779]	GETTABUP 	6 0 1	; _ENV "_SP"
+	98	[779]	GETFIELD 	6 6 21	; "LoadManager"
+	99	[779]	SELF     	6 6 22k	; "AsyncLoadFile"
+	100	[779]	MOVE     	8 5
+	101	[779]	MOVE     	9 0
+	102	[779]	GETFIELD 	10 0 23	; "DBLoadDone"
+	103	[779]	NEWTABLE 	11 0 0	; 0
+	104	[779]	EXTRAARG 	0
+	105	[779]	LOADK    	12 24	; "DataManager"
+	106	[779]	GETTABUP 	13 0 1	; _ENV "_SP"
+	107	[779]	GETFIELD 	13 13 25	; "PathUtil"
+	108	[779]	GETFIELD 	13 13 26	; "DirectoryType"
+	109	[779]	GETFIELD 	13 13 27	; "Content"
+	110	[779]	CALL     	6 8 2	; 7 in 1 out
+	111	[780]	GTI      	6 0 0
+	112	[780]	JMP      	3	; to 116
+	113	[781]	GETFIELD 	7 0 9	; "LoadDic"
+	114	[781]	SETTABLE 	7 1 6
+	115	[781]	JMP      	9	; to 125
+	116	[783]	GETTABUP 	7 0 1	; _ENV "_SP"
+	117	[783]	GETFIELD 	7 7 2	; "Logger"
+	118	[783]	GETFIELD 	7 7 3	; "LogWarn"
+	119	[783]	LOADK    	8 28	; "DataManager:LoadTable Table path: %s  LoadFailed id : %s"
+	120	[783]	MOVE     	9 5
+	121	[783]	GETTABUP 	10 0 15	; _ENV "tostring"
+	122	[783]	MOVE     	11 6
+	123	[783]	CALL     	10 2 0	; 1 in all out
+	124	[783]	CALL     	7 0 1	; all in 0 out
+	125	[788]	GETFIELD 	6 0 9	; "LoadDic"
+	126	[788]	GETTABLE 	6 6 1
+	127	[788]	EQK      	6 0 1	; nil
+	128	[788]	JMP      	5	; to 134
+	129	[789]	GETFIELD 	6 0 16	; "DataTableFallback"
+	130	[789]	SELF     	6 6 29k	; "Begin"
+	131	[789]	MOVE     	8 1
+	132	[789]	MOVE     	9 4
+	133	[789]	CALL     	6 4 1	; 3 in 0 out
+	134	[814]	SELF     	6 0 7k	; "BindCallBack"
+	135	[814]	MOVE     	8 1
+	136	[814]	MOVE     	9 2
+	137	[814]	MOVE     	10 3
+	138	[814]	CALL     	6 5 2	; 4 in 1 out
+	139	[816]	GETTABUP 	7 0 1	; _ENV "_SP"
+	140	[816]	GETFIELD 	7 7 30	; "IsEditor"
+	141	[816]	TEST     	7 0
+	142	[816]	JMP      	18	; to 161
+	143	[818]	GETFIELD 	7 0 9	; "LoadDic"
+	144	[818]	GETTABLE 	7 7 1
+	145	[818]	EQK      	7 0 0	; nil
+	146	[818]	JMP      	14	; to 161
+	147	[819]	SELF     	7 0 31k	; "GetTableInternal"
+	148	[819]	MOVE     	9 1
+	149	[819]	GETFIELD 	10 0 32	; "TableGroup"
+	150	[819]	GETFIELD 	10 10 33	; "Editor"
+	151	[819]	CALL     	7 4 2	; 3 in 1 out
+	152	[820]	SELF     	8 0 8k	; "OnTableLoaded"
+	153	[820]	MOVE     	10 1
+	154	[820]	EQK      	7 0 0	; nil
+	155	[820]	JMP      	1	; to 157
+	156	[820]	LFALSESKIP	11
+	157	[820]	LOADTRUE 	11
+	158	[820]	CALL     	8 4 1	; 3 in 0 out
+	159	[821]	LOADI    	8 -1
+	160	[821]	RETURN1  	8
+	161	[825]	GETFIELD 	7 0 9	; "LoadDic"
+	162	[825]	GETTABLE 	7 7 1
+	163	[825]	EQK      	7 0 0	; nil
+	164	[825]	JMP      	6	; to 171
+	165	[826]	SELF     	7 0 8k	; "OnTableLoaded"
+	166	[826]	MOVE     	9 1
+	167	[826]	LOADFALSE	10
+	168	[826]	CALL     	7 4 1	; 3 in 0 out
+	169	[827]	LOADI    	7 -1
+	170	[827]	RETURN1  	7
+	171	[830]	RETURN1  	6
+	172	[831]	RETURN0  	
+constants (34) for 000001ea8f8fe8c0:
+	0	N	nil
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"DataManager:LoadTable try async load a nil table"
+	5	S	"DataTableMap"
+	6	S	"ConstDataTableMap"
+	7	S	"BindCallBack"
+	8	S	"OnTableLoaded"
+	9	S	"LoadDic"
+	10	S	"CanLoadTable"
+	11	S	"Log"
+	12	S	"string"
+	13	S	"format"
+	14	S	"DataManager: Can not load table %s before hot update finish"
+	15	S	"tostring"
+	16	S	"DataTableFallback"
+	17	S	"IsComposite"
+	18	S	"SyncLoadTable"
+	19	S	"GetDBPath"
+	20	S	"DataManager:LoadTableInternal "
+	21	S	"LoadManager"
+	22	S	"AsyncLoadFile"
+	23	S	"DBLoadDone"
+	24	S	"DataManager"
+	25	S	"PathUtil"
+	26	S	"DirectoryType"
+	27	S	"Content"
+	28	S	"DataManager:LoadTable Table path: %s  LoadFailed id : %s"
+	29	S	"Begin"
+	30	S	"IsEditor"
+	31	S	"GetTableInternal"
+	32	S	"TableGroup"
+	33	S	"Editor"
+locals (9) for 000001ea8f8fe8c0:
+	0	self	1	173
+	1	Table	1	173
+	2	TableRef	1	173
+	3	Callback	1	173
+	4	TableGroup	1	173
+	5	dbpath	88	173
+	6	id	111	125
+	7	bindID	139	173
+	8	loaded_table	152	161
+upvalues (1) for 000001ea8f8fe8c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:836,877> (97 instructions at 000001ea8f8fe9e0)
+3 params, 15 slots, 1 upvalue, 15 locals, 25 constants, 0 functions
+	1	[837]	LOADNIL  	3 3	; 4 out
+	2	[841]	GETFIELD 	7 0 0	; "DataTableFallback"
+	3	[841]	SELF     	7 7 1k	; "IsComposite"
+	4	[841]	MOVE     	9 1
+	5	[841]	CALL     	7 3 2	; 2 in 1 out
+	6	[841]	TEST     	7 0
+	7	[841]	JMP      	10	; to 18
+	8	[843]	GETFIELD 	7 0 0	; "DataTableFallback"
+	9	[843]	SELF     	7 7 2k	; "BuildComposite"
+	10	[843]	MOVE     	9 1
+	11	[843]	MOVE     	10 2
+	12	[843]	CALL     	7 4 5	; 3 in 4 out
+	13	[843]	MOVE     	6 10
+	14	[843]	MOVE     	5 9
+	15	[843]	MOVE     	4 8
+	16	[843]	MOVE     	3 7
+	17	[843]	JMP      	54	; to 72
+	18	[845]	SELF     	7 0 3k	; "GetDBPath"
+	19	[845]	MOVE     	9 1
+	20	[845]	MOVE     	10 2
+	21	[845]	CALL     	7 4 2	; 3 in 1 out
+	22	[846]	EQK      	7 4 1	; nil
+	23	[846]	JMP      	41	; to 65
+	24	[847]	LOADNIL  	8 0	; 1 out
+	25	[849]	GETTABUP 	9 0 5	; _ENV "_SP"
+	26	[849]	GETFIELD 	9 9 6	; "LoadManager"
+	27	[849]	SELF     	9 9 7k	; "SyncLoadFile"
+	28	[849]	MOVE     	11 7
+	29	[849]	LOADK    	12 8	; "DataManager"
+	30	[849]	GETTABUP 	13 0 5	; _ENV "_SP"
+	31	[849]	GETFIELD 	13 13 9	; "PathUtil"
+	32	[849]	GETFIELD 	13 13 10	; "DirectoryType"
+	33	[849]	GETFIELD 	13 13 11	; "Content"
+	34	[849]	CALL     	9 5 2	; 4 in 1 out
+	35	[850]	GTI      	9 0 0
+	36	[850]	JMP      	11	; to 48
+	37	[851]	GETTABUP 	10 0 5	; _ENV "_SP"
+	38	[851]	GETFIELD 	10 10 6	; "LoadManager"
+	39	[851]	SELF     	10 10 12k	; "GetLoadedFileWithString"
+	40	[851]	MOVE     	12 9
+	41	[851]	CALL     	10 3 2	; 2 in 1 out
+	42	[851]	MOVE     	8 10
+	43	[852]	GETTABUP 	10 0 13	; _ENV "table"
+	44	[852]	GETFIELD 	10 10 14	; "insert"
+	45	[852]	GETFIELD 	11 0 15	; "NeedReleaseHandle"
+	46	[852]	MOVE     	12 9
+	47	[852]	CALL     	10 3 1	; 2 in 0 out
+	48	[855]	EQK      	8 4 1	; nil
+	49	[855]	JMP      	15	; to 65
+	50	[855]	LEN      	10 8
+	51	[855]	EQI      	10 0 1
+	52	[855]	JMP      	12	; to 65
+	53	[856]	SELF     	10 0 16k	; "DecodeMessage"
+	54	[856]	MOVE     	12 8
+	55	[856]	CALL     	10 3 5	; 2 in 4 out
+	56	[857]	EQK      	10 4 1	; nil
+	57	[857]	JMP      	7	; to 65
+	58	[857]	GETFIELD 	14 10 17	; "items"
+	59	[857]	EQK      	14 4 1	; nil
+	60	[857]	JMP      	4	; to 65
+	61	[858]	MOVE     	3 10
+	62	[859]	MOVE     	4 11
+	63	[860]	MOVE     	5 12
+	64	[861]	MOVE     	6 13
+	65	[867]	GETFIELD 	8 0 0	; "DataTableFallback"
+	66	[867]	SELF     	8 8 18k	; "ApplySync"
+	67	[867]	MOVE     	10 1
+	68	[867]	MOVE     	11 2
+	69	[867]	MOVE     	12 3
+	70	[867]	CALL     	8 5 2	; 4 in 1 out
+	71	[867]	MOVE     	3 8
+	72	[870]	SELF     	7 0 19k	; "MergeAndCacheTable"
+	73	[870]	MOVE     	9 1
+	74	[870]	MOVE     	10 2
+	75	[870]	MOVE     	11 3
+	76	[870]	MOVE     	12 4
+	77	[870]	MOVE     	13 5
+	78	[870]	MOVE     	14 6
+	79	[870]	CALL     	7 8 2	; 7 in 1 out
+	80	[872]	TEST     	7 0
+	81	[872]	JMP      	8	; to 90
+	82	[873]	GETTABUP 	8 0 5	; _ENV "_SP"
+	83	[873]	GETFIELD 	8 8 20	; "Logger"
+	84	[873]	GETFIELD 	8 8 21	; "Log"
+	85	[873]	LOADK    	9 22	; "Sync loaded table: "
+	86	[873]	MOVE     	10 1
+	87	[873]	CONCAT   	9 2
+	88	[873]	CALL     	8 2 1	; 1 in 0 out
+	89	[873]	JMP      	7	; to 97
+	90	[875]	GETTABUP 	8 0 5	; _ENV "_SP"
+	91	[875]	GETFIELD 	8 8 20	; "Logger"
+	92	[875]	GETFIELD 	8 8 23	; "LogWarn"
+	93	[875]	LOADK    	9 24	; "Sync load table failed: "
+	94	[875]	MOVE     	10 1
+	95	[875]	CONCAT   	9 2
+	96	[875]	CALL     	8 2 1	; 1 in 0 out
+	97	[877]	RETURN0  	
+constants (25) for 000001ea8f8fe9e0:
+	0	S	"DataTableFallback"
+	1	S	"IsComposite"
+	2	S	"BuildComposite"
+	3	S	"GetDBPath"
+	4	N	nil
+	5	S	"_SP"
+	6	S	"LoadManager"
+	7	S	"SyncLoadFile"
+	8	S	"DataManager"
+	9	S	"PathUtil"
+	10	S	"DirectoryType"
+	11	S	"Content"
+	12	S	"GetLoadedFileWithString"
+	13	S	"table"
+	14	S	"insert"
+	15	S	"NeedReleaseHandle"
+	16	S	"DecodeMessage"
+	17	S	"items"
+	18	S	"ApplySync"
+	19	S	"MergeAndCacheTable"
+	20	S	"Logger"
+	21	S	"Log"
+	22	S	"Sync loaded table: "
+	23	S	"LogWarn"
+	24	S	"Sync load table failed: "
+locals (15) for 000001ea8f8fe9e0:
+	0	self	1	98
+	1	TableType	1	98
+	2	TableGroup	1	98
+	3	msg	2	98
+	4	proto	2	98
+	5	decode_type	2	98
+	6	base_types	2	98
+	7	dbpath	22	72
+	8	fileInfo	25	65
+	9	handle	35	65
+	10	msg_tem	56	65
+	11	proto_tem	56	65
+	12	type_tem	56	65
+	13	base_types_tem	56	65
+	14	sync_load_success	80	98
+upvalues (1) for 000001ea8f8fe9e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:884,924> (78 instructions at 000001ea8f8fea70)
+7 params, 16 slots, 1 upvalue, 14 locals, 21 constants, 0 functions
+	1	[885]	LOADNIL  	7 2	; 3 out
+	2	[886]	SELF     	10 0 0k	; "GetAllPatchTableMsg"
+	3	[886]	MOVE     	12 1
+	4	[886]	MOVE     	13 2
+	5	[886]	MOVE     	14 3
+	6	[886]	CALL     	10 5 5	; 4 in 4 out
+	7	[886]	MOVE     	9 13
+	8	[886]	MOVE     	8 12
+	9	[886]	MOVE     	7 11
+	10	[886]	MOVE     	3 10
+	11	[887]	EQK      	3 1 1	; nil
+	12	[887]	JMP      	3	; to 16
+	13	[887]	GETFIELD 	10 3 2	; "items"
+	14	[887]	EQK      	10 1 0	; nil
+	15	[887]	JMP      	10	; to 26
+	16	[888]	GETTABUP 	10 0 3	; _ENV "_SP"
+	17	[888]	GETFIELD 	10 10 4	; "Logger"
+	18	[888]	GETFIELD 	10 10 5	; "Log"
+	19	[888]	LOADK    	11 6	; "DataManager:MergeAndCacheTable "
+	20	[888]	MOVE     	12 1
+	21	[888]	LOADK    	13 7	; " data is nil"
+	22	[888]	CONCAT   	11 3
+	23	[888]	CALL     	10 2 1	; 1 in 0 out
+	24	[889]	LOADFALSE	10
+	25	[889]	RETURN1  	10
+	26	[893]	TEST     	7 0
+	27	[893]	JMP      	1	; to 29
+	28	[894]	MOVE     	4 7
+	29	[896]	TEST     	8 0
+	30	[896]	JMP      	1	; to 32
+	31	[897]	MOVE     	5 8
+	32	[899]	TEST     	9 0
+	33	[899]	JMP      	1	; to 35
+	34	[900]	MOVE     	6 9
+	35	[903]	NEWTABLE 	10 2 0	; 0
+	36	[903]	EXTRAARG 	0
+	37	[904]	SETFIELD 	10 8 5	; "message"
+	38	[905]	SETFIELD 	10 9 4	; "proto"
+	39	[908]	GETFIELD 	11 0 10	; "TableGroup"
+	40	[908]	GETFIELD 	11 11 11	; "Client"
+	41	[908]	EQ       	2 11 0
+	42	[908]	JMP      	12	; to 55
+	43	[908]	GETTABUP 	11 0 3	; _ENV "_SP"
+	44	[908]	GETFIELD 	11 11 12	; "IsEditor"
+	45	[908]	TEST     	11 0
+	46	[908]	JMP      	8	; to 55
+	47	[909]	SELF     	11 0 13k	; "GetEditorTableMsg"
+	48	[909]	MOVE     	13 1
+	49	[909]	CALL     	11 3 2	; 2 in 1 out
+	50	[910]	GETFIELD 	12 0 14	; "MergeMessageByID"
+	51	[910]	MOVE     	13 3
+	52	[910]	MOVE     	14 11
+	53	[910]	CALL     	12 3 2	; 2 in 1 out
+	54	[910]	MOVE     	3 12
+	55	[914]	GETFIELD 	11 0 15	; "IsConstTable"
+	56	[914]	MOVE     	12 4
+	57	[914]	MOVE     	13 1
+	58	[914]	CALL     	11 3 2	; 2 in 1 out
+	59	[914]	TEST     	11 0
+	60	[914]	JMP      	6	; to 67
+	61	[915]	GETFIELD 	11 0 16	; "GetConstTableResult"
+	62	[915]	MOVE     	12 3
+	63	[915]	CALL     	11 2 2	; 1 in 1 out
+	64	[916]	GETFIELD 	12 0 17	; "ConstDataTableMap"
+	65	[916]	SETTABLE 	12 1 11
+	66	[916]	JMP      	9	; to 76
+	67	[918]	SELF     	11 0 18k	; "BiToTable"
+	68	[918]	MOVE     	13 10
+	69	[918]	MOVE     	14 3
+	70	[918]	MOVE     	15 6
+	71	[918]	CALL     	11 5 2	; 4 in 1 out
+	72	[919]	GETFIELD 	12 0 19	; "DataTableMap"
+	73	[919]	SETTABLE 	12 1 11
+	74	[920]	GETFIELD 	12 0 20	; "DBConfig"
+	75	[920]	SETTABLE 	12 1 10
+	76	[923]	LOADTRUE 	11
+	77	[923]	RETURN1  	11
+	78	[924]	RETURN0  	
+constants (21) for 000001ea8f8fea70:
+	0	S	"GetAllPatchTableMsg"
+	1	N	nil
+	2	S	"items"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"Log"
+	6	S	"DataManager:MergeAndCacheTable "
+	7	S	" data is nil"
+	8	S	"message"
+	9	S	"proto"
+	10	S	"TableGroup"
+	11	S	"Client"
+	12	S	"IsEditor"
+	13	S	"GetEditorTableMsg"
+	14	S	"MergeMessageByID"
+	15	S	"IsConstTable"
+	16	S	"GetConstTableResult"
+	17	S	"ConstDataTableMap"
+	18	S	"BiToTable"
+	19	S	"DataTableMap"
+	20	S	"DBConfig"
+locals (14) for 000001ea8f8fea70:
+	0	self	1	79
+	1	TableType	1	79
+	2	TableGroup	1	79
+	3	msg	1	79
+	4	proto	1	79
+	5	decode_type	1	79
+	6	base_types	1	79
+	7	patch_proto	2	79
+	8	patch_decode_type	2	79
+	9	patch_base_types	2	79
+	10	config	39	79
+	11	editor_tab_msg	50	55
+	12	const_table_res	64	66
+	13	result	72	76
+upvalues (1) for 000001ea8f8fea70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:934,947> (24 instructions at 000001ea8f8feb00)
+1 param, 10 slots, 1 upvalue, 8 locals, 8 constants, 1 function
+	1	[935]	EQK      	0 0 1	; nil
+	2	[935]	JMP      	3	; to 6
+	3	[935]	GETFIELD 	1 0 1	; "items"
+	4	[935]	EQK      	1 0 0	; nil
+	5	[935]	JMP      	2	; to 8
+	6	[936]	LOADNIL  	1 0	; 1 out
+	7	[936]	RETURN   	1 2 0	; 1 out
+	8	[939]	NEWTABLE 	1 0 0	; 0
+	9	[939]	EXTRAARG 	0
+	10	[940]	GETTABUP 	2 0 2	; _ENV "pairs"
+	11	[940]	GETFIELD 	3 0 1	; "items"
+	12	[940]	CALL     	2 2 5	; 1 in 4 out
+	13	[940]	TFORPREP 	2 3	; to 17
+	14	[941]	GETFIELD 	8 7 3	; "Key"
+	15	[941]	GETFIELD 	9 7 4	; "Value"
+	16	[941]	SETTABLE 	1 8 9
+	17	[940]	TFORCALL 	2 2
+	18	[940]	TFORLOOP 	2 5	; to 14
+	19	[942]	CLOSE    	2
+	20	[944]	CLOSURE  	2 0	; 000001ea8f906f10
+	21	[944]	SETFIELD 	1 5 2	; "__newindex"
+	22	[945]	SETFIELD 	1 6 7k	; "__metatable" "Locked"
+	23	[946]	RETURN   	1 2 0	; 1 out
+	24	[947]	RETURN   	2 1 0	; 0 out
+constants (8) for 000001ea8f8feb00:
+	0	N	nil
+	1	S	"items"
+	2	S	"pairs"
+	3	S	"Key"
+	4	S	"Value"
+	5	S	"__newindex"
+	6	S	"__metatable"
+	7	S	"Locked"
+locals (8) for 000001ea8f8feb00:
+	0	msg	1	25
+	1	result	10	25
+	2	(for state)	13	19
+	3	(for state)	13	19
+	4	(for state)	13	19
+	5	(for state)	13	19
+	6	k	14	17
+	7	v	14	17
+upvalues (1) for 000001ea8f8feb00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:944,944> (8 instructions at 000001ea8f906f10)
+3 params, 7 slots, 1 upvalue, 3 locals, 3 constants, 0 functions
+	1	[944]	GETTABUP 	3 0 0	; _ENV "error"
+	2	[944]	LOADK    	4 1	; "error write to a read-only table with key = "
+	3	[944]	GETTABUP 	5 0 2	; _ENV "tostring"
+	4	[944]	MOVE     	6 1
+	5	[944]	CALL     	5 2 2	; 1 in 1 out
+	6	[944]	CONCAT   	4 2
+	7	[944]	CALL     	3 2 1	; 1 in 0 out
+	8	[944]	RETURN0  	
+constants (3) for 000001ea8f906f10:
+	0	S	"error"
+	1	S	"error write to a read-only table with key = "
+	2	S	"tostring"
+locals (3) for 000001ea8f906f10:
+	0	_	1	9
+	1	k	1	9
+	2	v	1	9
+upvalues (1) for 000001ea8f906f10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:952,967> (44 instructions at 000001ea8f907150)
+1 param, 14 slots, 2 upvalues, 9 locals, 12 constants, 0 functions
+	1	[953]	GETUPVAL 	1 0	; PackedStructArrays
+	2	[953]	GETTABLE 	1 1 0
+	3	[954]	TEST     	1 0
+	4	[954]	JMP      	38	; to 43
+	5	[955]	GETTABUP 	2 1 0	; _ENV "_SP"
+	6	[955]	GETFIELD 	2 2 1	; "BaseType"
+	7	[955]	GETFIELD 	3 1 2	; "TypeName"
+	8	[955]	GETTABLE 	2 2 3
+	9	[955]	GETFIELD 	2 2 3	; "InitFromString"
+	10	[956]	LOADI    	3 1
+	11	[957]	LOADI    	4 1
+	12	[957]	GETFIELD 	5 1 4	; "Count"
+	13	[957]	LOADI    	6 1
+	14	[957]	FORPREP  	4 21	; to 36
+	15	[958]	NEWTABLE 	8 0 1	; 1
+	16	[958]	EXTRAARG 	0
+	17	[958]	GETFIELD 	9 1 2	; "TypeName"
+	18	[958]	GETTABUP 	10 1 5	; _ENV "string"
+	19	[958]	GETFIELD 	10 10 6	; "unpack"
+	20	[958]	GETFIELD 	11 1 7	; "Format"
+	21	[958]	GETFIELD 	12 1 8	; "Bytes"
+	22	[958]	MOVE     	13 3
+	23	[958]	CALL     	10 4 0	; 3 in all out
+	24	[958]	SETLIST  	8 0 0
+	25	[959]	LEN      	9 8
+	26	[959]	GETTABLE 	3 8 9
+	27	[960]	LEN      	9 8
+	28	[960]	SETTABLE 	8 9 9k	; nil
+	29	[961]	GETTABUP 	9 1 10	; _ENV "rawset"
+	30	[961]	MOVE     	10 0
+	31	[961]	MOVE     	11 7
+	32	[961]	MOVE     	12 2
+	33	[961]	MOVE     	13 8
+	34	[961]	CALL     	12 2 0	; 1 in all out
+	35	[961]	CALL     	9 0 1	; all in 0 out
+	36	[957]	FORLOOP  	4 22	; to 15
+	37	[963]	GETUPVAL 	4 0	; PackedStructArrays
+	38	[963]	SETTABLE 	4 0 9k	; nil
+	39	[964]	GETTABUP 	4 1 11	; _ENV "setmetatable"
+	40	[964]	MOVE     	5 0
+	41	[964]	LOADNIL  	6 0	; 1 out
+	42	[964]	CALL     	4 3 1	; 2 in 0 out
+	43	[966]	RETURN1  	0
+	44	[967]	RETURN0  	
+constants (12) for 000001ea8f907150:
+	0	S	"_SP"
+	1	S	"BaseType"
+	2	S	"TypeName"
+	3	S	"InitFromString"
+	4	S	"Count"
+	5	S	"string"
+	6	S	"unpack"
+	7	S	"Format"
+	8	S	"Bytes"
+	9	N	nil
+	10	S	"rawset"
+	11	S	"setmetatable"
+locals (9) for 000001ea8f907150:
+	0	array	1	45
+	1	packed	3	45
+	2	construct	10	43
+	3	offset	11	43
+	4	(for state)	14	37
+	5	(for state)	14	37
+	6	(for state)	14	37
+	7	index	15	36
+	8	items	25	36
+upvalues (2) for 000001ea8f907150:
+	0	PackedStructArrays	1	2
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:970,975> (27 instructions at 000001ea8f9063d0)
+2 params, 6 slots, 2 upvalues, 3 locals, 5 constants, 0 functions
+	1	[971]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[971]	MOVE     	3 1
+	3	[971]	CALL     	2 2 2	; 1 in 1 out
+	4	[971]	EQK      	2 1 0	; "number"
+	5	[971]	JMP      	5	; to 11
+	6	[971]	GETTABUP 	2 0 2	; _ENV "math"
+	7	[971]	GETFIELD 	2 2 3	; "tointeger"
+	8	[971]	MOVE     	3 1
+	9	[971]	CALL     	2 2 2	; 1 in 1 out
+	10	[971]	JMP      	2	; to 13
+	11	[971]	LFALSESKIP	2
+	12	[971]	LOADTRUE 	2
+	13	[972]	TEST     	2 0
+	14	[972]	JMP      	12	; to 27
+	15	[972]	GEI      	2 1 0
+	16	[972]	JMP      	10	; to 27
+	17	[972]	LEN      	3 0
+	18	[972]	LE       	2 3 0
+	19	[972]	JMP      	7	; to 27
+	20	[973]	GETTABUP 	3 0 4	; _ENV "rawget"
+	21	[973]	GETUPVAL 	4 1	; MaterializeStructArray
+	22	[973]	MOVE     	5 0
+	23	[973]	CALL     	4 2 2	; 1 in 1 out
+	24	[973]	MOVE     	5 2
+	25	[973]	TAILCALL 	3 3 0	; 2 in
+	26	[973]	RETURN   	3 0 0	; all out
+	27	[975]	RETURN0  	
+constants (5) for 000001ea8f9063d0:
+	0	S	"type"
+	1	S	"number"
+	2	S	"math"
+	3	S	"tointeger"
+	4	S	"rawget"
+locals (3) for 000001ea8f9063d0:
+	0	array	1	28
+	1	key	1	28
+	2	index	13	28
+upvalues (2) for 000001ea8f9063d0:
+	0	_ENV	0	0
+	1	MaterializeStructArray	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:976,978> (5 instructions at 000001ea8f9064f0)
+1 param, 2 slots, 1 upvalue, 1 local, 1 constant, 0 functions
+	1	[977]	GETUPVAL 	1 0	; PackedStructArrays
+	2	[977]	GETTABLE 	1 1 0
+	3	[977]	GETFIELD 	1 1 0	; "Count"
+	4	[977]	RETURN1  	1
+	5	[978]	RETURN0  	
+constants (1) for 000001ea8f9064f0:
+	0	S	"Count"
+locals (1) for 000001ea8f9064f0:
+	0	array	1	6
+upvalues (1) for 000001ea8f9064f0:
+	0	PackedStructArrays	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:979,981> (7 instructions at 000001ea8f907660)
+1 param, 4 slots, 2 upvalues, 1 local, 1 constant, 0 functions
+	1	[980]	GETTABUP 	1 0 0	; _ENV "next"
+	2	[980]	GETUPVAL 	2 1	; MaterializeStructArray
+	3	[980]	MOVE     	3 0
+	4	[980]	CALL     	2 2 2	; 1 in 1 out
+	5	[980]	LOADNIL  	3 0	; 1 out
+	6	[980]	RETURN   	1 4 0	; 3 out
+	7	[981]	RETURN0  	
+constants (1) for 000001ea8f907660:
+	0	S	"next"
+locals (1) for 000001ea8f907660:
+	0	array	1	8
+upvalues (2) for 000001ea8f907660:
+	0	_ENV	0	0
+	1	MaterializeStructArray	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:982,984> (8 instructions at 000001ea8f9062b0)
+3 params, 7 slots, 2 upvalues, 3 locals, 1 constant, 0 functions
+	1	[983]	GETTABUP 	3 0 0	; _ENV "rawset"
+	2	[983]	GETUPVAL 	4 1	; MaterializeStructArray
+	3	[983]	MOVE     	5 0
+	4	[983]	CALL     	4 2 2	; 1 in 1 out
+	5	[983]	MOVE     	5 1
+	6	[983]	MOVE     	6 2
+	7	[983]	CALL     	3 4 1	; 3 in 0 out
+	8	[984]	RETURN0  	
+constants (1) for 000001ea8f9062b0:
+	0	S	"rawset"
+locals (3) for 000001ea8f9062b0:
+	0	array	1	9
+	1	key	1	9
+	2	value	1	9
+upvalues (2) for 000001ea8f9062b0:
+	0	_ENV	0	0
+	1	MaterializeStructArray	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:987,1009> (84 instructions at 000001ea8f906b20)
+1 param, 21 slots, 3 upvalues, 21 locals, 16 constants, 0 functions
+	1	[988]	GETI     	1 0 1
+	2	[989]	TESTSET  	2 1 0
+	3	[989]	JMP      	1	; to 5
+	4	[989]	GETFIELD 	2 1 0	; "items"
+	5	[990]	TEST     	2 1
+	6	[990]	JMP      	1	; to 8
+	7	[990]	RETURN0  	
+	8	[991]	GETI     	3 2 1
+	9	[992]	GETTABUP 	4 0 1	; _ENV "_SP"
+	10	[992]	GETFIELD 	4 4 2	; "BaseType"
+	11	[992]	GETFIELD 	4 4 3	; "DataTableDoubleFormats"
+	12	[992]	GETTABLE 	4 4 3
+	13	[993]	TEST     	4 1
+	14	[993]	JMP      	1	; to 16
+	15	[993]	RETURN0  	
+	16	[994]	GETFIELD 	5 4 4	; "Format"
+	17	[994]	GETFIELD 	6 4 5	; "Width"
+	18	[995]	LEN      	7 0
+	19	[995]	NEWTABLE 	8 0 0	; 0
+	20	[995]	EXTRAARG 	0
+	21	[995]	NEWTABLE 	9 0 0	; 0
+	22	[995]	EXTRAARG 	0
+	23	[996]	LOADI    	10 1
+	24	[996]	MOVE     	11 7
+	25	[996]	LOADI    	12 1
+	26	[996]	FORPREP  	10 38	; to 65
+	27	[997]	GETTABLE 	14 0 13
+	28	[997]	GETFIELD 	14 14 0	; "items"
+	29	[998]	TEST     	14 0
+	30	[998]	JMP      	8	; to 39
+	31	[998]	GETI     	15 14 1
+	32	[998]	EQ       	15 3 0
+	33	[998]	JMP      	5	; to 39
+	34	[998]	LEN      	15 14
+	35	[998]	ADDI     	16 6 1
+	36	[998]	MMBINI   	6 1 6 0	; __add
+	37	[998]	EQ       	15 16 1
+	38	[998]	JMP      	1	; to 40
+	39	[998]	RETURN0  	
+	40	[999]	LOADI    	15 1
+	41	[999]	MOVE     	16 6
+	42	[999]	LOADI    	17 1
+	43	[999]	FORPREP  	15 9	; to 53
+	44	[1000]	GETTABUP 	19 0 6	; _ENV "tonumber"
+	45	[1000]	ADDI     	20 18 1
+	46	[1000]	MMBINI   	18 1 6 0	; __add
+	47	[1000]	GETTABLE 	20 14 20
+	48	[1000]	CALL     	19 2 2	; 1 in 1 out
+	49	[1001]	TEST     	19 1
+	50	[1001]	JMP      	1	; to 52
+	51	[1001]	RETURN0  	
+	52	[1002]	SETTABLE 	9 18 19
+	53	[999]	FORLOOP  	15 10	; to 44
+	54	[1004]	GETTABUP 	15 0 7	; _ENV "string"
+	55	[1004]	GETFIELD 	15 15 8	; "pack"
+	56	[1004]	MOVE     	16 5
+	57	[1004]	GETTABUP 	17 0 9	; _ENV "table"
+	58	[1004]	GETFIELD 	17 17 10	; "unpack"
+	59	[1004]	MOVE     	18 9
+	60	[1004]	LOADI    	19 1
+	61	[1004]	MOVE     	20 6
+	62	[1004]	CALL     	17 4 0	; 3 in all out
+	63	[1004]	CALL     	15 0 2	; all in 1 out
+	64	[1004]	SETTABLE 	8 13 15
+	65	[996]	FORLOOP  	10 39	; to 27
+	66	[1006]	GETTABUP 	10 0 11	; _ENV "setmetatable"
+	67	[1006]	NEWTABLE 	11 0 0	; 0
+	68	[1006]	EXTRAARG 	0
+	69	[1006]	GETUPVAL 	12 1	; StructArrayMeta
+	70	[1006]	CALL     	10 3 2	; 2 in 1 out
+	71	[1007]	GETUPVAL 	11 2	; PackedStructArrays
+	72	[1007]	NEWTABLE 	12 3 0	; 0
+	73	[1007]	EXTRAARG 	0
+	74	[1007]	SETFIELD 	12 12 3	; "TypeName"
+	75	[1007]	SETFIELD 	12 4 5	; "Format"
+	76	[1007]	SETFIELD 	12 13 7	; "Count"
+	77	[1007]	GETTABUP 	13 0 9	; _ENV "table"
+	78	[1007]	GETFIELD 	13 13 15	; "concat"
+	79	[1007]	MOVE     	14 8
+	80	[1007]	CALL     	13 2 2	; 1 in 1 out
+	81	[1007]	SETFIELD 	12 14 13	; "Bytes"
+	82	[1007]	SETTABLE 	11 10 12
+	83	[1008]	RETURN1  	10
+	84	[1009]	RETURN0  	
+constants (16) for 000001ea8f906b20:
+	0	S	"items"
+	1	S	"_SP"
+	2	S	"BaseType"
+	3	S	"DataTableDoubleFormats"
+	4	S	"Format"
+	5	S	"Width"
+	6	S	"tonumber"
+	7	S	"string"
+	8	S	"pack"
+	9	S	"table"
+	10	S	"unpack"
+	11	S	"setmetatable"
+	12	S	"TypeName"
+	13	S	"Count"
+	14	S	"Bytes"
+	15	S	"concat"
+locals (21) for 000001ea8f906b20:
+	0	array	1	85
+	1	first	2	85
+	2	firstItems	5	85
+	3	typeName	9	85
+	4	packing	13	85
+	5	format	18	85
+	6	width	18	85
+	7	count	23	85
+	8	chunks	23	85
+	9	numbers	23	85
+	10	(for state)	26	66
+	11	(for state)	26	66
+	12	(for state)	26	66
+	13	index	27	65
+	14	items	29	65
+	15	(for state)	43	54
+	16	(for state)	43	54
+	17	(for state)	43	54
+	18	i	44	53
+	19	number	49	53
+	20	packed	71	85
+upvalues (3) for 000001ea8f906b20:
+	0	_ENV	0	0
+	1	StructArrayMeta	1	5
+	2	PackedStructArrays	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1018,1081> (152 instructions at 000001ea8f906d60)
+4 params, 35 slots, 3 upvalues, 39 locals, 17 constants, 0 functions
+	1	[1019]	NEWTABLE 	4 0 0	; 0
+	2	[1019]	EXTRAARG 	0
+	3	[1020]	GETFIELD 	5 2 0	; "items"
+	4	[1020]	EQK      	5 1 0	; nil
+	5	[1020]	JMP      	2	; to 8
+	6	[1021]	LOADNIL  	5 0	; 1 out
+	7	[1021]	RETURN   	5 2 0	; 1 out
+	8	[1024]	GETTABUP 	5 0 2	; _ENV "UE"
+	9	[1024]	GETFIELD 	5 5 3	; "FLuaCpuProfilerTrace"
+	10	[1024]	GETFIELD 	5 5 4	; "OutputBeginDynamicEvent"
+	11	[1024]	LOADK    	6 5	; "DataManager:BiToTable "
+	12	[1024]	GETFIELD 	7 1 6	; "message"
+	13	[1024]	CONCAT   	6 2
+	14	[1024]	CALL     	5 2 1	; 1 in 0 out
+	15	[1025]	NEWTABLE 	5 0 0	; 0
+	16	[1025]	EXTRAARG 	0
+	17	[1026]	EQK      	3 1 1	; nil
+	18	[1026]	JMP      	8	; to 27
+	19	[1027]	GETTABUP 	6 0 7	; _ENV "pairs"
+	20	[1027]	MOVE     	7 3
+	21	[1027]	CALL     	6 2 5	; 1 in 4 out
+	22	[1027]	TFORPREP 	6 1	; to 24
+	23	[1028]	SETTABLE 	5 11 8k	; true
+	24	[1027]	TFORCALL 	6 2
+	25	[1027]	TFORLOOP 	6 3	; to 23
+	26	[1029]	CLOSE    	6
+	27	[1032]	GETTABUP 	6 0 9	; _ENV "next"
+	28	[1032]	MOVE     	7 5
+	29	[1032]	CALL     	6 2 2	; 1 in 1 out
+	30	[1032]	EQK      	6 1 0	; nil
+	31	[1032]	JMP      	10	; to 42
+	32	[1033]	GETFIELD 	4 2 0	; "items"
+	33	[1034]	GETFIELD 	6 0 10	; "MakeDeepConst"
+	34	[1034]	MOVE     	7 4
+	35	[1034]	CALL     	6 2 2	; 1 in 1 out
+	36	[1034]	MOVE     	4 6
+	37	[1035]	GETTABUP 	6 0 2	; _ENV "UE"
+	38	[1035]	GETFIELD 	6 6 3	; "FLuaCpuProfilerTrace"
+	39	[1035]	GETFIELD 	6 6 11	; "OutputEndEvent"
+	40	[1035]	CALL     	6 1 1	; 0 in 0 out
+	41	[1036]	RETURN   	4 2 0	; 1 out
+	42	[1039]	GETTABUP 	6 0 7	; _ENV "pairs"
+	43	[1039]	GETFIELD 	7 1 12	; "proto"
+	44	[1039]	CALL     	6 2 5	; 1 in 4 out
+	45	[1039]	TFORPREP 	6 94	; to 140
+	46	[1040]	GETTABLE 	12 5 10
+	47	[1040]	EQK      	12 1 0	; nil
+	48	[1040]	JMP      	1	; to 50
+	49	[1040]	LFALSESKIP	12
+	50	[1040]	LOADTRUE 	12
+	51	[1041]	GETTABUP 	13 0 7	; _ENV "pairs"
+	52	[1041]	GETFIELD 	14 2 0	; "items"
+	53	[1041]	CALL     	13 2 5	; 1 in 4 out
+	54	[1041]	TFORPREP 	13 82	; to 137
+	55	[1042]	GETTABLE 	19 18 10
+	56	[1043]	EQK      	19 1 1	; nil
+	57	[1043]	JMP      	79	; to 137
+	58	[1044]	TEST     	12 0
+	59	[1044]	JMP      	60	; to 120
+	60	[1045]	GETUPVAL 	20 1	; PackStructArray
+	61	[1045]	MOVE     	21 19
+	62	[1045]	CALL     	20 2 2	; 1 in 1 out
+	63	[1046]	TEST     	20 0
+	64	[1046]	JMP      	3	; to 68
+	65	[1047]	GETUPVAL 	21 2	; PackedStructTables
+	66	[1047]	SETTABLE 	21 4 8k	; true
+	67	[1047]	JMP      	34	; to 102
+	68	[1049]	MOVE     	20 19
+	69	[1050]	GETTABUP 	21 0 7	; _ENV "pairs"
+	70	[1050]	MOVE     	22 19
+	71	[1050]	CALL     	21 2 5	; 1 in 4 out
+	72	[1050]	TFORPREP 	21 26	; to 99
+	73	[1052]	EQK      	25 0 0	; "items"
+	74	[1052]	JMP      	9	; to 84
+	75	[1053]	GETTABUP 	27 0 13	; _ENV "_SP"
+	76	[1053]	GETFIELD 	27 27 14	; "BaseType"
+	77	[1053]	GETI     	28 26 1
+	78	[1053]	GETTABLE 	27 27 28
+	79	[1053]	GETFIELD 	27 27 15	; "InitFromString"
+	80	[1053]	MOVE     	28 26
+	81	[1053]	CALL     	27 2 2	; 1 in 1 out
+	82	[1053]	MOVE     	20 27
+	83	[1053]	JMP      	15	; to 99
+	84	[1056]	GETTABUP 	27 0 7	; _ENV "pairs"
+	85	[1056]	MOVE     	28 26
+	86	[1056]	CALL     	27 2 5	; 1 in 4 out
+	87	[1056]	TFORPREP 	27 8	; to 96
+	88	[1057]	GETTABUP 	33 0 13	; _ENV "_SP"
+	89	[1057]	GETFIELD 	33 33 14	; "BaseType"
+	90	[1057]	GETI     	34 32 1
+	91	[1057]	GETTABLE 	33 33 34
+	92	[1057]	GETFIELD 	33 33 15	; "InitFromString"
+	93	[1057]	MOVE     	34 32
+	94	[1057]	CALL     	33 2 2	; 1 in 1 out
+	95	[1057]	SETTABLE 	20 25 33
+	96	[1056]	TFORCALL 	27 2
+	97	[1056]	TFORLOOP 	27 10	; to 88
+	98	[1058]	CLOSE    	27
+	99	[1050]	TFORCALL 	21 2
+	100	[1050]	TFORLOOP 	21 28	; to 73
+	101	[1060]	CLOSE    	21
+	102	[1062]	GETFIELD 	21 2 0	; "items"
+	103	[1062]	GETTABLE 	21 21 17
+	104	[1062]	GETFIELD 	21 21 16	; "ID"
+	105	[1062]	GETTABLE 	21 4 21
+	106	[1062]	EQK      	21 1 0	; nil
+	107	[1062]	JMP      	6	; to 114
+	108	[1063]	GETFIELD 	21 2 0	; "items"
+	109	[1063]	GETTABLE 	21 21 17
+	110	[1063]	GETFIELD 	21 21 16	; "ID"
+	111	[1063]	NEWTABLE 	22 0 0	; 0
+	112	[1063]	EXTRAARG 	0
+	113	[1063]	SETTABLE 	4 21 22
+	114	[1065]	GETFIELD 	21 2 0	; "items"
+	115	[1065]	GETTABLE 	21 21 17
+	116	[1065]	GETFIELD 	21 21 16	; "ID"
+	117	[1065]	GETTABLE 	21 4 21
+	118	[1065]	SETTABLE 	21 10 20
+	119	[1065]	JMP      	17	; to 137
+	120	[1067]	GETFIELD 	20 2 0	; "items"
+	121	[1067]	GETTABLE 	20 20 17
+	122	[1067]	GETFIELD 	20 20 16	; "ID"
+	123	[1067]	GETTABLE 	20 4 20
+	124	[1067]	EQK      	20 1 0	; nil
+	125	[1067]	JMP      	6	; to 132
+	126	[1068]	GETFIELD 	20 2 0	; "items"
+	127	[1068]	GETTABLE 	20 20 17
+	128	[1068]	GETFIELD 	20 20 16	; "ID"
+	129	[1068]	NEWTABLE 	21 0 0	; 0
+	130	[1068]	EXTRAARG 	0
+	131	[1068]	SETTABLE 	4 20 21
+	132	[1070]	GETFIELD 	20 2 0	; "items"
+	133	[1070]	GETTABLE 	20 20 17
+	134	[1070]	GETFIELD 	20 20 16	; "ID"
+	135	[1070]	GETTABLE 	20 4 20
+	136	[1070]	SETTABLE 	20 10 19
+	137	[1041]	TFORCALL 	13 2
+	138	[1041]	TFORLOOP 	13 84	; to 55
+	139	[1073]	CLOSE    	13
+	140	[1039]	TFORCALL 	6 2
+	141	[1039]	TFORLOOP 	6 96	; to 46
+	142	[1074]	CLOSE    	6
+	143	[1075]	GETTABUP 	6 0 2	; _ENV "UE"
+	144	[1075]	GETFIELD 	6 6 3	; "FLuaCpuProfilerTrace"
+	145	[1075]	GETFIELD 	6 6 11	; "OutputEndEvent"
+	146	[1075]	CALL     	6 1 1	; 0 in 0 out
+	147	[1078]	GETFIELD 	6 0 10	; "MakeDeepConst"
+	148	[1078]	MOVE     	7 4
+	149	[1078]	CALL     	6 2 2	; 1 in 1 out
+	150	[1078]	MOVE     	4 6
+	151	[1080]	RETURN   	4 2 0	; 1 out
+	152	[1081]	RETURN   	6 1 0	; 0 out
+constants (17) for 000001ea8f906d60:
+	0	S	"items"
+	1	N	nil
+	2	S	"UE"
+	3	S	"FLuaCpuProfilerTrace"
+	4	S	"OutputBeginDynamicEvent"
+	5	S	"DataManager:BiToTable "
+	6	S	"message"
+	7	S	"pairs"
+	8	B	true
+	9	S	"next"
+	10	S	"MakeDeepConst"
+	11	S	"OutputEndEvent"
+	12	S	"proto"
+	13	S	"_SP"
+	14	S	"BaseType"
+	15	S	"InitFromString"
+	16	S	"ID"
+locals (39) for 000001ea8f906d60:
+	0	self	1	153
+	1	DBConfig	1	153
+	2	msg	1	153
+	3	in_base_types	1	153
+	4	TestInfo1	3	153
+	5	base_types	17	153
+	6	(for state)	22	26
+	7	(for state)	22	26
+	8	(for state)	22	26
+	9	(for state)	22	26
+	10	_	23	24
+	11	v	23	24
+	12	(for state)	45	142
+	13	(for state)	45	142
+	14	(for state)	45	142
+	15	(for state)	45	142
+	16	k	46	140
+	17	v	46	140
+	18	is_base_type	51	140
+	19	(for state)	54	139
+	20	(for state)	54	139
+	21	(for state)	54	139
+	22	(for state)	54	139
+	23	i	55	137
+	24	v1	55	137
+	25	item	56	137
+	26	item_tem	63	119
+	27	(for state)	72	101
+	28	(for state)	72	101
+	29	(for state)	72	101
+	30	(for state)	72	101
+	31	key	73	99
+	32	value	73	99
+	33	(for state)	87	98
+	34	(for state)	87	98
+	35	(for state)	87	98
+	36	(for state)	87	98
+	37	_	88	96
+	38	value1	88	96
+upvalues (3) for 000001ea8f906d60:
+	0	_ENV	0	0
+	1	PackStructArray	1	6
+	2	PackedStructTables	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1088,1090> (6 instructions at 000001ea8f906340)
+1 param, 4 slots, 1 upvalue, 1 local, 2 constants, 0 functions
+	1	[1089]	GETTABUP 	1 0 0	; _ENV "rawget"
+	2	[1089]	MOVE     	2 0
+	3	[1089]	LOADK    	3 1	; "__protected"
+	4	[1089]	TAILCALL 	1 3 0	; 2 in
+	5	[1089]	RETURN   	1 0 0	; all out
+	6	[1090]	RETURN0  	
+constants (2) for 000001ea8f906340:
+	0	S	"rawget"
+	1	S	"__protected"
+locals (1) for 000001ea8f906340:
+	0	proxy	1	7
+upvalues (1) for 000001ea8f906340:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1092,1098> (20 instructions at 000001ea8f907270)
+2 params, 8 slots, 2 upvalues, 3 locals, 6 constants, 0 functions
+	1	[1093]	GETTABUP 	2 0 0	; _ENV "rawget"
+	2	[1093]	MOVE     	3 0
+	3	[1093]	LOADK    	4 1	; "__protected"
+	4	[1093]	CALL     	2 3 2	; 2 in 1 out
+	5	[1093]	GETTABLE 	2 2 1
+	6	[1094]	GETTABUP 	3 0 2	; _ENV "type"
+	7	[1094]	MOVE     	4 2
+	8	[1094]	CALL     	3 2 2	; 1 in 1 out
+	9	[1094]	EQK      	3 3 0	; "table"
+	10	[1094]	JMP      	8	; to 19
+	11	[1095]	GETTABUP 	3 1 4	; DataManager "MakeDeepConstInner"
+	12	[1095]	MOVE     	4 2
+	13	[1095]	GETTABUP 	5 0 0	; _ENV "rawget"
+	14	[1095]	MOVE     	6 0
+	15	[1095]	LOADK    	7 5	; "__cache"
+	16	[1095]	CALL     	5 3 0	; 2 in all out
+	17	[1095]	TAILCALL 	3 0 0	; -1 in
+	18	[1095]	RETURN   	3 0 0	; all out
+	19	[1097]	RETURN1  	2
+	20	[1098]	RETURN0  	
+constants (6) for 000001ea8f907270:
+	0	S	"rawget"
+	1	S	"__protected"
+	2	S	"type"
+	3	S	"table"
+	4	S	"MakeDeepConstInner"
+	5	S	"__cache"
+locals (3) for 000001ea8f907270:
+	0	proxy	1	21
+	1	index	1	21
+	2	ret	6	21
+upvalues (2) for 000001ea8f907270:
+	0	_ENV	0	0
+	1	DataManager	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1100,1102> (6 instructions at 000001ea8f906df0)
+0 params, 2 slots, 1 upvalue, 0 locals, 4 constants, 0 functions
+	1	[1101]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[1101]	GETFIELD 	0 0 1	; "Logger"
+	3	[1101]	GETFIELD 	0 0 2	; "LogWarn"
+	4	[1101]	LOADK    	1 3	; "Invalid operation! Can't set value to const table!"
+	5	[1101]	CALL     	0 2 1	; 1 in 0 out
+	6	[1102]	RETURN0  	
+constants (4) for 000001ea8f906df0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"Invalid operation! Can't set value to const table!"
+locals (0) for 000001ea8f906df0:
+upvalues (1) for 000001ea8f906df0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1104,1106> (8 instructions at 000001ea8f9076f0)
+1 param, 5 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[1105]	GETTABUP 	1 0 0	; _ENV "pairs"
+	2	[1105]	GETTABUP 	2 0 1	; _ENV "rawget"
+	3	[1105]	MOVE     	3 0
+	4	[1105]	LOADK    	4 2	; "__protected"
+	5	[1105]	CALL     	2 3 0	; 2 in all out
+	6	[1105]	TAILCALL 	1 0 0	; -1 in
+	7	[1105]	RETURN   	1 0 0	; all out
+	8	[1106]	RETURN0  	
+constants (3) for 000001ea8f9076f0:
+	0	S	"pairs"
+	1	S	"rawget"
+	2	S	"__protected"
+locals (1) for 000001ea8f9076f0:
+	0	proxy	1	9
+upvalues (1) for 000001ea8f9076f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1108,1110> (8 instructions at 000001ea8f906cd0)
+1 param, 5 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[1109]	GETTABUP 	1 0 0	; _ENV "ipairs"
+	2	[1109]	GETTABUP 	2 0 1	; _ENV "rawget"
+	3	[1109]	MOVE     	3 0
+	4	[1109]	LOADK    	4 2	; "__protected"
+	5	[1109]	CALL     	2 3 0	; 2 in all out
+	6	[1109]	TAILCALL 	1 0 0	; -1 in
+	7	[1109]	RETURN   	1 0 0	; all out
+	8	[1110]	RETURN0  	
+constants (3) for 000001ea8f906cd0:
+	0	S	"ipairs"
+	1	S	"rawget"
+	2	S	"__protected"
+locals (1) for 000001ea8f906cd0:
+	0	proxy	1	9
+upvalues (1) for 000001ea8f906cd0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1112,1114> (7 instructions at 000001ea8f907a50)
+1 param, 4 slots, 1 upvalue, 1 local, 2 constants, 0 functions
+	1	[1113]	GETTABUP 	1 0 0	; _ENV "rawget"
+	2	[1113]	MOVE     	2 0
+	3	[1113]	LOADK    	3 1	; "__protected"
+	4	[1113]	CALL     	1 3 2	; 2 in 1 out
+	5	[1113]	LEN      	1 1
+	6	[1113]	RETURN1  	1
+	7	[1114]	RETURN0  	
+constants (2) for 000001ea8f907a50:
+	0	S	"rawget"
+	1	S	"__protected"
+locals (1) for 000001ea8f907a50:
+	0	proxy	1	8
+upvalues (1) for 000001ea8f907a50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1123,1150> (50 instructions at 000001ea8f905da0)
+2 params, 12 slots, 3 upvalues, 17 locals, 6 constants, 0 functions
+	1	[1124]	GETTABLE 	2 1 0
+	2	[1125]	TEST     	2 0
+	3	[1125]	JMP      	1	; to 5
+	4	[1126]	RETURN   	2 2 0	; 1 out
+	5	[1129]	GETTABUP 	3 0 0	; _ENV "getmetatable"
+	6	[1129]	MOVE     	4 0
+	7	[1129]	CALL     	3 2 2	; 1 in 1 out
+	8	[1130]	GETUPVAL 	4 1	; PUBLIC_METATABLE
+	9	[1131]	TEST     	3 0
+	10	[1131]	JMP      	29	; to 40
+	11	[1132]	GETUPVAL 	5 2	; SharedMetatables
+	12	[1132]	GETTABLE 	4 5 3
+	13	[1133]	EQK      	4 1 0	; nil
+	14	[1133]	JMP      	25	; to 40
+	15	[1134]	NEWTABLE 	5 0 0	; 0
+	16	[1134]	EXTRAARG 	0
+	17	[1134]	MOVE     	4 5
+	18	[1135]	GETTABUP 	5 0 2	; _ENV "pairs"
+	19	[1135]	MOVE     	6 3
+	20	[1135]	CALL     	5 2 5	; 1 in 4 out
+	21	[1135]	TFORPREP 	5 5	; to 27
+	22	[1136]	GETUPVAL 	11 1	; PUBLIC_METATABLE
+	23	[1136]	GETTABLE 	11 11 9
+	24	[1136]	EQK      	11 1 0	; nil
+	25	[1136]	JMP      	1	; to 27
+	26	[1137]	SETTABLE 	4 9 10
+	27	[1135]	TFORCALL 	5 2
+	28	[1135]	TFORLOOP 	5 7	; to 22
+	29	[1139]	CLOSE    	5
+	30	[1140]	GETTABUP 	5 0 2	; _ENV "pairs"
+	31	[1140]	GETUPVAL 	6 1	; PUBLIC_METATABLE
+	32	[1140]	CALL     	5 2 5	; 1 in 4 out
+	33	[1140]	TFORPREP 	5 1	; to 35
+	34	[1141]	SETTABLE 	4 9 10
+	35	[1140]	TFORCALL 	5 2
+	36	[1140]	TFORLOOP 	5 3	; to 34
+	37	[1142]	CLOSE    	5
+	38	[1143]	GETUPVAL 	5 2	; SharedMetatables
+	39	[1143]	SETTABLE 	5 3 4
+	40	[1147]	GETTABUP 	5 0 3	; _ENV "setmetatable"
+	41	[1147]	NEWTABLE 	6 2 0	; 0
+	42	[1147]	EXTRAARG 	0
+	43	[1147]	SETFIELD 	6 4 0	; "__protected"
+	44	[1147]	SETFIELD 	6 5 1	; "__cache"
+	45	[1147]	MOVE     	7 4
+	46	[1147]	CALL     	5 3 2	; 2 in 1 out
+	47	[1147]	MOVE     	2 5
+	48	[1148]	SETTABLE 	1 0 2
+	49	[1149]	RETURN   	2 2 0	; 1 out
+	50	[1150]	RETURN   	5 1 0	; 0 out
+constants (6) for 000001ea8f905da0:
+	0	S	"getmetatable"
+	1	N	nil
+	2	S	"pairs"
+	3	S	"setmetatable"
+	4	S	"__protected"
+	5	S	"__cache"
+locals (17) for 000001ea8f905da0:
+	0	protected_tb	1	51
+	1	cache	1	51
+	2	const_tb	2	51
+	3	orig_meta	8	51
+	4	new_meta	9	51
+	5	(for state)	21	29
+	6	(for state)	21	29
+	7	(for state)	21	29
+	8	(for state)	21	29
+	9	key	22	27
+	10	value	22	27
+	11	(for state)	33	37
+	12	(for state)	33	37
+	13	(for state)	33	37
+	14	(for state)	33	37
+	15	key	34	35
+	16	value	34	35
+upvalues (3) for 000001ea8f905da0:
+	0	_ENV	0	0
+	1	PUBLIC_METATABLE	1	7
+	2	SharedMetatables	1	8
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1156,1158> (7 instructions at 000001ea8f9066a0)
+1 param, 4 slots, 1 upvalue, 1 local, 1 constant, 0 functions
+	1	[1157]	GETTABUP 	1 0 0	; DataManager "MakeDeepConstInner"
+	2	[1157]	MOVE     	2 0
+	3	[1157]	NEWTABLE 	3 0 0	; 0
+	4	[1157]	EXTRAARG 	0
+	5	[1157]	TAILCALL 	1 3 0	; 2 in
+	6	[1157]	RETURN   	1 0 0	; all out
+	7	[1158]	RETURN0  	
+constants (1) for 000001ea8f9066a0:
+	0	S	"MakeDeepConstInner"
+locals (1) for 000001ea8f9066a0:
+	0	protected_tb	1	8
+upvalues (1) for 000001ea8f9066a0:
+	0	DataManager	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1168,1195> (65 instructions at 000001ea8f907ae0)
+2 params, 11 slots, 1 upvalue, 16 locals, 12 constants, 0 functions
+	1	[1169]	GETTABUP 	2 0 0	; _ENV "string"
+	2	[1169]	GETFIELD 	2 2 1	; "lower"
+	3	[1169]	MOVE     	3 1
+	4	[1169]	CALL     	2 2 2	; 1 in 1 out
+	5	[1169]	MOVE     	1 2
+	6	[1170]	GETTABUP 	2 0 0	; _ENV "string"
+	7	[1170]	GETFIELD 	2 2 2	; "sub"
+	8	[1170]	MOVE     	3 1
+	9	[1170]	LOADK    	4 3	; "config"
+	10	[1170]	LEN      	4 4
+	11	[1170]	UNM      	4 4
+	12	[1170]	CALL     	2 3 2	; 2 in 1 out
+	13	[1170]	EQK      	2 3 1	; "config"
+	14	[1170]	JMP      	9	; to 24
+	15	[1170]	GETTABUP 	2 0 0	; _ENV "string"
+	16	[1170]	GETFIELD 	2 2 2	; "sub"
+	17	[1170]	MOVE     	3 1
+	18	[1170]	LOADK    	4 4	; "configtable"
+	19	[1170]	LEN      	4 4
+	20	[1170]	UNM      	4 4
+	21	[1170]	CALL     	2 3 2	; 2 in 1 out
+	22	[1170]	EQK      	2 4 0	; "configtable"
+	23	[1170]	JMP      	39	; to 63
+	24	[1171]	LOADI    	2 0
+	25	[1172]	GETTABUP 	3 0 5	; _ENV "pairs"
+	26	[1172]	MOVE     	4 0
+	27	[1172]	CALL     	3 2 5	; 1 in 4 out
+	28	[1172]	TFORPREP 	3 2	; to 31
+	29	[1173]	ADDI     	2 2 1
+	30	[1173]	MMBINI   	2 1 6 0	; __add
+	31	[1172]	TFORCALL 	3 2
+	32	[1172]	TFORLOOP 	3 4	; to 29
+	33	[1174]	CLOSE    	3
+	34	[1176]	EQI      	2 3 0
+	35	[1176]	JMP      	27	; to 63
+	36	[1177]	NEWTABLE 	3 3 0	; 0
+	37	[1177]	EXTRAARG 	0
+	38	[1178]	SETFIELD 	3 6 7k	; "ID" false
+	39	[1179]	SETFIELD 	3 8 7k	; "Key" false
+	40	[1180]	SETFIELD 	3 9 7k	; "Value" false
+	41	[1182]	GETTABUP 	4 0 5	; _ENV "pairs"
+	42	[1182]	MOVE     	5 0
+	43	[1182]	CALL     	4 2 5	; 1 in 4 out
+	44	[1182]	TFORPREP 	4 4	; to 49
+	45	[1183]	GETTABLE 	10 3 8
+	46	[1183]	EQK      	10 10 1	; nil
+	47	[1183]	JMP      	1	; to 49
+	48	[1184]	SETTABLE 	3 8 11k	; true
+	49	[1182]	TFORCALL 	4 2
+	50	[1182]	TFORLOOP 	4 6	; to 45
+	51	[1186]	CLOSE    	4
+	52	[1188]	GETFIELD 	4 3 6	; "ID"
+	53	[1188]	TEST     	4 0
+	54	[1188]	JMP      	8	; to 63
+	55	[1188]	GETFIELD 	4 3 8	; "Key"
+	56	[1188]	TEST     	4 0
+	57	[1188]	JMP      	5	; to 63
+	58	[1188]	GETFIELD 	4 3 9	; "Value"
+	59	[1188]	TEST     	4 0
+	60	[1188]	JMP      	2	; to 63
+	61	[1189]	LOADTRUE 	4
+	62	[1189]	RETURN   	4 2 0	; 1 out
+	63	[1194]	LOADFALSE	2
+	64	[1194]	RETURN   	2 2 0	; 1 out
+	65	[1195]	RETURN   	2 1 0	; 0 out
+constants (12) for 000001ea8f907ae0:
+	0	S	"string"
+	1	S	"lower"
+	2	S	"sub"
+	3	S	"config"
+	4	S	"configtable"
+	5	S	"pairs"
+	6	S	"ID"
+	7	B	false
+	8	S	"Key"
+	9	S	"Value"
+	10	N	nil
+	11	B	true
+locals (16) for 000001ea8f907ae0:
+	0	table_proto	1	66
+	1	table_type	1	66
+	2	count	25	63
+	3	(for state)	28	33
+	4	(for state)	28	33
+	5	(for state)	28	33
+	6	(for state)	28	33
+	7	_	29	31
+	8	_	29	31
+	9	proto_tmp	41	63
+	10	(for state)	44	51
+	11	(for state)	44	51
+	12	(for state)	44	51
+	13	(for state)	44	51
+	14	k	45	49
+	15	v	45	49
+upvalues (1) for 000001ea8f907ae0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1202,1329> (262 instructions at 000001ea8f905f50)
+2 params, 29 slots, 1 upvalue, 38 locals, 42 constants, 0 functions
+	1	[1203]	EQK      	1 0 1	; nil
+	2	[1203]	JMP      	3	; to 6
+	3	[1203]	LEN      	2 1
+	4	[1203]	EQI      	2 0 0
+	5	[1203]	JMP      	1	; to 7
+	6	[1204]	RETURN   	2 1 0	; 0 out
+	7	[1210]	GETTABUP 	2 0 1	; _ENV "pcall"
+	8	[1210]	GETTABUP 	3 0 2	; _ENV "_SP"
+	9	[1210]	GETFIELD 	3 3 3	; "pb"
+	10	[1210]	GETFIELD 	3 3 4	; "decode"
+	11	[1210]	GETFIELD 	4 0 5	; "public_message"
+	12	[1210]	MOVE     	5 1
+	13	[1210]	CALL     	2 4 3	; 3 in 2 out
+	14	[1212]	TEST     	2 1
+	15	[1212]	JMP      	9	; to 25
+	16	[1213]	GETTABUP 	4 0 2	; _ENV "_SP"
+	17	[1213]	GETFIELD 	4 4 6	; "Logger"
+	18	[1213]	GETFIELD 	4 4 7	; "LogError"
+	19	[1213]	LOADK    	5 8	; "DataManager:DecodeMessage decode public message failed, error=%s"
+	20	[1213]	GETTABUP 	6 0 9	; _ENV "tostring"
+	21	[1213]	MOVE     	7 3
+	22	[1213]	CALL     	6 2 0	; 1 in all out
+	23	[1213]	CALL     	4 0 1	; all in 0 out
+	24	[1215]	RETURN   	4 1 0	; 0 out
+	25	[1218]	MOVE     	4 3
+	26	[1219]	EQK      	4 0 1	; nil
+	27	[1219]	JMP      	6	; to 34
+	28	[1219]	GETFIELD 	5 4 10	; "message"
+	29	[1219]	EQK      	5 0 1	; nil
+	30	[1219]	JMP      	3	; to 34
+	31	[1219]	GETFIELD 	5 4 11	; "body"
+	32	[1219]	EQK      	5 0 0	; nil
+	33	[1219]	JMP      	30	; to 64
+	34	[1220]	GETTABUP 	5 0 2	; _ENV "_SP"
+	35	[1220]	GETFIELD 	5 5 6	; "Logger"
+	36	[1220]	GETFIELD 	5 5 7	; "LogError"
+	37	[1221]	LOADK    	6 12	; "DataManager:DecodeMessage public message is invalid, hasMsg=%s, hasMessage=%s, hasBody=%s"
+	38	[1222]	GETTABUP 	7 0 9	; _ENV "tostring"
+	39	[1222]	EQK      	4 0 0	; nil
+	40	[1222]	JMP      	1	; to 42
+	41	[1222]	LFALSESKIP	8
+	42	[1222]	LOADTRUE 	8
+	43	[1222]	CALL     	7 2 2	; 1 in 1 out
+	44	[1223]	GETTABUP 	8 0 9	; _ENV "tostring"
+	45	[1223]	EQK      	4 0 1	; nil
+	46	[1223]	JMP      	3	; to 50
+	47	[1223]	GETFIELD 	9 4 10	; "message"
+	48	[1223]	EQK      	9 0 0	; nil
+	49	[1223]	JMP      	1	; to 51
+	50	[1223]	LFALSESKIP	9
+	51	[1223]	LOADTRUE 	9
+	52	[1223]	CALL     	8 2 2	; 1 in 1 out
+	53	[1224]	GETTABUP 	9 0 9	; _ENV "tostring"
+	54	[1224]	EQK      	4 0 1	; nil
+	55	[1224]	JMP      	3	; to 59
+	56	[1224]	GETFIELD 	10 4 11	; "body"
+	57	[1224]	EQK      	10 0 0	; nil
+	58	[1224]	JMP      	1	; to 60
+	59	[1224]	LFALSESKIP	10
+	60	[1224]	LOADTRUE 	10
+	61	[1224]	CALL     	9 2 0	; 1 in all out
+	62	[1220]	CALL     	5 0 1	; all in 0 out
+	63	[1227]	RETURN   	5 1 0	; 0 out
+	64	[1236]	LOADNIL  	5 1	; 2 out
+	65	[1238]	LOADFALSE	7
+	66	[1239]	LOADNIL  	8 1	; 2 out
+	67	[1242]	GETTABUP 	10 0 2	; _ENV "_SP"
+	68	[1242]	GETFIELD 	10 10 13	; "IsShipping"
+	69	[1242]	TEST     	10 0
+	70	[1242]	JMP      	5	; to 76
+	71	[1242]	GETTABUP 	10 0 2	; _ENV "_SP"
+	72	[1242]	GETFIELD 	10 10 14	; "GEnv"
+	73	[1242]	GETFIELD 	10 10 15	; "Platform"
+	74	[1242]	EQK      	10 16 1	; "IOS"
+	75	[1242]	JMP      	9	; to 85
+	76	[1243]	GETTABUP 	10 0 1	; _ENV "pcall"
+	77	[1243]	GETTABUP 	11 0 2	; _ENV "_SP"
+	78	[1243]	GETFIELD 	11 11 3	; "pb"
+	79	[1243]	GETFIELD 	11 11 17	; "ensure_tableplan"
+	80	[1243]	GETFIELD 	12 4 10	; "message"
+	81	[1243]	CALL     	10 3 4	; 2 in 3 out
+	82	[1243]	MOVE     	9 12
+	83	[1243]	MOVE     	8 11
+	84	[1243]	MOVE     	7 10
+	85	[1245]	TEST     	7 0
+	86	[1245]	JMP      	3	; to 90
+	87	[1246]	MOVE     	5 8
+	88	[1247]	MOVE     	6 9
+	89	[1247]	JMP      	8	; to 98
+	90	[1249]	GETTABUP 	10 0 2	; _ENV "_SP"
+	91	[1249]	GETFIELD 	10 10 6	; "Logger"
+	92	[1249]	GETFIELD 	10 10 18	; "LogWarn"
+	93	[1249]	LOADK    	11 19	; "DataManager:DecodeMessage ensure_tableplan failed, fallback to protoc load, error=%s"
+	94	[1249]	GETTABUP 	12 0 9	; _ENV "tostring"
+	95	[1249]	MOVE     	13 8
+	96	[1249]	CALL     	12 2 0	; 1 in all out
+	97	[1249]	CALL     	10 0 1	; all in 0 out
+	98	[1252]	EQK      	5 0 1	; nil
+	99	[1252]	JMP      	5	; to 105
+	100	[1252]	EQK      	6 0 1	; nil
+	101	[1252]	JMP      	3	; to 105
+	102	[1252]	GETFIELD 	10 6 20	; "decode_type"
+	103	[1252]	EQK      	10 0 0	; nil
+	104	[1252]	JMP      	1	; to 106
+	105	[1252]	LFALSESKIP	10
+	106	[1252]	LOADTRUE 	10
+	107	[1253]	LOADNIL  	11 0	; 1 out
+	108	[1254]	TEST     	10 1
+	109	[1254]	JMP      	18	; to 128
+	110	[1256]	GETTABUP 	12 0 1	; _ENV "pcall"
+	111	[1256]	GETFIELD 	13 0 21	; "protoc"
+	112	[1256]	GETFIELD 	13 13 22	; "load"
+	113	[1256]	GETFIELD 	14 0 21	; "protoc"
+	114	[1256]	GETFIELD 	15 4 10	; "message"
+	115	[1256]	CALL     	12 4 5	; 3 in 4 out
+	116	[1257]	TEST     	12 1
+	117	[1257]	JMP      	9	; to 127
+	118	[1258]	GETTABUP 	16 0 2	; _ENV "_SP"
+	119	[1258]	GETFIELD 	16 16 6	; "Logger"
+	120	[1258]	GETFIELD 	16 16 7	; "LogError"
+	121	[1258]	LOADK    	17 23	; "DataManager:DecodeMessage protoc load failed, error=%s"
+	122	[1258]	GETTABUP 	18 0 9	; _ENV "tostring"
+	123	[1258]	MOVE     	19 13
+	124	[1258]	CALL     	18 2 0	; 1 in all out
+	125	[1258]	CALL     	16 0 1	; all in 0 out
+	126	[1261]	RETURN   	16 1 0	; 0 out
+	127	[1263]	MOVE     	11 15
+	128	[1266]	TEST     	10 0
+	129	[1266]	JMP      	32	; to 162
+	130	[1268]	GETFIELD 	12 6 24	; "proto"
+	131	[1268]	TEST     	12 1
+	132	[1268]	JMP      	2	; to 135
+	133	[1268]	NEWTABLE 	12 0 0	; 0
+	134	[1268]	EXTRAARG 	0
+	135	[1269]	GETFIELD 	13 6 20	; "decode_type"
+	136	[1272]	GETTABUP 	14 0 1	; _ENV "pcall"
+	137	[1272]	GETTABUP 	15 0 2	; _ENV "_SP"
+	138	[1272]	GETFIELD 	15 15 3	; "pb"
+	139	[1272]	GETFIELD 	15 15 25	; "decodebody_plan"
+	140	[1272]	MOVE     	16 5
+	141	[1272]	GETFIELD 	17 4 11	; "body"
+	142	[1272]	CALL     	14 4 3	; 3 in 2 out
+	143	[1275]	TEST     	14 1
+	144	[1275]	JMP      	12	; to 157
+	145	[1276]	GETTABUP 	16 0 2	; _ENV "_SP"
+	146	[1276]	GETFIELD 	16 16 6	; "Logger"
+	147	[1276]	GETFIELD 	16 16 7	; "LogError"
+	148	[1276]	LOADK    	17 26	; "DataManager:DecodeMessage decodebody_plan failed, decode_type=%s, error=%s"
+	149	[1276]	GETTABUP 	18 0 9	; _ENV "tostring"
+	150	[1276]	MOVE     	19 13
+	151	[1276]	CALL     	18 2 2	; 1 in 1 out
+	152	[1276]	GETTABUP 	19 0 9	; _ENV "tostring"
+	153	[1276]	MOVE     	20 15
+	154	[1276]	CALL     	19 2 0	; 1 in all out
+	155	[1276]	CALL     	16 0 1	; all in 0 out
+	156	[1277]	RETURN   	16 1 0	; 0 out
+	157	[1279]	MOVE     	16 15
+	158	[1279]	MOVE     	17 12
+	159	[1279]	MOVE     	18 13
+	160	[1279]	GETFIELD 	19 4 27	; "basetypes"
+	161	[1279]	RETURN   	16 5 0	; 4 out
+	162	[1284]	EQK      	11 0 0	; nil
+	163	[1284]	JMP      	1	; to 165
+	164	[1286]	RETURN   	12 1 0	; 0 out
+	165	[1289]	GETFIELD 	12 11 28	; "file"
+	166	[1289]	EQK      	12 0 1	; nil
+	167	[1289]	JMP      	9	; to 177
+	168	[1289]	GETFIELD 	12 11 28	; "file"
+	169	[1289]	GETI     	12 12 1
+	170	[1289]	EQK      	12 0 1	; nil
+	171	[1289]	JMP      	5	; to 177
+	172	[1289]	GETFIELD 	12 11 28	; "file"
+	173	[1289]	GETI     	12 12 1
+	174	[1289]	GETFIELD 	12 12 29	; "message_type"
+	175	[1289]	EQK      	12 0 0	; nil
+	176	[1289]	JMP      	6	; to 183
+	177	[1290]	GETTABUP 	12 0 2	; _ENV "_SP"
+	178	[1290]	GETFIELD 	12 12 6	; "Logger"
+	179	[1290]	GETFIELD 	12 12 7	; "LogError"
+	180	[1290]	LOADK    	13 30	; "DataManager:DecodeMessage fallback desc is invalid"
+	181	[1290]	CALL     	12 2 1	; 1 in 0 out
+	182	[1292]	RETURN   	12 1 0	; 0 out
+	183	[1295]	NEWTABLE 	12 0 0	; 0
+	184	[1295]	EXTRAARG 	0
+	185	[1296]	LOADNIL  	13 0	; 1 out
+	186	[1300]	GETTABUP 	14 0 31	; _ENV "pairs"
+	187	[1300]	GETFIELD 	15 11 28	; "file"
+	188	[1300]	GETI     	15 15 1
+	189	[1300]	GETFIELD 	15 15 29	; "message_type"
+	190	[1300]	CALL     	14 2 5	; 1 in 4 out
+	191	[1300]	TFORPREP 	14 33	; to 225
+	192	[1301]	GETTABUP 	20 0 32	; _ENV "string"
+	193	[1301]	GETFIELD 	20 20 33	; "find"
+	194	[1301]	GETFIELD 	21 19 34	; "name"
+	195	[1301]	LOADK    	22 35	; "_ARRAY"
+	196	[1301]	CALL     	20 3 3	; 2 in 2 out
+	197	[1302]	TEST     	21 0
+	198	[1302]	JMP      	9	; to 208
+	199	[1303]	GETFIELD 	13 19 34	; "name"
+	200	[1304]	GETTABUP 	22 0 2	; _ENV "_SP"
+	201	[1304]	GETFIELD 	22 22 6	; "Logger"
+	202	[1304]	GETFIELD 	22 22 18	; "LogWarn"
+	203	[1304]	LOADK    	23 36	; "DataManager:DecodeMessage old method decode_type is:"
+	204	[1304]	MOVE     	24 13
+	205	[1304]	CONCAT   	23 2
+	206	[1304]	CALL     	22 2 1	; 1 in 0 out
+	207	[1304]	JMP      	17	; to 225
+	208	[1306]	GETFIELD 	22 11 28	; "file"
+	209	[1306]	GETI     	22 22 1
+	210	[1306]	GETFIELD 	22 22 29	; "message_type"
+	211	[1306]	LEN      	22 22
+	212	[1306]	EQI      	22 3 0
+	213	[1306]	JMP      	2	; to 216
+	214	[1306]	EQI      	18 1 1
+	215	[1306]	JMP      	9	; to 225
+	216	[1307]	GETTABUP 	22 0 31	; _ENV "pairs"
+	217	[1307]	GETFIELD 	23 19 37	; "field"
+	218	[1307]	CALL     	22 2 5	; 1 in 4 out
+	219	[1307]	TFORPREP 	22 2	; to 222
+	220	[1308]	GETFIELD 	28 27 34	; "name"
+	221	[1308]	SETTABLE 	12 28 26
+	222	[1307]	TFORCALL 	22 2
+	223	[1307]	TFORLOOP 	22 4	; to 220
+	224	[1309]	CLOSE    	22
+	225	[1300]	TFORCALL 	14 2
+	226	[1300]	TFORLOOP 	14 35	; to 192
+	227	[1312]	CLOSE    	14
+	228	[1314]	EQK      	13 0 0	; nil
+	229	[1314]	JMP      	6	; to 236
+	230	[1315]	GETTABUP 	14 0 2	; _ENV "_SP"
+	231	[1315]	GETFIELD 	14 14 6	; "Logger"
+	232	[1315]	GETFIELD 	14 14 38	; "Log"
+	233	[1315]	LOADK    	15 39	; "decode type is nil"
+	234	[1315]	CALL     	14 2 1	; 1 in 0 out
+	235	[1317]	RETURN   	14 1 0	; 0 out
+	236	[1321]	GETTABUP 	14 0 1	; _ENV "pcall"
+	237	[1321]	GETTABUP 	15 0 2	; _ENV "_SP"
+	238	[1321]	GETFIELD 	15 15 3	; "pb"
+	239	[1321]	GETFIELD 	15 15 40	; "decodebody"
+	240	[1321]	MOVE     	16 13
+	241	[1321]	GETFIELD 	17 4 11	; "body"
+	242	[1321]	CALL     	14 4 3	; 3 in 2 out
+	243	[1324]	TEST     	14 1
+	244	[1324]	JMP      	12	; to 257
+	245	[1325]	GETTABUP 	16 0 2	; _ENV "_SP"
+	246	[1325]	GETFIELD 	16 16 6	; "Logger"
+	247	[1325]	GETFIELD 	16 16 7	; "LogError"
+	248	[1325]	LOADK    	17 41	; "DataManager:DecodeMessage decodebody failed, decode_type=%s, error=%s"
+	249	[1325]	GETTABUP 	18 0 9	; _ENV "tostring"
+	250	[1325]	MOVE     	19 13
+	251	[1325]	CALL     	18 2 2	; 1 in 1 out
+	252	[1325]	GETTABUP 	19 0 9	; _ENV "tostring"
+	253	[1325]	MOVE     	20 15
+	254	[1325]	CALL     	19 2 0	; 1 in all out
+	255	[1325]	CALL     	16 0 1	; all in 0 out
+	256	[1326]	RETURN   	16 1 0	; 0 out
+	257	[1328]	MOVE     	16 15
+	258	[1328]	MOVE     	17 12
+	259	[1328]	MOVE     	18 13
+	260	[1328]	GETFIELD 	19 4 27	; "basetypes"
+	261	[1328]	RETURN   	16 5 0	; 4 out
+	262	[1329]	RETURN   	16 1 0	; 0 out
+constants (42) for 000001ea8f905f50:
+	0	N	nil
+	1	S	"pcall"
+	2	S	"_SP"
+	3	S	"pb"
+	4	S	"decode"
+	5	S	"public_message"
+	6	S	"Logger"
+	7	S	"LogError"
+	8	S	"DataManager:DecodeMessage decode public message failed, error=%s"
+	9	S	"tostring"
+	10	S	"message"
+	11	S	"body"
+	12	S	"DataManager:DecodeMessage public message is invalid, hasMsg=%s, hasMessage=%s, hasBody=%s"
+	13	S	"IsShipping"
+	14	S	"GEnv"
+	15	S	"Platform"
+	16	S	"IOS"
+	17	S	"ensure_tableplan"
+	18	S	"LogWarn"
+	19	S	"DataManager:DecodeMessage ensure_tableplan failed, fallback to protoc load, error=%s"
+	20	S	"decode_type"
+	21	S	"protoc"
+	22	S	"load"
+	23	S	"DataManager:DecodeMessage protoc load failed, error=%s"
+	24	S	"proto"
+	25	S	"decodebody_plan"
+	26	S	"DataManager:DecodeMessage decodebody_plan failed, decode_type=%s, error=%s"
+	27	S	"basetypes"
+	28	S	"file"
+	29	S	"message_type"
+	30	S	"DataManager:DecodeMessage fallback desc is invalid"
+	31	S	"pairs"
+	32	S	"string"
+	33	S	"find"
+	34	S	"name"
+	35	S	"_ARRAY"
+	36	S	"DataManager:DecodeMessage old method decode_type is:"
+	37	S	"field"
+	38	S	"Log"
+	39	S	"decode type is nil"
+	40	S	"decodebody"
+	41	S	"DataManager:DecodeMessage decodebody failed, decode_type=%s, error=%s"
+locals (38) for 000001ea8f905f50:
+	0	self	1	263
+	1	fileInfo	1	263
+	2	public_decode_ok	14	263
+	3	msg_or_error	14	263
+	4	msg	26	263
+	5	plan	65	263
+	6	meta	65	263
+	7	plan_ok	66	263
+	8	plan_or_error	67	263
+	9	meta_or_nil	67	263
+	10	use_plan_decode	107	263
+	11	desc	108	263
+	12	load_ok	116	128
+	13	load_ret1	116	128
+	14	_	116	128
+	15	fallback_desc	116	128
+	16	proto_tem	135	162
+	17	decode_type	136	162
+	18	body_ok	143	162
+	19	body_or_error	143	162
+	20	proto_tem	185	263
+	21	decode_type	186	263
+	22	(for state)	191	227
+	23	(for state)	191	227
+	24	(for state)	191	227
+	25	(for state)	191	227
+	26	ind	192	225
+	27	t	192	225
+	28	_	197	225
+	29	index	197	225
+	30	(for state)	219	224
+	31	(for state)	219	224
+	32	(for state)	219	224
+	33	(for state)	219	224
+	34	k	220	222
+	35	v	220	222
+	36	body_ok	243	263
+	37	body_or_error	243	263
+upvalues (1) for 000001ea8f905f50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1334,1370> (91 instructions at 000001ea8f906460)
+3 params, 18 slots, 1 upvalue, 13 locals, 28 constants, 0 functions
+	1	[1335]	SELF     	3 0 0k	; "GetDBPath"
+	2	[1335]	MOVE     	5 1
+	3	[1335]	MOVE     	6 2
+	4	[1335]	CALL     	3 4 2	; 3 in 1 out
+	5	[1336]	EQK      	3 1 0	; nil
+	6	[1336]	JMP      	2	; to 9
+	7	[1337]	LOADNIL  	4 0	; 1 out
+	8	[1337]	RETURN1  	4
+	9	[1341]	GETTABUP 	4 0 2	; _ENV "UE"
+	10	[1341]	GETFIELD 	4 4 3	; "UKismetSystemLibrary"
+	11	[1341]	GETFIELD 	4 4 4	; "GetProjectContentDirectory"
+	12	[1341]	CALL     	4 1 2	; 0 in 1 out
+	13	[1342]	GETTABUP 	5 0 2	; _ENV "UE"
+	14	[1342]	GETFIELD 	5 5 5	; "USPFunctionLibrary"
+	15	[1342]	GETFIELD 	5 5 6	; "CombinePath_CPP"
+	16	[1342]	MOVE     	6 4
+	17	[1342]	MOVE     	7 3
+	18	[1342]	CALL     	5 3 2	; 2 in 1 out
+	19	[1343]	GETTABUP 	6 0 2	; _ENV "UE"
+	20	[1343]	GETFIELD 	6 6 7	; "UBlueprintPathsLibrary"
+	21	[1343]	GETFIELD 	6 6 8	; "FileExists"
+	22	[1343]	MOVE     	7 5
+	23	[1343]	CALL     	6 2 2	; 1 in 1 out
+	24	[1343]	TEST     	6 1
+	25	[1343]	JMP      	2	; to 28
+	26	[1344]	LOADNIL  	6 0	; 1 out
+	27	[1344]	RETURN1  	6
+	28	[1347]	LOADNIL  	6 0	; 1 out
+	29	[1349]	GETTABUP 	7 0 9	; _ENV "_SP"
+	30	[1349]	GETFIELD 	7 7 10	; "LoadManager"
+	31	[1349]	SELF     	7 7 11k	; "SyncLoadFile"
+	32	[1349]	MOVE     	9 3
+	33	[1349]	LOADK    	10 12	; "DataManager"
+	34	[1349]	GETTABUP 	11 0 9	; _ENV "_SP"
+	35	[1349]	GETFIELD 	11 11 13	; "PathUtil"
+	36	[1349]	GETFIELD 	11 11 14	; "DirectoryType"
+	37	[1349]	GETFIELD 	11 11 15	; "Content"
+	38	[1349]	CALL     	7 5 2	; 4 in 1 out
+	39	[1350]	GTI      	7 0 0
+	40	[1350]	JMP      	11	; to 52
+	41	[1351]	GETTABUP 	8 0 9	; _ENV "_SP"
+	42	[1351]	GETFIELD 	8 8 10	; "LoadManager"
+	43	[1351]	SELF     	8 8 16k	; "GetLoadedFileWithString"
+	44	[1351]	MOVE     	10 7
+	45	[1351]	CALL     	8 3 2	; 2 in 1 out
+	46	[1351]	MOVE     	6 8
+	47	[1352]	GETTABUP 	8 0 17	; _ENV "table"
+	48	[1352]	GETFIELD 	8 8 18	; "insert"
+	49	[1352]	GETFIELD 	9 0 19	; "NeedReleaseHandle"
+	50	[1352]	MOVE     	10 7
+	51	[1352]	CALL     	8 3 1	; 2 in 0 out
+	52	[1356]	EQK      	6 1 1	; nil
+	53	[1356]	JMP      	3	; to 57
+	54	[1356]	LEN      	8 6
+	55	[1356]	EQI      	8 0 0
+	56	[1356]	JMP      	9	; to 66
+	57	[1357]	GETTABUP 	8 0 9	; _ENV "_SP"
+	58	[1357]	GETFIELD 	8 8 20	; "Logger"
+	59	[1357]	GETFIELD 	8 8 21	; "Log"
+	60	[1357]	MOVE     	9 3
+	61	[1357]	LOADK    	10 22	; " file is empty"
+	62	[1357]	CONCAT   	9 2
+	63	[1357]	CALL     	8 2 1	; 1 in 0 out
+	64	[1358]	LOADNIL  	8 0	; 1 out
+	65	[1358]	RETURN1  	8
+	66	[1362]	GETTABUP 	8 0 23	; _ENV "pcall"
+	67	[1362]	GETFIELD 	9 0 24	; "DecodeMessage"
+	68	[1362]	MOVE     	10 0
+	69	[1362]	MOVE     	11 6
+	70	[1362]	CALL     	8 4 6	; 3 in 5 out
+	71	[1363]	TEST     	8 1
+	72	[1363]	JMP      	13	; to 86
+	73	[1364]	GETTABUP 	13 0 9	; _ENV "_SP"
+	74	[1364]	GETFIELD 	13 13 20	; "Logger"
+	75	[1364]	GETFIELD 	13 13 25	; "LogError"
+	76	[1364]	LOADK    	14 26	; "DataManager:GetTableMsgSync decode failed, table=%s, error=%s"
+	77	[1365]	GETTABUP 	15 0 27	; _ENV "tostring"
+	78	[1365]	MOVE     	16 1
+	79	[1365]	CALL     	15 2 2	; 1 in 1 out
+	80	[1365]	GETTABUP 	16 0 27	; _ENV "tostring"
+	81	[1365]	MOVE     	17 9
+	82	[1365]	CALL     	16 2 0	; 1 in all out
+	83	[1364]	CALL     	13 0 1	; all in 0 out
+	84	[1366]	LOADNIL  	13 0	; 1 out
+	85	[1366]	RETURN1  	13
+	86	[1369]	MOVE     	13 9
+	87	[1369]	MOVE     	14 10
+	88	[1369]	MOVE     	15 11
+	89	[1369]	MOVE     	16 12
+	90	[1369]	RETURN   	13 5 0	; 4 out
+	91	[1370]	RETURN0  	
+constants (28) for 000001ea8f906460:
+	0	S	"GetDBPath"
+	1	N	nil
+	2	S	"UE"
+	3	S	"UKismetSystemLibrary"
+	4	S	"GetProjectContentDirectory"
+	5	S	"USPFunctionLibrary"
+	6	S	"CombinePath_CPP"
+	7	S	"UBlueprintPathsLibrary"
+	8	S	"FileExists"
+	9	S	"_SP"
+	10	S	"LoadManager"
+	11	S	"SyncLoadFile"
+	12	S	"DataManager"
+	13	S	"PathUtil"
+	14	S	"DirectoryType"
+	15	S	"Content"
+	16	S	"GetLoadedFileWithString"
+	17	S	"table"
+	18	S	"insert"
+	19	S	"NeedReleaseHandle"
+	20	S	"Logger"
+	21	S	"Log"
+	22	S	" file is empty"
+	23	S	"pcall"
+	24	S	"DecodeMessage"
+	25	S	"LogError"
+	26	S	"DataManager:GetTableMsgSync decode failed, table=%s, error=%s"
+	27	S	"tostring"
+locals (13) for 000001ea8f906460:
+	0	self	1	92
+	1	TableType	1	92
+	2	TableGroup	1	92
+	3	dbpath	5	92
+	4	content_dir	13	92
+	5	full_path	19	92
+	6	file_info	29	92
+	7	handle	39	92
+	8	decode_ok	71	92
+	9	msg	71	92
+	10	proto	71	92
+	11	decode_type	71	92
+	12	base_types	71	92
+upvalues (1) for 000001ea8f906460:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1377,1379> (7 instructions at 000001ea8f907030)
+2 params, 6 slots, 0 upvalues, 2 locals, 3 constants, 0 functions
+	1	[1378]	SELF     	2 0 0k	; "GetTableMsgSync"
+	2	[1378]	MOVE     	4 1
+	3	[1378]	GETFIELD 	5 0 1	; "TableGroup"
+	4	[1378]	GETFIELD 	5 5 2	; "Editor"
+	5	[1378]	TAILCALL 	2 4 0	; 3 in
+	6	[1378]	RETURN   	2 0 0	; all out
+	7	[1379]	RETURN0  	
+constants (3) for 000001ea8f907030:
+	0	S	"GetTableMsgSync"
+	1	S	"TableGroup"
+	2	S	"Editor"
+locals (2) for 000001ea8f907030:
+	0	self	1	8
+	1	TableType	1	8
+upvalues (0) for 000001ea8f907030:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1391,1406> (39 instructions at 000001ea8f906580)
+2 params, 11 slots, 1 upvalue, 15 locals, 4 constants, 0 functions
+	1	[1393]	EQK      	0 0 1	; nil
+	2	[1393]	JMP      	3	; to 6
+	3	[1393]	GETFIELD 	2 0 1	; "items"
+	4	[1393]	EQK      	2 0 0	; nil
+	5	[1393]	JMP      	1	; to 7
+	6	[1393]	RETURN   	1 2 0	; 1 out
+	7	[1394]	EQK      	1 0 1	; nil
+	8	[1394]	JMP      	3	; to 12
+	9	[1394]	GETFIELD 	2 1 1	; "items"
+	10	[1394]	EQK      	2 0 0	; nil
+	11	[1394]	JMP      	1	; to 13
+	12	[1394]	RETURN   	0 2 0	; 1 out
+	13	[1396]	NEWTABLE 	2 1 0	; 0
+	14	[1396]	EXTRAARG 	0
+	15	[1396]	NEWTABLE 	3 0 0	; 0
+	16	[1396]	EXTRAARG 	0
+	17	[1396]	SETFIELD 	2 1 3	; "items"
+	18	[1397]	GETTABUP 	3 0 2	; _ENV "pairs"
+	19	[1397]	GETFIELD 	4 0 1	; "items"
+	20	[1397]	CALL     	3 2 5	; 1 in 4 out
+	21	[1397]	TFORPREP 	3 3	; to 25
+	22	[1398]	GETFIELD 	9 2 1	; "items"
+	23	[1398]	GETFIELD 	10 8 3	; "ID"
+	24	[1398]	SETTABLE 	9 10 8
+	25	[1397]	TFORCALL 	3 2
+	26	[1397]	TFORLOOP 	3 5	; to 22
+	27	[1399]	CLOSE    	3
+	28	[1401]	GETTABUP 	3 0 2	; _ENV "pairs"
+	29	[1401]	GETFIELD 	4 1 1	; "items"
+	30	[1401]	CALL     	3 2 5	; 1 in 4 out
+	31	[1401]	TFORPREP 	3 3	; to 35
+	32	[1402]	GETFIELD 	9 2 1	; "items"
+	33	[1402]	GETFIELD 	10 8 3	; "ID"
+	34	[1402]	SETTABLE 	9 10 8
+	35	[1401]	TFORCALL 	3 2
+	36	[1401]	TFORLOOP 	3 5	; to 32
+	37	[1403]	CLOSE    	3
+	38	[1405]	RETURN   	2 2 0	; 1 out
+	39	[1406]	RETURN   	3 1 0	; 0 out
+constants (4) for 000001ea8f906580:
+	0	N	nil
+	1	S	"items"
+	2	S	"pairs"
+	3	S	"ID"
+locals (15) for 000001ea8f906580:
+	0	source_msg	1	40
+	1	cover_msg	1	40
+	2	cover_table	18	40
+	3	(for state)	21	27
+	4	(for state)	21	27
+	5	(for state)	21	27
+	6	(for state)	21	27
+	7	_	22	25
+	8	item	22	25
+	9	(for state)	31	37
+	10	(for state)	31	37
+	11	(for state)	31	37
+	12	(for state)	31	37
+	13	_	32	35
+	14	item	32	35
+upvalues (1) for 000001ea8f906580:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1414,1434> (52 instructions at 000001ea8f907780)
+2 params, 16 slots, 1 upvalue, 21 locals, 4 constants, 0 functions
+	1	[1415]	EQK      	1 0 1	; nil
+	2	[1415]	JMP      	3	; to 6
+	3	[1415]	GETFIELD 	2 1 1	; "items"
+	4	[1415]	EQK      	2 0 0	; nil
+	5	[1415]	JMP      	1	; to 7
+	6	[1415]	RETURN   	0 2 0	; 1 out
+	7	[1416]	EQK      	0 0 1	; nil
+	8	[1416]	JMP      	3	; to 12
+	9	[1416]	GETFIELD 	2 0 1	; "items"
+	10	[1416]	EQK      	2 0 0	; nil
+	11	[1416]	JMP      	1	; to 13
+	12	[1416]	RETURN   	1 2 0	; 1 out
+	13	[1418]	NEWTABLE 	2 0 0	; 0
+	14	[1418]	EXTRAARG 	0
+	15	[1419]	GETTABUP 	3 0 2	; _ENV "pairs"
+	16	[1419]	GETFIELD 	4 0 1	; "items"
+	17	[1419]	CALL     	3 2 5	; 1 in 4 out
+	18	[1419]	TFORPREP 	3 2	; to 21
+	19	[1420]	GETFIELD 	9 8 3	; "ID"
+	20	[1420]	SETTABLE 	2 9 8
+	21	[1419]	TFORCALL 	3 2
+	22	[1419]	TFORLOOP 	3 4	; to 19
+	23	[1421]	CLOSE    	3
+	24	[1423]	GETTABUP 	3 0 2	; _ENV "pairs"
+	25	[1423]	GETFIELD 	4 1 1	; "items"
+	26	[1423]	CALL     	3 2 5	; 1 in 4 out
+	27	[1423]	TFORPREP 	3 17	; to 45
+	28	[1424]	GETFIELD 	9 8 3	; "ID"
+	29	[1424]	GETTABLE 	9 2 9
+	30	[1424]	EQK      	9 0 0	; nil
+	31	[1424]	JMP      	3	; to 35
+	32	[1425]	GETFIELD 	9 8 3	; "ID"
+	33	[1425]	SETTABLE 	2 9 8
+	34	[1425]	JMP      	10	; to 45
+	35	[1427]	GETTABUP 	9 0 2	; _ENV "pairs"
+	36	[1427]	MOVE     	10 8
+	37	[1427]	CALL     	9 2 5	; 1 in 4 out
+	38	[1427]	TFORPREP 	9 3	; to 42
+	39	[1428]	GETFIELD 	15 8 3	; "ID"
+	40	[1428]	GETTABLE 	15 2 15
+	41	[1428]	SETTABLE 	15 13 14
+	42	[1427]	TFORCALL 	9 2
+	43	[1427]	TFORLOOP 	9 5	; to 39
+	44	[1429]	CLOSE    	9
+	45	[1423]	TFORCALL 	3 2
+	46	[1423]	TFORLOOP 	3 19	; to 28
+	47	[1431]	CLOSE    	3
+	48	[1433]	NEWTABLE 	3 1 0	; 0
+	49	[1433]	EXTRAARG 	0
+	50	[1433]	SETFIELD 	3 1 2	; "items"
+	51	[1433]	RETURN   	3 2 0	; 1 out
+	52	[1434]	RETURN   	3 1 0	; 0 out
+constants (4) for 000001ea8f907780:
+	0	N	nil
+	1	S	"items"
+	2	S	"pairs"
+	3	S	"ID"
+locals (21) for 000001ea8f907780:
+	0	source_msg	1	53
+	1	merge_msg	1	53
+	2	merged_table	15	53
+	3	(for state)	18	23
+	4	(for state)	18	23
+	5	(for state)	18	23
+	6	(for state)	18	23
+	7	_	19	21
+	8	item	19	21
+	9	(for state)	27	47
+	10	(for state)	27	47
+	11	(for state)	27	47
+	12	(for state)	27	47
+	13	_	28	45
+	14	item	28	45
+	15	(for state)	38	44
+	16	(for state)	38	44
+	17	(for state)	38	44
+	18	(for state)	38	44
+	19	k	39	42
+	20	v	39	42
+upvalues (1) for 000001ea8f907780:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1443,1486> (115 instructions at 000001ea8f905fe0)
+4 params, 31 slots, 1 upvalue, 34 locals, 23 constants, 0 functions
+	1	[1444]	GETFIELD 	4 0 0	; "DataFilesVersion"
+	2	[1444]	GETTABLE 	4 4 1
+	3	[1444]	EQK      	4 1 0	; nil
+	4	[1444]	JMP      	3	; to 8
+	5	[1445]	MOVE     	4 3
+	6	[1445]	LOADNIL  	5 1	; 2 out
+	7	[1445]	RETURN   	4 4 0	; 3 out
+	8	[1448]	GETTABUP 	4 0 2	; _ENV "_SP"
+	9	[1448]	GETFIELD 	4 4 3	; "Logger"
+	10	[1448]	GETFIELD 	4 4 4	; "Log"
+	11	[1448]	LOADK    	5 5	; "DataManager:GetAllPatchTableMsg "
+	12	[1448]	MOVE     	6 1
+	13	[1448]	CONCAT   	5 2
+	14	[1448]	CALL     	4 2 1	; 1 in 0 out
+	15	[1450]	NEWTABLE 	4 0 0	; 0
+	16	[1450]	EXTRAARG 	0
+	17	[1451]	GETTABUP 	5 0 6	; _ENV "pairs"
+	18	[1451]	GETFIELD 	6 0 0	; "DataFilesVersion"
+	19	[1451]	GETTABLE 	6 6 1
+	20	[1451]	CALL     	5 2 5	; 1 in 4 out
+	21	[1451]	TFORPREP 	5 5	; to 27
+	22	[1452]	GETTABUP 	11 0 7	; _ENV "table"
+	23	[1452]	GETFIELD 	11 11 8	; "insert"
+	24	[1452]	MOVE     	12 4
+	25	[1452]	GETI     	13 10 1
+	26	[1452]	CALL     	11 3 1	; 2 in 0 out
+	27	[1451]	TFORCALL 	5 2
+	28	[1451]	TFORLOOP 	5 7	; to 22
+	29	[1453]	CLOSE    	5
+	30	[1454]	GETFIELD 	5 0 9	; "SortVersions"
+	31	[1454]	MOVE     	6 4
+	32	[1454]	CALL     	5 2 2	; 1 in 1 out
+	33	[1456]	LOADNIL  	6 2	; 3 out
+	34	[1459]	GETTABUP 	9 0 10	; _ENV "ipairs"
+	35	[1459]	MOVE     	10 5
+	36	[1459]	CALL     	9 2 5	; 1 in 4 out
+	37	[1459]	TFORPREP 	9 69	; to 107
+	38	[1460]	GETTABUP 	15 0 6	; _ENV "pairs"
+	39	[1460]	GETFIELD 	16 0 0	; "DataFilesVersion"
+	40	[1460]	GETTABLE 	16 16 1
+	41	[1460]	CALL     	15 2 5	; 1 in 4 out
+	42	[1460]	TFORPREP 	15 61	; to 104
+	43	[1461]	GETI     	21 20 1
+	44	[1461]	EQ       	21 14 0
+	45	[1461]	JMP      	58	; to 104
+	46	[1462]	SELF     	21 0 11k	; "GetDBPath"
+	47	[1462]	MOVE     	23 1
+	48	[1462]	MOVE     	24 2
+	49	[1462]	GETI     	25 20 2
+	50	[1462]	GETI     	26 20 1
+	51	[1462]	CALL     	21 6 2	; 5 in 1 out
+	52	[1463]	EQK      	21 1 1	; nil
+	53	[1463]	JMP      	52	; to 106
+	54	[1464]	LOADNIL  	22 0	; 1 out
+	55	[1465]	GETTABUP 	23 0 2	; _ENV "_SP"
+	56	[1465]	GETFIELD 	23 23 12	; "LoadManager"
+	57	[1465]	SELF     	23 23 13k	; "SyncLoadFile"
+	58	[1465]	MOVE     	25 21
+	59	[1465]	LOADK    	26 14	; "DataManager"
+	60	[1465]	GETTABUP 	27 0 2	; _ENV "_SP"
+	61	[1465]	GETFIELD 	27 27 15	; "PathUtil"
+	62	[1465]	GETFIELD 	27 27 16	; "DirectoryType"
+	63	[1465]	GETFIELD 	27 27 17	; "Content"
+	64	[1465]	CALL     	23 5 2	; 4 in 1 out
+	65	[1466]	GTI      	23 0 0
+	66	[1466]	JMP      	18	; to 85
+	67	[1467]	GETTABUP 	24 0 2	; _ENV "_SP"
+	68	[1467]	GETFIELD 	24 24 3	; "Logger"
+	69	[1467]	GETFIELD 	24 24 4	; "Log"
+	70	[1467]	LOADK    	25 18	; "DataManager:GetAllPatchTableMsg loaded patch table: "
+	71	[1467]	MOVE     	26 21
+	72	[1467]	CONCAT   	25 2
+	73	[1467]	CALL     	24 2 1	; 1 in 0 out
+	74	[1468]	GETTABUP 	24 0 2	; _ENV "_SP"
+	75	[1468]	GETFIELD 	24 24 12	; "LoadManager"
+	76	[1468]	SELF     	24 24 19k	; "GetLoadedFileWithString"
+	77	[1468]	MOVE     	26 23
+	78	[1468]	CALL     	24 3 2	; 2 in 1 out
+	79	[1468]	MOVE     	22 24
+	80	[1469]	GETTABUP 	24 0 7	; _ENV "table"
+	81	[1469]	GETFIELD 	24 24 8	; "insert"
+	82	[1469]	GETFIELD 	25 0 20	; "NeedReleaseHandle"
+	83	[1469]	MOVE     	26 23
+	84	[1469]	CALL     	24 3 1	; 2 in 0 out
+	85	[1471]	EQK      	22 1 1	; nil
+	86	[1471]	JMP      	19	; to 106
+	87	[1471]	LEN      	24 22
+	88	[1471]	EQI      	24 0 1
+	89	[1471]	JMP      	16	; to 106
+	90	[1472]	SELF     	24 0 21k	; "DecodeMessage"
+	91	[1472]	MOVE     	26 22
+	92	[1472]	CALL     	24 3 5	; 2 in 4 out
+	93	[1473]	GETFIELD 	28 0 22	; "CoverMessageByID"
+	94	[1473]	MOVE     	29 3
+	95	[1473]	MOVE     	30 24
+	96	[1473]	CALL     	28 3 2	; 2 in 1 out
+	97	[1473]	MOVE     	3 28
+	98	[1474]	EQK      	6 1 0	; nil
+	99	[1474]	JMP      	6	; to 106
+	100	[1475]	MOVE     	6 25
+	101	[1476]	MOVE     	7 26
+	102	[1477]	MOVE     	8 27
+	103	[1481]	JMP      	2	; to 106
+	104	[1460]	TFORCALL 	15 2
+	105	[1460]	TFORLOOP 	15 63	; to 43
+	106	[1483]	CLOSE    	15
+	107	[1459]	TFORCALL 	9 2
+	108	[1459]	TFORLOOP 	9 71	; to 38
+	109	[1484]	CLOSE    	9
+	110	[1485]	MOVE     	9 3
+	111	[1485]	MOVE     	10 6
+	112	[1485]	MOVE     	11 7
+	113	[1485]	MOVE     	12 8
+	114	[1485]	RETURN   	9 5 0	; 4 out
+	115	[1486]	RETURN   	9 1 0	; 0 out
+constants (23) for 000001ea8f905fe0:
+	0	S	"DataFilesVersion"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"Log"
+	5	S	"DataManager:GetAllPatchTableMsg "
+	6	S	"pairs"
+	7	S	"table"
+	8	S	"insert"
+	9	S	"SortVersions"
+	10	S	"ipairs"
+	11	S	"GetDBPath"
+	12	S	"LoadManager"
+	13	S	"SyncLoadFile"
+	14	S	"DataManager"
+	15	S	"PathUtil"
+	16	S	"DirectoryType"
+	17	S	"Content"
+	18	S	"DataManager:GetAllPatchTableMsg loaded patch table: "
+	19	S	"GetLoadedFileWithString"
+	20	S	"NeedReleaseHandle"
+	21	S	"DecodeMessage"
+	22	S	"CoverMessageByID"
+locals (34) for 000001ea8f905fe0:
+	0	self	1	116
+	1	TableType	1	116
+	2	TableGroup	1	116
+	3	msg	1	116
+	4	versions	17	116
+	5	(for state)	21	29
+	6	(for state)	21	29
+	7	(for state)	21	29
+	8	(for state)	21	29
+	9	_	22	27
+	10	version_info	22	27
+	11	sorted_versions	33	116
+	12	proto	34	116
+	13	decode_type	34	116
+	14	base_types	34	116
+	15	(for state)	37	109
+	16	(for state)	37	109
+	17	(for state)	37	109
+	18	(for state)	37	109
+	19	_	38	107
+	20	version	38	107
+	21	(for state)	42	106
+	22	(for state)	42	106
+	23	(for state)	42	106
+	24	(for state)	42	106
+	25	_	43	104
+	26	info	43	104
+	27	dbpath	52	104
+	28	fileInfo	55	103
+	29	handle	65	103
+	30	msg_tem	93	103
+	31	proto_tem	93	103
+	32	decode_type_tem	93	103
+	33	base_types_tem	93	103
+upvalues (1) for 000001ea8f905fe0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1500,1535> (126 instructions at 000001ea8f905bf0)
+5 params, 20 slots, 1 upvalue, 20 locals, 28 constants, 0 functions
+	1	[1501]	EQK      	4 0 1	; nil
+	2	[1501]	JMP      	8	; to 11
+	3	[1502]	GETTABUP 	5 0 1	; _ENV "UE"
+	4	[1502]	GETFIELD 	5 5 2	; "USPFunctionLibrary"
+	5	[1502]	GETFIELD 	5 5 3	; "CombinePath_CPP"
+	6	[1502]	LOADK    	6 4	; "TableData/Binary/Patch"
+	7	[1502]	MOVE     	7 4
+	8	[1502]	MOVE     	8 3
+	9	[1502]	TAILCALL 	5 4 0	; 3 in
+	10	[1502]	RETURN   	5 0 0	; all out
+	11	[1505]	GETTABUP 	5 0 5	; _ENV "string"
+	12	[1505]	GETFIELD 	5 5 6	; "lower"
+	13	[1505]	MOVE     	6 1
+	14	[1505]	CALL     	5 2 2	; 1 in 1 out
+	15	[1506]	GETTABUP 	6 0 5	; _ENV "string"
+	16	[1506]	GETFIELD 	6 6 7	; "find"
+	17	[1506]	MOVE     	7 5
+	18	[1506]	LOADK    	8 8	; "debug"
+	19	[1506]	CALL     	6 3 2	; 2 in 1 out
+	20	[1508]	GETTABUP 	7 0 9	; _ENV "_SP"
+	21	[1508]	GETFIELD 	7 7 10	; "IsEditor"
+	22	[1508]	TEST     	7 1
+	23	[1508]	JMP      	4	; to 28
+	24	[1508]	GETTABUP 	7 0 9	; _ENV "_SP"
+	25	[1508]	GETFIELD 	7 7 11	; "IsStandaloneGame"
+	26	[1508]	TEST     	7 0
+	27	[1508]	JMP      	53	; to 81
+	28	[1508]	TEST     	6 1
+	29	[1508]	JMP      	51	; to 81
+	30	[1508]	GETFIELD 	7 0 12	; "TableGroup"
+	31	[1508]	GETFIELD 	7 7 13	; "Editor"
+	32	[1508]	EQ       	2 7 1
+	33	[1508]	JMP      	47	; to 81
+	34	[1509]	GETTABUP 	7 0 1	; _ENV "UE"
+	35	[1509]	GETFIELD 	7 7 14	; "UKismetSystemLibrary"
+	36	[1509]	GETFIELD 	7 7 15	; "GetProjectContentDirectory"
+	37	[1509]	CALL     	7 1 2	; 0 in 1 out
+	38	[1510]	NEWTABLE 	8 0 3	; 3
+	39	[1510]	EXTRAARG 	0
+	40	[1510]	LOADK    	9 16	; "System"
+	41	[1510]	LOADK    	10 17	; "Task"
+	42	[1510]	LOADK    	11 18	; "Scenario"
+	43	[1510]	SETLIST  	8 3 0
+	44	[1511]	GETTABUP 	9 0 19	; _ENV "ipairs"
+	45	[1511]	MOVE     	10 8
+	46	[1511]	CALL     	9 2 5	; 1 in 4 out
+	47	[1511]	TFORPREP 	9 30	; to 78
+	48	[1512]	GETTABUP 	15 0 1	; _ENV "UE"
+	49	[1512]	GETFIELD 	15 15 2	; "USPFunctionLibrary"
+	50	[1512]	GETFIELD 	15 15 3	; "CombinePath_CPP"
+	51	[1512]	LOADK    	16 20	; "TableData/Binary"
+	52	[1512]	MOVE     	17 14
+	53	[1512]	MOVE     	18 5
+	54	[1512]	LOADK    	19 21	; ".data"
+	55	[1512]	CONCAT   	18 2
+	56	[1512]	CALL     	15 4 2	; 3 in 1 out
+	57	[1513]	GETTABUP 	16 0 1	; _ENV "UE"
+	58	[1513]	GETFIELD 	16 16 2	; "USPFunctionLibrary"
+	59	[1513]	GETFIELD 	16 16 3	; "CombinePath_CPP"
+	60	[1513]	MOVE     	17 7
+	61	[1513]	MOVE     	18 15
+	62	[1513]	CALL     	16 3 2	; 2 in 1 out
+	63	[1514]	GETTABUP 	17 0 1	; _ENV "UE"
+	64	[1514]	GETFIELD 	17 17 22	; "UBlueprintPathsLibrary"
+	65	[1514]	GETFIELD 	17 17 23	; "FileExists"
+	66	[1514]	MOVE     	18 16
+	67	[1514]	CALL     	17 2 2	; 1 in 1 out
+	68	[1514]	TEST     	17 0
+	69	[1514]	JMP      	8	; to 78
+	70	[1515]	GETTABUP 	17 0 9	; _ENV "_SP"
+	71	[1515]	GETFIELD 	17 17 24	; "Logger"
+	72	[1515]	GETFIELD 	17 17 25	; "Log"
+	73	[1515]	LOADK    	18 26	; "DataManager:GetDBPath editor redirect: "
+	74	[1515]	MOVE     	19 15
+	75	[1515]	CONCAT   	18 2
+	76	[1515]	CALL     	17 2 1	; 1 in 0 out
+	77	[1516]	RETURN   	15 2 0	; 1 out
+	78	[1511]	TFORCALL 	9 2
+	79	[1511]	TFORLOOP 	9 32	; to 48
+	80	[1518]	CLOSE    	9
+	81	[1521]	GETTABUP 	7 0 1	; _ENV "UE"
+	82	[1521]	GETFIELD 	7 7 2	; "USPFunctionLibrary"
+	83	[1521]	GETFIELD 	7 7 3	; "CombinePath_CPP"
+	84	[1521]	LOADK    	8 20	; "TableData/Binary"
+	85	[1521]	MOVE     	9 2
+	86	[1521]	MOVE     	10 5
+	87	[1521]	LOADK    	11 21	; ".data"
+	88	[1521]	CONCAT   	10 2
+	89	[1521]	CALL     	7 4 2	; 3 in 1 out
+	90	[1522]	TEST     	6 0
+	91	[1522]	JMP      	10	; to 102
+	92	[1523]	GETTABUP 	8 0 1	; _ENV "UE"
+	93	[1523]	GETFIELD 	8 8 2	; "USPFunctionLibrary"
+	94	[1523]	GETFIELD 	8 8 3	; "CombinePath_CPP"
+	95	[1523]	LOADK    	9 27	; "TableData/DebugData/Binary"
+	96	[1523]	MOVE     	10 2
+	97	[1523]	MOVE     	11 5
+	98	[1523]	LOADK    	12 21	; ".data"
+	99	[1523]	CONCAT   	11 2
+	100	[1523]	CALL     	8 4 2	; 3 in 1 out
+	101	[1523]	MOVE     	7 8
+	102	[1526]	GETFIELD 	8 0 12	; "TableGroup"
+	103	[1526]	GETFIELD 	8 8 13	; "Editor"
+	104	[1526]	EQ       	2 8 0
+	105	[1526]	JMP      	19	; to 125
+	106	[1527]	GETTABUP 	8 0 1	; _ENV "UE"
+	107	[1527]	GETFIELD 	8 8 14	; "UKismetSystemLibrary"
+	108	[1527]	GETFIELD 	8 8 15	; "GetProjectContentDirectory"
+	109	[1527]	CALL     	8 1 2	; 0 in 1 out
+	110	[1528]	GETTABUP 	9 0 1	; _ENV "UE"
+	111	[1528]	GETFIELD 	9 9 2	; "USPFunctionLibrary"
+	112	[1528]	GETFIELD 	9 9 3	; "CombinePath_CPP"
+	113	[1528]	MOVE     	10 8
+	114	[1528]	MOVE     	11 7
+	115	[1528]	CALL     	9 3 2	; 2 in 1 out
+	116	[1529]	GETTABUP 	10 0 1	; _ENV "UE"
+	117	[1529]	GETFIELD 	10 10 22	; "UBlueprintPathsLibrary"
+	118	[1529]	GETFIELD 	10 10 23	; "FileExists"
+	119	[1529]	MOVE     	11 9
+	120	[1529]	CALL     	10 2 2	; 1 in 1 out
+	121	[1529]	TEST     	10 1
+	122	[1529]	JMP      	2	; to 125
+	123	[1530]	LOADNIL  	10 0	; 1 out
+	124	[1530]	RETURN   	10 2 0	; 1 out
+	125	[1534]	RETURN   	7 2 0	; 1 out
+	126	[1535]	RETURN   	8 1 0	; 0 out
+constants (28) for 000001ea8f905bf0:
+	0	N	nil
+	1	S	"UE"
+	2	S	"USPFunctionLibrary"
+	3	S	"CombinePath_CPP"
+	4	S	"TableData/Binary/Patch"
+	5	S	"string"
+	6	S	"lower"
+	7	S	"find"
+	8	S	"debug"
+	9	S	"_SP"
+	10	S	"IsEditor"
+	11	S	"IsStandaloneGame"
+	12	S	"TableGroup"
+	13	S	"Editor"
+	14	S	"UKismetSystemLibrary"
+	15	S	"GetProjectContentDirectory"
+	16	S	"System"
+	17	S	"Task"
+	18	S	"Scenario"
+	19	S	"ipairs"
+	20	S	"TableData/Binary"
+	21	S	".data"
+	22	S	"UBlueprintPathsLibrary"
+	23	S	"FileExists"
+	24	S	"Logger"
+	25	S	"Log"
+	26	S	"DataManager:GetDBPath editor redirect: "
+	27	S	"TableData/DebugData/Binary"
+locals (20) for 000001ea8f905bf0:
+	0	self	1	127
+	1	TableType	1	127
+	2	TableGroup	1	127
+	3	PatchFileName	1	127
+	4	Version	1	127
+	5	lower_table_type	15	127
+	6	is_debug	20	127
+	7	content_dir	38	81
+	8	editor_dirs	44	81
+	9	(for state)	47	80
+	10	(for state)	47	80
+	11	(for state)	47	80
+	12	(for state)	47	80
+	13	_	48	78
+	14	dir	48	78
+	15	try_path	57	78
+	16	full_path	63	78
+	17	dbpath	90	127
+	18	content_dir	110	125
+	19	full_path	116	125
+upvalues (1) for 000001ea8f905bf0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1544,1554> (18 instructions at 000001ea8f9070c0)
+3 params, 8 slots, 0 upvalues, 4 locals, 5 constants, 0 functions
+	1	[1545]	GETFIELD 	3 0 0	; "ConstDataTableMap"
+	2	[1545]	GETTABLE 	3 3 1
+	3	[1546]	EQK      	3 1 0	; nil
+	4	[1546]	JMP      	7	; to 12
+	5	[1547]	SELF     	4 0 2k	; "GetTableInternal"
+	6	[1547]	MOVE     	6 1
+	7	[1547]	GETFIELD 	7 0 3	; "TableGroup"
+	8	[1547]	GETFIELD 	7 7 4	; "Client"
+	9	[1547]	CALL     	4 4 1	; 3 in 0 out
+	10	[1548]	GETFIELD 	4 0 0	; "ConstDataTableMap"
+	11	[1548]	GETTABLE 	3 4 1
+	12	[1550]	EQK      	3 1 1	; nil
+	13	[1550]	JMP      	2	; to 16
+	14	[1551]	GETTABLE 	4 3 2
+	15	[1551]	RETURN1  	4
+	16	[1553]	LOADNIL  	4 0	; 1 out
+	17	[1553]	RETURN1  	4
+	18	[1554]	RETURN0  	
+constants (5) for 000001ea8f9070c0:
+	0	S	"ConstDataTableMap"
+	1	N	nil
+	2	S	"GetTableInternal"
+	3	S	"TableGroup"
+	4	S	"Client"
+locals (4) for 000001ea8f9070c0:
+	0	self	1	19
+	1	mTable	1	19
+	2	mKey	1	19
+	3	refTable	3	19
+upvalues (0) for 000001ea8f9070c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1563,1618> (133 instructions at 000001ea8f905c80)
+3 params, 13 slots, 1 upvalue, 11 locals, 36 constants, 0 functions
+	1	[1564]	EQK      	1 0 0	; nil
+	2	[1564]	JMP      	7	; to 10
+	3	[1565]	GETTABUP 	3 0 1	; _ENV "_SP"
+	4	[1565]	GETFIELD 	3 3 2	; "Logger"
+	5	[1565]	GETFIELD 	3 3 3	; "LogError"
+	6	[1565]	LOADK    	4 4	; "DataManager:GetTableInternal TableType is nil"
+	7	[1565]	CALL     	3 2 1	; 1 in 0 out
+	8	[1566]	LOADNIL  	3 0	; 1 out
+	9	[1566]	RETURN   	3 2 0	; 1 out
+	10	[1569]	GETFIELD 	3 0 5	; "DataTableMap"
+	11	[1569]	GETTABLE 	3 3 1
+	12	[1569]	TEST     	3 1
+	13	[1569]	JMP      	2	; to 16
+	14	[1569]	GETFIELD 	3 0 6	; "ConstDataTableMap"
+	15	[1569]	GETTABLE 	3 3 1
+	16	[1571]	TEST     	3 0
+	17	[1571]	JMP      	1	; to 19
+	18	[1572]	RETURN   	3 2 0	; 1 out
+	19	[1575]	GETFIELD 	4 0 7	; "LoadDic"
+	20	[1575]	GETTABLE 	4 4 1
+	21	[1575]	EQK      	4 0 1	; nil
+	22	[1575]	JMP      	11	; to 34
+	23	[1576]	GETFIELD 	4 0 7	; "LoadDic"
+	24	[1576]	GETTABLE 	4 4 1
+	25	[1577]	GETTABUP 	5 0 8	; _ENV "table"
+	26	[1577]	GETFIELD 	5 5 9	; "insert"
+	27	[1577]	GETFIELD 	6 0 10	; "NeedReleaseHandle"
+	28	[1577]	MOVE     	7 4
+	29	[1577]	CALL     	5 3 1	; 2 in 0 out
+	30	[1578]	GETFIELD 	5 0 7	; "LoadDic"
+	31	[1578]	SETTABLE 	5 1 0k	; nil
+	32	[1579]	GETFIELD 	5 0 11	; "TableMessage"
+	33	[1579]	SETTABLE 	5 1 0k	; nil
+	34	[1582]	GETFIELD 	4 0 12	; "PatchDataLoadId"
+	35	[1582]	GETTABLE 	4 4 1
+	36	[1582]	EQK      	4 0 1	; nil
+	37	[1582]	JMP      	15	; to 53
+	38	[1583]	GETTABUP 	4 0 13	; _ENV "pairs"
+	39	[1583]	GETFIELD 	5 0 12	; "PatchDataLoadId"
+	40	[1583]	GETTABLE 	5 5 1
+	41	[1583]	CALL     	4 2 5	; 1 in 4 out
+	42	[1583]	TFORPREP 	4 5	; to 48
+	43	[1584]	GETTABUP 	10 0 8	; _ENV "table"
+	44	[1584]	GETFIELD 	10 10 9	; "insert"
+	45	[1584]	GETFIELD 	11 0 10	; "NeedReleaseHandle"
+	46	[1584]	GETFIELD 	12 9 14	; "loadid"
+	47	[1584]	CALL     	10 3 1	; 2 in 0 out
+	48	[1583]	TFORCALL 	4 2
+	49	[1583]	TFORLOOP 	4 7	; to 43
+	50	[1585]	CLOSE    	4
+	51	[1586]	GETFIELD 	4 0 12	; "PatchDataLoadId"
+	52	[1586]	SETTABLE 	4 1 0k	; nil
+	53	[1591]	GETFIELD 	4 0 15	; "DataTableFallback"
+	54	[1591]	SELF     	4 4 16k	; "Cancel"
+	55	[1591]	MOVE     	6 1
+	56	[1591]	CALL     	4 3 1	; 2 in 0 out
+	57	[1593]	GETTABUP 	4 0 1	; _ENV "_SP"
+	58	[1593]	GETFIELD 	4 4 17	; "ModuleManager"
+	59	[1593]	EQK      	4 0 1	; nil
+	60	[1593]	JMP      	24	; to 85
+	61	[1594]	GETTABUP 	4 0 1	; _ENV "_SP"
+	62	[1594]	GETFIELD 	4 4 2	; "Logger"
+	63	[1594]	GETFIELD 	4 4 18	; "Log"
+	64	[1594]	GETTABUP 	5 0 8	; _ENV "table"
+	65	[1594]	GETFIELD 	5 5 19	; "concat"
+	66	[1594]	NEWTABLE 	6 0 3	; 3
+	67	[1594]	EXTRAARG 	0
+	68	[1594]	LOADK    	7 20	; "DataManager: load table "
+	69	[1594]	GETTABUP 	8 0 21	; _ENV "tostring"
+	70	[1594]	MOVE     	9 1
+	71	[1594]	CALL     	8 2 2	; 1 in 1 out
+	72	[1594]	LOADK    	9 22	; " by sync, MainModule: "
+	73	[1595]	GETTABUP 	10 0 1	; _ENV "_SP"
+	74	[1595]	GETFIELD 	10 10 23	; "FindValueKeyInTbl"
+	75	[1595]	GETTABUP 	11 0 1	; _ENV "_SP"
+	76	[1595]	GETFIELD 	11 11 24	; "CommonDefine"
+	77	[1595]	GETFIELD 	11 11 25	; "ModuleType"
+	78	[1595]	GETTABUP 	12 0 1	; _ENV "_SP"
+	79	[1595]	GETFIELD 	12 12 17	; "ModuleManager"
+	80	[1595]	GETFIELD 	12 12 26	; "CurrentModuleType"
+	81	[1595]	CALL     	10 3 0	; 2 in all out
+	82	[1595]	SETLIST  	6 0 0
+	83	[1594]	CALL     	5 2 0	; 1 in all out
+	84	[1594]	CALL     	4 0 1	; all in 0 out
+	85	[1599]	SELF     	4 0 27k	; "SyncLoadTable"
+	86	[1599]	MOVE     	6 1
+	87	[1599]	MOVE     	7 2
+	88	[1599]	CALL     	4 4 1	; 3 in 0 out
+	89	[1602]	SELF     	4 0 28k	; "CanLoadTable"
+	90	[1602]	CALL     	4 2 2	; 1 in 1 out
+	91	[1602]	TEST     	4 1
+	92	[1602]	JMP      	11	; to 104
+	93	[1603]	GETTABUP 	4 0 1	; _ENV "_SP"
+	94	[1603]	GETFIELD 	4 4 2	; "Logger"
+	95	[1603]	GETFIELD 	4 4 18	; "Log"
+	96	[1603]	GETTABUP 	5 0 29	; _ENV "string"
+	97	[1603]	GETFIELD 	5 5 30	; "format"
+	98	[1603]	LOADK    	6 31	; "DataManager: Can not load table %s before hot update finish"
+	99	[1603]	GETTABUP 	7 0 21	; _ENV "tostring"
+	100	[1603]	MOVE     	8 1
+	101	[1603]	CALL     	7 2 0	; 1 in all out
+	102	[1603]	CALL     	5 0 0	; all in all out
+	103	[1603]	CALL     	4 0 1	; all in 0 out
+	104	[1606]	GETFIELD 	4 0 5	; "DataTableMap"
+	105	[1606]	GETTABLE 	4 4 1
+	106	[1606]	TESTSET  	3 4 1
+	107	[1606]	JMP      	2	; to 110
+	108	[1606]	GETFIELD 	4 0 6	; "ConstDataTableMap"
+	109	[1606]	GETTABLE 	3 4 1
+	110	[1608]	EQK      	3 0 0	; nil
+	111	[1608]	JMP      	12	; to 124
+	112	[1609]	GETTABUP 	4 0 1	; _ENV "_SP"
+	113	[1609]	GETFIELD 	4 4 2	; "Logger"
+	114	[1609]	GETFIELD 	4 4 18	; "Log"
+	115	[1609]	LOADK    	5 32	; "GetTable for type :"
+	116	[1609]	GETTABUP 	6 0 21	; _ENV "tostring"
+	117	[1609]	MOVE     	7 1
+	118	[1609]	CALL     	6 2 2	; 1 in 1 out
+	119	[1609]	LOADK    	7 33	; " failed"
+	120	[1609]	CONCAT   	5 3
+	121	[1609]	CALL     	4 2 1	; 1 in 0 out
+	122	[1610]	LOADNIL  	4 0	; 1 out
+	123	[1610]	RETURN   	4 2 0	; 1 out
+	124	[1614]	GETFIELD 	4 0 34	; "AsyncLoadTable"
+	125	[1614]	GETTABLE 	4 4 1
+	126	[1614]	EQK      	4 0 1	; nil
+	127	[1614]	JMP      	4	; to 132
+	128	[1615]	SELF     	4 0 35k	; "OnTableLoaded"
+	129	[1615]	MOVE     	6 1
+	130	[1615]	LOADTRUE 	7
+	131	[1615]	CALL     	4 4 1	; 3 in 0 out
+	132	[1617]	RETURN   	3 2 0	; 1 out
+	133	[1618]	RETURN   	4 1 0	; 0 out
+constants (36) for 000001ea8f905c80:
+	0	N	nil
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogError"
+	4	S	"DataManager:GetTableInternal TableType is nil"
+	5	S	"DataTableMap"
+	6	S	"ConstDataTableMap"
+	7	S	"LoadDic"
+	8	S	"table"
+	9	S	"insert"
+	10	S	"NeedReleaseHandle"
+	11	S	"TableMessage"
+	12	S	"PatchDataLoadId"
+	13	S	"pairs"
+	14	S	"loadid"
+	15	S	"DataTableFallback"
+	16	S	"Cancel"
+	17	S	"ModuleManager"
+	18	S	"Log"
+	19	S	"concat"
+	20	S	"DataManager: load table "
+	21	S	"tostring"
+	22	S	" by sync, MainModule: "
+	23	S	"FindValueKeyInTbl"
+	24	S	"CommonDefine"
+	25	S	"ModuleType"
+	26	S	"CurrentModuleType"
+	27	S	"SyncLoadTable"
+	28	S	"CanLoadTable"
+	29	S	"string"
+	30	S	"format"
+	31	S	"DataManager: Can not load table %s before hot update finish"
+	32	S	"GetTable for type :"
+	33	S	" failed"
+	34	S	"AsyncLoadTable"
+	35	S	"OnTableLoaded"
+locals (11) for 000001ea8f905c80:
+	0	self	1	134
+	1	TableType	1	134
+	2	TableGroup	1	134
+	3	TargetTable	16	134
+	4	load_id	25	34
+	5	(for state)	42	50
+	6	(for state)	42	50
+	7	(for state)	42	50
+	8	(for state)	42	50
+	9	_	43	48
+	10	info	43	48
+upvalues (1) for 000001ea8f905c80:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1627,1639> (41 instructions at 000001ea8f906a00)
+4 params, 10 slots, 1 upvalue, 5 locals, 10 constants, 0 functions
+	1	[1628]	GETTABUP 	4 0 0	; _ENV "type"
+	2	[1628]	MOVE     	5 2
+	3	[1628]	CALL     	4 2 2	; 1 in 1 out
+	4	[1628]	EQK      	4 1 1	; "number"
+	5	[1628]	JMP      	11	; to 17
+	6	[1629]	GETTABUP 	4 0 2	; _ENV "_SP"
+	7	[1629]	GETFIELD 	4 4 3	; "Logger"
+	8	[1629]	GETFIELD 	4 4 4	; "LogWarn"
+	9	[1629]	LOADK    	5 5	; "DataManager:GetTableRowByID type of param : ID must be number|int TableType : %s ID : %s"
+	10	[1629]	GETTABUP 	6 0 6	; _ENV "tostring"
+	11	[1629]	MOVE     	7 1
+	12	[1629]	CALL     	6 2 2	; 1 in 1 out
+	13	[1629]	GETTABUP 	7 0 6	; _ENV "tostring"
+	14	[1629]	MOVE     	8 2
+	15	[1629]	CALL     	7 2 0	; 1 in all out
+	16	[1629]	CALL     	4 0 1	; all in 0 out
+	17	[1632]	SELF     	4 0 7k	; "GetTableInternal"
+	18	[1632]	MOVE     	6 1
+	19	[1632]	MOVE     	7 3
+	20	[1632]	CALL     	4 4 2	; 3 in 1 out
+	21	[1633]	EQK      	4 8 0	; nil
+	22	[1633]	JMP      	13	; to 36
+	23	[1634]	GETTABUP 	5 0 2	; _ENV "_SP"
+	24	[1634]	GETFIELD 	5 5 3	; "Logger"
+	25	[1634]	GETFIELD 	5 5 4	; "LogWarn"
+	26	[1634]	LOADK    	6 9	; "DataManager:GetTableRowByIDInternal, targetTable is nil , table Type: %s, tableGroup: %s"
+	27	[1634]	GETTABUP 	7 0 6	; _ENV "tostring"
+	28	[1634]	MOVE     	8 1
+	29	[1634]	CALL     	7 2 2	; 1 in 1 out
+	30	[1634]	GETTABUP 	8 0 6	; _ENV "tostring"
+	31	[1634]	MOVE     	9 3
+	32	[1634]	CALL     	8 2 0	; 1 in all out
+	33	[1634]	CALL     	5 0 1	; all in 0 out
+	34	[1635]	LOADNIL  	5 0	; 1 out
+	35	[1635]	RETURN1  	5
+	36	[1638]	GETTABLE 	5 4 2
+	37	[1638]	TEST     	5 1
+	38	[1638]	JMP      	1	; to 40
+	39	[1638]	LOADNIL  	5 0	; 1 out
+	40	[1638]	RETURN1  	5
+	41	[1639]	RETURN0  	
+constants (10) for 000001ea8f906a00:
+	0	S	"type"
+	1	S	"number"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"DataManager:GetTableRowByID type of param : ID must be number|int TableType : %s ID : %s"
+	6	S	"tostring"
+	7	S	"GetTableInternal"
+	8	N	nil
+	9	S	"DataManager:GetTableRowByIDInternal, targetTable is nil , table Type: %s, tableGroup: %s"
+locals (5) for 000001ea8f906a00:
+	0	self	1	42
+	1	TableType	1	42
+	2	ID	1	42
+	3	TableGroup	1	42
+	4	TargetTable	21	42
+upvalues (1) for 000001ea8f906a00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1648,1650> (7 instructions at 000001ea8f905d10)
+2 params, 6 slots, 0 upvalues, 2 locals, 3 constants, 0 functions
+	1	[1649]	SELF     	2 0 0k	; "GetTableInternal"
+	2	[1649]	MOVE     	4 1
+	3	[1649]	GETFIELD 	5 0 1	; "TableGroup"
+	4	[1649]	GETFIELD 	5 5 2	; "Client"
+	5	[1649]	TAILCALL 	2 4 0	; 3 in
+	6	[1649]	RETURN   	2 0 0	; all out
+	7	[1650]	RETURN0  	
+constants (3) for 000001ea8f905d10:
+	0	S	"GetTableInternal"
+	1	S	"TableGroup"
+	2	S	"Client"
+locals (2) for 000001ea8f905d10:
+	0	self	1	8
+	1	TableType	1	8
+upvalues (0) for 000001ea8f905d10:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1656,1658> (8 instructions at 000001ea8f906e80)
+3 params, 8 slots, 0 upvalues, 3 locals, 3 constants, 0 functions
+	1	[1657]	SELF     	3 0 0k	; "GetTableRowByIDInternal"
+	2	[1657]	MOVE     	5 1
+	3	[1657]	MOVE     	6 2
+	4	[1657]	GETFIELD 	7 0 1	; "TableGroup"
+	5	[1657]	GETFIELD 	7 7 2	; "Client"
+	6	[1657]	TAILCALL 	3 5 0	; 4 in
+	7	[1657]	RETURN   	3 0 0	; all out
+	8	[1658]	RETURN0  	
+constants (3) for 000001ea8f906e80:
+	0	S	"GetTableRowByIDInternal"
+	1	S	"TableGroup"
+	2	S	"Client"
+locals (3) for 000001ea8f906e80:
+	0	self	1	9
+	1	TableType	1	9
+	2	ID	1	9
+upvalues (0) for 000001ea8f906e80:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1665,1670> (9 instructions at 000001ea8f906610)
+4 params, 10 slots, 0 upvalues, 5 locals, 3 constants, 0 functions
+	1	[1667]	SELF     	4 0 0k	; "LoadTableInternal"
+	2	[1667]	MOVE     	6 1
+	3	[1667]	MOVE     	7 2
+	4	[1667]	MOVE     	8 3
+	5	[1667]	GETFIELD 	9 0 1	; "TableGroup"
+	6	[1667]	GETFIELD 	9 9 2	; "Client"
+	7	[1667]	CALL     	4 6 2	; 5 in 1 out
+	8	[1669]	RETURN1  	4
+	9	[1670]	RETURN0  	
+constants (3) for 000001ea8f906610:
+	0	S	"LoadTableInternal"
+	1	S	"TableGroup"
+	2	S	"Client"
+locals (5) for 000001ea8f906610:
+	0	self	1	10
+	1	TableType	1	10
+	2	TableRef	1	10
+	3	Callback	1	10
+	4	LoadID	8	10
+upvalues (0) for 000001ea8f906610:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1675,1679> (9 instructions at 000001ea8f906bb0)
+2 params, 5 slots, 0 upvalues, 2 locals, 5 constants, 0 functions
+	1	[1676]	GETFIELD 	2 0 0	; "DataTableMap"
+	2	[1676]	SETTABLE 	2 1 1k	; nil
+	3	[1677]	GETFIELD 	2 0 2	; "ConstDataTableMap"
+	4	[1677]	SETTABLE 	2 1 1k	; nil
+	5	[1678]	GETFIELD 	2 0 3	; "DataTableFallback"
+	6	[1678]	SELF     	2 2 4k	; "Cancel"
+	7	[1678]	MOVE     	4 1
+	8	[1678]	CALL     	2 3 1	; 2 in 0 out
+	9	[1679]	RETURN0  	
+constants (5) for 000001ea8f906bb0:
+	0	S	"DataTableMap"
+	1	N	nil
+	2	S	"ConstDataTableMap"
+	3	S	"DataTableFallback"
+	4	S	"Cancel"
+locals (2) for 000001ea8f906bb0:
+	0	self	1	10
+	1	TableType	1	10
+upvalues (0) for 000001ea8f906bb0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1687,1699> (30 instructions at 000001ea8f907540)
+4 params, 8 slots, 0 upvalues, 5 locals, 7 constants, 0 functions
+	1	[1688]	TESTSET  	4 3 1
+	2	[1688]	JMP      	1	; to 4
+	3	[1688]	LOADFALSE	4
+	4	[1689]	EQK      	1 0 1	; nil
+	5	[1689]	JMP      	24	; to 30
+	6	[1689]	GETFIELD 	5 0 1	; "AsyncLoadTable"
+	7	[1689]	GETTABLE 	5 5 1
+	8	[1689]	EQK      	5 0 1	; nil
+	9	[1689]	JMP      	20	; to 30
+	10	[1690]	TEST     	4 0
+	11	[1690]	JMP      	13	; to 25
+	12	[1691]	GETFIELD 	5 0 1	; "AsyncLoadTable"
+	13	[1691]	GETTABLE 	5 5 1
+	14	[1691]	SELF     	5 5 2k	; "RemoveAll"
+	15	[1691]	CALL     	5 2 1	; 1 in 0 out
+	16	[1692]	GETFIELD 	5 0 1	; "AsyncLoadTable"
+	17	[1692]	SETTABLE 	5 1 0k	; nil
+	18	[1693]	GETFIELD 	5 0 3	; "LoadDic"
+	19	[1693]	SETTABLE 	5 1 0k	; nil
+	20	[1694]	GETFIELD 	5 0 4	; "DataTableFallback"
+	21	[1694]	SELF     	5 5 5k	; "Cancel"
+	22	[1694]	MOVE     	7 1
+	23	[1694]	CALL     	5 3 1	; 2 in 0 out
+	24	[1694]	JMP      	5	; to 30
+	25	[1696]	GETFIELD 	5 0 1	; "AsyncLoadTable"
+	26	[1696]	GETTABLE 	5 5 1
+	27	[1696]	SELF     	5 5 6k	; "UnRegister"
+	28	[1696]	MOVE     	7 2
+	29	[1696]	CALL     	5 3 1	; 2 in 0 out
+	30	[1699]	RETURN0  	
+constants (7) for 000001ea8f907540:
+	0	N	nil
+	1	S	"AsyncLoadTable"
+	2	S	"RemoveAll"
+	3	S	"LoadDic"
+	4	S	"DataTableFallback"
+	5	S	"Cancel"
+	6	S	"UnRegister"
+locals (5) for 000001ea8f907540:
+	0	self	1	31
+	1	TableType	1	31
+	2	BindID	1	31
+	3	ForceCancelLoad	1	31
+	4	is_force_cancel	4	31
+upvalues (0) for 000001ea8f907540:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1705,1721> (53 instructions at 000001ea8f906c40)
+2 params, 18 slots, 4 upvalues, 16 locals, 12 constants, 0 functions
+	1	[1706]	SELF     	2 0 0k	; "GetTableInternal"
+	2	[1706]	MOVE     	4 1
+	3	[1706]	GETFIELD 	5 0 1	; "TableGroup"
+	4	[1706]	GETFIELD 	5 5 2	; "Client"
+	5	[1706]	CALL     	2 4 2	; 3 in 1 out
+	6	[1707]	EQK      	2 3 0	; nil
+	7	[1707]	JMP      	10	; to 18
+	8	[1708]	GETTABUP 	3 0 4	; _ENV "_SP"
+	9	[1708]	GETFIELD 	3 3 5	; "Logger"
+	10	[1708]	GETFIELD 	3 3 6	; "LogWarn"
+	11	[1708]	LOADK    	4 7	; "DataManager:GetTableRowsForCpp target table is nil, table Type: %s"
+	12	[1708]	GETTABUP 	5 0 8	; _ENV "tostring"
+	13	[1708]	MOVE     	6 1
+	14	[1708]	CALL     	5 2 0	; 1 in all out
+	15	[1708]	CALL     	3 0 1	; all in 0 out
+	16	[1709]	LOADNIL  	3 0	; 1 out
+	17	[1709]	RETURN   	3 2 0	; 1 out
+	18	[1711]	GETTABUP 	3 0 9	; _ENV "rawget"
+	19	[1711]	MOVE     	4 2
+	20	[1711]	LOADK    	5 10	; "__protected"
+	21	[1711]	CALL     	3 3 2	; 2 in 1 out
+	22	[1711]	TEST     	3 1
+	23	[1711]	JMP      	1	; to 25
+	24	[1711]	MOVE     	3 2
+	25	[1712]	GETUPVAL 	4 1	; PackedStructTables
+	26	[1712]	GETTABLE 	4 4 3
+	27	[1712]	TEST     	4 0
+	28	[1712]	JMP      	23	; to 52
+	29	[1713]	GETTABUP 	4 0 11	; _ENV "next"
+	30	[1713]	MOVE     	5 3
+	31	[1713]	LOADNIL  	6 1	; 2 out
+	32	[1713]	TFORPREP 	4 14	; to 47
+	33	[1714]	GETTABUP 	10 0 11	; _ENV "next"
+	34	[1714]	MOVE     	11 9
+	35	[1714]	LOADNIL  	12 1	; 2 out
+	36	[1714]	TFORPREP 	10 7	; to 44
+	37	[1715]	GETUPVAL 	16 2	; PackedStructArrays
+	38	[1715]	GETTABLE 	16 16 15
+	39	[1715]	TEST     	16 0
+	40	[1715]	JMP      	3	; to 44
+	41	[1715]	GETUPVAL 	16 3	; MaterializeStructArray
+	42	[1715]	MOVE     	17 15
+	43	[1715]	CALL     	16 2 1	; 1 in 0 out
+	44	[1714]	TFORCALL 	10 2
+	45	[1714]	TFORLOOP 	10 9	; to 37
+	46	[1716]	CLOSE    	10
+	47	[1713]	TFORCALL 	4 2
+	48	[1713]	TFORLOOP 	4 16	; to 33
+	49	[1717]	CLOSE    	4
+	50	[1718]	GETUPVAL 	4 1	; PackedStructTables
+	51	[1718]	SETTABLE 	4 3 3k	; nil
+	52	[1720]	RETURN   	3 2 0	; 1 out
+	53	[1721]	RETURN   	4 1 0	; 0 out
+constants (12) for 000001ea8f906c40:
+	0	S	"GetTableInternal"
+	1	S	"TableGroup"
+	2	S	"Client"
+	3	N	nil
+	4	S	"_SP"
+	5	S	"Logger"
+	6	S	"LogWarn"
+	7	S	"DataManager:GetTableRowsForCpp target table is nil, table Type: %s"
+	8	S	"tostring"
+	9	S	"rawget"
+	10	S	"__protected"
+	11	S	"next"
+locals (16) for 000001ea8f906c40:
+	0	self	1	54
+	1	TableType	1	54
+	2	target_table	6	54
+	3	rows	25	54
+	4	(for state)	32	49
+	5	(for state)	32	49
+	6	(for state)	32	49
+	7	(for state)	32	49
+	8	_	33	47
+	9	row	33	47
+	10	(for state)	36	46
+	11	(for state)	36	46
+	12	(for state)	36	46
+	13	(for state)	36	46
+	14	_	37	44
+	15	value	37	44
+upvalues (4) for 000001ea8f906c40:
+	0	_ENV	0	0
+	1	PackedStructTables	1	3
+	2	PackedStructArrays	1	2
+	3	MaterializeStructArray	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\DataManager\g_DataManager.lua:1725,1734> (20 instructions at 000001ea8f905ec0)
+1 param, 4 slots, 1 upvalue, 2 locals, 8 constants, 0 functions
+	1	[1726]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[1726]	GETFIELD 	1 1 1	; "IsEditor"
+	3	[1726]	TEST     	1 1
+	4	[1726]	JMP      	3	; to 8
+	5	[1727]	LOADNIL  	1 0	; 1 out
+	6	[1727]	LOADK    	2 2	; "Server tables are only available in editor"
+	7	[1727]	RETURN   	1 3 0	; 2 out
+	8	[1729]	GETFIELD 	1 0 3	; "ServerTableReader"
+	9	[1729]	EQK      	1 4 0	; nil
+	10	[1729]	JMP      	7	; to 18
+	11	[1730]	GETTABUP 	1 0 5	; _ENV "require"
+	12	[1730]	LOADK    	2 6	; "Global/GlobalSystem/DataManager/DataServerTableReader"
+	13	[1730]	CALL     	1 2 2	; 1 in 1 out
+	14	[1731]	GETFIELD 	2 1 7	; "New"
+	15	[1731]	MOVE     	3 0
+	16	[1731]	CALL     	2 2 2	; 1 in 1 out
+	17	[1731]	SETFIELD 	0 3 2	; "ServerTableReader"
+	18	[1733]	GETFIELD 	1 0 3	; "ServerTableReader"
+	19	[1733]	RETURN1  	1
+	20	[1734]	RETURN0  	
+constants (8) for 000001ea8f905ec0:
+	0	S	"_SP"
+	1	S	"IsEditor"
+	2	S	"Server tables are only available in editor"
+	3	S	"ServerTableReader"
+	4	N	nil
+	5	S	"require"
+	6	S	"Global/GlobalSystem/DataManager/DataServerTableReader"
+	7	S	"New"
+locals (2) for 000001ea8f905ec0:
+	0	self	1	21
+	1	reader_class	14	18
+upvalues (1) for 000001ea8f905ec0:
+	0	_ENV	0	0

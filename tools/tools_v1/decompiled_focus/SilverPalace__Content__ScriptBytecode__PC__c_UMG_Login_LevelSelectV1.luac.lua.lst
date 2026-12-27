@@ -1,0 +1,248 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:0,0> (41 instructions at 000002365b9662d0)
+0+ params, 4 slots, 1 upvalue, 2 locals, 20 constants, 13 functions
+	1	[1]	VARARGPREP	0
+	2	[4]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[4]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[4]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[4]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[4]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[4]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[4]	CALL     	0 2 2	; 1 in 1 out
+	9	[5]	GETTABUP 	1 0 5	; _ENV "require"
+	10	[5]	LOADK    	2 6	; "Global/Common/CommonDefine"
+	11	[5]	CALL     	1 2 2	; 1 in 1 out
+	12	[17]	CLOSURE  	2 0	; 000002365b967880
+	13	[8]	SETFIELD 	0 7 2	; "OnInitialize"
+	14	[26]	CLOSURE  	2 1	; 000002365b967a70
+	15	[19]	SETFIELD 	0 8 2	; "OnShow"
+	16	[32]	CLOSURE  	2 2	; 000002365b967b00
+	17	[28]	SETFIELD 	0 9 2	; "OnHidden"
+	18	[37]	CLOSURE  	2 3	; 000002365b967b90
+	19	[34]	SETFIELD 	0 10 2	; "TravelToMap"
+	20	[44]	CLOSURE  	2 4	; 000002365b967c90
+	21	[39]	SETFIELD 	0 11 2	; "Button_BossTest_OnButtonClicked"
+	22	[51]	CLOSURE  	2 5	; 000002365b967d20
+	23	[46]	SETFIELD 	0 12 2	; "Button_BattleTest_OnButtonClicked"
+	24	[55]	CLOSURE  	2 6	; 000002365b967dd0
+	25	[53]	SETFIELD 	0 13 2	; "Button_CharacterTest_OnButtonClicked"
+	26	[63]	CLOSURE  	2 7	; 000002365b967ea0
+	27	[57]	SETFIELD 	0 14 2	; "Button_CERoamingMode_OnButtonClicked"
+	28	[65]	LOADK    	2 15	; "Button_SilverPalaceRoamingMode_OnButtonClicked"
+	29	[72]	CLOSURE  	3 8	; 000002365b967f70
+	30	[65]	SETTABLE 	0 2 3
+	31	[79]	CLOSURE  	2 9	; 000002365b968040
+	32	[74]	SETFIELD 	0 16 2	; "Button_RenderTest_OnButtonClicked"
+	33	[87]	CLOSURE  	2 10	; 000002365b96c020
+	34	[81]	SETFIELD 	0 17 2	; "Button_EmptyRoamingMode_OnButtonClicked"
+	35	[95]	CLOSURE  	2 11	; 000002365b96cad0
+	36	[89]	SETFIELD 	0 18 2	; "Button_MaterialInstance_OnButtonClicked"
+	37	[97]	LOADK    	2 19	; "BindEvent_Button_DungeonTest_ButtonClickedEvent"
+	38	[102]	CLOSURE  	3 12	; 000002365b96c890
+	39	[97]	SETTABLE 	0 2 3
+	40	[104]	RETURN   	0 2 1	; 1 out
+	41	[104]	RETURN   	2 1 1	; 0 out
+constants (20) for 000002365b9662d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"require"
+	6	S	"Global/Common/CommonDefine"
+	7	S	"OnInitialize"
+	8	S	"OnShow"
+	9	S	"OnHidden"
+	10	S	"TravelToMap"
+	11	S	"Button_BossTest_OnButtonClicked"
+	12	S	"Button_BattleTest_OnButtonClicked"
+	13	S	"Button_CharacterTest_OnButtonClicked"
+	14	S	"Button_CERoamingMode_OnButtonClicked"
+	15	S	"Button_SilverPalaceRoamingMode_OnButtonClicked"
+	16	S	"Button_RenderTest_OnButtonClicked"
+	17	S	"Button_EmptyRoamingMode_OnButtonClicked"
+	18	S	"Button_MaterialInstance_OnButtonClicked"
+	19	S	"BindEvent_Button_DungeonTest_ButtonClickedEvent"
+locals (2) for 000002365b9662d0:
+	0	c_UMG_Login_LevelSelectV1	9	42
+	1	CommonDefine	12	42
+upvalues (1) for 000002365b9662d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:8,17> (30 instructions at 000002365b967880)
+1 param, 4 slots, 1 upvalue, 1 local, 13 constants, 0 functions
+	1	[9]	NEWTABLE 	1 0 0	; 0
+	2	[9]	EXTRAARG 	0
+	3	[11]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	4	[12]	GETTABUP 	1 0 1	; _ENV "_SP"
+	5	[12]	GETFIELD 	1 1 2	; "GEnv"
+	6	[12]	GETFIELD 	1 1 3	; "Platform"
+	7	[12]	EQK      	1 4 0	; "IOS"
+	8	[12]	JMP      	21	; to 30
+	9	[13]	GETFIELD 	1 0 5	; "WidgetBP"
+	10	[13]	GETFIELD 	1 1 6	; "Button_CharacterTest"
+	11	[13]	SELF     	1 1 7k	; "SetVisibility"
+	12	[13]	GETTABUP 	3 0 8	; _ENV "UE"
+	13	[13]	GETFIELD 	3 3 9	; "ESlateVisibility"
+	14	[13]	GETFIELD 	3 3 10	; "Collapsed"
+	15	[13]	CALL     	1 3 1	; 2 in 0 out
+	16	[14]	GETFIELD 	1 0 5	; "WidgetBP"
+	17	[14]	GETFIELD 	1 1 11	; "Button_BossTest"
+	18	[14]	SELF     	1 1 7k	; "SetVisibility"
+	19	[14]	GETTABUP 	3 0 8	; _ENV "UE"
+	20	[14]	GETFIELD 	3 3 9	; "ESlateVisibility"
+	21	[14]	GETFIELD 	3 3 10	; "Collapsed"
+	22	[14]	CALL     	1 3 1	; 2 in 0 out
+	23	[15]	GETFIELD 	1 0 5	; "WidgetBP"
+	24	[15]	GETFIELD 	1 1 12	; "Button_CERoamingMode"
+	25	[15]	SELF     	1 1 7k	; "SetVisibility"
+	26	[15]	GETTABUP 	3 0 8	; _ENV "UE"
+	27	[15]	GETFIELD 	3 3 9	; "ESlateVisibility"
+	28	[15]	GETFIELD 	3 3 10	; "Collapsed"
+	29	[15]	CALL     	1 3 1	; 2 in 0 out
+	30	[17]	RETURN0  	
+constants (13) for 000002365b967880:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"_SP"
+	2	S	"GEnv"
+	3	S	"Platform"
+	4	S	"IOS"
+	5	S	"WidgetBP"
+	6	S	"Button_CharacterTest"
+	7	S	"SetVisibility"
+	8	S	"UE"
+	9	S	"ESlateVisibility"
+	10	S	"Collapsed"
+	11	S	"Button_BossTest"
+	12	S	"Button_CERoamingMode"
+locals (1) for 000002365b967880:
+	0	self	1	31
+upvalues (1) for 000002365b967880:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:19,26> (1 instruction at 000002365b967a70)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[26]	RETURN0  	
+constants (0) for 000002365b967a70:
+locals (1) for 000002365b967a70:
+	0	self	1	2
+upvalues (0) for 000002365b967a70:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:28,32> (7 instructions at 000002365b967b00)
+1 param, 4 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[30]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[30]	GETFIELD 	1 1 1	; "SPUtil"
+	3	[30]	GETFIELD 	1 1 2	; "ShowMouseCursor"
+	4	[30]	LOADFALSE	2
+	5	[30]	LOADK    	3 3	; "UMG_Login_LevelSelect"
+	6	[30]	CALL     	1 3 1	; 2 in 0 out
+	7	[32]	RETURN0  	
+constants (4) for 000002365b967b00:
+	0	S	"_SP"
+	1	S	"SPUtil"
+	2	S	"ShowMouseCursor"
+	3	S	"UMG_Login_LevelSelect"
+locals (1) for 000002365b967b00:
+	0	self	1	8
+upvalues (1) for 000002365b967b00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:34,37> (13 instructions at 000002365b967b90)
+3 params, 7 slots, 0 upvalues, 3 locals, 6 constants, 0 functions
+	1	[35]	GETFIELD 	3 0 0	; "ParentSubModule"
+	2	[35]	GETFIELD 	3 3 1	; "MainModule"
+	3	[35]	SELF     	3 3 2k	; "BeginLeaveLoginForWorld"
+	4	[35]	CALL     	3 2 1	; 1 in 0 out
+	5	[36]	GETFIELD 	3 0 0	; "ParentSubModule"
+	6	[36]	GETFIELD 	3 3 1	; "MainModule"
+	7	[36]	GETFIELD 	3 3 3	; "SubModules"
+	8	[36]	GETFIELD 	3 3 4	; "WorldRegionModule"
+	9	[36]	SELF     	3 3 5k	; "TravelToMap"
+	10	[36]	MOVE     	5 1
+	11	[36]	MOVE     	6 2
+	12	[36]	CALL     	3 4 1	; 3 in 0 out
+	13	[37]	RETURN0  	
+constants (6) for 000002365b967b90:
+	0	S	"ParentSubModule"
+	1	S	"MainModule"
+	2	S	"BeginLeaveLoginForWorld"
+	3	S	"SubModules"
+	4	S	"WorldRegionModule"
+	5	S	"TravelToMap"
+locals (3) for 000002365b967b90:
+	0	self	1	14
+	1	TargetMapID	1	14
+	2	DesignateModuleType	1	14
+upvalues (0) for 000002365b967b90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:39,44> (1 instruction at 000002365b967c90)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[44]	RETURN0  	
+constants (0) for 000002365b967c90:
+locals (1) for 000002365b967c90:
+	0	self	1	2
+upvalues (0) for 000002365b967c90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:46,51> (1 instruction at 000002365b967d20)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[51]	RETURN0  	
+constants (0) for 000002365b967d20:
+locals (1) for 000002365b967d20:
+	0	self	1	2
+upvalues (0) for 000002365b967d20:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:53,55> (1 instruction at 000002365b967dd0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[55]	RETURN0  	
+constants (0) for 000002365b967dd0:
+locals (1) for 000002365b967dd0:
+	0	self	1	2
+upvalues (0) for 000002365b967dd0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:57,63> (1 instruction at 000002365b967ea0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[63]	RETURN0  	
+constants (0) for 000002365b967ea0:
+locals (1) for 000002365b967ea0:
+	0	self	1	2
+upvalues (0) for 000002365b967ea0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:65,72> (1 instruction at 000002365b967f70)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[72]	RETURN0  	
+constants (0) for 000002365b967f70:
+locals (1) for 000002365b967f70:
+	0	self	1	2
+upvalues (0) for 000002365b967f70:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:74,79> (1 instruction at 000002365b968040)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[79]	RETURN0  	
+constants (0) for 000002365b968040:
+locals (1) for 000002365b968040:
+	0	self	1	2
+upvalues (0) for 000002365b968040:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:81,87> (1 instruction at 000002365b96c020)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[87]	RETURN0  	
+constants (0) for 000002365b96c020:
+locals (1) for 000002365b96c020:
+	0	self	1	2
+upvalues (0) for 000002365b96c020:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:89,95> (1 instruction at 000002365b96cad0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[95]	RETURN0  	
+constants (0) for 000002365b96cad0:
+locals (1) for 000002365b96cad0:
+	0	self	1	2
+upvalues (0) for 000002365b96cad0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LevelSelectV1.lua:97,102> (1 instruction at 000002365b96c890)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[102]	RETURN0  	
+constants (0) for 000002365b96c890:
+locals (1) for 000002365b96c890:
+	0	self	1	2
+upvalues (0) for 000002365b96c890:

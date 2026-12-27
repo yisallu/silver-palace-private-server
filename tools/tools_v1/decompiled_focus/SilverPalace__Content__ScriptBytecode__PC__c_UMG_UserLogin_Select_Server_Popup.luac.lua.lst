@@ -1,0 +1,1523 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:0,0> (61 instructions at 0000021819936350)
+0+ params, 6 slots, 1 upvalue, 4 locals, 30 constants, 20 functions
+	1	[1]	VARARGPREP	0
+	2	[3]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[3]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[3]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[3]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[3]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[3]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[3]	CALL     	0 2 2	; 1 in 1 out
+	9	[5]	GETTABUP 	1 0 5	; _ENV "require"
+	10	[5]	LOADK    	2 6	; "Global/GlobalSystem/VersionSystem/ServerSelectionData"
+	11	[5]	CALL     	1 2 2	; 1 in 1 out
+	12	[5]	GETFIELD 	1 1 7	; "NormalizeId"
+	13	[6]	GETTABUP 	2 0 5	; _ENV "require"
+	14	[6]	LOADK    	3 6	; "Global/GlobalSystem/VersionSystem/ServerSelectionData"
+	15	[6]	CALL     	2 2 2	; 1 in 1 out
+	16	[6]	GETFIELD 	2 2 8	; "DirState"
+	17	[8]	LOADK    	3 9	; 1010310011
+	18	[25]	CLOSURE  	4 0	; 0000021819937a40
+	19	[10]	SETFIELD 	0 10 4	; "OnInitialize"
+	20	[28]	CLOSURE  	4 1	; 0000021819937d00
+	21	[27]	SETFIELD 	0 11 4	; "OnUnInitialize"
+	22	[52]	CLOSURE  	4 2	; 0000021819937d90
+	23	[30]	SETFIELD 	0 12 4	; "OnShow"
+	24	[61]	CLOSURE  	4 3	; 00000218199390f0
+	25	[54]	SETFIELD 	0 13 4	; "OnHidden"
+	26	[66]	CLOSURE  	4 4	; 00000218199391e0
+	27	[63]	SETFIELD 	0 14 4	; "GetLoginSystem"
+	28	[87]	CLOSURE  	4 5	; 0000021819939270
+	29	[69]	SETFIELD 	0 15 4	; "UpdateServerList"
+	30	[93]	CLOSURE  	4 6	; 0000021819939490
+	31	[90]	SETFIELD 	0 16 4	; "UpdateLastTimeSever"
+	32	[134]	CLOSURE  	4 7	; 0000021819939520
+	33	[96]	SETFIELD 	0 17 4	; "TryUpdateWidgetServerList"
+	34	[142]	CLOSURE  	4 8	; 000002181993e4c0
+	35	[136]	SETFIELD 	0 18 4	; "RegisterUniFallView"
+	36	[166]	CLOSURE  	4 9	; 000002181993e550
+	37	[144]	SETFIELD 	0 19 4	; "UnRegisterUniFallView"
+	38	[199]	CLOSURE  	4 10	; 000002181993f240
+	39	[168]	SETFIELD 	0 20 4	; "OnUniFallViewInitialized"
+	40	[207]	CLOSURE  	4 11	; 000002181993e9d0
+	41	[201]	SETFIELD 	0 21 4	; "OnUniFallViewReleased"
+	42	[241]	CLOSURE  	4 12	; 000002181993e5e0
+	43	[209]	SETFIELD 	0 22 4	; "OnReleasedSeverBtn"
+	44	[244]	LOADK    	4 23	; "BindEvent_UMG_Btn_Btn_1_ButtonClickedEvent"
+	45	[269]	CLOSURE  	5 13	; 000002181993f000
+	46	[244]	SETTABLE 	0 4 5
+	47	[280]	CLOSURE  	4 14	; 000002181993ee50
+	48	[271]	SETFIELD 	0 24 4	; "ShowToastWidgetByID"
+	49	[283]	LOADK    	4 25	; "BindEvent_UMG_Btn_Btn_2_ButtonClickedEvent"
+	50	[290]	CLOSURE  	5 15	; 000002181993e820
+	51	[283]	SETTABLE 	0 4 5
+	52	[303]	CLOSURE  	4 16	; 000002181993eaf0
+	53	[293]	SETFIELD 	0 26 4	; "ConfirmSelection"
+	54	[311]	CLOSURE  	4 17	; 000002181993e8b0
+	55	[305]	SETFIELD 	0 27 4	; "GetTextUseID"
+	56	[315]	CLOSURE  	4 18	; 000002181993f090
+	57	[313]	SETFIELD 	0 28 4	; "ReplaceButtonIcon"
+	58	[379]	CLOSURE  	4 19	; 000002181993ea60
+	59	[317]	SETFIELD 	0 29 4	; "SortSeverListData"
+	60	[380]	RETURN   	0 2 1	; 1 out
+	61	[380]	RETURN   	4 1 1	; 0 out
+constants (30) for 0000021819936350:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"require"
+	6	S	"Global/GlobalSystem/VersionSystem/ServerSelectionData"
+	7	S	"NormalizeId"
+	8	S	"DirState"
+	9	I	1010310011
+	10	S	"OnInitialize"
+	11	S	"OnUnInitialize"
+	12	S	"OnShow"
+	13	S	"OnHidden"
+	14	S	"GetLoginSystem"
+	15	S	"UpdateServerList"
+	16	S	"UpdateLastTimeSever"
+	17	S	"TryUpdateWidgetServerList"
+	18	S	"RegisterUniFallView"
+	19	S	"UnRegisterUniFallView"
+	20	S	"OnUniFallViewInitialized"
+	21	S	"OnUniFallViewReleased"
+	22	S	"OnReleasedSeverBtn"
+	23	S	"BindEvent_UMG_Btn_Btn_1_ButtonClickedEvent"
+	24	S	"ShowToastWidgetByID"
+	25	S	"BindEvent_UMG_Btn_Btn_2_ButtonClickedEvent"
+	26	S	"ConfirmSelection"
+	27	S	"GetTextUseID"
+	28	S	"ReplaceButtonIcon"
+	29	S	"SortSeverListData"
+locals (4) for 0000021819936350:
+	0	c_UMG_UserLogin_Select_Server_Popup	9	62
+	1	NormalizeId	13	62
+	2	DirState	17	62
+	3	RecommendTextID	18	62
+upvalues (1) for 0000021819936350:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:10,25> (50 instructions at 0000021819937a40)
+1 param, 6 slots, 1 upvalue, 1 local, 21 constants, 0 functions
+	1	[11]	NEWTABLE 	1 3 0	; 0
+	2	[11]	EXTRAARG 	0
+	3	[12]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[12]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[12]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[12]	GETFIELD 	2 2 5	; "FText"
+	7	[12]	SETFIELD 	1 1 2	; "UMG_Btn_Btn_1_Text_Info_Text"
+	8	[13]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[13]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[13]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[13]	GETFIELD 	2 2 5	; "FText"
+	12	[13]	SETFIELD 	1 6 2	; "UMG_Btn_Btn_2_Text_Info_Text"
+	13	[14]	LOADK    	2 7	; "UMG_Popup_Top_Decision_TextBlock_Title_Text"
+	14	[14]	GETTABUP 	3 0 2	; _ENV "_SP"
+	15	[14]	GETFIELD 	3 3 3	; "CommonDefine"
+	16	[14]	GETFIELD 	3 3 4	; "WidgetLuaBindingType"
+	17	[14]	GETFIELD 	3 3 5	; "FText"
+	18	[14]	SETTABLE 	1 2 3
+	19	[15]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	20	[17]	SELF     	1 0 8k	; "SetWidgetLuaBindingLocalizedText"
+	21	[17]	LOADK    	3 7	; "UMG_Popup_Top_Decision_TextBlock_Title_Text"
+	22	[17]	LOADK    	4 9	; 1010310001
+	23	[17]	CALL     	1 4 1	; 3 in 0 out
+	24	[19]	SELF     	1 0 8k	; "SetWidgetLuaBindingLocalizedText"
+	25	[19]	LOADK    	3 1	; "UMG_Btn_Btn_1_Text_Info_Text"
+	26	[19]	LOADK    	4 10	; 1010310003
+	27	[19]	CALL     	1 4 1	; 3 in 0 out
+	28	[20]	SELF     	1 0 8k	; "SetWidgetLuaBindingLocalizedText"
+	29	[20]	LOADK    	3 6	; "UMG_Btn_Btn_2_Text_Info_Text"
+	30	[20]	LOADK    	4 11	; 1010310002
+	31	[20]	CALL     	1 4 1	; 3 in 0 out
+	32	[23]	GETFIELD 	1 0 12	; "WidgetBP"
+	33	[23]	GETFIELD 	1 1 13	; "UMG_Btn"
+	34	[23]	GETFIELD 	1 1 14	; "Btn_1"
+	35	[23]	GETFIELD 	1 1 15	; "Key_Console"
+	36	[23]	SELF     	1 1 16k	; "WBPSetText"
+	37	[23]	SELF     	3 0 17k	; "ReplaceButtonIcon"
+	38	[23]	LOADK    	5 18	; "Gamepad_FaceButton_Top"
+	39	[23]	CALL     	3 3 0	; 2 in all out
+	40	[23]	CALL     	1 0 1	; all in 0 out
+	41	[24]	GETFIELD 	1 0 12	; "WidgetBP"
+	42	[24]	GETFIELD 	1 1 13	; "UMG_Btn"
+	43	[24]	GETFIELD 	1 1 19	; "Btn_2"
+	44	[24]	GETFIELD 	1 1 15	; "Key_Console"
+	45	[24]	SELF     	1 1 16k	; "WBPSetText"
+	46	[24]	SELF     	3 0 17k	; "ReplaceButtonIcon"
+	47	[24]	LOADK    	5 20	; "Gamepad_FaceButton_Right"
+	48	[24]	CALL     	3 3 0	; 2 in all out
+	49	[24]	CALL     	1 0 1	; all in 0 out
+	50	[25]	RETURN0  	
+constants (21) for 0000021819937a40:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"UMG_Btn_Btn_1_Text_Info_Text"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"FText"
+	6	S	"UMG_Btn_Btn_2_Text_Info_Text"
+	7	S	"UMG_Popup_Top_Decision_TextBlock_Title_Text"
+	8	S	"SetWidgetLuaBindingLocalizedText"
+	9	I	1010310001
+	10	I	1010310003
+	11	I	1010310002
+	12	S	"WidgetBP"
+	13	S	"UMG_Btn"
+	14	S	"Btn_1"
+	15	S	"Key_Console"
+	16	S	"WBPSetText"
+	17	S	"ReplaceButtonIcon"
+	18	S	"Gamepad_FaceButton_Top"
+	19	S	"Btn_2"
+	20	S	"Gamepad_FaceButton_Right"
+locals (1) for 0000021819937a40:
+	0	self	1	51
+upvalues (1) for 0000021819937a40:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:27,28> (1 instruction at 0000021819937d00)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[28]	RETURN0  	
+constants (0) for 0000021819937d00:
+locals (1) for 0000021819937d00:
+	0	self	1	2
+upvalues (0) for 0000021819937d00:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:30,52> (53 instructions at 0000021819937d90)
+1 param, 8 slots, 1 upvalue, 3 locals, 29 constants, 0 functions
+	1	[31]	SELF     	1 0 0k	; "RegisterUniFallView"
+	2	[31]	CALL     	1 2 1	; 1 in 0 out
+	3	[32]	NEWTABLE 	1 0 0	; 0
+	4	[32]	EXTRAARG 	0
+	5	[32]	SETFIELD 	0 1 1	; "SeverDataList"
+	6	[33]	SETFIELD 	0 2 3k	; "LastTimeSeverID" nil
+	7	[34]	GETTABUP 	1 0 5	; _ENV "_SP"
+	8	[34]	GETFIELD 	1 1 6	; "VersionUpdateManager"
+	9	[34]	SELF     	1 1 7k	; "GetServerSelectionData"
+	10	[34]	CALL     	1 2 2	; 1 in 1 out
+	11	[34]	SELF     	1 1 8k	; "GetAccountToken"
+	12	[34]	CALL     	1 2 2	; 1 in 1 out
+	13	[34]	SETFIELD 	0 4 1	; "HistoryAccountToken"
+	14	[35]	SETFIELD 	0 9 3k	; "SelectSeverIndex" nil
+	15	[36]	SETFIELD 	0 10 3k	; "SelectIndex" nil
+	16	[37]	SETFIELD 	0 11 3k	; "ServerList" nil
+	17	[39]	SELF     	1 0 12k	; "GetLoginSystem"
+	18	[39]	CALL     	1 2 2	; 1 in 1 out
+	19	[40]	TEST     	1 0
+	20	[40]	JMP      	2	; to 23
+	21	[41]	SELF     	2 1 13k	; "EnsureServerRecommendation"
+	22	[41]	CALL     	2 2 1	; 1 in 0 out
+	23	[43]	TESTSET  	2 1 0
+	24	[43]	JMP      	2	; to 27
+	25	[43]	SELF     	2 1 14k	; "GetSelectServerInfo"
+	26	[43]	CALL     	2 2 2	; 1 in 1 out
+	27	[44]	TESTSET  	3 2 0
+	28	[44]	JMP      	3	; to 32
+	29	[44]	GETTABUP 	3 0 16	; _ENV "tonumber"
+	30	[44]	GETFIELD 	4 2 17	; "world_id"
+	31	[44]	CALL     	3 2 2	; 1 in 1 out
+	32	[44]	SETFIELD 	0 15 3	; "SelectWorldId"
+	33	[46]	TEST     	1 0
+	34	[46]	JMP      	18	; to 53
+	35	[47]	SELF     	3 1 19k	; "RegisterDelServerInfoReceived"
+	36	[47]	MOVE     	5 0
+	37	[47]	GETFIELD 	6 0 20	; "UpdateServerList"
+	38	[47]	CALL     	3 4 2	; 3 in 1 out
+	39	[47]	SETFIELD 	0 18 3	; "ServerInfoReceivedHandle"
+	40	[48]	SELF     	3 1 21k	; "TrackServerSelect"
+	41	[48]	GETTABUP 	5 0 5	; _ENV "_SP"
+	42	[48]	GETFIELD 	5 5 22	; "TrackSystem"
+	43	[48]	GETFIELD 	5 5 23	; "Config"
+	44	[48]	GETFIELD 	5 5 24	; "SubCategoryType"
+	45	[48]	GETFIELD 	5 5 25	; "Server_Select_Open"
+	46	[48]	LOADNIL  	6 0	; 1 out
+	47	[48]	LOADK    	7 26	; "popup"
+	48	[48]	CALL     	3 5 1	; 4 in 0 out
+	49	[50]	SELF     	3 1 27k	; "RequestLastLoginServerInfo"
+	50	[50]	MOVE     	5 0
+	51	[50]	GETFIELD 	6 0 28	; "UpdateLastTimeSever"
+	52	[50]	CALL     	3 4 1	; 3 in 0 out
+	53	[52]	RETURN0  	
+constants (29) for 0000021819937d90:
+	0	S	"RegisterUniFallView"
+	1	S	"SeverDataList"
+	2	S	"LastTimeSeverID"
+	3	N	nil
+	4	S	"HistoryAccountToken"
+	5	S	"_SP"
+	6	S	"VersionUpdateManager"
+	7	S	"GetServerSelectionData"
+	8	S	"GetAccountToken"
+	9	S	"SelectSeverIndex"
+	10	S	"SelectIndex"
+	11	S	"ServerList"
+	12	S	"GetLoginSystem"
+	13	S	"EnsureServerRecommendation"
+	14	S	"GetSelectServerInfo"
+	15	S	"SelectWorldId"
+	16	S	"tonumber"
+	17	S	"world_id"
+	18	S	"ServerInfoReceivedHandle"
+	19	S	"RegisterDelServerInfoReceived"
+	20	S	"UpdateServerList"
+	21	S	"TrackServerSelect"
+	22	S	"TrackSystem"
+	23	S	"Config"
+	24	S	"SubCategoryType"
+	25	S	"Server_Select_Open"
+	26	S	"popup"
+	27	S	"RequestLastLoginServerInfo"
+	28	S	"UpdateLastTimeSever"
+locals (3) for 0000021819937d90:
+	0	self	1	54
+	1	loginSystem	19	54
+	2	SeverData	27	54
+upvalues (1) for 0000021819937d90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:54,61> (14 instructions at 00000218199390f0)
+1 param, 5 slots, 0 upvalues, 2 locals, 5 constants, 0 functions
+	1	[55]	SELF     	1 0 0k	; "GetLoginSystem"
+	2	[55]	CALL     	1 2 2	; 1 in 1 out
+	3	[56]	TEST     	1 0
+	4	[56]	JMP      	6	; to 11
+	5	[56]	GETFIELD 	2 0 1	; "ServerInfoReceivedHandle"
+	6	[56]	TEST     	2 0
+	7	[56]	JMP      	3	; to 11
+	8	[57]	SELF     	2 1 2k	; "UnregisterDelServerInfoReceived"
+	9	[57]	GETFIELD 	4 0 1	; "ServerInfoReceivedHandle"
+	10	[57]	CALL     	2 3 1	; 2 in 0 out
+	11	[59]	SETFIELD 	0 1 3k	; "ServerInfoReceivedHandle" nil
+	12	[60]	SELF     	2 0 4k	; "UnRegisterUniFallView"
+	13	[60]	CALL     	2 2 1	; 1 in 0 out
+	14	[61]	RETURN0  	
+constants (5) for 00000218199390f0:
+	0	S	"GetLoginSystem"
+	1	S	"ServerInfoReceivedHandle"
+	2	S	"UnregisterDelServerInfoReceived"
+	3	N	nil
+	4	S	"UnRegisterUniFallView"
+locals (2) for 00000218199390f0:
+	0	self	1	15
+	1	loginSystem	3	15
+upvalues (0) for 00000218199390f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:63,66> (15 instructions at 00000218199391e0)
+1 param, 4 slots, 0 upvalues, 2 locals, 4 constants, 0 functions
+	1	[64]	SELF     	1 0 0k	; "GetOtherSubModule"
+	2	[64]	LOADK    	3 1	; "LoginV1"
+	3	[64]	CALL     	1 3 2	; 2 in 1 out
+	4	[65]	TEST     	1 0
+	5	[65]	JMP      	7	; to 13
+	6	[65]	GETFIELD 	2 1 2	; "SubSystems"
+	7	[65]	TEST     	2 0
+	8	[65]	JMP      	4	; to 13
+	9	[65]	GETFIELD 	2 1 2	; "SubSystems"
+	10	[65]	GETFIELD 	2 2 3	; "SystemV1"
+	11	[65]	TEST     	2 1
+	12	[65]	JMP      	1	; to 14
+	13	[65]	LOADNIL  	2 0	; 1 out
+	14	[65]	RETURN1  	2
+	15	[66]	RETURN0  	
+constants (4) for 00000218199391e0:
+	0	S	"GetOtherSubModule"
+	1	S	"LoginV1"
+	2	S	"SubSystems"
+	3	S	"SystemV1"
+locals (2) for 00000218199391e0:
+	0	self	1	16
+	1	loginV1	4	16
+upvalues (0) for 00000218199391e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:69,87> (34 instructions at 0000021819939270)
+3 params, 9 slots, 1 upvalue, 5 locals, 15 constants, 0 functions
+	1	[70]	TEST     	2 0
+	2	[70]	JMP      	5	; to 8
+	3	[70]	GETTABUP 	3 0 0	; _ENV "type"
+	4	[70]	MOVE     	4 1
+	5	[70]	CALL     	3 2 2	; 1 in 1 out
+	6	[70]	EQK      	3 1 1	; "table"
+	7	[70]	JMP      	1	; to 9
+	8	[71]	RETURN0  	
+	9	[73]	SETFIELD 	0 2 1	; "ServerList"
+	10	[74]	GETTABUP 	3 0 3	; _ENV "_SP"
+	11	[74]	GETFIELD 	3 3 4	; "VersionUpdateManager"
+	12	[74]	SELF     	3 3 5k	; "GetServerSelectionData"
+	13	[74]	CALL     	3 2 2	; 1 in 1 out
+	14	[75]	SELF     	4 3 6k	; "IsAccountTokenCurrent"
+	15	[75]	GETFIELD 	6 0 7	; "HistoryAccountToken"
+	16	[75]	CALL     	4 3 2	; 2 in 1 out
+	17	[75]	TEST     	4 1
+	18	[75]	JMP      	4	; to 23
+	19	[77]	SELF     	4 3 8k	; "GetAccountToken"
+	20	[77]	CALL     	4 2 2	; 1 in 1 out
+	21	[77]	SETFIELD 	0 7 4	; "HistoryAccountToken"
+	22	[78]	SETFIELD 	0 9 10k	; "LastTimeSeverID" nil
+	23	[81]	SELF     	4 0 11k	; "GetLoginSystem"
+	24	[81]	CALL     	4 2 2	; 1 in 1 out
+	25	[82]	TEST     	4 0
+	26	[82]	JMP      	5	; to 32
+	27	[83]	SELF     	5 4 12k	; "RequestLastLoginServerInfo"
+	28	[83]	MOVE     	7 0
+	29	[83]	GETFIELD 	8 0 13	; "UpdateLastTimeSever"
+	30	[83]	CALL     	5 4 1	; 3 in 0 out
+	31	[84]	RETURN0  	
+	32	[86]	SELF     	5 0 14k	; "TryUpdateWidgetServerList"
+	33	[86]	CALL     	5 2 1	; 1 in 0 out
+	34	[87]	RETURN0  	
+constants (15) for 0000021819939270:
+	0	S	"type"
+	1	S	"table"
+	2	S	"ServerList"
+	3	S	"_SP"
+	4	S	"VersionUpdateManager"
+	5	S	"GetServerSelectionData"
+	6	S	"IsAccountTokenCurrent"
+	7	S	"HistoryAccountToken"
+	8	S	"GetAccountToken"
+	9	S	"LastTimeSeverID"
+	10	N	nil
+	11	S	"GetLoginSystem"
+	12	S	"RequestLastLoginServerInfo"
+	13	S	"UpdateLastTimeSever"
+	14	S	"TryUpdateWidgetServerList"
+locals (5) for 0000021819939270:
+	0	self	1	35
+	1	serverList	1	35
+	2	bSucceed	1	35
+	3	data	14	35
+	4	loginSystem	25	35
+upvalues (1) for 0000021819939270:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:90,93> (10 instructions at 0000021819939490)
+2 params, 4 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[91]	GETTABUP 	2 0 1	; _ENV "tonumber"
+	2	[91]	MOVE     	3 1
+	3	[91]	CALL     	2 2 2	; 1 in 1 out
+	4	[91]	TEST     	2 1
+	5	[91]	JMP      	1	; to 7
+	6	[91]	LOADI    	2 -1
+	7	[91]	SETFIELD 	0 0 2	; "LastTimeSeverID"
+	8	[92]	SELF     	2 0 2k	; "TryUpdateWidgetServerList"
+	9	[92]	CALL     	2 2 1	; 1 in 0 out
+	10	[93]	RETURN0  	
+constants (3) for 0000021819939490:
+	0	S	"LastTimeSeverID"
+	1	S	"tonumber"
+	2	S	"TryUpdateWidgetServerList"
+locals (2) for 0000021819939490:
+	0	self	1	11
+	1	lastTimeSeverID	1	11
+upvalues (1) for 0000021819939490:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:96,134> (100 instructions at 0000021819939520)
+1 param, 14 slots, 3 upvalues, 14 locals, 36 constants, 0 functions
+	1	[98]	GETFIELD 	1 0 0	; "ServerList"
+	2	[98]	TEST     	1 0
+	3	[98]	JMP      	3	; to 7
+	4	[98]	GETFIELD 	1 0 1	; "LastTimeSeverID"
+	5	[98]	TEST     	1 1
+	6	[98]	JMP      	1	; to 8
+	7	[99]	RETURN   	1 1 0	; 0 out
+	8	[101]	NEWTABLE 	1 0 0	; 0
+	9	[101]	EXTRAARG 	0
+	10	[101]	SETFIELD 	0 2 1	; "SeverDataList"
+	11	[102]	SETFIELD 	0 3 4k	; "SelectSeverIndex" nil
+	12	[103]	SETFIELD 	0 5 4k	; "SelectIndex" nil
+	13	[104]	GETTABUP 	1 0 6	; _ENV "ipairs"
+	14	[104]	GETFIELD 	2 0 0	; "ServerList"
+	15	[104]	CALL     	1 2 5	; 1 in 4 out
+	16	[104]	TFORPREP 	1 55	; to 72
+	17	[105]	GETUPVAL 	7 1	; NormalizeId
+	18	[105]	GETFIELD 	8 6 7	; "world_id"
+	19	[105]	CALL     	7 2 2	; 1 in 1 out
+	20	[106]	GETTABUP 	8 0 8	; _ENV "table"
+	21	[106]	GETFIELD 	8 8 9	; "insert"
+	22	[106]	GETFIELD 	9 0 2	; "SeverDataList"
+	23	[106]	NEWTABLE 	10 5 0	; 0
+	24	[106]	EXTRAARG 	0
+	25	[107]	GETFIELD 	11 6 11	; "name"
+	26	[107]	SETFIELD 	10 10 11	; "SeverName"
+	27	[108]	GETFIELD 	11 6 13	; "bRecommend"
+	28	[108]	EQK      	11 14 1	; true
+	29	[108]	JMP      	1	; to 31
+	30	[108]	LFALSESKIP	11
+	31	[108]	LOADTRUE 	11
+	32	[108]	SETFIELD 	10 12 11	; "IsRecommend"
+	33	[109]	GETFIELD 	11 6 16	; "recommendSource"
+	34	[109]	SETFIELD 	10 15 11	; "RecommendSource"
+	35	[110]	GETTABUP 	11 0 18	; _ENV "tonumber"
+	36	[110]	MOVE     	12 7
+	37	[110]	CALL     	11 2 2	; 1 in 1 out
+	38	[110]	SETFIELD 	10 17 11	; "WorldId"
+	39	[112]	GETFIELD 	11 0 1	; "LastTimeSeverID"
+	40	[112]	EQI      	11 -1 1
+	41	[112]	JMP      	9	; to 51
+	42	[112]	GETFIELD 	11 0 1	; "LastTimeSeverID"
+	43	[112]	GETTABUP 	12 0 18	; _ENV "tonumber"
+	44	[112]	MOVE     	13 7
+	45	[112]	CALL     	12 2 2	; 1 in 1 out
+	46	[112]	EQ       	11 12 0
+	47	[112]	JMP      	3	; to 51
+	48	[112]	GETFIELD 	11 6 20	; "roleLevel"
+	49	[112]	EQK      	11 4 0	; nil
+	50	[112]	JMP      	1	; to 52
+	51	[112]	LFALSESKIP	11
+	52	[112]	LOADTRUE 	11
+	53	[112]	SETFIELD 	10 19 11	; "IsLastLogin"
+	54	[113]	SETFIELD 	10 21 5	; "ListIndex"
+	55	[114]	GETFIELD 	11 6 20	; "roleLevel"
+	56	[114]	SETFIELD 	10 22 11	; "RoleLevel"
+	57	[116]	GETFIELD 	11 6 24	; "dirState"
+	58	[116]	GETTABUP 	12 2 25	; DirState "Unavailable"
+	59	[116]	EQ       	11 12 1
+	60	[116]	JMP      	1	; to 62
+	61	[116]	LFALSESKIP	11
+	62	[116]	LOADTRUE 	11
+	63	[116]	SETFIELD 	10 23 11	; "IsUnavailable"
+	64	[118]	GETFIELD 	11 6 27	; "bNoEntry"
+	65	[118]	EQK      	11 14 1	; true
+	66	[118]	JMP      	1	; to 68
+	67	[118]	LFALSESKIP	11
+	68	[118]	LOADTRUE 	11
+	69	[118]	SETFIELD 	10 26 11	; "IsNoEntry"
+	70	[120]	SETFIELD 	10 28 29k	; "IsBan" false
+	71	[106]	CALL     	8 3 1	; 2 in 0 out
+	72	[104]	TFORCALL 	1 2
+	73	[104]	TFORLOOP 	1 57	; to 17
+	74	[123]	CLOSE    	1
+	75	[124]	GETTABUP 	1 0 8	; _ENV "table"
+	76	[124]	GETFIELD 	1 1 30	; "sort"
+	77	[124]	GETFIELD 	2 0 2	; "SeverDataList"
+	78	[124]	GETFIELD 	3 0 31	; "SortSeverListData"
+	79	[124]	CALL     	1 3 1	; 2 in 0 out
+	80	[125]	GETTABUP 	1 0 6	; _ENV "ipairs"
+	81	[125]	GETFIELD 	2 0 2	; "SeverDataList"
+	82	[125]	CALL     	1 2 5	; 1 in 4 out
+	83	[125]	TFORPREP 	1 7	; to 91
+	84	[126]	GETFIELD 	7 6 17	; "WorldId"
+	85	[126]	GETFIELD 	8 0 32	; "SelectWorldId"
+	86	[126]	EQ       	7 8 0
+	87	[126]	JMP      	3	; to 91
+	88	[127]	SETFIELD 	0 5 5	; "SelectIndex"
+	89	[128]	SETFIELD 	0 3 5	; "SelectSeverIndex"
+	90	[129]	JMP      	2	; to 93
+	91	[125]	TFORCALL 	1 2
+	92	[125]	TFORLOOP 	1 9	; to 84
+	93	[131]	CLOSE    	1
+	94	[133]	GETFIELD 	1 0 33	; "WidgetBP"
+	95	[133]	GETFIELD 	1 1 34	; "List_Server"
+	96	[133]	SELF     	1 1 35k	; "BP_SetListItems"
+	97	[133]	GETFIELD 	3 0 2	; "SeverDataList"
+	98	[133]	LEN      	3 3
+	99	[133]	CALL     	1 3 1	; 2 in 0 out
+	100	[134]	RETURN   	1 1 0	; 0 out
+constants (36) for 0000021819939520:
+	0	S	"ServerList"
+	1	S	"LastTimeSeverID"
+	2	S	"SeverDataList"
+	3	S	"SelectSeverIndex"
+	4	N	nil
+	5	S	"SelectIndex"
+	6	S	"ipairs"
+	7	S	"world_id"
+	8	S	"table"
+	9	S	"insert"
+	10	S	"SeverName"
+	11	S	"name"
+	12	S	"IsRecommend"
+	13	S	"bRecommend"
+	14	B	true
+	15	S	"RecommendSource"
+	16	S	"recommendSource"
+	17	S	"WorldId"
+	18	S	"tonumber"
+	19	S	"IsLastLogin"
+	20	S	"roleLevel"
+	21	S	"ListIndex"
+	22	S	"RoleLevel"
+	23	S	"IsUnavailable"
+	24	S	"dirState"
+	25	S	"Unavailable"
+	26	S	"IsNoEntry"
+	27	S	"bNoEntry"
+	28	S	"IsBan"
+	29	B	false
+	30	S	"sort"
+	31	S	"SortSeverListData"
+	32	S	"SelectWorldId"
+	33	S	"WidgetBP"
+	34	S	"List_Server"
+	35	S	"BP_SetListItems"
+locals (14) for 0000021819939520:
+	0	self	1	101
+	1	(for state)	16	74
+	2	(for state)	16	74
+	3	(for state)	16	74
+	4	(for state)	16	74
+	5	index	17	72
+	6	serverInfo	17	72
+	7	worldId	20	72
+	8	(for state)	83	93
+	9	(for state)	83	93
+	10	(for state)	83	93
+	11	(for state)	83	93
+	12	index	84	91
+	13	data	84	91
+upvalues (3) for 0000021819939520:
+	0	_ENV	0	0
+	1	NormalizeId	1	1
+	2	DirState	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:136,142> (25 instructions at 000002181993e4c0)
+1 param, 7 slots, 1 upvalue, 1 local, 13 constants, 0 functions
+	1	[137]	SELF     	1 0 0k	; "UnRegisterUniFallView"
+	2	[137]	CALL     	1 2 1	; 1 in 0 out
+	3	[138]	GETFIELD 	1 0 1	; "UniFallViewHand"
+	4	[138]	GETTABUP 	2 0 3	; _ENV "_SP"
+	5	[138]	GETFIELD 	2 2 4	; "DelegateEntry"
+	6	[138]	SELF     	2 2 5k	; "RegisterCPPDelegate_EntryInitialized"
+	7	[139]	GETFIELD 	4 0 6	; "WidgetBP"
+	8	[139]	GETFIELD 	4 4 7	; "List_Server"
+	9	[139]	GETFIELD 	4 4 8	; "BP_OnEntryInitialized"
+	10	[139]	MOVE     	5 0
+	11	[139]	GETFIELD 	6 0 9	; "OnUniFallViewInitialized"
+	12	[138]	CALL     	2 5 2	; 4 in 1 out
+	13	[139]	SETFIELD 	1 2 2	; "Bind"
+	14	[140]	GETFIELD 	1 0 1	; "UniFallViewHand"
+	15	[140]	GETTABUP 	2 0 3	; _ENV "_SP"
+	16	[140]	GETFIELD 	2 2 4	; "DelegateEntry"
+	17	[140]	SELF     	2 2 5k	; "RegisterCPPDelegate_EntryInitialized"
+	18	[141]	GETFIELD 	4 0 6	; "WidgetBP"
+	19	[141]	GETFIELD 	4 4 7	; "List_Server"
+	20	[141]	GETFIELD 	4 4 11	; "BP_OnEntryReleased"
+	21	[141]	MOVE     	5 0
+	22	[141]	GETFIELD 	6 0 12	; "OnUniFallViewReleased"
+	23	[140]	CALL     	2 5 2	; 4 in 1 out
+	24	[141]	SETFIELD 	1 10 2	; "UnBind"
+	25	[142]	RETURN0  	
+constants (13) for 000002181993e4c0:
+	0	S	"UnRegisterUniFallView"
+	1	S	"UniFallViewHand"
+	2	S	"Bind"
+	3	S	"_SP"
+	4	S	"DelegateEntry"
+	5	S	"RegisterCPPDelegate_EntryInitialized"
+	6	S	"WidgetBP"
+	7	S	"List_Server"
+	8	S	"BP_OnEntryInitialized"
+	9	S	"OnUniFallViewInitialized"
+	10	S	"UnBind"
+	11	S	"BP_OnEntryReleased"
+	12	S	"OnUniFallViewReleased"
+locals (1) for 000002181993e4c0:
+	0	self	1	26
+upvalues (1) for 000002181993e4c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:144,166> (63 instructions at 000002181993e550)
+1 param, 10 slots, 1 upvalue, 13 locals, 9 constants, 0 functions
+	1	[145]	GETFIELD 	1 0 0	; "UniFallViewHand"
+	2	[145]	TEST     	1 0
+	3	[145]	JMP      	20	; to 24
+	4	[146]	GETFIELD 	1 0 0	; "UniFallViewHand"
+	5	[146]	GETFIELD 	1 1 1	; "Bind"
+	6	[146]	TEST     	1 0
+	7	[146]	JMP      	6	; to 14
+	8	[147]	GETTABUP 	1 0 2	; _ENV "_SP"
+	9	[147]	GETFIELD 	1 1 3	; "DelegateEntry"
+	10	[147]	SELF     	1 1 4k	; "UnRegisterCppMulticastDelegate"
+	11	[147]	GETFIELD 	3 0 0	; "UniFallViewHand"
+	12	[147]	GETFIELD 	3 3 1	; "Bind"
+	13	[147]	CALL     	1 3 1	; 2 in 0 out
+	14	[149]	GETFIELD 	1 0 0	; "UniFallViewHand"
+	15	[149]	GETFIELD 	1 1 5	; "UnBind"
+	16	[149]	TEST     	1 0
+	17	[149]	JMP      	6	; to 24
+	18	[150]	GETTABUP 	1 0 2	; _ENV "_SP"
+	19	[150]	GETFIELD 	1 1 3	; "DelegateEntry"
+	20	[150]	SELF     	1 1 4k	; "UnRegisterCppMulticastDelegate"
+	21	[150]	GETFIELD 	3 0 0	; "UniFallViewHand"
+	22	[150]	GETFIELD 	3 3 5	; "UnBind"
+	23	[150]	CALL     	1 3 1	; 2 in 0 out
+	24	[153]	GETFIELD 	1 0 6	; "BtnOnClickedHandle"
+	25	[153]	TEST     	1 0
+	26	[153]	JMP      	12	; to 39
+	27	[154]	GETTABUP 	1 0 7	; _ENV "pairs"
+	28	[154]	GETFIELD 	2 0 6	; "BtnOnClickedHandle"
+	29	[154]	CALL     	1 2 5	; 1 in 4 out
+	30	[154]	TFORPREP 	1 5	; to 36
+	31	[155]	GETTABUP 	7 0 2	; _ENV "_SP"
+	32	[155]	GETFIELD 	7 7 3	; "DelegateEntry"
+	33	[155]	SELF     	7 7 4k	; "UnRegisterCppMulticastDelegate"
+	34	[155]	MOVE     	9 6
+	35	[155]	CALL     	7 3 1	; 2 in 0 out
+	36	[154]	TFORCALL 	1 2
+	37	[154]	TFORLOOP 	1 7	; to 31
+	38	[156]	CLOSE    	1
+	39	[158]	NEWTABLE 	1 0 0	; 0
+	40	[158]	EXTRAARG 	0
+	41	[158]	SETFIELD 	0 6 1	; "BtnOnClickedHandle"
+	42	[159]	GETFIELD 	1 0 8	; "CheckClickHandle"
+	43	[159]	TEST     	1 0
+	44	[159]	JMP      	12	; to 57
+	45	[160]	GETTABUP 	1 0 7	; _ENV "pairs"
+	46	[160]	GETFIELD 	2 0 8	; "CheckClickHandle"
+	47	[160]	CALL     	1 2 5	; 1 in 4 out
+	48	[160]	TFORPREP 	1 5	; to 54
+	49	[161]	GETTABUP 	7 0 2	; _ENV "_SP"
+	50	[161]	GETFIELD 	7 7 3	; "DelegateEntry"
+	51	[161]	SELF     	7 7 4k	; "UnRegisterCppMulticastDelegate"
+	52	[161]	MOVE     	9 6
+	53	[161]	CALL     	7 3 1	; 2 in 0 out
+	54	[160]	TFORCALL 	1 2
+	55	[160]	TFORLOOP 	1 7	; to 49
+	56	[162]	CLOSE    	1
+	57	[164]	NEWTABLE 	1 0 0	; 0
+	58	[164]	EXTRAARG 	0
+	59	[164]	SETFIELD 	0 8 1	; "CheckClickHandle"
+	60	[165]	NEWTABLE 	1 0 0	; 0
+	61	[165]	EXTRAARG 	0
+	62	[165]	SETFIELD 	0 0 1	; "UniFallViewHand"
+	63	[166]	RETURN   	1 1 0	; 0 out
+constants (9) for 000002181993e550:
+	0	S	"UniFallViewHand"
+	1	S	"Bind"
+	2	S	"_SP"
+	3	S	"DelegateEntry"
+	4	S	"UnRegisterCppMulticastDelegate"
+	5	S	"UnBind"
+	6	S	"BtnOnClickedHandle"
+	7	S	"pairs"
+	8	S	"CheckClickHandle"
+locals (13) for 000002181993e550:
+	0	self	1	64
+	1	(for state)	30	38
+	2	(for state)	30	38
+	3	(for state)	30	38
+	4	(for state)	30	38
+	5	key	31	36
+	6	value	31	36
+	7	(for state)	48	56
+	8	(for state)	48	56
+	9	(for state)	48	56
+	10	(for state)	48	56
+	11	_	49	54
+	12	value	49	54
+upvalues (1) for 000002181993e550:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:168,199> (118 instructions at 000002181993f240)
+4 params, 15 slots, 2 upvalues, 7 locals, 36 constants, 0 functions
+	1	[169]	ADDI     	2 2 1
+	2	[169]	MMBINI   	2 1 6 0	; __add
+	3	[170]	GETFIELD 	4 0 0	; "SeverDataList"
+	4	[170]	LEN      	4 4
+	5	[170]	LT       	4 2 0
+	6	[170]	JMP      	1	; to 8
+	7	[171]	RETURN0  	
+	8	[174]	GETFIELD 	4 0 0	; "SeverDataList"
+	9	[174]	GETTABLE 	4 4 2
+	10	[174]	GETFIELD 	4 4 1	; "SeverName"
+	11	[175]	GETFIELD 	5 0 0	; "SeverDataList"
+	12	[175]	GETTABLE 	5 5 2
+	13	[175]	GETFIELD 	5 5 2	; "IsRecommend"
+	14	[176]	GETFIELD 	6 0 0	; "SeverDataList"
+	15	[176]	GETTABLE 	6 6 2
+	16	[176]	GETFIELD 	6 6 3	; "RoleLevel"
+	17	[177]	GETFIELD 	7 3 4	; "Txt_Server"
+	18	[177]	SELF     	7 7 5k	; "SetText"
+	19	[177]	MOVE     	9 4
+	20	[177]	CALL     	7 3 1	; 2 in 0 out
+	21	[178]	GETFIELD 	7 3 6	; "Txt_Recommend"
+	22	[178]	SELF     	7 7 5k	; "SetText"
+	23	[178]	SELF     	9 0 7k	; "GetTextUseID"
+	24	[178]	GETUPVAL 	11 0	; RecommendTextID
+	25	[178]	CALL     	9 3 0	; 2 in all out
+	26	[178]	CALL     	7 0 1	; all in 0 out
+	27	[179]	GETFIELD 	7 3 6	; "Txt_Recommend"
+	28	[179]	SELF     	7 7 8k	; "SetVisibility"
+	29	[179]	TEST     	5 0
+	30	[179]	JMP      	5	; to 36
+	31	[179]	GETTABUP 	9 1 9	; _ENV "UE"
+	32	[179]	GETFIELD 	9 9 10	; "ESlateVisibility"
+	33	[179]	GETFIELD 	9 9 11	; "SelfHitTestInvisible"
+	34	[179]	TEST     	9 1
+	35	[179]	JMP      	3	; to 39
+	36	[179]	GETTABUP 	9 1 9	; _ENV "UE"
+	37	[179]	GETFIELD 	9 9 10	; "ESlateVisibility"
+	38	[179]	GETFIELD 	9 9 12	; "Collapsed"
+	39	[179]	CALL     	7 3 1	; 2 in 0 out
+	40	[180]	GETFIELD 	7 3 13	; "UMG_CheckBox"
+	41	[180]	SELF     	7 7 14k	; "WBPSetActive"
+	42	[180]	GETFIELD 	9 0 15	; "SelectIndex"
+	43	[180]	EQ       	2 9 1
+	44	[180]	JMP      	1	; to 46
+	45	[180]	LFALSESKIP	9
+	46	[180]	LOADTRUE 	9
+	47	[180]	CALL     	7 3 1	; 2 in 0 out
+	48	[183]	SELF     	7 3 16k	; "SetForbidden"
+	49	[183]	GETFIELD 	9 0 0	; "SeverDataList"
+	50	[183]	GETTABLE 	9 9 2
+	51	[183]	GETFIELD 	9 9 17	; "IsUnavailable"
+	52	[183]	TEST     	9 1
+	53	[183]	JMP      	3	; to 57
+	54	[183]	GETFIELD 	9 0 0	; "SeverDataList"
+	55	[183]	GETTABLE 	9 9 2
+	56	[183]	GETFIELD 	9 9 18	; "IsNoEntry"
+	57	[183]	CALL     	7 3 1	; 2 in 0 out
+	58	[186]	GETFIELD 	7 3 19	; "Panel_Level"
+	59	[186]	SELF     	7 7 8k	; "SetVisibility"
+	60	[186]	TEST     	6 0
+	61	[186]	JMP      	5	; to 67
+	62	[186]	GETTABUP 	9 1 9	; _ENV "UE"
+	63	[186]	GETFIELD 	9 9 10	; "ESlateVisibility"
+	64	[186]	GETFIELD 	9 9 11	; "SelfHitTestInvisible"
+	65	[186]	TEST     	9 1
+	66	[186]	JMP      	3	; to 70
+	67	[186]	GETTABUP 	9 1 9	; _ENV "UE"
+	68	[186]	GETFIELD 	9 9 10	; "ESlateVisibility"
+	69	[186]	GETFIELD 	9 9 12	; "Collapsed"
+	70	[186]	CALL     	7 3 1	; 2 in 0 out
+	71	[187]	GETFIELD 	7 3 20	; "Switcher_Ban"
+	72	[187]	SELF     	7 7 21k	; "SetActiveWidgetIndex"
+	73	[187]	GETFIELD 	9 0 0	; "SeverDataList"
+	74	[187]	GETTABLE 	9 9 2
+	75	[187]	GETFIELD 	9 9 22	; "IsBan"
+	76	[187]	TEST     	9 0
+	77	[187]	JMP      	3	; to 81
+	78	[187]	LOADI    	9 1
+	79	[187]	TEST     	9 1
+	80	[187]	JMP      	1	; to 82
+	81	[187]	LOADI    	9 0
+	82	[187]	CALL     	7 3 1	; 2 in 0 out
+	83	[188]	TEST     	6 0
+	84	[188]	JMP      	12	; to 97
+	85	[189]	GETFIELD 	7 3 23	; "Txt_Level"
+	86	[189]	SELF     	7 7 5k	; "SetText"
+	87	[189]	SELF     	9 0 7k	; "GetTextUseID"
+	88	[189]	LOADK    	11 24	; 1010310034
+	89	[189]	GETTABUP 	12 1 25	; _ENV "tostring"
+	90	[189]	GETTABUP 	13 1 26	; _ENV "math"
+	91	[189]	GETFIELD 	13 13 27	; "floor"
+	92	[189]	MOVE     	14 6
+	93	[189]	CALL     	13 2 0	; 1 in all out
+	94	[189]	CALL     	12 0 0	; all in all out
+	95	[189]	CALL     	9 0 0	; all in all out
+	96	[189]	CALL     	7 0 1	; all in 0 out
+	97	[192]	GETFIELD 	7 0 28	; "BtnOnClickedHandle"
+	98	[192]	GETTABLE 	7 7 2
+	99	[192]	TEST     	7 0
+	100	[192]	JMP      	6	; to 107
+	101	[193]	GETTABUP 	7 1 29	; _ENV "_SP"
+	102	[193]	GETFIELD 	7 7 30	; "DelegateEntry"
+	103	[193]	SELF     	7 7 31k	; "UnRegisterCppMulticastDelegate"
+	104	[193]	GETFIELD 	9 0 28	; "BtnOnClickedHandle"
+	105	[193]	GETTABLE 	9 9 2
+	106	[193]	CALL     	7 3 1	; 2 in 0 out
+	107	[195]	GETFIELD 	7 0 28	; "BtnOnClickedHandle"
+	108	[195]	GETTABUP 	8 1 29	; _ENV "_SP"
+	109	[195]	GETFIELD 	8 8 30	; "DelegateEntry"
+	110	[195]	SELF     	8 8 32k	; "RegisterMulticastCPPDelegate"
+	111	[196]	GETFIELD 	10 3 33	; "Btn_Server"
+	112	[196]	GETFIELD 	10 10 34	; "OnClicked"
+	113	[196]	MOVE     	11 0
+	114	[196]	GETFIELD 	12 0 35	; "OnReleasedSeverBtn"
+	115	[197]	MOVE     	13 2
+	116	[195]	CALL     	8 6 2	; 5 in 1 out
+	117	[197]	SETTABLE 	7 2 8
+	118	[199]	RETURN0  	
+constants (36) for 000002181993f240:
+	0	S	"SeverDataList"
+	1	S	"SeverName"
+	2	S	"IsRecommend"
+	3	S	"RoleLevel"
+	4	S	"Txt_Server"
+	5	S	"SetText"
+	6	S	"Txt_Recommend"
+	7	S	"GetTextUseID"
+	8	S	"SetVisibility"
+	9	S	"UE"
+	10	S	"ESlateVisibility"
+	11	S	"SelfHitTestInvisible"
+	12	S	"Collapsed"
+	13	S	"UMG_CheckBox"
+	14	S	"WBPSetActive"
+	15	S	"SelectIndex"
+	16	S	"SetForbidden"
+	17	S	"IsUnavailable"
+	18	S	"IsNoEntry"
+	19	S	"Panel_Level"
+	20	S	"Switcher_Ban"
+	21	S	"SetActiveWidgetIndex"
+	22	S	"IsBan"
+	23	S	"Txt_Level"
+	24	I	1010310034
+	25	S	"tostring"
+	26	S	"math"
+	27	S	"floor"
+	28	S	"BtnOnClickedHandle"
+	29	S	"_SP"
+	30	S	"DelegateEntry"
+	31	S	"UnRegisterCppMulticastDelegate"
+	32	S	"RegisterMulticastCPPDelegate"
+	33	S	"Btn_Server"
+	34	S	"OnClicked"
+	35	S	"OnReleasedSeverBtn"
+locals (7) for 000002181993f240:
+	0	self	1	119
+	1	_	1	119
+	2	Index	1	119
+	3	Widget	1	119
+	4	SeverName	11	119
+	5	IsRecommend	14	119
+	6	RoleLevel	17	119
+upvalues (2) for 000002181993f240:
+	0	RecommendTextID	1	3
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:201,207> (15 instructions at 000002181993e9d0)
+4 params, 7 slots, 1 upvalue, 4 locals, 5 constants, 0 functions
+	1	[202]	ADDI     	2 2 1
+	2	[202]	MMBINI   	2 1 6 0	; __add
+	3	[203]	GETFIELD 	4 0 0	; "BtnOnClickedHandle"
+	4	[203]	GETTABLE 	4 4 2
+	5	[203]	TEST     	4 0
+	6	[203]	JMP      	8	; to 15
+	7	[204]	GETTABUP 	4 0 1	; _ENV "_SP"
+	8	[204]	GETFIELD 	4 4 2	; "DelegateEntry"
+	9	[204]	SELF     	4 4 3k	; "UnRegisterCppMulticastDelegate"
+	10	[204]	GETFIELD 	6 0 0	; "BtnOnClickedHandle"
+	11	[204]	GETTABLE 	6 6 2
+	12	[204]	CALL     	4 3 1	; 2 in 0 out
+	13	[205]	GETFIELD 	4 0 0	; "BtnOnClickedHandle"
+	14	[205]	SETTABLE 	4 2 4k	; nil
+	15	[207]	RETURN0  	
+constants (5) for 000002181993e9d0:
+	0	S	"BtnOnClickedHandle"
+	1	S	"_SP"
+	2	S	"DelegateEntry"
+	3	S	"UnRegisterCppMulticastDelegate"
+	4	N	nil
+locals (4) for 000002181993e9d0:
+	0	self	1	16
+	1	_	1	16
+	2	Index	1	16
+	3	Widget	1	16
+upvalues (1) for 000002181993e9d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:209,241> (70 instructions at 000002181993e5e0)
+3 params, 11 slots, 1 upvalue, 8 locals, 23 constants, 0 functions
+	1	[210]	GETFIELD 	3 0 0	; "SeverDataList"
+	2	[210]	GETTABLE 	3 3 2
+	3	[211]	GETFIELD 	4 0 1	; "SelectIndex"
+	4	[211]	EQ       	4 2 1
+	5	[211]	JMP      	2	; to 8
+	6	[211]	EQK      	3 2 0	; nil
+	7	[211]	JMP      	1	; to 9
+	8	[212]	RETURN0  	
+	9	[214]	GETFIELD 	4 3 3	; "IsNoEntry"
+	10	[214]	TEST     	4 0
+	11	[214]	JMP      	7	; to 19
+	12	[215]	SELF     	4 0 4k	; "GetLoginSystem"
+	13	[215]	CALL     	4 2 2	; 1 in 1 out
+	14	[216]	TEST     	4 0
+	15	[216]	JMP      	2	; to 18
+	16	[217]	SELF     	5 4 5k	; "ShowNoEntryToast"
+	17	[217]	CALL     	5 2 1	; 1 in 0 out
+	18	[219]	RETURN0  	
+	19	[221]	GETFIELD 	4 3 6	; "IsUnavailable"
+	20	[221]	TEST     	4 0
+	21	[221]	JMP      	4	; to 26
+	22	[222]	SELF     	4 0 7k	; "ShowToastWidgetByID"
+	23	[222]	LOADK    	6 8	; 1010000151
+	24	[222]	CALL     	4 3 1	; 2 in 0 out
+	25	[223]	RETURN0  	
+	26	[225]	GETFIELD 	4 0 9	; "WidgetBP"
+	27	[225]	GETFIELD 	4 4 10	; "List_Server"
+	28	[225]	SELF     	4 4 11k	; "GetEntryWidgetFromItem"
+	29	[225]	ADDI     	6 2 -1
+	30	[225]	MMBINI   	2 1 7 0	; __sub
+	31	[225]	CALL     	4 3 2	; 2 in 1 out
+	32	[226]	TEST     	4 0
+	33	[226]	JMP      	4	; to 38
+	34	[227]	GETFIELD 	5 4 12	; "UMG_CheckBox"
+	35	[227]	SELF     	5 5 13k	; "WBPSetActive"
+	36	[227]	LOADTRUE 	7
+	37	[227]	CALL     	5 3 1	; 2 in 0 out
+	38	[229]	GETFIELD 	5 0 1	; "SelectIndex"
+	39	[229]	TEST     	5 0
+	40	[229]	JMP      	13	; to 54
+	41	[230]	GETFIELD 	5 0 9	; "WidgetBP"
+	42	[230]	GETFIELD 	5 5 10	; "List_Server"
+	43	[230]	SELF     	5 5 11k	; "GetEntryWidgetFromItem"
+	44	[230]	GETFIELD 	7 0 1	; "SelectIndex"
+	45	[230]	ADDI     	7 7 -1
+	46	[230]	MMBINI   	7 1 7 0	; __sub
+	47	[230]	CALL     	5 3 2	; 2 in 1 out
+	48	[231]	TEST     	5 0
+	49	[231]	JMP      	4	; to 54
+	50	[232]	GETFIELD 	6 5 12	; "UMG_CheckBox"
+	51	[232]	SELF     	6 6 13k	; "WBPSetActive"
+	52	[232]	LOADFALSE	8
+	53	[232]	CALL     	6 3 1	; 2 in 0 out
+	54	[235]	SETFIELD 	0 1 2	; "SelectIndex"
+	55	[236]	GETFIELD 	5 3 15	; "WorldId"
+	56	[236]	SETFIELD 	0 14 5	; "SelectWorldId"
+	57	[237]	SELF     	5 0 4k	; "GetLoginSystem"
+	58	[237]	CALL     	5 2 2	; 1 in 1 out
+	59	[238]	TEST     	5 0
+	60	[238]	JMP      	9	; to 70
+	61	[239]	SELF     	6 5 16k	; "TrackServerSelect"
+	62	[239]	GETTABUP 	8 0 17	; _ENV "_SP"
+	63	[239]	GETFIELD 	8 8 18	; "TrackSystem"
+	64	[239]	GETFIELD 	8 8 19	; "Config"
+	65	[239]	GETFIELD 	8 8 20	; "SubCategoryType"
+	66	[239]	GETFIELD 	8 8 21	; "Server_Select_Click"
+	67	[239]	GETFIELD 	9 3 15	; "WorldId"
+	68	[239]	LOADK    	10 22	; "popup"
+	69	[239]	CALL     	6 5 1	; 4 in 0 out
+	70	[241]	RETURN0  	
+constants (23) for 000002181993e5e0:
+	0	S	"SeverDataList"
+	1	S	"SelectIndex"
+	2	N	nil
+	3	S	"IsNoEntry"
+	4	S	"GetLoginSystem"
+	5	S	"ShowNoEntryToast"
+	6	S	"IsUnavailable"
+	7	S	"ShowToastWidgetByID"
+	8	I	1010000151
+	9	S	"WidgetBP"
+	10	S	"List_Server"
+	11	S	"GetEntryWidgetFromItem"
+	12	S	"UMG_CheckBox"
+	13	S	"WBPSetActive"
+	14	S	"SelectWorldId"
+	15	S	"WorldId"
+	16	S	"TrackServerSelect"
+	17	S	"_SP"
+	18	S	"TrackSystem"
+	19	S	"Config"
+	20	S	"SubCategoryType"
+	21	S	"Server_Select_Click"
+	22	S	"popup"
+locals (8) for 000002181993e5e0:
+	0	self	1	71
+	1	_	1	71
+	2	Index	1	71
+	3	Data	3	71
+	4	loginSystem	14	19
+	5	Widget	32	71
+	6	Widget	48	54
+	7	loginSystem	59	71
+upvalues (1) for 000002181993e5e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:244,269> (59 instructions at 000002181993f000)
+1 param, 7 slots, 1 upvalue, 4 locals, 20 constants, 0 functions
+	1	[245]	GETFIELD 	1 0 0	; "SelectIndex"
+	2	[245]	TEST     	1 0
+	3	[245]	JMP      	5	; to 9
+	4	[245]	GETFIELD 	1 0 1	; "SeverDataList"
+	5	[245]	GETFIELD 	2 0 0	; "SelectIndex"
+	6	[245]	GETTABLE 	1 1 2
+	7	[245]	TEST     	1 1
+	8	[245]	JMP      	1	; to 10
+	9	[245]	LOADNIL  	1 0	; 1 out
+	10	[246]	EQK      	1 2 0	; nil
+	11	[246]	JMP      	5	; to 17
+	12	[247]	GETFIELD 	2 0 3	; "ViewModel"
+	13	[247]	SELF     	2 2 4k	; "CloseWidget"
+	14	[247]	LOADK    	4 5	; "UMG_UserLogin_Select_Server_Popup"
+	15	[247]	CALL     	2 3 1	; 2 in 0 out
+	16	[248]	RETURN0  	
+	17	[250]	GETTABUP 	2 0 6	; _ENV "_SP"
+	18	[250]	GETFIELD 	2 2 7	; "CPPUtil"
+	19	[250]	GETFIELD 	2 2 8	; "IsEarlyAccess"
+	20	[250]	CALL     	2 1 2	; 0 in 1 out
+	21	[250]	TEST     	2 0
+	22	[250]	JMP      	3	; to 26
+	23	[251]	SELF     	2 0 9k	; "ConfirmSelection"
+	24	[251]	CALL     	2 2 1	; 1 in 0 out
+	25	[252]	RETURN0  	
+	26	[255]	GETFIELD 	2 0 0	; "SelectIndex"
+	27	[255]	GETFIELD 	3 0 10	; "SelectSeverIndex"
+	28	[255]	EQ       	2 3 1
+	29	[255]	JMP      	6	; to 36
+	30	[255]	GETFIELD 	2 1 11	; "IsRecommend"
+	31	[255]	TEST     	2 1
+	32	[255]	JMP      	3	; to 36
+	33	[255]	GETFIELD 	2 1 12	; "RoleLevel"
+	34	[255]	TEST     	2 0
+	35	[255]	JMP      	3	; to 39
+	36	[256]	SELF     	2 0 9k	; "ConfirmSelection"
+	37	[256]	CALL     	2 2 1	; 1 in 0 out
+	38	[256]	JMP      	20	; to 59
+	39	[258]	NEWTABLE 	2 3 0	; 0
+	40	[258]	EXTRAARG 	0
+	41	[259]	GETFIELD 	3 1 13	; "SeverName"
+	42	[259]	SETFIELD 	2 13 3	; "SeverName"
+	43	[260]	SETFIELD 	2 14 0	; "CallbackObject"
+	44	[261]	GETFIELD 	3 0 9	; "ConfirmSelection"
+	45	[261]	SETFIELD 	2 15 3	; "ConfirmCallBack"
+	46	[263]	GETFIELD 	3 0 3	; "ViewModel"
+	47	[263]	SELF     	3 3 16k	; "GetWidgetLuaObject"
+	48	[263]	LOADK    	5 17	; "UMG_UserLogin_Best_Server_Popup"
+	49	[263]	CALL     	3 3 2	; 2 in 1 out
+	50	[264]	TEST     	3 0
+	51	[264]	JMP      	3	; to 55
+	52	[265]	SELF     	4 3 18k	; "SetSeverPopupData"
+	53	[265]	MOVE     	6 2
+	54	[265]	CALL     	4 3 1	; 2 in 0 out
+	55	[267]	GETFIELD 	4 0 3	; "ViewModel"
+	56	[267]	SELF     	4 4 19k	; "OpenWidget"
+	57	[267]	LOADK    	6 17	; "UMG_UserLogin_Best_Server_Popup"
+	58	[267]	CALL     	4 3 1	; 2 in 0 out
+	59	[269]	RETURN0  	
+constants (20) for 000002181993f000:
+	0	S	"SelectIndex"
+	1	S	"SeverDataList"
+	2	N	nil
+	3	S	"ViewModel"
+	4	S	"CloseWidget"
+	5	S	"UMG_UserLogin_Select_Server_Popup"
+	6	S	"_SP"
+	7	S	"CPPUtil"
+	8	S	"IsEarlyAccess"
+	9	S	"ConfirmSelection"
+	10	S	"SelectSeverIndex"
+	11	S	"IsRecommend"
+	12	S	"RoleLevel"
+	13	S	"SeverName"
+	14	S	"CallbackObject"
+	15	S	"ConfirmCallBack"
+	16	S	"GetWidgetLuaObject"
+	17	S	"UMG_UserLogin_Best_Server_Popup"
+	18	S	"SetSeverPopupData"
+	19	S	"OpenWidget"
+locals (4) for 000002181993f000:
+	0	self	1	60
+	1	Data	10	60
+	2	PopupData	46	59
+	3	Server_Popup	50	59
+upvalues (1) for 000002181993f000:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:271,280> (21 instructions at 000002181993ee50)
+2 params, 5 slots, 1 upvalue, 2 locals, 8 constants, 0 functions
+	1	[272]	GETFIELD 	2 0 0	; "Popup"
+	2	[272]	EQK      	2 1 0	; nil
+	3	[272]	JMP      	4	; to 8
+	4	[273]	SELF     	2 0 2k	; "GetOtherSubModule"
+	5	[273]	LOADK    	4 0	; "Popup"
+	6	[273]	CALL     	2 3 2	; 2 in 1 out
+	7	[273]	SETFIELD 	0 0 2	; "Popup"
+	8	[275]	GETFIELD 	2 0 0	; "Popup"
+	9	[275]	EQK      	2 1 0	; nil
+	10	[275]	JMP      	6	; to 17
+	11	[276]	GETTABUP 	2 0 3	; _ENV "_SP"
+	12	[276]	GETFIELD 	2 2 4	; "Logger"
+	13	[276]	GETFIELD 	2 2 5	; "LogError"
+	14	[276]	LOADK    	3 6	; "SM_Common_CharacterTraining:ShowToastWidgetByID: Popup module not found"
+	15	[276]	CALL     	2 2 1	; 1 in 0 out
+	16	[277]	RETURN0  	
+	17	[279]	GETFIELD 	2 0 0	; "Popup"
+	18	[279]	SELF     	2 2 7k	; "ShowToastWidgetByID"
+	19	[279]	MOVE     	4 1
+	20	[279]	CALL     	2 3 1	; 2 in 0 out
+	21	[280]	RETURN0  	
+constants (8) for 000002181993ee50:
+	0	S	"Popup"
+	1	N	nil
+	2	S	"GetOtherSubModule"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"LogError"
+	6	S	"SM_Common_CharacterTraining:ShowToastWidgetByID: Popup module not found"
+	7	S	"ShowToastWidgetByID"
+locals (2) for 000002181993ee50:
+	0	self	1	22
+	1	trans_index	1	22
+upvalues (1) for 000002181993ee50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:283,290> (30 instructions at 000002181993e820)
+1 param, 8 slots, 1 upvalue, 3 locals, 16 constants, 0 functions
+	1	[284]	SELF     	1 0 0k	; "GetLoginSystem"
+	2	[284]	CALL     	1 2 2	; 1 in 1 out
+	3	[285]	TEST     	1 0
+	4	[285]	JMP      	21	; to 26
+	5	[286]	GETFIELD 	2 0 1	; "SelectWorldId"
+	6	[286]	EQK      	2 2 1	; nil
+	7	[286]	JMP      	8	; to 16
+	8	[286]	GETTABUP 	2 0 3	; _ENV "tostring"
+	9	[286]	GETTABUP 	3 0 4	; _ENV "math"
+	10	[286]	GETFIELD 	3 3 5	; "floor"
+	11	[286]	GETFIELD 	4 0 1	; "SelectWorldId"
+	12	[286]	CALL     	3 2 0	; 1 in all out
+	13	[286]	CALL     	2 0 2	; all in 1 out
+	14	[286]	TEST     	2 1
+	15	[286]	JMP      	1	; to 17
+	16	[286]	LOADNIL  	2 0	; 1 out
+	17	[287]	SELF     	3 1 6k	; "TrackServerSelect"
+	18	[287]	GETTABUP 	5 0 7	; _ENV "_SP"
+	19	[287]	GETFIELD 	5 5 8	; "TrackSystem"
+	20	[287]	GETFIELD 	5 5 9	; "Config"
+	21	[287]	GETFIELD 	5 5 10	; "SubCategoryType"
+	22	[287]	GETFIELD 	5 5 11	; "Server_Select_Cancel"
+	23	[287]	MOVE     	6 2
+	24	[287]	LOADK    	7 12	; "popup"
+	25	[287]	CALL     	3 5 1	; 4 in 0 out
+	26	[289]	GETFIELD 	2 0 13	; "ViewModel"
+	27	[289]	SELF     	2 2 14k	; "CloseWidget"
+	28	[289]	LOADK    	4 15	; "UMG_UserLogin_Select_Server_Popup"
+	29	[289]	CALL     	2 3 1	; 2 in 0 out
+	30	[290]	RETURN0  	
+constants (16) for 000002181993e820:
+	0	S	"GetLoginSystem"
+	1	S	"SelectWorldId"
+	2	N	nil
+	3	S	"tostring"
+	4	S	"math"
+	5	S	"floor"
+	6	S	"TrackServerSelect"
+	7	S	"_SP"
+	8	S	"TrackSystem"
+	9	S	"Config"
+	10	S	"SubCategoryType"
+	11	S	"Server_Select_Cancel"
+	12	S	"popup"
+	13	S	"ViewModel"
+	14	S	"CloseWidget"
+	15	S	"UMG_UserLogin_Select_Server_Popup"
+locals (3) for 000002181993e820:
+	0	self	1	31
+	1	loginSystem	3	31
+	2	SeverWorldIdStr	17	26
+upvalues (1) for 000002181993e820:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:293,303> (37 instructions at 000002181993eaf0)
+1 param, 9 slots, 1 upvalue, 4 locals, 18 constants, 0 functions
+	1	[294]	SELF     	1 0 0k	; "GetLoginSystem"
+	2	[294]	CALL     	1 2 2	; 1 in 1 out
+	3	[295]	TEST     	1 0
+	4	[295]	JMP      	28	; to 33
+	5	[295]	GETFIELD 	2 0 1	; "SelectWorldId"
+	6	[295]	EQK      	2 2 1	; nil
+	7	[295]	JMP      	25	; to 33
+	8	[296]	GETTABUP 	2 0 3	; _ENV "tostring"
+	9	[296]	GETTABUP 	3 0 4	; _ENV "math"
+	10	[296]	GETFIELD 	3 3 5	; "floor"
+	11	[296]	GETFIELD 	4 0 1	; "SelectWorldId"
+	12	[296]	CALL     	3 2 0	; 1 in all out
+	13	[296]	CALL     	2 0 2	; all in 1 out
+	14	[297]	SELF     	3 1 6k	; "FindServerIndexByWorldId"
+	15	[297]	MOVE     	5 2
+	16	[297]	CALL     	3 3 2	; 2 in 1 out
+	17	[298]	EQK      	3 2 1	; nil
+	18	[298]	JMP      	14	; to 33
+	19	[298]	SELF     	4 1 7k	; "SetSelectIndex"
+	20	[298]	MOVE     	6 3
+	21	[298]	CALL     	4 3 2	; 2 in 1 out
+	22	[298]	TEST     	4 0
+	23	[298]	JMP      	9	; to 33
+	24	[299]	SELF     	4 1 8k	; "TrackServerSelect"
+	25	[299]	GETTABUP 	6 0 9	; _ENV "_SP"
+	26	[299]	GETFIELD 	6 6 10	; "TrackSystem"
+	27	[299]	GETFIELD 	6 6 11	; "Config"
+	28	[299]	GETFIELD 	6 6 12	; "SubCategoryType"
+	29	[299]	GETFIELD 	6 6 13	; "Server_Select_Confirm"
+	30	[299]	MOVE     	7 2
+	31	[299]	LOADK    	8 14	; "popup"
+	32	[299]	CALL     	4 5 1	; 4 in 0 out
+	33	[302]	GETFIELD 	2 0 15	; "ViewModel"
+	34	[302]	SELF     	2 2 16k	; "CloseWidget"
+	35	[302]	LOADK    	4 17	; "UMG_UserLogin_Select_Server_Popup"
+	36	[302]	CALL     	2 3 1	; 2 in 0 out
+	37	[303]	RETURN0  	
+constants (18) for 000002181993eaf0:
+	0	S	"GetLoginSystem"
+	1	S	"SelectWorldId"
+	2	N	nil
+	3	S	"tostring"
+	4	S	"math"
+	5	S	"floor"
+	6	S	"FindServerIndexByWorldId"
+	7	S	"SetSelectIndex"
+	8	S	"TrackServerSelect"
+	9	S	"_SP"
+	10	S	"TrackSystem"
+	11	S	"Config"
+	12	S	"SubCategoryType"
+	13	S	"Server_Select_Confirm"
+	14	S	"popup"
+	15	S	"ViewModel"
+	16	S	"CloseWidget"
+	17	S	"UMG_UserLogin_Select_Server_Popup"
+locals (4) for 000002181993eaf0:
+	0	self	1	38
+	1	loginSystem	3	38
+	2	SeverWorldIdStr	14	33
+	3	index	17	33
+upvalues (1) for 000002181993eaf0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:305,311> (37 instructions at 000002181993e8b0)
+2+ params, 14 slots, 1 upvalue, 9 locals, 12 constants, 0 functions
+	1	[305]	VARARGPREP	2
+	2	[306]	GETTABUP 	2 0 0	; _ENV "_SP"
+	3	[306]	GETFIELD 	2 2 1	; "RichTextUtil"
+	4	[306]	GETFIELD 	2 2 2	; "TryRichTextConversation"
+	5	[306]	GETTABUP 	3 0 0	; _ENV "_SP"
+	6	[306]	GETFIELD 	3 3 3	; "MultiLanguageManager"
+	7	[306]	SELF     	3 3 4k	; "GetLanguageTransData"
+	8	[306]	MOVE     	5 1
+	9	[306]	CALL     	3 3 0	; 2 in all out
+	10	[306]	CALL     	2 0 2	; all in 1 out
+	11	[307]	GETTABUP 	3 0 5	; _ENV "ipairs"
+	12	[307]	NEWTABLE 	4 0 0	; 0
+	13	[307]	EXTRAARG 	0
+	14	[307]	VARARG   	5 0	; all out
+	15	[307]	SETLIST  	4 0 0
+	16	[307]	CALL     	3 2 5	; 1 in 4 out
+	17	[307]	TFORPREP 	3 15	; to 33
+	18	[308]	GETTABUP 	9 0 6	; _ENV "string"
+	19	[308]	GETFIELD 	9 9 7	; "gsub"
+	20	[308]	MOVE     	10 2
+	21	[308]	LOADK    	11 8	; "{"
+	22	[308]	ADDI     	12 7 -1
+	23	[308]	MMBINI   	7 1 7 0	; __sub
+	24	[308]	LOADK    	13 9	; "}"
+	25	[308]	CONCAT   	11 3
+	26	[308]	GETTABUP 	12 0 10	; _ENV "tostring"
+	27	[308]	TESTSET  	13 8 1
+	28	[308]	JMP      	1	; to 30
+	29	[308]	LOADK    	13 11	; ""
+	30	[308]	CALL     	12 2 0	; 1 in all out
+	31	[308]	CALL     	9 0 2	; all in 1 out
+	32	[308]	MOVE     	2 9
+	33	[307]	TFORCALL 	3 2
+	34	[307]	TFORLOOP 	3 17	; to 18
+	35	[309]	CLOSE    	3
+	36	[310]	RETURN   	2 2 3	; 1 out
+	37	[311]	RETURN   	3 1 3	; 0 out
+constants (12) for 000002181993e8b0:
+	0	S	"_SP"
+	1	S	"RichTextUtil"
+	2	S	"TryRichTextConversation"
+	3	S	"MultiLanguageManager"
+	4	S	"GetLanguageTransData"
+	5	S	"ipairs"
+	6	S	"string"
+	7	S	"gsub"
+	8	S	"{"
+	9	S	"}"
+	10	S	"tostring"
+	11	S	""
+locals (9) for 000002181993e8b0:
+	0	self	1	38
+	1	TextID	1	38
+	2	Text	11	38
+	3	(for state)	17	35
+	4	(for state)	17	35
+	5	(for state)	17	35
+	6	(for state)	17	35
+	7	index	18	33
+	8	value	18	33
+upvalues (1) for 000002181993e8b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:313,315> (8 instructions at 000002181993f090)
+2 params, 5 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[314]	LOADK    	2 0	; "<img id=\""
+	2	[314]	GETTABUP 	3 0 1	; _ENV "tostring"
+	3	[314]	MOVE     	4 1
+	4	[314]	CALL     	3 2 2	; 1 in 1 out
+	5	[314]	LOADK    	4 2	; "\"/>"
+	6	[314]	CONCAT   	2 3
+	7	[314]	RETURN1  	2
+	8	[315]	RETURN0  	
+constants (3) for 000002181993f090:
+	0	S	"<img id=\""
+	1	S	"tostring"
+	2	S	"\"/>"
+locals (2) for 000002181993f090:
+	0	self	1	9
+	1	ButtonName	1	9
+upvalues (1) for 000002181993f090:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Select_Server_Popup.lua:317,379> (129 instructions at 000002181993ea60)
+2 params, 18 slots, 1 upvalue, 18 locals, 11 constants, 0 functions
+	1	[319]	GETFIELD 	2 0 0	; "IsLastLogin"
+	2	[319]	EQK      	2 1 1	; true
+	3	[319]	JMP      	1	; to 5
+	4	[319]	LFALSESKIP	2
+	5	[319]	LOADTRUE 	2
+	6	[320]	GETFIELD 	3 1 0	; "IsLastLogin"
+	7	[320]	EQK      	3 1 1	; true
+	8	[320]	JMP      	1	; to 10
+	9	[320]	LFALSESKIP	3
+	10	[320]	LOADTRUE 	3
+	11	[321]	EQ       	2 3 1
+	12	[321]	JMP      	1	; to 14
+	13	[322]	RETURN1  	2
+	14	[325]	GETTABUP 	4 0 2	; _ENV "tonumber"
+	15	[325]	GETFIELD 	5 0 3	; "RoleLevel"
+	16	[325]	CALL     	4 2 2	; 1 in 1 out
+	17	[326]	GETTABUP 	5 0 2	; _ENV "tonumber"
+	18	[326]	GETFIELD 	6 1 3	; "RoleLevel"
+	19	[326]	CALL     	5 2 2	; 1 in 1 out
+	20	[327]	EQK      	4 4 0	; nil
+	21	[327]	JMP      	1	; to 23
+	22	[327]	LFALSESKIP	6
+	23	[327]	LOADTRUE 	6
+	24	[328]	EQK      	5 4 0	; nil
+	25	[328]	JMP      	1	; to 27
+	26	[328]	LFALSESKIP	7
+	27	[328]	LOADTRUE 	7
+	28	[331]	EQ       	6 7 1
+	29	[331]	JMP      	1	; to 31
+	30	[332]	RETURN1  	6
+	31	[336]	TEST     	6 0
+	32	[336]	JMP      	23	; to 56
+	33	[336]	TEST     	7 0
+	34	[336]	JMP      	21	; to 56
+	35	[337]	GETFIELD 	8 0 5	; "IsBan"
+	36	[337]	EQK      	8 1 1	; true
+	37	[337]	JMP      	1	; to 39
+	38	[337]	LFALSESKIP	8
+	39	[337]	LOADTRUE 	8
+	40	[338]	GETFIELD 	9 1 5	; "IsBan"
+	41	[338]	EQK      	9 1 1	; true
+	42	[338]	JMP      	1	; to 44
+	43	[338]	LFALSESKIP	9
+	44	[338]	LOADTRUE 	9
+	45	[339]	EQ       	8 9 1
+	46	[339]	JMP      	2	; to 49
+	47	[340]	NOT      	10 8
+	48	[340]	RETURN1  	10
+	49	[343]	EQ       	4 5 1
+	50	[343]	JMP      	5	; to 56
+	51	[344]	LT       	5 4 1
+	52	[344]	JMP      	1	; to 54
+	53	[344]	LFALSESKIP	10
+	54	[344]	LOADTRUE 	10
+	55	[344]	RETURN1  	10
+	56	[350]	GETFIELD 	8 0 6	; "IsRecommend"
+	57	[350]	EQK      	8 1 1	; true
+	58	[350]	JMP      	1	; to 60
+	59	[350]	LFALSESKIP	8
+	60	[350]	LOADTRUE 	8
+	61	[351]	GETFIELD 	9 1 6	; "IsRecommend"
+	62	[351]	EQK      	9 1 1	; true
+	63	[351]	JMP      	1	; to 65
+	64	[351]	LFALSESKIP	9
+	65	[351]	LOADTRUE 	9
+	66	[352]	EQ       	8 9 1
+	67	[352]	JMP      	1	; to 69
+	68	[353]	RETURN1  	8
+	69	[357]	GETFIELD 	10 0 7	; "IsNoEntry"
+	70	[357]	EQK      	10 1 1	; true
+	71	[357]	JMP      	1	; to 73
+	72	[357]	LFALSESKIP	10
+	73	[357]	LOADTRUE 	10
+	74	[358]	GETFIELD 	11 1 7	; "IsNoEntry"
+	75	[358]	EQK      	11 1 1	; true
+	76	[358]	JMP      	1	; to 78
+	77	[358]	LFALSESKIP	11
+	78	[358]	LOADTRUE 	11
+	79	[359]	EQ       	10 11 1
+	80	[359]	JMP      	2	; to 83
+	81	[360]	NOT      	12 10
+	82	[360]	RETURN1  	12
+	83	[364]	GETFIELD 	12 0 8	; "IsUnavailable"
+	84	[364]	EQK      	12 1 1	; true
+	85	[364]	JMP      	1	; to 87
+	86	[364]	LFALSESKIP	12
+	87	[364]	LOADTRUE 	12
+	88	[365]	GETFIELD 	13 1 8	; "IsUnavailable"
+	89	[365]	EQK      	13 1 1	; true
+	90	[365]	JMP      	1	; to 92
+	91	[365]	LFALSESKIP	13
+	92	[365]	LOADTRUE 	13
+	93	[366]	EQ       	12 13 1
+	94	[366]	JMP      	2	; to 97
+	95	[367]	NOT      	14 12
+	96	[367]	RETURN1  	14
+	97	[371]	GETTABUP 	14 0 2	; _ENV "tonumber"
+	98	[371]	GETFIELD 	15 0 9	; "WorldId"
+	99	[371]	CALL     	14 2 2	; 1 in 1 out
+	100	[371]	TEST     	14 1
+	101	[371]	JMP      	1	; to 103
+	102	[371]	LOADI    	14 0
+	103	[372]	GETTABUP 	15 0 2	; _ENV "tonumber"
+	104	[372]	GETFIELD 	16 1 9	; "WorldId"
+	105	[372]	CALL     	15 2 2	; 1 in 1 out
+	106	[372]	TEST     	15 1
+	107	[372]	JMP      	1	; to 109
+	108	[372]	LOADI    	15 0
+	109	[373]	EQ       	14 15 1
+	110	[373]	JMP      	5	; to 116
+	111	[374]	LT       	15 14 1
+	112	[374]	JMP      	1	; to 114
+	113	[374]	LFALSESKIP	16
+	114	[374]	LOADTRUE 	16
+	115	[374]	RETURN1  	16
+	116	[378]	GETFIELD 	16 0 10	; "ListIndex"
+	117	[378]	TEST     	16 1
+	118	[378]	JMP      	1	; to 120
+	119	[378]	LOADI    	16 0
+	120	[378]	GETFIELD 	17 1 10	; "ListIndex"
+	121	[378]	TEST     	17 1
+	122	[378]	JMP      	1	; to 124
+	123	[378]	LOADI    	17 0
+	124	[378]	LT       	16 17 1
+	125	[378]	JMP      	1	; to 127
+	126	[378]	LFALSESKIP	16
+	127	[378]	LOADTRUE 	16
+	128	[378]	RETURN1  	16
+	129	[379]	RETURN0  	
+constants (11) for 000002181993ea60:
+	0	S	"IsLastLogin"
+	1	B	true
+	2	S	"tonumber"
+	3	S	"RoleLevel"
+	4	N	nil
+	5	S	"IsBan"
+	6	S	"IsRecommend"
+	7	S	"IsNoEntry"
+	8	S	"IsUnavailable"
+	9	S	"WorldId"
+	10	S	"ListIndex"
+locals (18) for 000002181993ea60:
+	0	a	1	130
+	1	b	1	130
+	2	aLast	6	130
+	3	bLast	11	130
+	4	aLv	17	130
+	5	bLv	20	130
+	6	aHasLv	24	130
+	7	bHasLv	28	130
+	8	aBan	40	56
+	9	bBan	45	56
+	10	aRecommend	61	130
+	11	bRecommend	66	130
+	12	aNoEntry	74	130
+	13	bNoEntry	79	130
+	14	aUnavailable	88	130
+	15	bUnavailable	93	130
+	16	aWorldId	103	130
+	17	bWorldId	109	130
+upvalues (1) for 000002181993ea60:
+	0	_ENV	0	0

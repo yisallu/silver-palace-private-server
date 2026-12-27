@@ -1,0 +1,36 @@
+Silver Palace 本地服使用说明
+==============================
+
+日常启动(两步):
+  1. 双击 start-servers.bat  —— 启动服务端(弹出 3 个窗口,看到
+     "waiting for requests / clients at 127.0.0.1:3000X" 即成功,窗口保持打开)
+  2. 双击 start-game.bat     —— 自动关闭系统代理并启动游戏客户端
+
+  或者直接双击 start-all.bat 一次完成上面两步。
+
+登录:
+  账号 qwe123@qq.com / 密码 qwe123
+  也可以随便填一个新邮箱和密码,首次登录自动注册(每个账号独立存档)。
+
+结束后:
+  关闭游戏的 3 个服务端窗口,或双击 stop-servers.bat
+  如需恢复系统代理,双击 restore-proxy.bat
+
+GM 工具(gm.bat):
+  双击 gm.bat = 一键强化: 解锁全部传送点/存档点 + 全角色90级 + 全队满血
+  改完后重新登录游戏生效。
+  其他用法(命令行): gm.bat heal / gm.bat unlock / gm.bat level 60 / gm.bat show
+  说明:
+  - 运行前请先关闭游戏;工具会自动重启场景服务。
+  - 若提示"文件被占用",是腾讯电脑管家在扫描,等它放行即可(最长15分钟);
+    建议把 D:\SilverPalace 加入腾讯电脑管家的信任区,一劳永逸。
+  - 每次修改前会自动备份为 role_1337.bin.bak,出问题可改回文件名恢复。
+
+注意事项:
+  - 游玩期间请保持系统代理关闭(登录请求走代理会失败);
+    Clash 等代理软件的"系统代理"开关也请关掉。
+  - 请勿通过 Silver Palace 目录里的 SilverPalaceClient.exe 或
+    Launcher.exe 启动游戏,它们会连接官方服务器导致登录失败;
+    只用 start-game.bat(red_rose.exe)。
+  - roze-src / roze-build 文件夹是服务端源码和兼容 CPU 的重新编译产物,
+    Server 目录里的 roze-*.exe 已替换为该版本(含 GM/图鉴/采集 补丁)。

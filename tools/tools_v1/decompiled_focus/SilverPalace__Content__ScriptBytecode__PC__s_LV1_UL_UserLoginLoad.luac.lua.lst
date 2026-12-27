@@ -1,0 +1,378 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:0,0> (36 instructions at 00000167dec962d0)
+0+ params, 3 slots, 1 upvalue, 2 locals, 17 constants, 12 functions
+	1	[1]	VARARGPREP	0
+	2	[3]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[3]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[3]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[3]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[3]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[3]	GETFIELD 	1 1 4	; "SubModuleSystemBase"
+	8	[3]	CALL     	0 2 2	; 1 in 1 out
+	9	[5]	NEWTABLE 	1 0 0	; 0
+	10	[5]	EXTRAARG 	0
+	11	[12]	CLOSURE  	2 0	; 00000167dec97830
+	12	[10]	SETFIELD 	0 5 2	; "OnConstruct"
+	13	[18]	CLOSURE  	2 1	; 00000167dec978c0
+	14	[15]	SETFIELD 	0 6 2	; "OnInitialize"
+	15	[23]	CLOSURE  	2 2	; 00000167dec97950
+	16	[21]	SETFIELD 	0 7 2	; "OnInitializeNetworkData"
+	17	[28]	CLOSURE  	2 3	; 00000167dec979e0
+	18	[25]	SETFIELD 	0 8 2	; "OnActive"
+	19	[33]	CLOSURE  	2 4	; 00000167dec97a90
+	20	[31]	SETFIELD 	0 9 2	; "OnClear"
+	21	[36]	CLOSURE  	2 5	; 00000167dec97b60
+	22	[35]	SETFIELD 	0 10 2	; "OnUnInitialize"
+	23	[52]	CLOSURE  	2 6	; 00000167dec97c30
+	24	[40]	SETFIELD 	0 11 2	; "OpenUserLogin"
+	25	[60]	CLOSURE  	2 7	; 00000167dec98660
+	26	[55]	SETFIELD 	0 12 2	; "CloseUserLogin"
+	27	[65]	CLOSURE  	2 8	; 00000167dec98750
+	28	[63]	SETFIELD 	0 13 2	; "CloseLoginQueue"
+	29	[71]	CLOSURE  	2 9	; 00000167dec9cb60
+	30	[68]	SETFIELD 	0 14 2	; "CloseUserLoginSuccess"
+	31	[91]	CLOSURE  	2 10	; 00000167dec9c1d0
+	32	[74]	SETFIELD 	0 15 2	; "QueueEndsCloseUI"
+	33	[102]	CLOSURE  	2 11	; 00000167dec9c410
+	34	[93]	SETFIELD 	0 16 2	; "OnOpenDialog"
+	35	[104]	RETURN   	0 2 1	; 1 out
+	36	[104]	RETURN   	2 1 1	; 0 out
+constants (17) for 00000167dec962d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleSystemBase"
+	5	S	"OnConstruct"
+	6	S	"OnInitialize"
+	7	S	"OnInitializeNetworkData"
+	8	S	"OnActive"
+	9	S	"OnClear"
+	10	S	"OnUnInitialize"
+	11	S	"OpenUserLogin"
+	12	S	"CloseUserLogin"
+	13	S	"CloseLoginQueue"
+	14	S	"CloseUserLoginSuccess"
+	15	S	"QueueEndsCloseUI"
+	16	S	"OnOpenDialog"
+locals (2) for 00000167dec962d0:
+	0	s_LV1_UL_UserLoginLoad	9	37
+	1	PageWidget	11	37
+upvalues (1) for 00000167dec962d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:10,12> (1 instruction at 00000167dec97830)
+2 params, 2 slots, 0 upvalues, 2 locals, 0 constants, 0 functions
+	1	[12]	RETURN0  	
+constants (0) for 00000167dec97830:
+locals (2) for 00000167dec97830:
+	0	self	1	2
+	1	waitingList	1	2
+upvalues (0) for 00000167dec97830:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:15,18> (2 instructions at 00000167dec978c0)
+2 params, 2 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[16]	SETFIELD 	0 0 1k	; "ChildName" ""
+	2	[18]	RETURN0  	
+constants (2) for 00000167dec978c0:
+	0	S	"ChildName"
+	1	S	""
+locals (2) for 00000167dec978c0:
+	0	self	1	3
+	1	waitingList	1	3
+upvalues (0) for 00000167dec978c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:21,23> (1 instruction at 00000167dec97950)
+2 params, 2 slots, 0 upvalues, 2 locals, 0 constants, 0 functions
+	1	[23]	RETURN0  	
+constants (0) for 00000167dec97950:
+locals (2) for 00000167dec97950:
+	0	self	1	2
+	1	waitingList	1	2
+upvalues (0) for 00000167dec97950:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:25,28> (4 instructions at 00000167dec979e0)
+1 param, 4 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[27]	SELF     	1 0 0k	; "OpenUserLogin"
+	2	[27]	LOADK    	3 1	; "UMG_UserLogin_login"
+	3	[27]	CALL     	1 3 1	; 2 in 0 out
+	4	[28]	RETURN0  	
+constants (2) for 00000167dec979e0:
+	0	S	"OpenUserLogin"
+	1	S	"UMG_UserLogin_login"
+locals (1) for 00000167dec979e0:
+	0	self	1	5
+upvalues (0) for 00000167dec979e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:31,33> (1 instruction at 00000167dec97a90)
+2 params, 2 slots, 0 upvalues, 2 locals, 0 constants, 0 functions
+	1	[33]	RETURN0  	
+constants (0) for 00000167dec97a90:
+locals (2) for 00000167dec97a90:
+	0	self	1	2
+	1	waitingList	1	2
+upvalues (0) for 00000167dec97a90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:35,36> (1 instruction at 00000167dec97b60)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[36]	RETURN0  	
+constants (0) for 00000167dec97b60:
+locals (1) for 00000167dec97b60:
+	0	self	1	2
+upvalues (0) for 00000167dec97b60:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:40,52> (39 instructions at 00000167dec97c30)
+2 params, 10 slots, 1 upvalue, 4 locals, 13 constants, 0 functions
+	1	[41]	GETFIELD 	2 0 0	; "ViewModel"
+	2	[41]	SELF     	2 2 1k	; "OpenWidget"
+	3	[41]	LOADK    	4 2	; "UMG_UserLogin_Main"
+	4	[41]	CALL     	2 3 1	; 2 in 0 out
+	5	[42]	TEST     	1 0
+	6	[42]	JMP      	32	; to 39
+	7	[42]	EQK      	1 3 1	; ""
+	8	[42]	JMP      	30	; to 39
+	9	[43]	GETFIELD 	2 0 0	; "ViewModel"
+	10	[43]	SELF     	2 2 4k	; "GetWidgetLuaObject"
+	11	[43]	MOVE     	4 1
+	12	[43]	CALL     	2 3 2	; 2 in 1 out
+	13	[44]	TEST     	2 0
+	14	[44]	JMP      	24	; to 39
+	15	[45]	GETFIELD 	3 0 0	; "ViewModel"
+	16	[45]	SELF     	3 3 1k	; "OpenWidget"
+	17	[45]	MOVE     	5 1
+	18	[45]	CALL     	3 3 1	; 2 in 0 out
+	19	[46]	GETFIELD 	3 0 0	; "ViewModel"
+	20	[46]	SELF     	3 3 4k	; "GetWidgetLuaObject"
+	21	[46]	LOADK    	5 2	; "UMG_UserLogin_Main"
+	22	[46]	CALL     	3 3 2	; 2 in 1 out
+	23	[47]	GETTABUP 	4 0 5	; _ENV "_SP"
+	24	[47]	GETFIELD 	4 4 6	; "UIUtil"
+	25	[47]	GETFIELD 	4 4 7	; "AddChildToPanel"
+	26	[47]	GETFIELD 	5 3 8	; "WidgetBP"
+	27	[47]	GETFIELD 	5 5 9	; "Slot_UserLogin"
+	28	[47]	GETFIELD 	6 3 8	; "WidgetBP"
+	29	[47]	GETFIELD 	7 3 10	; "ControllerID"
+	30	[47]	GETFIELD 	8 2 8	; "WidgetBP"
+	31	[47]	GETFIELD 	9 2 10	; "ControllerID"
+	32	[47]	CALL     	4 6 1	; 5 in 0 out
+	33	[48]	SELF     	4 3 11k	; "SetChildLuaObjects"
+	34	[48]	MOVE     	6 2
+	35	[48]	CALL     	4 3 1	; 2 in 0 out
+	36	[49]	SELF     	4 2 12k	; "SetOwner"
+	37	[49]	MOVE     	6 3
+	38	[49]	CALL     	4 3 1	; 2 in 0 out
+	39	[52]	RETURN0  	
+constants (13) for 00000167dec97c30:
+	0	S	"ViewModel"
+	1	S	"OpenWidget"
+	2	S	"UMG_UserLogin_Main"
+	3	S	""
+	4	S	"GetWidgetLuaObject"
+	5	S	"_SP"
+	6	S	"UIUtil"
+	7	S	"AddChildToPanel"
+	8	S	"WidgetBP"
+	9	S	"Slot_UserLogin"
+	10	S	"ControllerID"
+	11	S	"SetChildLuaObjects"
+	12	S	"SetOwner"
+locals (4) for 00000167dec97c30:
+	0	self	1	40
+	1	ChildName	1	40
+	2	NewChild	13	39
+	3	LoginMain	23	39
+upvalues (1) for 00000167dec97c30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:55,60> (15 instructions at 00000167dec98660)
+1 param, 4 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[56]	GETFIELD 	1 0 0	; "ChildName"
+	2	[56]	TEST     	1 0
+	3	[56]	JMP      	7	; to 11
+	4	[56]	GETFIELD 	1 0 0	; "ChildName"
+	5	[56]	EQK      	1 1 1	; ""
+	6	[56]	JMP      	4	; to 11
+	7	[57]	GETFIELD 	1 0 2	; "ViewModel"
+	8	[57]	SELF     	1 1 3k	; "CloseWidget"
+	9	[57]	GETFIELD 	3 0 0	; "ChildName"
+	10	[57]	CALL     	1 3 1	; 2 in 0 out
+	11	[59]	GETFIELD 	1 0 2	; "ViewModel"
+	12	[59]	SELF     	1 1 3k	; "CloseWidget"
+	13	[59]	LOADK    	3 4	; "UMG_UserLogin_Main"
+	14	[59]	CALL     	1 3 1	; 2 in 0 out
+	15	[60]	RETURN0  	
+constants (5) for 00000167dec98660:
+	0	S	"ChildName"
+	1	S	""
+	2	S	"ViewModel"
+	3	S	"CloseWidget"
+	4	S	"UMG_UserLogin_Main"
+locals (1) for 00000167dec98660:
+	0	self	1	16
+upvalues (0) for 00000167dec98660:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:63,65> (5 instructions at 00000167dec98750)
+1 param, 4 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[64]	GETFIELD 	1 0 0	; "ViewModel"
+	2	[64]	SELF     	1 1 1k	; "CloseWidget"
+	3	[64]	LOADK    	3 2	; "UMG_Login_Queue"
+	4	[64]	CALL     	1 3 1	; 2 in 0 out
+	5	[65]	RETURN0  	
+constants (3) for 00000167dec98750:
+	0	S	"ViewModel"
+	1	S	"CloseWidget"
+	2	S	"UMG_Login_Queue"
+locals (1) for 00000167dec98750:
+	0	self	1	6
+upvalues (0) for 00000167dec98750:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:68,71> (5 instructions at 00000167dec9cb60)
+1 param, 3 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[69]	SELF     	1 0 0k	; "CloseUserLogin"
+	2	[69]	CALL     	1 2 1	; 1 in 0 out
+	3	[70]	SELF     	1 0 1k	; "QueueEndsCloseUI"
+	4	[70]	CALL     	1 2 1	; 1 in 0 out
+	5	[71]	RETURN0  	
+constants (2) for 00000167dec9cb60:
+	0	S	"CloseUserLogin"
+	1	S	"QueueEndsCloseUI"
+locals (1) for 00000167dec9cb60:
+	0	self	1	6
+upvalues (0) for 00000167dec9cb60:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:74,91> (59 instructions at 00000167dec9c1d0)
+1 param, 8 slots, 1 upvalue, 1 local, 19 constants, 0 functions
+	1	[76]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[76]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[76]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[76]	GETFIELD 	1 1 3	; "SubModules"
+	5	[76]	GETFIELD 	1 1 4	; "LoginV1"
+	6	[76]	SELF     	1 1 5k	; "CloseLimitAge"
+	7	[76]	CALL     	1 2 1	; 1 in 0 out
+	8	[78]	GETTABUP 	1 0 0	; _ENV "_SP"
+	9	[78]	GETFIELD 	1 1 1	; "ModuleManager"
+	10	[78]	GETFIELD 	1 1 2	; "CurrentModule"
+	11	[78]	GETFIELD 	1 1 3	; "SubModules"
+	12	[78]	GETFIELD 	1 1 6	; "VersionUpdate"
+	13	[78]	TEST     	1 0
+	14	[78]	JMP      	7	; to 22
+	15	[79]	GETTABUP 	1 0 0	; _ENV "_SP"
+	16	[79]	GETFIELD 	1 1 1	; "ModuleManager"
+	17	[79]	GETFIELD 	1 1 2	; "CurrentModule"
+	18	[79]	GETFIELD 	1 1 3	; "SubModules"
+	19	[79]	GETFIELD 	1 1 6	; "VersionUpdate"
+	20	[79]	SELF     	1 1 7k	; "CloseAgreementPopup"
+	21	[79]	CALL     	1 2 1	; 1 in 0 out
+	22	[82]	GETTABUP 	1 0 0	; _ENV "_SP"
+	23	[82]	GETFIELD 	1 1 1	; "ModuleManager"
+	24	[82]	GETFIELD 	1 1 2	; "CurrentModule"
+	25	[82]	GETFIELD 	1 1 3	; "SubModules"
+	26	[82]	GETFIELD 	1 1 8	; "Announcement"
+	27	[82]	SELF     	1 1 9k	; "CloseAnnouncePanel"
+	28	[82]	CALL     	1 2 1	; 1 in 0 out
+	29	[84]	GETTABUP 	1 0 0	; _ENV "_SP"
+	30	[84]	GETFIELD 	1 1 1	; "ModuleManager"
+	31	[84]	GETFIELD 	1 1 2	; "CurrentModule"
+	32	[84]	GETFIELD 	1 1 3	; "SubModules"
+	33	[84]	GETFIELD 	1 1 4	; "LoginV1"
+	34	[84]	SELF     	1 1 10k	; "CloseLoginOutPopup"
+	35	[84]	CALL     	1 2 1	; 1 in 0 out
+	36	[86]	GETTABUP 	1 0 0	; _ENV "_SP"
+	37	[86]	GETFIELD 	1 1 1	; "ModuleManager"
+	38	[86]	GETFIELD 	1 1 2	; "CurrentModule"
+	39	[86]	GETFIELD 	1 1 3	; "SubModules"
+	40	[86]	GETFIELD 	1 1 11	; "GameSettingUI"
+	41	[86]	SELF     	1 1 12k	; "OnCloseUI"
+	42	[86]	LOADI    	3 0
+	43	[86]	LOADK    	4 11	; "GameSettingUI"
+	44	[86]	LOADI    	5 0
+	45	[86]	LOADI    	6 0
+	46	[86]	LOADK    	7 13	; "SwitchStep_FadeInToBlack"
+	47	[86]	CALL     	1 7 1	; 6 in 0 out
+	48	[88]	GETTABUP 	1 0 0	; _ENV "_SP"
+	49	[88]	GETFIELD 	1 1 1	; "ModuleManager"
+	50	[88]	GETFIELD 	1 1 2	; "CurrentModule"
+	51	[88]	GETFIELD 	1 1 3	; "SubModules"
+	52	[88]	GETFIELD 	1 1 14	; "Popup"
+	53	[88]	GETFIELD 	1 1 15	; "SubSystems"
+	54	[88]	GETFIELD 	1 1 16	; "PopupSystem"
+	55	[88]	SELF     	1 1 17k	; "OnCloseDialog"
+	56	[88]	CALL     	1 2 1	; 1 in 0 out
+	57	[90]	SELF     	1 0 18k	; "CloseLoginQueue"
+	58	[90]	CALL     	1 2 1	; 1 in 0 out
+	59	[91]	RETURN0  	
+constants (19) for 00000167dec9c1d0:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"LoginV1"
+	5	S	"CloseLimitAge"
+	6	S	"VersionUpdate"
+	7	S	"CloseAgreementPopup"
+	8	S	"Announcement"
+	9	S	"CloseAnnouncePanel"
+	10	S	"CloseLoginOutPopup"
+	11	S	"GameSettingUI"
+	12	S	"OnCloseUI"
+	13	S	"SwitchStep_FadeInToBlack"
+	14	S	"Popup"
+	15	S	"SubSystems"
+	16	S	"PopupSystem"
+	17	S	"OnCloseDialog"
+	18	S	"CloseLoginQueue"
+locals (1) for 00000167dec9c1d0:
+	0	self	1	60
+upvalues (1) for 00000167dec9c1d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ModuleSystem\s_LV1_UL_UserLoginLoad.lua:93,102> (29 instructions at 00000167dec9c410)
+2 params, 7 slots, 1 upvalue, 3 locals, 12 constants, 0 functions
+	1	[94]	GETFIELD 	2 0 0	; "ViewModel"
+	2	[94]	SELF     	2 2 1k	; "GetWidgetLuaObject"
+	3	[94]	LOADK    	4 2	; "UMG_Login_Queue"
+	4	[94]	CALL     	2 3 2	; 2 in 1 out
+	5	[95]	GETTABUP 	3 0 3	; _ENV "_SP"
+	6	[95]	GETFIELD 	3 3 4	; "Logger"
+	7	[95]	GETFIELD 	3 3 5	; "Log"
+	8	[95]	LOADK    	4 6	; "[LoginProcedure] s_LV1_UL_UserLoginLoad:OnOpenDialog LoginQueueController="
+	9	[95]	GETTABUP 	5 0 7	; _ENV "tostring"
+	10	[95]	MOVE     	6 2
+	11	[95]	CALL     	5 2 2	; 1 in 1 out
+	12	[95]	CONCAT   	4 2
+	13	[95]	CALL     	3 2 1	; 1 in 0 out
+	14	[96]	TEST     	2 1
+	15	[96]	JMP      	6	; to 22
+	16	[97]	GETTABUP 	3 0 3	; _ENV "_SP"
+	17	[97]	GETFIELD 	3 3 4	; "Logger"
+	18	[97]	GETFIELD 	3 3 8	; "LogError"
+	19	[97]	LOADK    	4 9	; "[LoginProcedure] OnOpenDialog: UMG_Login_Queue controller is nil, queue UI will not show"
+	20	[97]	CALL     	3 2 1	; 1 in 0 out
+	21	[98]	RETURN0  	
+	22	[100]	GETFIELD 	3 0 0	; "ViewModel"
+	23	[100]	SELF     	3 3 10k	; "OpenWidget"
+	24	[100]	LOADK    	5 2	; "UMG_Login_Queue"
+	25	[100]	CALL     	3 3 1	; 2 in 0 out
+	26	[101]	SELF     	3 2 11k	; "SetNewShowData"
+	27	[101]	MOVE     	5 1
+	28	[101]	CALL     	3 3 1	; 2 in 0 out
+	29	[102]	RETURN0  	
+constants (12) for 00000167dec9c410:
+	0	S	"ViewModel"
+	1	S	"GetWidgetLuaObject"
+	2	S	"UMG_Login_Queue"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"Log"
+	6	S	"[LoginProcedure] s_LV1_UL_UserLoginLoad:OnOpenDialog LoginQueueController="
+	7	S	"tostring"
+	8	S	"LogError"
+	9	S	"[LoginProcedure] OnOpenDialog: UMG_Login_Queue controller is nil, queue UI will not show"
+	10	S	"OpenWidget"
+	11	S	"SetNewShowData"
+locals (3) for 00000167dec9c410:
+	0	self	1	30
+	1	InData	1	30
+	2	LoginQueueController	5	30
+upvalues (1) for 00000167dec9c410:
+	0	_ENV	0	0

@@ -1,0 +1,1429 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:0,0> (61 instructions at 000001e8e4b86d70)
+0+ params, 6 slots, 1 upvalue, 5 locals, 29 constants, 25 functions
+	1	[1]	VARARGPREP	0
+	2	[2]	NEWTABLE 	0 0 0	; 0
+	3	[2]	EXTRAARG 	0
+	4	[4]	GETTABUP 	1 0 0	; _ENV "require"
+	5	[4]	LOADK    	2 1	; "Util/Json/dkjson"
+	6	[4]	CALL     	1 2 2	; 1 in 1 out
+	7	[12]	CLOSURE  	2 0	; 000001e8e4b88450
+	8	[6]	SETFIELD 	0 2 2	; "GetErrorCode"
+	9	[22]	CLOSURE  	2 1	; 000001e8e4b885c0
+	10	[15]	SETFIELD 	0 3 2	; "GetVersionResponseTrackData"
+	11	[26]	CLOSURE  	2 2	; 000001e8e4b88fd0
+	12	[24]	SETFIELD 	0 4 2	; "IsCdnWhitelistBlocked"
+	13	[31]	LOADNIL  	2 0	; 1 out
+	14	[42]	CLOSURE  	3 3	; 000001e8e4b890c0
+	15	[33]	SETFIELD 	0 5 3	; "NormalizeLocalPath"
+	16	[51]	CLOSURE  	3 4	; 000001e8e4b891b0
+	17	[51]	SETFIELD 	0 6 3	; "CacheStartUpVersion"
+	18	[56]	CLOSURE  	3 5	; 000001e8e4b89ae0
+	19	[56]	SETFIELD 	0 7 3	; "GetOriginalPackageVersion"
+	20	[68]	CLOSURE  	3 6	; 000001e8e4b89b70
+	21	[68]	SETFIELD 	0 8 3	; "GetVersion"
+	22	[77]	CLOSURE  	3 7	; 000001e8e4b89c00
+	23	[77]	SETFIELD 	0 9 3	; "splitVersion"
+	24	[82]	CLOSURE  	3 8	; 000001e8e4b8c9d0
+	25	[82]	SETFIELD 	0 10 3	; "IsNewVersion"
+	26	[101]	CLOSURE  	3 9	; 000001e8e4b8d360
+	27	[101]	SETFIELD 	0 11 3	; "IsNewApp"
+	28	[115]	CLOSURE  	3 10	; 000001e8e4b8cd30
+	29	[115]	SETFIELD 	0 12 3	; "IsOverlayInstalled"
+	30	[117]	LOADK    	3 13	; "fast_check_cache.json"
+	31	[142]	CLOSURE  	4 11	; 000001e8e4b8d750
+	32	[142]	SETFIELD 	0 14 4	; "GetFastCheckCompletedVersion"
+	33	[167]	CLOSURE  	4 12	; 000001e8e4b8cb80
+	34	[167]	SETFIELD 	0 15 4	; "GetDisplayVersion"
+	35	[174]	CLOSURE  	4 13	; 000001e8e4b8d5a0
+	36	[174]	SETFIELD 	0 16 4	; "ReloadConfig_Package"
+	37	[187]	CLOSURE  	4 14	; 000001e8e4b8cdc0
+	38	[178]	SETFIELD 	0 17 4	; "ShouldDownloadPakInfo"
+	39	[194]	CLOSURE  	4 15	; 000001e8e4b8ce50
+	40	[191]	SETFIELD 	0 18 4	; "IsDebugVerUpdate"
+	41	[202]	CLOSURE  	4 16	; 000001e8e4b8d090
+	42	[196]	SETFIELD 	0 19 4	; "GetDebugVerUpdateVersion"
+	43	[210]	CLOSURE  	4 17	; 000001e8e4b8d120
+	44	[204]	SETFIELD 	0 20 4	; "GetDebugVerUpdatePlat"
+	45	[218]	CLOSURE  	4 18	; 000001e8e4b8caf0
+	46	[212]	SETFIELD 	0 21 4	; "GetDebugVerUpdateRegion"
+	47	[226]	CLOSURE  	4 19	; 000001e8e4b8d1b0
+	48	[220]	SETFIELD 	0 22 4	; "GetDebugVerUpdateEnv"
+	49	[236]	CLOSURE  	4 20	; 000001e8e4b8cf70
+	50	[230]	SETFIELD 	0 23 4	; "GetNeedManuallyBuildPSO"
+	51	[241]	LOADK    	4 24	; "HotUpdate_User"
+	52	[294]	CLOSURE  	5 21	; 000001e8e4b8d630
+	53	[294]	SETFIELD 	0 25 5	; "BuildVersionQueryUrl"
+	54	[346]	CLOSURE  	5 22	; 000001e8e4b8d240
+	55	[346]	SETFIELD 	0 26 5	; "BuildRedactedVersionInfoLog"
+	56	[353]	CLOSURE  	5 23	; 000001e8e4b8cc10
+	57	[351]	SETFIELD 	0 27 5	; "BytesToMB"
+	58	[357]	CLOSURE  	5 24	; 000001e8e4b8ca60
+	59	[355]	SETFIELD 	0 28 5	; "BytesToKB"
+	60	[360]	RETURN   	0 2 1	; 1 out
+	61	[360]	RETURN   	5 1 1	; 0 out
+constants (29) for 000001e8e4b86d70:
+	0	S	"require"
+	1	S	"Util/Json/dkjson"
+	2	S	"GetErrorCode"
+	3	S	"GetVersionResponseTrackData"
+	4	S	"IsCdnWhitelistBlocked"
+	5	S	"NormalizeLocalPath"
+	6	S	"CacheStartUpVersion"
+	7	S	"GetOriginalPackageVersion"
+	8	S	"GetVersion"
+	9	S	"splitVersion"
+	10	S	"IsNewVersion"
+	11	S	"IsNewApp"
+	12	S	"IsOverlayInstalled"
+	13	S	"fast_check_cache.json"
+	14	S	"GetFastCheckCompletedVersion"
+	15	S	"GetDisplayVersion"
+	16	S	"ReloadConfig_Package"
+	17	S	"ShouldDownloadPakInfo"
+	18	S	"IsDebugVerUpdate"
+	19	S	"GetDebugVerUpdateVersion"
+	20	S	"GetDebugVerUpdatePlat"
+	21	S	"GetDebugVerUpdateRegion"
+	22	S	"GetDebugVerUpdateEnv"
+	23	S	"GetNeedManuallyBuildPSO"
+	24	S	"HotUpdate_User"
+	25	S	"BuildVersionQueryUrl"
+	26	S	"BuildRedactedVersionInfoLog"
+	27	S	"BytesToMB"
+	28	S	"BytesToKB"
+locals (5) for 000001e8e4b86d70:
+	0	HotUpdateUtils	4	62
+	1	json	7	62
+	2	cachedStartUpVersion	14	62
+	3	FAST_CHECK_CACHE_FILE	31	62
+	4	NON_AUTH_UUID	52	62
+upvalues (1) for 000001e8e4b86d70:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:6,12> (25 instructions at 000001e8e4b88450)
+2 params, 5 slots, 1 upvalue, 2 locals, 6 constants, 0 functions
+	1	[7]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[7]	MOVE     	3 0
+	3	[7]	CALL     	2 2 2	; 1 in 1 out
+	4	[7]	EQK      	2 1 0	; "number"
+	5	[7]	JMP      	2	; to 8
+	6	[7]	EQI      	0 0 0
+	7	[7]	JMP      	15	; to 23
+	8	[8]	GETTABUP 	2 0 0	; _ENV "type"
+	9	[8]	MOVE     	3 0
+	10	[8]	CALL     	2 2 2	; 1 in 1 out
+	11	[8]	EQK      	2 2 0	; "string"
+	12	[8]	JMP      	11	; to 24
+	13	[8]	SELF     	2 0 3k	; "find"
+	14	[8]	LOADK    	4 4	; "%S"
+	15	[8]	CALL     	2 3 2	; 2 in 1 out
+	16	[8]	TEST     	2 0
+	17	[8]	JMP      	6	; to 24
+	18	[8]	GETTABUP 	2 0 5	; _ENV "tonumber"
+	19	[8]	MOVE     	3 0
+	20	[8]	CALL     	2 2 2	; 1 in 1 out
+	21	[8]	EQI      	2 0 1
+	22	[8]	JMP      	1	; to 24
+	23	[9]	RETURN1  	0
+	24	[11]	RETURN1  	1
+	25	[12]	RETURN0  	
+constants (6) for 000001e8e4b88450:
+	0	S	"type"
+	1	S	"number"
+	2	S	"string"
+	3	S	"find"
+	4	S	"%S"
+	5	S	"tonumber"
+locals (2) for 000001e8e4b88450:
+	0	errorCode	1	26
+	1	fallback	1	26
+upvalues (1) for 000001e8e4b88450:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:15,22> (39 instructions at 000001e8e4b885c0)
+1 param, 4 slots, 2 upvalues, 1 local, 11 constants, 0 functions
+	1	[16]	GETTABUP 	1 0 0	; _ENV "type"
+	2	[16]	MOVE     	2 0
+	3	[16]	CALL     	1 2 2	; 1 in 1 out
+	4	[16]	EQK      	1 1 1	; "table"
+	5	[16]	JMP      	3	; to 9
+	6	[16]	NEWTABLE 	1 0 0	; 0
+	7	[16]	EXTRAARG 	0
+	8	[16]	RETURN1  	1
+	9	[17]	NEWTABLE 	1 3 0	; 0
+	10	[17]	EXTRAARG 	0
+	11	[18]	GETTABUP 	2 1 3	; HotUpdateUtils "GetErrorCode"
+	12	[18]	GETFIELD 	3 0 4	; "ErrorCode"
+	13	[18]	CALL     	2 2 2	; 1 in 1 out
+	14	[18]	SETFIELD 	1 2 2	; "raw_error_code"
+	15	[19]	GETTABUP 	2 0 0	; _ENV "type"
+	16	[19]	GETFIELD 	3 0 6	; "Ext"
+	17	[19]	CALL     	2 2 2	; 1 in 1 out
+	18	[19]	EQK      	2 7 0	; "string"
+	19	[19]	JMP      	6	; to 26
+	20	[19]	GETFIELD 	2 0 6	; "Ext"
+	21	[19]	EQK      	2 8 1	; ""
+	22	[19]	JMP      	3	; to 26
+	23	[19]	GETFIELD 	2 0 6	; "Ext"
+	24	[19]	TEST     	2 1
+	25	[19]	JMP      	1	; to 27
+	26	[19]	LOADNIL  	2 0	; 1 out
+	27	[19]	SETFIELD 	1 5 2	; "server_ext"
+	28	[20]	GETTABUP 	2 0 0	; _ENV "type"
+	29	[20]	GETFIELD 	3 0 10	; "ReqResult"
+	30	[20]	CALL     	2 2 2	; 1 in 1 out
+	31	[20]	EQK      	2 7 0	; "string"
+	32	[20]	JMP      	3	; to 36
+	33	[20]	GETFIELD 	2 0 10	; "ReqResult"
+	34	[20]	TEST     	2 1
+	35	[20]	JMP      	1	; to 37
+	36	[20]	LOADNIL  	2 0	; 1 out
+	37	[20]	SETFIELD 	1 9 2	; "req_result"
+	38	[21]	RETURN1  	1
+	39	[22]	RETURN0  	
+constants (11) for 000001e8e4b885c0:
+	0	S	"type"
+	1	S	"table"
+	2	S	"raw_error_code"
+	3	S	"GetErrorCode"
+	4	S	"ErrorCode"
+	5	S	"server_ext"
+	6	S	"Ext"
+	7	S	"string"
+	8	S	""
+	9	S	"req_result"
+	10	S	"ReqResult"
+locals (1) for 000001e8e4b885c0:
+	0	data	1	40
+upvalues (2) for 000001e8e4b885c0:
+	0	_ENV	0	0
+	1	HotUpdateUtils	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:24,26> (14 instructions at 000001e8e4b88fd0)
+1 param, 2 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[25]	GETFIELD 	1 0 0	; "ReqResult"
+	2	[25]	EQK      	1 1 0	; "OK"
+	3	[25]	JMP      	7	; to 11
+	4	[25]	GETFIELD 	1 0 2	; "ErrorCode"
+	5	[25]	EQK      	1 3 0	; "NotInCdnWhitelist"
+	6	[25]	JMP      	4	; to 11
+	7	[25]	GETFIELD 	1 0 4	; "Data"
+	8	[25]	LEN      	1 1
+	9	[25]	EQI      	1 0 1
+	10	[25]	JMP      	1	; to 12
+	11	[25]	LFALSESKIP	1
+	12	[25]	LOADTRUE 	1
+	13	[25]	RETURN1  	1
+	14	[26]	RETURN0  	
+constants (5) for 000001e8e4b88fd0:
+	0	S	"ReqResult"
+	1	S	"OK"
+	2	S	"ErrorCode"
+	3	S	"NotInCdnWhitelist"
+	4	S	"Data"
+locals (1) for 000001e8e4b88fd0:
+	0	data	1	15
+upvalues (0) for 000001e8e4b88fd0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:33,42> (12 instructions at 000001e8e4b890c0)
+1 param, 5 slots, 1 upvalue, 1 local, 5 constants, 0 functions
+	1	[34]	EQK      	0 0 0	; nil
+	2	[34]	JMP      	2	; to 5
+	3	[35]	LOADNIL  	1 0	; 1 out
+	4	[35]	RETURN1  	1
+	5	[41]	GETTABUP 	1 0 1	; _ENV "string"
+	6	[41]	GETFIELD 	1 1 2	; "gsub"
+	7	[41]	MOVE     	2 0
+	8	[41]	LOADK    	3 3	; "\\"
+	9	[41]	LOADK    	4 4	; "/"
+	10	[41]	TAILCALL 	1 4 0	; 3 in
+	11	[41]	RETURN   	1 0 0	; all out
+	12	[42]	RETURN0  	
+constants (5) for 000001e8e4b890c0:
+	0	N	nil
+	1	S	"string"
+	2	S	"gsub"
+	3	S	"\\"
+	4	S	"/"
+locals (1) for 000001e8e4b890c0:
+	0	localPath	1	13
+upvalues (1) for 000001e8e4b890c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:45,51> (19 instructions at 000001e8e4b891b0)
+0 params, 4 slots, 2 upvalues, 0 locals, 8 constants, 0 functions
+	1	[46]	GETUPVAL 	0 0	; cachedStartUpVersion
+	2	[46]	EQK      	0 0 1	; nil
+	3	[46]	JMP      	1	; to 5
+	4	[47]	RETURN0  	
+	5	[49]	GETTABUP 	0 1 1	; _ENV "_SP"
+	6	[49]	GETFIELD 	0 0 2	; "CPPUtil"
+	7	[49]	GETFIELD 	0 0 3	; "GetStartUpVersion"
+	8	[49]	CALL     	0 1 2	; 0 in 1 out
+	9	[49]	SETUPVAL 	0 0	; cachedStartUpVersion
+	10	[50]	GETTABUP 	0 1 1	; _ENV "_SP"
+	11	[50]	GETFIELD 	0 0 4	; "Logger"
+	12	[50]	GETFIELD 	0 0 5	; "Log"
+	13	[50]	LOADK    	1 6	; "HotUpdateUtils: StartUpVersion cached: "
+	14	[50]	GETTABUP 	2 1 7	; _ENV "tostring"
+	15	[50]	GETUPVAL 	3 0	; cachedStartUpVersion
+	16	[50]	CALL     	2 2 2	; 1 in 1 out
+	17	[50]	CONCAT   	1 2
+	18	[50]	CALL     	0 2 1	; 1 in 0 out
+	19	[51]	RETURN0  	
+constants (8) for 000001e8e4b891b0:
+	0	N	nil
+	1	S	"_SP"
+	2	S	"CPPUtil"
+	3	S	"GetStartUpVersion"
+	4	S	"Logger"
+	5	S	"Log"
+	6	S	"HotUpdateUtils: StartUpVersion cached: "
+	7	S	"tostring"
+locals (0) for 000001e8e4b891b0:
+upvalues (2) for 000001e8e4b891b0:
+	0	cachedStartUpVersion	1	2
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:54,56> (3 instructions at 000001e8e4b89ae0)
+0 params, 2 slots, 1 upvalue, 0 locals, 0 constants, 0 functions
+	1	[55]	GETUPVAL 	0 0	; cachedStartUpVersion
+	2	[55]	RETURN1  	0
+	3	[56]	RETURN0  	
+constants (0) for 000001e8e4b89ae0:
+locals (0) for 000001e8e4b89ae0:
+upvalues (1) for 000001e8e4b89ae0:
+	0	cachedStartUpVersion	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:59,68> (20 instructions at 000001e8e4b89b70)
+0 params, 5 slots, 3 upvalues, 2 locals, 5 constants, 0 functions
+	1	[61]	GETUPVAL 	0 0	; cachedStartUpVersion
+	2	[61]	TEST     	0 1
+	3	[61]	JMP      	4	; to 8
+	4	[61]	GETTABUP 	0 1 0	; _ENV "_SP"
+	5	[61]	GETFIELD 	0 0 1	; "CPPUtil"
+	6	[61]	GETFIELD 	0 0 2	; "GetStartUpVersion"
+	7	[61]	CALL     	0 1 2	; 0 in 1 out
+	8	[63]	GETTABUP 	1 1 0	; _ENV "_SP"
+	9	[63]	GETFIELD 	1 1 1	; "CPPUtil"
+	10	[63]	GETFIELD 	1 1 3	; "GetConfigVersion"
+	11	[63]	CALL     	1 1 2	; 0 in 1 out
+	12	[64]	GETTABUP 	2 2 4	; HotUpdateUtils "IsNewVersion"
+	13	[64]	MOVE     	3 0
+	14	[64]	MOVE     	4 1
+	15	[64]	CALL     	2 3 2	; 2 in 1 out
+	16	[64]	TEST     	2 0
+	17	[64]	JMP      	1	; to 19
+	18	[65]	RETURN1  	1
+	19	[67]	RETURN1  	0
+	20	[68]	RETURN0  	
+constants (5) for 000001e8e4b89b70:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"GetStartUpVersion"
+	3	S	"GetConfigVersion"
+	4	S	"IsNewVersion"
+locals (2) for 000001e8e4b89b70:
+	0	startupVersion	8	21
+	1	configVersion	12	21
+upvalues (3) for 000001e8e4b89b70:
+	0	cachedStartUpVersion	1	2
+	1	_ENV	0	0
+	2	HotUpdateUtils	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:71,77> (20 instructions at 000001e8e4b89c00)
+1 param, 11 slots, 1 upvalue, 7 locals, 6 constants, 0 functions
+	1	[72]	NEWTABLE 	1 0 0	; 0
+	2	[72]	EXTRAARG 	0
+	3	[73]	GETTABUP 	2 0 0	; _ENV "string"
+	4	[73]	GETFIELD 	2 2 1	; "gmatch"
+	5	[73]	MOVE     	3 0
+	6	[73]	LOADK    	4 2	; "%d+"
+	7	[73]	CALL     	2 3 5	; 2 in 4 out
+	8	[73]	TFORPREP 	2 7	; to 16
+	9	[74]	GETTABUP 	7 0 3	; _ENV "table"
+	10	[74]	GETFIELD 	7 7 4	; "insert"
+	11	[74]	MOVE     	8 1
+	12	[74]	GETTABUP 	9 0 5	; _ENV "tonumber"
+	13	[74]	MOVE     	10 6
+	14	[74]	CALL     	9 2 0	; 1 in all out
+	15	[74]	CALL     	7 0 1	; all in 0 out
+	16	[73]	TFORCALL 	2 1
+	17	[73]	TFORLOOP 	2 9	; to 9
+	18	[75]	CLOSE    	2
+	19	[76]	RETURN   	1 2 0	; 1 out
+	20	[77]	RETURN   	2 1 0	; 0 out
+constants (6) for 000001e8e4b89c00:
+	0	S	"string"
+	1	S	"gmatch"
+	2	S	"%d+"
+	3	S	"table"
+	4	S	"insert"
+	5	S	"tonumber"
+locals (7) for 000001e8e4b89c00:
+	0	version	1	21
+	1	parts	3	21
+	2	(for state)	8	18
+	3	(for state)	8	18
+	4	(for state)	8	18
+	5	(for state)	8	18
+	6	part	9	16
+upvalues (1) for 000001e8e4b89c00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:80,82> (8 instructions at 000001e8e4b8c9d0)
+2 params, 5 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[81]	GETTABUP 	2 0 0	; _ENV "UE"
+	2	[81]	GETFIELD 	2 2 1	; "UVersionHelper"
+	3	[81]	GETFIELD 	2 2 2	; "IsNewVersion"
+	4	[81]	MOVE     	3 0
+	5	[81]	MOVE     	4 1
+	6	[81]	TAILCALL 	2 3 0	; 2 in
+	7	[81]	RETURN   	2 0 0	; all out
+	8	[82]	RETURN0  	
+constants (3) for 000001e8e4b8c9d0:
+	0	S	"UE"
+	1	S	"UVersionHelper"
+	2	S	"IsNewVersion"
+locals (2) for 000001e8e4b8c9d0:
+	0	BaseVersion	1	9
+	1	TargetVersion	1	9
+upvalues (1) for 000001e8e4b8c9d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:85,101> (41 instructions at 000001e8e4b8d360)
+2 params, 11 slots, 1 upvalue, 10 locals, 1 constant, 0 functions
+	1	[86]	GETTABUP 	2 0 0	; HotUpdateUtils "splitVersion"
+	2	[86]	MOVE     	3 0
+	3	[86]	CALL     	2 2 2	; 1 in 1 out
+	4	[87]	GETTABUP 	3 0 0	; HotUpdateUtils "splitVersion"
+	5	[87]	MOVE     	4 1
+	6	[87]	CALL     	3 2 2	; 1 in 1 out
+	7	[89]	GETI     	4 2 1
+	8	[89]	TEST     	4 1
+	9	[89]	JMP      	1	; to 11
+	10	[89]	LOADI    	4 0
+	11	[90]	GETI     	5 2 2
+	12	[90]	TEST     	5 1
+	13	[90]	JMP      	1	; to 15
+	14	[90]	LOADI    	5 0
+	15	[91]	GETI     	6 2 3
+	16	[91]	TEST     	6 1
+	17	[91]	JMP      	1	; to 19
+	18	[91]	LOADI    	6 0
+	19	[93]	GETI     	7 3 1
+	20	[93]	TEST     	7 1
+	21	[93]	JMP      	1	; to 23
+	22	[93]	LOADI    	7 0
+	23	[94]	GETI     	8 3 2
+	24	[94]	TEST     	8 1
+	25	[94]	JMP      	1	; to 27
+	26	[94]	LOADI    	8 0
+	27	[95]	GETI     	9 3 3
+	28	[95]	TEST     	9 1
+	29	[95]	JMP      	1	; to 31
+	30	[95]	LOADI    	9 0
+	31	[97]	LT       	4 7 1
+	32	[97]	JMP      	4	; to 37
+	33	[97]	LT       	5 8 1
+	34	[97]	JMP      	2	; to 37
+	35	[97]	LT       	6 9 0
+	36	[97]	JMP      	2	; to 39
+	37	[98]	LOADTRUE 	10
+	38	[98]	RETURN1  	10
+	39	[100]	LOADFALSE	10
+	40	[100]	RETURN1  	10
+	41	[101]	RETURN0  	
+constants (1) for 000001e8e4b8d360:
+	0	S	"splitVersion"
+locals (10) for 000001e8e4b8d360:
+	0	BaseVersion	1	42
+	1	TargetVersion	1	42
+	2	v1Parts	4	42
+	3	v2Parts	7	42
+	4	v1a	11	42
+	5	v1b	15	42
+	6	v1c	19	42
+	7	v2a	23	42
+	8	v2b	27	42
+	9	v2c	31	42
+upvalues (1) for 000001e8e4b8d360:
+	0	HotUpdateUtils	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:105,115> (38 instructions at 000001e8e4b8cd30)
+2 params, 6 slots, 2 upvalues, 4 locals, 3 constants, 0 functions
+	1	[106]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[106]	MOVE     	3 0
+	3	[106]	CALL     	2 2 2	; 1 in 1 out
+	4	[106]	EQK      	2 1 0	; "string"
+	5	[106]	JMP      	5	; to 11
+	6	[106]	GETTABUP 	2 0 0	; _ENV "type"
+	7	[106]	MOVE     	3 1
+	8	[106]	CALL     	2 2 2	; 1 in 1 out
+	9	[106]	EQK      	2 1 1	; "string"
+	10	[106]	JMP      	2	; to 13
+	11	[107]	LOADFALSE	2
+	12	[107]	RETURN1  	2
+	13	[109]	GETTABUP 	2 1 2	; HotUpdateUtils "splitVersion"
+	14	[109]	MOVE     	3 0
+	15	[109]	CALL     	2 2 2	; 1 in 1 out
+	16	[110]	GETTABUP 	3 1 2	; HotUpdateUtils "splitVersion"
+	17	[110]	MOVE     	4 1
+	18	[110]	CALL     	3 2 2	; 1 in 1 out
+	19	[111]	LEN      	4 2
+	20	[111]	LTI      	4 2 1
+	21	[111]	JMP      	3	; to 25
+	22	[111]	LEN      	4 3
+	23	[111]	LTI      	4 2 0
+	24	[111]	JMP      	2	; to 27
+	25	[112]	LOADFALSE	4
+	26	[112]	RETURN1  	4
+	27	[114]	GETI     	4 2 1
+	28	[114]	GETI     	5 3 1
+	29	[114]	EQ       	4 5 0
+	30	[114]	JMP      	5	; to 36
+	31	[114]	GETI     	4 2 2
+	32	[114]	GETI     	5 3 2
+	33	[114]	EQ       	4 5 0
+	34	[114]	JMP      	1	; to 36
+	35	[114]	LFALSESKIP	4
+	36	[114]	LOADTRUE 	4
+	37	[114]	RETURN1  	4
+	38	[115]	RETURN0  	
+constants (3) for 000001e8e4b8cd30:
+	0	S	"type"
+	1	S	"string"
+	2	S	"splitVersion"
+locals (4) for 000001e8e4b8cd30:
+	0	baseVersion	1	39
+	1	cachedVersion	1	39
+	2	baseParts	16	39
+	3	cachedParts	19	39
+upvalues (2) for 000001e8e4b8cd30:
+	0	_ENV	0	0
+	1	HotUpdateUtils	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:120,142> (36 instructions at 000001e8e4b8d750)
+0 params, 7 slots, 3 upvalues, 5 locals, 8 constants, 1 function
+	1	[121]	GETTABUP 	0 0 0	; _ENV "pcall"
+	2	[127]	CLOSURE  	1 0	; 000001e8e4b8cee0
+	3	[121]	CALL     	0 2 3	; 1 in 2 out
+	4	[128]	TEST     	0 0
+	5	[128]	JMP      	4	; to 10
+	6	[128]	EQK      	1 1 1	; nil
+	7	[128]	JMP      	2	; to 10
+	8	[128]	EQK      	1 2 0	; ""
+	9	[128]	JMP      	2	; to 12
+	10	[129]	LOADNIL  	2 0	; 1 out
+	11	[129]	RETURN1  	2
+	12	[132]	GETTABUP 	2 0 0	; _ENV "pcall"
+	13	[132]	GETTABUP 	3 2 3	; json "decode"
+	14	[132]	MOVE     	4 1
+	15	[132]	CALL     	2 3 3	; 2 in 2 out
+	16	[133]	TEST     	2 0
+	17	[133]	JMP      	5	; to 23
+	18	[133]	GETTABUP 	4 0 4	; _ENV "type"
+	19	[133]	MOVE     	5 3
+	20	[133]	CALL     	4 2 2	; 1 in 1 out
+	21	[133]	EQK      	4 5 1	; "table"
+	22	[133]	JMP      	2	; to 25
+	23	[134]	LOADNIL  	4 0	; 1 out
+	24	[134]	RETURN1  	4
+	25	[137]	GETFIELD 	4 3 6	; "completed_version"
+	26	[138]	GETTABUP 	5 0 4	; _ENV "type"
+	27	[138]	MOVE     	6 4
+	28	[138]	CALL     	5 2 2	; 1 in 1 out
+	29	[138]	EQK      	5 7 0	; "string"
+	30	[138]	JMP      	2	; to 33
+	31	[138]	EQK      	4 2 0	; ""
+	32	[138]	JMP      	2	; to 35
+	33	[139]	LOADNIL  	5 0	; 1 out
+	34	[139]	RETURN1  	5
+	35	[141]	RETURN1  	4
+	36	[142]	RETURN0  	
+constants (8) for 000001e8e4b8d750:
+	0	S	"pcall"
+	1	N	nil
+	2	S	""
+	3	S	"decode"
+	4	S	"type"
+	5	S	"table"
+	6	S	"completed_version"
+	7	S	"string"
+locals (5) for 000001e8e4b8d750:
+	0	ok	4	37
+	1	content	4	37
+	2	decodeOk	16	37
+	3	cache	16	37
+	4	completedVersion	26	37
+upvalues (3) for 000001e8e4b8d750:
+	0	_ENV	0	0
+	1	FAST_CHECK_CACHE_FILE	1	3
+	2	json	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:121,127> (15 instructions at 000001e8e4b8cee0)
+0 params, 5 slots, 2 upvalues, 1 local, 6 constants, 0 functions
+	1	[122]	GETTABUP 	0 0 0	; _ENV "UE"
+	2	[122]	GETFIELD 	0 0 1	; "UVersionUpdateExt"
+	3	[122]	GETFIELD 	0 0 2	; "Get"
+	4	[122]	CALL     	0 1 2	; 0 in 1 out
+	5	[123]	EQK      	0 3 0	; nil
+	6	[123]	JMP      	2	; to 9
+	7	[124]	LOADNIL  	1 0	; 1 out
+	8	[124]	RETURN1  	1
+	9	[126]	SELF     	1 0 4k	; "LoadCacheFile"
+	10	[126]	SELF     	3 0 5k	; "GetFastCheckCacheDir"
+	11	[126]	CALL     	3 2 2	; 1 in 1 out
+	12	[126]	GETUPVAL 	4 1	; FAST_CHECK_CACHE_FILE
+	13	[126]	TAILCALL 	1 4 0	; 3 in
+	14	[126]	RETURN   	1 0 0	; all out
+	15	[127]	RETURN0  	
+constants (6) for 000001e8e4b8cee0:
+	0	S	"UE"
+	1	S	"UVersionUpdateExt"
+	2	S	"Get"
+	3	N	nil
+	4	S	"LoadCacheFile"
+	5	S	"GetFastCheckCacheDir"
+locals (1) for 000001e8e4b8cee0:
+	0	versionExt	5	16
+upvalues (2) for 000001e8e4b8cee0:
+	0	_ENV	0	0
+	1	FAST_CHECK_CACHE_FILE	0	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:145,167> (49 instructions at 000001e8e4b8cb80)
+0 params, 5 slots, 2 upvalues, 2 locals, 11 constants, 0 functions
+	1	[146]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[146]	EQK      	0 1 1	; nil
+	3	[146]	JMP      	4	; to 8
+	4	[146]	GETTABUP 	0 0 0	; _ENV "_SP"
+	5	[146]	GETFIELD 	0 0 2	; "CPPUtil"
+	6	[146]	EQK      	0 1 0	; nil
+	7	[146]	JMP      	2	; to 10
+	8	[147]	LOADNIL  	0 0	; 1 out
+	9	[147]	RETURN1  	0
+	10	[150]	GETTABUP 	0 0 0	; _ENV "_SP"
+	11	[150]	GETFIELD 	0 0 3	; "IsEditor"
+	12	[150]	TEST     	0 1
+	13	[150]	JMP      	6	; to 20
+	14	[150]	GETTABUP 	0 0 0	; _ENV "_SP"
+	15	[150]	GETFIELD 	0 0 2	; "CPPUtil"
+	16	[150]	GETFIELD 	0 0 4	; "IsHotUpdate"
+	17	[150]	CALL     	0 1 2	; 0 in 1 out
+	18	[150]	TEST     	0 1
+	19	[150]	JMP      	5	; to 25
+	20	[151]	GETTABUP 	0 0 0	; _ENV "_SP"
+	21	[151]	GETFIELD 	0 0 2	; "CPPUtil"
+	22	[151]	GETFIELD 	0 0 5	; "GetLastestVersion"
+	23	[151]	TAILCALL 	0 1 0	; 0 in
+	24	[151]	RETURN   	0 0 0	; all out
+	25	[154]	GETTABUP 	0 1 6	; HotUpdateUtils "GetVersion"
+	26	[154]	CALL     	0 1 2	; 0 in 1 out
+	27	[155]	GETTABUP 	1 1 7	; HotUpdateUtils "GetFastCheckCompletedVersion"
+	28	[155]	CALL     	1 1 2	; 0 in 1 out
+	29	[157]	EQK      	1 1 1	; nil
+	30	[157]	JMP      	2	; to 33
+	31	[157]	EQK      	1 8 0	; ""
+	32	[157]	JMP      	1	; to 34
+	33	[158]	RETURN1  	0
+	34	[160]	GETTABUP 	2 1 9	; HotUpdateUtils "IsOverlayInstalled"
+	35	[160]	MOVE     	3 0
+	36	[160]	MOVE     	4 1
+	37	[160]	CALL     	2 3 2	; 2 in 1 out
+	38	[160]	TEST     	2 0
+	39	[160]	JMP      	1	; to 41
+	40	[161]	RETURN1  	0
+	41	[163]	GETTABUP 	2 1 10	; HotUpdateUtils "IsNewVersion"
+	42	[163]	MOVE     	3 0
+	43	[163]	MOVE     	4 1
+	44	[163]	CALL     	2 3 2	; 2 in 1 out
+	45	[163]	TEST     	2 0
+	46	[163]	JMP      	1	; to 48
+	47	[164]	RETURN1  	1
+	48	[166]	RETURN1  	0
+	49	[167]	RETURN0  	
+constants (11) for 000001e8e4b8cb80:
+	0	S	"_SP"
+	1	N	nil
+	2	S	"CPPUtil"
+	3	S	"IsEditor"
+	4	S	"IsHotUpdate"
+	5	S	"GetLastestVersion"
+	6	S	"GetVersion"
+	7	S	"GetFastCheckCompletedVersion"
+	8	S	""
+	9	S	"IsOverlayInstalled"
+	10	S	"IsNewVersion"
+locals (2) for 000001e8e4b8cb80:
+	0	baseVersion	27	50
+	1	cachedVersion	29	50
+upvalues (2) for 000001e8e4b8cb80:
+	0	_ENV	0	0
+	1	HotUpdateUtils	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:170,174> (9 instructions at 000001e8e4b8d5a0)
+0 params, 2 slots, 1 upvalue, 0 locals, 5 constants, 0 functions
+	1	[171]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[171]	GETFIELD 	0 0 1	; "IsEditor"
+	3	[171]	TEST     	0 1
+	4	[171]	JMP      	4	; to 9
+	5	[172]	GETTABUP 	0 0 2	; _ENV "UE"
+	6	[172]	GETFIELD 	0 0 3	; "USPVersionConfigManager"
+	7	[172]	GETFIELD 	0 0 4	; "Reload"
+	8	[172]	CALL     	0 1 1	; 0 in 0 out
+	9	[174]	RETURN0  	
+constants (5) for 000001e8e4b8d5a0:
+	0	S	"_SP"
+	1	S	"IsEditor"
+	2	S	"UE"
+	3	S	"USPVersionConfigManager"
+	4	S	"Reload"
+locals (0) for 000001e8e4b8d5a0:
+upvalues (1) for 000001e8e4b8d5a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:178,187> (21 instructions at 000001e8e4b8cdc0)
+2 params, 6 slots, 0 upvalues, 3 locals, 4 constants, 0 functions
+	1	[179]	TESTSET  	2 0 0
+	2	[179]	JMP      	1	; to 4
+	3	[179]	GETFIELD 	2 0 0	; "languageTag"
+	4	[180]	EQK      	2 1 0	; "SO"
+	5	[180]	JMP      	2	; to 8
+	6	[181]	LOADTRUE 	3
+	7	[181]	RETURN1  	3
+	8	[183]	TEST     	1 0
+	9	[183]	JMP      	9	; to 19
+	10	[183]	SELF     	3 1 2k	; "IsLanguageTag"
+	11	[183]	MOVE     	5 2
+	12	[183]	CALL     	3 3 2	; 2 in 1 out
+	13	[183]	TEST     	3 0
+	14	[183]	JMP      	4	; to 19
+	15	[184]	SELF     	3 1 3k	; "ShouldDownload"
+	16	[184]	MOVE     	5 2
+	17	[184]	TAILCALL 	3 3 0	; 2 in
+	18	[184]	RETURN   	3 0 0	; all out
+	19	[186]	LOADTRUE 	3
+	20	[186]	RETURN1  	3
+	21	[187]	RETURN0  	
+constants (4) for 000001e8e4b8cdc0:
+	0	S	"languageTag"
+	1	S	"SO"
+	2	S	"IsLanguageTag"
+	3	S	"ShouldDownload"
+locals (3) for 000001e8e4b8cdc0:
+	0	pakInfo	1	22
+	1	multiLanguage	1	22
+	2	languageTag	4	22
+upvalues (0) for 000001e8e4b8cdc0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:191,194> (13 instructions at 000001e8e4b8ce50)
+0 params, 4 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[192]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[192]	GETFIELD 	0 0 1	; "CPPUtil"
+	3	[192]	GETFIELD 	0 0 2	; "GetIniInfo"
+	4	[192]	LOADK    	1 3	; "DebugVersionUpdate.ini"
+	5	[192]	LOADK    	2 4	; "Settings"
+	6	[192]	LOADK    	3 5	; "Enable"
+	7	[192]	CALL     	0 4 2	; 3 in 1 out
+	8	[192]	EQK      	0 6 1	; "True"
+	9	[192]	JMP      	1	; to 11
+	10	[192]	LFALSESKIP	0
+	11	[192]	LOADTRUE 	0
+	12	[193]	RETURN1  	0
+	13	[194]	RETURN0  	
+constants (7) for 000001e8e4b8ce50:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"GetIniInfo"
+	3	S	"DebugVersionUpdate.ini"
+	4	S	"Settings"
+	5	S	"Enable"
+	6	S	"True"
+locals (1) for 000001e8e4b8ce50:
+	0	isDebugVerUpdate	12	14
+upvalues (1) for 000001e8e4b8ce50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:196,202> (14 instructions at 000001e8e4b8d090)
+0 params, 4 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[197]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[197]	GETFIELD 	0 0 1	; "CPPUtil"
+	3	[197]	GETFIELD 	0 0 2	; "GetIniInfo"
+	4	[197]	LOADK    	1 3	; "DebugVersionUpdate.ini"
+	5	[197]	LOADK    	2 4	; "Settings"
+	6	[197]	LOADK    	3 5	; "Version"
+	7	[197]	CALL     	0 4 2	; 3 in 1 out
+	8	[198]	EQK      	0 6 1	; nil
+	9	[198]	JMP      	2	; to 12
+	10	[198]	EQK      	0 7 0	; ""
+	11	[198]	JMP      	1	; to 13
+	12	[199]	LOADK    	0 8	; "1.07.21.0"
+	13	[201]	RETURN1  	0
+	14	[202]	RETURN0  	
+constants (9) for 000001e8e4b8d090:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"GetIniInfo"
+	3	S	"DebugVersionUpdate.ini"
+	4	S	"Settings"
+	5	S	"Version"
+	6	N	nil
+	7	S	""
+	8	S	"1.07.21.0"
+locals (1) for 000001e8e4b8d090:
+	0	version	8	15
+upvalues (1) for 000001e8e4b8d090:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:204,210> (14 instructions at 000001e8e4b8d120)
+0 params, 4 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[205]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[205]	GETFIELD 	0 0 1	; "CPPUtil"
+	3	[205]	GETFIELD 	0 0 2	; "GetIniInfo"
+	4	[205]	LOADK    	1 3	; "DebugVersionUpdate.ini"
+	5	[205]	LOADK    	2 4	; "Settings"
+	6	[205]	LOADK    	3 5	; "Plat"
+	7	[205]	CALL     	0 4 2	; 3 in 1 out
+	8	[206]	EQK      	0 6 1	; nil
+	9	[206]	JMP      	2	; to 12
+	10	[206]	EQK      	0 7 0	; ""
+	11	[206]	JMP      	1	; to 13
+	12	[207]	LOADK    	0 8	; "Win64"
+	13	[209]	RETURN1  	0
+	14	[210]	RETURN0  	
+constants (9) for 000001e8e4b8d120:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"GetIniInfo"
+	3	S	"DebugVersionUpdate.ini"
+	4	S	"Settings"
+	5	S	"Plat"
+	6	N	nil
+	7	S	""
+	8	S	"Win64"
+locals (1) for 000001e8e4b8d120:
+	0	plat	8	15
+upvalues (1) for 000001e8e4b8d120:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:212,218> (14 instructions at 000001e8e4b8caf0)
+0 params, 4 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[213]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[213]	GETFIELD 	0 0 1	; "CPPUtil"
+	3	[213]	GETFIELD 	0 0 2	; "GetIniInfo"
+	4	[213]	LOADK    	1 3	; "DebugVersionUpdate.ini"
+	5	[213]	LOADK    	2 4	; "Settings"
+	6	[213]	LOADK    	3 5	; "Region"
+	7	[213]	CALL     	0 4 2	; 3 in 1 out
+	8	[214]	EQK      	0 6 1	; nil
+	9	[214]	JMP      	2	; to 12
+	10	[214]	EQK      	0 7 0	; ""
+	11	[214]	JMP      	1	; to 13
+	12	[215]	LOADK    	0 8	; "Beta"
+	13	[217]	RETURN1  	0
+	14	[218]	RETURN0  	
+constants (9) for 000001e8e4b8caf0:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"GetIniInfo"
+	3	S	"DebugVersionUpdate.ini"
+	4	S	"Settings"
+	5	S	"Region"
+	6	N	nil
+	7	S	""
+	8	S	"Beta"
+locals (1) for 000001e8e4b8caf0:
+	0	region	8	15
+upvalues (1) for 000001e8e4b8caf0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:220,226> (14 instructions at 000001e8e4b8d1b0)
+0 params, 4 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[221]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[221]	GETFIELD 	0 0 1	; "CPPUtil"
+	3	[221]	GETFIELD 	0 0 2	; "GetIniInfo"
+	4	[221]	LOADK    	1 3	; "DebugVersionUpdate.ini"
+	5	[221]	LOADK    	2 4	; "Settings"
+	6	[221]	LOADK    	3 5	; "Env"
+	7	[221]	CALL     	0 4 2	; 3 in 1 out
+	8	[222]	EQK      	0 6 1	; nil
+	9	[222]	JMP      	2	; to 12
+	10	[222]	EQK      	0 7 0	; ""
+	11	[222]	JMP      	1	; to 13
+	12	[223]	LOADK    	0 8	; "Test"
+	13	[225]	RETURN1  	0
+	14	[226]	RETURN0  	
+constants (9) for 000001e8e4b8d1b0:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"GetIniInfo"
+	3	S	"DebugVersionUpdate.ini"
+	4	S	"Settings"
+	5	S	"Env"
+	6	N	nil
+	7	S	""
+	8	S	"Test"
+locals (1) for 000001e8e4b8d1b0:
+	0	env	8	15
+upvalues (1) for 000001e8e4b8d1b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:230,236> (14 instructions at 000001e8e4b8cf70)
+0 params, 5 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[231]	LOADTRUE 	0
+	2	[233]	GETTABUP 	1 0 0	; _ENV "_SP"
+	3	[233]	GETFIELD 	1 1 1	; "CPPUtil"
+	4	[233]	GETFIELD 	1 1 2	; "GetIniInfo"
+	5	[233]	LOADK    	2 3	; "DefaultEngine.ini"
+	6	[233]	LOADK    	3 4	; "/Script/Engine.RendererSettings"
+	7	[233]	LOADK    	4 5	; "r.ManuallyPrecompilePSO"
+	8	[233]	CALL     	1 4 2	; 3 in 1 out
+	9	[234]	EQK      	1 6 0	; "False"
+	10	[234]	JMP      	1	; to 12
+	11	[234]	LFALSESKIP	0
+	12	[234]	LOADTRUE 	0
+	13	[235]	RETURN1  	0
+	14	[236]	RETURN0  	
+constants (7) for 000001e8e4b8cf70:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"GetIniInfo"
+	3	S	"DefaultEngine.ini"
+	4	S	"/Script/Engine.RendererSettings"
+	5	S	"r.ManuallyPrecompilePSO"
+	6	S	"False"
+locals (2) for 000001e8e4b8cf70:
+	0	res	2	15
+	1	config	9	15
+upvalues (1) for 000001e8e4b8cf70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:255,294> (159 instructions at 000001e8e4b8d630)
+6 params, 16 slots, 3 upvalues, 9 locals, 43 constants, 0 functions
+	1	[256]	NEWTABLE 	6 0 0	; 0
+	2	[256]	EXTRAARG 	0
+	3	[257]	GETTABUP 	7 0 0	; _ENV "table"
+	4	[257]	GETFIELD 	7 7 1	; "insert"
+	5	[257]	MOVE     	8 6
+	6	[257]	MOVE     	9 0
+	7	[257]	CALL     	7 3 1	; 2 in 0 out
+	8	[258]	GETTABUP 	7 0 0	; _ENV "table"
+	9	[258]	GETFIELD 	7 7 1	; "insert"
+	10	[258]	MOVE     	8 6
+	11	[258]	LOADK    	9 2	; "/queryversionres"
+	12	[258]	CALL     	7 3 1	; 2 in 0 out
+	13	[259]	GETTABUP 	7 0 0	; _ENV "table"
+	14	[259]	GETFIELD 	7 7 1	; "insert"
+	15	[259]	MOVE     	8 6
+	16	[259]	LOADK    	9 3	; "?ver="
+	17	[259]	MOVE     	10 1
+	18	[259]	CONCAT   	9 2
+	19	[259]	CALL     	7 3 1	; 2 in 0 out
+	20	[260]	GETTABUP 	7 0 0	; _ENV "table"
+	21	[260]	GETFIELD 	7 7 1	; "insert"
+	22	[260]	MOVE     	8 6
+	23	[260]	LOADK    	9 4	; "&env="
+	24	[260]	MOVE     	10 2
+	25	[260]	CONCAT   	9 2
+	26	[260]	CALL     	7 3 1	; 2 in 0 out
+	27	[261]	GETTABUP 	7 0 0	; _ENV "table"
+	28	[261]	GETFIELD 	7 7 1	; "insert"
+	29	[261]	MOVE     	8 6
+	30	[261]	LOADK    	9 5	; "&plat="
+	31	[261]	MOVE     	10 3
+	32	[261]	CONCAT   	9 2
+	33	[261]	CALL     	7 3 1	; 2 in 0 out
+	34	[262]	GETTABUP 	7 0 0	; _ENV "table"
+	35	[262]	GETFIELD 	7 7 1	; "insert"
+	36	[262]	MOVE     	8 6
+	37	[262]	LOADK    	9 6	; "&region="
+	38	[262]	MOVE     	10 4
+	39	[262]	CONCAT   	9 2
+	40	[262]	CALL     	7 3 1	; 2 in 0 out
+	41	[263]	GETTABUP 	7 1 7	; json "decode"
+	42	[263]	GETTABUP 	8 0 8	; _ENV "UE"
+	43	[263]	GETFIELD 	8 8 9	; "FTrackLibrary"
+	44	[263]	GETFIELD 	8 8 10	; "GetCommonInfo"
+	45	[263]	CALL     	8 1 0	; 0 in all out
+	46	[263]	CALL     	7 0 2	; all in 1 out
+	47	[264]	GETTABUP 	8 0 11	; _ENV "type"
+	48	[264]	MOVE     	9 7
+	49	[264]	CALL     	8 2 2	; 1 in 1 out
+	50	[264]	EQK      	8 0 0	; "table"
+	51	[264]	JMP      	8	; to 60
+	52	[264]	GETTABUP 	8 0 11	; _ENV "type"
+	53	[264]	GETFIELD 	9 7 12	; "user_platform"
+	54	[264]	CALL     	8 2 2	; 1 in 1 out
+	55	[264]	EQK      	8 13 0	; "string"
+	56	[264]	JMP      	3	; to 60
+	57	[264]	GETFIELD 	8 7 12	; "user_platform"
+	58	[264]	EQK      	8 14 0	; ""
+	59	[264]	JMP      	3	; to 63
+	60	[265]	LOADNIL  	8 0	; 1 out
+	61	[265]	LOADK    	9 15	; "Failed to read SDK common_info.user_platform"
+	62	[265]	RETURN   	8 3 0	; 2 out
+	63	[267]	GETTABUP 	8 0 0	; _ENV "table"
+	64	[267]	GETFIELD 	8 8 1	; "insert"
+	65	[267]	MOVE     	9 6
+	66	[267]	LOADK    	10 16	; "&platform="
+	67	[267]	GETFIELD 	11 7 12	; "user_platform"
+	68	[267]	CONCAT   	10 2
+	69	[267]	CALL     	8 3 1	; 2 in 0 out
+	70	[268]	EQK      	5 17 0	; true
+	71	[268]	JMP      	5	; to 77
+	72	[269]	GETTABUP 	8 0 0	; _ENV "table"
+	73	[269]	GETFIELD 	8 8 1	; "insert"
+	74	[269]	MOVE     	9 6
+	75	[269]	LOADK    	10 18	; "&preDownload=1"
+	76	[269]	CALL     	8 3 1	; 2 in 0 out
+	77	[272]	GETTABUP 	8 0 0	; _ENV "table"
+	78	[272]	GETFIELD 	8 8 1	; "insert"
+	79	[272]	MOVE     	9 6
+	80	[272]	LOADK    	10 19	; "&udid="
+	81	[272]	GETTABUP 	11 0 20	; _ENV "_SP"
+	82	[272]	GETFIELD 	11 11 21	; "TrackSystem"
+	83	[272]	SELF     	11 11 22k	; "GetDeviceUdid"
+	84	[272]	CALL     	11 2 2	; 1 in 1 out
+	85	[272]	CONCAT   	10 2
+	86	[272]	CALL     	8 3 1	; 2 in 0 out
+	87	[279]	GETTABUP 	8 0 20	; _ENV "_SP"
+	88	[279]	GETFIELD 	8 8 23	; "GEnv"
+	89	[279]	GETFIELD 	8 8 24	; "AuthRequired"
+	90	[279]	TEST     	8 0
+	91	[279]	JMP      	55	; to 147
+	92	[280]	GETTABUP 	8 0 20	; _ENV "_SP"
+	93	[280]	GETFIELD 	8 8 25	; "VersionUpdateManager"
+	94	[280]	GETFIELD 	8 8 26	; "AuthenticInfo"
+	95	[281]	GETTABUP 	9 0 0	; _ENV "table"
+	96	[281]	GETFIELD 	9 9 1	; "insert"
+	97	[281]	MOVE     	10 6
+	98	[281]	LOADK    	11 27	; "&app_id="
+	99	[281]	GETFIELD 	12 8 28	; "AppID"
+	100	[281]	CONCAT   	11 2
+	101	[281]	CALL     	9 3 1	; 2 in 0 out
+	102	[282]	GETTABUP 	9 0 0	; _ENV "table"
+	103	[282]	GETFIELD 	9 9 1	; "insert"
+	104	[282]	MOVE     	10 6
+	105	[282]	LOADK    	11 29	; "&channel_name="
+	106	[282]	GETFIELD 	12 8 30	; "ChannelName"
+	107	[282]	CONCAT   	11 2
+	108	[282]	CALL     	9 3 1	; 2 in 0 out
+	109	[283]	GETTABUP 	9 0 0	; _ENV "table"
+	110	[283]	GETFIELD 	9 9 1	; "insert"
+	111	[283]	MOVE     	10 6
+	112	[283]	LOADK    	11 31	; "&channel_token="
+	113	[283]	GETTABUP 	12 0 13	; _ENV "string"
+	114	[283]	GETFIELD 	12 12 32	; "gsub"
+	115	[283]	GETFIELD 	13 8 33	; "ChannelToken"
+	116	[283]	LOADK    	14 34	; "%+"
+	117	[283]	LOADK    	15 35	; "%%2B"
+	118	[283]	CALL     	12 4 2	; 3 in 1 out
+	119	[283]	CONCAT   	11 2
+	120	[283]	CALL     	9 3 1	; 2 in 0 out
+	121	[284]	GETTABUP 	9 0 0	; _ENV "table"
+	122	[284]	GETFIELD 	9 9 1	; "insert"
+	123	[284]	MOVE     	10 6
+	124	[284]	LOADK    	11 36	; "&hei_token="
+	125	[284]	GETTABUP 	12 0 13	; _ENV "string"
+	126	[284]	GETFIELD 	12 12 32	; "gsub"
+	127	[284]	GETFIELD 	13 8 37	; "HeiToken"
+	128	[284]	LOADK    	14 34	; "%+"
+	129	[284]	LOADK    	15 35	; "%%2B"
+	130	[284]	CALL     	12 4 2	; 3 in 1 out
+	131	[284]	CONCAT   	11 2
+	132	[284]	CALL     	9 3 1	; 2 in 0 out
+	133	[285]	GETFIELD 	9 8 38	; "Version"
+	134	[285]	EQK      	9 39 1	; nil
+	135	[285]	JMP      	18	; to 154
+	136	[285]	GETFIELD 	9 8 38	; "Version"
+	137	[285]	EQK      	9 14 1	; ""
+	138	[285]	JMP      	15	; to 154
+	139	[286]	GETTABUP 	9 0 0	; _ENV "table"
+	140	[286]	GETFIELD 	9 9 1	; "insert"
+	141	[286]	MOVE     	10 6
+	142	[286]	LOADK    	11 40	; "&auth_ver="
+	143	[286]	GETFIELD 	12 8 38	; "Version"
+	144	[286]	CONCAT   	11 2
+	145	[286]	CALL     	9 3 1	; 2 in 0 out
+	146	[287]	JMP      	7	; to 154
+	147	[290]	GETTABUP 	8 0 0	; _ENV "table"
+	148	[290]	GETFIELD 	8 8 1	; "insert"
+	149	[290]	MOVE     	9 6
+	150	[290]	LOADK    	10 41	; "&uuid="
+	151	[290]	GETUPVAL 	11 2	; NON_AUTH_UUID
+	152	[290]	CONCAT   	10 2
+	153	[290]	CALL     	8 3 1	; 2 in 0 out
+	154	[293]	GETTABUP 	8 0 0	; _ENV "table"
+	155	[293]	GETFIELD 	8 8 42	; "concat"
+	156	[293]	MOVE     	9 6
+	157	[293]	TAILCALL 	8 2 0	; 1 in
+	158	[293]	RETURN   	8 0 0	; all out
+	159	[294]	RETURN0  	
+constants (43) for 000001e8e4b8d630:
+	0	S	"table"
+	1	S	"insert"
+	2	S	"/queryversionres"
+	3	S	"?ver="
+	4	S	"&env="
+	5	S	"&plat="
+	6	S	"&region="
+	7	S	"decode"
+	8	S	"UE"
+	9	S	"FTrackLibrary"
+	10	S	"GetCommonInfo"
+	11	S	"type"
+	12	S	"user_platform"
+	13	S	"string"
+	14	S	""
+	15	S	"Failed to read SDK common_info.user_platform"
+	16	S	"&platform="
+	17	B	true
+	18	S	"&preDownload=1"
+	19	S	"&udid="
+	20	S	"_SP"
+	21	S	"TrackSystem"
+	22	S	"GetDeviceUdid"
+	23	S	"GEnv"
+	24	S	"AuthRequired"
+	25	S	"VersionUpdateManager"
+	26	S	"AuthenticInfo"
+	27	S	"&app_id="
+	28	S	"AppID"
+	29	S	"&channel_name="
+	30	S	"ChannelName"
+	31	S	"&channel_token="
+	32	S	"gsub"
+	33	S	"ChannelToken"
+	34	S	"%+"
+	35	S	"%%2B"
+	36	S	"&hei_token="
+	37	S	"HeiToken"
+	38	S	"Version"
+	39	N	nil
+	40	S	"&auth_ver="
+	41	S	"&uuid="
+	42	S	"concat"
+locals (9) for 000001e8e4b8d630:
+	0	hotUpdateUrl	1	160
+	1	version	1	160
+	2	env	1	160
+	3	plat	1	160
+	4	region	1	160
+	5	preDownload	1	160
+	6	url_list	3	160
+	7	commonInfo	47	160
+	8	auth	95	146
+upvalues (3) for 000001e8e4b8d630:
+	0	_ENV	0	0
+	1	json	1	1
+	2	NON_AUTH_UUID	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:302,346> (202 instructions at 000001e8e4b8d240)
+1 param, 17 slots, 2 upvalues, 13 locals, 36 constants, 0 functions
+	1	[303]	GETTABUP 	1 0 0	; _ENV "type"
+	2	[303]	MOVE     	2 0
+	3	[303]	CALL     	1 2 2	; 1 in 1 out
+	4	[303]	EQK      	1 1 1	; "table"
+	5	[303]	JMP      	2	; to 8
+	6	[304]	LOADK    	1 2	; "<unparsable>"
+	7	[304]	RETURN   	1 2 0	; 1 out
+	8	[307]	NEWTABLE 	1 0 0	; 0
+	9	[307]	EXTRAARG 	0
+	10	[308]	GETTABUP 	2 0 1	; _ENV "table"
+	11	[308]	GETFIELD 	2 2 3	; "insert"
+	12	[308]	MOVE     	3 1
+	13	[308]	LOADK    	4 4	; "ReqResult="
+	14	[308]	GETTABUP 	5 0 5	; _ENV "tostring"
+	15	[308]	GETFIELD 	6 0 6	; "ReqResult"
+	16	[308]	CALL     	5 2 2	; 1 in 1 out
+	17	[308]	CONCAT   	4 2
+	18	[308]	CALL     	2 3 1	; 2 in 0 out
+	19	[309]	GETTABUP 	2 0 1	; _ENV "table"
+	20	[309]	GETFIELD 	2 2 3	; "insert"
+	21	[309]	MOVE     	3 1
+	22	[309]	LOADK    	4 7	; "ErrorCode="
+	23	[309]	GETTABUP 	5 0 5	; _ENV "tostring"
+	24	[309]	GETFIELD 	6 0 8	; "ErrorCode"
+	25	[309]	CALL     	5 2 2	; 1 in 1 out
+	26	[309]	CONCAT   	4 2
+	27	[309]	CALL     	2 3 1	; 2 in 0 out
+	28	[310]	GETTABUP 	2 0 0	; _ENV "type"
+	29	[310]	GETFIELD 	3 0 9	; "Ext"
+	30	[310]	CALL     	2 2 2	; 1 in 1 out
+	31	[310]	EQK      	2 10 0	; "string"
+	32	[310]	JMP      	10	; to 43
+	33	[311]	GETTABUP 	2 0 1	; _ENV "table"
+	34	[311]	GETFIELD 	2 2 3	; "insert"
+	35	[311]	MOVE     	3 1
+	36	[311]	LOADK    	4 11	; "Ext="
+	37	[311]	GETTABUP 	5 1 12	; json "encode"
+	38	[311]	GETFIELD 	6 0 9	; "Ext"
+	39	[311]	CALL     	5 2 2	; 1 in 1 out
+	40	[311]	CONCAT   	4 2
+	41	[311]	CALL     	2 3 1	; 2 in 0 out
+	42	[311]	JMP      	13	; to 56
+	43	[312]	GETFIELD 	2 0 9	; "Ext"
+	44	[312]	EQK      	2 13 1	; nil
+	45	[312]	JMP      	10	; to 56
+	46	[313]	GETTABUP 	2 0 1	; _ENV "table"
+	47	[313]	GETFIELD 	2 2 3	; "insert"
+	48	[313]	MOVE     	3 1
+	49	[313]	LOADK    	4 14	; "Ext=<invalid:"
+	50	[313]	GETTABUP 	5 0 0	; _ENV "type"
+	51	[313]	GETFIELD 	6 0 9	; "Ext"
+	52	[313]	CALL     	5 2 2	; 1 in 1 out
+	53	[313]	LOADK    	6 15	; ">"
+	54	[313]	CONCAT   	4 3
+	55	[313]	CALL     	2 3 1	; 2 in 0 out
+	56	[316]	GETFIELD 	2 0 16	; "Data"
+	57	[317]	GETTABUP 	3 0 0	; _ENV "type"
+	58	[317]	MOVE     	4 2
+	59	[317]	CALL     	3 2 2	; 1 in 1 out
+	60	[317]	EQK      	3 1 1	; "table"
+	61	[317]	JMP      	11	; to 73
+	62	[318]	GETTABUP 	3 0 1	; _ENV "table"
+	63	[318]	GETFIELD 	3 3 3	; "insert"
+	64	[318]	MOVE     	4 1
+	65	[318]	LOADK    	5 17	; "Data=absent"
+	66	[318]	CALL     	3 3 1	; 2 in 0 out
+	67	[319]	GETTABUP 	3 0 1	; _ENV "table"
+	68	[319]	GETFIELD 	3 3 18	; "concat"
+	69	[319]	MOVE     	4 1
+	70	[319]	LOADK    	5 19	; " "
+	71	[319]	TAILCALL 	3 3 0	; 2 in
+	72	[319]	RETURN   	3 0 0	; all out
+	73	[321]	GETTABUP 	3 0 1	; _ENV "table"
+	74	[321]	GETFIELD 	3 3 3	; "insert"
+	75	[321]	MOVE     	4 1
+	76	[321]	LOADK    	5 20	; "DataNum="
+	77	[321]	GETTABUP 	6 0 5	; _ENV "tostring"
+	78	[321]	LEN      	7 2
+	79	[321]	CALL     	6 2 2	; 1 in 1 out
+	80	[321]	CONCAT   	5 2
+	81	[321]	CALL     	3 3 1	; 2 in 0 out
+	82	[323]	GETI     	3 2 1
+	83	[324]	GETTABUP 	4 0 0	; _ENV "type"
+	84	[324]	MOVE     	5 3
+	85	[324]	CALL     	4 2 2	; 1 in 1 out
+	86	[324]	EQK      	4 1 1	; "table"
+	87	[324]	JMP      	11	; to 99
+	88	[325]	GETTABUP 	4 0 1	; _ENV "table"
+	89	[325]	GETFIELD 	4 4 3	; "insert"
+	90	[325]	MOVE     	5 1
+	91	[325]	LOADK    	6 21	; "Data[1]=invalid"
+	92	[325]	CALL     	4 3 1	; 2 in 0 out
+	93	[326]	GETTABUP 	4 0 1	; _ENV "table"
+	94	[326]	GETFIELD 	4 4 18	; "concat"
+	95	[326]	MOVE     	5 1
+	96	[326]	LOADK    	6 19	; " "
+	97	[326]	TAILCALL 	4 3 0	; 2 in
+	98	[326]	RETURN   	4 0 0	; all out
+	99	[328]	GETTABUP 	4 0 1	; _ENV "table"
+	100	[328]	GETFIELD 	4 4 3	; "insert"
+	101	[328]	MOVE     	5 1
+	102	[328]	LOADK    	6 22	; "ver="
+	103	[328]	GETTABUP 	7 0 5	; _ENV "tostring"
+	104	[328]	GETFIELD 	8 3 23	; "ver"
+	105	[328]	CALL     	7 2 2	; 1 in 1 out
+	106	[328]	CONCAT   	6 2
+	107	[328]	CALL     	4 3 1	; 2 in 0 out
+	108	[329]	GETTABUP 	4 0 1	; _ENV "table"
+	109	[329]	GETFIELD 	4 4 3	; "insert"
+	110	[329]	MOVE     	5 1
+	111	[329]	LOADK    	6 24	; "fileinfo="
+	112	[329]	GETTABUP 	7 0 5	; _ENV "tostring"
+	113	[329]	GETTABUP 	8 0 0	; _ENV "type"
+	114	[329]	GETFIELD 	9 3 25	; "fileinfo"
+	115	[329]	CALL     	8 2 2	; 1 in 1 out
+	116	[329]	EQK      	8 1 0	; "table"
+	117	[329]	JMP      	4	; to 122
+	118	[329]	GETFIELD 	8 3 25	; "fileinfo"
+	119	[329]	LEN      	8 8
+	120	[329]	TEST     	8 1
+	121	[329]	JMP      	1	; to 123
+	122	[329]	LOADI    	8 0
+	123	[329]	CALL     	7 2 2	; 1 in 1 out
+	124	[329]	CONCAT   	6 2
+	125	[329]	CALL     	4 3 1	; 2 in 0 out
+	126	[331]	GETFIELD 	4 3 26	; "keyDict"
+	127	[332]	GETTABUP 	5 0 0	; _ENV "type"
+	128	[332]	MOVE     	6 4
+	129	[332]	CALL     	5 2 2	; 1 in 1 out
+	130	[332]	EQK      	5 1 1	; "table"
+	131	[332]	JMP      	11	; to 143
+	132	[333]	GETTABUP 	5 0 1	; _ENV "table"
+	133	[333]	GETFIELD 	5 5 3	; "insert"
+	134	[333]	MOVE     	6 1
+	135	[333]	LOADK    	7 27	; "keyDict=absent"
+	136	[333]	CALL     	5 3 1	; 2 in 0 out
+	137	[334]	GETTABUP 	5 0 1	; _ENV "table"
+	138	[334]	GETFIELD 	5 5 18	; "concat"
+	139	[334]	MOVE     	6 1
+	140	[334]	LOADK    	7 19	; " "
+	141	[334]	TAILCALL 	5 3 0	; 2 in
+	142	[334]	RETURN   	5 0 0	; all out
+	143	[337]	NEWTABLE 	5 0 0	; 0
+	144	[337]	EXTRAARG 	0
+	145	[338]	GETTABUP 	6 0 28	; _ENV "ipairs"
+	146	[338]	MOVE     	7 4
+	147	[338]	CALL     	6 2 5	; 1 in 4 out
+	148	[338]	TFORPREP 	6 23	; to 172
+	149	[339]	GETTABUP 	12 0 0	; _ENV "type"
+	150	[339]	MOVE     	13 11
+	151	[339]	CALL     	12 2 2	; 1 in 1 out
+	152	[339]	EQK      	12 1 0	; "table"
+	153	[339]	JMP      	3	; to 157
+	154	[339]	GETFIELD 	12 11 29	; "GUID"
+	155	[339]	TEST     	12 1
+	156	[339]	JMP      	1	; to 158
+	157	[339]	LOADNIL  	12 0	; 1 out
+	158	[340]	GETTABUP 	13 0 1	; _ENV "table"
+	159	[340]	GETFIELD 	13 13 3	; "insert"
+	160	[340]	MOVE     	14 5
+	161	[340]	EQK      	12 13 1	; nil
+	162	[340]	JMP      	7	; to 170
+	163	[340]	EQK      	12 30 1	; ""
+	164	[340]	JMP      	5	; to 170
+	165	[340]	GETTABUP 	15 0 5	; _ENV "tostring"
+	166	[340]	MOVE     	16 12
+	167	[340]	CALL     	15 2 2	; 1 in 1 out
+	168	[340]	TEST     	15 1
+	169	[340]	JMP      	1	; to 171
+	170	[340]	LOADK    	15 31	; "<none>"
+	171	[340]	CALL     	13 3 1	; 2 in 0 out
+	172	[338]	TFORCALL 	6 2
+	173	[338]	TFORLOOP 	6 25	; to 149
+	174	[341]	CLOSE    	6
+	175	[342]	GETTABUP 	6 0 1	; _ENV "table"
+	176	[342]	GETFIELD 	6 6 3	; "insert"
+	177	[342]	MOVE     	7 1
+	178	[342]	LOADK    	8 32	; "keyDict="
+	179	[342]	GETTABUP 	9 0 5	; _ENV "tostring"
+	180	[342]	LEN      	10 4
+	181	[342]	CALL     	9 2 2	; 1 in 1 out
+	182	[342]	CONCAT   	8 2
+	183	[342]	CALL     	6 3 1	; 2 in 0 out
+	184	[343]	GETTABUP 	6 0 1	; _ENV "table"
+	185	[343]	GETFIELD 	6 6 3	; "insert"
+	186	[343]	MOVE     	7 1
+	187	[343]	LOADK    	8 33	; "guids=["
+	188	[343]	GETTABUP 	9 0 1	; _ENV "table"
+	189	[343]	GETFIELD 	9 9 18	; "concat"
+	190	[343]	MOVE     	10 5
+	191	[343]	LOADK    	11 34	; ","
+	192	[343]	CALL     	9 3 2	; 2 in 1 out
+	193	[343]	LOADK    	10 35	; "]"
+	194	[343]	CONCAT   	8 3
+	195	[343]	CALL     	6 3 1	; 2 in 0 out
+	196	[345]	GETTABUP 	6 0 1	; _ENV "table"
+	197	[345]	GETFIELD 	6 6 18	; "concat"
+	198	[345]	MOVE     	7 1
+	199	[345]	LOADK    	8 19	; " "
+	200	[345]	TAILCALL 	6 3 0	; 2 in
+	201	[345]	RETURN   	6 0 0	; all out
+	202	[346]	RETURN   	6 1 0	; 0 out
+constants (36) for 000001e8e4b8d240:
+	0	S	"type"
+	1	S	"table"
+	2	S	"<unparsable>"
+	3	S	"insert"
+	4	S	"ReqResult="
+	5	S	"tostring"
+	6	S	"ReqResult"
+	7	S	"ErrorCode="
+	8	S	"ErrorCode"
+	9	S	"Ext"
+	10	S	"string"
+	11	S	"Ext="
+	12	S	"encode"
+	13	N	nil
+	14	S	"Ext=<invalid:"
+	15	S	">"
+	16	S	"Data"
+	17	S	"Data=absent"
+	18	S	"concat"
+	19	S	" "
+	20	S	"DataNum="
+	21	S	"Data[1]=invalid"
+	22	S	"ver="
+	23	S	"ver"
+	24	S	"fileinfo="
+	25	S	"fileinfo"
+	26	S	"keyDict"
+	27	S	"keyDict=absent"
+	28	S	"ipairs"
+	29	S	"GUID"
+	30	S	""
+	31	S	"<none>"
+	32	S	"keyDict="
+	33	S	"guids=["
+	34	S	","
+	35	S	"]"
+locals (13) for 000001e8e4b8d240:
+	0	data	1	203
+	1	parts	10	203
+	2	dataList	57	203
+	3	first	83	203
+	4	keyList	127	203
+	5	guids	145	203
+	6	(for state)	148	174
+	7	(for state)	148	174
+	8	(for state)	148	174
+	9	(for state)	148	174
+	10	_	149	172
+	11	entry	149	172
+	12	guid	158	172
+upvalues (2) for 000001e8e4b8d240:
+	0	_ENV	0	0
+	1	json	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:351,353> (13 instructions at 000001e8e4b8cc10)
+1 param, 4 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[352]	GETTABUP 	1 0 0	; _ENV "math"
+	2	[352]	GETFIELD 	1 1 1	; "floor"
+	3	[352]	GETTABUP 	2 0 2	; _ENV "tonumber"
+	4	[352]	MOVE     	3 0
+	5	[352]	CALL     	2 2 2	; 1 in 1 out
+	6	[352]	TEST     	2 1
+	7	[352]	JMP      	1	; to 9
+	8	[352]	LOADI    	2 0
+	9	[352]	DIVK     	2 2 3	; 1048576
+	10	[352]	MMBINK   	2 3 11 0	; __div 1048576
+	11	[352]	TAILCALL 	1 2 0	; 1 in
+	12	[352]	RETURN   	1 0 0	; all out
+	13	[353]	RETURN0  	
+constants (4) for 000001e8e4b8cc10:
+	0	S	"math"
+	1	S	"floor"
+	2	S	"tonumber"
+	3	I	1048576
+locals (1) for 000001e8e4b8cc10:
+	0	bytes	1	14
+upvalues (1) for 000001e8e4b8cc10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateUtils.lua:355,357> (13 instructions at 000001e8e4b8ca60)
+1 param, 4 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[356]	GETTABUP 	1 0 0	; _ENV "math"
+	2	[356]	GETFIELD 	1 1 1	; "floor"
+	3	[356]	GETTABUP 	2 0 2	; _ENV "tonumber"
+	4	[356]	MOVE     	3 0
+	5	[356]	CALL     	2 2 2	; 1 in 1 out
+	6	[356]	TEST     	2 1
+	7	[356]	JMP      	1	; to 9
+	8	[356]	LOADI    	2 0
+	9	[356]	DIVK     	2 2 3	; 1024
+	10	[356]	MMBINK   	2 3 11 0	; __div 1024
+	11	[356]	TAILCALL 	1 2 0	; 1 in
+	12	[356]	RETURN   	1 0 0	; all out
+	13	[357]	RETURN0  	
+constants (4) for 000001e8e4b8ca60:
+	0	S	"math"
+	1	S	"floor"
+	2	S	"tonumber"
+	3	I	1024
+locals (1) for 000001e8e4b8ca60:
+	0	bytes	1	14
+upvalues (1) for 000001e8e4b8ca60:
+	0	_ENV	0	0

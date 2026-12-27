@@ -1,0 +1,284 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_FlowAbort_System.lua:0,0> (25 instructions at 00000249644a62d0)
+0+ params, 2 slots, 1 upvalue, 1 local, 15 constants, 5 functions
+	1	[1]	VARARGPREP	0
+	2	[4]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[4]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[4]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[4]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[4]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[4]	GETFIELD 	1 1 4	; "SubModuleSystemBase"
+	8	[4]	CALL     	0 2 2	; 1 in 1 out
+	9	[8]	NEWTABLE 	1 2 0	; 0
+	10	[8]	EXTRAARG 	0
+	11	[10]	SETFIELD 	1 6 7k	; "Abort" "abort"
+	12	[12]	SETFIELD 	1 8 9k	; "Quit" "quit"
+	13	[13]	SETFIELD 	0 5 1	; "ResetReason"
+	14	[25]	CLOSURE  	1 0	; 00000249644a7780
+	15	[17]	SETFIELD 	0 10 1	; "OnConstruct"
+	16	[73]	CLOSURE  	1 1	; 00000249644a7880
+	17	[37]	SETFIELD 	0 11 1	; "Terminate"
+	18	[84]	CLOSURE  	1 2	; 00000249644a8650
+	19	[78]	SETFIELD 	0 12 1	; "ResetParticipants"
+	20	[89]	CLOSURE  	1 3	; 00000249644a9010
+	21	[87]	SETFIELD 	0 13 1	; "RegisterResetHandler"
+	22	[93]	CLOSURE  	1 4	; 00000249644a90a0
+	23	[91]	SETFIELD 	0 14 1	; "UnregisterResetHandler"
+	24	[97]	RETURN   	0 2 1	; 1 out
+	25	[97]	RETURN   	1 1 1	; 0 out
+constants (15) for 00000249644a62d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleSystemBase"
+	5	S	"ResetReason"
+	6	S	"Abort"
+	7	S	"abort"
+	8	S	"Quit"
+	9	S	"quit"
+	10	S	"OnConstruct"
+	11	S	"Terminate"
+	12	S	"ResetParticipants"
+	13	S	"RegisterResetHandler"
+	14	S	"UnregisterResetHandler"
+locals (1) for 00000249644a62d0:
+	0	s_Login_FlowAbort_System	9	26
+upvalues (1) for 00000249644a62d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_FlowAbort_System.lua:17,25> (7 instructions at 00000249644a7780)
+2 params, 3 slots, 1 upvalue, 2 locals, 6 constants, 0 functions
+	1	[20]	GETTABUP 	2 0 1	; _ENV "_SP"
+	2	[20]	GETFIELD 	2 2 2	; "DeclarationUtil"
+	3	[20]	GETFIELD 	2 2 3	; "LuaMultiCastDelegate"
+	4	[20]	CALL     	2 1 2	; 0 in 1 out
+	5	[20]	SETFIELD 	0 0 2	; "DelResetParticipants"
+	6	[24]	SETFIELD 	0 4 5k	; "bTerminating" false
+	7	[25]	RETURN0  	
+constants (6) for 00000249644a7780:
+	0	S	"DelResetParticipants"
+	1	S	"_SP"
+	2	S	"DeclarationUtil"
+	3	S	"LuaMultiCastDelegate"
+	4	S	"bTerminating"
+	5	B	false
+locals (2) for 00000249644a7780:
+	0	self	1	8
+	1	WaitingList	1	8
+upvalues (1) for 00000249644a7780:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_FlowAbort_System.lua:37,73> (88 instructions at 00000249644a7880)
+4 params, 10 slots, 2 upvalues, 7 locals, 38 constants, 0 functions
+	1	[38]	GETFIELD 	4 0 0	; "bTerminating"
+	2	[38]	TEST     	4 0
+	3	[38]	JMP      	10	; to 14
+	4	[39]	GETTABUP 	4 0 1	; _ENV "_SP"
+	5	[39]	GETFIELD 	4 4 2	; "Logger"
+	6	[39]	GETFIELD 	4 4 3	; "Log"
+	7	[39]	LOADK    	5 4	; "[LoginProcedure] s_Login_FlowAbort_System:Terminate reentered, ignored textId="
+	8	[39]	GETTABUP 	6 0 5	; _ENV "tostring"
+	9	[39]	MOVE     	7 1
+	10	[39]	CALL     	6 2 2	; 1 in 1 out
+	11	[39]	CONCAT   	5 2
+	12	[39]	CALL     	4 2 1	; 1 in 0 out
+	13	[40]	RETURN0  	
+	14	[42]	SETFIELD 	0 0 6k	; "bTerminating" true
+	15	[44]	GETTABUP 	4 0 1	; _ENV "_SP"
+	16	[44]	GETFIELD 	4 4 2	; "Logger"
+	17	[44]	GETFIELD 	4 4 7	; "LogError"
+	18	[44]	LOADK    	5 8	; "[LoginProcedure] s_Login_FlowAbort_System:Terminate textId="
+	19	[44]	GETTABUP 	6 0 5	; _ENV "tostring"
+	20	[44]	MOVE     	7 1
+	21	[44]	CALL     	6 2 2	; 1 in 1 out
+	22	[44]	CONCAT   	5 2
+	23	[44]	CALL     	4 2 1	; 1 in 0 out
+	24	[45]	EQK      	1 9 1	; nil
+	25	[45]	JMP      	46	; to 72
+	26	[46]	MOVE     	4 3
+	27	[47]	EQK      	4 9 0	; nil
+	28	[47]	JMP      	3	; to 32
+	29	[47]	EQK      	2 9 1	; nil
+	30	[47]	JMP      	1	; to 32
+	31	[48]	GETFIELD 	4 2 10	; "Reason"
+	32	[50]	NEWTABLE 	5 3 0	; 0
+	33	[50]	EXTRAARG 	0
+	34	[51]	GETTABUP 	6 0 1	; _ENV "_SP"
+	35	[51]	GETFIELD 	6 6 12	; "MultiLanguageManager"
+	36	[51]	SELF     	6 6 13k	; "GetLanguageTransData"
+	37	[51]	LOADI    	8 1040
+	38	[51]	CALL     	6 3 2	; 2 in 1 out
+	39	[51]	SETFIELD 	5 11 6	; "title"
+	40	[52]	GETTABUP 	6 0 1	; _ENV "_SP"
+	41	[52]	GETFIELD 	6 6 15	; "UIUtil"
+	42	[52]	GETFIELD 	6 6 16	; "AppendErrorCode"
+	43	[52]	GETTABUP 	7 0 1	; _ENV "_SP"
+	44	[52]	GETFIELD 	7 7 12	; "MultiLanguageManager"
+	45	[52]	SELF     	7 7 13k	; "GetLanguageTransData"
+	46	[52]	MOVE     	9 1
+	47	[52]	CALL     	7 3 2	; 2 in 1 out
+	48	[52]	MOVE     	8 4
+	49	[52]	CALL     	6 3 2	; 2 in 1 out
+	50	[52]	SETFIELD 	5 14 6	; "content"
+	51	[53]	SETFIELD 	5 17 6k	; "isNotShowClose" true
+	52	[56]	GETTABUP 	6 0 1	; _ENV "_SP"
+	53	[56]	GETFIELD 	6 6 18	; "VersionUpdateManager"
+	54	[56]	GETFIELD 	6 6 19	; "VersionQuery"
+	55	[56]	GETFIELD 	6 6 20	; "TextId"
+	56	[56]	GETFIELD 	6 6 21	; "OutOfDate"
+	57	[56]	EQ       	1 6 0
+	58	[56]	JMP      	8	; to 67
+	59	[57]	SETFIELD 	5 22 23k	; "ConfirmDescId" 1010000048
+	60	[58]	GETTABUP 	6 0 1	; _ENV "_SP"
+	61	[58]	GETFIELD 	6 6 18	; "VersionUpdateManager"
+	62	[58]	SETFIELD 	5 24 6	; "luaObject"
+	63	[59]	GETTABUP 	6 0 1	; _ENV "_SP"
+	64	[59]	GETFIELD 	6 6 18	; "VersionUpdateManager"
+	65	[59]	GETFIELD 	6 6 26	; "JumpToVersionUpdate"
+	66	[59]	SETFIELD 	5 25 6	; "confirmCallBack"
+	67	[61]	GETTABUP 	6 0 1	; _ENV "_SP"
+	68	[61]	GETFIELD 	6 6 27	; "UIManager"
+	69	[61]	SELF     	6 6 28k	; "ShowCommonDialogWidget_Hover"
+	70	[61]	MOVE     	8 5
+	71	[61]	CALL     	6 3 1	; 2 in 0 out
+	72	[65]	SELF     	4 0 29k	; "GetSubModuleOtherSystem"
+	73	[65]	LOADK    	6 30	; "SystemV1"
+	74	[65]	CALL     	4 3 2	; 2 in 1 out
+	75	[66]	TEST     	4 0
+	76	[66]	JMP      	2	; to 79
+	77	[67]	SELF     	5 4 31k	; "ResetConnectionForRelogin"
+	78	[67]	CALL     	5 2 1	; 1 in 0 out
+	79	[69]	GETTABUP 	5 0 1	; _ENV "_SP"
+	80	[69]	GETFIELD 	5 5 32	; "NetWork"
+	81	[69]	SELF     	5 5 33k	; "DisConnect"
+	82	[69]	CALL     	5 2 1	; 1 in 0 out
+	83	[70]	SELF     	5 0 34k	; "ResetParticipants"
+	84	[70]	GETTABUP 	7 1 35	; s_Login_FlowAbort_System "ResetReason"
+	85	[70]	GETFIELD 	7 7 36	; "Abort"
+	86	[70]	CALL     	5 3 1	; 2 in 0 out
+	87	[72]	SETFIELD 	0 0 37k	; "bTerminating" false
+	88	[73]	RETURN0  	
+constants (38) for 00000249644a7880:
+	0	S	"bTerminating"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"[LoginProcedure] s_Login_FlowAbort_System:Terminate reentered, ignored textId="
+	5	S	"tostring"
+	6	B	true
+	7	S	"LogError"
+	8	S	"[LoginProcedure] s_Login_FlowAbort_System:Terminate textId="
+	9	N	nil
+	10	S	"Reason"
+	11	S	"title"
+	12	S	"MultiLanguageManager"
+	13	S	"GetLanguageTransData"
+	14	S	"content"
+	15	S	"UIUtil"
+	16	S	"AppendErrorCode"
+	17	S	"isNotShowClose"
+	18	S	"VersionUpdateManager"
+	19	S	"VersionQuery"
+	20	S	"TextId"
+	21	S	"OutOfDate"
+	22	S	"ConfirmDescId"
+	23	I	1010000048
+	24	S	"luaObject"
+	25	S	"confirmCallBack"
+	26	S	"JumpToVersionUpdate"
+	27	S	"UIManager"
+	28	S	"ShowCommonDialogWidget_Hover"
+	29	S	"GetSubModuleOtherSystem"
+	30	S	"SystemV1"
+	31	S	"ResetConnectionForRelogin"
+	32	S	"NetWork"
+	33	S	"DisConnect"
+	34	S	"ResetParticipants"
+	35	S	"ResetReason"
+	36	S	"Abort"
+	37	B	false
+locals (7) for 00000249644a7880:
+	0	self	1	89
+	1	textId	1	89
+	2	netErrInfo	1	89
+	3	errorCode	1	89
+	4	rawErrorCode	27	72
+	5	args	52	72
+	6	SystemV1	75	89
+upvalues (2) for 00000249644a7880:
+	0	_ENV	0	0
+	1	s_Login_FlowAbort_System	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_FlowAbort_System.lua:78,84> (19 instructions at 00000249644a8650)
+2 params, 6 slots, 1 upvalue, 2 locals, 10 constants, 0 functions
+	1	[79]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[79]	GETFIELD 	2 2 1	; "Logger"
+	3	[79]	GETFIELD 	2 2 2	; "Log"
+	4	[79]	LOADK    	3 3	; "[LoginProcedure] s_Login_FlowAbort_System:ResetParticipants reason="
+	5	[79]	GETTABUP 	4 0 4	; _ENV "tostring"
+	6	[79]	MOVE     	5 1
+	7	[79]	CALL     	4 2 2	; 1 in 1 out
+	8	[79]	CONCAT   	3 2
+	9	[79]	CALL     	2 2 1	; 1 in 0 out
+	10	[82]	GETTABUP 	2 0 0	; _ENV "_SP"
+	11	[82]	GETFIELD 	2 2 5	; "VersionUpdateManager"
+	12	[82]	GETFIELD 	2 2 6	; "VersionQuery"
+	13	[82]	SELF     	2 2 7k	; "Reset"
+	14	[82]	CALL     	2 2 1	; 1 in 0 out
+	15	[83]	GETFIELD 	2 0 8	; "DelResetParticipants"
+	16	[83]	SELF     	2 2 9k	; "Broadcast"
+	17	[83]	MOVE     	4 1
+	18	[83]	CALL     	2 3 1	; 2 in 0 out
+	19	[84]	RETURN0  	
+constants (10) for 00000249644a8650:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] s_Login_FlowAbort_System:ResetParticipants reason="
+	4	S	"tostring"
+	5	S	"VersionUpdateManager"
+	6	S	"VersionQuery"
+	7	S	"Reset"
+	8	S	"DelResetParticipants"
+	9	S	"Broadcast"
+locals (2) for 00000249644a8650:
+	0	self	1	20
+	1	reason	1	20
+upvalues (1) for 00000249644a8650:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_FlowAbort_System.lua:87,89> (9 instructions at 00000249644a9010)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[87]	VARARGPREP	3
+	2	[88]	GETFIELD 	3 0 0	; "DelResetParticipants"
+	3	[88]	SELF     	3 3 1k	; "Register"
+	4	[88]	MOVE     	5 1
+	5	[88]	MOVE     	6 2
+	6	[88]	VARARG   	7 0	; all out
+	7	[88]	TAILCALL 	3 0 4	; -1 in
+	8	[88]	RETURN   	3 0 4	; all out
+	9	[89]	RETURN   	3 1 4	; 0 out
+constants (2) for 00000249644a9010:
+	0	S	"DelResetParticipants"
+	1	S	"Register"
+locals (3) for 00000249644a9010:
+	0	self	1	10
+	1	luaObj	1	10
+	2	callback	1	10
+upvalues (0) for 00000249644a9010:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_FlowAbort_System.lua:91,93> (5 instructions at 00000249644a90a0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[92]	GETFIELD 	2 0 0	; "DelResetParticipants"
+	2	[92]	SELF     	2 2 1k	; "UnRegister"
+	3	[92]	MOVE     	4 1
+	4	[92]	CALL     	2 3 1	; 2 in 0 out
+	5	[93]	RETURN0  	
+constants (2) for 00000249644a90a0:
+	0	S	"DelResetParticipants"
+	1	S	"UnRegister"
+locals (2) for 00000249644a90a0:
+	0	self	1	6
+	1	bindId	1	6
+upvalues (0) for 00000249644a90a0:

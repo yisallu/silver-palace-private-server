@@ -1,0 +1,903 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:0,0> (51 instructions at 000001ef7f7b6d70)
+0+ params, 4 slots, 1 upvalue, 3 locals, 31 constants, 14 functions
+	1	[1]	VARARGPREP	0
+	2	[7]	NEWTABLE 	0 0 0	; 0
+	3	[7]	EXTRAARG 	0
+	4	[9]	GETTABUP 	1 0 0	; _ENV "require"
+	5	[9]	LOADK    	2 1	; "Util/Json/dkjson"
+	6	[9]	CALL     	1 2 2	; 1 in 1 out
+	7	[10]	GETTABUP 	2 0 0	; _ENV "require"
+	8	[10]	LOADK    	3 2	; "StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateUtils"
+	9	[10]	CALL     	2 2 2	; 1 in 1 out
+	10	[13]	NEWTABLE 	3 1 0	; 0
+	11	[13]	EXTRAARG 	0
+	12	[14]	SETFIELD 	3 4 5k	; "QueryVerInfo" 3
+	13	[15]	SETFIELD 	0 3 3	; "HttpRequestType"
+	14	[18]	SETFIELD 	0 6 7k	; "RequestIntervalSec" 30
+	15	[21]	NEWTABLE 	3 3 0	; 0
+	16	[21]	EXTRAARG 	0
+	17	[22]	SETFIELD 	3 9 10k	; "AreaInvalid" 1010000189
+	18	[24]	SETFIELD 	3 11 12k	; "DataInvalid" 1010000015
+	19	[26]	SETFIELD 	3 13 14k	; "OutOfDate" 1010000114
+	20	[28]	SETFIELD 	3 15 16k	; "NetworkError" 1010000120
+	21	[29]	SETFIELD 	0 8 3	; "TextId"
+	22	[50]	CLOSURE  	3 0	; 000001ef7f7b8440
+	23	[33]	SETFIELD 	0 17 3	; "OnInitialize"
+	24	[59]	CLOSURE  	3 1	; 000001ef7f7b8650
+	25	[52]	SETFIELD 	0 18 3	; "OnUnInitialize"
+	26	[86]	CLOSURE  	3 2	; 000001ef7f7b8760
+	27	[67]	SETFIELD 	0 19 3	; "GetIdentity"
+	28	[91]	CLOSURE  	3 3	; 000001ef7f7b91f0
+	29	[89]	SETFIELD 	0 20 3	; "IsPassed"
+	30	[96]	CLOSURE  	3 4	; 000001ef7f7b9280
+	31	[94]	SETFIELD 	0 21 3	; "GetTargetVersion"
+	32	[106]	CLOSURE  	3 5	; 000001ef7f7b9310
+	33	[101]	SETFIELD 	0 22 3	; "Reset"
+	34	[150]	CLOSURE  	3 6	; 000001ef7f7b9c50
+	35	[113]	SETFIELD 	0 23 3	; "Query"
+	36	[155]	CLOSURE  	3 7	; 000001ef7f7bce50
+	37	[153]	SETFIELD 	0 24 3	; "RegisterDelVersionChecked"
+	38	[161]	CLOSURE  	3 8	; 000001ef7f7bcee0
+	39	[157]	SETFIELD 	0 25 3	; "UnregisterDelVersionChecked"
+	40	[177]	CLOSURE  	3 9	; 000001ef7f7be2b0
+	41	[170]	SETFIELD 	0 26 3	; "HasRequestTypeInFlight"
+	42	[208]	CLOSURE  	3 10	; 000001ef7f7be4f0
+	43	[184]	SETFIELD 	0 27 3	; "SendHttpRequest"
+	44	[230]	CLOSURE  	3 11	; 000001ef7f7be460
+	45	[212]	SETFIELD 	0 28 3	; "OnHttpRequestResponsed"
+	46	[291]	CLOSURE  	3 12	; 000001ef7f7be610
+	47	[236]	SETFIELD 	0 29 3	; "OnGetVerInfoRsp"
+	48	[299]	CLOSURE  	3 13	; 000001ef7f7beb20
+	49	[295]	SETFIELD 	0 30 3	; "BroadcastResult"
+	50	[303]	RETURN   	0 2 1	; 1 out
+	51	[303]	RETURN   	3 1 1	; 0 out
+constants (31) for 000001ef7f7b6d70:
+	0	S	"require"
+	1	S	"Util/Json/dkjson"
+	2	S	"StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateUtils"
+	3	S	"HttpRequestType"
+	4	S	"QueryVerInfo"
+	5	I	3
+	6	S	"RequestIntervalSec"
+	7	I	30
+	8	S	"TextId"
+	9	S	"AreaInvalid"
+	10	I	1010000189
+	11	S	"DataInvalid"
+	12	I	1010000015
+	13	S	"OutOfDate"
+	14	I	1010000114
+	15	S	"NetworkError"
+	16	I	1010000120
+	17	S	"OnInitialize"
+	18	S	"OnUnInitialize"
+	19	S	"GetIdentity"
+	20	S	"IsPassed"
+	21	S	"GetTargetVersion"
+	22	S	"Reset"
+	23	S	"Query"
+	24	S	"RegisterDelVersionChecked"
+	25	S	"UnregisterDelVersionChecked"
+	26	S	"HasRequestTypeInFlight"
+	27	S	"SendHttpRequest"
+	28	S	"OnHttpRequestResponsed"
+	29	S	"OnGetVerInfoRsp"
+	30	S	"BroadcastResult"
+locals (3) for 000001ef7f7b6d70:
+	0	VersionQuery	4	52
+	1	json	7	52
+	2	Utils	10	52
+upvalues (1) for 000001ef7f7b6d70:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:33,50> (22 instructions at 000001ef7f7b8440)
+1 param, 6 slots, 1 upvalue, 1 local, 17 constants, 0 functions
+	1	[36]	NEWTABLE 	1 0 0	; 0
+	2	[36]	EXTRAARG 	0
+	3	[36]	SETFIELD 	0 0 1	; "httpRequestMap"
+	4	[38]	SETFIELD 	0 1 2k	; "lastQueryTime" -1
+	5	[40]	SETFIELD 	0 3 4k	; "bPassed" false
+	6	[42]	SETFIELD 	0 5 6k	; "TargetVersion" nil
+	7	[46]	GETTABUP 	1 0 8	; _ENV "_SP"
+	8	[46]	GETFIELD 	1 1 9	; "DeclarationUtil"
+	9	[46]	GETFIELD 	1 1 10	; "LuaMultiCastDelegate"
+	10	[46]	CALL     	1 1 2	; 0 in 1 out
+	11	[46]	SETFIELD 	0 7 1	; "DelVersionChecked"
+	12	[48]	GETTABUP 	1 0 8	; _ENV "_SP"
+	13	[48]	GETFIELD 	1 1 12	; "ThirdPartyCppEventCenter"
+	14	[48]	SELF     	1 1 13k	; "RegisterCppEvent"
+	15	[49]	GETTABUP 	3 0 14	; _ENV "UE"
+	16	[49]	GETFIELD 	3 3 15	; "EThirdPartyLuaEvent"
+	17	[49]	GETFIELD 	3 3 16	; "OnHttpRequestResponsed"
+	18	[49]	MOVE     	4 0
+	19	[49]	GETFIELD 	5 0 16	; "OnHttpRequestResponsed"
+	20	[48]	CALL     	1 5 2	; 4 in 1 out
+	21	[49]	SETFIELD 	0 11 1	; "OnRequestResponsedEventID"
+	22	[50]	RETURN0  	
+constants (17) for 000001ef7f7b8440:
+	0	S	"httpRequestMap"
+	1	S	"lastQueryTime"
+	2	I	-1
+	3	S	"bPassed"
+	4	B	false
+	5	S	"TargetVersion"
+	6	N	nil
+	7	S	"DelVersionChecked"
+	8	S	"_SP"
+	9	S	"DeclarationUtil"
+	10	S	"LuaMultiCastDelegate"
+	11	S	"OnRequestResponsedEventID"
+	12	S	"ThirdPartyCppEventCenter"
+	13	S	"RegisterCppEvent"
+	14	S	"UE"
+	15	S	"EThirdPartyLuaEvent"
+	16	S	"OnHttpRequestResponsed"
+locals (1) for 000001ef7f7b8440:
+	0	self	1	23
+upvalues (1) for 000001ef7f7b8440:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:52,59> (14 instructions at 000001ef7f7b8650)
+1 param, 4 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[53]	GETFIELD 	1 0 0	; "OnRequestResponsedEventID"
+	2	[53]	TEST     	1 0
+	3	[53]	JMP      	6	; to 10
+	4	[54]	GETTABUP 	1 0 1	; _ENV "_SP"
+	5	[54]	GETFIELD 	1 1 2	; "ThirdPartyCppEventCenter"
+	6	[54]	SELF     	1 1 3k	; "UnRegisterCppEvent"
+	7	[54]	GETFIELD 	3 0 0	; "OnRequestResponsedEventID"
+	8	[54]	CALL     	1 3 1	; 2 in 0 out
+	9	[55]	SETFIELD 	0 0 4k	; "OnRequestResponsedEventID" nil
+	10	[57]	NEWTABLE 	1 0 0	; 0
+	11	[57]	EXTRAARG 	0
+	12	[57]	SETFIELD 	0 5 1	; "httpRequestMap"
+	13	[58]	SETFIELD 	0 6 4k	; "DelVersionChecked" nil
+	14	[59]	RETURN0  	
+constants (7) for 000001ef7f7b8650:
+	0	S	"OnRequestResponsedEventID"
+	1	S	"_SP"
+	2	S	"ThirdPartyCppEventCenter"
+	3	S	"UnRegisterCppEvent"
+	4	N	nil
+	5	S	"httpRequestMap"
+	6	S	"DelVersionChecked"
+locals (1) for 000001ef7f7b8650:
+	0	self	1	15
+upvalues (1) for 000001ef7f7b8650:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:67,86> (49 instructions at 000001ef7f7b8760)
+1 param, 3 slots, 1 upvalue, 2 locals, 17 constants, 0 functions
+	1	[68]	NEWTABLE 	1 3 0	; 0
+	2	[68]	EXTRAARG 	0
+	3	[70]	GETTABUP 	2 0 1	; _ENV "_SP"
+	4	[70]	GETFIELD 	2 2 2	; "CPPUtil"
+	5	[70]	GETFIELD 	2 2 3	; "GetLastestVersion"
+	6	[70]	CALL     	2 1 2	; 0 in 1 out
+	7	[70]	SETFIELD 	1 0 2	; "version"
+	8	[71]	GETTABUP 	2 0 1	; _ENV "_SP"
+	9	[71]	GETFIELD 	2 2 2	; "CPPUtil"
+	10	[71]	GETFIELD 	2 2 5	; "TargetType"
+	11	[71]	CALL     	2 1 2	; 0 in 1 out
+	12	[71]	SETFIELD 	1 4 2	; "plat"
+	13	[72]	GETTABUP 	2 0 1	; _ENV "_SP"
+	14	[72]	GETFIELD 	2 2 2	; "CPPUtil"
+	15	[72]	GETFIELD 	2 2 7	; "GetPackageType"
+	16	[72]	CALL     	2 1 2	; 0 in 1 out
+	17	[72]	SETFIELD 	1 6 2	; "env"
+	18	[73]	GETTABUP 	2 0 1	; _ENV "_SP"
+	19	[73]	GETFIELD 	2 2 2	; "CPPUtil"
+	20	[73]	GETFIELD 	2 2 9	; "GetRegionType"
+	21	[73]	CALL     	2 1 2	; 0 in 1 out
+	22	[73]	SETFIELD 	1 8 2	; "region"
+	23	[76]	GETTABUP 	2 0 1	; _ENV "_SP"
+	24	[76]	GETFIELD 	2 2 10	; "IsShipping"
+	25	[76]	TEST     	2 1
+	26	[76]	JMP      	21	; to 48
+	27	[77]	GETTABUP 	2 0 1	; _ENV "_SP"
+	28	[77]	GETFIELD 	2 2 11	; "VersionUpdateManager"
+	29	[77]	GETFIELD 	2 2 12	; "Debug"
+	30	[77]	TEST     	2 0
+	31	[77]	JMP      	16	; to 48
+	32	[78]	GETTABUP 	2 0 1	; _ENV "_SP"
+	33	[78]	GETFIELD 	2 2 11	; "VersionUpdateManager"
+	34	[78]	GETFIELD 	2 2 13	; "Debug_Version"
+	35	[78]	SETFIELD 	1 0 2	; "version"
+	36	[79]	GETTABUP 	2 0 1	; _ENV "_SP"
+	37	[79]	GETFIELD 	2 2 11	; "VersionUpdateManager"
+	38	[79]	GETFIELD 	2 2 14	; "Debug_Plat"
+	39	[79]	SETFIELD 	1 4 2	; "plat"
+	40	[80]	GETTABUP 	2 0 1	; _ENV "_SP"
+	41	[80]	GETFIELD 	2 2 11	; "VersionUpdateManager"
+	42	[80]	GETFIELD 	2 2 15	; "Debug_Env"
+	43	[80]	SETFIELD 	1 6 2	; "env"
+	44	[81]	GETTABUP 	2 0 1	; _ENV "_SP"
+	45	[81]	GETFIELD 	2 2 11	; "VersionUpdateManager"
+	46	[81]	GETFIELD 	2 2 16	; "Debug_Region"
+	47	[81]	SETFIELD 	1 8 2	; "region"
+	48	[85]	RETURN1  	1
+	49	[86]	RETURN0  	
+constants (17) for 000001ef7f7b8760:
+	0	S	"version"
+	1	S	"_SP"
+	2	S	"CPPUtil"
+	3	S	"GetLastestVersion"
+	4	S	"plat"
+	5	S	"TargetType"
+	6	S	"env"
+	7	S	"GetPackageType"
+	8	S	"region"
+	9	S	"GetRegionType"
+	10	S	"IsShipping"
+	11	S	"VersionUpdateManager"
+	12	S	"Debug"
+	13	S	"Debug_Version"
+	14	S	"Debug_Plat"
+	15	S	"Debug_Env"
+	16	S	"Debug_Region"
+locals (2) for 000001ef7f7b8760:
+	0	self	1	50
+	1	identity	23	50
+upvalues (1) for 000001ef7f7b8760:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:89,91> (7 instructions at 000001ef7f7b91f0)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[90]	GETFIELD 	1 0 0	; "bPassed"
+	2	[90]	EQK      	1 1 1	; true
+	3	[90]	JMP      	1	; to 5
+	4	[90]	LFALSESKIP	1
+	5	[90]	LOADTRUE 	1
+	6	[90]	RETURN1  	1
+	7	[91]	RETURN0  	
+constants (2) for 000001ef7f7b91f0:
+	0	S	"bPassed"
+	1	B	true
+locals (1) for 000001ef7f7b91f0:
+	0	self	1	8
+upvalues (0) for 000001ef7f7b91f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:94,96> (3 instructions at 000001ef7f7b9280)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[95]	GETFIELD 	1 0 0	; "TargetVersion"
+	2	[95]	RETURN1  	1
+	3	[96]	RETURN0  	
+constants (1) for 000001ef7f7b9280:
+	0	S	"TargetVersion"
+locals (1) for 000001ef7f7b9280:
+	0	self	1	4
+upvalues (0) for 000001ef7f7b9280:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:101,106> (7 instructions at 000001ef7f7b9310)
+1 param, 2 slots, 0 upvalues, 1 local, 7 constants, 0 functions
+	1	[102]	SETFIELD 	0 0 1k	; "bPassed" false
+	2	[103]	SETFIELD 	0 2 3k	; "TargetVersion" nil
+	3	[104]	SETFIELD 	0 4 5k	; "lastQueryTime" -1
+	4	[105]	NEWTABLE 	1 0 0	; 0
+	5	[105]	EXTRAARG 	0
+	6	[105]	SETFIELD 	0 6 1	; "httpRequestMap"
+	7	[106]	RETURN0  	
+constants (7) for 000001ef7f7b9310:
+	0	S	"bPassed"
+	1	B	false
+	2	S	"TargetVersion"
+	3	N	nil
+	4	S	"lastQueryTime"
+	5	I	-1
+	6	S	"httpRequestMap"
+locals (1) for 000001ef7f7b9310:
+	0	self	1	8
+upvalues (0) for 000001ef7f7b9310:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:113,150> (112 instructions at 000001ef7f7b9c50)
+2 params, 14 slots, 3 upvalues, 7 locals, 36 constants, 0 functions
+	1	[115]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[115]	GETFIELD 	2 2 1	; "VersionUpdateManager"
+	3	[115]	GETFIELD 	2 2 2	; "IsHotUpdate"
+	4	[115]	TEST     	2 1
+	5	[115]	JMP      	13	; to 19
+	6	[116]	GETTABUP 	2 0 0	; _ENV "_SP"
+	7	[116]	GETFIELD 	2 2 3	; "Logger"
+	8	[116]	GETFIELD 	2 2 4	; "Log"
+	9	[117]	LOADK    	3 5	; "[LoginProcedure] VersionQuery:Query skip (not hot-update package), client_ver="
+	10	[117]	GETTABUP 	4 0 6	; _ENV "tostring"
+	11	[117]	SELF     	5 0 7k	; "GetIdentity"
+	12	[117]	CALL     	5 2 2	; 1 in 1 out
+	13	[117]	GETFIELD 	5 5 8	; "version"
+	14	[117]	CALL     	4 2 2	; 1 in 1 out
+	15	[117]	CONCAT   	3 2
+	16	[116]	CALL     	2 2 1	; 1 in 0 out
+	17	[118]	SETFIELD 	0 9 10k	; "bPassed" true
+	18	[119]	RETURN0  	
+	19	[125]	GETTABUP 	2 0 11	; _ENV "os"
+	20	[125]	GETFIELD 	2 2 12	; "time"
+	21	[125]	CALL     	2 1 2	; 0 in 1 out
+	22	[126]	TEST     	1 1
+	23	[126]	JMP      	27	; to 51
+	24	[127]	GETFIELD 	3 0 13	; "lastQueryTime"
+	25	[127]	GEI      	3 0 0
+	26	[127]	JMP      	24	; to 51
+	27	[128]	GETFIELD 	3 0 13	; "lastQueryTime"
+	28	[128]	SUB      	3 2 3
+	29	[128]	MMBIN    	2 3 7	; __sub
+	30	[128]	GETTABUP 	4 1 14	; VersionQuery "RequestIntervalSec"
+	31	[128]	LT       	3 4 0
+	32	[128]	JMP      	18	; to 51
+	33	[129]	GETTABUP 	3 0 0	; _ENV "_SP"
+	34	[129]	GETFIELD 	3 3 3	; "Logger"
+	35	[129]	GETFIELD 	3 3 4	; "Log"
+	36	[130]	LOADK    	4 15	; "[LoginProcedure] VersionQuery:Query throttled, lastQueryTime="
+	37	[130]	GETTABUP 	5 0 6	; _ENV "tostring"
+	38	[130]	GETFIELD 	6 0 13	; "lastQueryTime"
+	39	[130]	CALL     	5 2 2	; 1 in 1 out
+	40	[130]	LOADK    	6 16	; " curTime="
+	41	[130]	GETTABUP 	7 0 6	; _ENV "tostring"
+	42	[130]	MOVE     	8 2
+	43	[130]	CALL     	7 2 2	; 1 in 1 out
+	44	[131]	LOADK    	8 17	; " interval="
+	45	[131]	GETTABUP 	9 0 6	; _ENV "tostring"
+	46	[131]	GETTABUP 	10 1 14	; VersionQuery "RequestIntervalSec"
+	47	[131]	CALL     	9 2 2	; 1 in 1 out
+	48	[131]	CONCAT   	4 6
+	49	[129]	CALL     	3 2 1	; 1 in 0 out
+	50	[132]	RETURN0  	
+	51	[134]	SETFIELD 	0 13 2	; "lastQueryTime"
+	52	[136]	SELF     	3 0 7k	; "GetIdentity"
+	53	[136]	CALL     	3 2 2	; 1 in 1 out
+	54	[137]	GETTABUP 	4 0 0	; _ENV "_SP"
+	55	[137]	GETFIELD 	4 4 18	; "CPPUtil"
+	56	[137]	GETFIELD 	4 4 19	; "GetHotUpdateUrl"
+	57	[137]	CALL     	4 1 3	; 0 in 2 out
+	58	[138]	TEST     	4 1
+	59	[138]	JMP      	15	; to 75
+	60	[139]	GETTABUP 	6 0 0	; _ENV "_SP"
+	61	[139]	GETFIELD 	6 6 3	; "Logger"
+	62	[139]	GETFIELD 	6 6 20	; "LogError"
+	63	[139]	LOADK    	7 21	; "VersionQuery:Query failed to get hot-update URL: "
+	64	[139]	GETTABUP 	8 0 6	; _ENV "tostring"
+	65	[139]	MOVE     	9 5
+	66	[139]	CALL     	8 2 2	; 1 in 1 out
+	67	[139]	CONCAT   	7 2
+	68	[139]	CALL     	6 2 1	; 1 in 0 out
+	69	[140]	SELF     	6 0 22k	; "BroadcastResult"
+	70	[140]	LOADFALSE	8
+	71	[140]	GETTABUP 	9 1 23	; VersionQuery "TextId"
+	72	[140]	GETFIELD 	9 9 24	; "AreaInvalid"
+	73	[140]	CALL     	6 4 1	; 3 in 0 out
+	74	[141]	RETURN0  	
+	75	[143]	GETTABUP 	6 2 25	; Utils "BuildVersionQueryUrl"
+	76	[143]	MOVE     	7 4
+	77	[143]	GETFIELD 	8 3 8	; "version"
+	78	[143]	GETFIELD 	9 3 26	; "env"
+	79	[143]	GETFIELD 	10 3 27	; "plat"
+	80	[143]	GETFIELD 	11 3 28	; "region"
+	81	[143]	CALL     	6 6 2	; 5 in 1 out
+	82	[144]	GETTABUP 	7 0 0	; _ENV "_SP"
+	83	[144]	GETFIELD 	7 7 3	; "Logger"
+	84	[144]	GETFIELD 	7 7 4	; "Log"
+	85	[144]	GETTABUP 	8 0 29	; _ENV "string"
+	86	[144]	GETFIELD 	8 8 30	; "format"
+	87	[144]	LOADK    	9 31	; "[LoginProcedure] VersionQuery:Query sending request, client_ver=%s bForce=%s url=%s"
+	88	[145]	GETTABUP 	10 0 6	; _ENV "tostring"
+	89	[145]	GETFIELD 	11 3 8	; "version"
+	90	[145]	CALL     	10 2 2	; 1 in 1 out
+	91	[145]	GETTABUP 	11 0 6	; _ENV "tostring"
+	92	[145]	MOVE     	12 1
+	93	[145]	CALL     	11 2 2	; 1 in 1 out
+	94	[145]	GETTABUP 	12 0 6	; _ENV "tostring"
+	95	[145]	MOVE     	13 6
+	96	[145]	CALL     	12 2 0	; 1 in all out
+	97	[144]	CALL     	8 0 0	; all in all out
+	98	[144]	CALL     	7 0 1	; all in 0 out
+	99	[147]	SELF     	7 0 32k	; "SendHttpRequest"
+	100	[147]	MOVE     	9 6
+	101	[147]	LOADI    	10 10
+	102	[147]	GETTABUP 	11 1 33	; VersionQuery "HttpRequestType"
+	103	[147]	GETFIELD 	11 11 34	; "QueryVerInfo"
+	104	[147]	CALL     	7 5 2	; 4 in 1 out
+	105	[147]	TEST     	7 1
+	106	[147]	JMP      	5	; to 112
+	107	[148]	SELF     	7 0 22k	; "BroadcastResult"
+	108	[148]	LOADFALSE	9
+	109	[148]	GETTABUP 	10 1 23	; VersionQuery "TextId"
+	110	[148]	GETFIELD 	10 10 35	; "NetworkError"
+	111	[148]	CALL     	7 4 1	; 3 in 0 out
+	112	[150]	RETURN0  	
+constants (36) for 000001ef7f7b9c50:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"IsHotUpdate"
+	3	S	"Logger"
+	4	S	"Log"
+	5	S	"[LoginProcedure] VersionQuery:Query skip (not hot-update package), client_ver="
+	6	S	"tostring"
+	7	S	"GetIdentity"
+	8	S	"version"
+	9	S	"bPassed"
+	10	B	true
+	11	S	"os"
+	12	S	"time"
+	13	S	"lastQueryTime"
+	14	S	"RequestIntervalSec"
+	15	S	"[LoginProcedure] VersionQuery:Query throttled, lastQueryTime="
+	16	S	" curTime="
+	17	S	" interval="
+	18	S	"CPPUtil"
+	19	S	"GetHotUpdateUrl"
+	20	S	"LogError"
+	21	S	"VersionQuery:Query failed to get hot-update URL: "
+	22	S	"BroadcastResult"
+	23	S	"TextId"
+	24	S	"AreaInvalid"
+	25	S	"BuildVersionQueryUrl"
+	26	S	"env"
+	27	S	"plat"
+	28	S	"region"
+	29	S	"string"
+	30	S	"format"
+	31	S	"[LoginProcedure] VersionQuery:Query sending request, client_ver=%s bForce=%s url=%s"
+	32	S	"SendHttpRequest"
+	33	S	"HttpRequestType"
+	34	S	"QueryVerInfo"
+	35	S	"NetworkError"
+locals (7) for 000001ef7f7b9c50:
+	0	self	1	113
+	1	bForce	1	113
+	2	curTime	22	113
+	3	identity	54	113
+	4	hotUpdateUrl	58	113
+	5	reason	58	113
+	6	url	82	113
+upvalues (3) for 000001ef7f7b9c50:
+	0	_ENV	0	0
+	1	VersionQuery	1	0
+	2	Utils	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:153,155> (9 instructions at 000001ef7f7bce50)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[153]	VARARGPREP	3
+	2	[154]	GETFIELD 	3 0 0	; "DelVersionChecked"
+	3	[154]	SELF     	3 3 1k	; "Register"
+	4	[154]	MOVE     	5 1
+	5	[154]	MOVE     	6 2
+	6	[154]	VARARG   	7 0	; all out
+	7	[154]	TAILCALL 	3 0 4	; -1 in
+	8	[154]	RETURN   	3 0 4	; all out
+	9	[155]	RETURN   	3 1 4	; 0 out
+constants (2) for 000001ef7f7bce50:
+	0	S	"DelVersionChecked"
+	1	S	"Register"
+locals (3) for 000001ef7f7bce50:
+	0	self	1	10
+	1	luaObj	1	10
+	2	callback	1	10
+upvalues (0) for 000001ef7f7bce50:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:157,161> (8 instructions at 000001ef7f7bcee0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[158]	GETFIELD 	2 0 0	; "DelVersionChecked"
+	2	[158]	TEST     	2 0
+	3	[158]	JMP      	4	; to 8
+	4	[159]	GETFIELD 	2 0 0	; "DelVersionChecked"
+	5	[159]	SELF     	2 2 1k	; "UnRegister"
+	6	[159]	MOVE     	4 1
+	7	[159]	CALL     	2 3 1	; 2 in 0 out
+	8	[161]	RETURN0  	
+constants (2) for 000001ef7f7bcee0:
+	0	S	"DelVersionChecked"
+	1	S	"UnRegister"
+locals (2) for 000001ef7f7bcee0:
+	0	self	1	9
+	1	bindId	1	9
+upvalues (0) for 000001ef7f7bcee0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:170,177> (14 instructions at 000001ef7f7be2b0)
+2 params, 9 slots, 1 upvalue, 8 locals, 2 constants, 0 functions
+	1	[171]	GETTABUP 	2 0 0	; _ENV "pairs"
+	2	[171]	GETFIELD 	3 0 1	; "httpRequestMap"
+	3	[171]	CALL     	2 2 5	; 1 in 4 out
+	4	[171]	TFORPREP 	2 4	; to 9
+	5	[172]	EQ       	7 1 0
+	6	[172]	JMP      	2	; to 9
+	7	[173]	LOADTRUE 	8
+	8	[173]	RETURN   	8 2 0	; 1 out
+	9	[171]	TFORCALL 	2 2
+	10	[171]	TFORLOOP 	2 6	; to 5
+	11	[175]	CLOSE    	2
+	12	[176]	LOADFALSE	2
+	13	[176]	RETURN   	2 2 0	; 1 out
+	14	[177]	RETURN   	2 1 0	; 0 out
+constants (2) for 000001ef7f7be2b0:
+	0	S	"pairs"
+	1	S	"httpRequestMap"
+locals (8) for 000001ef7f7be2b0:
+	0	self	1	15
+	1	requestType	1	15
+	2	(for state)	4	11
+	3	(for state)	4	11
+	4	(for state)	4	11
+	5	(for state)	4	11
+	6	_	5	9
+	7	reqType	5	9
+upvalues (1) for 000001ef7f7be2b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:184,208> (56 instructions at 000001ef7f7be4f0)
+4 params, 10 slots, 2 upvalues, 6 locals, 19 constants, 0 functions
+	1	[186]	GETTABUP 	4 0 0	; VersionQuery "HttpRequestType"
+	2	[186]	GETFIELD 	4 4 1	; "QueryVerInfo"
+	3	[186]	EQ       	3 4 0
+	4	[186]	JMP      	12	; to 17
+	5	[187]	SELF     	4 0 2k	; "HasRequestTypeInFlight"
+	6	[187]	MOVE     	6 3
+	7	[187]	CALL     	4 3 2	; 2 in 1 out
+	8	[187]	TEST     	4 0
+	9	[187]	JMP      	7	; to 17
+	10	[188]	GETTABUP 	4 1 3	; _ENV "_SP"
+	11	[188]	GETFIELD 	4 4 4	; "Logger"
+	12	[188]	GETFIELD 	4 4 5	; "Log"
+	13	[188]	LOADK    	5 6	; "[LoginProcedure] VersionQuery:SendHttpRequest ignore duplicate QueryVerInfo"
+	14	[188]	CALL     	4 2 1	; 1 in 0 out
+	15	[189]	LOADTRUE 	4
+	16	[189]	RETURN1  	4
+	17	[193]	GETTABUP 	4 1 7	; _ENV "UE"
+	18	[193]	GETFIELD 	4 4 8	; "UHttpExt"
+	19	[193]	GETFIELD 	4 4 9	; "Get"
+	20	[193]	CALL     	4 1 2	; 0 in 1 out
+	21	[194]	EQK      	4 10 0	; nil
+	22	[194]	JMP      	7	; to 30
+	23	[195]	GETTABUP 	5 1 3	; _ENV "_SP"
+	24	[195]	GETFIELD 	5 5 4	; "Logger"
+	25	[195]	GETFIELD 	5 5 11	; "LogError"
+	26	[195]	LOADK    	6 12	; "[LoginProcedure] VersionQuery:SendHttpRequest UHttpExt unavailable"
+	27	[195]	CALL     	5 2 1	; 1 in 0 out
+	28	[196]	LOADFALSE	5
+	29	[196]	RETURN1  	5
+	30	[199]	SELF     	5 4 13k	; "SendRequest"
+	31	[199]	MOVE     	7 1
+	32	[199]	MOVE     	8 2
+	33	[199]	CALL     	5 4 2	; 3 in 1 out
+	34	[200]	GETTABUP 	6 1 14	; _ENV "type"
+	35	[200]	MOVE     	7 5
+	36	[200]	CALL     	6 2 2	; 1 in 1 out
+	37	[200]	EQK      	6 15 0	; "number"
+	38	[200]	JMP      	2	; to 41
+	39	[200]	LTI      	5 0 0
+	40	[200]	JMP      	11	; to 52
+	41	[201]	GETTABUP 	6 1 3	; _ENV "_SP"
+	42	[201]	GETFIELD 	6 6 4	; "Logger"
+	43	[201]	GETFIELD 	6 6 11	; "LogError"
+	44	[201]	LOADK    	7 16	; "[LoginProcedure] VersionQuery:SendHttpRequest failed for requestType "
+	45	[201]	GETTABUP 	8 1 17	; _ENV "tostring"
+	46	[201]	MOVE     	9 3
+	47	[201]	CALL     	8 2 2	; 1 in 1 out
+	48	[201]	CONCAT   	7 2
+	49	[201]	CALL     	6 2 1	; 1 in 0 out
+	50	[202]	LOADFALSE	6
+	51	[202]	RETURN1  	6
+	52	[206]	GETFIELD 	6 0 18	; "httpRequestMap"
+	53	[206]	SETTABLE 	6 5 3
+	54	[207]	LOADTRUE 	6
+	55	[207]	RETURN1  	6
+	56	[208]	RETURN0  	
+constants (19) for 000001ef7f7be4f0:
+	0	S	"HttpRequestType"
+	1	S	"QueryVerInfo"
+	2	S	"HasRequestTypeInFlight"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"Log"
+	6	S	"[LoginProcedure] VersionQuery:SendHttpRequest ignore duplicate QueryVerInfo"
+	7	S	"UE"
+	8	S	"UHttpExt"
+	9	S	"Get"
+	10	N	nil
+	11	S	"LogError"
+	12	S	"[LoginProcedure] VersionQuery:SendHttpRequest UHttpExt unavailable"
+	13	S	"SendRequest"
+	14	S	"type"
+	15	S	"number"
+	16	S	"[LoginProcedure] VersionQuery:SendHttpRequest failed for requestType "
+	17	S	"tostring"
+	18	S	"httpRequestMap"
+locals (6) for 000001ef7f7be4f0:
+	0	self	1	57
+	1	url	1	57
+	2	timeoutSec	1	57
+	3	requestType	1	57
+	4	httpExt	21	57
+	5	uuid	34	57
+upvalues (2) for 000001ef7f7be4f0:
+	0	VersionQuery	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:212,230> (38 instructions at 000001ef7f7be460)
+2 params, 11 slots, 2 upvalues, 6 locals, 13 constants, 0 functions
+	1	[215]	GETFIELD 	2 0 0	; "httpRequestMap"
+	2	[215]	GETTABLE 	2 2 1
+	3	[216]	TEST     	2 1
+	4	[216]	JMP      	1	; to 6
+	5	[217]	RETURN0  	
+	6	[220]	GETTABUP 	3 0 1	; _ENV "UE"
+	7	[220]	GETFIELD 	3 3 2	; "UHttpExt"
+	8	[220]	GETFIELD 	3 3 3	; "Get"
+	9	[220]	CALL     	3 1 2	; 0 in 1 out
+	10	[220]	SELF     	3 3 4k	; "GetState"
+	11	[220]	MOVE     	5 1
+	12	[220]	CALL     	3 3 2	; 2 in 1 out
+	13	[221]	GETTABUP 	4 0 1	; _ENV "UE"
+	14	[221]	GETFIELD 	4 4 2	; "UHttpExt"
+	15	[221]	GETFIELD 	4 4 3	; "Get"
+	16	[221]	CALL     	4 1 2	; 0 in 1 out
+	17	[221]	SELF     	4 4 5k	; "GetResponseContent"
+	18	[221]	MOVE     	6 1
+	19	[221]	CALL     	4 3 2	; 2 in 1 out
+	20	[222]	GETTABUP 	5 0 1	; _ENV "UE"
+	21	[222]	GETFIELD 	5 5 6	; "EHttpState"
+	22	[222]	GETFIELD 	5 5 7	; "Succeeded"
+	23	[222]	EQ       	3 5 1
+	24	[222]	JMP      	1	; to 26
+	25	[222]	LFALSESKIP	5
+	26	[222]	LOADTRUE 	5
+	27	[225]	GETFIELD 	6 0 0	; "httpRequestMap"
+	28	[225]	SETTABLE 	6 1 8k	; nil
+	29	[227]	GETTABUP 	6 1 9	; VersionQuery "HttpRequestType"
+	30	[227]	GETFIELD 	6 6 10	; "QueryVerInfo"
+	31	[227]	EQ       	2 6 0
+	32	[227]	JMP      	5	; to 38
+	33	[228]	SELF     	6 0 11k	; "OnGetVerInfoRsp"
+	34	[228]	MOVE     	8 4
+	35	[228]	MOVE     	9 5
+	36	[228]	LOADK    	10 12	; ""
+	37	[228]	CALL     	6 5 1	; 4 in 0 out
+	38	[230]	RETURN0  	
+constants (13) for 000001ef7f7be460:
+	0	S	"httpRequestMap"
+	1	S	"UE"
+	2	S	"UHttpExt"
+	3	S	"Get"
+	4	S	"GetState"
+	5	S	"GetResponseContent"
+	6	S	"EHttpState"
+	7	S	"Succeeded"
+	8	N	nil
+	9	S	"HttpRequestType"
+	10	S	"QueryVerInfo"
+	11	S	"OnGetVerInfoRsp"
+	12	S	""
+locals (6) for 000001ef7f7be460:
+	0	self	1	39
+	1	UUID	1	39
+	2	requestType	3	39
+	3	state	13	39
+	4	content	20	39
+	5	bSucceeded	27	39
+upvalues (2) for 000001ef7f7be460:
+	0	_ENV	0	0
+	1	VersionQuery	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:236,291> (155 instructions at 000001ef7f7be610)
+4 params, 13 slots, 4 upvalues, 7 locals, 33 constants, 0 functions
+	1	[237]	SELF     	4 0 0k	; "GetIdentity"
+	2	[237]	CALL     	4 2 2	; 1 in 1 out
+	3	[238]	GETTABUP 	5 0 1	; _ENV "_SP"
+	4	[238]	GETFIELD 	5 5 2	; "Logger"
+	5	[238]	GETFIELD 	5 5 3	; "Log"
+	6	[238]	GETTABUP 	6 0 4	; _ENV "string"
+	7	[238]	GETFIELD 	6 6 5	; "format"
+	8	[238]	LOADK    	7 6	; "[LoginProcedure] VersionQuery:OnGetVerInfoRsp bSucceeded=%s client_ver=%s"
+	9	[239]	GETTABUP 	8 0 7	; _ENV "tostring"
+	10	[239]	MOVE     	9 2
+	11	[239]	CALL     	8 2 2	; 1 in 1 out
+	12	[239]	GETTABUP 	9 0 7	; _ENV "tostring"
+	13	[239]	GETFIELD 	10 4 8	; "version"
+	14	[239]	CALL     	9 2 0	; 1 in all out
+	15	[238]	CALL     	6 0 0	; all in all out
+	16	[238]	CALL     	5 0 1	; all in 0 out
+	17	[241]	TEST     	2 1
+	18	[241]	JMP      	17	; to 36
+	19	[243]	GETTABUP 	5 0 1	; _ENV "_SP"
+	20	[243]	GETFIELD 	5 5 2	; "Logger"
+	21	[243]	GETFIELD 	5 5 9	; "LogError"
+	22	[243]	GETTABUP 	6 0 4	; _ENV "string"
+	23	[243]	GETFIELD 	6 6 5	; "format"
+	24	[243]	LOADK    	7 10	; "[LoginProcedure] VersionQuery:OnGetVerInfoRsp network error, client_ver=%s"
+	25	[244]	GETTABUP 	8 0 7	; _ENV "tostring"
+	26	[244]	GETFIELD 	9 4 8	; "version"
+	27	[244]	CALL     	8 2 0	; 1 in all out
+	28	[243]	CALL     	6 0 0	; all in all out
+	29	[243]	CALL     	5 0 1	; all in 0 out
+	30	[245]	SELF     	5 0 11k	; "BroadcastResult"
+	31	[245]	LOADFALSE	7
+	32	[245]	GETTABUP 	8 1 12	; VersionQuery "TextId"
+	33	[245]	GETFIELD 	8 8 13	; "NetworkError"
+	34	[245]	CALL     	5 4 1	; 3 in 0 out
+	35	[246]	RETURN0  	
+	36	[249]	GETTABUP 	5 2 14	; json "decode"
+	37	[249]	MOVE     	6 1
+	38	[249]	CALL     	5 2 2	; 1 in 1 out
+	39	[253]	EQK      	5 15 0	; nil
+	40	[253]	JMP      	11	; to 52
+	41	[254]	GETTABUP 	6 0 1	; _ENV "_SP"
+	42	[254]	GETFIELD 	6 6 2	; "Logger"
+	43	[254]	GETFIELD 	6 6 9	; "LogError"
+	44	[254]	LOADK    	7 16	; "[LoginProcedure] VersionQuery:OnGetVerInfoRsp Version Info is nil"
+	45	[254]	CALL     	6 2 1	; 1 in 0 out
+	46	[255]	SELF     	6 0 11k	; "BroadcastResult"
+	47	[255]	LOADFALSE	8
+	48	[255]	GETTABUP 	9 1 12	; VersionQuery "TextId"
+	49	[255]	GETFIELD 	9 9 17	; "DataInvalid"
+	50	[255]	CALL     	6 4 1	; 3 in 0 out
+	51	[256]	RETURN0  	
+	52	[260]	GETFIELD 	6 5 18	; "Data"
+	53	[260]	EQK      	6 15 1	; nil
+	54	[260]	JMP      	4	; to 59
+	55	[260]	GETFIELD 	6 5 18	; "Data"
+	56	[260]	LEN      	6 6
+	57	[260]	EQI      	6 1 1
+	58	[260]	JMP      	20	; to 79
+	59	[262]	GETTABUP 	6 0 1	; _ENV "_SP"
+	60	[262]	GETFIELD 	6 6 2	; "Logger"
+	61	[262]	GETFIELD 	6 6 9	; "LogError"
+	62	[262]	GETTABUP 	7 0 4	; _ENV "string"
+	63	[262]	GETFIELD 	7 7 5	; "format"
+	64	[262]	LOADK    	8 19	; "[LoginProcedure] VersionQuery:OnGetVerInfoRsp data.Data invalid, client_ver=%s, resp=%s"
+	65	[263]	GETTABUP 	9 0 7	; _ENV "tostring"
+	66	[263]	GETFIELD 	10 4 8	; "version"
+	67	[263]	CALL     	9 2 2	; 1 in 1 out
+	68	[263]	GETTABUP 	10 3 20	; Utils "BuildRedactedVersionInfoLog"
+	69	[263]	MOVE     	11 5
+	70	[263]	CALL     	10 2 0	; 1 in all out
+	71	[262]	CALL     	7 0 0	; all in all out
+	72	[262]	CALL     	6 0 1	; all in 0 out
+	73	[264]	SELF     	6 0 11k	; "BroadcastResult"
+	74	[264]	LOADFALSE	8
+	75	[264]	GETTABUP 	9 1 12	; VersionQuery "TextId"
+	76	[264]	GETFIELD 	9 9 17	; "DataInvalid"
+	77	[264]	CALL     	6 4 1	; 3 in 0 out
+	78	[265]	RETURN0  	
+	79	[268]	GETFIELD 	6 5 18	; "Data"
+	80	[268]	GETI     	6 6 1
+	81	[268]	GETFIELD 	6 6 22	; "ver"
+	82	[268]	SETFIELD 	0 21 6	; "TargetVersion"
+	83	[269]	GETTABUP 	6 0 1	; _ENV "_SP"
+	84	[269]	GETFIELD 	6 6 2	; "Logger"
+	85	[269]	GETFIELD 	6 6 3	; "Log"
+	86	[269]	GETTABUP 	7 0 4	; _ENV "string"
+	87	[269]	GETFIELD 	7 7 5	; "format"
+	88	[269]	LOADK    	8 23	; "[LoginProcedure] VersionQuery:OnGetVerInfoRsp version compare: client=%s remote=%s"
+	89	[270]	GETTABUP 	9 0 7	; _ENV "tostring"
+	90	[270]	GETFIELD 	10 4 8	; "version"
+	91	[270]	CALL     	9 2 2	; 1 in 1 out
+	92	[270]	GETTABUP 	10 0 7	; _ENV "tostring"
+	93	[270]	GETFIELD 	11 0 21	; "TargetVersion"
+	94	[270]	CALL     	10 2 0	; 1 in all out
+	95	[269]	CALL     	7 0 0	; all in all out
+	96	[269]	CALL     	6 0 1	; all in 0 out
+	97	[273]	LOADNIL  	6 0	; 1 out
+	98	[274]	GETTABUP 	7 0 1	; _ENV "_SP"
+	99	[274]	GETFIELD 	7 7 24	; "VersionUpdateManager"
+	100	[274]	GETFIELD 	7 7 25	; "AuditNoDownload"
+	101	[274]	TEST     	7 0
+	102	[274]	JMP      	6	; to 109
+	103	[276]	GETTABUP 	7 3 26	; Utils "IsNewApp"
+	104	[276]	GETFIELD 	8 4 8	; "version"
+	105	[276]	GETFIELD 	9 0 21	; "TargetVersion"
+	106	[276]	CALL     	7 3 2	; 2 in 1 out
+	107	[276]	MOVE     	6 7
+	108	[276]	JMP      	5	; to 114
+	109	[278]	GETTABUP 	7 3 27	; Utils "IsNewVersion"
+	110	[278]	GETFIELD 	8 4 8	; "version"
+	111	[278]	GETFIELD 	9 0 21	; "TargetVersion"
+	112	[278]	CALL     	7 3 2	; 2 in 1 out
+	113	[278]	MOVE     	6 7
+	114	[280]	TEST     	6 0
+	115	[280]	JMP      	20	; to 136
+	116	[281]	GETTABUP 	7 0 1	; _ENV "_SP"
+	117	[281]	GETFIELD 	7 7 2	; "Logger"
+	118	[281]	GETFIELD 	7 7 9	; "LogError"
+	119	[281]	GETTABUP 	8 0 4	; _ENV "string"
+	120	[281]	GETFIELD 	8 8 5	; "format"
+	121	[281]	LOADK    	9 28	; "[LoginProcedure] VersionQuery:OnGetVerInfoRsp client out of date, client=%s remote=%s"
+	122	[282]	GETTABUP 	10 0 7	; _ENV "tostring"
+	123	[282]	GETFIELD 	11 4 8	; "version"
+	124	[282]	CALL     	10 2 2	; 1 in 1 out
+	125	[282]	GETTABUP 	11 0 7	; _ENV "tostring"
+	126	[282]	GETFIELD 	12 0 21	; "TargetVersion"
+	127	[282]	CALL     	11 2 0	; 1 in all out
+	128	[281]	CALL     	8 0 0	; all in all out
+	129	[281]	CALL     	7 0 1	; all in 0 out
+	130	[283]	SELF     	7 0 11k	; "BroadcastResult"
+	131	[283]	LOADFALSE	9
+	132	[283]	GETTABUP 	10 1 12	; VersionQuery "TextId"
+	133	[283]	GETFIELD 	10 10 29	; "OutOfDate"
+	134	[283]	CALL     	7 4 1	; 3 in 0 out
+	135	[284]	RETURN0  	
+	136	[287]	GETTABUP 	7 0 1	; _ENV "_SP"
+	137	[287]	GETFIELD 	7 7 2	; "Logger"
+	138	[287]	GETFIELD 	7 7 3	; "Log"
+	139	[287]	GETTABUP 	8 0 4	; _ENV "string"
+	140	[287]	GETFIELD 	8 8 5	; "format"
+	141	[287]	LOADK    	9 30	; "[LoginProcedure] VersionQuery:OnGetVerInfoRsp version check passed, client=%s remote=%s"
+	142	[288]	GETTABUP 	10 0 7	; _ENV "tostring"
+	143	[288]	GETFIELD 	11 4 8	; "version"
+	144	[288]	CALL     	10 2 2	; 1 in 1 out
+	145	[288]	GETTABUP 	11 0 7	; _ENV "tostring"
+	146	[288]	GETFIELD 	12 0 21	; "TargetVersion"
+	147	[288]	CALL     	11 2 0	; 1 in all out
+	148	[287]	CALL     	8 0 0	; all in all out
+	149	[287]	CALL     	7 0 1	; all in 0 out
+	150	[289]	SETFIELD 	0 31 32k	; "bPassed" true
+	151	[290]	SELF     	7 0 11k	; "BroadcastResult"
+	152	[290]	LOADTRUE 	9
+	153	[290]	LOADNIL  	10 0	; 1 out
+	154	[290]	CALL     	7 4 1	; 3 in 0 out
+	155	[291]	RETURN0  	
+constants (33) for 000001ef7f7be610:
+	0	S	"GetIdentity"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"string"
+	5	S	"format"
+	6	S	"[LoginProcedure] VersionQuery:OnGetVerInfoRsp bSucceeded=%s client_ver=%s"
+	7	S	"tostring"
+	8	S	"version"
+	9	S	"LogError"
+	10	S	"[LoginProcedure] VersionQuery:OnGetVerInfoRsp network error, client_ver=%s"
+	11	S	"BroadcastResult"
+	12	S	"TextId"
+	13	S	"NetworkError"
+	14	S	"decode"
+	15	N	nil
+	16	S	"[LoginProcedure] VersionQuery:OnGetVerInfoRsp Version Info is nil"
+	17	S	"DataInvalid"
+	18	S	"Data"
+	19	S	"[LoginProcedure] VersionQuery:OnGetVerInfoRsp data.Data invalid, client_ver=%s, resp=%s"
+	20	S	"BuildRedactedVersionInfoLog"
+	21	S	"TargetVersion"
+	22	S	"ver"
+	23	S	"[LoginProcedure] VersionQuery:OnGetVerInfoRsp version compare: client=%s remote=%s"
+	24	S	"VersionUpdateManager"
+	25	S	"AuditNoDownload"
+	26	S	"IsNewApp"
+	27	S	"IsNewVersion"
+	28	S	"[LoginProcedure] VersionQuery:OnGetVerInfoRsp client out of date, client=%s remote=%s"
+	29	S	"OutOfDate"
+	30	S	"[LoginProcedure] VersionQuery:OnGetVerInfoRsp version check passed, client=%s remote=%s"
+	31	S	"bPassed"
+	32	B	true
+locals (7) for 000001ef7f7be610:
+	0	self	1	156
+	1	MessageBody	1	156
+	2	bSucceeded	1	156
+	3	Cookie	1	156
+	4	identity	3	156
+	5	data	39	156
+	6	isOutOfDate	98	156
+upvalues (4) for 000001ef7f7be610:
+	0	_ENV	0	0
+	1	VersionQuery	1	0
+	2	json	1	1
+	3	Utils	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\VersionQuery.lua:295,299> (9 instructions at 000001ef7f7beb20)
+3 params, 7 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[296]	GETFIELD 	3 0 0	; "DelVersionChecked"
+	2	[296]	TEST     	3 0
+	3	[296]	JMP      	5	; to 9
+	4	[297]	GETFIELD 	3 0 0	; "DelVersionChecked"
+	5	[297]	SELF     	3 3 1k	; "Broadcast"
+	6	[297]	MOVE     	5 1
+	7	[297]	MOVE     	6 2
+	8	[297]	CALL     	3 4 1	; 3 in 0 out
+	9	[299]	RETURN0  	
+constants (2) for 000001ef7f7beb20:
+	0	S	"DelVersionChecked"
+	1	S	"Broadcast"
+locals (3) for 000001ef7f7beb20:
+	0	self	1	10
+	1	bPassed	1	10
+	2	textId	1	10
+upvalues (0) for 000001ef7f7beb20:

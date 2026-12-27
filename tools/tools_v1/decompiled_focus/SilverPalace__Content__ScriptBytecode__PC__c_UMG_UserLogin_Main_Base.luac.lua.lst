@@ -1,0 +1,436 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:0,0> (40 instructions at 000001cd29de62d0)
+0+ params, 3 slots, 1 upvalue, 1 local, 19 constants, 14 functions
+	1	[1]	VARARGPREP	0
+	2	[29]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[29]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[29]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[29]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[29]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[29]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[29]	CALL     	0 2 2	; 1 in 1 out
+	9	[66]	CLOSURE  	1 0	; 000001cd29de7880
+	10	[41]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[74]	CLOSURE  	1 1	; 000001cd29de7d70
+	12	[72]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[78]	CLOSURE  	1 2	; 000001cd29de7e80
+	14	[76]	SETFIELD 	0 7 1	; "OnShow"
+	15	[82]	CLOSURE  	1 3	; 000001cd29de7f80
+	16	[80]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[88]	CLOSURE  	1 4	; 000001cd29de9090
+	18	[86]	SETFIELD 	0 9 1	; "BindEvent_Btn_Notice_Btn_Item_OnClicked"
+	19	[93]	CLOSURE  	1 5	; 000001cd29de91b0
+	20	[91]	SETFIELD 	0 10 1	; "BindEvent_Btn_Setting_Btn_Item_OnClicked"
+	21	[98]	CLOSURE  	1 6	; 000001cd29de92d0
+	22	[96]	SETFIELD 	0 11 1	; "BindEvent_Btn_Change_Btn_Item_OnClicked"
+	23	[101]	LOADK    	1 12	; "BindEvent_Btn_ResRestore_Btn_Item_OnClicked"
+	24	[103]	CLOSURE  	2 7	; 000001cd29decef0
+	25	[101]	SETTABLE 	0 1 2
+	26	[108]	CLOSURE  	1 8	; 000001cd29dece60
+	27	[106]	SETFIELD 	0 13 1	; "BindEvent_Btn_Exit_Btn_Item_OnClicked"
+	28	[113]	CLOSURE  	1 9	; 000001cd29decb90
+	29	[111]	SETFIELD 	0 14 1	; "BindEvent_Button_LimitAge_OnClicked"
+	30	[118]	CLOSURE  	1 10	; 000001cd29dec9e0
+	31	[116]	SETFIELD 	0 15 1	; "BindEvent_Button_Start_OnClicked"
+	32	[123]	CLOSURE  	1 11	; 000001cd29ded0a0
+	33	[121]	SETFIELD 	0 16 1	; "BindEvent_Btn_PreDownload_OnClicked"
+	34	[126]	LOADK    	1 17	; "BindEvent_Btn_ClearPSO_Btn_Item_OnClicked"
+	35	[128]	CLOSURE  	2 12	; 000001cd29decd40
+	36	[126]	SETTABLE 	0 1 2
+	37	[133]	CLOSURE  	1 13	; 000001cd29decb00
+	38	[131]	SETFIELD 	0 18 1	; "BindEvent_Btn_Filing_OnClicked"
+	39	[135]	RETURN   	0 2 1	; 1 out
+	40	[135]	RETURN   	1 1 1	; 0 out
+constants (19) for 000001cd29de62d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"BindEvent_Btn_Notice_Btn_Item_OnClicked"
+	10	S	"BindEvent_Btn_Setting_Btn_Item_OnClicked"
+	11	S	"BindEvent_Btn_Change_Btn_Item_OnClicked"
+	12	S	"BindEvent_Btn_ResRestore_Btn_Item_OnClicked"
+	13	S	"BindEvent_Btn_Exit_Btn_Item_OnClicked"
+	14	S	"BindEvent_Button_LimitAge_OnClicked"
+	15	S	"BindEvent_Button_Start_OnClicked"
+	16	S	"BindEvent_Btn_PreDownload_OnClicked"
+	17	S	"BindEvent_Btn_ClearPSO_Btn_Item_OnClicked"
+	18	S	"BindEvent_Btn_Filing_OnClicked"
+locals (1) for 000001cd29de62d0:
+	0	c_UMG_UserLogin_Main_Base	9	41
+upvalues (1) for 000001cd29de62d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:41,66> (99 instructions at 000001cd29de7880)
+1 param, 3 slots, 1 upvalue, 1 local, 28 constants, 0 functions
+	1	[44]	NEWTABLE 	1 6 0	; 0
+	2	[44]	EXTRAARG 	0
+	3	[45]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[45]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[45]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[45]	GETFIELD 	2 2 5	; "uint8"
+	7	[45]	SETFIELD 	1 1 2	; "Button_Start_Visibility"
+	8	[46]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[46]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[46]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[46]	GETFIELD 	2 2 7	; "FText"
+	12	[46]	SETFIELD 	1 6 2	; "Btn_Notice_Txt_Item_Text"
+	13	[47]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[47]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[47]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	16	[47]	GETFIELD 	2 2 7	; "FText"
+	17	[47]	SETFIELD 	1 8 2	; "Btn_Setting_Txt_Item_Text"
+	18	[48]	GETTABUP 	2 0 2	; _ENV "_SP"
+	19	[48]	GETFIELD 	2 2 3	; "CommonDefine"
+	20	[48]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	21	[48]	GETFIELD 	2 2 7	; "FText"
+	22	[48]	SETFIELD 	1 9 2	; "Btn_Change_Txt_Item_Text"
+	23	[49]	GETTABUP 	2 0 2	; _ENV "_SP"
+	24	[49]	GETFIELD 	2 2 3	; "CommonDefine"
+	25	[49]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	26	[49]	GETFIELD 	2 2 7	; "FText"
+	27	[49]	SETFIELD 	1 10 2	; "Btn_ResRestore_Txt_Item_Text"
+	28	[50]	GETTABUP 	2 0 2	; _ENV "_SP"
+	29	[50]	GETFIELD 	2 2 3	; "CommonDefine"
+	30	[50]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	31	[50]	GETFIELD 	2 2 5	; "uint8"
+	32	[50]	SETFIELD 	1 11 2	; "Btn_ResRestore_Visibility"
+	33	[51]	GETTABUP 	2 0 2	; _ENV "_SP"
+	34	[51]	GETFIELD 	2 2 3	; "CommonDefine"
+	35	[51]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	36	[51]	GETFIELD 	2 2 7	; "FText"
+	37	[51]	SETFIELD 	1 12 2	; "Btn_Exit_Txt_Item_Text"
+	38	[52]	GETTABUP 	2 0 2	; _ENV "_SP"
+	39	[52]	GETFIELD 	2 2 3	; "CommonDefine"
+	40	[52]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	41	[52]	GETFIELD 	2 2 7	; "FText"
+	42	[52]	SETFIELD 	1 13 2	; "Txt_Version_Text"
+	43	[53]	GETTABUP 	2 0 2	; _ENV "_SP"
+	44	[53]	GETFIELD 	2 2 3	; "CommonDefine"
+	45	[53]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	46	[53]	GETFIELD 	2 2 5	; "uint8"
+	47	[53]	SETFIELD 	1 14 2	; "Overlay_ToolsOcclusion_Visibility"
+	48	[54]	GETTABUP 	2 0 2	; _ENV "_SP"
+	49	[54]	GETFIELD 	2 2 3	; "CommonDefine"
+	50	[54]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	51	[54]	GETFIELD 	2 2 5	; "uint8"
+	52	[54]	SETFIELD 	1 15 2	; "Btn_Notice_Visibility"
+	53	[55]	GETTABUP 	2 0 2	; _ENV "_SP"
+	54	[55]	GETFIELD 	2 2 3	; "CommonDefine"
+	55	[55]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	56	[55]	GETFIELD 	2 2 5	; "uint8"
+	57	[55]	SETFIELD 	1 16 2	; "Overlay_LimitAge_Visibility"
+	58	[56]	GETTABUP 	2 0 2	; _ENV "_SP"
+	59	[56]	GETFIELD 	2 2 3	; "CommonDefine"
+	60	[56]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	61	[56]	GETFIELD 	2 2 5	; "uint8"
+	62	[56]	SETFIELD 	1 17 2	; "Btn_ClearPSO_Visibility"
+	63	[57]	GETTABUP 	2 0 2	; _ENV "_SP"
+	64	[57]	GETFIELD 	2 2 3	; "CommonDefine"
+	65	[57]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	66	[57]	GETFIELD 	2 2 5	; "uint8"
+	67	[57]	SETFIELD 	1 18 2	; "Txt_Publish_Visibility"
+	68	[58]	GETTABUP 	2 0 2	; _ENV "_SP"
+	69	[58]	GETFIELD 	2 2 3	; "CommonDefine"
+	70	[58]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	71	[58]	GETFIELD 	2 2 5	; "uint8"
+	72	[58]	SETFIELD 	1 19 2	; "Panel_Filing_Visibility"
+	73	[59]	GETTABUP 	2 0 2	; _ENV "_SP"
+	74	[59]	GETFIELD 	2 2 3	; "CommonDefine"
+	75	[59]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	76	[59]	GETFIELD 	2 2 7	; "FText"
+	77	[59]	SETFIELD 	1 20 2	; "Txt_PreDownload_Text"
+	78	[60]	GETTABUP 	2 0 2	; _ENV "_SP"
+	79	[60]	GETFIELD 	2 2 3	; "CommonDefine"
+	80	[60]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	81	[60]	GETFIELD 	2 2 22	; "bool"
+	82	[60]	SETFIELD 	1 21 2	; "Btn_PreDownload_bIsEnabled"
+	83	[61]	GETTABUP 	2 0 2	; _ENV "_SP"
+	84	[61]	GETFIELD 	2 2 3	; "CommonDefine"
+	85	[61]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	86	[61]	GETFIELD 	2 2 5	; "uint8"
+	87	[61]	SETFIELD 	1 23 2	; "Btn_PreDownload_Visibility"
+	88	[62]	GETTABUP 	2 0 2	; _ENV "_SP"
+	89	[62]	GETFIELD 	2 2 3	; "CommonDefine"
+	90	[62]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	91	[62]	GETFIELD 	2 2 5	; "uint8"
+	92	[62]	SETFIELD 	1 24 2	; "FrameFocus_Visibility"
+	93	[63]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	94	[65]	GETTABUP 	1 0 2	; _ENV "_SP"
+	95	[65]	GETFIELD 	1 1 25	; "Logger"
+	96	[65]	GETFIELD 	1 1 26	; "LogWarn"
+	97	[65]	LOADK    	2 27	; "c_UMG_UserLogin_Main_Base:OnInitialize Please override this function on Controller"
+	98	[65]	CALL     	1 2 1	; 1 in 0 out
+	99	[66]	RETURN0  	
+constants (28) for 000001cd29de7880:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"Button_Start_Visibility"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"uint8"
+	6	S	"Btn_Notice_Txt_Item_Text"
+	7	S	"FText"
+	8	S	"Btn_Setting_Txt_Item_Text"
+	9	S	"Btn_Change_Txt_Item_Text"
+	10	S	"Btn_ResRestore_Txt_Item_Text"
+	11	S	"Btn_ResRestore_Visibility"
+	12	S	"Btn_Exit_Txt_Item_Text"
+	13	S	"Txt_Version_Text"
+	14	S	"Overlay_ToolsOcclusion_Visibility"
+	15	S	"Btn_Notice_Visibility"
+	16	S	"Overlay_LimitAge_Visibility"
+	17	S	"Btn_ClearPSO_Visibility"
+	18	S	"Txt_Publish_Visibility"
+	19	S	"Panel_Filing_Visibility"
+	20	S	"Txt_PreDownload_Text"
+	21	S	"Btn_PreDownload_bIsEnabled"
+	22	S	"bool"
+	23	S	"Btn_PreDownload_Visibility"
+	24	S	"FrameFocus_Visibility"
+	25	S	"Logger"
+	26	S	"LogWarn"
+	27	S	"c_UMG_UserLogin_Main_Base:OnInitialize Please override this function on Controller"
+locals (1) for 000001cd29de7880:
+	0	self	1	100
+upvalues (1) for 000001cd29de7880:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:72,74> (6 instructions at 000001cd29de7d70)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[73]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[73]	GETFIELD 	1 1 1	; "Logger"
+	3	[73]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[73]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:OnUnInitialize Please override this function on Controller"
+	5	[73]	CALL     	1 2 1	; 1 in 0 out
+	6	[74]	RETURN0  	
+constants (4) for 000001cd29de7d70:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:OnUnInitialize Please override this function on Controller"
+locals (1) for 000001cd29de7d70:
+	0	self	1	7
+upvalues (1) for 000001cd29de7d70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:76,78> (6 instructions at 000001cd29de7e80)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[77]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[77]	GETFIELD 	1 1 1	; "Logger"
+	3	[77]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[77]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:OnShow Please override this function on Controller"
+	5	[77]	CALL     	1 2 1	; 1 in 0 out
+	6	[78]	RETURN0  	
+constants (4) for 000001cd29de7e80:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:OnShow Please override this function on Controller"
+locals (1) for 000001cd29de7e80:
+	0	self	1	7
+upvalues (1) for 000001cd29de7e80:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:80,82> (6 instructions at 000001cd29de7f80)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[81]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[81]	GETFIELD 	1 1 1	; "Logger"
+	3	[81]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[81]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:OnHidden Please override this function on Controller"
+	5	[81]	CALL     	1 2 1	; 1 in 0 out
+	6	[82]	RETURN0  	
+constants (4) for 000001cd29de7f80:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:OnHidden Please override this function on Controller"
+locals (1) for 000001cd29de7f80:
+	0	self	1	7
+upvalues (1) for 000001cd29de7f80:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:86,88> (6 instructions at 000001cd29de9090)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[87]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[87]	GETFIELD 	1 1 1	; "Logger"
+	3	[87]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[87]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:BindEvent_Btn_Notice_Btn_Item_OnClicked Please override this function on Controller"
+	5	[87]	CALL     	1 2 1	; 1 in 0 out
+	6	[88]	RETURN0  	
+constants (4) for 000001cd29de9090:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:BindEvent_Btn_Notice_Btn_Item_OnClicked Please override this function on Controller"
+locals (1) for 000001cd29de9090:
+	0	self	1	7
+upvalues (1) for 000001cd29de9090:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:91,93> (6 instructions at 000001cd29de91b0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[92]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[92]	GETFIELD 	1 1 1	; "Logger"
+	3	[92]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[92]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:BindEvent_Btn_Setting_Btn_Item_OnClicked Please override this function on Controller"
+	5	[92]	CALL     	1 2 1	; 1 in 0 out
+	6	[93]	RETURN0  	
+constants (4) for 000001cd29de91b0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:BindEvent_Btn_Setting_Btn_Item_OnClicked Please override this function on Controller"
+locals (1) for 000001cd29de91b0:
+	0	self	1	7
+upvalues (1) for 000001cd29de91b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:96,98> (6 instructions at 000001cd29de92d0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[97]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[97]	GETFIELD 	1 1 1	; "Logger"
+	3	[97]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[97]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:BindEvent_Btn_Change_Btn_Item_OnClicked Please override this function on Controller"
+	5	[97]	CALL     	1 2 1	; 1 in 0 out
+	6	[98]	RETURN0  	
+constants (4) for 000001cd29de92d0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:BindEvent_Btn_Change_Btn_Item_OnClicked Please override this function on Controller"
+locals (1) for 000001cd29de92d0:
+	0	self	1	7
+upvalues (1) for 000001cd29de92d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:101,103> (6 instructions at 000001cd29decef0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[102]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[102]	GETFIELD 	1 1 1	; "Logger"
+	3	[102]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[102]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:BindEvent_Btn_ResRestore_Btn_Item_OnClicked Please override this function on Controller"
+	5	[102]	CALL     	1 2 1	; 1 in 0 out
+	6	[103]	RETURN0  	
+constants (4) for 000001cd29decef0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:BindEvent_Btn_ResRestore_Btn_Item_OnClicked Please override this function on Controller"
+locals (1) for 000001cd29decef0:
+	0	self	1	7
+upvalues (1) for 000001cd29decef0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:106,108> (6 instructions at 000001cd29dece60)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[107]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[107]	GETFIELD 	1 1 1	; "Logger"
+	3	[107]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[107]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:BindEvent_Btn_Exit_Btn_Item_OnClicked Please override this function on Controller"
+	5	[107]	CALL     	1 2 1	; 1 in 0 out
+	6	[108]	RETURN0  	
+constants (4) for 000001cd29dece60:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:BindEvent_Btn_Exit_Btn_Item_OnClicked Please override this function on Controller"
+locals (1) for 000001cd29dece60:
+	0	self	1	7
+upvalues (1) for 000001cd29dece60:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:111,113> (6 instructions at 000001cd29decb90)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[112]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[112]	GETFIELD 	1 1 1	; "Logger"
+	3	[112]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[112]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:BindEvent_Button_LimitAge_OnClicked Please override this function on Controller"
+	5	[112]	CALL     	1 2 1	; 1 in 0 out
+	6	[113]	RETURN0  	
+constants (4) for 000001cd29decb90:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:BindEvent_Button_LimitAge_OnClicked Please override this function on Controller"
+locals (1) for 000001cd29decb90:
+	0	self	1	7
+upvalues (1) for 000001cd29decb90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:116,118> (6 instructions at 000001cd29dec9e0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[117]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[117]	GETFIELD 	1 1 1	; "Logger"
+	3	[117]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[117]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:BindEvent_Button_Start_OnClicked Please override this function on Controller"
+	5	[117]	CALL     	1 2 1	; 1 in 0 out
+	6	[118]	RETURN0  	
+constants (4) for 000001cd29dec9e0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:BindEvent_Button_Start_OnClicked Please override this function on Controller"
+locals (1) for 000001cd29dec9e0:
+	0	self	1	7
+upvalues (1) for 000001cd29dec9e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:121,123> (6 instructions at 000001cd29ded0a0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[122]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[122]	GETFIELD 	1 1 1	; "Logger"
+	3	[122]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[122]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:BindEvent_Btn_PreDownload_OnClicked Please override this function on Controller"
+	5	[122]	CALL     	1 2 1	; 1 in 0 out
+	6	[123]	RETURN0  	
+constants (4) for 000001cd29ded0a0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:BindEvent_Btn_PreDownload_OnClicked Please override this function on Controller"
+locals (1) for 000001cd29ded0a0:
+	0	self	1	7
+upvalues (1) for 000001cd29ded0a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:126,128> (6 instructions at 000001cd29decd40)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[127]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[127]	GETFIELD 	1 1 1	; "Logger"
+	3	[127]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[127]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:BindEvent_Btn_ClearPSO_Btn_Item_OnClicked Please override this function on Controller"
+	5	[127]	CALL     	1 2 1	; 1 in 0 out
+	6	[128]	RETURN0  	
+constants (4) for 000001cd29decd40:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:BindEvent_Btn_ClearPSO_Btn_Item_OnClicked Please override this function on Controller"
+locals (1) for 000001cd29decd40:
+	0	self	1	7
+upvalues (1) for 000001cd29decd40:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\ControllerBase\c_UMG_UserLogin_Main_Base.lua:131,133> (6 instructions at 000001cd29decb00)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[132]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[132]	GETFIELD 	1 1 1	; "Logger"
+	3	[132]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[132]	LOADK    	2 3	; "c_UMG_UserLogin_Main_Base:BindEvent_Btn_Filing_OnClicked Please override this function on Controller"
+	5	[132]	CALL     	1 2 1	; 1 in 0 out
+	6	[133]	RETURN0  	
+constants (4) for 000001cd29decb00:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_UserLogin_Main_Base:BindEvent_Btn_Filing_OnClicked Please override this function on Controller"
+locals (1) for 000001cd29decb00:
+	0	self	1	7
+upvalues (1) for 000001cd29decb00:
+	0	_ENV	0	0

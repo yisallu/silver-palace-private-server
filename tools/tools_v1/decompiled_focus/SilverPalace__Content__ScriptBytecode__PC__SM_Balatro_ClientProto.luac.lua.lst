@@ -1,0 +1,337 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\CommonSubModule\SubModule_Balatro\SM_Balatro_ClientProto.lua:0,0> (14 instructions at 00000152934662d0)
+0+ params, 3 slots, 1 upvalue, 2 locals, 8 constants, 2 functions
+	1	[1]	VARARGPREP	0
+	2	[3]	NEWTABLE 	0 0 0	; 0
+	3	[3]	EXTRAARG 	0
+	4	[65]	SETFIELD 	0 0 1k	; "SnapshotProtoSchema" "    syntax = \"proto3\";\n    package balatro_client;\n\n    message CardSnapshot {\n        uint32 number      = 1;\n        uint32 suit        = 2;\n        uint32 buff_type   = 3;\n        uint32 buff_value  = 4;\n        uint32 edition     = 5;\n        uint32 seal        = 6;\n        int32  extra_bonus = 7;\n    }\n\n    message DeckDiff {\n        repeated CardSnapshot added    = 1;\n        repeated CardSnapshot removed  = 2;\n        repeated CardSnapshot modified = 3;\n    }\n\n    message JokerCustomKV {\n        string key   = 1;\n        int32  value = 2;\n    }\n\n    message JokerMod {\n        uint32 slot_index      = 1;\n        int32  chips           = 2;\n        int32  mult            = 3;\n        uint32 mult_multiplier = 4;\n        int32  money           = 5;\n        uint32 joker_id        = 6;\n        repeated JokerCustomKV custom_state = 7;\n    }\n\n    message HandLevel {\n        uint32 hand_type = 1;\n        uint32 level     = 2;\n    }\n\n    message EditionCount {\n        uint32 edition = 1;\n        uint32 count   = 2;\n    }\n\n    message UsedPlanetTypes {\n        uint32 type    = 1;\n        uint32 count   = 2;\n    }\n\n    message ClientSnapshot {\n        DeckDiff              deck_diff        = 1;\n        repeated JokerMod     joker_mods       = 2;\n        repeated HandLevel    hand_levels      = 3;\n        repeated uint32       played_hands     = 4;\n        uint64                max_hand_score   = 5;\n        repeated EditionCount edition_cards    = 6;\n        uint32                total_played     = 7;\n        uint32                total_discarded  = 8;\n        repeated UsedPlanetTypes used_planet   = 9;\n    }\n"
+	5	[67]	SETFIELD 	0 2 3k	; "SnapshotProtoMessage" "balatro_client.ClientSnapshot"
+	6	[71]	GETTABUP 	1 0 4	; _ENV "require"
+	7	[71]	LOADK    	2 5	; "Util/Json/dkjson"
+	8	[71]	CALL     	1 2 2	; 1 in 1 out
+	9	[133]	CLOSURE  	2 0	; 0000015293467d00
+	10	[81]	SETFIELD 	0 6 2	; "BuildTrackParamsFromSnapshot"
+	11	[154]	CLOSURE  	2 1	; 0000015293468ce0
+	12	[137]	SETFIELD 	0 7 2	; "ReportPlayEndSettlement"
+	13	[158]	RETURN   	0 2 1	; 1 out
+	14	[158]	RETURN   	2 1 1	; 0 out
+constants (8) for 00000152934662d0:
+	0	S	"SnapshotProtoSchema"
+	1	S	"    syntax = \"proto3\";\n    package balatro_client;\n\n    message CardSnapshot {\n        uint32 number      = 1;\n        uint32 suit        = 2;\n        uint32 buff_type   = 3;\n        uint32 buff_value  = 4;\n        uint32 edition     = 5;\n        uint32 seal        = 6;\n        int32  extra_bonus = 7;\n    }\n\n    message DeckDiff {\n        repeated CardSnapshot added    = 1;\n        repeated CardSnapshot removed  = 2;\n        repeated CardSnapshot modified = 3;\n    }\n\n    message JokerCustomKV {\n        string key   = 1;\n        int32  value = 2;\n    }\n\n    message JokerMod {\n        uint32 slot_index      = 1;\n        int32  chips           = 2;\n        int32  mult            = 3;\n        uint32 mult_multiplier = 4;\n        int32  money           = 5;\n        uint32 joker_id        = 6;\n        repeated JokerCustomKV custom_state = 7;\n    }\n\n    message HandLevel {\n        uint32 hand_type = 1;\n        uint32 level     = 2;\n    }\n\n    message EditionCount {\n        uint32 edition = 1;\n        uint32 count   = 2;\n    }\n\n    message UsedPlanetTypes {\n        uint32 type    = 1;\n        uint32 count   = 2;\n    }\n\n    message ClientSnapshot {\n        DeckDiff              deck_diff        = 1;\n        repeated JokerMod     joker_mods       = 2;\n        repeated HandLevel    hand_levels      = 3;\n        repeated uint32       played_hands     = 4;\n        uint64                max_hand_score   = 5;\n        repeated EditionCount edition_cards    = 6;\n        uint32                total_played     = 7;\n        uint32                total_discarded  = 8;\n        repeated UsedPlanetTypes used_planet   = 9;\n    }\n"
+	2	S	"SnapshotProtoMessage"
+	3	S	"balatro_client.ClientSnapshot"
+	4	S	"require"
+	5	S	"Util/Json/dkjson"
+	6	S	"BuildTrackParamsFromSnapshot"
+	7	S	"ReportPlayEndSettlement"
+locals (2) for 00000152934662d0:
+	0	SM_Balatro_ClientProto	4	15
+	1	dkjson	9	15
+upvalues (1) for 00000152934662d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\CommonSubModule\SubModule_Balatro\SM_Balatro_ClientProto.lua:81,133> (147 instructions at 0000015293467d00)
+5 params, 20 slots, 3 upvalues, 31 locals, 35 constants, 0 functions
+	1	[82]	TEST     	0 0
+	2	[82]	JMP      	2	; to 5
+	3	[82]	EQK      	0 0 0	; ""
+	4	[82]	JMP      	2	; to 7
+	5	[82]	LOADNIL  	5 0	; 1 out
+	6	[82]	RETURN   	5 2 0	; 1 out
+	7	[83]	GETTABUP 	5 0 1	; _ENV "_SP"
+	8	[83]	GETFIELD 	5 5 2	; "pb"
+	9	[83]	GETFIELD 	5 5 3	; "decode"
+	10	[83]	GETTABUP 	6 1 4	; SM_Balatro_ClientProto "SnapshotProtoMessage"
+	11	[83]	MOVE     	7 0
+	12	[83]	CALL     	5 3 2	; 2 in 1 out
+	13	[84]	TEST     	5 1
+	14	[84]	JMP      	2	; to 17
+	15	[84]	LOADNIL  	6 0	; 1 out
+	16	[84]	RETURN   	6 2 0	; 1 out
+	17	[87]	NEWTABLE 	6 0 0	; 0
+	18	[87]	EXTRAARG 	0
+	19	[88]	GETTABUP 	7 0 5	; _ENV "ipairs"
+	20	[88]	GETFIELD 	8 5 6	; "played_hands"
+	21	[88]	TEST     	8 1
+	22	[88]	JMP      	2	; to 25
+	23	[88]	NEWTABLE 	8 0 0	; 0
+	24	[88]	EXTRAARG 	0
+	25	[88]	CALL     	7 2 5	; 1 in 4 out
+	26	[88]	TFORPREP 	7 7	; to 34
+	27	[89]	GETTABLE 	13 6 12
+	28	[89]	TEST     	13 1
+	29	[89]	JMP      	1	; to 31
+	30	[89]	LOADI    	13 0
+	31	[89]	ADDI     	13 13 1
+	32	[89]	MMBINI   	13 1 6 0	; __add
+	33	[89]	SETTABLE 	6 12 13
+	34	[88]	TFORCALL 	7 2
+	35	[88]	TFORLOOP 	7 9	; to 27
+	36	[90]	CLOSE    	7
+	37	[93]	NEWTABLE 	7 0 0	; 0
+	38	[93]	EXTRAARG 	0
+	39	[94]	GETTABUP 	8 0 5	; _ENV "ipairs"
+	40	[94]	GETFIELD 	9 5 7	; "joker_mods"
+	41	[94]	TEST     	9 1
+	42	[94]	JMP      	2	; to 45
+	43	[94]	NEWTABLE 	9 0 0	; 0
+	44	[94]	EXTRAARG 	0
+	45	[94]	CALL     	8 2 5	; 1 in 4 out
+	46	[94]	TFORPREP 	8 11	; to 58
+	47	[95]	GETFIELD 	14 13 8	; "joker_id"
+	48	[95]	TEST     	14 0
+	49	[95]	JMP      	8	; to 58
+	50	[95]	GETFIELD 	14 13 8	; "joker_id"
+	51	[95]	GTI      	14 0 0
+	52	[95]	JMP      	5	; to 58
+	53	[96]	GETTABUP 	14 0 9	; _ENV "table"
+	54	[96]	GETFIELD 	14 14 10	; "insert"
+	55	[96]	MOVE     	15 7
+	56	[96]	GETFIELD 	16 13 8	; "joker_id"
+	57	[96]	CALL     	14 3 1	; 2 in 0 out
+	58	[94]	TFORCALL 	8 2
+	59	[94]	TFORLOOP 	8 13	; to 47
+	60	[98]	CLOSE    	8
+	61	[100]	GETTABUP 	8 2 11	; dkjson "encode"
+	62	[100]	NEWTABLE 	9 4 0	; 0
+	63	[100]	EXTRAARG 	0
+	64	[101]	GETFIELD 	10 5 12	; "max_hand_score"
+	65	[101]	TEST     	10 1
+	66	[101]	JMP      	1	; to 68
+	67	[101]	LOADI    	10 0
+	68	[101]	SETFIELD 	9 12 10	; "max_hand_score"
+	69	[102]	GETFIELD 	10 5 13	; "total_played"
+	70	[102]	TEST     	10 1
+	71	[102]	JMP      	1	; to 73
+	72	[102]	LOADI    	10 0
+	73	[102]	SETFIELD 	9 13 10	; "total_played"
+	74	[103]	GETFIELD 	10 5 14	; "total_discarded"
+	75	[103]	TEST     	10 1
+	76	[103]	JMP      	1	; to 78
+	77	[103]	LOADI    	10 0
+	78	[103]	SETFIELD 	9 14 10	; "total_discarded"
+	79	[104]	TESTSET  	10 3 1
+	80	[104]	JMP      	1	; to 82
+	81	[104]	LOADI    	10 0
+	82	[104]	SETFIELD 	9 15 10	; "final_money"
+	83	[105]	SETFIELD 	9 6 6	; "played_hands"
+	84	[106]	SETFIELD 	9 16 7	; "joker_ids"
+	85	[100]	CALL     	8 2 2	; 1 in 1 out
+	86	[109]	NEWTABLE 	9 0 0	; 0
+	87	[109]	EXTRAARG 	0
+	88	[110]	GETTABUP 	10 0 5	; _ENV "ipairs"
+	89	[110]	GETFIELD 	11 5 17	; "hand_levels"
+	90	[110]	TEST     	11 1
+	91	[110]	JMP      	2	; to 94
+	92	[110]	NEWTABLE 	11 0 0	; 0
+	93	[110]	EXTRAARG 	0
+	94	[110]	CALL     	10 2 5	; 1 in 4 out
+	95	[110]	TFORPREP 	10 16	; to 112
+	96	[111]	GETTABUP 	16 0 9	; _ENV "table"
+	97	[111]	GETFIELD 	16 16 10	; "insert"
+	98	[111]	MOVE     	17 9
+	99	[111]	NEWTABLE 	18 3 0	; 0
+	100	[111]	EXTRAARG 	0
+	101	[112]	GETFIELD 	19 15 19	; "hand_type"
+	102	[112]	SETFIELD 	18 18 19	; "card_list"
+	103	[113]	GETFIELD 	19 15 21	; "level"
+	104	[113]	SETFIELD 	18 20 19	; "card_level"
+	105	[114]	GETFIELD 	19 15 19	; "hand_type"
+	106	[114]	GETTABLE 	19 6 19
+	107	[114]	TEST     	19 1
+	108	[114]	JMP      	1	; to 110
+	109	[114]	LOADI    	19 0
+	110	[114]	SETFIELD 	18 22 19	; "card_times"
+	111	[111]	CALL     	16 3 1	; 2 in 0 out
+	112	[110]	TFORCALL 	10 2
+	113	[110]	TFORLOOP 	10 18	; to 96
+	114	[116]	CLOSE    	10
+	115	[117]	GETTABUP 	10 2 11	; dkjson "encode"
+	116	[117]	MOVE     	11 9
+	117	[117]	CALL     	10 2 2	; 1 in 1 out
+	118	[119]	LOADI    	11 0
+	119	[120]	GETTABUP 	12 0 1	; _ENV "_SP"
+	120	[120]	GETFIELD 	12 12 23	; "DataManager"
+	121	[120]	SELF     	12 12 24k	; "GetTableRowByID"
+	122	[120]	GETTABUP 	14 0 1	; _ENV "_SP"
+	123	[120]	GETFIELD 	14 14 23	; "DataManager"
+	124	[120]	GETFIELD 	14 14 25	; "DBConfig"
+	125	[120]	GETFIELD 	14 14 26	; "TableType"
+	126	[120]	GETFIELD 	14 14 27	; "P_BalatroPVELevelTable"
+	127	[120]	MOVE     	15 1
+	128	[120]	CALL     	12 4 2	; 3 in 1 out
+	129	[121]	TEST     	12 0
+	130	[121]	JMP      	4	; to 135
+	131	[122]	GETFIELD 	13 12 28	; "CharacterID"
+	132	[122]	TESTSET  	11 13 1
+	133	[122]	JMP      	1	; to 135
+	134	[122]	LOADI    	11 0
+	135	[125]	NEWTABLE 	13 4 0	; 0
+	136	[125]	EXTRAARG 	0
+	137	[126]	TESTSET  	14 4 1
+	138	[126]	JMP      	1	; to 140
+	139	[126]	LOADI    	14 0
+	140	[126]	SETFIELD 	13 29 14	; "run_uid"
+	141	[127]	SETFIELD 	13 30 1	; "stage_id"
+	142	[128]	SETFIELD 	13 31 2	; "round_id"
+	143	[129]	SETFIELD 	13 32 11	; "card_character_id"
+	144	[130]	SETFIELD 	13 33 8	; "result_info"
+	145	[131]	SETFIELD 	13 34 10	; "card_info"
+	146	[132]	RETURN   	13 2 0	; 1 out
+	147	[133]	RETURN   	13 1 0	; 0 out
+constants (35) for 0000015293467d00:
+	0	S	""
+	1	S	"_SP"
+	2	S	"pb"
+	3	S	"decode"
+	4	S	"SnapshotProtoMessage"
+	5	S	"ipairs"
+	6	S	"played_hands"
+	7	S	"joker_mods"
+	8	S	"joker_id"
+	9	S	"table"
+	10	S	"insert"
+	11	S	"encode"
+	12	S	"max_hand_score"
+	13	S	"total_played"
+	14	S	"total_discarded"
+	15	S	"final_money"
+	16	S	"joker_ids"
+	17	S	"hand_levels"
+	18	S	"card_list"
+	19	S	"hand_type"
+	20	S	"card_level"
+	21	S	"level"
+	22	S	"card_times"
+	23	S	"DataManager"
+	24	S	"GetTableRowByID"
+	25	S	"DBConfig"
+	26	S	"TableType"
+	27	S	"P_BalatroPVELevelTable"
+	28	S	"CharacterID"
+	29	S	"run_uid"
+	30	S	"stage_id"
+	31	S	"round_id"
+	32	S	"card_character_id"
+	33	S	"result_info"
+	34	S	"card_info"
+locals (31) for 0000015293467d00:
+	0	snapshotBytes	1	148
+	1	stageId	1	148
+	2	roundIndex	1	148
+	3	finalMoney	1	148
+	4	runUid	1	148
+	5	snapshot	13	148
+	6	playedHandsMap	19	148
+	7	(for state)	26	36
+	8	(for state)	26	36
+	9	(for state)	26	36
+	10	(for state)	26	36
+	11	_	27	34
+	12	handType	27	34
+	13	jokerIds	39	148
+	14	(for state)	46	60
+	15	(for state)	46	60
+	16	(for state)	46	60
+	17	(for state)	46	60
+	18	_	47	58
+	19	mod	47	58
+	20	result_info	86	148
+	21	cardEntries	88	148
+	22	(for state)	95	114
+	23	(for state)	95	114
+	24	(for state)	95	114
+	25	(for state)	95	114
+	26	_	96	112
+	27	entry	96	112
+	28	card_info	118	148
+	29	characterId	119	148
+	30	levelData	129	148
+upvalues (3) for 0000015293467d00:
+	0	_ENV	0	0
+	1	SM_Balatro_ClientProto	1	0
+	2	dkjson	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\CommonSubModule\SubModule_Balatro\SM_Balatro_ClientProto.lua:137,154> (54 instructions at 0000015293468ce0)
+1 param, 9 slots, 1 upvalue, 3 locals, 20 constants, 0 functions
+	1	[138]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[138]	GETFIELD 	1 1 1	; "TrackSystem"
+	3	[138]	TEST     	1 1
+	4	[138]	JMP      	1	; to 6
+	5	[138]	RETURN0  	
+	6	[139]	TEST     	0 1
+	7	[139]	JMP      	1	; to 9
+	8	[139]	RETURN0  	
+	9	[140]	GETTABUP 	1 0 0	; _ENV "_SP"
+	10	[140]	GETFIELD 	1 1 1	; "TrackSystem"
+	11	[140]	GETFIELD 	1 1 2	; "Config"
+	12	[141]	GETTABUP 	2 0 0	; _ENV "_SP"
+	13	[141]	GETFIELD 	2 2 1	; "TrackSystem"
+	14	[141]	SELF     	2 2 3k	; "GetEventDataFromPool"
+	15	[141]	CALL     	2 2 2	; 1 in 1 out
+	16	[142]	GETTABUP 	3 0 5	; _ENV "tonumber"
+	17	[142]	GETFIELD 	4 0 6	; "run_uid"
+	18	[142]	CALL     	3 2 2	; 1 in 1 out
+	19	[142]	TEST     	3 1
+	20	[142]	JMP      	1	; to 22
+	21	[142]	LOADI    	3 0
+	22	[142]	SETFIELD 	2 4 3	; "action_id"
+	23	[143]	GETTABUP 	3 0 5	; _ENV "tonumber"
+	24	[143]	GETFIELD 	4 0 7	; "card_character_id"
+	25	[143]	CALL     	3 2 2	; 1 in 1 out
+	26	[143]	SETFIELD 	2 7 3	; "card_character_id"
+	27	[144]	GETTABUP 	3 0 5	; _ENV "tonumber"
+	28	[144]	GETFIELD 	4 0 8	; "stage_id"
+	29	[144]	CALL     	3 2 2	; 1 in 1 out
+	30	[144]	SETFIELD 	2 8 3	; "stage_id"
+	31	[145]	GETTABUP 	3 0 5	; _ENV "tonumber"
+	32	[145]	GETFIELD 	4 0 9	; "round_id"
+	33	[145]	CALL     	3 2 2	; 1 in 1 out
+	34	[145]	SETFIELD 	2 9 3	; "round_id"
+	35	[146]	GETTABUP 	3 0 11	; _ENV "tostring"
+	36	[146]	GETFIELD 	4 0 10	; "result_info"
+	37	[146]	CALL     	3 2 2	; 1 in 1 out
+	38	[146]	SETFIELD 	2 10 3	; "result_info"
+	39	[147]	GETTABUP 	3 0 11	; _ENV "tostring"
+	40	[147]	GETFIELD 	4 0 12	; "card_info"
+	41	[147]	CALL     	3 2 2	; 1 in 1 out
+	42	[147]	SETFIELD 	2 12 3	; "card_info"
+	43	[148]	GETTABUP 	3 0 0	; _ENV "_SP"
+	44	[148]	GETFIELD 	3 3 1	; "TrackSystem"
+	45	[148]	SELF     	3 3 13k	; "ActiveFunctionalTrack"
+	46	[149]	GETFIELD 	5 1 14	; "Event_ID"
+	47	[149]	GETFIELD 	5 5 15	; "User_Event"
+	48	[150]	GETFIELD 	6 1 16	; "CategoryType"
+	49	[150]	GETFIELD 	6 6 17	; "Game_Card_Play"
+	50	[151]	GETFIELD 	7 1 18	; "SubCategoryType"
+	51	[151]	GETFIELD 	7 7 19	; "Play_End_Settlement"
+	52	[153]	MOVE     	8 2
+	53	[148]	CALL     	3 6 1	; 5 in 0 out
+	54	[154]	RETURN0  	
+constants (20) for 0000015293468ce0:
+	0	S	"_SP"
+	1	S	"TrackSystem"
+	2	S	"Config"
+	3	S	"GetEventDataFromPool"
+	4	S	"action_id"
+	5	S	"tonumber"
+	6	S	"run_uid"
+	7	S	"card_character_id"
+	8	S	"stage_id"
+	9	S	"round_id"
+	10	S	"result_info"
+	11	S	"tostring"
+	12	S	"card_info"
+	13	S	"ActiveFunctionalTrack"
+	14	S	"Event_ID"
+	15	S	"User_Event"
+	16	S	"CategoryType"
+	17	S	"Game_Card_Play"
+	18	S	"SubCategoryType"
+	19	S	"Play_End_Settlement"
+locals (3) for 0000015293468ce0:
+	0	params	1	55
+	1	config	12	55
+	2	event_data	16	55
+upvalues (1) for 0000015293468ce0:
+	0	_ENV	0	0

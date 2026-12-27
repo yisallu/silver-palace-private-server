@@ -1,0 +1,450 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LogOut.lua:0,0> (30 instructions at 0000012768277270)
+0+ params, 2 slots, 1 upvalue, 1 local, 15 constants, 10 functions
+	1	[1]	VARARGPREP	0
+	2	[4]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[4]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[4]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[4]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[4]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[4]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[4]	CALL     	0 2 2	; 1 in 1 out
+	9	[25]	CLOSURE  	1 0	; 0000012768278770
+	10	[6]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[30]	CLOSURE  	1 1	; 0000012768278b90
+	12	[28]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[43]	CLOSURE  	1 2	; 0000012768278c20
+	14	[32]	SETFIELD 	0 7 1	; "OnShow"
+	15	[47]	CLOSURE  	1 3	; 0000012768278e70
+	16	[45]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[51]	CLOSURE  	1 4	; 0000012768278f00
+	18	[49]	SETFIELD 	0 9 1	; "BindEvent_Btn_Cancel_ButtonClickedEvent"
+	19	[63]	CLOSURE  	1 5	; 0000012768278fb0
+	20	[53]	SETFIELD 	0 10 1	; "BindEvent_Btn_Quit_ButtonClickedEvent"
+	21	[72]	CLOSURE  	1 6	; 0000012768279150
+	22	[65]	SETFIELD 	0 11 1	; "BindEvent_Button_Clean_OnClicked"
+	23	[81]	CLOSURE  	1 7	; 00000127682792a0
+	24	[74]	SETFIELD 	0 12 1	; "BindEvent_Button_Reserve_OnClicked"
+	25	[96]	CLOSURE  	1 8	; 000001276827cc10
+	26	[83]	SETFIELD 	0 13 1	; "OnKeyHappened_UIManager"
+	27	[101]	CLOSURE  	1 9	; 000001276827c0d0
+	28	[99]	SETFIELD 	0 14 1	; "ReplaceButtonIcon"
+	29	[104]	RETURN   	0 2 1	; 1 out
+	30	[104]	RETURN   	1 1 1	; 0 out
+constants (15) for 0000012768277270:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"BindEvent_Btn_Cancel_ButtonClickedEvent"
+	10	S	"BindEvent_Btn_Quit_ButtonClickedEvent"
+	11	S	"BindEvent_Button_Clean_OnClicked"
+	12	S	"BindEvent_Button_Reserve_OnClicked"
+	13	S	"OnKeyHappened_UIManager"
+	14	S	"ReplaceButtonIcon"
+locals (1) for 0000012768277270:
+	0	c_UMG_Login_LogOut	9	31
+upvalues (1) for 0000012768277270:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LogOut.lua:6,25> (78 instructions at 0000012768278770)
+1 param, 6 slots, 1 upvalue, 1 local, 30 constants, 0 functions
+	1	[7]	NEWTABLE 	1 5 0	; 0
+	2	[7]	EXTRAARG 	0
+	3	[8]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[8]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[8]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[8]	GETFIELD 	2 2 5	; "FText"
+	7	[8]	SETFIELD 	1 1 2	; "LoginLogOutQuitAndClearStr"
+	8	[9]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[9]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[9]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[9]	GETFIELD 	2 2 5	; "FText"
+	12	[9]	SETFIELD 	1 6 2	; "LoginLogOutQuitAndClearDesc"
+	13	[10]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[10]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[10]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	16	[10]	GETFIELD 	2 2 5	; "FText"
+	17	[10]	SETFIELD 	1 7 2	; "LoginLogOutQuitAndSaveStr"
+	18	[11]	GETTABUP 	2 0 2	; _ENV "_SP"
+	19	[11]	GETFIELD 	2 2 3	; "CommonDefine"
+	20	[11]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	21	[11]	GETFIELD 	2 2 5	; "FText"
+	22	[11]	SETFIELD 	1 8 2	; "LoginLogOutQuitAndSaveDesc"
+	23	[12]	GETTABUP 	2 0 2	; _ENV "_SP"
+	24	[12]	GETFIELD 	2 2 3	; "CommonDefine"
+	25	[12]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	26	[12]	GETFIELD 	2 2 10	; "uint8"
+	27	[12]	SETFIELD 	1 9 2	; "LoginOut_Log_Reserve"
+	28	[13]	GETTABUP 	2 0 2	; _ENV "_SP"
+	29	[13]	GETFIELD 	2 2 3	; "CommonDefine"
+	30	[13]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	31	[13]	GETFIELD 	2 2 10	; "uint8"
+	32	[13]	SETFIELD 	1 11 2	; "LoginOut_Log_Clean"
+	33	[14]	GETTABUP 	2 0 2	; _ENV "_SP"
+	34	[14]	GETFIELD 	2 2 3	; "CommonDefine"
+	35	[14]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	36	[14]	GETFIELD 	2 2 5	; "FText"
+	37	[14]	SETFIELD 	1 12 2	; "LoginLogOutTitle"
+	38	[15]	GETTABUP 	2 0 2	; _ENV "_SP"
+	39	[15]	GETFIELD 	2 2 3	; "CommonDefine"
+	40	[15]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	41	[15]	GETFIELD 	2 2 5	; "FText"
+	42	[15]	SETFIELD 	1 13 2	; "Btn_Cancel_Text_Info_Text"
+	43	[16]	GETTABUP 	2 0 2	; _ENV "_SP"
+	44	[16]	GETFIELD 	2 2 3	; "CommonDefine"
+	45	[16]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	46	[16]	GETFIELD 	2 2 5	; "FText"
+	47	[16]	SETFIELD 	1 14 2	; "Btn_Quit_Text_Info_Text"
+	48	[17]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	49	[18]	SELF     	1 0 15k	; "SetWidgetLuaBindingValue"
+	50	[18]	LOADK    	3 9	; "LoginOut_Log_Reserve"
+	51	[18]	GETTABUP 	4 0 16	; _ENV "UE"
+	52	[18]	GETFIELD 	4 4 17	; "ECheckBoxState"
+	53	[18]	GETFIELD 	4 4 18	; "Checked"
+	54	[18]	CALL     	1 4 1	; 3 in 0 out
+	55	[19]	SELF     	1 0 15k	; "SetWidgetLuaBindingValue"
+	56	[19]	LOADK    	3 11	; "LoginOut_Log_Clean"
+	57	[19]	GETTABUP 	4 0 16	; _ENV "UE"
+	58	[19]	GETFIELD 	4 4 17	; "ECheckBoxState"
+	59	[19]	GETFIELD 	4 4 19	; "Unchecked"
+	60	[19]	CALL     	1 4 1	; 3 in 0 out
+	61	[20]	SETFIELD 	0 20 21k	; "bIsReserve" true
+	62	[23]	GETFIELD 	1 0 22	; "WidgetBP"
+	63	[23]	GETFIELD 	1 1 23	; "Btn_Cancel"
+	64	[23]	GETFIELD 	1 1 24	; "Key_Console"
+	65	[23]	SELF     	1 1 25k	; "WBPSetText"
+	66	[23]	SELF     	3 0 26k	; "ReplaceButtonIcon"
+	67	[23]	LOADK    	5 27	; "Gamepad_FaceButton_Right"
+	68	[23]	CALL     	3 3 0	; 2 in all out
+	69	[23]	CALL     	1 0 1	; all in 0 out
+	70	[24]	GETFIELD 	1 0 22	; "WidgetBP"
+	71	[24]	GETFIELD 	1 1 28	; "Btn_Quit"
+	72	[24]	GETFIELD 	1 1 24	; "Key_Console"
+	73	[24]	SELF     	1 1 25k	; "WBPSetText"
+	74	[24]	SELF     	3 0 26k	; "ReplaceButtonIcon"
+	75	[24]	LOADK    	5 29	; "Gamepad_FaceButton_Top"
+	76	[24]	CALL     	3 3 0	; 2 in all out
+	77	[24]	CALL     	1 0 1	; all in 0 out
+	78	[25]	RETURN0  	
+constants (30) for 0000012768278770:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"LoginLogOutQuitAndClearStr"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"FText"
+	6	S	"LoginLogOutQuitAndClearDesc"
+	7	S	"LoginLogOutQuitAndSaveStr"
+	8	S	"LoginLogOutQuitAndSaveDesc"
+	9	S	"LoginOut_Log_Reserve"
+	10	S	"uint8"
+	11	S	"LoginOut_Log_Clean"
+	12	S	"LoginLogOutTitle"
+	13	S	"Btn_Cancel_Text_Info_Text"
+	14	S	"Btn_Quit_Text_Info_Text"
+	15	S	"SetWidgetLuaBindingValue"
+	16	S	"UE"
+	17	S	"ECheckBoxState"
+	18	S	"Checked"
+	19	S	"Unchecked"
+	20	S	"bIsReserve"
+	21	B	true
+	22	S	"WidgetBP"
+	23	S	"Btn_Cancel"
+	24	S	"Key_Console"
+	25	S	"WBPSetText"
+	26	S	"ReplaceButtonIcon"
+	27	S	"Gamepad_FaceButton_Right"
+	28	S	"Btn_Quit"
+	29	S	"Gamepad_FaceButton_Top"
+locals (1) for 0000012768278770:
+	0	self	1	79
+upvalues (1) for 0000012768278770:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LogOut.lua:28,30> (1 instruction at 0000012768278b90)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[30]	RETURN0  	
+constants (0) for 0000012768278b90:
+locals (1) for 0000012768278b90:
+	0	self	1	2
+upvalues (0) for 0000012768278b90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LogOut.lua:32,43> (33 instructions at 0000012768278c20)
+1 param, 5 slots, 1 upvalue, 1 local, 18 constants, 0 functions
+	1	[33]	SELF     	1 0 0k	; "SetWidgetLuaBindingLocalizedText"
+	2	[33]	LOADK    	3 1	; "LoginLogOutTitle"
+	3	[33]	LOADK    	4 2	; 1010000056
+	4	[33]	CALL     	1 4 1	; 3 in 0 out
+	5	[34]	SELF     	1 0 0k	; "SetWidgetLuaBindingLocalizedText"
+	6	[34]	LOADK    	3 3	; "LoginLogOutQuitAndClearStr"
+	7	[34]	LOADK    	4 4	; 1010000057
+	8	[34]	CALL     	1 4 1	; 3 in 0 out
+	9	[35]	SELF     	1 0 0k	; "SetWidgetLuaBindingLocalizedText"
+	10	[35]	LOADK    	3 5	; "LoginLogOutQuitAndClearDesc"
+	11	[35]	LOADK    	4 6	; 1010000058
+	12	[35]	CALL     	1 4 1	; 3 in 0 out
+	13	[36]	SELF     	1 0 0k	; "SetWidgetLuaBindingLocalizedText"
+	14	[36]	LOADK    	3 7	; "LoginLogOutQuitAndSaveStr"
+	15	[36]	LOADK    	4 8	; 1010000059
+	16	[36]	CALL     	1 4 1	; 3 in 0 out
+	17	[37]	SELF     	1 0 0k	; "SetWidgetLuaBindingLocalizedText"
+	18	[37]	LOADK    	3 9	; "LoginLogOutQuitAndSaveDesc"
+	19	[37]	LOADK    	4 10	; 1010000060
+	20	[37]	CALL     	1 4 1	; 3 in 0 out
+	21	[38]	SELF     	1 0 0k	; "SetWidgetLuaBindingLocalizedText"
+	22	[38]	LOADK    	3 11	; "Btn_Quit_Text_Info_Text"
+	23	[38]	LOADK    	4 12	; 1010000082
+	24	[38]	CALL     	1 4 1	; 3 in 0 out
+	25	[39]	SELF     	1 0 0k	; "SetWidgetLuaBindingLocalizedText"
+	26	[39]	LOADK    	3 13	; "Btn_Cancel_Text_Info_Text"
+	27	[39]	LOADK    	4 14	; 1010700006
+	28	[39]	CALL     	1 4 1	; 3 in 0 out
+	29	[41]	GETTABUP 	1 0 15	; _ENV "UE"
+	30	[41]	GETFIELD 	1 1 16	; "USPUIFunctionLibrary"
+	31	[41]	GETFIELD 	1 1 17	; "TriggerInvalidate"
+	32	[41]	CALL     	1 1 1	; 0 in 0 out
+	33	[43]	RETURN0  	
+constants (18) for 0000012768278c20:
+	0	S	"SetWidgetLuaBindingLocalizedText"
+	1	S	"LoginLogOutTitle"
+	2	I	1010000056
+	3	S	"LoginLogOutQuitAndClearStr"
+	4	I	1010000057
+	5	S	"LoginLogOutQuitAndClearDesc"
+	6	I	1010000058
+	7	S	"LoginLogOutQuitAndSaveStr"
+	8	I	1010000059
+	9	S	"LoginLogOutQuitAndSaveDesc"
+	10	I	1010000060
+	11	S	"Btn_Quit_Text_Info_Text"
+	12	I	1010000082
+	13	S	"Btn_Cancel_Text_Info_Text"
+	14	I	1010700006
+	15	S	"UE"
+	16	S	"USPUIFunctionLibrary"
+	17	S	"TriggerInvalidate"
+locals (1) for 0000012768278c20:
+	0	self	1	34
+upvalues (1) for 0000012768278c20:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LogOut.lua:45,47> (1 instruction at 0000012768278e70)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[47]	RETURN0  	
+constants (0) for 0000012768278e70:
+locals (1) for 0000012768278e70:
+	0	self	1	2
+upvalues (0) for 0000012768278e70:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LogOut.lua:49,51> (5 instructions at 0000012768278f00)
+1 param, 4 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[50]	GETFIELD 	1 0 0	; "ViewModel"
+	2	[50]	SELF     	1 1 1k	; "CloseWidget"
+	3	[50]	GETFIELD 	3 0 2	; "WidgetName"
+	4	[50]	CALL     	1 3 1	; 2 in 0 out
+	5	[51]	RETURN0  	
+constants (3) for 0000012768278f00:
+	0	S	"ViewModel"
+	1	S	"CloseWidget"
+	2	S	"WidgetName"
+locals (1) for 0000012768278f00:
+	0	self	1	6
+upvalues (0) for 0000012768278f00:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LogOut.lua:53,63> (26 instructions at 0000012768278fb0)
+1 param, 4 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[54]	GETFIELD 	1 0 0	; "ViewModel"
+	2	[54]	SELF     	1 1 1k	; "CloseWidget"
+	3	[54]	GETFIELD 	3 0 2	; "WidgetName"
+	4	[54]	CALL     	1 3 1	; 2 in 0 out
+	5	[56]	GETFIELD 	1 0 3	; "bIsReserve"
+	6	[56]	TEST     	1 0
+	7	[56]	JMP      	7	; to 15
+	8	[57]	GETTABUP 	1 0 4	; _ENV "_SP"
+	9	[57]	GETFIELD 	1 1 5	; "VersionUpdateManager"
+	10	[57]	GETFIELD 	1 1 6	; "Authentic"
+	11	[57]	SELF     	1 1 7k	; "HeLogout"
+	12	[57]	LOADFALSE	3
+	13	[57]	CALL     	1 3 1	; 2 in 0 out
+	14	[57]	JMP      	6	; to 21
+	15	[59]	GETTABUP 	1 0 4	; _ENV "_SP"
+	16	[59]	GETFIELD 	1 1 5	; "VersionUpdateManager"
+	17	[59]	GETFIELD 	1 1 6	; "Authentic"
+	18	[59]	SELF     	1 1 7k	; "HeLogout"
+	19	[59]	LOADTRUE 	3
+	20	[59]	CALL     	1 3 1	; 2 in 0 out
+	21	[62]	GETTABUP 	1 0 4	; _ENV "_SP"
+	22	[62]	GETFIELD 	1 1 5	; "VersionUpdateManager"
+	23	[62]	GETFIELD 	1 1 6	; "Authentic"
+	24	[62]	SELF     	1 1 8k	; "HeLogin"
+	25	[62]	CALL     	1 2 1	; 1 in 0 out
+	26	[63]	RETURN0  	
+constants (9) for 0000012768278fb0:
+	0	S	"ViewModel"
+	1	S	"CloseWidget"
+	2	S	"WidgetName"
+	3	S	"bIsReserve"
+	4	S	"_SP"
+	5	S	"VersionUpdateManager"
+	6	S	"Authentic"
+	7	S	"HeLogout"
+	8	S	"HeLogin"
+locals (1) for 0000012768278fb0:
+	0	self	1	27
+upvalues (1) for 0000012768278fb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LogOut.lua:65,72> (20 instructions at 0000012768279150)
+1 param, 5 slots, 1 upvalue, 1 local, 11 constants, 0 functions
+	1	[66]	GETFIELD 	1 0 0	; "bIsReserve"
+	2	[66]	TEST     	1 0
+	3	[66]	JMP      	16	; to 20
+	4	[67]	SETFIELD 	0 0 1k	; "bIsReserve" false
+	5	[68]	SELF     	1 0 2k	; "SetWidgetLuaBindingValue"
+	6	[68]	LOADK    	3 3	; "LoginOut_Log_Reserve"
+	7	[68]	GETTABUP 	4 0 4	; _ENV "UE"
+	8	[68]	GETFIELD 	4 4 5	; "ECheckBoxState"
+	9	[68]	GETFIELD 	4 4 6	; "Unchecked"
+	10	[68]	CALL     	1 4 1	; 3 in 0 out
+	11	[69]	SELF     	1 0 2k	; "SetWidgetLuaBindingValue"
+	12	[69]	LOADK    	3 7	; "LoginOut_Log_Clean"
+	13	[69]	GETTABUP 	4 0 4	; _ENV "UE"
+	14	[69]	GETFIELD 	4 4 5	; "ECheckBoxState"
+	15	[69]	GETFIELD 	4 4 8	; "Checked"
+	16	[69]	CALL     	1 4 1	; 3 in 0 out
+	17	[70]	GETFIELD 	1 0 9	; "WidgetBP"
+	18	[70]	SELF     	1 1 10k	; "RequestPaintInvalidation_All"
+	19	[70]	CALL     	1 2 1	; 1 in 0 out
+	20	[72]	RETURN0  	
+constants (11) for 0000012768279150:
+	0	S	"bIsReserve"
+	1	B	false
+	2	S	"SetWidgetLuaBindingValue"
+	3	S	"LoginOut_Log_Reserve"
+	4	S	"UE"
+	5	S	"ECheckBoxState"
+	6	S	"Unchecked"
+	7	S	"LoginOut_Log_Clean"
+	8	S	"Checked"
+	9	S	"WidgetBP"
+	10	S	"RequestPaintInvalidation_All"
+locals (1) for 0000012768279150:
+	0	self	1	21
+upvalues (1) for 0000012768279150:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LogOut.lua:74,81> (20 instructions at 00000127682792a0)
+1 param, 5 slots, 1 upvalue, 1 local, 11 constants, 0 functions
+	1	[75]	GETFIELD 	1 0 0	; "bIsReserve"
+	2	[75]	TEST     	1 1
+	3	[75]	JMP      	16	; to 20
+	4	[76]	SETFIELD 	0 0 1k	; "bIsReserve" true
+	5	[77]	SELF     	1 0 2k	; "SetWidgetLuaBindingValue"
+	6	[77]	LOADK    	3 3	; "LoginOut_Log_Reserve"
+	7	[77]	GETTABUP 	4 0 4	; _ENV "UE"
+	8	[77]	GETFIELD 	4 4 5	; "ECheckBoxState"
+	9	[77]	GETFIELD 	4 4 6	; "Checked"
+	10	[77]	CALL     	1 4 1	; 3 in 0 out
+	11	[78]	SELF     	1 0 2k	; "SetWidgetLuaBindingValue"
+	12	[78]	LOADK    	3 7	; "LoginOut_Log_Clean"
+	13	[78]	GETTABUP 	4 0 4	; _ENV "UE"
+	14	[78]	GETFIELD 	4 4 5	; "ECheckBoxState"
+	15	[78]	GETFIELD 	4 4 8	; "Unchecked"
+	16	[78]	CALL     	1 4 1	; 3 in 0 out
+	17	[79]	GETFIELD 	1 0 9	; "WidgetBP"
+	18	[79]	SELF     	1 1 10k	; "RequestPaintInvalidation_All"
+	19	[79]	CALL     	1 2 1	; 1 in 0 out
+	20	[81]	RETURN0  	
+constants (11) for 00000127682792a0:
+	0	S	"bIsReserve"
+	1	B	true
+	2	S	"SetWidgetLuaBindingValue"
+	3	S	"LoginOut_Log_Reserve"
+	4	S	"UE"
+	5	S	"ECheckBoxState"
+	6	S	"Checked"
+	7	S	"LoginOut_Log_Clean"
+	8	S	"Unchecked"
+	9	S	"WidgetBP"
+	10	S	"RequestPaintInvalidation_All"
+locals (1) for 00000127682792a0:
+	0	self	1	21
+upvalues (1) for 00000127682792a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LogOut.lua:83,96> (32 instructions at 000001276827cc10)
+3 params, 5 slots, 1 upvalue, 3 locals, 8 constants, 0 functions
+	1	[84]	TEST     	1 1
+	2	[84]	JMP      	2	; to 5
+	3	[85]	LOADFALSE	3
+	4	[85]	RETURN1  	3
+	5	[88]	GETFIELD 	3 2 0	; "InputLogicKey"
+	6	[88]	GETTABUP 	4 0 1	; _ENV "_SP"
+	7	[88]	GETFIELD 	4 4 2	; "DataManager"
+	8	[88]	GETFIELD 	4 4 3	; "DataEnumTypeConfig"
+	9	[88]	GETFIELD 	4 4 0	; "InputLogicKey"
+	10	[88]	GETFIELD 	4 4 4	; "LK_Gamepad_Y"
+	11	[88]	EQ       	3 4 0
+	12	[88]	JMP      	5	; to 18
+	13	[89]	SELF     	3 0 5k	; "Btn_Quit_OnButtonClicked"
+	14	[89]	CALL     	3 2 1	; 1 in 0 out
+	15	[90]	LOADTRUE 	3
+	16	[90]	RETURN1  	3
+	17	[90]	JMP      	12	; to 30
+	18	[91]	GETFIELD 	3 2 0	; "InputLogicKey"
+	19	[91]	GETTABUP 	4 0 1	; _ENV "_SP"
+	20	[91]	GETFIELD 	4 4 2	; "DataManager"
+	21	[91]	GETFIELD 	4 4 3	; "DataEnumTypeConfig"
+	22	[91]	GETFIELD 	4 4 0	; "InputLogicKey"
+	23	[91]	GETFIELD 	4 4 6	; "LK_Gamepad_B"
+	24	[91]	EQ       	3 4 0
+	25	[91]	JMP      	4	; to 30
+	26	[92]	SELF     	3 0 7k	; "Btn_Cancel_OnButtonClicked"
+	27	[92]	CALL     	3 2 1	; 1 in 0 out
+	28	[93]	LOADTRUE 	3
+	29	[93]	RETURN1  	3
+	30	[95]	LOADFALSE	3
+	31	[95]	RETURN1  	3
+	32	[96]	RETURN0  	
+constants (8) for 000001276827cc10:
+	0	S	"InputLogicKey"
+	1	S	"_SP"
+	2	S	"DataManager"
+	3	S	"DataEnumTypeConfig"
+	4	S	"LK_Gamepad_Y"
+	5	S	"Btn_Quit_OnButtonClicked"
+	6	S	"LK_Gamepad_B"
+	7	S	"Btn_Cancel_OnButtonClicked"
+locals (3) for 000001276827cc10:
+	0	self	1	33
+	1	bIsTrigger	1	33
+	2	UIInputEvent	1	33
+upvalues (1) for 000001276827cc10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LogOut.lua:99,101> (8 instructions at 000001276827c0d0)
+2 params, 5 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[100]	LOADK    	2 0	; "<img id=\""
+	2	[100]	GETTABUP 	3 0 1	; _ENV "tostring"
+	3	[100]	MOVE     	4 1
+	4	[100]	CALL     	3 2 2	; 1 in 1 out
+	5	[100]	LOADK    	4 2	; "\"/>"
+	6	[100]	CONCAT   	2 3
+	7	[100]	RETURN1  	2
+	8	[101]	RETURN0  	
+constants (3) for 000001276827c0d0:
+	0	S	"<img id=\""
+	1	S	"tostring"
+	2	S	"\"/>"
+locals (2) for 000001276827c0d0:
+	0	self	1	9
+	1	ButtonName	1	9
+upvalues (1) for 000001276827c0d0:
+	0	_ENV	0	0

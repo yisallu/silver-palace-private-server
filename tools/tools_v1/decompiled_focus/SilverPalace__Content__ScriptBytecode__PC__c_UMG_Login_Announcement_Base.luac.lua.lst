@@ -1,0 +1,194 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ControllerBase\c_UMG_Login_Announcement_Base.lua:0,0> (23 instructions at 0000020d0a1962d0)
+0+ params, 3 slots, 1 upvalue, 1 local, 11 constants, 6 functions
+	1	[1]	VARARGPREP	0
+	2	[17]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[17]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[17]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[17]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[17]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[17]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[17]	CALL     	0 2 2	; 1 in 1 out
+	9	[42]	CLOSURE  	1 0	; 0000020d0a1976e0
+	10	[29]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[61]	CLOSURE  	1 1	; 0000020d0a1979a0
+	12	[59]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[65]	CLOSURE  	1 2	; 0000020d0a197ab0
+	14	[63]	SETFIELD 	0 7 1	; "OnShow"
+	15	[69]	CLOSURE  	1 3	; 0000020d0a197be0
+	16	[67]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[75]	CLOSURE  	1 4	; 0000020d0a197d10
+	18	[73]	SETFIELD 	0 9 1	; "BindEvent_Btn_refuse_ButtonClickedEvent"
+	19	[78]	LOADK    	1 10	; "BindEvent_Btn_AnnouncementConfirm_ButtonClickedEvent"
+	20	[80]	CLOSURE  	2 5	; 0000020d0a198670
+	21	[78]	SETTABLE 	0 1 2
+	22	[82]	RETURN   	0 2 1	; 1 out
+	23	[82]	RETURN   	1 1 1	; 0 out
+constants (11) for 0000020d0a1962d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"BindEvent_Btn_refuse_ButtonClickedEvent"
+	10	S	"BindEvent_Btn_AnnouncementConfirm_ButtonClickedEvent"
+locals (1) for 0000020d0a1962d0:
+	0	c_UMG_Login_Announcement_Base	9	24
+upvalues (1) for 0000020d0a1962d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ControllerBase\c_UMG_Login_Announcement_Base.lua:29,42> (39 instructions at 0000020d0a1976e0)
+1 param, 3 slots, 1 upvalue, 1 local, 15 constants, 0 functions
+	1	[32]	NEWTABLE 	1 4 0	; 0
+	2	[32]	EXTRAARG 	0
+	3	[33]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[33]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[33]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[33]	GETFIELD 	2 2 5	; "FText"
+	7	[33]	SETFIELD 	1 1 2	; "AnnouncementTitle"
+	8	[34]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[34]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[34]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[34]	GETFIELD 	2 2 5	; "FText"
+	12	[34]	SETFIELD 	1 6 2	; "AnnouncementContent"
+	13	[35]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[35]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[35]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	16	[35]	GETFIELD 	2 2 8	; "uint8"
+	17	[35]	SETFIELD 	1 7 2	; "Btn_refuse_Visibility"
+	18	[36]	GETTABUP 	2 0 2	; _ENV "_SP"
+	19	[36]	GETFIELD 	2 2 3	; "CommonDefine"
+	20	[36]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	21	[36]	GETFIELD 	2 2 5	; "FText"
+	22	[36]	SETFIELD 	1 9 2	; "Btn_refuse_Text_Info_Text"
+	23	[37]	GETTABUP 	2 0 2	; _ENV "_SP"
+	24	[37]	GETFIELD 	2 2 3	; "CommonDefine"
+	25	[37]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	26	[37]	GETFIELD 	2 2 8	; "uint8"
+	27	[37]	SETFIELD 	1 10 2	; "Btn_AnnouncementConfirm_Visibility"
+	28	[38]	GETTABUP 	2 0 2	; _ENV "_SP"
+	29	[38]	GETFIELD 	2 2 3	; "CommonDefine"
+	30	[38]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	31	[38]	GETFIELD 	2 2 5	; "FText"
+	32	[38]	SETFIELD 	1 11 2	; "Btn_AnnouncementConfirm_Text_Info_Text"
+	33	[39]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	34	[41]	GETTABUP 	1 0 2	; _ENV "_SP"
+	35	[41]	GETFIELD 	1 1 12	; "Logger"
+	36	[41]	GETFIELD 	1 1 13	; "LogWarn"
+	37	[41]	LOADK    	2 14	; "c_UMG_Login_Announcement_Base:OnInitialize Please override this function on Controller"
+	38	[41]	CALL     	1 2 1	; 1 in 0 out
+	39	[42]	RETURN0  	
+constants (15) for 0000020d0a1976e0:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"AnnouncementTitle"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"FText"
+	6	S	"AnnouncementContent"
+	7	S	"Btn_refuse_Visibility"
+	8	S	"uint8"
+	9	S	"Btn_refuse_Text_Info_Text"
+	10	S	"Btn_AnnouncementConfirm_Visibility"
+	11	S	"Btn_AnnouncementConfirm_Text_Info_Text"
+	12	S	"Logger"
+	13	S	"LogWarn"
+	14	S	"c_UMG_Login_Announcement_Base:OnInitialize Please override this function on Controller"
+locals (1) for 0000020d0a1976e0:
+	0	self	1	40
+upvalues (1) for 0000020d0a1976e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ControllerBase\c_UMG_Login_Announcement_Base.lua:59,61> (6 instructions at 0000020d0a1979a0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[60]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[60]	GETFIELD 	1 1 1	; "Logger"
+	3	[60]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[60]	LOADK    	2 3	; "c_UMG_Login_Announcement_Base:OnUnInitialize Please override this function on Controller"
+	5	[60]	CALL     	1 2 1	; 1 in 0 out
+	6	[61]	RETURN0  	
+constants (4) for 0000020d0a1979a0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_Announcement_Base:OnUnInitialize Please override this function on Controller"
+locals (1) for 0000020d0a1979a0:
+	0	self	1	7
+upvalues (1) for 0000020d0a1979a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ControllerBase\c_UMG_Login_Announcement_Base.lua:63,65> (6 instructions at 0000020d0a197ab0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[64]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[64]	GETFIELD 	1 1 1	; "Logger"
+	3	[64]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[64]	LOADK    	2 3	; "c_UMG_Login_Announcement_Base:OnShow Please override this function on Controller"
+	5	[64]	CALL     	1 2 1	; 1 in 0 out
+	6	[65]	RETURN0  	
+constants (4) for 0000020d0a197ab0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_Announcement_Base:OnShow Please override this function on Controller"
+locals (1) for 0000020d0a197ab0:
+	0	self	1	7
+upvalues (1) for 0000020d0a197ab0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ControllerBase\c_UMG_Login_Announcement_Base.lua:67,69> (6 instructions at 0000020d0a197be0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[68]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[68]	GETFIELD 	1 1 1	; "Logger"
+	3	[68]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[68]	LOADK    	2 3	; "c_UMG_Login_Announcement_Base:OnHidden Please override this function on Controller"
+	5	[68]	CALL     	1 2 1	; 1 in 0 out
+	6	[69]	RETURN0  	
+constants (4) for 0000020d0a197be0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_Announcement_Base:OnHidden Please override this function on Controller"
+locals (1) for 0000020d0a197be0:
+	0	self	1	7
+upvalues (1) for 0000020d0a197be0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ControllerBase\c_UMG_Login_Announcement_Base.lua:73,75> (6 instructions at 0000020d0a197d10)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[74]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[74]	GETFIELD 	1 1 1	; "Logger"
+	3	[74]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[74]	LOADK    	2 3	; "c_UMG_Login_Announcement_Base:BindEvent_Btn_refuse_ButtonClickedEvent Please override this function on Controller"
+	5	[74]	CALL     	1 2 1	; 1 in 0 out
+	6	[75]	RETURN0  	
+constants (4) for 0000020d0a197d10:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_Announcement_Base:BindEvent_Btn_refuse_ButtonClickedEvent Please override this function on Controller"
+locals (1) for 0000020d0a197d10:
+	0	self	1	7
+upvalues (1) for 0000020d0a197d10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ControllerBase\c_UMG_Login_Announcement_Base.lua:78,80> (6 instructions at 0000020d0a198670)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[79]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[79]	GETFIELD 	1 1 1	; "Logger"
+	3	[79]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[79]	LOADK    	2 3	; "c_UMG_Login_Announcement_Base:BindEvent_Btn_AnnouncementConfirm_ButtonClickedEvent Please override this function on Controller"
+	5	[79]	CALL     	1 2 1	; 1 in 0 out
+	6	[80]	RETURN0  	
+constants (4) for 0000020d0a198670:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_Announcement_Base:BindEvent_Btn_AnnouncementConfirm_ButtonClickedEvent Please override this function on Controller"
+locals (1) for 0000020d0a198670:
+	0	self	1	7
+upvalues (1) for 0000020d0a198670:
+	0	_ENV	0	0

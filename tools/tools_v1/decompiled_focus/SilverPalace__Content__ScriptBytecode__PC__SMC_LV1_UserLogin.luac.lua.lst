@@ -1,0 +1,498 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\SMC_LV1_UserLogin.lua:0,0> (398 instructions at 000001c0ff227260)
+0+ params, 8 slots, 1 upvalue, 1 local, 92 constants, 0 functions
+	1	[1]	VARARGPREP	0
+	2	[2]	NEWTABLE 	0 0 0	; 0
+	3	[2]	EXTRAARG 	0
+	4	[4]	NEWTABLE 	1 4 0	; 0
+	5	[4]	EXTRAARG 	0
+	6	[5]	SETFIELD 	1 1 2k	; "PreDownload" 1010000210
+	7	[6]	SETFIELD 	1 3 4k	; "PreDownloadProgress" 1010000211
+	8	[7]	SETFIELD 	1 5 6k	; "PreDownloadCompleteToast" 1010000206
+	9	[8]	SETFIELD 	1 7 8k	; "PreDownloadConfirmContent" 1010000207
+	10	[9]	SETFIELD 	1 9 10k	; "PreDownloadSize" 1010000208
+	11	[10]	SETFIELD 	1 11 12k	; "PreDownloadFinished" 1010000209
+	12	[11]	SETFIELD 	1 13 14k	; "Confirm" 1010000034
+	13	[12]	SETFIELD 	1 15 16k	; "Cancel" 1010000033
+	14	[13]	SETFIELD 	0 0 1	; "LocIDs"
+	15	[15]	NEWTABLE 	1 0 5	; 5
+	16	[15]	EXTRAARG 	0
+	17	[15]	NEWTABLE 	2 4 0	; 0
+	18	[15]	EXTRAARG 	0
+	19	[17]	SETFIELD 	2 18 19k	; "WidgetName" "UMG_UserLogin_Main"
+	20	[18]	GETTABUP 	3 0 21	; _ENV "UE"
+	21	[18]	GETFIELD 	3 3 22	; "ESPGameUIWindowLayer"
+	22	[18]	GETFIELD 	3 3 23	; "LayerDefault"
+	23	[18]	SETFIELD 	2 20 3	; "WindowLayer"
+	24	[19]	SETFIELD 	2 24 25k	; "WidgetPath" "/Game/UI/Common/UIBP_P/MainModule_LoginV1/SM_LV1_UserLogin/UMG_UserLogin_Main.UMG_UserLogin_Main_C"
+	25	[20]	SETFIELD 	2 26 27k	; "ZOrder" 0
+	26	[21]	SETFIELD 	2 28 29k	; "LuaFile" "Module/MainModule_LoginV1/SM_LV1_UserLogin/Controller/c_UMG_UserLogin_Main"
+	27	[22]	SETFIELD 	2 30 31k	; "bBindingDebug" true
+	28	[23]	NEWTABLE 	3 4 0	; 0
+	29	[23]	EXTRAARG 	0
+	30	[25]	SETFIELD 	3 18 32k	; "WidgetName" "UMG_UserLogin_login"
+	31	[26]	GETTABUP 	4 0 21	; _ENV "UE"
+	32	[26]	GETFIELD 	4 4 22	; "ESPGameUIWindowLayer"
+	33	[26]	GETFIELD 	4 4 23	; "LayerDefault"
+	34	[26]	SETFIELD 	3 20 4	; "WindowLayer"
+	35	[27]	SETFIELD 	3 24 33k	; "WidgetPath" "/Game/UI/Common/UIBP_P/MainModule_LoginV1/SM_LV1_UserLogin/UMG_UserLogin_login.UMG_UserLogin_login_C"
+	36	[28]	SETFIELD 	3 26 34k	; "ZOrder" 1
+	37	[29]	SETFIELD 	3 28 35k	; "LuaFile" "Module/MainModule_LoginV1/SM_LV1_UserLogin/Controller/c_UMG_UserLogin_login"
+	38	[30]	SETFIELD 	3 30 31k	; "bBindingDebug" true
+	39	[31]	NEWTABLE 	4 4 0	; 0
+	40	[31]	EXTRAARG 	0
+	41	[33]	SETFIELD 	4 18 36k	; "WidgetName" "UMG_Login_Queue"
+	42	[34]	GETTABUP 	5 0 21	; _ENV "UE"
+	43	[34]	GETFIELD 	5 5 22	; "ESPGameUIWindowLayer"
+	44	[34]	GETFIELD 	5 5 37	; "LayerHigh"
+	45	[34]	SETFIELD 	4 20 5	; "WindowLayer"
+	46	[35]	SETFIELD 	4 24 38k	; "WidgetPath" "/Game/UI/Common/UIBP_P/MainModule_LoginV1/SM_LV1_UserLogin/UMG_Login_Queue_V2.UMG_Login_Queue_V2_C"
+	47	[36]	SETFIELD 	4 26 27k	; "ZOrder" 0
+	48	[37]	SETFIELD 	4 28 39k	; "LuaFile" "Module/MainModule_LoginV1/SM_LV1_UserLogin/Controller/c_UMG_Login_Queue"
+	49	[38]	SETFIELD 	4 30 31k	; "bBindingDebug" true
+	50	[39]	NEWTABLE 	5 4 0	; 0
+	51	[39]	EXTRAARG 	0
+	52	[41]	SETFIELD 	5 18 40k	; "WidgetName" "UMG_UserLogin_Select_Server_Popup"
+	53	[42]	GETTABUP 	6 0 21	; _ENV "UE"
+	54	[42]	GETFIELD 	6 6 22	; "ESPGameUIWindowLayer"
+	55	[42]	GETFIELD 	6 6 37	; "LayerHigh"
+	56	[42]	SETFIELD 	5 20 6	; "WindowLayer"
+	57	[43]	SETFIELD 	5 24 41k	; "WidgetPath" "/Game/UI/Common/UIBP_P/MainModule_LoginV1/SM_LV1_UserLogin/UMG_UserLogin_Select_Server_Popup.UMG_UserLogin_Select_Server_Popup_C"
+	58	[44]	SETFIELD 	5 26 34k	; "ZOrder" 1
+	59	[45]	SETFIELD 	5 28 42k	; "LuaFile" "Module/MainModule_LoginV1/SM_LV1_UserLogin/Controller/c_UMG_UserLogin_Select_Server_Popup"
+	60	[46]	SETFIELD 	5 30 31k	; "bBindingDebug" true
+	61	[47]	NEWTABLE 	6 4 0	; 0
+	62	[47]	EXTRAARG 	0
+	63	[49]	SETFIELD 	6 18 43k	; "WidgetName" "UMG_UserLogin_Best_Server_Popup"
+	64	[50]	GETTABUP 	7 0 21	; _ENV "UE"
+	65	[50]	GETFIELD 	7 7 22	; "ESPGameUIWindowLayer"
+	66	[50]	GETFIELD 	7 7 37	; "LayerHigh"
+	67	[50]	SETFIELD 	6 20 7	; "WindowLayer"
+	68	[51]	SETFIELD 	6 24 44k	; "WidgetPath" "/Game/UI/Common/UIBP_P/MainModule_LoginV1/SM_LV1_UserLogin/UMG_UserLogin_Best_Server_Popup.UMG_UserLogin_Best_Server_Popup_C"
+	69	[52]	SETFIELD 	6 26 45k	; "ZOrder" 2
+	70	[53]	SETFIELD 	6 28 46k	; "LuaFile" "Module/MainModule_LoginV1/SM_LV1_UserLogin/Controller/c_UMG_UserLogin_Best_Server_Popup"
+	71	[54]	SETFIELD 	6 30 31k	; "bBindingDebug" true
+	72	[56]	SETLIST  	1 5 0
+	73	[56]	SETFIELD 	0 17 1	; "WidgetPanelList"
+	74	[61]	NEWTABLE 	1 0 0	; 0
+	75	[61]	EXTRAARG 	0
+	76	[61]	SETFIELD 	0 47 1	; "ViewModelVariableTable"
+	77	[62]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	78	[62]	NEWTABLE 	2 2 0	; 0
+	79	[62]	EXTRAARG 	0
+	80	[62]	SETFIELD 	2 49 50k	; "Value" ""
+	81	[62]	GETTABUP 	3 0 52	; _ENV "_SP"
+	82	[62]	GETFIELD 	3 3 53	; "CommonDefine"
+	83	[62]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	84	[62]	GETFIELD 	3 3 55	; "FText"
+	85	[62]	SETFIELD 	2 51 3	; "Type"
+	86	[62]	SETFIELD 	1 48 2	; "Text_Notice"
+	87	[63]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	88	[63]	NEWTABLE 	2 2 0	; 0
+	89	[63]	EXTRAARG 	0
+	90	[63]	SETFIELD 	2 49 50k	; "Value" ""
+	91	[63]	GETTABUP 	3 0 52	; _ENV "_SP"
+	92	[63]	GETFIELD 	3 3 53	; "CommonDefine"
+	93	[63]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	94	[63]	GETFIELD 	3 3 55	; "FText"
+	95	[63]	SETFIELD 	2 51 3	; "Type"
+	96	[63]	SETFIELD 	1 56 2	; "Text_Version"
+	97	[64]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	98	[64]	NEWTABLE 	2 2 0	; 0
+	99	[64]	EXTRAARG 	0
+	100	[64]	SETFIELD 	2 49 50k	; "Value" ""
+	101	[64]	GETTABUP 	3 0 52	; _ENV "_SP"
+	102	[64]	GETFIELD 	3 3 53	; "CommonDefine"
+	103	[64]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	104	[64]	GETFIELD 	3 3 55	; "FText"
+	105	[64]	SETFIELD 	2 51 3	; "Type"
+	106	[64]	SETFIELD 	1 57 2	; "Text_Setting"
+	107	[65]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	108	[65]	NEWTABLE 	2 2 0	; 0
+	109	[65]	EXTRAARG 	0
+	110	[65]	SETFIELD 	2 49 50k	; "Value" ""
+	111	[65]	GETTABUP 	3 0 52	; _ENV "_SP"
+	112	[65]	GETFIELD 	3 3 53	; "CommonDefine"
+	113	[65]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	114	[65]	GETFIELD 	3 3 55	; "FText"
+	115	[65]	SETFIELD 	2 51 3	; "Type"
+	116	[65]	SETFIELD 	1 58 2	; "Text_LoginChange"
+	117	[66]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	118	[66]	NEWTABLE 	2 2 0	; 0
+	119	[66]	EXTRAARG 	0
+	120	[66]	SETFIELD 	2 49 50k	; "Value" ""
+	121	[66]	GETTABUP 	3 0 52	; _ENV "_SP"
+	122	[66]	GETFIELD 	3 3 53	; "CommonDefine"
+	123	[66]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	124	[66]	GETFIELD 	3 3 55	; "FText"
+	125	[66]	SETFIELD 	2 51 3	; "Type"
+	126	[66]	SETFIELD 	1 59 2	; "Text_ResRestore"
+	127	[67]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	128	[67]	NEWTABLE 	2 2 0	; 0
+	129	[67]	EXTRAARG 	0
+	130	[67]	SETFIELD 	2 49 50k	; "Value" ""
+	131	[67]	GETTABUP 	3 0 52	; _ENV "_SP"
+	132	[67]	GETFIELD 	3 3 53	; "CommonDefine"
+	133	[67]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	134	[67]	GETFIELD 	3 3 55	; "FText"
+	135	[67]	SETFIELD 	2 51 3	; "Type"
+	136	[67]	SETFIELD 	1 60 2	; "Text_Exit"
+	137	[68]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	138	[68]	NEWTABLE 	2 2 0	; 0
+	139	[68]	EXTRAARG 	0
+	140	[68]	SETFIELD 	2 49 50k	; "Value" ""
+	141	[68]	GETTABUP 	3 0 52	; _ENV "_SP"
+	142	[68]	GETFIELD 	3 3 53	; "CommonDefine"
+	143	[68]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	144	[68]	GETFIELD 	3 3 55	; "FText"
+	145	[68]	SETFIELD 	2 51 3	; "Type"
+	146	[68]	SETFIELD 	1 61 2	; "Text_AccountInputPrompt"
+	147	[69]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	148	[69]	NEWTABLE 	2 2 0	; 0
+	149	[69]	EXTRAARG 	0
+	150	[69]	SETFIELD 	2 49 63k	; "Value" "None"
+	151	[69]	GETTABUP 	3 0 52	; _ENV "_SP"
+	152	[69]	GETFIELD 	3 3 53	; "CommonDefine"
+	153	[69]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	154	[69]	GETFIELD 	3 3 55	; "FText"
+	155	[69]	SETFIELD 	2 51 3	; "Type"
+	156	[69]	SETFIELD 	1 62 2	; "Text_PasswordInputPrompt"
+	157	[70]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	158	[70]	NEWTABLE 	2 2 0	; 0
+	159	[70]	EXTRAARG 	0
+	160	[70]	SETFIELD 	2 49 34k	; "Value" 1
+	161	[70]	GETTABUP 	3 0 52	; _ENV "_SP"
+	162	[70]	GETFIELD 	3 3 53	; "CommonDefine"
+	163	[70]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	164	[70]	GETFIELD 	3 3 65	; "uint8"
+	165	[70]	SETFIELD 	2 51 3	; "Type"
+	166	[70]	SETFIELD 	1 64 2	; "Tools_Visibility"
+	167	[71]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	168	[71]	NEWTABLE 	2 2 0	; 0
+	169	[71]	EXTRAARG 	0
+	170	[71]	SETFIELD 	2 49 50k	; "Value" ""
+	171	[71]	GETTABUP 	3 0 52	; _ENV "_SP"
+	172	[71]	GETFIELD 	3 3 53	; "CommonDefine"
+	173	[71]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	174	[71]	GETFIELD 	3 3 55	; "FText"
+	175	[71]	SETFIELD 	2 51 3	; "Type"
+	176	[71]	SETFIELD 	1 66 2	; "Text_Start"
+	177	[72]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	178	[72]	NEWTABLE 	2 2 0	; 0
+	179	[72]	EXTRAARG 	0
+	180	[72]	SETFIELD 	2 49 50k	; "Value" ""
+	181	[72]	GETTABUP 	3 0 52	; _ENV "_SP"
+	182	[72]	GETFIELD 	3 3 53	; "CommonDefine"
+	183	[72]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	184	[72]	GETFIELD 	3 3 55	; "FText"
+	185	[72]	SETFIELD 	2 51 3	; "Type"
+	186	[72]	SETFIELD 	1 67 2	; "Text_SeverName"
+	187	[73]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	188	[73]	NEWTABLE 	2 2 0	; 0
+	189	[73]	EXTRAARG 	0
+	190	[73]	SETFIELD 	2 49 50k	; "Value" ""
+	191	[73]	GETTABUP 	3 0 52	; _ENV "_SP"
+	192	[73]	GETFIELD 	3 3 53	; "CommonDefine"
+	193	[73]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	194	[73]	GETFIELD 	3 3 55	; "FText"
+	195	[73]	SETFIELD 	2 51 3	; "Type"
+	196	[73]	SETFIELD 	1 68 2	; "Text_Disclaimer"
+	197	[74]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	198	[74]	NEWTABLE 	2 2 0	; 0
+	199	[74]	EXTRAARG 	0
+	200	[74]	SETFIELD 	2 49 50k	; "Value" ""
+	201	[74]	GETTABUP 	3 0 52	; _ENV "_SP"
+	202	[74]	GETFIELD 	3 3 53	; "CommonDefine"
+	203	[74]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	204	[74]	GETFIELD 	3 3 55	; "FText"
+	205	[74]	SETFIELD 	2 51 3	; "Type"
+	206	[74]	SETFIELD 	1 69 2	; "Text_LoginPrompt"
+	207	[75]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	208	[75]	NEWTABLE 	2 2 0	; 0
+	209	[75]	EXTRAARG 	0
+	210	[75]	SETFIELD 	2 49 50k	; "Value" ""
+	211	[75]	GETTABUP 	3 0 52	; _ENV "_SP"
+	212	[75]	GETFIELD 	3 3 53	; "CommonDefine"
+	213	[75]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	214	[75]	GETFIELD 	3 3 55	; "FText"
+	215	[75]	SETFIELD 	2 51 3	; "Type"
+	216	[75]	SETFIELD 	1 70 2	; "Text_LoginWithConnectBtn"
+	217	[76]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	218	[76]	NEWTABLE 	2 2 0	; 0
+	219	[76]	EXTRAARG 	0
+	220	[76]	SETFIELD 	2 49 50k	; "Value" ""
+	221	[76]	GETTABUP 	3 0 52	; _ENV "_SP"
+	222	[76]	GETFIELD 	3 3 53	; "CommonDefine"
+	223	[76]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	224	[76]	GETFIELD 	3 3 55	; "FText"
+	225	[76]	SETFIELD 	2 51 3	; "Type"
+	226	[76]	SETFIELD 	1 71 2	; "Text_LoginWithoutConnectBtn"
+	227	[77]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	228	[77]	NEWTABLE 	2 2 0	; 0
+	229	[77]	EXTRAARG 	0
+	230	[77]	SETFIELD 	2 49 50k	; "Value" ""
+	231	[77]	GETTABUP 	3 0 52	; _ENV "_SP"
+	232	[77]	GETFIELD 	3 3 53	; "CommonDefine"
+	233	[77]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	234	[77]	GETFIELD 	3 3 55	; "FText"
+	235	[77]	SETFIELD 	2 51 3	; "Type"
+	236	[77]	SETFIELD 	1 72 2	; "Text_ShowWaitingNumber"
+	237	[78]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	238	[78]	NEWTABLE 	2 2 0	; 0
+	239	[78]	EXTRAARG 	0
+	240	[78]	SETFIELD 	2 49 50k	; "Value" ""
+	241	[78]	GETTABUP 	3 0 52	; _ENV "_SP"
+	242	[78]	GETFIELD 	3 3 53	; "CommonDefine"
+	243	[78]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	244	[78]	GETFIELD 	3 3 55	; "FText"
+	245	[78]	SETFIELD 	2 51 3	; "Type"
+	246	[78]	SETFIELD 	1 73 2	; "Text_ShonRemainingTime"
+	247	[79]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	248	[79]	NEWTABLE 	2 2 0	; 0
+	249	[79]	EXTRAARG 	0
+	250	[79]	SETFIELD 	2 49 27k	; "Value" 0
+	251	[79]	GETTABUP 	3 0 52	; _ENV "_SP"
+	252	[79]	GETFIELD 	3 3 53	; "CommonDefine"
+	253	[79]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	254	[79]	GETFIELD 	3 3 75	; "int32"
+	255	[79]	SETFIELD 	2 51 3	; "Type"
+	256	[79]	SETFIELD 	1 74 2	; "I_QueueSwitch_Active"
+	257	[80]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	258	[80]	NEWTABLE 	2 2 0	; 0
+	259	[80]	EXTRAARG 	0
+	260	[80]	SETFIELD 	2 49 27k	; "Value" 0
+	261	[80]	GETTABUP 	3 0 52	; _ENV "_SP"
+	262	[80]	GETFIELD 	3 3 53	; "CommonDefine"
+	263	[80]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	264	[80]	GETFIELD 	3 3 65	; "uint8"
+	265	[80]	SETFIELD 	2 51 3	; "Type"
+	266	[80]	SETFIELD 	1 76 2	; "Login_Visibility"
+	267	[81]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	268	[81]	NEWTABLE 	2 2 0	; 0
+	269	[81]	EXTRAARG 	0
+	270	[81]	SETFIELD 	2 49 34k	; "Value" 1
+	271	[81]	GETTABUP 	3 0 52	; _ENV "_SP"
+	272	[81]	GETFIELD 	3 3 53	; "CommonDefine"
+	273	[81]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	274	[81]	GETFIELD 	3 3 65	; "uint8"
+	275	[81]	SETFIELD 	2 51 3	; "Type"
+	276	[81]	SETFIELD 	1 77 2	; "GameName_Visibility"
+	277	[82]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	278	[82]	NEWTABLE 	2 2 0	; 0
+	279	[82]	EXTRAARG 	0
+	280	[82]	SETFIELD 	2 49 34k	; "Value" 1
+	281	[82]	GETTABUP 	3 0 52	; _ENV "_SP"
+	282	[82]	GETFIELD 	3 3 53	; "CommonDefine"
+	283	[82]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	284	[82]	GETFIELD 	3 3 65	; "uint8"
+	285	[82]	SETFIELD 	2 51 3	; "Type"
+	286	[82]	SETFIELD 	1 78 2	; "FrameFocus_Visibility"
+	287	[83]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	288	[83]	NEWTABLE 	2 2 0	; 0
+	289	[83]	EXTRAARG 	0
+	290	[83]	SETFIELD 	2 49 34k	; "Value" 1
+	291	[83]	GETTABUP 	3 0 52	; _ENV "_SP"
+	292	[83]	GETFIELD 	3 3 53	; "CommonDefine"
+	293	[83]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	294	[83]	GETFIELD 	3 3 65	; "uint8"
+	295	[83]	SETFIELD 	2 51 3	; "Type"
+	296	[83]	SETFIELD 	1 79 2	; "StartBtn_Visibility"
+	297	[84]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	298	[84]	NEWTABLE 	2 2 0	; 0
+	299	[84]	EXTRAARG 	0
+	300	[84]	SETFIELD 	2 49 50k	; "Value" ""
+	301	[84]	GETTABUP 	3 0 52	; _ENV "_SP"
+	302	[84]	GETFIELD 	3 3 53	; "CommonDefine"
+	303	[84]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	304	[84]	GETFIELD 	3 3 55	; "FText"
+	305	[84]	SETFIELD 	2 51 3	; "Type"
+	306	[84]	SETFIELD 	1 80 2	; "Text_PromptTitle"
+	307	[85]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	308	[85]	NEWTABLE 	2 2 0	; 0
+	309	[85]	EXTRAARG 	0
+	310	[85]	SETFIELD 	2 49 82k	; "Value" "\231\155\174\229\137\141\230\142\146\229\156\168:<img id=\"Login_Queue\"/><S_Login_Yellow_22>999</>"
+	311	[85]	GETTABUP 	3 0 52	; _ENV "_SP"
+	312	[85]	GETFIELD 	3 3 53	; "CommonDefine"
+	313	[85]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	314	[85]	GETFIELD 	3 3 55	; "FText"
+	315	[85]	SETFIELD 	2 51 3	; "Type"
+	316	[85]	SETFIELD 	1 81 2	; "Text_PromptContent"
+	317	[86]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	318	[86]	NEWTABLE 	2 2 0	; 0
+	319	[86]	EXTRAARG 	0
+	320	[86]	SETFIELD 	2 49 82k	; "Value" "\231\155\174\229\137\141\230\142\146\229\156\168:<img id=\"Login_Queue\"/><S_Login_Yellow_22>999</>"
+	321	[86]	GETTABUP 	3 0 52	; _ENV "_SP"
+	322	[86]	GETFIELD 	3 3 53	; "CommonDefine"
+	323	[86]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	324	[86]	GETFIELD 	3 3 55	; "FText"
+	325	[86]	SETFIELD 	2 51 3	; "Type"
+	326	[86]	SETFIELD 	1 83 2	; "Text_ShowWaingNumber"
+	327	[87]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	328	[87]	NEWTABLE 	2 2 0	; 0
+	329	[87]	EXTRAARG 	0
+	330	[87]	SETFIELD 	2 49 85k	; "Value" "\233\162\132\232\174\161\231\173\137\229\190\133:<img id=\"Login_Time\"/>\232\174\161\231\174\151\228\184\173..."
+	331	[87]	GETTABUP 	3 0 52	; _ENV "_SP"
+	332	[87]	GETFIELD 	3 3 53	; "CommonDefine"
+	333	[87]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	334	[87]	GETFIELD 	3 3 55	; "FText"
+	335	[87]	SETFIELD 	2 51 3	; "Type"
+	336	[87]	SETFIELD 	1 84 2	; "Text_ShowWaitingCountdown"
+	337	[88]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	338	[88]	NEWTABLE 	2 2 0	; 0
+	339	[88]	EXTRAARG 	0
+	340	[88]	SETFIELD 	2 49 50k	; "Value" ""
+	341	[88]	GETTABUP 	3 0 52	; _ENV "_SP"
+	342	[88]	GETFIELD 	3 3 53	; "CommonDefine"
+	343	[88]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	344	[88]	GETFIELD 	3 3 55	; "FText"
+	345	[88]	SETFIELD 	2 51 3	; "Type"
+	346	[88]	SETFIELD 	1 86 2	; "Text_Confirm"
+	347	[89]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	348	[89]	NEWTABLE 	2 2 0	; 0
+	349	[89]	EXTRAARG 	0
+	350	[89]	SETFIELD 	2 49 50k	; "Value" ""
+	351	[89]	GETTABUP 	3 0 52	; _ENV "_SP"
+	352	[89]	GETFIELD 	3 3 53	; "CommonDefine"
+	353	[89]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	354	[89]	GETFIELD 	3 3 55	; "FText"
+	355	[89]	SETFIELD 	2 51 3	; "Type"
+	356	[89]	SETFIELD 	1 87 2	; "Text_Cancel"
+	357	[90]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	358	[90]	NEWTABLE 	2 2 0	; 0
+	359	[90]	EXTRAARG 	0
+	360	[90]	SETFIELD 	2 49 34k	; "Value" 1
+	361	[90]	GETTABUP 	3 0 52	; _ENV "_SP"
+	362	[90]	GETFIELD 	3 3 53	; "CommonDefine"
+	363	[90]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	364	[90]	GETFIELD 	3 3 65	; "uint8"
+	365	[90]	SETFIELD 	2 51 3	; "Type"
+	366	[90]	SETFIELD 	1 88 2	; "ResRestoreBtn_Visibility"
+	367	[91]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	368	[91]	NEWTABLE 	2 2 0	; 0
+	369	[91]	EXTRAARG 	0
+	370	[91]	SETFIELD 	2 49 34k	; "Value" 1
+	371	[91]	GETTABUP 	3 0 52	; _ENV "_SP"
+	372	[91]	GETFIELD 	3 3 53	; "CommonDefine"
+	373	[91]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	374	[91]	GETFIELD 	3 3 65	; "uint8"
+	375	[91]	SETFIELD 	2 51 3	; "Type"
+	376	[91]	SETFIELD 	1 89 2	; "ToolsOcclusion_Visibility"
+	377	[92]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	378	[92]	NEWTABLE 	2 2 0	; 0
+	379	[92]	EXTRAARG 	0
+	380	[92]	SETFIELD 	2 49 34k	; "Value" 1
+	381	[92]	GETTABUP 	3 0 52	; _ENV "_SP"
+	382	[92]	GETFIELD 	3 3 53	; "CommonDefine"
+	383	[92]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	384	[92]	GETFIELD 	3 3 65	; "uint8"
+	385	[92]	SETFIELD 	2 51 3	; "Type"
+	386	[92]	SETFIELD 	1 90 2	; "Text_Visibility"
+	387	[93]	GETFIELD 	1 0 47	; "ViewModelVariableTable"
+	388	[93]	NEWTABLE 	2 2 0	; 0
+	389	[93]	EXTRAARG 	0
+	390	[93]	SETFIELD 	2 49 34k	; "Value" 1
+	391	[93]	GETTABUP 	3 0 52	; _ENV "_SP"
+	392	[93]	GETFIELD 	3 3 53	; "CommonDefine"
+	393	[93]	GETFIELD 	3 3 54	; "WidgetLuaBindingType"
+	394	[93]	GETFIELD 	3 3 65	; "uint8"
+	395	[93]	SETFIELD 	2 51 3	; "Type"
+	396	[93]	SETFIELD 	1 91 2	; "KeepCollapsed_Visibility"
+	397	[96]	RETURN   	0 2 1	; 1 out
+	398	[96]	RETURN   	1 1 1	; 0 out
+constants (92) for 000001c0ff227260:
+	0	S	"LocIDs"
+	1	S	"PreDownload"
+	2	I	1010000210
+	3	S	"PreDownloadProgress"
+	4	I	1010000211
+	5	S	"PreDownloadCompleteToast"
+	6	I	1010000206
+	7	S	"PreDownloadConfirmContent"
+	8	I	1010000207
+	9	S	"PreDownloadSize"
+	10	I	1010000208
+	11	S	"PreDownloadFinished"
+	12	I	1010000209
+	13	S	"Confirm"
+	14	I	1010000034
+	15	S	"Cancel"
+	16	I	1010000033
+	17	S	"WidgetPanelList"
+	18	S	"WidgetName"
+	19	S	"UMG_UserLogin_Main"
+	20	S	"WindowLayer"
+	21	S	"UE"
+	22	S	"ESPGameUIWindowLayer"
+	23	S	"LayerDefault"
+	24	S	"WidgetPath"
+	25	S	"/Game/UI/Common/UIBP_P/MainModule_LoginV1/SM_LV1_UserLogin/UMG_UserLogin_Main.UMG_UserLogin_Main_C"
+	26	S	"ZOrder"
+	27	I	0
+	28	S	"LuaFile"
+	29	S	"Module/MainModule_LoginV1/SM_LV1_UserLogin/Controller/c_UMG_UserLogin_Main"
+	30	S	"bBindingDebug"
+	31	B	true
+	32	S	"UMG_UserLogin_login"
+	33	S	"/Game/UI/Common/UIBP_P/MainModule_LoginV1/SM_LV1_UserLogin/UMG_UserLogin_login.UMG_UserLogin_login_C"
+	34	I	1
+	35	S	"Module/MainModule_LoginV1/SM_LV1_UserLogin/Controller/c_UMG_UserLogin_login"
+	36	S	"UMG_Login_Queue"
+	37	S	"LayerHigh"
+	38	S	"/Game/UI/Common/UIBP_P/MainModule_LoginV1/SM_LV1_UserLogin/UMG_Login_Queue_V2.UMG_Login_Queue_V2_C"
+	39	S	"Module/MainModule_LoginV1/SM_LV1_UserLogin/Controller/c_UMG_Login_Queue"
+	40	S	"UMG_UserLogin_Select_Server_Popup"
+	41	S	"/Game/UI/Common/UIBP_P/MainModule_LoginV1/SM_LV1_UserLogin/UMG_UserLogin_Select_Server_Popup.UMG_UserLogin_Select_Server_Popup_C"
+	42	S	"Module/MainModule_LoginV1/SM_LV1_UserLogin/Controller/c_UMG_UserLogin_Select_Server_Popup"
+	43	S	"UMG_UserLogin_Best_Server_Popup"
+	44	S	"/Game/UI/Common/UIBP_P/MainModule_LoginV1/SM_LV1_UserLogin/UMG_UserLogin_Best_Server_Popup.UMG_UserLogin_Best_Server_Popup_C"
+	45	I	2
+	46	S	"Module/MainModule_LoginV1/SM_LV1_UserLogin/Controller/c_UMG_UserLogin_Best_Server_Popup"
+	47	S	"ViewModelVariableTable"
+	48	S	"Text_Notice"
+	49	S	"Value"
+	50	S	""
+	51	S	"Type"
+	52	S	"_SP"
+	53	S	"CommonDefine"
+	54	S	"WidgetLuaBindingType"
+	55	S	"FText"
+	56	S	"Text_Version"
+	57	S	"Text_Setting"
+	58	S	"Text_LoginChange"
+	59	S	"Text_ResRestore"
+	60	S	"Text_Exit"
+	61	S	"Text_AccountInputPrompt"
+	62	S	"Text_PasswordInputPrompt"
+	63	S	"None"
+	64	S	"Tools_Visibility"
+	65	S	"uint8"
+	66	S	"Text_Start"
+	67	S	"Text_SeverName"
+	68	S	"Text_Disclaimer"
+	69	S	"Text_LoginPrompt"
+	70	S	"Text_LoginWithConnectBtn"
+	71	S	"Text_LoginWithoutConnectBtn"
+	72	S	"Text_ShowWaitingNumber"
+	73	S	"Text_ShonRemainingTime"
+	74	S	"I_QueueSwitch_Active"
+	75	S	"int32"
+	76	S	"Login_Visibility"
+	77	S	"GameName_Visibility"
+	78	S	"FrameFocus_Visibility"
+	79	S	"StartBtn_Visibility"
+	80	S	"Text_PromptTitle"
+	81	S	"Text_PromptContent"
+	82	S	"\231\155\174\229\137\141\230\142\146\229\156\168:<img id=\"Login_Queue\"/><S_Login_Yellow_22>999</>"
+	83	S	"Text_ShowWaingNumber"
+	84	S	"Text_ShowWaitingCountdown"
+	85	S	"\233\162\132\232\174\161\231\173\137\229\190\133:<img id=\"Login_Time\"/>\232\174\161\231\174\151\228\184\173..."
+	86	S	"Text_Confirm"
+	87	S	"Text_Cancel"
+	88	S	"ResRestoreBtn_Visibility"
+	89	S	"ToolsOcclusion_Visibility"
+	90	S	"Text_Visibility"
+	91	S	"KeepCollapsed_Visibility"
+locals (1) for 000001c0ff227260:
+	0	SMC_LV1_UserLogin	4	399
+upvalues (1) for 000001c0ff227260:
+	0	_ENV	1	0

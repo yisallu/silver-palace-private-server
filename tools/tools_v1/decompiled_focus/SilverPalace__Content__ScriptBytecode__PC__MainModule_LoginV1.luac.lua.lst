@@ -1,0 +1,1300 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:0,0> (64 instructions at 000001f544c36d90)
+0+ params, 5 slots, 1 upvalue, 4 locals, 28 constants, 18 functions
+	1	[1]	VARARGPREP	0
+	2	[2]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[2]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[2]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[2]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[2]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[2]	GETFIELD 	1 1 4	; "MainModuleBase"
+	8	[2]	CALL     	0 2 2	; 1 in 1 out
+	9	[3]	GETTABUP 	1 0 0	; _ENV "_SP"
+	10	[3]	GETFIELD 	1 1 1	; "MakeClass"
+	11	[3]	LOADK    	2 6	; "Module/MainModule_LoginV1/MainModuleConfig_LoginV1"
+	12	[3]	CALL     	1 2 2	; 1 in 1 out
+	13	[3]	SELF     	1 1 7k	; "New"
+	14	[3]	CALL     	1 2 2	; 1 in 1 out
+	15	[3]	SETFIELD 	0 5 1	; "MainModuleConfig"
+	16	[4]	GETTABUP 	1 0 0	; _ENV "_SP"
+	17	[4]	GETFIELD 	1 1 1	; "MakeClass"
+	18	[4]	LOADK    	2 9	; "Module/MainModule_LoginV1/SubModuleList_LoginV1"
+	19	[4]	CALL     	1 2 2	; 1 in 1 out
+	20	[4]	SELF     	1 1 7k	; "New"
+	21	[4]	CALL     	1 2 2	; 1 in 1 out
+	22	[4]	SETFIELD 	0 8 1	; "SubModuleListConfig"
+	23	[7]	LOADI    	1 23
+	24	[9]	LOADI    	2 6
+	25	[10]	NEWTABLE 	3 0 0	; 0
+	26	[10]	EXTRAARG 	0
+	27	[20]	CLOSURE  	4 0	; 000001f544c38470
+	28	[12]	SETFIELD 	0 10 4	; "OnConstruct"
+	29	[37]	CLOSURE  	4 1	; 000001f544c38740
+	30	[22]	SETFIELD 	0 11 4	; "OnInitialize"
+	31	[75]	CLOSURE  	4 2	; 000001f544c399c0
+	32	[39]	SETFIELD 	0 12 4	; "OnUnInitialize"
+	33	[79]	CLOSURE  	4 3	; 000001f544c3bfd0
+	34	[77]	SETFIELD 	0 13 4	; "IsMainModuleInitializeBySelf"
+	35	[87]	CLOSURE  	4 4	; 000001f544c3c060
+	36	[81]	SETFIELD 	0 14 4	; "BeginLeaveLoginForWorld"
+	37	[150]	CLOSURE  	4 5	; 000001f544c3c160
+	38	[89]	SETFIELD 	0 15 4	; "OnLoginDone"
+	39	[167]	CLOSURE  	4 6	; 000001f544c36230
+	40	[152]	SETFIELD 	0 16 4	; "OnCreateRoleRet"
+	41	[189]	CLOSURE  	4 7	; 000001f544c3e030
+	42	[169]	SETFIELD 	0 17 4	; "OnLoginRoleRet"
+	43	[198]	CLOSURE  	4 8	; 000001f544c3e950
+	44	[191]	SETFIELD 	0 18 4	; "OnAllPakMounted_RoleLogin"
+	45	[222]	CLOSURE  	4 9	; 000001f544c3f1c0
+	46	[200]	SETFIELD 	0 19 4	; "OnPakMountBlocked_RoleLogin"
+	47	[242]	CLOSURE  	4 10	; 000001f544c3f0a0
+	48	[224]	SETFIELD 	0 20 4	; "DoOnLoginRoleRet"
+	49	[281]	CLOSURE  	4 11	; 000001f544c3e320
+	50	[249]	SETFIELD 	0 21 4	; "ShowWorldPakLoadingCover"
+	51	[288]	CLOSURE  	4 12	; 000001f544c3e3b0
+	52	[283]	SETFIELD 	0 22 4	; "OnWorldPakLoadingInterrupted"
+	53	[305]	CLOSURE  	4 13	; 000001f544c3e680
+	54	[290]	SETFIELD 	0 23 4	; "OnWorldPakLoadingTick"
+	55	[314]	CLOSURE  	4 14	; 000001f544c3e8c0
+	56	[307]	SETFIELD 	0 24 4	; "StopWorldPakLoadingTick"
+	57	[328]	CLOSURE  	4 15	; 000001f544c3e440
+	58	[317]	SETFIELD 	0 25 4	; "HideWorldPakLoadingCover"
+	59	[340]	CLOSURE  	4 16	; 000001f544c3e4d0
+	60	[332]	SETFIELD 	0 26 4	; "HandoffWorldPakLoadingCover"
+	61	[351]	CLOSURE  	4 17	; 000001f544c3e560
+	62	[342]	SETFIELD 	0 27 4	; "UnregisterWorldPakLoadingAbort"
+	63	[355]	RETURN   	0 2 1	; 1 out
+	64	[355]	RETURN   	4 1 1	; 0 out
+constants (28) for 000001f544c36d90:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"MainModuleBase"
+	5	S	"MainModuleConfig"
+	6	S	"Module/MainModule_LoginV1/MainModuleConfig_LoginV1"
+	7	S	"New"
+	8	S	"SubModuleListConfig"
+	9	S	"Module/MainModule_LoginV1/SubModuleList_LoginV1"
+	10	S	"OnConstruct"
+	11	S	"OnInitialize"
+	12	S	"OnUnInitialize"
+	13	S	"IsMainModuleInitializeBySelf"
+	14	S	"BeginLeaveLoginForWorld"
+	15	S	"OnLoginDone"
+	16	S	"OnCreateRoleRet"
+	17	S	"OnLoginRoleRet"
+	18	S	"OnAllPakMounted_RoleLogin"
+	19	S	"OnPakMountBlocked_RoleLogin"
+	20	S	"DoOnLoginRoleRet"
+	21	S	"ShowWorldPakLoadingCover"
+	22	S	"OnWorldPakLoadingInterrupted"
+	23	S	"OnWorldPakLoadingTick"
+	24	S	"StopWorldPakLoadingTick"
+	25	S	"HideWorldPakLoadingCover"
+	26	S	"HandoffWorldPakLoadingCover"
+	27	S	"UnregisterWorldPakLoadingAbort"
+locals (4) for 000001f544c36d90:
+	0	MainModule_LoginV1	9	65
+	1	WorldPakLoadingProgressCap	24	65
+	2	WorldPakLoadingFallbackSeconds	25	65
+	3	EmptyLoadingInfo	27	65
+upvalues (1) for 000001f544c36d90:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:12,20> (54 instructions at 000001f544c38470)
+1 param, 6 slots, 1 upvalue, 1 local, 21 constants, 0 functions
+	1	[13]	GETTABUP 	1 0 1	; _ENV "_SP"
+	2	[13]	GETFIELD 	1 1 2	; "NetWork"
+	3	[13]	SELF     	1 1 3k	; "RegisterLoginDoneDelegate"
+	4	[13]	MOVE     	3 0
+	5	[13]	GETFIELD 	4 0 4	; "OnLoginDone"
+	6	[13]	CALL     	1 4 2	; 3 in 1 out
+	7	[13]	SETFIELD 	0 0 1	; "loginBindId"
+	8	[14]	GETTABUP 	1 0 1	; _ENV "_SP"
+	9	[14]	GETFIELD 	1 1 2	; "NetWork"
+	10	[14]	SELF     	1 1 6k	; "RegisterCreateRoleDoneDelegate"
+	11	[14]	MOVE     	3 0
+	12	[14]	GETFIELD 	4 0 7	; "OnCreateRoleRet"
+	13	[14]	CALL     	1 4 2	; 3 in 1 out
+	14	[14]	SETFIELD 	0 5 1	; "loginBindId_CreateRole"
+	15	[15]	GETTABUP 	1 0 1	; _ENV "_SP"
+	16	[15]	GETFIELD 	1 1 9	; "LocalCacheManager"
+	17	[15]	SELF     	1 1 10k	; "GetLCCommonSetting"
+	18	[15]	LOADI    	3 1
+	19	[15]	GETTABUP 	4 0 1	; _ENV "_SP"
+	20	[15]	GETFIELD 	4 4 9	; "LocalCacheManager"
+	21	[15]	GETFIELD 	4 4 11	; "SystemType"
+	22	[15]	GETFIELD 	4 4 12	; "Login"
+	23	[15]	LOADK    	5 8	; "InputId"
+	24	[15]	CALL     	1 5 2	; 4 in 1 out
+	25	[15]	TEST     	1 1
+	26	[15]	JMP      	1	; to 28
+	27	[15]	LOADK    	1 13	; "a"
+	28	[15]	SETFIELD 	0 8 1	; "InputId"
+	29	[16]	GETTABUP 	1 0 1	; _ENV "_SP"
+	30	[16]	GETFIELD 	1 1 9	; "LocalCacheManager"
+	31	[16]	SELF     	1 1 10k	; "GetLCCommonSetting"
+	32	[16]	LOADI    	3 1
+	33	[16]	GETTABUP 	4 0 1	; _ENV "_SP"
+	34	[16]	GETFIELD 	4 4 9	; "LocalCacheManager"
+	35	[16]	GETFIELD 	4 4 11	; "SystemType"
+	36	[16]	GETFIELD 	4 4 12	; "Login"
+	37	[16]	LOADK    	5 15	; "password"
+	38	[16]	CALL     	1 5 2	; 4 in 1 out
+	39	[16]	TEST     	1 1
+	40	[16]	JMP      	1	; to 42
+	41	[16]	LOADK    	1 13	; "a"
+	42	[16]	SETFIELD 	0 14 1	; "InputPassword"
+	43	[17]	GETTABUP 	1 0 1	; _ENV "_SP"
+	44	[17]	GETFIELD 	1 1 2	; "NetWork"
+	45	[17]	SELF     	1 1 17k	; "RegisterNetHandler"
+	46	[17]	GETTABUP 	3 0 1	; _ENV "_SP"
+	47	[17]	GETFIELD 	3 3 2	; "NetWork"
+	48	[17]	GETFIELD 	3 3 18	; "LoginType"
+	49	[17]	GETFIELD 	3 3 19	; "RoleLoginDone"
+	50	[17]	MOVE     	4 0
+	51	[17]	GETFIELD 	5 0 20	; "OnLoginRoleRet"
+	52	[17]	CALL     	1 5 2	; 4 in 1 out
+	53	[17]	SETFIELD 	0 16 1	; "loginBindId_LoginRole"
+	54	[20]	RETURN0  	
+constants (21) for 000001f544c38470:
+	0	S	"loginBindId"
+	1	S	"_SP"
+	2	S	"NetWork"
+	3	S	"RegisterLoginDoneDelegate"
+	4	S	"OnLoginDone"
+	5	S	"loginBindId_CreateRole"
+	6	S	"RegisterCreateRoleDoneDelegate"
+	7	S	"OnCreateRoleRet"
+	8	S	"InputId"
+	9	S	"LocalCacheManager"
+	10	S	"GetLCCommonSetting"
+	11	S	"SystemType"
+	12	S	"Login"
+	13	S	"a"
+	14	S	"InputPassword"
+	15	S	"password"
+	16	S	"loginBindId_LoginRole"
+	17	S	"RegisterNetHandler"
+	18	S	"LoginType"
+	19	S	"RoleLoginDone"
+	20	S	"OnLoginRoleRet"
+locals (1) for 000001f544c38470:
+	0	self	1	55
+upvalues (1) for 000001f544c38470:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:22,37> (36 instructions at 000001f544c38740)
+1 param, 5 slots, 1 upvalue, 1 local, 19 constants, 0 functions
+	1	[23]	SETFIELD 	0 0 1k	; "bStartupMediaReleased" false
+	2	[24]	GETTABUP 	1 0 2	; _ENV "_SP"
+	3	[24]	GETFIELD 	1 1 3	; "VersionUpdateManager"
+	4	[24]	GETFIELD 	1 1 4	; "Resource"
+	5	[24]	SELF     	1 1 5k	; "StartPlayLoginLoopVid"
+	6	[24]	CALL     	1 2 1	; 1 in 0 out
+	7	[27]	GETTABUP 	1 0 2	; _ENV "_SP"
+	8	[27]	GETFIELD 	1 1 6	; "SPUtil"
+	9	[27]	GETFIELD 	1 1 7	; "ShowMouseCursor"
+	10	[27]	LOADTRUE 	2
+	11	[27]	LOADK    	3 8	; "MainModule_LoginV1"
+	12	[27]	CALL     	1 3 1	; 2 in 0 out
+	13	[29]	GETTABUP 	1 0 2	; _ENV "_SP"
+	14	[29]	GETFIELD 	1 1 9	; "WorldStateSystem"
+	15	[29]	SELF     	1 1 10k	; "OnUISystemStart"
+	16	[29]	CALL     	1 2 1	; 1 in 0 out
+	17	[31]	GETTABUP 	1 0 2	; _ENV "_SP"
+	18	[31]	GETFIELD 	1 1 3	; "VersionUpdateManager"
+	19	[31]	SELF     	1 1 11k	; "ResetWorldPakMountState"
+	20	[31]	CALL     	1 2 1	; 1 in 0 out
+	21	[33]	SETFIELD 	0 12 1k	; "bWorldPakMountBlockedHandled" false
+	22	[34]	GETTABUP 	1 0 2	; _ENV "_SP"
+	23	[34]	GETFIELD 	1 1 3	; "VersionUpdateManager"
+	24	[34]	SELF     	1 1 14k	; "RegisterOnAllPakMounted"
+	25	[34]	MOVE     	3 0
+	26	[34]	GETFIELD 	4 0 15	; "OnAllPakMounted_RoleLogin"
+	27	[34]	CALL     	1 4 2	; 3 in 1 out
+	28	[34]	SETFIELD 	0 13 1	; "PendingRolePakBindID"
+	29	[36]	GETTABUP 	1 0 2	; _ENV "_SP"
+	30	[36]	GETFIELD 	1 1 3	; "VersionUpdateManager"
+	31	[36]	SELF     	1 1 17k	; "RegisterOnPakMountBlocked"
+	32	[36]	MOVE     	3 0
+	33	[36]	GETFIELD 	4 0 18	; "OnPakMountBlocked_RoleLogin"
+	34	[36]	CALL     	1 4 2	; 3 in 1 out
+	35	[36]	SETFIELD 	0 16 1	; "PendingRolePakBlockedBindID"
+	36	[37]	RETURN0  	
+constants (19) for 000001f544c38740:
+	0	S	"bStartupMediaReleased"
+	1	B	false
+	2	S	"_SP"
+	3	S	"VersionUpdateManager"
+	4	S	"Resource"
+	5	S	"StartPlayLoginLoopVid"
+	6	S	"SPUtil"
+	7	S	"ShowMouseCursor"
+	8	S	"MainModule_LoginV1"
+	9	S	"WorldStateSystem"
+	10	S	"OnUISystemStart"
+	11	S	"ResetWorldPakMountState"
+	12	S	"bWorldPakMountBlockedHandled"
+	13	S	"PendingRolePakBindID"
+	14	S	"RegisterOnAllPakMounted"
+	15	S	"OnAllPakMounted_RoleLogin"
+	16	S	"PendingRolePakBlockedBindID"
+	17	S	"RegisterOnPakMountBlocked"
+	18	S	"OnPakMountBlocked_RoleLogin"
+locals (1) for 000001f544c38740:
+	0	self	1	37
+upvalues (1) for 000001f544c38740:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:39,75> (63 instructions at 000001f544c399c0)
+1 param, 4 slots, 1 upvalue, 1 local, 22 constants, 0 functions
+	1	[42]	GETFIELD 	1 0 0	; "loginBindId"
+	2	[42]	TEST     	1 0
+	3	[42]	JMP      	5	; to 9
+	4	[43]	GETTABUP 	1 0 1	; _ENV "_SP"
+	5	[43]	GETFIELD 	1 1 2	; "NetWork"
+	6	[43]	SELF     	1 1 3k	; "UnRegisterLoginDoneDelegate"
+	7	[43]	GETFIELD 	3 0 0	; "loginBindId"
+	8	[43]	CALL     	1 3 1	; 2 in 0 out
+	9	[45]	SETFIELD 	0 0 4k	; "loginBindId" nil
+	10	[46]	GETFIELD 	1 0 5	; "loginBindId_CreateRole"
+	11	[46]	TEST     	1 0
+	12	[46]	JMP      	4	; to 17
+	13	[47]	GETTABUP 	1 0 1	; _ENV "_SP"
+	14	[47]	GETFIELD 	1 1 2	; "NetWork"
+	15	[47]	SELF     	1 1 6k	; "UnegisterCreateRoleDoneDelegate"
+	16	[47]	CALL     	1 2 1	; 1 in 0 out
+	17	[49]	SETFIELD 	0 5 4k	; "loginBindId_CreateRole" nil
+	18	[51]	GETFIELD 	1 0 7	; "loginBindId_LoginRole"
+	19	[51]	TEST     	1 0
+	20	[51]	JMP      	5	; to 26
+	21	[52]	GETTABUP 	1 0 1	; _ENV "_SP"
+	22	[52]	GETFIELD 	1 1 2	; "NetWork"
+	23	[52]	SELF     	1 1 8k	; "UnRegisterNetHandler"
+	24	[52]	GETFIELD 	3 0 7	; "loginBindId_LoginRole"
+	25	[52]	CALL     	1 3 1	; 2 in 0 out
+	26	[54]	SETFIELD 	0 7 4k	; "loginBindId_LoginRole" nil
+	27	[56]	GETFIELD 	1 0 9	; "PendingRolePakBindID"
+	28	[56]	TEST     	1 0
+	29	[56]	JMP      	6	; to 36
+	30	[57]	GETTABUP 	1 0 1	; _ENV "_SP"
+	31	[57]	GETFIELD 	1 1 10	; "VersionUpdateManager"
+	32	[57]	SELF     	1 1 11k	; "UnregisterOnAllPakMounted"
+	33	[57]	GETFIELD 	3 0 9	; "PendingRolePakBindID"
+	34	[57]	CALL     	1 3 1	; 2 in 0 out
+	35	[58]	SETFIELD 	0 9 4k	; "PendingRolePakBindID" nil
+	36	[60]	GETFIELD 	1 0 12	; "PendingRolePakBlockedBindID"
+	37	[60]	TEST     	1 0
+	38	[60]	JMP      	6	; to 45
+	39	[61]	GETTABUP 	1 0 1	; _ENV "_SP"
+	40	[61]	GETFIELD 	1 1 10	; "VersionUpdateManager"
+	41	[61]	SELF     	1 1 13k	; "UnregisterOnPakMountBlocked"
+	42	[61]	GETFIELD 	3 0 12	; "PendingRolePakBlockedBindID"
+	43	[61]	CALL     	1 3 1	; 2 in 0 out
+	44	[62]	SETFIELD 	0 12 4k	; "PendingRolePakBlockedBindID" nil
+	45	[65]	SELF     	1 0 14k	; "HideWorldPakLoadingCover"
+	46	[65]	CALL     	1 2 1	; 1 in 0 out
+	47	[66]	SETFIELD 	0 15 4k	; "PendingRoleLoginMsg" nil
+	48	[67]	SETFIELD 	0 16 4k	; "bWorldPakMountBlockedHandled" nil
+	49	[69]	GETTABUP 	1 0 1	; _ENV "_SP"
+	50	[69]	GETFIELD 	1 1 17	; "SPUtil"
+	51	[69]	GETFIELD 	1 1 18	; "ShowMouseCursor"
+	52	[69]	LOADFALSE	2
+	53	[69]	LOADK    	3 19	; "MainModule_LoginV1"
+	54	[69]	CALL     	1 3 1	; 2 in 0 out
+	55	[72]	GETTABUP 	1 0 1	; _ENV "_SP"
+	56	[72]	GETFIELD 	1 1 20	; "WorldStateSystem"
+	57	[72]	EQK      	1 4 1	; nil
+	58	[72]	JMP      	4	; to 63
+	59	[73]	GETTABUP 	1 0 1	; _ENV "_SP"
+	60	[73]	GETFIELD 	1 1 20	; "WorldStateSystem"
+	61	[73]	SELF     	1 1 21k	; "OnUISystemEnd"
+	62	[73]	CALL     	1 2 1	; 1 in 0 out
+	63	[75]	RETURN0  	
+constants (22) for 000001f544c399c0:
+	0	S	"loginBindId"
+	1	S	"_SP"
+	2	S	"NetWork"
+	3	S	"UnRegisterLoginDoneDelegate"
+	4	N	nil
+	5	S	"loginBindId_CreateRole"
+	6	S	"UnegisterCreateRoleDoneDelegate"
+	7	S	"loginBindId_LoginRole"
+	8	S	"UnRegisterNetHandler"
+	9	S	"PendingRolePakBindID"
+	10	S	"VersionUpdateManager"
+	11	S	"UnregisterOnAllPakMounted"
+	12	S	"PendingRolePakBlockedBindID"
+	13	S	"UnregisterOnPakMountBlocked"
+	14	S	"HideWorldPakLoadingCover"
+	15	S	"PendingRoleLoginMsg"
+	16	S	"bWorldPakMountBlockedHandled"
+	17	S	"SPUtil"
+	18	S	"ShowMouseCursor"
+	19	S	"MainModule_LoginV1"
+	20	S	"WorldStateSystem"
+	21	S	"OnUISystemEnd"
+locals (1) for 000001f544c399c0:
+	0	self	1	64
+upvalues (1) for 000001f544c399c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:77,79> (3 instructions at 000001f544c3bfd0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[78]	LOADTRUE 	1
+	2	[78]	RETURN1  	1
+	3	[79]	RETURN0  	
+constants (0) for 000001f544c3bfd0:
+locals (1) for 000001f544c3bfd0:
+	0	self	1	4
+upvalues (0) for 000001f544c3bfd0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:81,87> (11 instructions at 000001f544c3c060)
+1 param, 3 slots, 1 upvalue, 1 local, 6 constants, 0 functions
+	1	[82]	GETFIELD 	1 0 0	; "bStartupMediaReleased"
+	2	[82]	TEST     	1 0
+	3	[82]	JMP      	1	; to 5
+	4	[83]	RETURN0  	
+	5	[85]	SETFIELD 	0 0 1k	; "bStartupMediaReleased" true
+	6	[86]	GETTABUP 	1 0 2	; _ENV "_SP"
+	7	[86]	GETFIELD 	1 1 3	; "VersionUpdateManager"
+	8	[86]	GETFIELD 	1 1 4	; "Resource"
+	9	[86]	SELF     	1 1 5k	; "ReleaseAllMediaHandles"
+	10	[86]	CALL     	1 2 1	; 1 in 0 out
+	11	[87]	RETURN0  	
+constants (6) for 000001f544c3c060:
+	0	S	"bStartupMediaReleased"
+	1	B	true
+	2	S	"_SP"
+	3	S	"VersionUpdateManager"
+	4	S	"Resource"
+	5	S	"ReleaseAllMediaHandles"
+locals (1) for 000001f544c3c060:
+	0	self	1	12
+upvalues (1) for 000001f544c3c060:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:89,150> (142 instructions at 000001f544c3c160)
+3 params, 10 slots, 1 upvalue, 10 locals, 47 constants, 0 functions
+	1	[91]	EQI      	1 0 1
+	2	[91]	JMP      	97	; to 100
+	3	[93]	GETFIELD 	3 0 0	; "SubModules"
+	4	[93]	GETFIELD 	3 3 1	; "LoginV1"
+	5	[93]	GETFIELD 	3 3 2	; "SubSystems"
+	6	[93]	GETFIELD 	3 3 3	; "SystemV1"
+	7	[94]	GETFIELD 	4 3 4	; "bBanHandled"
+	8	[94]	TEST     	4 0
+	9	[94]	JMP      	2	; to 12
+	10	[95]	SETFIELD 	3 4 5k	; "bBanHandled" nil
+	11	[96]	RETURN0  	
+	12	[100]	MOVE     	4 1
+	13	[102]	EQI      	1 28 0
+	14	[102]	JMP      	1	; to 16
+	15	[104]	LOADI    	1 1806
+	16	[106]	EQI      	1 16 0
+	17	[106]	JMP      	1	; to 19
+	18	[107]	LOADI    	1 1807
+	19	[109]	EQI      	1 5 0
+	20	[109]	JMP      	1	; to 22
+	21	[110]	LOADI    	1 1808
+	22	[113]	NEWTABLE 	5 0 0	; 0
+	23	[113]	EXTRAARG 	0
+	24	[114]	GETTABUP 	6 0 7	; _ENV "_SP"
+	25	[114]	GETFIELD 	6 6 8	; "MultiLanguageManager"
+	26	[114]	SELF     	6 6 9k	; "GetLanguageTransData"
+	27	[114]	LOADI    	8 1040
+	28	[114]	CALL     	6 3 2	; 2 in 1 out
+	29	[114]	SETFIELD 	5 6 6	; "title"
+	30	[117]	GETTABUP 	6 0 7	; _ENV "_SP"
+	31	[117]	GETFIELD 	6 6 10	; "MsgEnum"
+	32	[117]	GETFIELD 	6 6 11	; "EnmTextCode"
+	33	[117]	GETFIELD 	6 6 12	; "ENM_TEXT_NOT_IN_WHITE_LIST"
+	34	[117]	EQ       	4 6 0
+	35	[117]	JMP      	13	; to 49
+	36	[118]	GETTABUP 	6 0 7	; _ENV "_SP"
+	37	[118]	GETFIELD 	6 6 8	; "MultiLanguageManager"
+	38	[118]	SELF     	6 6 9k	; "GetLanguageTransData"
+	39	[118]	LOADK    	8 13	; 1010000050
+	40	[118]	CALL     	6 3 2	; 2 in 1 out
+	41	[118]	SETFIELD 	5 6 6	; "title"
+	42	[119]	GETTABUP 	6 0 7	; _ENV "_SP"
+	43	[119]	GETFIELD 	6 6 8	; "MultiLanguageManager"
+	44	[119]	SELF     	6 6 9k	; "GetLanguageTransData"
+	45	[119]	LOADK    	8 15	; 1010010005
+	46	[119]	CALL     	6 3 2	; 2 in 1 out
+	47	[119]	SETFIELD 	5 14 6	; "content"
+	48	[119]	JMP      	17	; to 66
+	49	[123]	GETTABUP 	6 0 7	; _ENV "_SP"
+	50	[123]	GETFIELD 	6 6 8	; "MultiLanguageManager"
+	51	[123]	SELF     	6 6 9k	; "GetLanguageTransData"
+	52	[123]	MOVE     	8 1
+	53	[123]	CALL     	6 3 2	; 2 in 1 out
+	54	[123]	TEST     	6 1
+	55	[123]	JMP      	3	; to 59
+	56	[123]	LOADK    	6 16	; "errorcode not find : "
+	57	[123]	MOVE     	7 1
+	58	[123]	CONCAT   	6 2
+	59	[124]	GETTABUP 	7 0 7	; _ENV "_SP"
+	60	[124]	GETFIELD 	7 7 17	; "UIUtil"
+	61	[124]	GETFIELD 	7 7 18	; "AppendErrorCode"
+	62	[124]	MOVE     	8 6
+	63	[124]	MOVE     	9 4
+	64	[124]	CALL     	7 3 2	; 2 in 1 out
+	65	[124]	SETFIELD 	5 14 7	; "content"
+	66	[126]	SETFIELD 	5 19 20k	; "ConfirmDescId" 1010300233
+	67	[128]	GETTABUP 	6 0 7	; _ENV "_SP"
+	68	[128]	GETFIELD 	6 6 10	; "MsgEnum"
+	69	[128]	GETFIELD 	6 6 11	; "EnmTextCode"
+	70	[128]	GETFIELD 	6 6 21	; "ENM_TEXT_CS_PB_VERDIFF"
+	71	[128]	EQ       	4 6 1
+	72	[128]	JMP      	12	; to 85
+	73	[129]	GETTABUP 	6 0 7	; _ENV "_SP"
+	74	[129]	GETFIELD 	6 6 10	; "MsgEnum"
+	75	[129]	GETFIELD 	6 6 11	; "EnmTextCode"
+	76	[129]	GETFIELD 	6 6 22	; "ENM_TEXT_ACC_LOGIN_VERSION_NOT_MATCH"
+	77	[129]	EQ       	4 6 1
+	78	[129]	JMP      	6	; to 85
+	79	[130]	GETTABUP 	6 0 7	; _ENV "_SP"
+	80	[130]	GETFIELD 	6 6 10	; "MsgEnum"
+	81	[130]	GETFIELD 	6 6 11	; "EnmTextCode"
+	82	[130]	GETFIELD 	6 6 23	; "ENM_TEXT_ACC_LOGIN_BAD_CLIENT_VERSION"
+	83	[130]	EQ       	4 6 0
+	84	[130]	JMP      	9	; to 94
+	85	[131]	SETFIELD 	5 19 24k	; "ConfirmDescId" 1010000048
+	86	[132]	SETFIELD 	5 25 26k	; "isNotShowClose" true
+	87	[133]	GETTABUP 	6 0 7	; _ENV "_SP"
+	88	[133]	GETFIELD 	6 6 28	; "VersionUpdateManager"
+	89	[133]	SETFIELD 	5 27 6	; "luaObject"
+	90	[134]	GETTABUP 	6 0 7	; _ENV "_SP"
+	91	[134]	GETFIELD 	6 6 28	; "VersionUpdateManager"
+	92	[134]	GETFIELD 	6 6 30	; "JumpToVersionUpdate"
+	93	[134]	SETFIELD 	5 29 6	; "confirmCallBack"
+	94	[138]	GETTABUP 	6 0 7	; _ENV "_SP"
+	95	[138]	GETFIELD 	6 6 31	; "UIManager"
+	96	[138]	SELF     	6 6 32k	; "ShowCommonDialogWidget_Hover"
+	97	[138]	MOVE     	8 5
+	98	[138]	CALL     	6 3 1	; 2 in 0 out
+	99	[139]	RETURN0  	
+	100	[141]	GETFIELD 	3 0 0	; "SubModules"
+	101	[141]	GETFIELD 	3 3 1	; "LoginV1"
+	102	[141]	SELF     	3 3 33k	; "GetViewModel"
+	103	[141]	CALL     	3 2 2	; 1 in 1 out
+	104	[142]	GETTABUP 	4 0 7	; _ENV "_SP"
+	105	[142]	GETFIELD 	4 4 34	; "LocalCacheManager"
+	106	[142]	SELF     	4 4 35k	; "SaveCommonSetting"
+	107	[142]	LOADI    	6 1
+	108	[142]	GETTABUP 	7 0 7	; _ENV "_SP"
+	109	[142]	GETFIELD 	7 7 34	; "LocalCacheManager"
+	110	[142]	GETFIELD 	7 7 36	; "SystemType"
+	111	[142]	GETFIELD 	7 7 37	; "Login"
+	112	[142]	LOADK    	8 38	; "InputId"
+	113	[142]	GETFIELD 	9 3 39	; "InputID"
+	114	[142]	CALL     	4 6 1	; 5 in 0 out
+	115	[143]	GETTABUP 	4 0 7	; _ENV "_SP"
+	116	[143]	GETFIELD 	4 4 34	; "LocalCacheManager"
+	117	[143]	SELF     	4 4 35k	; "SaveCommonSetting"
+	118	[143]	LOADI    	6 1
+	119	[143]	GETTABUP 	7 0 7	; _ENV "_SP"
+	120	[143]	GETFIELD 	7 7 34	; "LocalCacheManager"
+	121	[143]	GETFIELD 	7 7 36	; "SystemType"
+	122	[143]	GETFIELD 	7 7 37	; "Login"
+	123	[143]	LOADK    	8 40	; "password"
+	124	[143]	GETFIELD 	9 3 41	; "InputPassword"
+	125	[143]	CALL     	4 6 1	; 5 in 0 out
+	126	[144]	GETFIELD 	4 0 0	; "SubModules"
+	127	[144]	GETFIELD 	4 4 1	; "LoginV1"
+	128	[144]	GETFIELD 	4 4 2	; "SubSystems"
+	129	[144]	GETFIELD 	4 4 3	; "SystemV1"
+	130	[145]	GETFIELD 	5 4 42	; "ServerSelectionFlow"
+	131	[145]	SELF     	5 5 43k	; "SaveLastLoginServerInfo"
+	132	[145]	SELF     	7 4 44k	; "GetSelectServerInfo"
+	133	[145]	CALL     	7 2 0	; 1 in all out
+	134	[145]	CALL     	5 0 1	; all in 0 out
+	135	[148]	GETFIELD 	5 0 0	; "SubModules"
+	136	[148]	GETFIELD 	5 5 1	; "LoginV1"
+	137	[148]	GETFIELD 	5 5 2	; "SubSystems"
+	138	[148]	GETFIELD 	5 5 45	; "QueueSystem"
+	139	[149]	SELF     	6 5 46k	; "OnAccountLoginReceived"
+	140	[149]	MOVE     	8 2
+	141	[149]	CALL     	6 3 1	; 2 in 0 out
+	142	[150]	RETURN0  	
+constants (47) for 000001f544c3c160:
+	0	S	"SubModules"
+	1	S	"LoginV1"
+	2	S	"SubSystems"
+	3	S	"SystemV1"
+	4	S	"bBanHandled"
+	5	N	nil
+	6	S	"title"
+	7	S	"_SP"
+	8	S	"MultiLanguageManager"
+	9	S	"GetLanguageTransData"
+	10	S	"MsgEnum"
+	11	S	"EnmTextCode"
+	12	S	"ENM_TEXT_NOT_IN_WHITE_LIST"
+	13	I	1010000050
+	14	S	"content"
+	15	I	1010010005
+	16	S	"errorcode not find : "
+	17	S	"UIUtil"
+	18	S	"AppendErrorCode"
+	19	S	"ConfirmDescId"
+	20	I	1010300233
+	21	S	"ENM_TEXT_CS_PB_VERDIFF"
+	22	S	"ENM_TEXT_ACC_LOGIN_VERSION_NOT_MATCH"
+	23	S	"ENM_TEXT_ACC_LOGIN_BAD_CLIENT_VERSION"
+	24	I	1010000048
+	25	S	"isNotShowClose"
+	26	B	true
+	27	S	"luaObject"
+	28	S	"VersionUpdateManager"
+	29	S	"confirmCallBack"
+	30	S	"JumpToVersionUpdate"
+	31	S	"UIManager"
+	32	S	"ShowCommonDialogWidget_Hover"
+	33	S	"GetViewModel"
+	34	S	"LocalCacheManager"
+	35	S	"SaveCommonSetting"
+	36	S	"SystemType"
+	37	S	"Login"
+	38	S	"InputId"
+	39	S	"InputID"
+	40	S	"password"
+	41	S	"InputPassword"
+	42	S	"ServerSelectionFlow"
+	43	S	"SaveLastLoginServerInfo"
+	44	S	"GetSelectServerInfo"
+	45	S	"QueueSystem"
+	46	S	"OnAccountLoginReceived"
+locals (10) for 000001f544c3c160:
+	0	self	1	143
+	1	errorcode	1	143
+	2	playerInfo	1	143
+	3	SystemV1	7	100
+	4	rawErrorCode	13	100
+	5	args	24	100
+	6	errorTip	59	66
+	7	vm	104	143
+	8	loginSystem	130	143
+	9	QueueSystem	139	143
+upvalues (1) for 000001f544c3c160:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:152,167> (44 instructions at 000001f544c36230)
+3 params, 8 slots, 1 upvalue, 5 locals, 21 constants, 0 functions
+	1	[153]	EQI      	1 0 1
+	2	[153]	JMP      	28	; to 31
+	3	[154]	NEWTABLE 	3 0 0	; 0
+	4	[154]	EXTRAARG 	0
+	5	[155]	SETFIELD 	3 0 1k	; "title" "error"
+	6	[156]	GETTABUP 	4 0 2	; _ENV "_SP"
+	7	[156]	GETFIELD 	4 4 3	; "MultiLanguageManager"
+	8	[156]	SELF     	4 4 4k	; "GetLanguageTransData"
+	9	[156]	MOVE     	6 1
+	10	[156]	CALL     	4 3 2	; 2 in 1 out
+	11	[156]	TEST     	4 1
+	12	[156]	JMP      	3	; to 16
+	13	[156]	LOADK    	4 5	; "errorcode not find : "
+	14	[156]	MOVE     	5 1
+	15	[156]	CONCAT   	4 2
+	16	[157]	GETTABUP 	5 0 2	; _ENV "_SP"
+	17	[157]	GETFIELD 	5 5 7	; "UIUtil"
+	18	[157]	GETFIELD 	5 5 8	; "AppendErrorCode"
+	19	[157]	MOVE     	6 4
+	20	[157]	MOVE     	7 1
+	21	[157]	CALL     	5 3 2	; 2 in 1 out
+	22	[157]	SETFIELD 	3 6 5	; "content"
+	23	[159]	GETFIELD 	5 0 9	; "SubModules"
+	24	[159]	GETFIELD 	5 5 10	; "Popup"
+	25	[159]	GETFIELD 	5 5 11	; "SubSystems"
+	26	[159]	GETFIELD 	5 5 12	; "PopupSystem"
+	27	[159]	SELF     	5 5 13k	; "OnOpenDialog"
+	28	[159]	MOVE     	7 3
+	29	[159]	CALL     	5 3 1	; 2 in 0 out
+	30	[160]	RETURN0  	
+	31	[162]	EQK      	2 14 1	; nil
+	32	[162]	JMP      	6	; to 39
+	33	[163]	GETTABUP 	3 0 2	; _ENV "_SP"
+	34	[163]	GETFIELD 	3 3 15	; "NetWork"
+	35	[163]	SELF     	3 3 16k	; "LoginRole"
+	36	[163]	GETFIELD 	5 2 17	; "role_id"
+	37	[163]	CALL     	3 3 1	; 2 in 0 out
+	38	[163]	JMP      	5	; to 44
+	39	[165]	GETTABUP 	3 0 2	; _ENV "_SP"
+	40	[165]	GETFIELD 	3 3 18	; "Logger"
+	41	[165]	GETFIELD 	3 3 19	; "LogWarn"
+	42	[165]	LOADK    	4 20	; "[LoginProcedure] MainModule_LoginV1:OnCreateRoleRet: playerInfo is nil !!!"
+	43	[165]	CALL     	3 2 1	; 1 in 0 out
+	44	[167]	RETURN0  	
+constants (21) for 000001f544c36230:
+	0	S	"title"
+	1	S	"error"
+	2	S	"_SP"
+	3	S	"MultiLanguageManager"
+	4	S	"GetLanguageTransData"
+	5	S	"errorcode not find : "
+	6	S	"content"
+	7	S	"UIUtil"
+	8	S	"AppendErrorCode"
+	9	S	"SubModules"
+	10	S	"Popup"
+	11	S	"SubSystems"
+	12	S	"PopupSystem"
+	13	S	"OnOpenDialog"
+	14	N	nil
+	15	S	"NetWork"
+	16	S	"LoginRole"
+	17	S	"role_id"
+	18	S	"Logger"
+	19	S	"LogWarn"
+	20	S	"[LoginProcedure] MainModule_LoginV1:OnCreateRoleRet: playerInfo is nil !!!"
+locals (5) for 000001f544c36230:
+	0	self	1	45
+	1	errorcode	1	45
+	2	playerInfo	1	45
+	3	args	5	31
+	4	errorTip	16	31
+upvalues (1) for 000001f544c36230:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:169,189> (38 instructions at 000001f544c3e030)
+2 params, 6 slots, 1 upvalue, 2 locals, 13 constants, 0 functions
+	1	[170]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[170]	GETFIELD 	2 2 1	; "VersionUpdateManager"
+	3	[170]	SELF     	2 2 2k	; "IsWorldPakMountBlocked"
+	4	[170]	CALL     	2 2 2	; 1 in 1 out
+	5	[170]	TEST     	2 0
+	6	[170]	JMP      	7	; to 14
+	7	[171]	SELF     	2 0 3k	; "OnPakMountBlocked_RoleLogin"
+	8	[171]	GETTABUP 	4 0 0	; _ENV "_SP"
+	9	[171]	GETFIELD 	4 4 1	; "VersionUpdateManager"
+	10	[171]	SELF     	4 4 4k	; "GetWorldPakMountBlockReason"
+	11	[171]	CALL     	4 2 0	; 1 in all out
+	12	[171]	CALL     	2 0 1	; all in 0 out
+	13	[172]	RETURN0  	
+	14	[175]	GETTABUP 	2 0 0	; _ENV "_SP"
+	15	[175]	GETFIELD 	2 2 5	; "Logger"
+	16	[175]	GETFIELD 	2 2 6	; "Log"
+	17	[175]	LOADK    	3 7	; "[LoginProcedure] MainModule_LoginV1:OnLoginRoleRet Login flow finished successfully, start loading scene"
+	18	[175]	CALL     	2 2 1	; 1 in 0 out
+	19	[177]	GETTABUP 	2 0 0	; _ENV "_SP"
+	20	[177]	GETFIELD 	2 2 1	; "VersionUpdateManager"
+	21	[177]	SELF     	2 2 8k	; "IsWorldPakMountDone"
+	22	[177]	CALL     	2 2 2	; 1 in 1 out
+	23	[177]	TEST     	2 1
+	24	[177]	JMP      	10	; to 35
+	25	[178]	GETTABUP 	2 0 0	; _ENV "_SP"
+	26	[178]	GETFIELD 	2 2 5	; "Logger"
+	27	[178]	GETFIELD 	2 2 6	; "Log"
+	28	[178]	LOADK    	3 9	; "[LoginProcedure] MainModule_LoginV1:OnLoginRoleRet world paks still mounting, defer until OnAllPakMounted"
+	29	[178]	CALL     	2 2 1	; 1 in 0 out
+	30	[179]	SETFIELD 	0 10 1	; "PendingRoleLoginMsg"
+	31	[181]	SELF     	2 0 11k	; "ShowWorldPakLoadingCover"
+	32	[181]	MOVE     	4 1
+	33	[181]	CALL     	2 3 1	; 2 in 0 out
+	34	[182]	RETURN0  	
+	35	[188]	SELF     	2 0 12k	; "DoOnLoginRoleRet"
+	36	[188]	MOVE     	4 1
+	37	[188]	CALL     	2 3 1	; 2 in 0 out
+	38	[189]	RETURN0  	
+constants (13) for 000001f544c3e030:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"IsWorldPakMountBlocked"
+	3	S	"OnPakMountBlocked_RoleLogin"
+	4	S	"GetWorldPakMountBlockReason"
+	5	S	"Logger"
+	6	S	"Log"
+	7	S	"[LoginProcedure] MainModule_LoginV1:OnLoginRoleRet Login flow finished successfully, start loading scene"
+	8	S	"IsWorldPakMountDone"
+	9	S	"[LoginProcedure] MainModule_LoginV1:OnLoginRoleRet world paks still mounting, defer until OnAllPakMounted"
+	10	S	"PendingRoleLoginMsg"
+	11	S	"ShowWorldPakLoadingCover"
+	12	S	"DoOnLoginRoleRet"
+locals (2) for 000001f544c3e030:
+	0	self	1	39
+	1	msg	1	39
+upvalues (1) for 000001f544c3e030:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:191,198> (13 instructions at 000001f544c3e950)
+1 param, 5 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[192]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[192]	GETFIELD 	1 1 1	; "Logger"
+	3	[192]	GETFIELD 	1 1 2	; "Log"
+	4	[192]	LOADK    	2 3	; "[LoginProcedure] MainModule_LoginV1:OnAllPakMounted_RoleLogin world paks ready, resuming login"
+	5	[192]	CALL     	1 2 1	; 1 in 0 out
+	6	[193]	GETFIELD 	1 0 4	; "PendingRoleLoginMsg"
+	7	[194]	SETFIELD 	0 4 5k	; "PendingRoleLoginMsg" nil
+	8	[195]	EQK      	1 5 1	; nil
+	9	[195]	JMP      	3	; to 13
+	10	[196]	SELF     	2 0 6k	; "DoOnLoginRoleRet"
+	11	[196]	MOVE     	4 1
+	12	[196]	CALL     	2 3 1	; 2 in 0 out
+	13	[198]	RETURN0  	
+constants (7) for 000001f544c3e950:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] MainModule_LoginV1:OnAllPakMounted_RoleLogin world paks ready, resuming login"
+	4	S	"PendingRoleLoginMsg"
+	5	N	nil
+	6	S	"DoOnLoginRoleRet"
+locals (2) for 000001f544c3e950:
+	0	self	1	14
+	1	msg	7	14
+upvalues (1) for 000001f544c3e950:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:200,222> (61 instructions at 000001f544c3f1c0)
+2 params, 7 slots, 1 upvalue, 3 locals, 28 constants, 0 functions
+	1	[201]	SETFIELD 	0 0 1k	; "PendingRoleLoginMsg" nil
+	2	[202]	SELF     	2 0 2k	; "HideWorldPakLoadingCover"
+	3	[202]	CALL     	2 2 1	; 1 in 0 out
+	4	[203]	GETTABUP 	2 0 3	; _ENV "_SP"
+	5	[203]	GETFIELD 	2 2 4	; "NetWork"
+	6	[203]	SETFIELD 	2 5 1k	; "roleLoginDoneMsg" nil
+	7	[204]	GETTABUP 	2 0 3	; _ENV "_SP"
+	8	[204]	GETFIELD 	2 2 4	; "NetWork"
+	9	[204]	GETTABUP 	3 0 3	; _ENV "_SP"
+	10	[204]	GETFIELD 	3 3 4	; "NetWork"
+	11	[204]	GETFIELD 	3 3 7	; "LoginType"
+	12	[204]	GETFIELD 	3 3 8	; "NotLogin"
+	13	[204]	SETFIELD 	2 6 3	; "loginState"
+	14	[205]	GETFIELD 	2 0 9	; "bWorldPakMountBlockedHandled"
+	15	[205]	TEST     	2 0
+	16	[205]	JMP      	1	; to 18
+	17	[206]	RETURN0  	
+	18	[209]	SETFIELD 	0 9 10k	; "bWorldPakMountBlockedHandled" true
+	19	[210]	GETTABUP 	2 0 3	; _ENV "_SP"
+	20	[210]	GETFIELD 	2 2 11	; "Logger"
+	21	[210]	GETFIELD 	2 2 12	; "LogError"
+	22	[210]	LOADK    	3 13	; "[LoginProcedure] MainModule_LoginV1:OnPakMountBlocked_RoleLogin reason="
+	23	[210]	GETTABUP 	4 0 14	; _ENV "tostring"
+	24	[210]	MOVE     	5 1
+	25	[210]	CALL     	4 2 2	; 1 in 1 out
+	26	[210]	CONCAT   	3 2
+	27	[210]	CALL     	2 2 1	; 1 in 0 out
+	28	[213]	GETTABUP 	2 0 3	; _ENV "_SP"
+	29	[213]	GETFIELD 	2 2 4	; "NetWork"
+	30	[213]	GETFIELD 	2 2 15	; "PlayerInfo"
+	31	[213]	EQK      	2 1 1	; nil
+	32	[213]	JMP      	11	; to 44
+	33	[213]	GETTABUP 	2 0 3	; _ENV "_SP"
+	34	[213]	GETFIELD 	2 2 4	; "NetWork"
+	35	[213]	GETFIELD 	2 2 15	; "PlayerInfo"
+	36	[213]	GETFIELD 	2 2 16	; "role_id"
+	37	[213]	EQK      	2 1 1	; nil
+	38	[213]	JMP      	5	; to 44
+	39	[214]	GETTABUP 	2 0 3	; _ENV "_SP"
+	40	[214]	GETFIELD 	2 2 4	; "NetWork"
+	41	[214]	SELF     	2 2 17k	; "LogOutRole"
+	42	[214]	LOADFALSE	4
+	43	[214]	CALL     	2 3 1	; 2 in 0 out
+	44	[217]	GETFIELD 	2 0 18	; "SubModules"
+	45	[217]	GETFIELD 	2 2 19	; "LoginV1"
+	46	[218]	GETFIELD 	3 2 20	; "SubSystems"
+	47	[218]	GETFIELD 	3 3 21	; "SystemV1"
+	48	[218]	SELF     	3 3 22k	; "AbortLogin"
+	49	[218]	MOVE     	5 1
+	50	[218]	CALL     	3 3 1	; 2 in 0 out
+	51	[219]	GETFIELD 	3 2 20	; "SubSystems"
+	52	[219]	GETFIELD 	3 3 23	; "QueueSystem"
+	53	[219]	SELF     	3 3 24k	; "TerminateConnectionAndReset"
+	54	[219]	CALL     	3 2 1	; 1 in 0 out
+	55	[221]	GETTABUP 	3 0 3	; _ENV "_SP"
+	56	[221]	GETFIELD 	3 3 4	; "NetWork"
+	57	[221]	SELF     	3 3 25k	; "ForceLogOutUIByID"
+	58	[221]	LOADK    	5 26	; 1010000083
+	59	[221]	LOADK    	6 27	; 1010000118
+	60	[221]	CALL     	3 4 1	; 3 in 0 out
+	61	[222]	RETURN0  	
+constants (28) for 000001f544c3f1c0:
+	0	S	"PendingRoleLoginMsg"
+	1	N	nil
+	2	S	"HideWorldPakLoadingCover"
+	3	S	"_SP"
+	4	S	"NetWork"
+	5	S	"roleLoginDoneMsg"
+	6	S	"loginState"
+	7	S	"LoginType"
+	8	S	"NotLogin"
+	9	S	"bWorldPakMountBlockedHandled"
+	10	B	true
+	11	S	"Logger"
+	12	S	"LogError"
+	13	S	"[LoginProcedure] MainModule_LoginV1:OnPakMountBlocked_RoleLogin reason="
+	14	S	"tostring"
+	15	S	"PlayerInfo"
+	16	S	"role_id"
+	17	S	"LogOutRole"
+	18	S	"SubModules"
+	19	S	"LoginV1"
+	20	S	"SubSystems"
+	21	S	"SystemV1"
+	22	S	"AbortLogin"
+	23	S	"QueueSystem"
+	24	S	"TerminateConnectionAndReset"
+	25	S	"ForceLogOutUIByID"
+	26	I	1010000083
+	27	I	1010000118
+locals (3) for 000001f544c3f1c0:
+	0	self	1	62
+	1	Reason	1	62
+	2	LoginV1	46	62
+upvalues (1) for 000001f544c3f1c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:224,242> (34 instructions at 000001f544c3f0a0)
+2 params, 6 slots, 1 upvalue, 3 locals, 17 constants, 0 functions
+	1	[226]	GETFIELD 	2 0 0	; "SubModules"
+	2	[226]	GETFIELD 	2 2 1	; "LoginV1"
+	3	[226]	SELF     	2 2 2k	; "GetSubModuleSystem"
+	4	[226]	LOADK    	4 3	; "SystemV1"
+	5	[226]	CALL     	2 3 2	; 2 in 1 out
+	6	[227]	EQK      	2 4 1	; nil
+	7	[227]	JMP      	19	; to 27
+	8	[228]	GETFIELD 	3 2 5	; "bWithConnect"
+	9	[228]	EQK      	3 6 0	; true
+	10	[228]	JMP      	8	; to 19
+	11	[230]	SELF     	3 2 7k	; "ShowConnectSuccessToast"
+	12	[230]	CALL     	3 2 1	; 1 in 0 out
+	13	[231]	SELF     	3 0 8k	; "HandoffWorldPakLoadingCover"
+	14	[231]	CALL     	3 2 1	; 1 in 0 out
+	15	[232]	SELF     	3 2 9k	; "OnMapIDCallback"
+	16	[232]	MOVE     	5 1
+	17	[232]	CALL     	3 3 1	; 2 in 0 out
+	18	[232]	JMP      	15	; to 34
+	19	[235]	SELF     	3 0 10k	; "HideWorldPakLoadingCover"
+	20	[235]	CALL     	3 2 1	; 1 in 0 out
+	21	[236]	GETFIELD 	3 0 0	; "SubModules"
+	22	[236]	GETFIELD 	3 3 1	; "LoginV1"
+	23	[236]	SELF     	3 3 11k	; "OpenWidget"
+	24	[236]	LOADK    	5 12	; "UMG_Login_LevelSelect"
+	25	[236]	CALL     	3 3 1	; 2 in 0 out
+	26	[237]	JMP      	7	; to 34
+	27	[239]	SELF     	3 0 10k	; "HideWorldPakLoadingCover"
+	28	[239]	CALL     	3 2 1	; 1 in 0 out
+	29	[240]	GETTABUP 	3 0 13	; _ENV "_SP"
+	30	[240]	GETFIELD 	3 3 14	; "Logger"
+	31	[240]	GETFIELD 	3 3 15	; "LogWarn"
+	32	[240]	LOADK    	4 16	; "[LoginProcedure] MainModule_LoginV1:OnLoginRoleRet: LoginV1.SystemV1 not found !"
+	33	[240]	CALL     	3 2 1	; 1 in 0 out
+	34	[242]	RETURN0  	
+constants (17) for 000001f544c3f0a0:
+	0	S	"SubModules"
+	1	S	"LoginV1"
+	2	S	"GetSubModuleSystem"
+	3	S	"SystemV1"
+	4	N	nil
+	5	S	"bWithConnect"
+	6	B	true
+	7	S	"ShowConnectSuccessToast"
+	8	S	"HandoffWorldPakLoadingCover"
+	9	S	"OnMapIDCallback"
+	10	S	"HideWorldPakLoadingCover"
+	11	S	"OpenWidget"
+	12	S	"UMG_Login_LevelSelect"
+	13	S	"_SP"
+	14	S	"Logger"
+	15	S	"LogWarn"
+	16	S	"[LoginProcedure] MainModule_LoginV1:OnLoginRoleRet: LoginV1.SystemV1 not found !"
+locals (3) for 000001f544c3f0a0:
+	0	self	1	35
+	1	msg	1	35
+	2	System	6	35
+upvalues (1) for 000001f544c3f0a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:249,281> (74 instructions at 000001f544c3e320)
+2 params, 9 slots, 1 upvalue, 3 locals, 35 constants, 0 functions
+	1	[250]	GETFIELD 	2 0 0	; "WorldPakAbortBindID"
+	2	[250]	EQK      	2 1 0	; nil
+	3	[250]	JMP      	9	; to 13
+	4	[251]	GETFIELD 	2 0 2	; "SubModules"
+	5	[251]	GETFIELD 	2 2 3	; "LoginV1"
+	6	[251]	GETFIELD 	2 2 4	; "SubSystems"
+	7	[251]	GETFIELD 	2 2 5	; "SystemV1"
+	8	[251]	SELF     	2 2 6k	; "RegisterDelAbortLogin"
+	9	[252]	MOVE     	4 0
+	10	[252]	GETFIELD 	5 0 7	; "OnWorldPakLoadingInterrupted"
+	11	[251]	CALL     	2 4 2	; 3 in 1 out
+	12	[252]	SETFIELD 	0 0 2	; "WorldPakAbortBindID"
+	13	[254]	GETFIELD 	2 0 8	; "WorldPakResetBindID"
+	14	[254]	EQK      	2 1 0	; nil
+	15	[254]	JMP      	9	; to 25
+	16	[255]	GETFIELD 	2 0 2	; "SubModules"
+	17	[255]	GETFIELD 	2 2 3	; "LoginV1"
+	18	[255]	GETFIELD 	2 2 4	; "SubSystems"
+	19	[255]	GETFIELD 	2 2 9	; "FlowAbortSystem"
+	20	[255]	SELF     	2 2 10k	; "RegisterResetHandler"
+	21	[256]	MOVE     	4 0
+	22	[256]	GETFIELD 	5 0 7	; "OnWorldPakLoadingInterrupted"
+	23	[255]	CALL     	2 4 2	; 3 in 1 out
+	24	[256]	SETFIELD 	0 8 2	; "WorldPakResetBindID"
+	25	[258]	GETFIELD 	2 0 11	; "WorldPakLoadingCoverShown"
+	26	[258]	EQK      	2 12 0	; true
+	27	[258]	JMP      	1	; to 29
+	28	[259]	RETURN0  	
+	29	[262]	GETFIELD 	2 1 13	; "result"
+	30	[262]	EQI      	2 0 1
+	31	[262]	JMP      	1	; to 33
+	32	[263]	RETURN0  	
+	33	[265]	GETTABUP 	2 0 14	; _ENV "_SP"
+	34	[265]	GETFIELD 	2 2 15	; "UIManager"
+	35	[265]	GETFIELD 	2 2 16	; "CommonLoadingWidget"
+	36	[265]	EQK      	2 1 0	; nil
+	37	[265]	JMP      	1	; to 39
+	38	[266]	RETURN0  	
+	39	[269]	SETFIELD 	0 11 12k	; "WorldPakLoadingCoverShown" true
+	40	[270]	SETFIELD 	0 17 18k	; "WorldPakLoadingProgress" 0
+	41	[271]	SETFIELD 	0 19 18k	; "WorldPakLoadingElapsed" 0
+	42	[273]	GETFIELD 	2 1 20	; "map_id"
+	43	[274]	GETTABUP 	3 0 14	; _ENV "_SP"
+	44	[274]	GETFIELD 	3 3 21	; "Logger"
+	45	[274]	GETFIELD 	3 3 22	; "Log"
+	46	[274]	LOADK    	4 23	; "[LoginProcedure] MainModule_LoginV1:ShowWorldPakLoadingCover map_id="
+	47	[274]	GETTABUP 	5 0 24	; _ENV "tostring"
+	48	[274]	MOVE     	6 2
+	49	[274]	CALL     	5 2 2	; 1 in 1 out
+	50	[274]	CONCAT   	4 2
+	51	[274]	CALL     	3 2 1	; 1 in 0 out
+	52	[275]	GETTABUP 	3 0 14	; _ENV "_SP"
+	53	[275]	GETFIELD 	3 3 15	; "UIManager"
+	54	[275]	SELF     	3 3 25k	; "ShowLoadingWidget"
+	55	[276]	GETTABUP 	5 0 14	; _ENV "_SP"
+	56	[276]	GETFIELD 	5 5 26	; "ModuleManager"
+	57	[276]	GETFIELD 	5 5 27	; "CurrentModuleType"
+	58	[277]	GETTABUP 	6 0 14	; _ENV "_SP"
+	59	[277]	GETFIELD 	6 6 26	; "ModuleManager"
+	60	[277]	GETFIELD 	6 6 27	; "CurrentModuleType"
+	61	[278]	GETTABUP 	7 0 14	; _ENV "_SP"
+	62	[278]	GETFIELD 	7 7 28	; "CommonDefine"
+	63	[278]	GETFIELD 	7 7 29	; "CommonLoadingType"
+	64	[278]	GETFIELD 	7 7 30	; "SwitchModule"
+	65	[279]	MOVE     	8 2
+	66	[275]	CALL     	3 6 1	; 5 in 0 out
+	67	[280]	GETTABUP 	3 0 14	; _ENV "_SP"
+	68	[280]	GETFIELD 	3 3 32	; "LuaCoreTicker"
+	69	[280]	SELF     	3 3 33k	; "RegisterLuaCoreTick"
+	70	[280]	MOVE     	5 0
+	71	[280]	GETFIELD 	6 0 34	; "OnWorldPakLoadingTick"
+	72	[280]	CALL     	3 4 2	; 3 in 1 out
+	73	[280]	SETFIELD 	0 31 3	; "WorldPakLoadingTickHandle"
+	74	[281]	RETURN0  	
+constants (35) for 000001f544c3e320:
+	0	S	"WorldPakAbortBindID"
+	1	N	nil
+	2	S	"SubModules"
+	3	S	"LoginV1"
+	4	S	"SubSystems"
+	5	S	"SystemV1"
+	6	S	"RegisterDelAbortLogin"
+	7	S	"OnWorldPakLoadingInterrupted"
+	8	S	"WorldPakResetBindID"
+	9	S	"FlowAbortSystem"
+	10	S	"RegisterResetHandler"
+	11	S	"WorldPakLoadingCoverShown"
+	12	B	true
+	13	S	"result"
+	14	S	"_SP"
+	15	S	"UIManager"
+	16	S	"CommonLoadingWidget"
+	17	S	"WorldPakLoadingProgress"
+	18	I	0
+	19	S	"WorldPakLoadingElapsed"
+	20	S	"map_id"
+	21	S	"Logger"
+	22	S	"Log"
+	23	S	"[LoginProcedure] MainModule_LoginV1:ShowWorldPakLoadingCover map_id="
+	24	S	"tostring"
+	25	S	"ShowLoadingWidget"
+	26	S	"ModuleManager"
+	27	S	"CurrentModuleType"
+	28	S	"CommonDefine"
+	29	S	"CommonLoadingType"
+	30	S	"SwitchModule"
+	31	S	"WorldPakLoadingTickHandle"
+	32	S	"LuaCoreTicker"
+	33	S	"RegisterLuaCoreTick"
+	34	S	"OnWorldPakLoadingTick"
+locals (3) for 000001f544c3e320:
+	0	self	1	75
+	1	msg	1	75
+	2	mapID	43	75
+upvalues (1) for 000001f544c3e320:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:283,288> (14 instructions at 000001f544c3e3b0)
+1 param, 3 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[284]	SETFIELD 	0 0 1k	; "PendingRoleLoginMsg" nil
+	2	[285]	GETTABUP 	1 0 2	; _ENV "_SP"
+	3	[285]	GETFIELD 	1 1 3	; "NetWork"
+	4	[285]	SETFIELD 	1 4 1k	; "roleLoginDoneMsg" nil
+	5	[286]	GETTABUP 	1 0 2	; _ENV "_SP"
+	6	[286]	GETFIELD 	1 1 3	; "NetWork"
+	7	[286]	GETTABUP 	2 0 2	; _ENV "_SP"
+	8	[286]	GETFIELD 	2 2 3	; "NetWork"
+	9	[286]	GETFIELD 	2 2 6	; "LoginType"
+	10	[286]	GETFIELD 	2 2 7	; "NotLogin"
+	11	[286]	SETFIELD 	1 5 2	; "loginState"
+	12	[287]	SELF     	1 0 8k	; "HideWorldPakLoadingCover"
+	13	[287]	CALL     	1 2 1	; 1 in 0 out
+	14	[288]	RETURN0  	
+constants (9) for 000001f544c3e3b0:
+	0	S	"PendingRoleLoginMsg"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"NetWork"
+	4	S	"roleLoginDoneMsg"
+	5	S	"loginState"
+	6	S	"LoginType"
+	7	S	"NotLogin"
+	8	S	"HideWorldPakLoadingCover"
+locals (1) for 000001f544c3e3b0:
+	0	self	1	15
+upvalues (1) for 000001f544c3e3b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:290,305> (55 instructions at 000001f544c3e680)
+2 params, 11 slots, 4 upvalues, 6 locals, 15 constants, 0 functions
+	1	[291]	GETFIELD 	2 0 0	; "WorldPakLoadingElapsed"
+	2	[291]	ADD      	2 2 1
+	3	[291]	MMBIN    	2 1 6	; __add
+	4	[291]	SETFIELD 	0 0 2	; "WorldPakLoadingElapsed"
+	5	[293]	GETTABUP 	2 0 1	; _ENV "UE"
+	6	[293]	GETFIELD 	2 2 2	; "UPakMountExt"
+	7	[293]	GETFIELD 	2 2 3	; "Get"
+	8	[293]	CALL     	2 1 2	; 0 in 1 out
+	9	[294]	SELF     	3 2 4k	; "GetMountPakTotalCount"
+	10	[294]	CALL     	3 2 2	; 1 in 1 out
+	11	[295]	SELF     	4 2 5k	; "GetMountPakMountedCount"
+	12	[295]	CALL     	4 2 2	; 1 in 1 out
+	13	[296]	LOADNIL  	5 0	; 1 out
+	14	[297]	GTI      	3 0 0
+	15	[297]	JMP      	8	; to 24
+	16	[297]	LT       	4 3 0
+	17	[297]	JMP      	6	; to 24
+	18	[298]	DIV      	6 4 3
+	19	[298]	MMBIN    	4 3 11	; __div
+	20	[298]	GETUPVAL 	7 1	; WorldPakLoadingProgressCap
+	21	[298]	MUL      	5 6 7
+	22	[298]	MMBIN    	6 7 8	; __mul
+	23	[298]	JMP      	14	; to 38
+	24	[301]	GETUPVAL 	6 1	; WorldPakLoadingProgressCap
+	25	[301]	GETTABUP 	7 0 6	; _ENV "math"
+	26	[301]	GETFIELD 	7 7 7	; "exp"
+	27	[301]	GETFIELD 	8 0 0	; "WorldPakLoadingElapsed"
+	28	[301]	UNM      	8 8
+	29	[301]	GETUPVAL 	9 2	; WorldPakLoadingFallbackSeconds
+	30	[301]	DIV      	8 8 9
+	31	[301]	MMBIN    	8 9 11	; __div
+	32	[301]	CALL     	7 2 2	; 1 in 1 out
+	33	[301]	LOADI    	8 1
+	34	[301]	SUB      	7 8 7
+	35	[301]	MMBIN    	8 7 7	; __sub
+	36	[301]	MUL      	5 6 7
+	37	[301]	MMBIN    	6 7 8	; __mul
+	38	[303]	GETTABUP 	6 0 6	; _ENV "math"
+	39	[303]	GETFIELD 	6 6 9	; "max"
+	40	[303]	MOVE     	7 5
+	41	[303]	GETFIELD 	8 0 8	; "WorldPakLoadingProgress"
+	42	[303]	CALL     	6 3 2	; 2 in 1 out
+	43	[303]	SETFIELD 	0 8 6	; "WorldPakLoadingProgress"
+	44	[304]	GETTABUP 	6 0 10	; _ENV "_SP"
+	45	[304]	GETFIELD 	6 6 11	; "UIManager"
+	46	[304]	GETFIELD 	6 6 12	; "CommonLoadingWidget"
+	47	[304]	SELF     	6 6 13k	; "RefreshLoading"
+	48	[304]	GETUPVAL 	8 3	; EmptyLoadingInfo
+	49	[304]	GETTABUP 	9 0 6	; _ENV "math"
+	50	[304]	GETFIELD 	9 9 14	; "floor"
+	51	[304]	GETFIELD 	10 0 8	; "WorldPakLoadingProgress"
+	52	[304]	CALL     	9 2 2	; 1 in 1 out
+	53	[304]	MOVE     	10 1
+	54	[304]	CALL     	6 5 1	; 4 in 0 out
+	55	[305]	RETURN0  	
+constants (15) for 000001f544c3e680:
+	0	S	"WorldPakLoadingElapsed"
+	1	S	"UE"
+	2	S	"UPakMountExt"
+	3	S	"Get"
+	4	S	"GetMountPakTotalCount"
+	5	S	"GetMountPakMountedCount"
+	6	S	"math"
+	7	S	"exp"
+	8	S	"WorldPakLoadingProgress"
+	9	S	"max"
+	10	S	"_SP"
+	11	S	"UIManager"
+	12	S	"CommonLoadingWidget"
+	13	S	"RefreshLoading"
+	14	S	"floor"
+locals (6) for 000001f544c3e680:
+	0	self	1	56
+	1	DeltaTime	1	56
+	2	pakMountExt	9	56
+	3	total	11	56
+	4	mounted	13	56
+	5	percent	14	56
+upvalues (4) for 000001f544c3e680:
+	0	_ENV	0	0
+	1	WorldPakLoadingProgressCap	1	1
+	2	WorldPakLoadingFallbackSeconds	1	2
+	3	EmptyLoadingInfo	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:307,314> (12 instructions at 000001f544c3e8c0)
+1 param, 4 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[308]	GETFIELD 	1 0 0	; "WorldPakLoadingTickHandle"
+	2	[308]	EQK      	1 1 1	; nil
+	3	[308]	JMP      	6	; to 10
+	4	[309]	GETTABUP 	1 0 2	; _ENV "_SP"
+	5	[309]	GETFIELD 	1 1 3	; "LuaCoreTicker"
+	6	[309]	SELF     	1 1 4k	; "UnRegisterLuaCoreTick"
+	7	[309]	GETFIELD 	3 0 0	; "WorldPakLoadingTickHandle"
+	8	[309]	CALL     	1 3 1	; 2 in 0 out
+	9	[310]	SETFIELD 	0 0 1k	; "WorldPakLoadingTickHandle" nil
+	10	[312]	SETFIELD 	0 5 1k	; "WorldPakLoadingElapsed" nil
+	11	[313]	SETFIELD 	0 6 1k	; "WorldPakLoadingProgress" nil
+	12	[314]	RETURN0  	
+constants (7) for 000001f544c3e8c0:
+	0	S	"WorldPakLoadingTickHandle"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"LuaCoreTicker"
+	4	S	"UnRegisterLuaCoreTick"
+	5	S	"WorldPakLoadingElapsed"
+	6	S	"WorldPakLoadingProgress"
+locals (1) for 000001f544c3e8c0:
+	0	self	1	13
+upvalues (1) for 000001f544c3e8c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:317,328> (31 instructions at 000001f544c3e440)
+1 param, 4 slots, 1 upvalue, 2 locals, 9 constants, 0 functions
+	1	[318]	SELF     	1 0 0k	; "StopWorldPakLoadingTick"
+	2	[318]	CALL     	1 2 1	; 1 in 0 out
+	3	[319]	SELF     	1 0 1k	; "UnregisterWorldPakLoadingAbort"
+	4	[319]	CALL     	1 2 1	; 1 in 0 out
+	5	[320]	GETTABUP 	1 0 2	; _ENV "_SP"
+	6	[320]	GETFIELD 	1 1 3	; "UIManager"
+	7	[320]	EQK      	1 4 1	; nil
+	8	[320]	JMP      	5	; to 14
+	9	[320]	GETTABUP 	1 0 2	; _ENV "_SP"
+	10	[320]	GETFIELD 	1 1 3	; "UIManager"
+	11	[320]	GETFIELD 	1 1 5	; "NextLoadingStartPercent"
+	12	[320]	EQK      	1 4 0	; nil
+	13	[320]	JMP      	1	; to 15
+	14	[320]	LFALSESKIP	1
+	15	[320]	LOADTRUE 	1
+	16	[321]	GETFIELD 	2 0 6	; "WorldPakLoadingCoverShown"
+	17	[321]	EQK      	2 7 1	; true
+	18	[321]	JMP      	3	; to 22
+	19	[321]	TEST     	1 1
+	20	[321]	JMP      	1	; to 22
+	21	[322]	RETURN0  	
+	22	[324]	SETFIELD 	0 6 4k	; "WorldPakLoadingCoverShown" nil
+	23	[325]	GETTABUP 	2 0 2	; _ENV "_SP"
+	24	[325]	GETFIELD 	2 2 3	; "UIManager"
+	25	[325]	EQK      	2 4 1	; nil
+	26	[325]	JMP      	4	; to 31
+	27	[326]	GETTABUP 	2 0 2	; _ENV "_SP"
+	28	[326]	GETFIELD 	2 2 3	; "UIManager"
+	29	[326]	SELF     	2 2 8k	; "HideLoadingWidget"
+	30	[326]	CALL     	2 2 1	; 1 in 0 out
+	31	[328]	RETURN0  	
+constants (9) for 000001f544c3e440:
+	0	S	"StopWorldPakLoadingTick"
+	1	S	"UnregisterWorldPakLoadingAbort"
+	2	S	"_SP"
+	3	S	"UIManager"
+	4	N	nil
+	5	S	"NextLoadingStartPercent"
+	6	S	"WorldPakLoadingCoverShown"
+	7	B	true
+	8	S	"HideLoadingWidget"
+locals (2) for 000001f544c3e440:
+	0	self	1	32
+	1	bHasPendingHandoff	16	32
+upvalues (1) for 000001f544c3e440:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:332,340> (20 instructions at 000001f544c3e4d0)
+1 param, 6 slots, 3 upvalues, 1 local, 9 constants, 0 functions
+	1	[333]	SELF     	1 0 0k	; "StopWorldPakLoadingTick"
+	2	[333]	CALL     	1 2 1	; 1 in 0 out
+	3	[334]	GETFIELD 	1 0 1	; "WorldPakLoadingCoverShown"
+	4	[334]	EQK      	1 2 1	; true
+	5	[334]	JMP      	1	; to 7
+	6	[335]	RETURN0  	
+	7	[337]	GETTABUP 	1 0 3	; _ENV "_SP"
+	8	[337]	GETFIELD 	1 1 4	; "UIManager"
+	9	[337]	GETFIELD 	1 1 5	; "CommonLoadingWidget"
+	10	[337]	SELF     	1 1 6k	; "RefreshLoading"
+	11	[337]	GETUPVAL 	3 1	; EmptyLoadingInfo
+	12	[337]	GETUPVAL 	4 2	; WorldPakLoadingProgressCap
+	13	[337]	LOADI    	5 0
+	14	[337]	CALL     	1 5 1	; 4 in 0 out
+	15	[338]	GETTABUP 	1 0 3	; _ENV "_SP"
+	16	[338]	GETFIELD 	1 1 4	; "UIManager"
+	17	[338]	GETUPVAL 	2 2	; WorldPakLoadingProgressCap
+	18	[338]	SETFIELD 	1 7 2	; "NextLoadingStartPercent"
+	19	[339]	SETFIELD 	0 1 8k	; "WorldPakLoadingCoverShown" nil
+	20	[340]	RETURN0  	
+constants (9) for 000001f544c3e4d0:
+	0	S	"StopWorldPakLoadingTick"
+	1	S	"WorldPakLoadingCoverShown"
+	2	B	true
+	3	S	"_SP"
+	4	S	"UIManager"
+	5	S	"CommonLoadingWidget"
+	6	S	"RefreshLoading"
+	7	S	"NextLoadingStartPercent"
+	8	N	nil
+locals (1) for 000001f544c3e4d0:
+	0	self	1	21
+upvalues (3) for 000001f544c3e4d0:
+	0	_ENV	0	0
+	1	EmptyLoadingInfo	1	3
+	2	WorldPakLoadingProgressCap	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\MainModule_LoginV1.lua:342,351> (23 instructions at 000001f544c3e560)
+1 param, 4 slots, 0 upvalues, 1 local, 10 constants, 0 functions
+	1	[343]	GETFIELD 	1 0 0	; "WorldPakAbortBindID"
+	2	[343]	EQK      	1 1 1	; nil
+	3	[343]	JMP      	8	; to 12
+	4	[344]	GETFIELD 	1 0 2	; "SubModules"
+	5	[344]	GETFIELD 	1 1 3	; "LoginV1"
+	6	[344]	GETFIELD 	1 1 4	; "SubSystems"
+	7	[344]	GETFIELD 	1 1 5	; "SystemV1"
+	8	[344]	SELF     	1 1 6k	; "UnregisterDelAbortLogin"
+	9	[344]	GETFIELD 	3 0 0	; "WorldPakAbortBindID"
+	10	[344]	CALL     	1 3 1	; 2 in 0 out
+	11	[345]	SETFIELD 	0 0 1k	; "WorldPakAbortBindID" nil
+	12	[347]	GETFIELD 	1 0 7	; "WorldPakResetBindID"
+	13	[347]	EQK      	1 1 1	; nil
+	14	[347]	JMP      	8	; to 23
+	15	[348]	GETFIELD 	1 0 2	; "SubModules"
+	16	[348]	GETFIELD 	1 1 3	; "LoginV1"
+	17	[348]	GETFIELD 	1 1 4	; "SubSystems"
+	18	[348]	GETFIELD 	1 1 8	; "FlowAbortSystem"
+	19	[348]	SELF     	1 1 9k	; "UnregisterResetHandler"
+	20	[348]	GETFIELD 	3 0 7	; "WorldPakResetBindID"
+	21	[348]	CALL     	1 3 1	; 2 in 0 out
+	22	[349]	SETFIELD 	0 7 1k	; "WorldPakResetBindID" nil
+	23	[351]	RETURN0  	
+constants (10) for 000001f544c3e560:
+	0	S	"WorldPakAbortBindID"
+	1	N	nil
+	2	S	"SubModules"
+	3	S	"LoginV1"
+	4	S	"SubSystems"
+	5	S	"SystemV1"
+	6	S	"UnregisterDelAbortLogin"
+	7	S	"WorldPakResetBindID"
+	8	S	"FlowAbortSystem"
+	9	S	"UnregisterResetHandler"
+locals (1) for 000001f544c3e560:
+	0	self	1	24
+upvalues (0) for 000001f544c3e560:

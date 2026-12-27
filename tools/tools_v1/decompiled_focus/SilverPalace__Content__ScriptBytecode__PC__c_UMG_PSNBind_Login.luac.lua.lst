@@ -1,0 +1,2560 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:0,0> (196 instructions at 0000022351027270)
+0+ params, 13 slots, 1 upvalue, 11 locals, 124 constants, 48 functions
+	1	[1]	VARARGPREP	0
+	2	[4]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[4]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[4]	LOADK    	1 2	; "StartUpDev/MainModule_VersionUpdate/SM_VU_PSNBind/ControllerBase/c_UMG_PSNBind_Login_Base"
+	5	[4]	CALL     	0 2 2	; 1 in 1 out
+	6	[5]	LOADK    	1 3	; "PSNBind"
+	7	[7]	NEWTABLE 	2 7 0	; 0
+	8	[7]	EXTRAARG 	0
+	9	[8]	SETFIELD 	2 4 5k	; "Email" 1010000158
+	10	[9]	SETFIELD 	2 6 7k	; "VerificationCode" 1000008028
+	11	[10]	SETFIELD 	2 8 9k	; "Send" 1000008029
+	12	[11]	SETFIELD 	2 10 11k	; "SendCooldown" 1010000178
+	13	[12]	SETFIELD 	2 12 13k	; "Resend" 1010000179
+	14	[13]	SETFIELD 	2 14 15k	; "EmptyEmailHint" 1010000180
+	15	[14]	SETFIELD 	2 16 17k	; "InvalidEmailHint" 1010000181
+	16	[15]	SETFIELD 	2 18 19k	; "EmptyCodeHint" 1010000182
+	17	[16]	SETFIELD 	2 20 21k	; "MailCodeCheckMailError" 1000008164
+	18	[17]	SETFIELD 	2 22 23k	; "MailCodeInvalidRegisteredAccountError" 1000008165
+	19	[18]	SETFIELD 	2 24 25k	; "MailCodeDuplicateRegisteredError" 1000008166
+	20	[19]	SETFIELD 	2 26 27k	; "MailCodeAccountNotExist" 1000008167
+	21	[20]	SETFIELD 	2 28 29k	; "MailCodeSendOverLimit" 1000008168
+	22	[21]	SETFIELD 	2 30 31k	; "JsSdkMailCodeSendOverLimit" 1000008169
+	23	[22]	SETFIELD 	2 32 33k	; "EmailCodeInfoError" 1000008170
+	24	[23]	SETFIELD 	2 34 35k	; "CodeInvalidError" 1000008171
+	25	[24]	SETFIELD 	2 36 37k	; "LoginMailCodeErrorLimit" 1000008173
+	26	[25]	SETFIELD 	2 38 39k	; "ResetPasswordCodeErrorLimit" 1000008174
+	27	[26]	SETFIELD 	2 40 41k	; "ResetEmailCodeErrorLimit" 1000008175
+	28	[27]	SETFIELD 	2 42 43k	; "PassportBindOtherError" 1000008176
+	29	[28]	SETFIELD 	2 44 45k	; "AppAccountNullError" 1000008177
+	30	[29]	SETFIELD 	2 46 47k	; "PassportNullError" 1000008178
+	31	[30]	SETFIELD 	2 48 49k	; "MustRebindToOriginalChannelAccount" 1000008179
+	32	[31]	SETFIELD 	2 50 51k	; "ViewTerms" 1010000161
+	33	[32]	SETFIELD 	2 52 53k	; "ViewPrivacy" 1010000162
+	34	[33]	SETFIELD 	2 54 55k	; "AgreementHint" 1000008021
+	35	[34]	SETFIELD 	2 56 57k	; "AgreementRequired" 1010000018
+	36	[35]	SETFIELD 	2 58 59k	; "DialogTitle" 1010000050
+	37	[36]	SETFIELD 	2 60 61k	; "Login" 1010000164
+	38	[37]	SETFIELD 	2 62 63k	; "QrTitle" 1010000165
+	39	[38]	SETFIELD 	2 64 65k	; "QrHint" 1010000166
+	40	[39]	SETFIELD 	2 66 67k	; "Select" 1000002002
+	41	[40]	SETFIELD 	2 68 69k	; "Back" 1010000128
+	42	[43]	NEWTABLE 	3 2 0	; 0
+	43	[43]	EXTRAARG 	0
+	44	[44]	LOADI    	4 -13
+	45	[44]	SETTABLE 	3 4 70k	; true
+	46	[45]	LOADI    	4 2014
+	47	[45]	SETTABLE 	3 4 70k	; true
+	48	[47]	LOADI    	4 3
+	49	[49]	NEWTABLE 	5 3 0	; 0
+	50	[49]	EXTRAARG 	0
+	51	[50]	SETFIELD 	5 71 72k	; "UnUsed" 0
+	52	[51]	SETFIELD 	5 73 74k	; "Cooldown" 1
+	53	[52]	SETFIELD 	5 75 76k	; "SendCode" 2
+	54	[53]	SETFIELD 	5 12 77k	; "Resend" 3
+	55	[57]	LOADK    	6 78	; "^[A-Za-z0-9._%+%-]+@[A-Za-z0-9.-]+%.[A-Za-z][A-Za-z]+$"
+	56	[61]	CLOSURE  	7 0	; 00000223510266f0
+	57	[65]	CLOSURE  	8 1	; 0000022351026780
+	58	[67]	NEWTABLE 	9 5 0	; 0
+	59	[67]	EXTRAARG 	0
+	60	[68]	GETFIELD 	10 2 20	; "MailCodeCheckMailError"
+	61	[68]	SETI     	9 41 10
+	62	[69]	GETFIELD 	10 2 22	; "MailCodeInvalidRegisteredAccountError"
+	63	[69]	SETI     	9 50 10
+	64	[70]	GETFIELD 	10 2 24	; "MailCodeDuplicateRegisteredError"
+	65	[70]	SETI     	9 39 10
+	66	[71]	GETFIELD 	10 2 26	; "MailCodeAccountNotExist"
+	67	[71]	SETI     	9 40 10
+	68	[72]	GETFIELD 	10 2 28	; "MailCodeSendOverLimit"
+	69	[72]	SETI     	9 42 10
+	70	[73]	LOADI    	10 2001
+	71	[73]	GETFIELD 	11 2 30	; "JsSdkMailCodeSendOverLimit"
+	72	[73]	SETTABLE 	9 10 11
+	73	[74]	GETFIELD 	10 2 32	; "EmailCodeInfoError"
+	74	[74]	SETI     	9 48 10
+	75	[75]	GETFIELD 	10 2 34	; "CodeInvalidError"
+	76	[75]	SETI     	9 32 10
+	77	[76]	GETFIELD 	10 2 34	; "CodeInvalidError"
+	78	[76]	SETI     	9 38 10
+	79	[77]	LOADI    	10 2003
+	80	[77]	GETFIELD 	11 2 36	; "LoginMailCodeErrorLimit"
+	81	[77]	SETTABLE 	9 10 11
+	82	[78]	LOADI    	10 2010
+	83	[78]	GETFIELD 	11 2 38	; "ResetPasswordCodeErrorLimit"
+	84	[78]	SETTABLE 	9 10 11
+	85	[79]	LOADI    	10 2011
+	86	[79]	GETFIELD 	11 2 40	; "ResetEmailCodeErrorLimit"
+	87	[79]	SETTABLE 	9 10 11
+	88	[80]	LOADI    	10 1019
+	89	[80]	GETFIELD 	11 2 42	; "PassportBindOtherError"
+	90	[80]	SETTABLE 	9 10 11
+	91	[81]	LOADI    	10 1025
+	92	[81]	GETFIELD 	11 2 44	; "AppAccountNullError"
+	93	[81]	SETTABLE 	9 10 11
+	94	[82]	LOADI    	10 1009
+	95	[82]	GETFIELD 	11 2 46	; "PassportNullError"
+	96	[82]	SETTABLE 	9 10 11
+	97	[83]	LOADI    	10 1037
+	98	[83]	GETFIELD 	11 2 48	; "MustRebindToOriginalChannelAccount"
+	99	[83]	SETTABLE 	9 10 11
+	100	[92]	CLOSURE  	10 2	; 0000022351026810
+	101	[139]	CLOSURE  	11 3	; 0000022351029160
+	102	[94]	SETFIELD 	0 79 11	; "OnInitialize"
+	103	[162]	CLOSURE  	11 4	; 0000022351029520
+	104	[142]	SETFIELD 	0 80 11	; "OnUnInitialize"
+	105	[192]	CLOSURE  	11 5	; 000002235102ee00
+	106	[164]	SETFIELD 	0 81 11	; "OnShow"
+	107	[203]	CLOSURE  	11 6	; 000002235102f2f0
+	108	[194]	SETFIELD 	0 82 11	; "OnHidden"
+	109	[205]	LOADK    	11 83	; "BindEvent_EditableText_Email_OnTextChanged"
+	110	[208]	CLOSURE  	12 7	; 000002235102f740
+	111	[205]	SETTABLE 	0 11 12
+	112	[210]	LOADK    	11 84	; "BindEvent_EditableText_Email_OnTextCommitted"
+	113	[216]	CLOSURE  	12 8	; 000002235102fbc0
+	114	[210]	SETTABLE 	0 11 12
+	115	[218]	LOADK    	11 85	; "BindEvent_EditableText_Code_OnTextChanged"
+	116	[220]	CLOSURE  	12 9	; 000002235102fe90
+	117	[218]	SETTABLE 	0 11 12
+	118	[222]	LOADK    	11 86	; "BindEvent_EditableText_Code_OnTextCommitted"
+	119	[224]	CLOSURE  	12 10	; 000002235102f7d0
+	120	[222]	SETTABLE 	0 11 12
+	121	[235]	CLOSURE  	11 11	; 000002235102fa10
+	122	[226]	SETFIELD 	0 87 11	; "OpenAgreementUrl"
+	123	[243]	CLOSURE  	11 12	; 000002235102fc50
+	124	[237]	SETFIELD 	0 88 11	; "OpenTermsService"
+	125	[252]	CLOSURE  	11 13	; 000002235102fce0
+	126	[245]	SETFIELD 	0 89 11	; "OpenPrivacyPolicy"
+	127	[280]	CLOSURE  	11 14	; 000002235102fe00
+	128	[254]	SETFIELD 	0 90 11	; "OnKeyHappened_UIManager"
+	129	[285]	CLOSURE  	11 15	; 000002235102fd70
+	130	[282]	SETFIELD 	0 91 11	; "SetAgreementAccepted"
+	131	[302]	CLOSURE  	11 16	; 000002235102ffb0
+	132	[287]	SETFIELD 	0 92 11	; "ShowAgreementRequired"
+	133	[308]	CLOSURE  	11 17	; 000002235102f860
+	134	[304]	SETFIELD 	0 93 11	; "OnAgreementRequiredConfirmed"
+	135	[316]	CLOSURE  	11 18	; 0000022351030160
+	136	[310]	SETFIELD 	0 94 11	; "ShowInputHint"
+	137	[322]	CLOSURE  	11 19	; 000002235102fb30
+	138	[318]	SETFIELD 	0 95 11	; "ClosePanel"
+	139	[329]	CLOSURE  	11 20	; 000002235102f470
+	140	[324]	SETFIELD 	0 96 11	; "ShowLoginMethodPage"
+	141	[339]	CLOSURE  	11 21	; 000002235102f8f0
+	142	[331]	SETFIELD 	0 97 11	; "FocusCodeInput"
+	143	[363]	CLOSURE  	11 22	; 000002235102f500
+	144	[341]	SETFIELD 	0 98 11	; "RefreshSendCodeState"
+	145	[374]	CLOSURE  	11 23	; 000002235102f980
+	146	[365]	SETFIELD 	0 99 11	; "ResetInputs"
+	147	[383]	CLOSURE  	11 24	; 00000223510301f0
+	148	[376]	SETFIELD 	0 100 11	; "OnGetCode"
+	149	[399]	CLOSURE  	11 25	; 0000022351030280
+	150	[385]	SETFIELD 	0 101 11	; "OnGetCodeResult"
+	151	[430]	CLOSURE  	11 26	; 000002235102f590
+	152	[401]	SETFIELD 	0 102 11	; "OnSubmitCode"
+	153	[448]	CLOSURE  	11 27	; 000002235102faa0
+	154	[432]	SETFIELD 	0 103 11	; "OnVerifyCodeResult"
+	155	[458]	CLOSURE  	11 28	; 000002235102f6b0
+	156	[450]	SETFIELD 	0 104 11	; "RequestQr"
+	157	[473]	CLOSURE  	11 29	; 0000022351036160
+	158	[460]	SETFIELD 	0 105 11	; "OnQrReady"
+	159	[491]	CLOSURE  	11 30	; 0000022351036ca0
+	160	[475]	SETFIELD 	0 106 11	; "OnBindComplete"
+	161	[500]	CLOSURE  	11 31	; 0000022351036550
+	162	[493]	SETFIELD 	0 107 11	; "IsQrExpiredState"
+	163	[510]	CLOSURE  	11 32	; 00000223510352c0
+	164	[502]	SETFIELD 	0 108 11	; "ShowQrBindingSuccess"
+	165	[526]	CLOSURE  	11 33	; 0000022351036d30
+	166	[512]	SETFIELD 	0 109 11	; "ScheduleQrRetry"
+	167	[536]	CLOSURE  	11 34	; 0000022351036700
+	168	[528]	SETFIELD 	0 110 11	; "StopQrRetryTimer"
+	169	[546]	CLOSURE  	11 35	; 0000022351035ce0
+	170	[538]	SETFIELD 	0 111 11	; "OnQrRetryTimerTick"
+	171	[553]	CLOSURE  	11 36	; 0000022351036ee0
+	172	[548]	SETFIELD 	0 112 11	; "ClearQrTexture"
+	173	[560]	CLOSURE  	11 37	; 00000223510365e0
+	174	[555]	SETFIELD 	0 113 11	; "CancelQrSession"
+	175	[569]	CLOSURE  	11 38	; 0000022351036310
+	176	[562]	SETFIELD 	0 114 11	; "OnQrExpired"
+	177	[582]	CLOSURE  	11 39	; 0000022351035e00
+	178	[571]	SETFIELD 	0 115 11	; "StartCooldown"
+	179	[593]	CLOSURE  	11 40	; 00000223510361f0
+	180	[584]	SETFIELD 	0 116 11	; "StopCooldown"
+	181	[602]	CLOSURE  	11 41	; 0000022351036a60
+	182	[595]	SETFIELD 	0 117 11	; "OnCooldownTimerTick"
+	183	[616]	CLOSURE  	11 42	; 0000022351035f20
+	184	[604]	SETFIELD 	0 118 11	; "StartExpireTimer"
+	185	[626]	CLOSURE  	11 43	; 0000022351035080
+	186	[618]	SETFIELD 	0 119 11	; "StopExpireTimer"
+	187	[633]	CLOSURE  	11 44	; 00000223510353e0
+	188	[628]	SETFIELD 	0 120 11	; "OnExpireTimerTick"
+	189	[644]	CLOSURE  	11 45	; 0000022351036dc0
+	190	[635]	SETFIELD 	0 121 11	; "EnsureCoreTick"
+	191	[657]	CLOSURE  	11 46	; 0000022351035860
+	192	[646]	SETFIELD 	0 122 11	; "ReleaseCoreTickIfIdle"
+	193	[670]	CLOSURE  	11 47	; 0000022351035aa0
+	194	[659]	SETFIELD 	0 123 11	; "OnCoreTick"
+	195	[672]	RETURN   	0 2 1	; 1 out
+	196	[672]	RETURN   	11 1 1	; 0 out
+constants (124) for 0000022351027270:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"StartUpDev/MainModule_VersionUpdate/SM_VU_PSNBind/ControllerBase/c_UMG_PSNBind_Login_Base"
+	3	S	"PSNBind"
+	4	S	"Email"
+	5	I	1010000158
+	6	S	"VerificationCode"
+	7	I	1000008028
+	8	S	"Send"
+	9	I	1000008029
+	10	S	"SendCooldown"
+	11	I	1010000178
+	12	S	"Resend"
+	13	I	1010000179
+	14	S	"EmptyEmailHint"
+	15	I	1010000180
+	16	S	"InvalidEmailHint"
+	17	I	1010000181
+	18	S	"EmptyCodeHint"
+	19	I	1010000182
+	20	S	"MailCodeCheckMailError"
+	21	I	1000008164
+	22	S	"MailCodeInvalidRegisteredAccountError"
+	23	I	1000008165
+	24	S	"MailCodeDuplicateRegisteredError"
+	25	I	1000008166
+	26	S	"MailCodeAccountNotExist"
+	27	I	1000008167
+	28	S	"MailCodeSendOverLimit"
+	29	I	1000008168
+	30	S	"JsSdkMailCodeSendOverLimit"
+	31	I	1000008169
+	32	S	"EmailCodeInfoError"
+	33	I	1000008170
+	34	S	"CodeInvalidError"
+	35	I	1000008171
+	36	S	"LoginMailCodeErrorLimit"
+	37	I	1000008173
+	38	S	"ResetPasswordCodeErrorLimit"
+	39	I	1000008174
+	40	S	"ResetEmailCodeErrorLimit"
+	41	I	1000008175
+	42	S	"PassportBindOtherError"
+	43	I	1000008176
+	44	S	"AppAccountNullError"
+	45	I	1000008177
+	46	S	"PassportNullError"
+	47	I	1000008178
+	48	S	"MustRebindToOriginalChannelAccount"
+	49	I	1000008179
+	50	S	"ViewTerms"
+	51	I	1010000161
+	52	S	"ViewPrivacy"
+	53	I	1010000162
+	54	S	"AgreementHint"
+	55	I	1000008021
+	56	S	"AgreementRequired"
+	57	I	1010000018
+	58	S	"DialogTitle"
+	59	I	1010000050
+	60	S	"Login"
+	61	I	1010000164
+	62	S	"QrTitle"
+	63	I	1010000165
+	64	S	"QrHint"
+	65	I	1010000166
+	66	S	"Select"
+	67	I	1000002002
+	68	S	"Back"
+	69	I	1010000128
+	70	B	true
+	71	S	"UnUsed"
+	72	I	0
+	73	S	"Cooldown"
+	74	I	1
+	75	S	"SendCode"
+	76	I	2
+	77	I	3
+	78	S	"^[A-Za-z0-9._%+%-]+@[A-Za-z0-9.-]+%.[A-Za-z][A-Za-z]+$"
+	79	S	"OnInitialize"
+	80	S	"OnUnInitialize"
+	81	S	"OnShow"
+	82	S	"OnHidden"
+	83	S	"BindEvent_EditableText_Email_OnTextChanged"
+	84	S	"BindEvent_EditableText_Email_OnTextCommitted"
+	85	S	"BindEvent_EditableText_Code_OnTextChanged"
+	86	S	"BindEvent_EditableText_Code_OnTextCommitted"
+	87	S	"OpenAgreementUrl"
+	88	S	"OpenTermsService"
+	89	S	"OpenPrivacyPolicy"
+	90	S	"OnKeyHappened_UIManager"
+	91	S	"SetAgreementAccepted"
+	92	S	"ShowAgreementRequired"
+	93	S	"OnAgreementRequiredConfirmed"
+	94	S	"ShowInputHint"
+	95	S	"ClosePanel"
+	96	S	"ShowLoginMethodPage"
+	97	S	"FocusCodeInput"
+	98	S	"RefreshSendCodeState"
+	99	S	"ResetInputs"
+	100	S	"OnGetCode"
+	101	S	"OnGetCodeResult"
+	102	S	"OnSubmitCode"
+	103	S	"OnVerifyCodeResult"
+	104	S	"RequestQr"
+	105	S	"OnQrReady"
+	106	S	"OnBindComplete"
+	107	S	"IsQrExpiredState"
+	108	S	"ShowQrBindingSuccess"
+	109	S	"ScheduleQrRetry"
+	110	S	"StopQrRetryTimer"
+	111	S	"OnQrRetryTimerTick"
+	112	S	"ClearQrTexture"
+	113	S	"CancelQrSession"
+	114	S	"OnQrExpired"
+	115	S	"StartCooldown"
+	116	S	"StopCooldown"
+	117	S	"OnCooldownTimerTick"
+	118	S	"StartExpireTimer"
+	119	S	"StopExpireTimer"
+	120	S	"OnExpireTimerTick"
+	121	S	"EnsureCoreTick"
+	122	S	"ReleaseCoreTickIfIdle"
+	123	S	"OnCoreTick"
+locals (11) for 0000022351027270:
+	0	c_UMG_PSNBind_Login	6	197
+	1	NavigationSource	7	197
+	2	TextID	42	197
+	3	QrExpiredStates	48	197
+	4	QrRetryDelaySec	49	197
+	5	SendCodeState	55	197
+	6	EmailPattern	56	197
+	7	HasText	57	197
+	8	IsValidEmail	58	197
+	9	ServerErrorTextID	100	197
+	10	ShowServerErrorHint	101	197
+upvalues (1) for 0000022351027270:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:59,61> (11 instructions at 00000223510266f0)
+1 param, 4 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[60]	EQK      	0 0 1	; nil
+	2	[60]	JMP      	5	; to 8
+	3	[60]	SELF     	1 0 1k	; "match"
+	4	[60]	LOADK    	3 2	; "%S"
+	5	[60]	CALL     	1 3 2	; 2 in 1 out
+	6	[60]	EQK      	1 0 0	; nil
+	7	[60]	JMP      	1	; to 9
+	8	[60]	LFALSESKIP	1
+	9	[60]	LOADTRUE 	1
+	10	[60]	RETURN1  	1
+	11	[61]	RETURN0  	
+constants (3) for 00000223510266f0:
+	0	N	nil
+	1	S	"match"
+	2	S	"%S"
+locals (1) for 00000223510266f0:
+	0	text	1	12
+upvalues (0) for 00000223510266f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:63,65> (14 instructions at 0000022351026780)
+1 param, 4 slots, 2 upvalues, 1 local, 2 constants, 0 functions
+	1	[64]	GETUPVAL 	1 0	; HasText
+	2	[64]	MOVE     	2 0
+	3	[64]	CALL     	1 2 2	; 1 in 1 out
+	4	[64]	TEST     	1 0
+	5	[64]	JMP      	7	; to 13
+	6	[64]	SELF     	1 0 0k	; "match"
+	7	[64]	GETUPVAL 	3 1	; EmailPattern
+	8	[64]	CALL     	1 3 2	; 2 in 1 out
+	9	[64]	EQK      	1 1 0	; nil
+	10	[64]	JMP      	1	; to 12
+	11	[64]	LFALSESKIP	1
+	12	[64]	LOADTRUE 	1
+	13	[64]	RETURN1  	1
+	14	[65]	RETURN0  	
+constants (2) for 0000022351026780:
+	0	S	"match"
+	1	N	nil
+locals (1) for 0000022351026780:
+	0	text	1	15
+upvalues (2) for 0000022351026780:
+	0	HasText	1	7
+	1	EmailPattern	1	6
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:86,92> (16 instructions at 0000022351026810)
+2 params, 7 slots, 2 upvalues, 4 locals, 5 constants, 0 functions
+	1	[87]	GETTABUP 	2 0 0	; _ENV "tonumber"
+	2	[87]	GETTABUP 	3 0 1	; _ENV "tostring"
+	3	[87]	MOVE     	4 1
+	4	[87]	CALL     	3 2 2	; 1 in 1 out
+	5	[87]	SELF     	3 3 2k	; "match"
+	6	[87]	LOADK    	5 3	; "ServerError:(%d+)"
+	7	[87]	CALL     	3 3 0	; 2 in all out
+	8	[87]	CALL     	2 0 2	; all in 1 out
+	9	[88]	GETUPVAL 	3 1	; ServerErrorTextID
+	10	[88]	GETTABLE 	3 3 2
+	11	[89]	TEST     	3 0
+	12	[89]	JMP      	3	; to 16
+	13	[90]	SELF     	4 0 4k	; "ShowInputHint"
+	14	[90]	MOVE     	6 3
+	15	[90]	CALL     	4 3 1	; 2 in 0 out
+	16	[92]	RETURN0  	
+constants (5) for 0000022351026810:
+	0	S	"tonumber"
+	1	S	"tostring"
+	2	S	"match"
+	3	S	"ServerError:(%d+)"
+	4	S	"ShowInputHint"
+locals (4) for 0000022351026810:
+	0	self	1	17
+	1	errMsg	1	17
+	2	errorCode	9	17
+	3	textID	11	17
+upvalues (2) for 0000022351026810:
+	0	_ENV	0	0
+	1	ServerErrorTextID	1	9
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:94,139> (158 instructions at 0000022351029160)
+1 param, 6 slots, 1 upvalue, 1 local, 60 constants, 0 functions
+	1	[95]	NEWTABLE 	1 6 0	; 0
+	2	[95]	EXTRAARG 	0
+	3	[96]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[96]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[96]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[96]	GETFIELD 	2 2 5	; "FText"
+	7	[96]	SETFIELD 	1 1 2	; "EditableText_Email_Text"
+	8	[97]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[97]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[97]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[97]	GETFIELD 	2 2 5	; "FText"
+	12	[97]	SETFIELD 	1 6 2	; "EditableText_Email_HintText"
+	13	[98]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[98]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[98]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	16	[98]	GETFIELD 	2 2 5	; "FText"
+	17	[98]	SETFIELD 	1 7 2	; "EditableText_Code_Text"
+	18	[99]	GETTABUP 	2 0 2	; _ENV "_SP"
+	19	[99]	GETFIELD 	2 2 3	; "CommonDefine"
+	20	[99]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	21	[99]	GETFIELD 	2 2 5	; "FText"
+	22	[99]	SETFIELD 	1 8 2	; "EditableText_Code_HintText"
+	23	[100]	LOADK    	2 9	; "WidgetSwitcher_SendState_ActiveWidgetIndex"
+	24	[100]	GETTABUP 	3 0 2	; _ENV "_SP"
+	25	[100]	GETFIELD 	3 3 3	; "CommonDefine"
+	26	[100]	GETFIELD 	3 3 4	; "WidgetLuaBindingType"
+	27	[100]	GETFIELD 	3 3 10	; "int32"
+	28	[100]	SETTABLE 	1 2 3
+	29	[101]	GETTABUP 	2 0 2	; _ENV "_SP"
+	30	[101]	GETFIELD 	2 2 3	; "CommonDefine"
+	31	[101]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	32	[101]	GETFIELD 	2 2 5	; "FText"
+	33	[101]	SETFIELD 	1 11 2	; "TextBlock_SendCode_UnUsed_Text"
+	34	[102]	GETTABUP 	2 0 2	; _ENV "_SP"
+	35	[102]	GETFIELD 	2 2 3	; "CommonDefine"
+	36	[102]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	37	[102]	GETFIELD 	2 2 5	; "FText"
+	38	[102]	SETFIELD 	1 12 2	; "TextBlock_SendCode_Cooldown_Text"
+	39	[103]	GETTABUP 	2 0 2	; _ENV "_SP"
+	40	[103]	GETFIELD 	2 2 3	; "CommonDefine"
+	41	[103]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	42	[103]	GETFIELD 	2 2 5	; "FText"
+	43	[103]	SETFIELD 	1 13 2	; "TextBlock_SendCode_SendCode_Text"
+	44	[104]	GETTABUP 	2 0 2	; _ENV "_SP"
+	45	[104]	GETFIELD 	2 2 3	; "CommonDefine"
+	46	[104]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	47	[104]	GETFIELD 	2 2 5	; "FText"
+	48	[104]	SETFIELD 	1 14 2	; "TextBlock_SendCode_Resend_Text"
+	49	[105]	GETTABUP 	2 0 2	; _ENV "_SP"
+	50	[105]	GETFIELD 	2 2 3	; "CommonDefine"
+	51	[105]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	52	[105]	GETFIELD 	2 2 5	; "FText"
+	53	[105]	SETFIELD 	1 15 2	; "TextBlock_TermsService_Text"
+	54	[106]	GETTABUP 	2 0 2	; _ENV "_SP"
+	55	[106]	GETFIELD 	2 2 3	; "CommonDefine"
+	56	[106]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	57	[106]	GETFIELD 	2 2 5	; "FText"
+	58	[106]	SETFIELD 	1 16 2	; "TextBlock_PrivacyPolicy_Text"
+	59	[107]	LOADK    	2 17	; "WidgetSwitcher_AgreeState_ActiveWidgetIndex"
+	60	[107]	GETTABUP 	3 0 2	; _ENV "_SP"
+	61	[107]	GETFIELD 	3 3 3	; "CommonDefine"
+	62	[107]	GETFIELD 	3 3 4	; "WidgetLuaBindingType"
+	63	[107]	GETFIELD 	3 3 10	; "int32"
+	64	[107]	SETTABLE 	1 2 3
+	65	[108]	GETTABUP 	2 0 2	; _ENV "_SP"
+	66	[108]	GETFIELD 	2 2 3	; "CommonDefine"
+	67	[108]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	68	[108]	GETFIELD 	2 2 5	; "FText"
+	69	[108]	SETFIELD 	1 18 2	; "TextBlock_ReadAndAgree_Text"
+	70	[109]	GETTABUP 	2 0 2	; _ENV "_SP"
+	71	[109]	GETFIELD 	2 2 3	; "CommonDefine"
+	72	[109]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	73	[109]	GETFIELD 	2 2 5	; "FText"
+	74	[109]	SETFIELD 	1 19 2	; "TextBlock_Login_Text"
+	75	[110]	GETTABUP 	2 0 2	; _ENV "_SP"
+	76	[110]	GETFIELD 	2 2 3	; "CommonDefine"
+	77	[110]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	78	[110]	GETFIELD 	2 2 5	; "FText"
+	79	[110]	SETFIELD 	1 20 2	; "TextBlock_QrTitle_Text"
+	80	[111]	GETTABUP 	2 0 2	; _ENV "_SP"
+	81	[111]	GETFIELD 	2 2 3	; "CommonDefine"
+	82	[111]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	83	[111]	GETFIELD 	2 2 22	; "Image_SetBrushFromTexture"
+	84	[111]	SETFIELD 	1 21 2	; "Image_QRCode_SetBrushFromTexture"
+	85	[112]	GETTABUP 	2 0 2	; _ENV "_SP"
+	86	[112]	GETFIELD 	2 2 3	; "CommonDefine"
+	87	[112]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	88	[112]	GETFIELD 	2 2 5	; "FText"
+	89	[112]	SETFIELD 	1 23 2	; "TextBlock_ScanCode_Text"
+	90	[113]	GETTABUP 	2 0 2	; _ENV "_SP"
+	91	[113]	GETFIELD 	2 2 3	; "CommonDefine"
+	92	[113]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	93	[113]	GETFIELD 	2 2 5	; "FText"
+	94	[113]	SETFIELD 	1 24 2	; "TextBlock_Select_Text"
+	95	[114]	GETTABUP 	2 0 2	; _ENV "_SP"
+	96	[114]	GETFIELD 	2 2 3	; "CommonDefine"
+	97	[114]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	98	[114]	GETFIELD 	2 2 5	; "FText"
+	99	[114]	SETFIELD 	1 25 2	; "TextBlock_Return_Text"
+	100	[115]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	101	[117]	SETFIELD 	0 26 27k	; "Destroying" false
+	102	[118]	SETFIELD 	0 28 29k	; "EmailText" ""
+	103	[119]	SETFIELD 	0 30 29k	; "CodeText" ""
+	104	[120]	SETFIELD 	0 31 32k	; "VerifyingEmail" nil
+	105	[121]	SETFIELD 	0 33 27k	; "AgreementAccepted" false
+	106	[122]	SETFIELD 	0 34 27k	; "EmailInFlight" false
+	107	[123]	SETFIELD 	0 35 32k	; "CooldownTimer" nil
+	108	[124]	SETFIELD 	0 36 37k	; "CooldownRemainingSec" 0
+	109	[125]	SETFIELD 	0 38 27k	; "HasSentCode" false
+	110	[126]	SETFIELD 	0 39 32k	; "ExpireTimer" nil
+	111	[127]	SETFIELD 	0 40 37k	; "RemainingSec" 0
+	112	[128]	SETFIELD 	0 41 32k	; "QrRetryTimer" nil
+	113	[129]	SETFIELD 	0 42 37k	; "QrRetryRemainingSec" 0
+	114	[130]	SETFIELD 	0 43 32k	; "CoreTickHandle" nil
+	115	[131]	SETFIELD 	0 44 37k	; "RequestSeq" 0
+	116	[132]	SETFIELD 	0 45 32k	; "ActiveSeq" nil
+	117	[133]	SETFIELD 	0 46 32k	; "QrTexture" nil
+	118	[135]	GETTABUP 	1 0 2	; _ENV "_SP"
+	119	[135]	GETFIELD 	1 1 48	; "ThirdPartyCppEventCenter"
+	120	[135]	SELF     	1 1 49k	; "RegisterCppEvent"
+	121	[135]	GETTABUP 	3 0 50	; _ENV "UE"
+	122	[135]	GETFIELD 	3 3 51	; "EThirdPartyLuaEvent"
+	123	[135]	GETFIELD 	3 3 52	; "OnGetVerifyCodeResult"
+	124	[135]	MOVE     	4 0
+	125	[135]	GETFIELD 	5 0 53	; "OnGetCodeResult"
+	126	[135]	CALL     	1 5 2	; 4 in 1 out
+	127	[135]	SETFIELD 	0 47 1	; "GetCodeEventID"
+	128	[136]	GETTABUP 	1 0 2	; _ENV "_SP"
+	129	[136]	GETFIELD 	1 1 48	; "ThirdPartyCppEventCenter"
+	130	[136]	SELF     	1 1 49k	; "RegisterCppEvent"
+	131	[136]	GETTABUP 	3 0 50	; _ENV "UE"
+	132	[136]	GETFIELD 	3 3 51	; "EThirdPartyLuaEvent"
+	133	[136]	GETFIELD 	3 3 55	; "OnVerifyCodeResult"
+	134	[136]	MOVE     	4 0
+	135	[136]	GETFIELD 	5 0 55	; "OnVerifyCodeResult"
+	136	[136]	CALL     	1 5 2	; 4 in 1 out
+	137	[136]	SETFIELD 	0 54 1	; "VerifyEventID"
+	138	[137]	GETTABUP 	1 0 2	; _ENV "_SP"
+	139	[137]	GETFIELD 	1 1 48	; "ThirdPartyCppEventCenter"
+	140	[137]	SELF     	1 1 49k	; "RegisterCppEvent"
+	141	[137]	GETTABUP 	3 0 50	; _ENV "UE"
+	142	[137]	GETFIELD 	3 3 51	; "EThirdPartyLuaEvent"
+	143	[137]	GETFIELD 	3 3 57	; "OnQrReady"
+	144	[137]	MOVE     	4 0
+	145	[137]	GETFIELD 	5 0 57	; "OnQrReady"
+	146	[137]	CALL     	1 5 2	; 4 in 1 out
+	147	[137]	SETFIELD 	0 56 1	; "QrReadyEventID"
+	148	[138]	GETTABUP 	1 0 2	; _ENV "_SP"
+	149	[138]	GETFIELD 	1 1 48	; "ThirdPartyCppEventCenter"
+	150	[138]	SELF     	1 1 49k	; "RegisterCppEvent"
+	151	[138]	GETTABUP 	3 0 50	; _ENV "UE"
+	152	[138]	GETFIELD 	3 3 51	; "EThirdPartyLuaEvent"
+	153	[138]	GETFIELD 	3 3 59	; "OnBindComplete"
+	154	[138]	MOVE     	4 0
+	155	[138]	GETFIELD 	5 0 59	; "OnBindComplete"
+	156	[138]	CALL     	1 5 2	; 4 in 1 out
+	157	[138]	SETFIELD 	0 58 1	; "BindCompleteID"
+	158	[139]	RETURN0  	
+constants (60) for 0000022351029160:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"EditableText_Email_Text"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"FText"
+	6	S	"EditableText_Email_HintText"
+	7	S	"EditableText_Code_Text"
+	8	S	"EditableText_Code_HintText"
+	9	S	"WidgetSwitcher_SendState_ActiveWidgetIndex"
+	10	S	"int32"
+	11	S	"TextBlock_SendCode_UnUsed_Text"
+	12	S	"TextBlock_SendCode_Cooldown_Text"
+	13	S	"TextBlock_SendCode_SendCode_Text"
+	14	S	"TextBlock_SendCode_Resend_Text"
+	15	S	"TextBlock_TermsService_Text"
+	16	S	"TextBlock_PrivacyPolicy_Text"
+	17	S	"WidgetSwitcher_AgreeState_ActiveWidgetIndex"
+	18	S	"TextBlock_ReadAndAgree_Text"
+	19	S	"TextBlock_Login_Text"
+	20	S	"TextBlock_QrTitle_Text"
+	21	S	"Image_QRCode_SetBrushFromTexture"
+	22	S	"Image_SetBrushFromTexture"
+	23	S	"TextBlock_ScanCode_Text"
+	24	S	"TextBlock_Select_Text"
+	25	S	"TextBlock_Return_Text"
+	26	S	"Destroying"
+	27	B	false
+	28	S	"EmailText"
+	29	S	""
+	30	S	"CodeText"
+	31	S	"VerifyingEmail"
+	32	N	nil
+	33	S	"AgreementAccepted"
+	34	S	"EmailInFlight"
+	35	S	"CooldownTimer"
+	36	S	"CooldownRemainingSec"
+	37	I	0
+	38	S	"HasSentCode"
+	39	S	"ExpireTimer"
+	40	S	"RemainingSec"
+	41	S	"QrRetryTimer"
+	42	S	"QrRetryRemainingSec"
+	43	S	"CoreTickHandle"
+	44	S	"RequestSeq"
+	45	S	"ActiveSeq"
+	46	S	"QrTexture"
+	47	S	"GetCodeEventID"
+	48	S	"ThirdPartyCppEventCenter"
+	49	S	"RegisterCppEvent"
+	50	S	"UE"
+	51	S	"EThirdPartyLuaEvent"
+	52	S	"OnGetVerifyCodeResult"
+	53	S	"OnGetCodeResult"
+	54	S	"VerifyEventID"
+	55	S	"OnVerifyCodeResult"
+	56	S	"QrReadyEventID"
+	57	S	"OnQrReady"
+	58	S	"BindCompleteID"
+	59	S	"OnBindComplete"
+locals (1) for 0000022351029160:
+	0	self	1	159
+upvalues (1) for 0000022351029160:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:142,162> (33 instructions at 0000022351029520)
+1 param, 11 slots, 1 upvalue, 8 locals, 14 constants, 0 functions
+	1	[143]	SETFIELD 	0 0 1k	; "Destroying" true
+	2	[144]	NEWTABLE 	1 0 4	; 4
+	3	[144]	EXTRAARG 	0
+	4	[145]	GETFIELD 	2 0 2	; "GetCodeEventID"
+	5	[146]	GETFIELD 	3 0 3	; "VerifyEventID"
+	6	[147]	GETFIELD 	4 0 4	; "QrReadyEventID"
+	7	[149]	GETFIELD 	5 0 5	; "BindCompleteID"
+	8	[149]	SETLIST  	1 4 0
+	9	[150]	GETTABUP 	2 0 6	; _ENV "ipairs"
+	10	[150]	MOVE     	3 1
+	11	[150]	CALL     	2 2 5	; 1 in 4 out
+	12	[150]	TFORPREP 	2 7	; to 20
+	13	[151]	TEST     	7 0
+	14	[151]	JMP      	5	; to 20
+	15	[152]	GETTABUP 	8 0 7	; _ENV "_SP"
+	16	[152]	GETFIELD 	8 8 8	; "ThirdPartyCppEventCenter"
+	17	[152]	SELF     	8 8 9k	; "UnRegisterCppEvent"
+	18	[152]	MOVE     	10 7
+	19	[152]	CALL     	8 3 1	; 2 in 0 out
+	20	[150]	TFORCALL 	2 2
+	21	[150]	TFORLOOP 	2 9	; to 13
+	22	[154]	CLOSE    	2
+	23	[155]	SETFIELD 	0 2 10k	; "GetCodeEventID" nil
+	24	[156]	SETFIELD 	0 3 10k	; "VerifyEventID" nil
+	25	[157]	SETFIELD 	0 4 10k	; "QrReadyEventID" nil
+	26	[158]	SETFIELD 	0 5 10k	; "BindCompleteID" nil
+	27	[159]	SELF     	2 0 11k	; "StopCooldown"
+	28	[159]	CALL     	2 2 1	; 1 in 0 out
+	29	[160]	SELF     	2 0 12k	; "StopExpireTimer"
+	30	[160]	CALL     	2 2 1	; 1 in 0 out
+	31	[161]	SELF     	2 0 13k	; "StopQrRetryTimer"
+	32	[161]	CALL     	2 2 1	; 1 in 0 out
+	33	[162]	RETURN   	2 1 0	; 0 out
+constants (14) for 0000022351029520:
+	0	S	"Destroying"
+	1	B	true
+	2	S	"GetCodeEventID"
+	3	S	"VerifyEventID"
+	4	S	"QrReadyEventID"
+	5	S	"BindCompleteID"
+	6	S	"ipairs"
+	7	S	"_SP"
+	8	S	"ThirdPartyCppEventCenter"
+	9	S	"UnRegisterCppEvent"
+	10	N	nil
+	11	S	"StopCooldown"
+	12	S	"StopExpireTimer"
+	13	S	"StopQrRetryTimer"
+locals (8) for 0000022351029520:
+	0	self	1	34
+	1	events	9	34
+	2	(for state)	12	22
+	3	(for state)	12	22
+	4	(for state)	12	22
+	5	(for state)	12	22
+	6	_	13	20
+	7	eventID	13	20
+upvalues (1) for 0000022351029520:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:164,192> (100 instructions at 000002235102ee00)
+1 param, 6 slots, 3 upvalues, 1 local, 43 constants, 0 functions
+	1	[165]	SETFIELD 	0 0 1k	; "bNeedPlayCommonOutAnimation" true
+	2	[166]	SETFIELD 	0 2 3k	; "Destroying" false
+	3	[167]	SELF     	1 0 4k	; "StopCooldown"
+	4	[167]	CALL     	1 2 1	; 1 in 0 out
+	5	[168]	SELF     	1 0 5k	; "StopExpireTimer"
+	6	[168]	CALL     	1 2 1	; 1 in 0 out
+	7	[169]	SELF     	1 0 6k	; "StopQrRetryTimer"
+	8	[169]	CALL     	1 2 1	; 1 in 0 out
+	9	[170]	SETFIELD 	0 7 8k	; "ActiveSeq" nil
+	10	[171]	SELF     	1 0 9k	; "ResetInputs"
+	11	[171]	CALL     	1 2 1	; 1 in 0 out
+	12	[172]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	13	[172]	LOADK    	3 11	; "EditableText_Email_HintText"
+	14	[172]	GETTABUP 	4 0 12	; TextID "Email"
+	15	[172]	CALL     	1 4 1	; 3 in 0 out
+	16	[173]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	17	[173]	LOADK    	3 13	; "EditableText_Code_HintText"
+	18	[173]	GETTABUP 	4 0 14	; TextID "VerificationCode"
+	19	[173]	CALL     	1 4 1	; 3 in 0 out
+	20	[174]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	21	[174]	LOADK    	3 15	; "TextBlock_SendCode_UnUsed_Text"
+	22	[174]	GETTABUP 	4 0 16	; TextID "Send"
+	23	[174]	CALL     	1 4 1	; 3 in 0 out
+	24	[175]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	25	[175]	LOADK    	3 17	; "TextBlock_SendCode_SendCode_Text"
+	26	[175]	GETTABUP 	4 0 16	; TextID "Send"
+	27	[175]	CALL     	1 4 1	; 3 in 0 out
+	28	[176]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	29	[176]	LOADK    	3 18	; "TextBlock_SendCode_Resend_Text"
+	30	[176]	GETTABUP 	4 0 19	; TextID "Resend"
+	31	[176]	CALL     	1 4 1	; 3 in 0 out
+	32	[177]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	33	[177]	LOADK    	3 20	; "TextBlock_TermsService_Text"
+	34	[177]	GETTABUP 	4 0 21	; TextID "ViewTerms"
+	35	[177]	CALL     	1 4 1	; 3 in 0 out
+	36	[178]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	37	[178]	LOADK    	3 22	; "TextBlock_PrivacyPolicy_Text"
+	38	[178]	GETTABUP 	4 0 23	; TextID "ViewPrivacy"
+	39	[178]	CALL     	1 4 1	; 3 in 0 out
+	40	[179]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	41	[179]	LOADK    	3 24	; "TextBlock_ReadAndAgree_Text"
+	42	[179]	GETTABUP 	4 0 25	; TextID "AgreementHint"
+	43	[179]	CALL     	1 4 1	; 3 in 0 out
+	44	[180]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	45	[180]	LOADK    	3 26	; "TextBlock_QrTitle_Text"
+	46	[180]	GETTABUP 	4 0 27	; TextID "QrTitle"
+	47	[180]	CALL     	1 4 1	; 3 in 0 out
+	48	[181]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	49	[181]	LOADK    	3 28	; "TextBlock_ScanCode_Text"
+	50	[181]	GETTABUP 	4 0 29	; TextID "QrHint"
+	51	[181]	CALL     	1 4 1	; 3 in 0 out
+	52	[182]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	53	[182]	LOADK    	3 30	; "TextBlock_Select_Text"
+	54	[182]	GETTABUP 	4 0 31	; TextID "Select"
+	55	[182]	CALL     	1 4 1	; 3 in 0 out
+	56	[183]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	57	[183]	LOADK    	3 32	; "TextBlock_Return_Text"
+	58	[183]	GETTABUP 	4 0 33	; TextID "Back"
+	59	[183]	CALL     	1 4 1	; 3 in 0 out
+	60	[184]	SELF     	1 0 10k	; "SetWidgetLuaBindingLocalizedText"
+	61	[184]	LOADK    	3 34	; "TextBlock_Login_Text"
+	62	[184]	GETTABUP 	4 0 35	; TextID "Login"
+	63	[184]	CALL     	1 4 1	; 3 in 0 out
+	64	[185]	GETTABUP 	1 1 36	; _ENV "_SP"
+	65	[185]	GETFIELD 	1 1 37	; "UIManager"
+	66	[185]	TEST     	1 0
+	67	[185]	JMP      	10	; to 78
+	68	[185]	GETTABUP 	1 1 36	; _ENV "_SP"
+	69	[185]	GETFIELD 	1 1 37	; "UIManager"
+	70	[185]	GETFIELD 	1 1 38	; "ActiveUINavigation"
+	71	[185]	TEST     	1 0
+	72	[185]	JMP      	5	; to 78
+	73	[186]	GETTABUP 	1 1 36	; _ENV "_SP"
+	74	[186]	GETFIELD 	1 1 37	; "UIManager"
+	75	[186]	SELF     	1 1 38k	; "ActiveUINavigation"
+	76	[186]	GETUPVAL 	3 2	; NavigationSource
+	77	[186]	CALL     	1 3 1	; 2 in 0 out
+	78	[188]	GETFIELD 	1 0 39	; "WidgetBP"
+	79	[188]	TEST     	1 0
+	80	[188]	JMP      	17	; to 98
+	81	[188]	GETTABUP 	1 1 36	; _ENV "_SP"
+	82	[188]	GETFIELD 	1 1 37	; "UIManager"
+	83	[188]	TEST     	1 0
+	84	[188]	JMP      	13	; to 98
+	85	[188]	GETTABUP 	1 1 36	; _ENV "_SP"
+	86	[188]	GETFIELD 	1 1 37	; "UIManager"
+	87	[188]	GETFIELD 	1 1 40	; "SwitchFocus"
+	88	[188]	TEST     	1 0
+	89	[188]	JMP      	8	; to 98
+	90	[189]	GETTABUP 	1 1 36	; _ENV "_SP"
+	91	[189]	GETFIELD 	1 1 37	; "UIManager"
+	92	[189]	SELF     	1 1 40k	; "SwitchFocus"
+	93	[189]	GETFIELD 	3 0 39	; "WidgetBP"
+	94	[189]	GETFIELD 	3 3 41	; "EditableText_Email"
+	95	[189]	LOADTRUE 	4
+	96	[189]	LOADTRUE 	5
+	97	[189]	CALL     	1 5 1	; 4 in 0 out
+	98	[191]	SELF     	1 0 42k	; "RequestQr"
+	99	[191]	CALL     	1 2 1	; 1 in 0 out
+	100	[192]	RETURN0  	
+constants (43) for 000002235102ee00:
+	0	S	"bNeedPlayCommonOutAnimation"
+	1	B	true
+	2	S	"Destroying"
+	3	B	false
+	4	S	"StopCooldown"
+	5	S	"StopExpireTimer"
+	6	S	"StopQrRetryTimer"
+	7	S	"ActiveSeq"
+	8	N	nil
+	9	S	"ResetInputs"
+	10	S	"SetWidgetLuaBindingLocalizedText"
+	11	S	"EditableText_Email_HintText"
+	12	S	"Email"
+	13	S	"EditableText_Code_HintText"
+	14	S	"VerificationCode"
+	15	S	"TextBlock_SendCode_UnUsed_Text"
+	16	S	"Send"
+	17	S	"TextBlock_SendCode_SendCode_Text"
+	18	S	"TextBlock_SendCode_Resend_Text"
+	19	S	"Resend"
+	20	S	"TextBlock_TermsService_Text"
+	21	S	"ViewTerms"
+	22	S	"TextBlock_PrivacyPolicy_Text"
+	23	S	"ViewPrivacy"
+	24	S	"TextBlock_ReadAndAgree_Text"
+	25	S	"AgreementHint"
+	26	S	"TextBlock_QrTitle_Text"
+	27	S	"QrTitle"
+	28	S	"TextBlock_ScanCode_Text"
+	29	S	"QrHint"
+	30	S	"TextBlock_Select_Text"
+	31	S	"Select"
+	32	S	"TextBlock_Return_Text"
+	33	S	"Back"
+	34	S	"TextBlock_Login_Text"
+	35	S	"Login"
+	36	S	"_SP"
+	37	S	"UIManager"
+	38	S	"ActiveUINavigation"
+	39	S	"WidgetBP"
+	40	S	"SwitchFocus"
+	41	S	"EditableText_Email"
+	42	S	"RequestQr"
+locals (1) for 000002235102ee00:
+	0	self	1	101
+upvalues (3) for 000002235102ee00:
+	0	TextID	1	2
+	1	_ENV	0	0
+	2	NavigationSource	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:194,203> (12 instructions at 000002235102f2f0)
+1 param, 3 slots, 0 upvalues, 1 local, 9 constants, 0 functions
+	1	[195]	SELF     	1 0 0k	; "StopCooldown"
+	2	[195]	CALL     	1 2 1	; 1 in 0 out
+	3	[196]	SELF     	1 0 1k	; "StopExpireTimer"
+	4	[196]	CALL     	1 2 1	; 1 in 0 out
+	5	[197]	SELF     	1 0 2k	; "StopQrRetryTimer"
+	6	[197]	CALL     	1 2 1	; 1 in 0 out
+	7	[198]	SELF     	1 0 3k	; "ClearQrTexture"
+	8	[198]	CALL     	1 2 1	; 1 in 0 out
+	9	[200]	SETFIELD 	0 4 5k	; "EmailInFlight" false
+	10	[201]	SETFIELD 	0 6 7k	; "VerifyingEmail" nil
+	11	[202]	SETFIELD 	0 8 7k	; "ActiveSeq" nil
+	12	[203]	RETURN0  	
+constants (9) for 000002235102f2f0:
+	0	S	"StopCooldown"
+	1	S	"StopExpireTimer"
+	2	S	"StopQrRetryTimer"
+	3	S	"ClearQrTexture"
+	4	S	"EmailInFlight"
+	5	B	false
+	6	S	"VerifyingEmail"
+	7	N	nil
+	8	S	"ActiveSeq"
+locals (1) for 000002235102f2f0:
+	0	self	1	13
+upvalues (0) for 000002235102f2f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:205,208> (12 instructions at 000002235102f740)
+2 params, 4 slots, 1 upvalue, 2 locals, 4 constants, 0 functions
+	1	[206]	TEST     	1 0
+	2	[206]	JMP      	5	; to 8
+	3	[206]	GETTABUP 	2 0 1	; _ENV "tostring"
+	4	[206]	MOVE     	3 1
+	5	[206]	CALL     	2 2 2	; 1 in 1 out
+	6	[206]	TEST     	2 1
+	7	[206]	JMP      	1	; to 9
+	8	[206]	LOADK    	2 2	; ""
+	9	[206]	SETFIELD 	0 0 2	; "EmailText"
+	10	[207]	SELF     	2 0 3k	; "RefreshSendCodeState"
+	11	[207]	CALL     	2 2 1	; 1 in 0 out
+	12	[208]	RETURN0  	
+constants (4) for 000002235102f740:
+	0	S	"EmailText"
+	1	S	"tostring"
+	2	S	""
+	3	S	"RefreshSendCodeState"
+locals (2) for 000002235102f740:
+	0	self	1	13
+	1	inText	1	13
+upvalues (1) for 000002235102f740:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:210,216> (32 instructions at 000002235102fbc0)
+2 params, 7 slots, 1 upvalue, 2 locals, 9 constants, 0 functions
+	1	[211]	TEST     	1 0
+	2	[211]	JMP      	5	; to 8
+	3	[211]	GETTABUP 	2 0 1	; _ENV "tostring"
+	4	[211]	MOVE     	3 1
+	5	[211]	CALL     	2 2 2	; 1 in 1 out
+	6	[211]	TEST     	2 1
+	7	[211]	JMP      	1	; to 9
+	8	[211]	LOADK    	2 2	; ""
+	9	[211]	SETFIELD 	0 0 2	; "EmailText"
+	10	[212]	SELF     	2 0 3k	; "RefreshSendCodeState"
+	11	[212]	CALL     	2 2 1	; 1 in 0 out
+	12	[213]	GETFIELD 	2 0 4	; "WidgetBP"
+	13	[213]	TEST     	2 0
+	14	[213]	JMP      	17	; to 32
+	15	[213]	GETTABUP 	2 0 5	; _ENV "_SP"
+	16	[213]	GETFIELD 	2 2 6	; "UIManager"
+	17	[213]	TEST     	2 0
+	18	[213]	JMP      	13	; to 32
+	19	[213]	GETTABUP 	2 0 5	; _ENV "_SP"
+	20	[213]	GETFIELD 	2 2 6	; "UIManager"
+	21	[213]	GETFIELD 	2 2 7	; "SwitchFocus"
+	22	[213]	TEST     	2 0
+	23	[213]	JMP      	8	; to 32
+	24	[214]	GETTABUP 	2 0 5	; _ENV "_SP"
+	25	[214]	GETFIELD 	2 2 6	; "UIManager"
+	26	[214]	SELF     	2 2 7k	; "SwitchFocus"
+	27	[214]	GETFIELD 	4 0 4	; "WidgetBP"
+	28	[214]	GETFIELD 	4 4 8	; "EditableText_Code"
+	29	[214]	LOADTRUE 	5
+	30	[214]	LOADTRUE 	6
+	31	[214]	CALL     	2 5 1	; 4 in 0 out
+	32	[216]	RETURN0  	
+constants (9) for 000002235102fbc0:
+	0	S	"EmailText"
+	1	S	"tostring"
+	2	S	""
+	3	S	"RefreshSendCodeState"
+	4	S	"WidgetBP"
+	5	S	"_SP"
+	6	S	"UIManager"
+	7	S	"SwitchFocus"
+	8	S	"EditableText_Code"
+locals (2) for 000002235102fbc0:
+	0	self	1	33
+	1	inText	1	33
+upvalues (1) for 000002235102fbc0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:218,220> (10 instructions at 000002235102fe90)
+2 params, 4 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[219]	TEST     	1 0
+	2	[219]	JMP      	5	; to 8
+	3	[219]	GETTABUP 	2 0 1	; _ENV "tostring"
+	4	[219]	MOVE     	3 1
+	5	[219]	CALL     	2 2 2	; 1 in 1 out
+	6	[219]	TEST     	2 1
+	7	[219]	JMP      	1	; to 9
+	8	[219]	LOADK    	2 2	; ""
+	9	[219]	SETFIELD 	0 0 2	; "CodeText"
+	10	[220]	RETURN0  	
+constants (3) for 000002235102fe90:
+	0	S	"CodeText"
+	1	S	"tostring"
+	2	S	""
+locals (2) for 000002235102fe90:
+	0	self	1	11
+	1	inText	1	11
+upvalues (1) for 000002235102fe90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:222,224> (10 instructions at 000002235102f7d0)
+2 params, 4 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[223]	TEST     	1 0
+	2	[223]	JMP      	5	; to 8
+	3	[223]	GETTABUP 	2 0 1	; _ENV "tostring"
+	4	[223]	MOVE     	3 1
+	5	[223]	CALL     	2 2 2	; 1 in 1 out
+	6	[223]	TEST     	2 1
+	7	[223]	JMP      	1	; to 9
+	8	[223]	LOADK    	2 2	; ""
+	9	[223]	SETFIELD 	0 0 2	; "CodeText"
+	10	[224]	RETURN0  	
+constants (3) for 000002235102f7d0:
+	0	S	"CodeText"
+	1	S	"tostring"
+	2	S	""
+locals (2) for 000002235102f7d0:
+	0	self	1	11
+	1	inText	1	11
+upvalues (1) for 000002235102f7d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:226,235> (26 instructions at 000002235102fa10)
+2 params, 4 slots, 1 upvalue, 2 locals, 9 constants, 0 functions
+	1	[227]	EQK      	1 0 1	; nil
+	2	[227]	JMP      	2	; to 5
+	3	[227]	EQK      	1 1 0	; ""
+	4	[227]	JMP      	1	; to 6
+	5	[228]	RETURN0  	
+	6	[230]	GETTABUP 	2 0 2	; _ENV "UE"
+	7	[230]	GETFIELD 	2 2 3	; "USPUIFunctionLibrary"
+	8	[230]	TEST     	2 0
+	9	[230]	JMP      	11	; to 21
+	10	[230]	GETTABUP 	2 0 2	; _ENV "UE"
+	11	[230]	GETFIELD 	2 2 3	; "USPUIFunctionLibrary"
+	12	[230]	GETFIELD 	2 2 4	; "ShowWebPageByHeSDK"
+	13	[230]	TEST     	2 0
+	14	[230]	JMP      	6	; to 21
+	15	[231]	GETTABUP 	2 0 2	; _ENV "UE"
+	16	[231]	GETFIELD 	2 2 3	; "USPUIFunctionLibrary"
+	17	[231]	GETFIELD 	2 2 4	; "ShowWebPageByHeSDK"
+	18	[231]	MOVE     	3 1
+	19	[231]	CALL     	2 2 1	; 1 in 0 out
+	20	[231]	JMP      	5	; to 26
+	21	[233]	GETTABUP 	2 0 5	; _ENV "_SP"
+	22	[233]	GETFIELD 	2 2 6	; "Logger"
+	23	[233]	GETFIELD 	2 2 7	; "LogWarn"
+	24	[233]	LOADK    	3 8	; "[PSNBind.Login] agreement URL opener is unavailable"
+	25	[233]	CALL     	2 2 1	; 1 in 0 out
+	26	[235]	RETURN0  	
+constants (9) for 000002235102fa10:
+	0	N	nil
+	1	S	""
+	2	S	"UE"
+	3	S	"USPUIFunctionLibrary"
+	4	S	"ShowWebPageByHeSDK"
+	5	S	"_SP"
+	6	S	"Logger"
+	7	S	"LogWarn"
+	8	S	"[PSNBind.Login] agreement URL opener is unavailable"
+locals (2) for 000002235102fa10:
+	0	self	1	27
+	1	url	1	27
+upvalues (1) for 000002235102fa10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:237,243> (16 instructions at 000002235102fc50)
+1 param, 5 slots, 0 upvalues, 2 locals, 3 constants, 0 functions
+	1	[238]	LOADNIL  	1 0	; 1 out
+	2	[239]	GETFIELD 	2 0 0	; "ParentSubModule"
+	3	[239]	TEST     	2 0
+	4	[239]	JMP      	8	; to 13
+	5	[239]	GETFIELD 	2 0 0	; "ParentSubModule"
+	6	[239]	GETFIELD 	2 2 1	; "GetLocalizedAgreementUrls"
+	7	[239]	TEST     	2 0
+	8	[239]	JMP      	4	; to 13
+	9	[240]	GETFIELD 	2 0 0	; "ParentSubModule"
+	10	[240]	SELF     	2 2 1k	; "GetLocalizedAgreementUrls"
+	11	[240]	CALL     	2 2 2	; 1 in 1 out
+	12	[240]	MOVE     	1 2
+	13	[242]	SELF     	2 0 2k	; "OpenAgreementUrl"
+	14	[242]	MOVE     	4 1
+	15	[242]	CALL     	2 3 1	; 2 in 0 out
+	16	[243]	RETURN0  	
+constants (3) for 000002235102fc50:
+	0	S	"ParentSubModule"
+	1	S	"GetLocalizedAgreementUrls"
+	2	S	"OpenAgreementUrl"
+locals (2) for 000002235102fc50:
+	0	self	1	17
+	1	userAgreementUrl	2	17
+upvalues (0) for 000002235102fc50:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:245,252> (16 instructions at 000002235102fce0)
+1 param, 5 slots, 0 upvalues, 4 locals, 3 constants, 0 functions
+	1	[246]	LOADNIL  	1 0	; 1 out
+	2	[247]	GETFIELD 	2 0 0	; "ParentSubModule"
+	3	[247]	TEST     	2 0
+	4	[247]	JMP      	8	; to 13
+	5	[247]	GETFIELD 	2 0 0	; "ParentSubModule"
+	6	[247]	GETFIELD 	2 2 1	; "GetLocalizedAgreementUrls"
+	7	[247]	TEST     	2 0
+	8	[247]	JMP      	4	; to 13
+	9	[248]	GETFIELD 	2 0 0	; "ParentSubModule"
+	10	[248]	SELF     	2 2 1k	; "GetLocalizedAgreementUrls"
+	11	[248]	CALL     	2 2 3	; 1 in 2 out
+	12	[249]	MOVE     	1 3
+	13	[251]	SELF     	2 0 2k	; "OpenAgreementUrl"
+	14	[251]	MOVE     	4 1
+	15	[251]	CALL     	2 3 1	; 2 in 0 out
+	16	[252]	RETURN0  	
+constants (3) for 000002235102fce0:
+	0	S	"ParentSubModule"
+	1	S	"GetLocalizedAgreementUrls"
+	2	S	"OpenAgreementUrl"
+locals (4) for 000002235102fce0:
+	0	self	1	17
+	1	privacyPolicyUrl	2	17
+	2	_	12	13
+	3	resolvedPrivacyPolicyUrl	12	13
+upvalues (0) for 000002235102fce0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:254,280> (66 instructions at 000002235102fe00)
+3 params, 7 slots, 1 upvalue, 4 locals, 17 constants, 0 functions
+	1	[255]	TEST     	1 1
+	2	[255]	JMP      	2	; to 5
+	3	[256]	LOADFALSE	3
+	4	[256]	RETURN1  	3
+	5	[259]	GETTABUP 	3 0 0	; _ENV "_SP"
+	6	[259]	GETFIELD 	3 3 1	; "DataManager"
+	7	[259]	GETFIELD 	3 3 2	; "DataEnumTypeConfig"
+	8	[259]	GETFIELD 	3 3 3	; "InputLogicKey"
+	9	[260]	GETFIELD 	4 2 3	; "InputLogicKey"
+	10	[260]	GETFIELD 	5 3 4	; "LK_Gamepad_B"
+	11	[260]	EQ       	4 5 0
+	12	[260]	JMP      	5	; to 18
+	13	[261]	SELF     	4 0 5k	; "ShowLoginMethodPage"
+	14	[261]	CALL     	4 2 1	; 1 in 0 out
+	15	[262]	LOADTRUE 	4
+	16	[262]	RETURN1  	4
+	17	[262]	JMP      	46	; to 64
+	18	[263]	GETFIELD 	4 2 3	; "InputLogicKey"
+	19	[263]	GETFIELD 	5 3 6	; "LK_Gamepad_X"
+	20	[263]	EQ       	4 5 0
+	21	[263]	JMP      	5	; to 27
+	22	[264]	SELF     	4 0 7k	; "OnGetCode"
+	23	[264]	CALL     	4 2 1	; 1 in 0 out
+	24	[265]	LOADTRUE 	4
+	25	[265]	RETURN1  	4
+	26	[265]	JMP      	37	; to 64
+	27	[266]	GETFIELD 	4 2 3	; "InputLogicKey"
+	28	[266]	GETFIELD 	5 3 8	; "LK_Gamepad_Y"
+	29	[266]	EQ       	4 5 0
+	30	[266]	JMP      	5	; to 36
+	31	[267]	SELF     	4 0 9k	; "OnSubmitCode"
+	32	[267]	CALL     	4 2 1	; 1 in 0 out
+	33	[268]	LOADTRUE 	4
+	34	[268]	RETURN1  	4
+	35	[268]	JMP      	28	; to 64
+	36	[269]	GETFIELD 	4 2 3	; "InputLogicKey"
+	37	[269]	GETFIELD 	5 3 10	; "LK_Gamepad_LB"
+	38	[269]	EQ       	4 5 0
+	39	[269]	JMP      	5	; to 45
+	40	[270]	SELF     	4 0 11k	; "OpenTermsService"
+	41	[270]	CALL     	4 2 1	; 1 in 0 out
+	42	[271]	LOADTRUE 	4
+	43	[271]	RETURN1  	4
+	44	[271]	JMP      	19	; to 64
+	45	[272]	GETFIELD 	4 2 3	; "InputLogicKey"
+	46	[272]	GETFIELD 	5 3 12	; "LK_Gamepad_RB"
+	47	[272]	EQ       	4 5 0
+	48	[272]	JMP      	5	; to 54
+	49	[273]	SELF     	4 0 13k	; "OpenPrivacyPolicy"
+	50	[273]	CALL     	4 2 1	; 1 in 0 out
+	51	[274]	LOADTRUE 	4
+	52	[274]	RETURN1  	4
+	53	[274]	JMP      	10	; to 64
+	54	[275]	GETFIELD 	4 2 3	; "InputLogicKey"
+	55	[275]	GETFIELD 	5 3 14	; "LK_Gamepad_LT"
+	56	[275]	EQ       	4 5 0
+	57	[275]	JMP      	6	; to 64
+	58	[276]	SELF     	4 0 15k	; "SetAgreementAccepted"
+	59	[276]	GETFIELD 	6 0 16	; "AgreementAccepted"
+	60	[276]	NOT      	6 6
+	61	[276]	CALL     	4 3 1	; 2 in 0 out
+	62	[277]	LOADTRUE 	4
+	63	[277]	RETURN1  	4
+	64	[279]	LOADFALSE	4
+	65	[279]	RETURN1  	4
+	66	[280]	RETURN0  	
+constants (17) for 000002235102fe00:
+	0	S	"_SP"
+	1	S	"DataManager"
+	2	S	"DataEnumTypeConfig"
+	3	S	"InputLogicKey"
+	4	S	"LK_Gamepad_B"
+	5	S	"ShowLoginMethodPage"
+	6	S	"LK_Gamepad_X"
+	7	S	"OnGetCode"
+	8	S	"LK_Gamepad_Y"
+	9	S	"OnSubmitCode"
+	10	S	"LK_Gamepad_LB"
+	11	S	"OpenTermsService"
+	12	S	"LK_Gamepad_RB"
+	13	S	"OpenPrivacyPolicy"
+	14	S	"LK_Gamepad_LT"
+	15	S	"SetAgreementAccepted"
+	16	S	"AgreementAccepted"
+locals (4) for 000002235102fe00:
+	0	self	1	67
+	1	bIsTrigger	1	67
+	2	UIInputEvent	1	67
+	3	inputKeys	9	67
+upvalues (1) for 000002235102fe00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:282,285> (16 instructions at 000002235102fd70)
+2 params, 6 slots, 0 upvalues, 2 locals, 4 constants, 0 functions
+	1	[283]	EQK      	1 1 1	; true
+	2	[283]	JMP      	1	; to 4
+	3	[283]	LFALSESKIP	2
+	4	[283]	LOADTRUE 	2
+	5	[283]	SETFIELD 	0 0 2	; "AgreementAccepted"
+	6	[284]	SELF     	2 0 2k	; "SetWidgetLuaBindingValue"
+	7	[284]	LOADK    	4 3	; "WidgetSwitcher_AgreeState_ActiveWidgetIndex"
+	8	[284]	GETFIELD 	5 0 0	; "AgreementAccepted"
+	9	[284]	TEST     	5 0
+	10	[284]	JMP      	3	; to 14
+	11	[284]	LOADI    	5 1
+	12	[284]	TEST     	5 1
+	13	[284]	JMP      	1	; to 15
+	14	[284]	LOADI    	5 0
+	15	[284]	CALL     	2 4 1	; 3 in 0 out
+	16	[285]	RETURN0  	
+constants (4) for 000002235102fd70:
+	0	S	"AgreementAccepted"
+	1	B	true
+	2	S	"SetWidgetLuaBindingValue"
+	3	S	"WidgetSwitcher_AgreeState_ActiveWidgetIndex"
+locals (2) for 000002235102fd70:
+	0	self	1	17
+	1	accepted	1	17
+upvalues (0) for 000002235102fd70:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:287,302> (34 instructions at 000002235102ffb0)
+1 param, 7 slots, 2 upvalues, 1 local, 16 constants, 1 function
+	1	[288]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[288]	GETFIELD 	1 1 1	; "UIManager"
+	3	[288]	EQK      	1 2 1	; nil
+	4	[288]	JMP      	4	; to 9
+	5	[288]	GETTABUP 	1 0 0	; _ENV "_SP"
+	6	[288]	GETFIELD 	1 1 3	; "MultiLanguageManager"
+	7	[288]	EQK      	1 2 0	; nil
+	8	[288]	JMP      	1	; to 10
+	9	[289]	RETURN0  	
+	10	[292]	GETTABUP 	1 0 0	; _ENV "_SP"
+	11	[292]	GETFIELD 	1 1 1	; "UIManager"
+	12	[292]	SELF     	1 1 4k	; "ShowCommonDialogWidget_Hover"
+	13	[292]	NEWTABLE 	3 4 0	; 0
+	14	[292]	EXTRAARG 	0
+	15	[293]	GETTABUP 	4 0 0	; _ENV "_SP"
+	16	[293]	GETFIELD 	4 4 3	; "MultiLanguageManager"
+	17	[293]	SELF     	4 4 6k	; "TryGetLocalizedText"
+	18	[293]	GETTABUP 	6 1 7	; TextID "DialogTitle"
+	19	[293]	CALL     	4 3 2	; 2 in 1 out
+	20	[293]	SETFIELD 	3 5 4	; "title"
+	21	[294]	GETTABUP 	4 0 0	; _ENV "_SP"
+	22	[294]	GETFIELD 	4 4 3	; "MultiLanguageManager"
+	23	[294]	SELF     	4 4 6k	; "TryGetLocalizedText"
+	24	[294]	GETTABUP 	6 1 9	; TextID "AgreementRequired"
+	25	[294]	CALL     	4 3 2	; 2 in 1 out
+	26	[294]	SETFIELD 	3 8 4	; "content"
+	27	[295]	GETFIELD 	4 0 11	; "OnAgreementRequiredConfirmed"
+	28	[295]	SETFIELD 	3 10 4	; "confirmCallBack"
+	29	[298]	CLOSURE  	4 0	; 00000223510300d0
+	30	[298]	SETFIELD 	3 12 4	; "cancelCallBack"
+	31	[299]	SETFIELD 	3 13 0	; "luaObject"
+	32	[300]	SETFIELD 	3 14 15k	; "isNotShowClose" true
+	33	[292]	CALL     	1 3 1	; 2 in 0 out
+	34	[302]	RETURN0  	
+constants (16) for 000002235102ffb0:
+	0	S	"_SP"
+	1	S	"UIManager"
+	2	N	nil
+	3	S	"MultiLanguageManager"
+	4	S	"ShowCommonDialogWidget_Hover"
+	5	S	"title"
+	6	S	"TryGetLocalizedText"
+	7	S	"DialogTitle"
+	8	S	"content"
+	9	S	"AgreementRequired"
+	10	S	"confirmCallBack"
+	11	S	"OnAgreementRequiredConfirmed"
+	12	S	"cancelCallBack"
+	13	S	"luaObject"
+	14	S	"isNotShowClose"
+	15	B	true
+locals (1) for 000002235102ffb0:
+	0	self	1	35
+upvalues (2) for 000002235102ffb0:
+	0	_ENV	0	0
+	1	TextID	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:296,298> (5 instructions at 00000223510300d0)
+0 params, 2 slots, 1 upvalue, 0 locals, 3 constants, 0 functions
+	1	[297]	GETTABUP 	0 0 0	; _ENV "UE"
+	2	[297]	GETFIELD 	0 0 1	; "UWidgetBlueprintLibrary"
+	3	[297]	GETFIELD 	0 0 2	; "SetFocusToGameViewport"
+	4	[297]	CALL     	0 1 1	; 0 in 0 out
+	5	[298]	RETURN0  	
+constants (3) for 00000223510300d0:
+	0	S	"UE"
+	1	S	"UWidgetBlueprintLibrary"
+	2	S	"SetFocusToGameViewport"
+locals (0) for 00000223510300d0:
+upvalues (1) for 00000223510300d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:304,308> (10 instructions at 000002235102f860)
+1 param, 4 slots, 1 upvalue, 1 local, 5 constants, 0 functions
+	1	[305]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[305]	GETFIELD 	1 1 1	; "UWidgetBlueprintLibrary"
+	3	[305]	GETFIELD 	1 1 2	; "SetFocusToGameViewport"
+	4	[305]	CALL     	1 1 1	; 0 in 0 out
+	5	[306]	SELF     	1 0 3k	; "SetAgreementAccepted"
+	6	[306]	LOADTRUE 	3
+	7	[306]	CALL     	1 3 1	; 2 in 0 out
+	8	[307]	SELF     	1 0 4k	; "OnSubmitCode"
+	9	[307]	CALL     	1 2 1	; 1 in 0 out
+	10	[308]	RETURN0  	
+constants (5) for 000002235102f860:
+	0	S	"UE"
+	1	S	"UWidgetBlueprintLibrary"
+	2	S	"SetFocusToGameViewport"
+	3	S	"SetAgreementAccepted"
+	4	S	"OnSubmitCode"
+locals (1) for 000002235102f860:
+	0	self	1	11
+upvalues (1) for 000002235102f860:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:310,316> (19 instructions at 0000022351030160)
+2 params, 7 slots, 1 upvalue, 2 locals, 6 constants, 0 functions
+	1	[311]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[311]	GETFIELD 	2 2 1	; "UIManager"
+	3	[311]	EQK      	2 2 1	; nil
+	4	[311]	JMP      	4	; to 9
+	5	[311]	GETTABUP 	2 0 0	; _ENV "_SP"
+	6	[311]	GETFIELD 	2 2 3	; "MultiLanguageManager"
+	7	[311]	EQK      	2 2 0	; nil
+	8	[311]	JMP      	1	; to 10
+	9	[312]	RETURN0  	
+	10	[315]	GETTABUP 	2 0 0	; _ENV "_SP"
+	11	[315]	GETFIELD 	2 2 1	; "UIManager"
+	12	[315]	SELF     	2 2 4k	; "ShowToastWidget"
+	13	[315]	GETTABUP 	4 0 0	; _ENV "_SP"
+	14	[315]	GETFIELD 	4 4 3	; "MultiLanguageManager"
+	15	[315]	SELF     	4 4 5k	; "TryGetLocalizedText"
+	16	[315]	MOVE     	6 1
+	17	[315]	CALL     	4 3 0	; 2 in all out
+	18	[315]	CALL     	2 0 1	; all in 0 out
+	19	[316]	RETURN0  	
+constants (6) for 0000022351030160:
+	0	S	"_SP"
+	1	S	"UIManager"
+	2	N	nil
+	3	S	"MultiLanguageManager"
+	4	S	"ShowToastWidget"
+	5	S	"TryGetLocalizedText"
+locals (2) for 0000022351030160:
+	0	self	1	20
+	1	textID	1	20
+upvalues (1) for 0000022351030160:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:318,322> (7 instructions at 000002235102fb30)
+1 param, 3 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[319]	GETFIELD 	1 0 0	; "ParentSubModule"
+	2	[319]	TEST     	1 0
+	3	[319]	JMP      	3	; to 7
+	4	[320]	GETFIELD 	1 0 0	; "ParentSubModule"
+	5	[320]	SELF     	1 1 1k	; "CloseAllPSNBindWidgets"
+	6	[320]	CALL     	1 2 1	; 1 in 0 out
+	7	[322]	RETURN0  	
+constants (2) for 000002235102fb30:
+	0	S	"ParentSubModule"
+	1	S	"CloseAllPSNBindWidgets"
+locals (1) for 000002235102fb30:
+	0	self	1	8
+upvalues (0) for 000002235102fb30:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:324,329> (10 instructions at 000002235102f470)
+1 param, 4 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[325]	SELF     	1 0 0k	; "CancelQrSession"
+	2	[325]	CALL     	1 2 1	; 1 in 0 out
+	3	[326]	GETFIELD 	1 0 1	; "ParentSubModule"
+	4	[326]	TEST     	1 0
+	5	[326]	JMP      	4	; to 10
+	6	[327]	GETFIELD 	1 0 1	; "ParentSubModule"
+	7	[327]	SELF     	1 1 2k	; "OpenPSNBindPage"
+	8	[327]	LOADK    	3 3	; "UMG_PSNBind_LoginMethod"
+	9	[327]	CALL     	1 3 1	; 2 in 0 out
+	10	[329]	RETURN0  	
+constants (4) for 000002235102f470:
+	0	S	"CancelQrSession"
+	1	S	"ParentSubModule"
+	2	S	"OpenPSNBindPage"
+	3	S	"UMG_PSNBind_LoginMethod"
+locals (1) for 000002235102f470:
+	0	self	1	11
+upvalues (0) for 000002235102f470:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:331,339> (25 instructions at 000002235102f8f0)
+1 param, 7 slots, 1 upvalue, 2 locals, 6 constants, 0 functions
+	1	[332]	GETFIELD 	1 0 0	; "WidgetBP"
+	2	[332]	TEST     	1 0
+	3	[332]	JMP      	2	; to 6
+	4	[332]	GETFIELD 	1 0 0	; "WidgetBP"
+	5	[332]	GETFIELD 	1 1 1	; "EditableText_Code"
+	6	[333]	EQK      	1 2 0	; nil
+	7	[333]	JMP      	1	; to 9
+	8	[334]	RETURN0  	
+	9	[336]	GETTABUP 	2 0 3	; _ENV "_SP"
+	10	[336]	GETFIELD 	2 2 4	; "UIManager"
+	11	[336]	TEST     	2 0
+	12	[336]	JMP      	12	; to 25
+	13	[336]	GETTABUP 	2 0 3	; _ENV "_SP"
+	14	[336]	GETFIELD 	2 2 4	; "UIManager"
+	15	[336]	GETFIELD 	2 2 5	; "SwitchFocus"
+	16	[336]	TEST     	2 0
+	17	[336]	JMP      	7	; to 25
+	18	[337]	GETTABUP 	2 0 3	; _ENV "_SP"
+	19	[337]	GETFIELD 	2 2 4	; "UIManager"
+	20	[337]	SELF     	2 2 5k	; "SwitchFocus"
+	21	[337]	MOVE     	4 1
+	22	[337]	LOADTRUE 	5
+	23	[337]	LOADTRUE 	6
+	24	[337]	CALL     	2 5 1	; 4 in 0 out
+	25	[339]	RETURN0  	
+constants (6) for 000002235102f8f0:
+	0	S	"WidgetBP"
+	1	S	"EditableText_Code"
+	2	N	nil
+	3	S	"_SP"
+	4	S	"UIManager"
+	5	S	"SwitchFocus"
+locals (2) for 000002235102f8f0:
+	0	self	1	26
+	1	focusWidget	6	26
+upvalues (1) for 000002235102f8f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:341,363> (48 instructions at 000002235102f500)
+1 param, 9 slots, 4 upvalues, 3 locals, 19 constants, 0 functions
+	1	[342]	GETFIELD 	1 0 0	; "Destroying"
+	2	[342]	TEST     	1 0
+	3	[342]	JMP      	1	; to 5
+	4	[343]	RETURN0  	
+	5	[347]	GETTABUP 	1 0 1	; SendCodeState "UnUsed"
+	6	[348]	GETUPVAL 	2 1	; IsValidEmail
+	7	[348]	GETFIELD 	3 0 2	; "EmailText"
+	8	[348]	CALL     	2 2 2	; 1 in 1 out
+	9	[348]	TEST     	2 0
+	10	[348]	JMP      	11	; to 22
+	11	[349]	GETFIELD 	2 0 3	; "CooldownTimer"
+	12	[349]	EQK      	2 4 1	; nil
+	13	[349]	JMP      	2	; to 16
+	14	[350]	GETTABUP 	1 0 5	; SendCodeState "Cooldown"
+	15	[350]	JMP      	6	; to 22
+	16	[351]	GETFIELD 	2 0 6	; "HasSentCode"
+	17	[351]	TEST     	2 0
+	18	[351]	JMP      	2	; to 21
+	19	[352]	GETTABUP 	1 0 7	; SendCodeState "Resend"
+	20	[352]	JMP      	1	; to 22
+	21	[354]	GETTABUP 	1 0 8	; SendCodeState "SendCode"
+	22	[358]	SELF     	2 0 9k	; "SetWidgetLuaBindingValue"
+	23	[358]	LOADK    	4 10	; "WidgetSwitcher_SendState_ActiveWidgetIndex"
+	24	[358]	MOVE     	5 1
+	25	[358]	CALL     	2 4 1	; 3 in 0 out
+	26	[359]	GETTABUP 	2 0 5	; SendCodeState "Cooldown"
+	27	[359]	EQ       	1 2 0
+	28	[359]	JMP      	19	; to 48
+	29	[360]	GETTABUP 	2 2 11	; _ENV "math"
+	30	[360]	GETFIELD 	2 2 12	; "max"
+	31	[360]	LOADI    	3 0
+	32	[360]	GETTABUP 	4 2 11	; _ENV "math"
+	33	[360]	GETFIELD 	4 4 13	; "ceil"
+	34	[360]	GETTABUP 	5 2 14	; _ENV "tonumber"
+	35	[360]	GETFIELD 	6 0 15	; "CooldownRemainingSec"
+	36	[360]	CALL     	5 2 2	; 1 in 1 out
+	37	[360]	TEST     	5 1
+	38	[360]	JMP      	1	; to 40
+	39	[360]	LOADI    	5 0
+	40	[360]	CALL     	4 2 0	; 1 in all out
+	41	[360]	CALL     	2 0 2	; all in 1 out
+	42	[361]	SELF     	3 0 16k	; "SetWidgetLuaBindingLocalizedText"
+	43	[361]	LOADK    	5 17	; "TextBlock_SendCode_Cooldown_Text"
+	44	[361]	GETTABUP 	6 3 18	; TextID "SendCooldown"
+	45	[361]	LOADNIL  	7 0	; 1 out
+	46	[361]	MOVE     	8 2
+	47	[361]	CALL     	3 6 1	; 5 in 0 out
+	48	[363]	RETURN0  	
+constants (19) for 000002235102f500:
+	0	S	"Destroying"
+	1	S	"UnUsed"
+	2	S	"EmailText"
+	3	S	"CooldownTimer"
+	4	N	nil
+	5	S	"Cooldown"
+	6	S	"HasSentCode"
+	7	S	"Resend"
+	8	S	"SendCode"
+	9	S	"SetWidgetLuaBindingValue"
+	10	S	"WidgetSwitcher_SendState_ActiveWidgetIndex"
+	11	S	"math"
+	12	S	"max"
+	13	S	"ceil"
+	14	S	"tonumber"
+	15	S	"CooldownRemainingSec"
+	16	S	"SetWidgetLuaBindingLocalizedText"
+	17	S	"TextBlock_SendCode_Cooldown_Text"
+	18	S	"SendCooldown"
+locals (3) for 000002235102f500:
+	0	self	1	49
+	1	state	6	49
+	2	seconds	42	48
+upvalues (4) for 000002235102f500:
+	0	SendCodeState	1	5
+	1	IsValidEmail	1	8
+	2	_ENV	0	0
+	3	TextID	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:365,374> (18 instructions at 000002235102f980)
+1 param, 5 slots, 0 upvalues, 1 local, 12 constants, 0 functions
+	1	[366]	SETFIELD 	0 0 1k	; "EmailText" ""
+	2	[367]	SETFIELD 	0 2 1k	; "CodeText" ""
+	3	[368]	SETFIELD 	0 3 4k	; "VerifyingEmail" nil
+	4	[369]	SETFIELD 	0 5 6k	; "HasSentCode" false
+	5	[370]	SELF     	1 0 7k	; "SetWidgetLuaBindingValue"
+	6	[370]	LOADK    	3 8	; "EditableText_Email_Text"
+	7	[370]	LOADK    	4 1	; ""
+	8	[370]	CALL     	1 4 1	; 3 in 0 out
+	9	[371]	SELF     	1 0 7k	; "SetWidgetLuaBindingValue"
+	10	[371]	LOADK    	3 9	; "EditableText_Code_Text"
+	11	[371]	LOADK    	4 1	; ""
+	12	[371]	CALL     	1 4 1	; 3 in 0 out
+	13	[372]	SELF     	1 0 10k	; "SetAgreementAccepted"
+	14	[372]	LOADFALSE	3
+	15	[372]	CALL     	1 3 1	; 2 in 0 out
+	16	[373]	SELF     	1 0 11k	; "RefreshSendCodeState"
+	17	[373]	CALL     	1 2 1	; 1 in 0 out
+	18	[374]	RETURN0  	
+constants (12) for 000002235102f980:
+	0	S	"EmailText"
+	1	S	""
+	2	S	"CodeText"
+	3	S	"VerifyingEmail"
+	4	N	nil
+	5	S	"HasSentCode"
+	6	B	false
+	7	S	"SetWidgetLuaBindingValue"
+	8	S	"EditableText_Email_Text"
+	9	S	"EditableText_Code_Text"
+	10	S	"SetAgreementAccepted"
+	11	S	"RefreshSendCodeState"
+locals (1) for 000002235102f980:
+	0	self	1	19
+upvalues (0) for 000002235102f980:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:376,383> (22 instructions at 00000223510301f0)
+1 param, 6 slots, 2 upvalues, 1 local, 11 constants, 0 functions
+	1	[377]	GETFIELD 	1 0 0	; "EmailInFlight"
+	2	[377]	TEST     	1 1
+	3	[377]	JMP      	8	; to 12
+	4	[377]	GETFIELD 	1 0 1	; "CooldownTimer"
+	5	[377]	EQK      	1 2 0	; nil
+	6	[377]	JMP      	5	; to 12
+	7	[377]	GETUPVAL 	1 0	; IsValidEmail
+	8	[377]	GETFIELD 	2 0 3	; "EmailText"
+	9	[377]	CALL     	1 2 2	; 1 in 1 out
+	10	[377]	TEST     	1 1
+	11	[377]	JMP      	1	; to 13
+	12	[378]	RETURN0  	
+	13	[381]	SETFIELD 	0 0 4k	; "EmailInFlight" true
+	14	[382]	GETTABUP 	1 1 5	; _ENV "UE"
+	15	[382]	GETFIELD 	1 1 6	; "ULoginExtension"
+	16	[382]	GETFIELD 	1 1 7	; "GetCodeByUser"
+	17	[382]	LOADK    	2 8	; "login"
+	18	[382]	LOADK    	3 9	; "email"
+	19	[382]	LOADK    	4 10	; ""
+	20	[382]	GETFIELD 	5 0 3	; "EmailText"
+	21	[382]	CALL     	1 5 1	; 4 in 0 out
+	22	[383]	RETURN0  	
+constants (11) for 00000223510301f0:
+	0	S	"EmailInFlight"
+	1	S	"CooldownTimer"
+	2	N	nil
+	3	S	"EmailText"
+	4	B	true
+	5	S	"UE"
+	6	S	"ULoginExtension"
+	7	S	"GetCodeByUser"
+	8	S	"login"
+	9	S	"email"
+	10	S	""
+locals (1) for 00000223510301f0:
+	0	self	1	23
+upvalues (2) for 00000223510301f0:
+	0	IsValidEmail	1	8
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:385,399> (33 instructions at 0000022351030280)
+7 params, 13 slots, 2 upvalues, 7 locals, 13 constants, 0 functions
+	1	[386]	GETFIELD 	7 0 0	; "EmailInFlight"
+	2	[386]	TEST     	7 1
+	3	[386]	JMP      	1	; to 5
+	4	[387]	RETURN0  	
+	5	[389]	SETFIELD 	0 0 1k	; "EmailInFlight" false
+	6	[390]	EQI      	1 1 0
+	7	[390]	JMP      	7	; to 15
+	8	[392]	SETFIELD 	0 2 3k	; "HasSentCode" true
+	9	[393]	SELF     	7 0 4k	; "StartCooldown"
+	10	[393]	MOVE     	9 5
+	11	[393]	CALL     	7 3 1	; 2 in 0 out
+	12	[394]	SELF     	7 0 5k	; "FocusCodeInput"
+	13	[394]	CALL     	7 2 1	; 1 in 0 out
+	14	[394]	JMP      	18	; to 33
+	15	[396]	GETUPVAL 	7 0	; ShowServerErrorHint
+	16	[396]	MOVE     	8 0
+	17	[396]	MOVE     	9 2
+	18	[396]	CALL     	7 3 1	; 2 in 0 out
+	19	[397]	GETTABUP 	7 1 6	; _ENV "_SP"
+	20	[397]	GETFIELD 	7 7 7	; "Logger"
+	21	[397]	GETFIELD 	7 7 8	; "LogWarn"
+	22	[397]	GETTABUP 	8 1 9	; _ENV "string"
+	23	[397]	GETFIELD 	8 8 10	; "format"
+	24	[397]	LOADK    	9 11	; "[PSNBind.Login] GetCode error states=%s msg=%s"
+	25	[397]	GETTABUP 	10 1 12	; _ENV "tostring"
+	26	[397]	MOVE     	11 1
+	27	[397]	CALL     	10 2 2	; 1 in 1 out
+	28	[397]	GETTABUP 	11 1 12	; _ENV "tostring"
+	29	[397]	MOVE     	12 2
+	30	[397]	CALL     	11 2 0	; 1 in all out
+	31	[397]	CALL     	8 0 0	; all in all out
+	32	[397]	CALL     	7 0 1	; all in 0 out
+	33	[399]	RETURN0  	
+constants (13) for 0000022351030280:
+	0	S	"EmailInFlight"
+	1	B	false
+	2	S	"HasSentCode"
+	3	B	true
+	4	S	"StartCooldown"
+	5	S	"FocusCodeInput"
+	6	S	"_SP"
+	7	S	"Logger"
+	8	S	"LogWarn"
+	9	S	"string"
+	10	S	"format"
+	11	S	"[PSNBind.Login] GetCode error states=%s msg=%s"
+	12	S	"tostring"
+locals (7) for 0000022351030280:
+	0	self	1	34
+	1	states	1	34
+	2	errMsg	1	34
+	3	loginSource	1	34
+	4	channelName	1	34
+	5	coolDownSeconds	1	34
+	6	codeLength	1	34
+upvalues (2) for 0000022351030280:
+	0	ShowServerErrorHint	1	10
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:401,430> (50 instructions at 000002235102f590)
+1 param, 8 slots, 4 upvalues, 2 locals, 17 constants, 0 functions
+	1	[402]	GETFIELD 	1 0 0	; "EmailInFlight"
+	2	[402]	TEST     	1 0
+	3	[402]	JMP      	1	; to 5
+	4	[403]	RETURN0  	
+	5	[407]	GETUPVAL 	1 0	; HasText
+	6	[407]	GETFIELD 	2 0 1	; "EmailText"
+	7	[407]	CALL     	1 2 2	; 1 in 1 out
+	8	[407]	TEST     	1 1
+	9	[407]	JMP      	4	; to 14
+	10	[408]	SELF     	1 0 2k	; "ShowInputHint"
+	11	[408]	GETTABUP 	3 1 3	; TextID "EmptyEmailHint"
+	12	[408]	CALL     	1 3 1	; 2 in 0 out
+	13	[409]	RETURN0  	
+	14	[411]	GETUPVAL 	1 2	; IsValidEmail
+	15	[411]	GETFIELD 	2 0 1	; "EmailText"
+	16	[411]	CALL     	1 2 2	; 1 in 1 out
+	17	[411]	TEST     	1 1
+	18	[411]	JMP      	4	; to 23
+	19	[412]	SELF     	1 0 2k	; "ShowInputHint"
+	20	[412]	GETTABUP 	3 1 4	; TextID "InvalidEmailHint"
+	21	[412]	CALL     	1 3 1	; 2 in 0 out
+	22	[413]	RETURN0  	
+	23	[415]	GETUPVAL 	1 0	; HasText
+	24	[415]	GETFIELD 	2 0 5	; "CodeText"
+	25	[415]	CALL     	1 2 2	; 1 in 1 out
+	26	[415]	TEST     	1 1
+	27	[415]	JMP      	4	; to 32
+	28	[416]	SELF     	1 0 2k	; "ShowInputHint"
+	29	[416]	GETTABUP 	3 1 6	; TextID "EmptyCodeHint"
+	30	[416]	CALL     	1 3 1	; 2 in 0 out
+	31	[417]	RETURN0  	
+	32	[419]	GETFIELD 	1 0 7	; "AgreementAccepted"
+	33	[419]	TEST     	1 1
+	34	[419]	JMP      	3	; to 38
+	35	[420]	SELF     	1 0 8k	; "ShowAgreementRequired"
+	36	[420]	CALL     	1 2 1	; 1 in 0 out
+	37	[421]	RETURN0  	
+	38	[425]	GETFIELD 	1 0 1	; "EmailText"
+	39	[427]	SETFIELD 	0 9 1	; "VerifyingEmail"
+	40	[428]	SETFIELD 	0 0 10k	; "EmailInFlight" true
+	41	[429]	GETTABUP 	2 3 11	; _ENV "UE"
+	42	[429]	GETFIELD 	2 2 12	; "ULoginExtension"
+	43	[429]	GETFIELD 	2 2 13	; "VerifyCodeByUser"
+	44	[429]	LOADK    	3 14	; "login"
+	45	[429]	LOADK    	4 15	; "email"
+	46	[429]	LOADK    	5 16	; ""
+	47	[429]	MOVE     	6 1
+	48	[429]	GETFIELD 	7 0 5	; "CodeText"
+	49	[429]	CALL     	2 6 1	; 5 in 0 out
+	50	[430]	RETURN0  	
+constants (17) for 000002235102f590:
+	0	S	"EmailInFlight"
+	1	S	"EmailText"
+	2	S	"ShowInputHint"
+	3	S	"EmptyEmailHint"
+	4	S	"InvalidEmailHint"
+	5	S	"CodeText"
+	6	S	"EmptyCodeHint"
+	7	S	"AgreementAccepted"
+	8	S	"ShowAgreementRequired"
+	9	S	"VerifyingEmail"
+	10	B	true
+	11	S	"UE"
+	12	S	"ULoginExtension"
+	13	S	"VerifyCodeByUser"
+	14	S	"login"
+	15	S	"email"
+	16	S	""
+locals (2) for 000002235102f590:
+	0	self	1	51
+	1	verifyingEmail	39	51
+upvalues (4) for 000002235102f590:
+	0	HasText	1	7
+	1	TextID	1	2
+	2	IsValidEmail	1	8
+	3	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:432,448> (47 instructions at 000002235102faa0)
+7 params, 14 slots, 2 upvalues, 8 locals, 17 constants, 0 functions
+	1	[433]	GETFIELD 	7 0 0	; "EmailInFlight"
+	2	[433]	TEST     	7 1
+	3	[433]	JMP      	1	; to 5
+	4	[434]	RETURN0  	
+	5	[436]	SETFIELD 	0 0 1k	; "EmailInFlight" false
+	6	[437]	GETFIELD 	7 0 2	; "VerifyingEmail"
+	7	[437]	TEST     	7 1
+	8	[437]	JMP      	1	; to 10
+	9	[437]	GETFIELD 	7 0 3	; "EmailText"
+	10	[438]	SETFIELD 	0 2 4k	; "VerifyingEmail" nil
+	11	[439]	EQI      	1 1 0
+	12	[439]	JMP      	16	; to 29
+	13	[439]	TEST     	6 0
+	14	[439]	JMP      	14	; to 29
+	15	[440]	GETFIELD 	8 0 5	; "ParentSubModule"
+	16	[440]	TEST     	8 0
+	17	[440]	JMP      	29	; to 47
+	18	[442]	GETFIELD 	8 0 5	; "ParentSubModule"
+	19	[442]	SELF     	8 8 6k	; "CompletePSNBind"
+	20	[442]	NEWTABLE 	10 3 0	; 0
+	21	[442]	EXTRAARG 	0
+	22	[442]	SETFIELD 	10 7 5	; "ChannelName"
+	23	[442]	SETFIELD 	10 8 4	; "ChannelUid"
+	24	[442]	SETFIELD 	10 9 6	; "UserInfo"
+	25	[442]	MOVE     	11 7
+	26	[442]	LOADFALSE	12
+	27	[442]	CALL     	8 5 1	; 4 in 0 out
+	28	[443]	JMP      	18	; to 47
+	29	[445]	GETUPVAL 	8 0	; ShowServerErrorHint
+	30	[445]	MOVE     	9 0
+	31	[445]	MOVE     	10 2
+	32	[445]	CALL     	8 3 1	; 2 in 0 out
+	33	[446]	GETTABUP 	8 1 10	; _ENV "_SP"
+	34	[446]	GETFIELD 	8 8 11	; "Logger"
+	35	[446]	GETFIELD 	8 8 12	; "LogWarn"
+	36	[446]	GETTABUP 	9 1 13	; _ENV "string"
+	37	[446]	GETFIELD 	9 9 14	; "format"
+	38	[446]	LOADK    	10 15	; "[PSNBind.Login] VerifyCode error states=%s msg=%s"
+	39	[446]	GETTABUP 	11 1 16	; _ENV "tostring"
+	40	[446]	MOVE     	12 1
+	41	[446]	CALL     	11 2 2	; 1 in 1 out
+	42	[446]	GETTABUP 	12 1 16	; _ENV "tostring"
+	43	[446]	MOVE     	13 2
+	44	[446]	CALL     	12 2 0	; 1 in all out
+	45	[446]	CALL     	9 0 0	; all in all out
+	46	[446]	CALL     	8 0 1	; all in 0 out
+	47	[448]	RETURN0  	
+constants (17) for 000002235102faa0:
+	0	S	"EmailInFlight"
+	1	B	false
+	2	S	"VerifyingEmail"
+	3	S	"EmailText"
+	4	N	nil
+	5	S	"ParentSubModule"
+	6	S	"CompletePSNBind"
+	7	S	"ChannelName"
+	8	S	"ChannelUid"
+	9	S	"UserInfo"
+	10	S	"_SP"
+	11	S	"Logger"
+	12	S	"LogWarn"
+	13	S	"string"
+	14	S	"format"
+	15	S	"[PSNBind.Login] VerifyCode error states=%s msg=%s"
+	16	S	"tostring"
+locals (8) for 000002235102faa0:
+	0	self	1	48
+	1	states	1	48
+	2	errMsg	1	48
+	3	loginSource	1	48
+	4	channelUid	1	48
+	5	channelName	1	48
+	6	userInfo	1	48
+	7	verifyingEmail	10	48
+upvalues (2) for 000002235102faa0:
+	0	ShowServerErrorHint	1	10
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:450,458> (17 instructions at 000002235102f6b0)
+1 param, 3 slots, 1 upvalue, 1 local, 8 constants, 0 functions
+	1	[451]	SELF     	1 0 0k	; "StopQrRetryTimer"
+	2	[451]	CALL     	1 2 1	; 1 in 0 out
+	3	[452]	SELF     	1 0 1k	; "ClearQrTexture"
+	4	[452]	CALL     	1 2 1	; 1 in 0 out
+	5	[453]	SELF     	1 0 2k	; "StopExpireTimer"
+	6	[453]	CALL     	1 2 1	; 1 in 0 out
+	7	[455]	GETFIELD 	1 0 3	; "RequestSeq"
+	8	[455]	ADDI     	1 1 1
+	9	[455]	MMBINI   	1 1 6 0	; __add
+	10	[455]	SETFIELD 	0 3 1	; "RequestSeq"
+	11	[456]	GETFIELD 	1 0 3	; "RequestSeq"
+	12	[456]	SETFIELD 	0 4 1	; "ActiveSeq"
+	13	[457]	GETTABUP 	1 0 5	; _ENV "UE"
+	14	[457]	GETFIELD 	1 1 6	; "ULoginExtension"
+	15	[457]	GETFIELD 	1 1 7	; "GenerateBindQrCode"
+	16	[457]	CALL     	1 1 1	; 0 in 0 out
+	17	[458]	RETURN0  	
+constants (8) for 000002235102f6b0:
+	0	S	"StopQrRetryTimer"
+	1	S	"ClearQrTexture"
+	2	S	"StopExpireTimer"
+	3	S	"RequestSeq"
+	4	S	"ActiveSeq"
+	5	S	"UE"
+	6	S	"ULoginExtension"
+	7	S	"GenerateBindQrCode"
+locals (1) for 000002235102f6b0:
+	0	self	1	18
+upvalues (1) for 000002235102f6b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:460,473> (37 instructions at 0000022351036160)
+4 params, 11 slots, 1 upvalue, 4 locals, 14 constants, 0 functions
+	1	[462]	GETFIELD 	4 0 0	; "ActiveSeq"
+	2	[462]	EQK      	4 1 0	; nil
+	3	[462]	JMP      	1	; to 5
+	4	[463]	RETURN0  	
+	5	[465]	EQI      	1 1 0
+	6	[465]	JMP      	11	; to 18
+	7	[465]	TEST     	2 0
+	8	[465]	JMP      	9	; to 18
+	9	[466]	SETFIELD 	0 2 2	; "QrTexture"
+	10	[467]	SELF     	4 0 3k	; "SetWidgetLuaBindingValue"
+	11	[467]	LOADK    	6 4	; "Image_QRCode_SetBrushFromTexture"
+	12	[467]	MOVE     	7 2
+	13	[467]	CALL     	4 4 1	; 3 in 0 out
+	14	[468]	SELF     	4 0 5k	; "StartExpireTimer"
+	15	[468]	MOVE     	6 3
+	16	[468]	CALL     	4 3 1	; 2 in 0 out
+	17	[468]	JMP      	19	; to 37
+	18	[470]	GETTABUP 	4 0 6	; _ENV "_SP"
+	19	[470]	GETFIELD 	4 4 7	; "Logger"
+	20	[470]	GETFIELD 	4 4 8	; "LogWarn"
+	21	[470]	GETTABUP 	5 0 9	; _ENV "string"
+	22	[470]	GETFIELD 	5 5 10	; "format"
+	23	[470]	LOADK    	6 11	; "[PSNBind.Login] QR generation error state=%s texture=%s expire=%s"
+	24	[470]	GETTABUP 	7 0 12	; _ENV "tostring"
+	25	[470]	MOVE     	8 1
+	26	[470]	CALL     	7 2 2	; 1 in 1 out
+	27	[470]	GETTABUP 	8 0 12	; _ENV "tostring"
+	28	[470]	MOVE     	9 2
+	29	[470]	CALL     	8 2 2	; 1 in 1 out
+	30	[470]	GETTABUP 	9 0 12	; _ENV "tostring"
+	31	[470]	MOVE     	10 3
+	32	[470]	CALL     	9 2 0	; 1 in all out
+	33	[470]	CALL     	5 0 0	; all in all out
+	34	[470]	CALL     	4 0 1	; all in 0 out
+	35	[471]	SELF     	4 0 13k	; "ScheduleQrRetry"
+	36	[471]	CALL     	4 2 1	; 1 in 0 out
+	37	[473]	RETURN0  	
+constants (14) for 0000022351036160:
+	0	S	"ActiveSeq"
+	1	N	nil
+	2	S	"QrTexture"
+	3	S	"SetWidgetLuaBindingValue"
+	4	S	"Image_QRCode_SetBrushFromTexture"
+	5	S	"StartExpireTimer"
+	6	S	"_SP"
+	7	S	"Logger"
+	8	S	"LogWarn"
+	9	S	"string"
+	10	S	"format"
+	11	S	"[PSNBind.Login] QR generation error state=%s texture=%s expire=%s"
+	12	S	"tostring"
+	13	S	"ScheduleQrRetry"
+locals (4) for 0000022351036160:
+	0	self	1	38
+	1	state	1	38
+	2	qrTexture	1	38
+	3	expireSec	1	38
+upvalues (1) for 0000022351036160:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:475,491> (45 instructions at 0000022351036ca0)
+4 params, 10 slots, 2 upvalues, 4 locals, 14 constants, 0 functions
+	1	[476]	GETFIELD 	4 0 0	; "ActiveSeq"
+	2	[476]	EQK      	4 1 0	; nil
+	3	[476]	JMP      	1	; to 5
+	4	[477]	RETURN0  	
+	5	[479]	SELF     	4 0 2k	; "StopExpireTimer"
+	6	[479]	CALL     	4 2 1	; 1 in 0 out
+	7	[480]	EQI      	1 1 0
+	8	[480]	JMP      	7	; to 16
+	9	[480]	TEST     	3 0
+	10	[480]	JMP      	5	; to 16
+	11	[481]	SETFIELD 	0 0 1k	; "ActiveSeq" nil
+	12	[482]	SELF     	4 0 3k	; "ShowQrBindingSuccess"
+	13	[482]	MOVE     	6 3
+	14	[482]	CALL     	4 3 1	; 2 in 0 out
+	15	[482]	JMP      	29	; to 45
+	16	[483]	SELF     	4 0 4k	; "IsQrExpiredState"
+	17	[483]	MOVE     	6 1
+	18	[483]	MOVE     	7 2
+	19	[483]	CALL     	4 4 2	; 3 in 1 out
+	20	[483]	TEST     	4 0
+	21	[483]	JMP      	3	; to 25
+	22	[485]	SELF     	4 0 5k	; "OnQrExpired"
+	23	[485]	CALL     	4 2 1	; 1 in 0 out
+	24	[485]	JMP      	20	; to 45
+	25	[487]	GETUPVAL 	4 0	; ShowServerErrorHint
+	26	[487]	MOVE     	5 0
+	27	[487]	MOVE     	6 2
+	28	[487]	CALL     	4 3 1	; 2 in 0 out
+	29	[488]	GETTABUP 	4 1 6	; _ENV "_SP"
+	30	[488]	GETFIELD 	4 4 7	; "Logger"
+	31	[488]	GETFIELD 	4 4 8	; "LogWarn"
+	32	[488]	GETTABUP 	5 1 9	; _ENV "string"
+	33	[488]	GETFIELD 	5 5 10	; "format"
+	34	[488]	LOADK    	6 11	; "[PSNBind.Login] QR bind error states=%s msg=%s"
+	35	[488]	GETTABUP 	7 1 12	; _ENV "tostring"
+	36	[488]	MOVE     	8 1
+	37	[488]	CALL     	7 2 2	; 1 in 1 out
+	38	[488]	GETTABUP 	8 1 12	; _ENV "tostring"
+	39	[488]	MOVE     	9 2
+	40	[488]	CALL     	8 2 0	; 1 in all out
+	41	[488]	CALL     	5 0 0	; all in all out
+	42	[488]	CALL     	4 0 1	; all in 0 out
+	43	[489]	SELF     	4 0 13k	; "ScheduleQrRetry"
+	44	[489]	CALL     	4 2 1	; 1 in 0 out
+	45	[491]	RETURN0  	
+constants (14) for 0000022351036ca0:
+	0	S	"ActiveSeq"
+	1	N	nil
+	2	S	"StopExpireTimer"
+	3	S	"ShowQrBindingSuccess"
+	4	S	"IsQrExpiredState"
+	5	S	"OnQrExpired"
+	6	S	"_SP"
+	7	S	"Logger"
+	8	S	"LogWarn"
+	9	S	"string"
+	10	S	"format"
+	11	S	"[PSNBind.Login] QR bind error states=%s msg=%s"
+	12	S	"tostring"
+	13	S	"ScheduleQrRetry"
+locals (4) for 0000022351036ca0:
+	0	self	1	46
+	1	states	1	46
+	2	errMsg	1	46
+	3	heLoginInfo	1	46
+upvalues (2) for 0000022351036ca0:
+	0	ShowServerErrorHint	1	10
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:493,500> (28 instructions at 0000022351036550)
+3 params, 8 slots, 2 upvalues, 3 locals, 5 constants, 0 functions
+	1	[494]	GETTABUP 	3 1 0	; _ENV "tonumber"
+	2	[494]	MOVE     	4 1
+	3	[494]	CALL     	3 2 2	; 1 in 1 out
+	4	[494]	GETUPVAL 	4 0	; QrExpiredStates
+	5	[494]	GETTABLE 	3 4 3
+	6	[494]	TEST     	3 0
+	7	[494]	JMP      	2	; to 10
+	8	[495]	LOADTRUE 	3
+	9	[495]	RETURN1  	3
+	10	[498]	GETTABUP 	3 1 0	; _ENV "tonumber"
+	11	[498]	MOVE     	4 1
+	12	[498]	CALL     	3 2 2	; 1 in 1 out
+	13	[498]	EQI      	3 0 0
+	14	[498]	JMP      	10	; to 25
+	15	[499]	GETTABUP 	3 1 1	; _ENV "tostring"
+	16	[499]	MOVE     	4 2
+	17	[499]	CALL     	3 2 2	; 1 in 1 out
+	18	[499]	SELF     	3 3 2k	; "find"
+	19	[499]	LOADK    	5 3	; "token-poll timeout"
+	20	[499]	LOADI    	6 1
+	21	[499]	LOADTRUE 	7
+	22	[499]	CALL     	3 5 2	; 4 in 1 out
+	23	[499]	EQK      	3 4 0	; nil
+	24	[499]	JMP      	1	; to 26
+	25	[499]	LFALSESKIP	3
+	26	[499]	LOADTRUE 	3
+	27	[499]	RETURN1  	3
+	28	[500]	RETURN0  	
+constants (5) for 0000022351036550:
+	0	S	"tonumber"
+	1	S	"tostring"
+	2	S	"find"
+	3	S	"token-poll timeout"
+	4	N	nil
+locals (3) for 0000022351036550:
+	0	self	1	29
+	1	states	1	29
+	2	errMsg	1	29
+upvalues (2) for 0000022351036550:
+	0	QrExpiredStates	1	3
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:502,510> (17 instructions at 00000223510352c0)
+2 params, 7 slots, 0 upvalues, 2 locals, 8 constants, 0 functions
+	1	[503]	SELF     	2 0 0k	; "CancelQrSession"
+	2	[503]	CALL     	2 2 1	; 1 in 0 out
+	3	[504]	GETFIELD 	2 0 1	; "ParentSubModule"
+	4	[504]	TEST     	2 0
+	5	[504]	JMP      	11	; to 17
+	6	[506]	SETFIELD 	0 2 3k	; "bNeedPlayCommonOutAnimation" false
+	7	[507]	GETFIELD 	2 0 1	; "ParentSubModule"
+	8	[507]	SELF     	2 2 4k	; "CloseWidget"
+	9	[507]	GETFIELD 	4 0 5	; "WidgetName"
+	10	[507]	CALL     	2 3 1	; 2 in 0 out
+	11	[508]	GETFIELD 	2 0 1	; "ParentSubModule"
+	12	[508]	SELF     	2 2 6k	; "CompletePSNBind"
+	13	[508]	MOVE     	4 1
+	14	[508]	GETFIELD 	5 1 7	; "ChannelUid"
+	15	[508]	LOADTRUE 	6
+	16	[508]	CALL     	2 5 1	; 4 in 0 out
+	17	[510]	RETURN0  	
+constants (8) for 00000223510352c0:
+	0	S	"CancelQrSession"
+	1	S	"ParentSubModule"
+	2	S	"bNeedPlayCommonOutAnimation"
+	3	B	false
+	4	S	"CloseWidget"
+	5	S	"WidgetName"
+	6	S	"CompletePSNBind"
+	7	S	"ChannelUid"
+locals (2) for 00000223510352c0:
+	0	self	1	18
+	1	heLoginInfo	1	18
+upvalues (0) for 00000223510352c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:512,526> (34 instructions at 0000022351036d30)
+1 param, 5 slots, 2 upvalues, 1 local, 16 constants, 0 functions
+	1	[514]	SETFIELD 	0 0 1k	; "ActiveSeq" nil
+	2	[515]	SELF     	1 0 2k	; "StopExpireTimer"
+	3	[515]	CALL     	1 2 1	; 1 in 0 out
+	4	[516]	SELF     	1 0 3k	; "ClearQrTexture"
+	5	[516]	CALL     	1 2 1	; 1 in 0 out
+	6	[517]	GETFIELD 	1 0 4	; "bIsShow"
+	7	[517]	TEST     	1 0
+	8	[517]	JMP      	3	; to 12
+	9	[517]	GETFIELD 	1 0 5	; "Destroying"
+	10	[517]	TEST     	1 0
+	11	[517]	JMP      	1	; to 13
+	12	[518]	RETURN0  	
+	13	[520]	SELF     	1 0 6k	; "StopQrRetryTimer"
+	14	[520]	CALL     	1 2 1	; 1 in 0 out
+	15	[521]	GETUPVAL 	1 0	; QrRetryDelaySec
+	16	[521]	SETFIELD 	0 7 1	; "QrRetryRemainingSec"
+	17	[522]	GETTABUP 	1 1 9	; _ENV "_SP"
+	18	[522]	GETFIELD 	1 1 10	; "DeclarationUtil"
+	19	[522]	SELF     	1 1 11k	; "LuaTimerEvent"
+	20	[522]	CALL     	1 2 2	; 1 in 1 out
+	21	[522]	SETFIELD 	0 8 1	; "QrRetryTimer"
+	22	[523]	GETFIELD 	1 0 8	; "QrRetryTimer"
+	23	[523]	SELF     	1 1 12k	; "Bind"
+	24	[523]	MOVE     	3 0
+	25	[523]	GETFIELD 	4 0 13	; "OnQrRetryTimerTick"
+	26	[523]	CALL     	1 4 1	; 3 in 0 out
+	27	[524]	GETFIELD 	1 0 8	; "QrRetryTimer"
+	28	[524]	SELF     	1 1 14k	; "Start"
+	29	[524]	LOADTRUE 	3
+	30	[524]	LOADF    	4 1
+	31	[524]	CALL     	1 4 1	; 3 in 0 out
+	32	[525]	SELF     	1 0 15k	; "EnsureCoreTick"
+	33	[525]	CALL     	1 2 1	; 1 in 0 out
+	34	[526]	RETURN0  	
+constants (16) for 0000022351036d30:
+	0	S	"ActiveSeq"
+	1	N	nil
+	2	S	"StopExpireTimer"
+	3	S	"ClearQrTexture"
+	4	S	"bIsShow"
+	5	S	"Destroying"
+	6	S	"StopQrRetryTimer"
+	7	S	"QrRetryRemainingSec"
+	8	S	"QrRetryTimer"
+	9	S	"_SP"
+	10	S	"DeclarationUtil"
+	11	S	"LuaTimerEvent"
+	12	S	"Bind"
+	13	S	"OnQrRetryTimerTick"
+	14	S	"Start"
+	15	S	"EnsureCoreTick"
+locals (1) for 0000022351036d30:
+	0	self	1	35
+upvalues (2) for 0000022351036d30:
+	0	QrRetryDelaySec	1	4
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:528,536> (14 instructions at 0000022351036700)
+1 param, 3 slots, 0 upvalues, 1 local, 7 constants, 0 functions
+	1	[529]	GETFIELD 	1 0 0	; "QrRetryTimer"
+	2	[529]	TEST     	1 0
+	3	[529]	JMP      	7	; to 11
+	4	[530]	GETFIELD 	1 0 0	; "QrRetryTimer"
+	5	[530]	SELF     	1 1 1k	; "UnBind"
+	6	[530]	CALL     	1 2 1	; 1 in 0 out
+	7	[531]	GETFIELD 	1 0 0	; "QrRetryTimer"
+	8	[531]	SELF     	1 1 2k	; "Reset"
+	9	[531]	CALL     	1 2 1	; 1 in 0 out
+	10	[532]	SETFIELD 	0 0 3k	; "QrRetryTimer" nil
+	11	[534]	SETFIELD 	0 4 5k	; "QrRetryRemainingSec" 0
+	12	[535]	SELF     	1 0 6k	; "ReleaseCoreTickIfIdle"
+	13	[535]	CALL     	1 2 1	; 1 in 0 out
+	14	[536]	RETURN0  	
+constants (7) for 0000022351036700:
+	0	S	"QrRetryTimer"
+	1	S	"UnBind"
+	2	S	"Reset"
+	3	N	nil
+	4	S	"QrRetryRemainingSec"
+	5	I	0
+	6	S	"ReleaseCoreTickIfIdle"
+locals (1) for 0000022351036700:
+	0	self	1	15
+upvalues (0) for 0000022351036700:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:538,546> (15 instructions at 0000022351035ce0)
+1 param, 3 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[539]	GETFIELD 	1 0 0	; "QrRetryRemainingSec"
+	2	[539]	ADDI     	1 1 -1
+	3	[539]	MMBINI   	1 1 7 0	; __sub
+	4	[539]	SETFIELD 	0 0 1	; "QrRetryRemainingSec"
+	5	[540]	GETFIELD 	1 0 0	; "QrRetryRemainingSec"
+	6	[540]	LEI      	1 0 0
+	7	[540]	JMP      	7	; to 15
+	8	[541]	SELF     	1 0 1k	; "StopQrRetryTimer"
+	9	[541]	CALL     	1 2 1	; 1 in 0 out
+	10	[542]	GETFIELD 	1 0 2	; "bIsShow"
+	11	[542]	TEST     	1 0
+	12	[542]	JMP      	2	; to 15
+	13	[543]	SELF     	1 0 3k	; "RequestQr"
+	14	[543]	CALL     	1 2 1	; 1 in 0 out
+	15	[546]	RETURN0  	
+constants (4) for 0000022351035ce0:
+	0	S	"QrRetryRemainingSec"
+	1	S	"StopQrRetryTimer"
+	2	S	"bIsShow"
+	3	S	"RequestQr"
+locals (1) for 0000022351035ce0:
+	0	self	1	16
+upvalues (0) for 0000022351035ce0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:548,553> (9 instructions at 0000022351036ee0)
+1 param, 5 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[549]	SETFIELD 	0 0 1k	; "QrTexture" nil
+	2	[550]	GETFIELD 	1 0 2	; "Destroying"
+	3	[550]	TEST     	1 1
+	4	[550]	JMP      	4	; to 9
+	5	[551]	SELF     	1 0 3k	; "SetWidgetLuaBindingValue"
+	6	[551]	LOADK    	3 4	; "Image_QRCode_SetBrushFromTexture"
+	7	[551]	LOADNIL  	4 0	; 1 out
+	8	[551]	CALL     	1 4 1	; 3 in 0 out
+	9	[553]	RETURN0  	
+constants (5) for 0000022351036ee0:
+	0	S	"QrTexture"
+	1	N	nil
+	2	S	"Destroying"
+	3	S	"SetWidgetLuaBindingValue"
+	4	S	"Image_QRCode_SetBrushFromTexture"
+locals (1) for 0000022351036ee0:
+	0	self	1	10
+upvalues (0) for 0000022351036ee0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:555,560> (8 instructions at 00000223510365e0)
+1 param, 3 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[556]	SETFIELD 	0 0 1k	; "ActiveSeq" nil
+	2	[557]	SELF     	1 0 2k	; "StopExpireTimer"
+	3	[557]	CALL     	1 2 1	; 1 in 0 out
+	4	[558]	SELF     	1 0 3k	; "StopQrRetryTimer"
+	5	[558]	CALL     	1 2 1	; 1 in 0 out
+	6	[559]	SELF     	1 0 4k	; "ClearQrTexture"
+	7	[559]	CALL     	1 2 1	; 1 in 0 out
+	8	[560]	RETURN0  	
+constants (5) for 00000223510365e0:
+	0	S	"ActiveSeq"
+	1	N	nil
+	2	S	"StopExpireTimer"
+	3	S	"StopQrRetryTimer"
+	4	S	"ClearQrTexture"
+locals (1) for 00000223510365e0:
+	0	self	1	9
+upvalues (0) for 00000223510365e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:562,569> (11 instructions at 0000022351036310)
+1 param, 3 slots, 0 upvalues, 1 local, 6 constants, 0 functions
+	1	[563]	SETFIELD 	0 0 1k	; "ActiveSeq" nil
+	2	[564]	SELF     	1 0 2k	; "StopExpireTimer"
+	3	[564]	CALL     	1 2 1	; 1 in 0 out
+	4	[565]	SELF     	1 0 3k	; "ClearQrTexture"
+	5	[565]	CALL     	1 2 1	; 1 in 0 out
+	6	[566]	GETFIELD 	1 0 4	; "bIsShow"
+	7	[566]	TEST     	1 0
+	8	[566]	JMP      	2	; to 11
+	9	[567]	SELF     	1 0 5k	; "RequestQr"
+	10	[567]	CALL     	1 2 1	; 1 in 0 out
+	11	[569]	RETURN0  	
+constants (6) for 0000022351036310:
+	0	S	"ActiveSeq"
+	1	N	nil
+	2	S	"StopExpireTimer"
+	3	S	"ClearQrTexture"
+	4	S	"bIsShow"
+	5	S	"RequestQr"
+locals (1) for 0000022351036310:
+	0	self	1	12
+upvalues (0) for 0000022351036310:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:571,582> (33 instructions at 0000022351035e00)
+2 params, 6 slots, 1 upvalue, 2 locals, 12 constants, 0 functions
+	1	[572]	SELF     	2 0 0k	; "StopCooldown"
+	2	[572]	CALL     	2 2 1	; 1 in 0 out
+	3	[573]	GETTABUP 	2 0 2	; _ENV "tonumber"
+	4	[573]	MOVE     	3 1
+	5	[573]	CALL     	2 2 2	; 1 in 1 out
+	6	[573]	TEST     	2 1
+	7	[573]	JMP      	1	; to 9
+	8	[573]	LOADI    	2 0
+	9	[573]	SETFIELD 	0 1 2	; "CooldownRemainingSec"
+	10	[574]	GETFIELD 	2 0 1	; "CooldownRemainingSec"
+	11	[574]	LEI      	2 0 0
+	12	[574]	JMP      	1	; to 14
+	13	[575]	RETURN0  	
+	14	[577]	GETTABUP 	2 0 4	; _ENV "_SP"
+	15	[577]	GETFIELD 	2 2 5	; "DeclarationUtil"
+	16	[577]	SELF     	2 2 6k	; "LuaTimerEvent"
+	17	[577]	CALL     	2 2 2	; 1 in 1 out
+	18	[577]	SETFIELD 	0 3 2	; "CooldownTimer"
+	19	[578]	GETFIELD 	2 0 3	; "CooldownTimer"
+	20	[578]	SELF     	2 2 7k	; "Bind"
+	21	[578]	MOVE     	4 0
+	22	[578]	GETFIELD 	5 0 8	; "OnCooldownTimerTick"
+	23	[578]	CALL     	2 4 1	; 3 in 0 out
+	24	[579]	GETFIELD 	2 0 3	; "CooldownTimer"
+	25	[579]	SELF     	2 2 9k	; "Start"
+	26	[579]	LOADTRUE 	4
+	27	[579]	LOADF    	5 1
+	28	[579]	CALL     	2 4 1	; 3 in 0 out
+	29	[580]	SELF     	2 0 10k	; "RefreshSendCodeState"
+	30	[580]	CALL     	2 2 1	; 1 in 0 out
+	31	[581]	SELF     	2 0 11k	; "EnsureCoreTick"
+	32	[581]	CALL     	2 2 1	; 1 in 0 out
+	33	[582]	RETURN0  	
+constants (12) for 0000022351035e00:
+	0	S	"StopCooldown"
+	1	S	"CooldownRemainingSec"
+	2	S	"tonumber"
+	3	S	"CooldownTimer"
+	4	S	"_SP"
+	5	S	"DeclarationUtil"
+	6	S	"LuaTimerEvent"
+	7	S	"Bind"
+	8	S	"OnCooldownTimerTick"
+	9	S	"Start"
+	10	S	"RefreshSendCodeState"
+	11	S	"EnsureCoreTick"
+locals (2) for 0000022351035e00:
+	0	self	1	34
+	1	seconds	1	34
+upvalues (1) for 0000022351035e00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:584,593> (16 instructions at 00000223510361f0)
+1 param, 3 slots, 0 upvalues, 1 local, 8 constants, 0 functions
+	1	[585]	GETFIELD 	1 0 0	; "CooldownTimer"
+	2	[585]	TEST     	1 0
+	3	[585]	JMP      	7	; to 11
+	4	[586]	GETFIELD 	1 0 0	; "CooldownTimer"
+	5	[586]	SELF     	1 1 1k	; "UnBind"
+	6	[586]	CALL     	1 2 1	; 1 in 0 out
+	7	[587]	GETFIELD 	1 0 0	; "CooldownTimer"
+	8	[587]	SELF     	1 1 2k	; "Reset"
+	9	[587]	CALL     	1 2 1	; 1 in 0 out
+	10	[588]	SETFIELD 	0 0 3k	; "CooldownTimer" nil
+	11	[590]	SETFIELD 	0 4 5k	; "CooldownRemainingSec" 0
+	12	[591]	SELF     	1 0 6k	; "RefreshSendCodeState"
+	13	[591]	CALL     	1 2 1	; 1 in 0 out
+	14	[592]	SELF     	1 0 7k	; "ReleaseCoreTickIfIdle"
+	15	[592]	CALL     	1 2 1	; 1 in 0 out
+	16	[593]	RETURN0  	
+constants (8) for 00000223510361f0:
+	0	S	"CooldownTimer"
+	1	S	"UnBind"
+	2	S	"Reset"
+	3	N	nil
+	4	S	"CooldownRemainingSec"
+	5	I	0
+	6	S	"RefreshSendCodeState"
+	7	S	"ReleaseCoreTickIfIdle"
+locals (1) for 00000223510361f0:
+	0	self	1	17
+upvalues (0) for 00000223510361f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:595,602> (13 instructions at 0000022351036a60)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[596]	GETFIELD 	1 0 0	; "CooldownRemainingSec"
+	2	[596]	ADDI     	1 1 -1
+	3	[596]	MMBINI   	1 1 7 0	; __sub
+	4	[596]	SETFIELD 	0 0 1	; "CooldownRemainingSec"
+	5	[597]	GETFIELD 	1 0 0	; "CooldownRemainingSec"
+	6	[597]	LEI      	1 0 0
+	7	[597]	JMP      	3	; to 11
+	8	[598]	SELF     	1 0 1k	; "StopCooldown"
+	9	[598]	CALL     	1 2 1	; 1 in 0 out
+	10	[598]	JMP      	2	; to 13
+	11	[600]	SELF     	1 0 2k	; "RefreshSendCodeState"
+	12	[600]	CALL     	1 2 1	; 1 in 0 out
+	13	[602]	RETURN0  	
+constants (3) for 0000022351036a60:
+	0	S	"CooldownRemainingSec"
+	1	S	"StopCooldown"
+	2	S	"RefreshSendCodeState"
+locals (1) for 0000022351036a60:
+	0	self	1	14
+upvalues (0) for 0000022351036a60:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:604,616> (33 instructions at 0000022351035f20)
+2 params, 6 slots, 1 upvalue, 2 locals, 12 constants, 0 functions
+	1	[605]	SELF     	2 0 0k	; "StopExpireTimer"
+	2	[605]	CALL     	2 2 1	; 1 in 0 out
+	3	[606]	GETTABUP 	2 0 2	; _ENV "tonumber"
+	4	[606]	MOVE     	3 1
+	5	[606]	CALL     	2 2 2	; 1 in 1 out
+	6	[606]	TEST     	2 1
+	7	[606]	JMP      	1	; to 9
+	8	[606]	LOADI    	2 0
+	9	[606]	SETFIELD 	0 1 2	; "RemainingSec"
+	10	[607]	GETFIELD 	2 0 1	; "RemainingSec"
+	11	[607]	LEI      	2 0 0
+	12	[607]	JMP      	3	; to 16
+	13	[609]	SELF     	2 0 3k	; "OnQrExpired"
+	14	[609]	CALL     	2 2 1	; 1 in 0 out
+	15	[610]	RETURN0  	
+	16	[612]	GETTABUP 	2 0 5	; _ENV "_SP"
+	17	[612]	GETFIELD 	2 2 6	; "DeclarationUtil"
+	18	[612]	SELF     	2 2 7k	; "LuaTimerEvent"
+	19	[612]	CALL     	2 2 2	; 1 in 1 out
+	20	[612]	SETFIELD 	0 4 2	; "ExpireTimer"
+	21	[613]	GETFIELD 	2 0 4	; "ExpireTimer"
+	22	[613]	SELF     	2 2 8k	; "Bind"
+	23	[613]	MOVE     	4 0
+	24	[613]	GETFIELD 	5 0 9	; "OnExpireTimerTick"
+	25	[613]	CALL     	2 4 1	; 3 in 0 out
+	26	[614]	GETFIELD 	2 0 4	; "ExpireTimer"
+	27	[614]	SELF     	2 2 10k	; "Start"
+	28	[614]	LOADTRUE 	4
+	29	[614]	LOADF    	5 1
+	30	[614]	CALL     	2 4 1	; 3 in 0 out
+	31	[615]	SELF     	2 0 11k	; "EnsureCoreTick"
+	32	[615]	CALL     	2 2 1	; 1 in 0 out
+	33	[616]	RETURN0  	
+constants (12) for 0000022351035f20:
+	0	S	"StopExpireTimer"
+	1	S	"RemainingSec"
+	2	S	"tonumber"
+	3	S	"OnQrExpired"
+	4	S	"ExpireTimer"
+	5	S	"_SP"
+	6	S	"DeclarationUtil"
+	7	S	"LuaTimerEvent"
+	8	S	"Bind"
+	9	S	"OnExpireTimerTick"
+	10	S	"Start"
+	11	S	"EnsureCoreTick"
+locals (2) for 0000022351035f20:
+	0	self	1	34
+	1	seconds	1	34
+upvalues (1) for 0000022351035f20:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:618,626> (14 instructions at 0000022351035080)
+1 param, 3 slots, 0 upvalues, 1 local, 7 constants, 0 functions
+	1	[619]	GETFIELD 	1 0 0	; "ExpireTimer"
+	2	[619]	TEST     	1 0
+	3	[619]	JMP      	7	; to 11
+	4	[620]	GETFIELD 	1 0 0	; "ExpireTimer"
+	5	[620]	SELF     	1 1 1k	; "UnBind"
+	6	[620]	CALL     	1 2 1	; 1 in 0 out
+	7	[621]	GETFIELD 	1 0 0	; "ExpireTimer"
+	8	[621]	SELF     	1 1 2k	; "Reset"
+	9	[621]	CALL     	1 2 1	; 1 in 0 out
+	10	[622]	SETFIELD 	0 0 3k	; "ExpireTimer" nil
+	11	[624]	SETFIELD 	0 4 5k	; "RemainingSec" 0
+	12	[625]	SELF     	1 0 6k	; "ReleaseCoreTickIfIdle"
+	13	[625]	CALL     	1 2 1	; 1 in 0 out
+	14	[626]	RETURN0  	
+constants (7) for 0000022351035080:
+	0	S	"ExpireTimer"
+	1	S	"UnBind"
+	2	S	"Reset"
+	3	N	nil
+	4	S	"RemainingSec"
+	5	I	0
+	6	S	"ReleaseCoreTickIfIdle"
+locals (1) for 0000022351035080:
+	0	self	1	15
+upvalues (0) for 0000022351035080:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:628,633> (10 instructions at 00000223510353e0)
+1 param, 3 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[629]	GETFIELD 	1 0 0	; "RemainingSec"
+	2	[629]	ADDI     	1 1 -1
+	3	[629]	MMBINI   	1 1 7 0	; __sub
+	4	[629]	SETFIELD 	0 0 1	; "RemainingSec"
+	5	[630]	GETFIELD 	1 0 0	; "RemainingSec"
+	6	[630]	LEI      	1 0 0
+	7	[630]	JMP      	2	; to 10
+	8	[631]	SELF     	1 0 1k	; "OnQrExpired"
+	9	[631]	CALL     	1 2 1	; 1 in 0 out
+	10	[633]	RETURN0  	
+constants (2) for 00000223510353e0:
+	0	S	"RemainingSec"
+	1	S	"OnQrExpired"
+locals (1) for 00000223510353e0:
+	0	self	1	11
+upvalues (0) for 00000223510353e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:635,644> (22 instructions at 0000022351036dc0)
+1 param, 5 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[636]	GETFIELD 	1 0 0	; "CoreTickHandle"
+	2	[636]	EQK      	1 1 1	; nil
+	3	[636]	JMP      	1	; to 5
+	4	[637]	RETURN0  	
+	5	[639]	GETTABUP 	1 0 2	; _ENV "_SP"
+	6	[639]	GETFIELD 	1 1 3	; "LuaCoreTicker"
+	7	[639]	EQK      	1 1 0	; nil
+	8	[639]	JMP      	6	; to 15
+	9	[640]	GETTABUP 	1 0 2	; _ENV "_SP"
+	10	[640]	GETFIELD 	1 1 4	; "Logger"
+	11	[640]	GETFIELD 	1 1 5	; "LogError"
+	12	[640]	LOADK    	2 6	; "[PSNBind.Login] LuaCoreTicker is nil"
+	13	[640]	CALL     	1 2 1	; 1 in 0 out
+	14	[641]	RETURN0  	
+	15	[643]	GETTABUP 	1 0 2	; _ENV "_SP"
+	16	[643]	GETFIELD 	1 1 3	; "LuaCoreTicker"
+	17	[643]	SELF     	1 1 7k	; "RegisterLuaCoreTick"
+	18	[643]	MOVE     	3 0
+	19	[643]	GETFIELD 	4 0 8	; "OnCoreTick"
+	20	[643]	CALL     	1 4 2	; 3 in 1 out
+	21	[643]	SETFIELD 	0 0 1	; "CoreTickHandle"
+	22	[644]	RETURN0  	
+constants (9) for 0000022351036dc0:
+	0	S	"CoreTickHandle"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"LuaCoreTicker"
+	4	S	"Logger"
+	5	S	"LogError"
+	6	S	"[PSNBind.Login] LuaCoreTicker is nil"
+	7	S	"RegisterLuaCoreTick"
+	8	S	"OnCoreTick"
+locals (1) for 0000022351036dc0:
+	0	self	1	23
+upvalues (1) for 0000022351036dc0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:646,657> (24 instructions at 0000022351035860)
+1 param, 4 slots, 1 upvalue, 1 local, 8 constants, 0 functions
+	1	[647]	GETFIELD 	1 0 0	; "CoreTickHandle"
+	2	[647]	EQK      	1 1 1	; nil
+	3	[647]	JMP      	9	; to 13
+	4	[648]	GETFIELD 	1 0 2	; "CooldownTimer"
+	5	[648]	EQK      	1 1 0	; nil
+	6	[648]	JMP      	6	; to 13
+	7	[649]	GETFIELD 	1 0 3	; "ExpireTimer"
+	8	[649]	EQK      	1 1 0	; nil
+	9	[649]	JMP      	3	; to 13
+	10	[650]	GETFIELD 	1 0 4	; "QrRetryTimer"
+	11	[650]	EQK      	1 1 1	; nil
+	12	[650]	JMP      	1	; to 14
+	13	[651]	RETURN0  	
+	14	[653]	GETTABUP 	1 0 5	; _ENV "_SP"
+	15	[653]	GETFIELD 	1 1 6	; "LuaCoreTicker"
+	16	[653]	TEST     	1 0
+	17	[653]	JMP      	5	; to 23
+	18	[654]	GETTABUP 	1 0 5	; _ENV "_SP"
+	19	[654]	GETFIELD 	1 1 6	; "LuaCoreTicker"
+	20	[654]	SELF     	1 1 7k	; "UnRegisterLuaCoreTick"
+	21	[654]	GETFIELD 	3 0 0	; "CoreTickHandle"
+	22	[654]	CALL     	1 3 1	; 2 in 0 out
+	23	[656]	SETFIELD 	0 0 1k	; "CoreTickHandle" nil
+	24	[657]	RETURN0  	
+constants (8) for 0000022351035860:
+	0	S	"CoreTickHandle"
+	1	N	nil
+	2	S	"CooldownTimer"
+	3	S	"ExpireTimer"
+	4	S	"QrRetryTimer"
+	5	S	"_SP"
+	6	S	"LuaCoreTicker"
+	7	S	"UnRegisterLuaCoreTick"
+locals (1) for 0000022351035860:
+	0	self	1	25
+upvalues (1) for 0000022351035860:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\Controller\c_UMG_PSNBind_Login.lua:659,670> (24 instructions at 0000022351035aa0)
+2 params, 5 slots, 0 upvalues, 2 locals, 5 constants, 0 functions
+	1	[660]	GETFIELD 	2 0 0	; "CooldownTimer"
+	2	[660]	TEST     	2 0
+	3	[660]	JMP      	4	; to 8
+	4	[661]	GETFIELD 	2 0 0	; "CooldownTimer"
+	5	[661]	SELF     	2 2 1k	; "TickEvent"
+	6	[661]	MOVE     	4 1
+	7	[661]	CALL     	2 3 1	; 2 in 0 out
+	8	[663]	GETFIELD 	2 0 2	; "ExpireTimer"
+	9	[663]	TEST     	2 0
+	10	[663]	JMP      	4	; to 15
+	11	[664]	GETFIELD 	2 0 2	; "ExpireTimer"
+	12	[664]	SELF     	2 2 1k	; "TickEvent"
+	13	[664]	MOVE     	4 1
+	14	[664]	CALL     	2 3 1	; 2 in 0 out
+	15	[666]	GETFIELD 	2 0 3	; "QrRetryTimer"
+	16	[666]	TEST     	2 0
+	17	[666]	JMP      	4	; to 22
+	18	[667]	GETFIELD 	2 0 3	; "QrRetryTimer"
+	19	[667]	SELF     	2 2 1k	; "TickEvent"
+	20	[667]	MOVE     	4 1
+	21	[667]	CALL     	2 3 1	; 2 in 0 out
+	22	[669]	SELF     	2 0 4k	; "ReleaseCoreTickIfIdle"
+	23	[669]	CALL     	2 2 1	; 1 in 0 out
+	24	[670]	RETURN0  	
+constants (5) for 0000022351035aa0:
+	0	S	"CooldownTimer"
+	1	S	"TickEvent"
+	2	S	"ExpireTimer"
+	3	S	"QrRetryTimer"
+	4	S	"ReleaseCoreTickIfIdle"
+locals (2) for 0000022351035aa0:
+	0	self	1	25
+	1	deltaTime	1	25
+upvalues (0) for 0000022351035aa0:

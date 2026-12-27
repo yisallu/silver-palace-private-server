@@ -1,0 +1,4897 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:0,0> (205 instructions at 0000020abaff6d70)
+0+ params, 3 slots, 1 upvalue, 1 local, 112 constants, 89 functions
+	1	[1]	VARARGPREP	0
+	2	[9]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[9]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[9]	LOADK    	1 2	; "Global/GlobalSystem/NetWorkManager/Mgr/g_NetWorkBaseManager"
+	5	[9]	CALL     	0 2 2	; 1 in 1 out
+	6	[11]	NEWTABLE 	1 3 0	; 0
+	7	[11]	EXTRAARG 	0
+	8	[13]	SETFIELD 	1 4 5k	; "NotLogin" 5
+	9	[14]	SETFIELD 	1 6 7k	; "AccLoginDone" 6
+	10	[15]	SETFIELD 	1 8 9k	; "RoleLoginDone" 7
+	11	[16]	SETFIELD 	1 10 11k	; "Login" 8
+	12	[17]	SETFIELD 	0 3 1	; "LoginType"
+	13	[21]	CLOSURE  	1 0	; 0000020abaff6330
+	14	[19]	SETFIELD 	0 12 1	; "OnConstruct"
+	15	[71]	CLOSURE  	1 1	; 0000020abaff63c0
+	16	[23]	SETFIELD 	0 13 1	; "OnInitialize"
+	17	[96]	CLOSURE  	1 2	; 0000020abafff720
+	18	[73]	SETFIELD 	0 14 1	; "OnUnInitialize"
+	19	[100]	CLOSURE  	1 3	; 0000020abafff990
+	20	[98]	SETFIELD 	0 15 1	; "OnSubCoreTick"
+	21	[113]	CLOSURE  	1 4	; 0000020abafffa20
+	22	[102]	SETFIELD 	0 16 1	; "GetErrorMessage"
+	23	[122]	CLOSURE  	1 5	; 0000020abb000330
+	24	[116]	SETFIELD 	0 17 1	; "ConnectServer"
+	25	[139]	CLOSURE  	1 6	; 0000020abb000880
+	26	[126]	SETFIELD 	0 18 1	; "LogOutRole"
+	27	[152]	CLOSURE  	1 7	; 0000020abb001210
+	28	[141]	SETFIELD 	0 19 1	; "onRoleLoginAndUDPConnect"
+	29	[173]	CLOSURE  	1 8	; 0000020abb000b50
+	30	[154]	SETFIELD 	0 20 1	; "onEstablished_Override"
+	31	[185]	CLOSURE  	1 9	; 0000020abb000d90
+	32	[178]	SETFIELD 	0 21 1	; "CompleteEstablishPending"
+	33	[192]	CLOSURE  	1 10	; 0000020abb000e20
+	34	[188]	SETFIELD 	0 22 1	; "CreateRole"
+	35	[199]	CLOSURE  	1 11	; 0000020abb0010f0
+	36	[195]	SETFIELD 	0 23 1	; "GetMainRoleName"
+	37	[209]	CLOSURE  	1 12	; 0000020abb0006d0
+	38	[204]	SETFIELD 	0 24 1	; "GetFamilyRoleName"
+	39	[225]	CLOSURE  	1 13	; 0000020abb0007f0
+	40	[211]	SETFIELD 	0 25 1	; "LoginRole"
+	41	[248]	CLOSURE  	1 14	; 0000020abb001180
+	42	[227]	SETFIELD 	0 26 1	; "CreateRoleRet"
+	43	[270]	CLOSURE  	1 15	; 0000020abb000760
+	44	[251]	SETFIELD 	0 27 1	; "RoleLoginOutRet"
+	45	[280]	CLOSURE  	1 16	; 0000020abb0012a0
+	46	[272]	SETFIELD 	0 28 1	; "UserBan"
+	47	[303]	CLOSURE  	1 17	; 0000020abb000d00
+	48	[282]	SETFIELD 	0 29 1	; "OnCmdForbidden"
+	49	[321]	CLOSURE  	1 18	; 0000020abb000640
+	50	[305]	SETFIELD 	0 30 1	; "ForceLogOutUIByID"
+	51	[336]	CLOSURE  	1 19	; 0000020abb000be0
+	52	[323]	SETFIELD 	0 31 1	; "AccountBanReminder"
+	53	[343]	CLOSURE  	1 20	; 0000020abb0009a0
+	54	[338]	SETFIELD 	0 32 1	; "OnForceLogOut"
+	55	[381]	CLOSURE  	1 21	; 0000020abb000910
+	56	[346]	SETFIELD 	0 33 1	; "RoleLoginRet"
+	57	[385]	CLOSURE  	1 22	; 0000020abb000a30
+	58	[383]	SETFIELD 	0 34 1	; "NeedInitRoleGenderAndName"
+	59	[404]	CLOSURE  	1 23	; 0000020abb000ac0
+	60	[393]	SETFIELD 	0 35 1	; "UpdateRoleGenderAndName"
+	61	[433]	CLOSURE  	1 24	; 0000020abb001330
+	62	[410]	SETFIELD 	0 36 1	; "UpdateRoleNameInfo"
+	63	[456]	CLOSURE  	1 25	; 0000020abb000eb0
+	64	[439]	SETFIELD 	0 37 1	; "UpdateFamilyRoleNameInfo"
+	65	[465]	CLOSURE  	1 26	; 0000020abb000f40
+	66	[460]	SETFIELD 	0 38 1	; "GetPlayerNameCode"
+	67	[474]	CLOSURE  	1 27	; 0000020abb000fd0
+	68	[469]	SETFIELD 	0 39 1	; "GetPlayerNextRenameTime"
+	69	[484]	CLOSURE  	1 28	; 0000020abb001060
+	70	[479]	SETFIELD 	0 40 1	; "GetPlayerNextFamilyRenameTime"
+	71	[491]	CLOSURE  	1 29	; 0000020abb0013c0
+	72	[487]	SETFIELD 	0 41 1	; "RegisterLoginDoneDelegate"
+	73	[499]	CLOSURE  	1 30	; 0000020abb0005b0
+	74	[495]	SETFIELD 	0 42 1	; "UnRegisterLoginDoneDelegate"
+	75	[507]	CLOSURE  	1 31	; 0000020abb0085b0
+	76	[503]	SETFIELD 	0 43 1	; "RegisterCreateRoleDoneDelegate"
+	77	[514]	CLOSURE  	1 32	; 0000020abb0078c0
+	78	[510]	SETFIELD 	0 44 1	; "UnegisterCreateRoleDoneDelegate"
+	79	[520]	NEWTABLE 	1 4 0	; 0
+	80	[520]	EXTRAARG 	0
+	81	[522]	SETFIELD 	1 46 47k	; "ENM_PLAYER_ATTR_INVALID" 0
+	82	[523]	SETFIELD 	1 48 49k	; "ENM_PLAYER_ATTR_COIN" 1
+	83	[524]	SETFIELD 	1 50 51k	; "ENM_PLAYER_ATTR_SATIETY" 2
+	84	[525]	SETFIELD 	1 52 53k	; "ENM_PLAYER_ATTR_STAMINA_CUR" 3
+	85	[526]	SETFIELD 	1 54 55k	; "ENM_PLAYER_ATTR_STAMINA_FULLTIME" 4
+	86	[527]	SETFIELD 	0 45 1	; "PlayerAttrType"
+	87	[574]	CLOSURE  	1 33	; 0000020abb0087f0
+	88	[529]	SETFIELD 	0 56 1	; "PlayerAttr_OnInitialize"
+	89	[592]	CLOSURE  	1 34	; 0000020abb008370
+	90	[576]	SETFIELD 	0 57 1	; "PlayerAttr_OnUnInitialize"
+	91	[600]	CLOSURE  	1 35	; 0000020abb0089a0
+	92	[595]	SETFIELD 	0 58 1	; "GetSatietyValue"
+	93	[608]	CLOSURE  	1 36	; 0000020abb007e60
+	94	[603]	SETFIELD 	0 59 1	; "GetCoinNum"
+	95	[616]	CLOSURE  	1 37	; 0000020abb008640
+	96	[611]	SETFIELD 	0 60 1	; "GetStaminaCur"
+	97	[624]	CLOSURE  	1 38	; 0000020abb007290
+	98	[619]	SETFIELD 	0 61 1	; "GetStaminaFullTime"
+	99	[631]	CLOSURE  	1 39	; 0000020abb007b90
+	100	[626]	SETFIELD 	0 62 1	; "GetTemporaryLiquidPool"
+	101	[664]	CLOSURE  	1 40	; 0000020abb0077a0
+	102	[641]	SETFIELD 	0 63 1	; "BuildLeaveBattleTemporaryLiquid"
+	103	[677]	CLOSURE  	1 41	; 0000020abb007200
+	104	[667]	SETFIELD 	0 64 1	; "GetWorldLevelCur"
+	105	[687]	CLOSURE  	1 42	; 0000020abb008a30
+	106	[680]	SETFIELD 	0 65 1	; "GetWorldLevelMax"
+	107	[700]	CLOSURE  	1 43	; 0000020abb008010
+	108	[690]	SETFIELD 	0 66 1	; "GetPlayerTeamLevel"
+	109	[710]	CLOSURE  	1 44	; 0000020abb008130
+	110	[708]	SETFIELD 	0 67 1	; "RegisterWorldLevelCurChangeDelegate"
+	111	[716]	CLOSURE  	1 45	; 0000020abb006fc0
+	112	[714]	SETFIELD 	0 68 1	; "UnRegisterWorldLevelCurChangeDelegate"
+	113	[726]	CLOSURE  	1 46	; 0000020abb006ea0
+	114	[724]	SETFIELD 	0 69 1	; "RegisterWorldLevelMaxChangeDelegate"
+	115	[732]	CLOSURE  	1 47	; 0000020abb007d40
+	116	[730]	SETFIELD 	0 70 1	; "UnRegisterWorldLevelMaxChangeDelegate"
+	117	[744]	CLOSURE  	1 48	; 0000020abb008490
+	118	[742]	SETFIELD 	0 71 1	; "RegisterTeamLevelChangeDelegate"
+	119	[750]	CLOSURE  	1 49	; 0000020abb0080a0
+	120	[748]	SETFIELD 	0 72 1	; "UnRegisterTeamLevelChangeDelegate"
+	121	[766]	CLOSURE  	1 50	; 0000020abb007f80
+	122	[764]	SETFIELD 	0 73 1	; "RegisterWorldAndTeamLevelChangeDelegate"
+	123	[770]	LOADK    	1 74	; "UnRegisterWorldAndTeamLevelChangeDelegate"
+	124	[772]	CLOSURE  	2 51	; 0000020abb008250
+	125	[770]	SETTABLE 	0 1 2
+	126	[778]	LOADK    	1 75	; "RegisterWorldAndTeamLevelErrorCodeDelegate"
+	127	[780]	CLOSURE  	2 52	; 0000020abb006f30
+	128	[778]	SETTABLE 	0 1 2
+	129	[784]	LOADK    	1 76	; "UnRegisterWorldAndTeamLevelErrorCodeDelegate"
+	130	[786]	CLOSURE  	2 53	; 0000020abb0082e0
+	131	[784]	SETTABLE 	0 1 2
+	132	[790]	CLOSURE  	1 54	; 0000020abb007050
+	133	[788]	SETFIELD 	0 77 1	; "RegisterSatietyValueChangeDelegate"
+	134	[794]	CLOSURE  	1 55	; 0000020abb007950
+	135	[792]	SETFIELD 	0 78 1	; "RegisterStaminaCurChangeDelegate"
+	136	[798]	CLOSURE  	1 56	; 0000020abb0070e0
+	137	[796]	SETFIELD 	0 79 1	; "RegisterStaminaFullTimeChangeDelegate"
+	138	[800]	LOADK    	1 80	; "RegisterTemporaryLiquidPoolChangeDelegate"
+	139	[802]	CLOSURE  	2 57	; 0000020abb008520
+	140	[800]	SETTABLE 	0 1 2
+	141	[806]	CLOSURE  	1 58	; 0000020abb007170
+	142	[804]	SETFIELD 	0 81 1	; "UnRegisterSatietyValueChangeDelegate"
+	143	[810]	CLOSURE  	1 59	; 0000020abb0086d0
+	144	[808]	SETFIELD 	0 82 1	; "UnRegisterStaminaCurChangeDelegate"
+	145	[814]	CLOSURE  	1 60	; 0000020abb007b00
+	146	[812]	SETFIELD 	0 83 1	; "UnRegisterStaminaFullTimeChangeDelegate"
+	147	[816]	LOADK    	1 84	; "UnRegisterTemporaryLiquidPoolChangeDelegate"
+	148	[818]	CLOSURE  	2 61	; 0000020abb008400
+	149	[816]	SETTABLE 	0 1 2
+	150	[826]	CLOSURE  	1 62	; 0000020abb0073b0
+	151	[821]	SETFIELD 	0 85 1	; "ChangeWorldLevel"
+	152	[835]	CLOSURE  	1 63	; 0000020abb008b50
+	153	[828]	SETFIELD 	0 86 1	; "OnEnterMapRsp"
+	154	[865]	CLOSURE  	1 64	; 0000020abb007680
+	155	[839]	SETFIELD 	0 87 1	; "_UpdateRoleBaseInfo"
+	156	[933]	CLOSURE  	1 65	; 0000020abb008760
+	157	[867]	SETFIELD 	0 88 1	; "OnEnterMapFinishRsp"
+	158	[941]	CLOSURE  	1 66	; 0000020abb007440
+	159	[935]	SETFIELD 	0 89 1	; "OnPlayerATTRUpdateRsp"
+	160	[969]	CLOSURE  	1 67	; 0000020abb008910
+	161	[943]	SETFIELD 	0 90 1	; "GetPlayerAttrValue"
+	162	[1018]	CLOSURE  	1 68	; 0000020abb0075f0
+	163	[971]	SETFIELD 	0 91 1	; "HandlePlayerAttrUpdate"
+	164	[1028]	CLOSURE  	1 69	; 0000020abb007710
+	165	[1020]	SETFIELD 	0 92 1	; "InitMoneyData"
+	166	[1073]	CLOSURE  	1 70	; 0000020abb0079e0
+	167	[1031]	SETFIELD 	0 93 1	; "HandleMoneyDataUpdate"
+	168	[1083]	CLOSURE  	1 71	; 0000020abb007a70
+	169	[1078]	SETFIELD 	0 94 1	; "GetMoneyDelegate"
+	170	[1094]	CLOSURE  	1 72	; 0000020abb008ac0
+	171	[1089]	SETFIELD 	0 95 1	; "GetMoneyAmount"
+	172	[1106]	CLOSURE  	1 73	; 0000020abb006cf0
+	173	[1096]	SETFIELD 	0 96 1	; "OnTemporaryLiquidPoolChangeRsp"
+	174	[1179]	CLOSURE  	1 74	; 0000020abb006d80
+	175	[1108]	SETFIELD 	0 97 1	; "OnPlayerLevelDataRsp"
+	176	[1202]	CLOSURE  	1 75	; 0000020abb007560
+	177	[1183]	SETFIELD 	0 98 1	; "OnChangeWorldLevelRsp"
+	178	[1213]	CLOSURE  	1 76	; 0000020abb007c20
+	179	[1204]	SETFIELD 	0 99 1	; "OnMoneyUpdateRsp"
+	180	[1229]	CLOSURE  	1 77	; 0000020abb007cb0
+	181	[1215]	SETFIELD 	0 100 1	; "_OnAccountInfoQueryRsp"
+	182	[1233]	CLOSURE  	1 78	; 0000020abb007dd0
+	183	[1231]	SETFIELD 	0 101 1	; "GetPlayerInfo"
+	184	[1237]	CLOSURE  	1 79	; 0000020abb007ef0
+	185	[1235]	SETFIELD 	0 102 1	; "GetPlayerUID"
+	186	[1241]	CLOSURE  	1 80	; 0000020abb013470
+	187	[1239]	SETFIELD 	0 103 1	; "SetTargetMapID"
+	188	[1247]	CLOSURE  	1 81	; 0000020abb0132c0
+	189	[1243]	SETFIELD 	0 104 1	; "RegisterSetDirCfgCallBackDelegate"
+	190	[1251]	CLOSURE  	1 82	; 0000020abb0136b0
+	191	[1249]	SETFIELD 	0 105 1	; "UnRegisterSetDirCfgCallBackDelegate"
+	192	[1259]	CLOSURE  	1 83	; 0000020abb012c90
+	193	[1257]	SETFIELD 	0 106 1	; "BeginStuckEscape"
+	194	[1262]	CLOSURE  	1 84	; 0000020abb013f20
+	195	[1260]	SETFIELD 	0 107 1	; "EndStuckEscape"
+	196	[1265]	CLOSURE  	1 85	; 0000020abb013e90
+	197	[1263]	SETFIELD 	0 108 1	; "IsStuckEscape"
+	198	[1279]	CLOSURE  	1 86	; 0000020abb013ce0
+	199	[1270]	SETFIELD 	0 109 1	; "PauseGameAndDisableAllInput"
+	200	[1306]	CLOSURE  	1 87	; 0000020abb013a10
+	201	[1284]	SETFIELD 	0 110 1	; "MinutesToTime"
+	202	[1314]	CLOSURE  	1 88	; 0000020abb013350
+	203	[1308]	SETFIELD 	0 111 1	; "GetTextUseID"
+	204	[1316]	RETURN   	0 2 1	; 1 out
+	205	[1316]	RETURN   	1 1 1	; 0 out
+constants (112) for 0000020abaff6d70:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"Global/GlobalSystem/NetWorkManager/Mgr/g_NetWorkBaseManager"
+	3	S	"LoginType"
+	4	S	"NotLogin"
+	5	I	5
+	6	S	"AccLoginDone"
+	7	I	6
+	8	S	"RoleLoginDone"
+	9	I	7
+	10	S	"Login"
+	11	I	8
+	12	S	"OnConstruct"
+	13	S	"OnInitialize"
+	14	S	"OnUnInitialize"
+	15	S	"OnSubCoreTick"
+	16	S	"GetErrorMessage"
+	17	S	"ConnectServer"
+	18	S	"LogOutRole"
+	19	S	"onRoleLoginAndUDPConnect"
+	20	S	"onEstablished_Override"
+	21	S	"CompleteEstablishPending"
+	22	S	"CreateRole"
+	23	S	"GetMainRoleName"
+	24	S	"GetFamilyRoleName"
+	25	S	"LoginRole"
+	26	S	"CreateRoleRet"
+	27	S	"RoleLoginOutRet"
+	28	S	"UserBan"
+	29	S	"OnCmdForbidden"
+	30	S	"ForceLogOutUIByID"
+	31	S	"AccountBanReminder"
+	32	S	"OnForceLogOut"
+	33	S	"RoleLoginRet"
+	34	S	"NeedInitRoleGenderAndName"
+	35	S	"UpdateRoleGenderAndName"
+	36	S	"UpdateRoleNameInfo"
+	37	S	"UpdateFamilyRoleNameInfo"
+	38	S	"GetPlayerNameCode"
+	39	S	"GetPlayerNextRenameTime"
+	40	S	"GetPlayerNextFamilyRenameTime"
+	41	S	"RegisterLoginDoneDelegate"
+	42	S	"UnRegisterLoginDoneDelegate"
+	43	S	"RegisterCreateRoleDoneDelegate"
+	44	S	"UnegisterCreateRoleDoneDelegate"
+	45	S	"PlayerAttrType"
+	46	S	"ENM_PLAYER_ATTR_INVALID"
+	47	I	0
+	48	S	"ENM_PLAYER_ATTR_COIN"
+	49	I	1
+	50	S	"ENM_PLAYER_ATTR_SATIETY"
+	51	I	2
+	52	S	"ENM_PLAYER_ATTR_STAMINA_CUR"
+	53	I	3
+	54	S	"ENM_PLAYER_ATTR_STAMINA_FULLTIME"
+	55	I	4
+	56	S	"PlayerAttr_OnInitialize"
+	57	S	"PlayerAttr_OnUnInitialize"
+	58	S	"GetSatietyValue"
+	59	S	"GetCoinNum"
+	60	S	"GetStaminaCur"
+	61	S	"GetStaminaFullTime"
+	62	S	"GetTemporaryLiquidPool"
+	63	S	"BuildLeaveBattleTemporaryLiquid"
+	64	S	"GetWorldLevelCur"
+	65	S	"GetWorldLevelMax"
+	66	S	"GetPlayerTeamLevel"
+	67	S	"RegisterWorldLevelCurChangeDelegate"
+	68	S	"UnRegisterWorldLevelCurChangeDelegate"
+	69	S	"RegisterWorldLevelMaxChangeDelegate"
+	70	S	"UnRegisterWorldLevelMaxChangeDelegate"
+	71	S	"RegisterTeamLevelChangeDelegate"
+	72	S	"UnRegisterTeamLevelChangeDelegate"
+	73	S	"RegisterWorldAndTeamLevelChangeDelegate"
+	74	S	"UnRegisterWorldAndTeamLevelChangeDelegate"
+	75	S	"RegisterWorldAndTeamLevelErrorCodeDelegate"
+	76	S	"UnRegisterWorldAndTeamLevelErrorCodeDelegate"
+	77	S	"RegisterSatietyValueChangeDelegate"
+	78	S	"RegisterStaminaCurChangeDelegate"
+	79	S	"RegisterStaminaFullTimeChangeDelegate"
+	80	S	"RegisterTemporaryLiquidPoolChangeDelegate"
+	81	S	"UnRegisterSatietyValueChangeDelegate"
+	82	S	"UnRegisterStaminaCurChangeDelegate"
+	83	S	"UnRegisterStaminaFullTimeChangeDelegate"
+	84	S	"UnRegisterTemporaryLiquidPoolChangeDelegate"
+	85	S	"ChangeWorldLevel"
+	86	S	"OnEnterMapRsp"
+	87	S	"_UpdateRoleBaseInfo"
+	88	S	"OnEnterMapFinishRsp"
+	89	S	"OnPlayerATTRUpdateRsp"
+	90	S	"GetPlayerAttrValue"
+	91	S	"HandlePlayerAttrUpdate"
+	92	S	"InitMoneyData"
+	93	S	"HandleMoneyDataUpdate"
+	94	S	"GetMoneyDelegate"
+	95	S	"GetMoneyAmount"
+	96	S	"OnTemporaryLiquidPoolChangeRsp"
+	97	S	"OnPlayerLevelDataRsp"
+	98	S	"OnChangeWorldLevelRsp"
+	99	S	"OnMoneyUpdateRsp"
+	100	S	"_OnAccountInfoQueryRsp"
+	101	S	"GetPlayerInfo"
+	102	S	"GetPlayerUID"
+	103	S	"SetTargetMapID"
+	104	S	"RegisterSetDirCfgCallBackDelegate"
+	105	S	"UnRegisterSetDirCfgCallBackDelegate"
+	106	S	"BeginStuckEscape"
+	107	S	"EndStuckEscape"
+	108	S	"IsStuckEscape"
+	109	S	"PauseGameAndDisableAllInput"
+	110	S	"MinutesToTime"
+	111	S	"GetTextUseID"
+locals (1) for 0000020abaff6d70:
+	0	NetWorkManager	6	206
+upvalues (1) for 0000020abaff6d70:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:19,21> (6 instructions at 0000020abaff6330)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[20]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[20]	GETFIELD 	1 1 1	; "Logger"
+	3	[20]	GETFIELD 	1 1 2	; "Log"
+	4	[20]	LOADK    	2 3	; "[LoginProcedure] NetWorkManager:OnConstruct"
+	5	[20]	CALL     	1 2 1	; 1 in 0 out
+	6	[21]	RETURN0  	
+constants (4) for 0000020abaff6330:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] NetWorkManager:OnConstruct"
+locals (1) for 0000020abaff6330:
+	0	self	1	7
+upvalues (1) for 0000020abaff6330:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:23,71> (144 instructions at 0000020abaff63c0)
+1 param, 8 slots, 1 upvalue, 3 locals, 64 constants, 2 functions
+	1	[24]	SETFIELD 	0 0 1k	; "profileName" "g_NetWorkManager"
+	2	[27]	GETTABUP 	1 0 2	; _ENV "_SP"
+	3	[27]	GETTABUP 	2 0 4	; _ENV "require"
+	4	[27]	LOADK    	3 5	; "Global/GlobalSystem/NetWorkManager/ProtoMsgId"
+	5	[27]	CALL     	2 2 2	; 1 in 1 out
+	6	[27]	SETFIELD 	1 3 2	; "MsgInfo"
+	7	[28]	GETTABUP 	1 0 2	; _ENV "_SP"
+	8	[28]	GETTABUP 	2 0 4	; _ENV "require"
+	9	[28]	LOADK    	3 7	; "Global/GlobalSystem/NetWorkManager/ProtoCommMacroEnum"
+	10	[28]	CALL     	2 2 2	; 1 in 1 out
+	11	[28]	SETFIELD 	1 6 2	; "MsgEnum"
+	12	[30]	GETTABUP 	1 0 2	; _ENV "_SP"
+	13	[30]	GETFIELD 	1 1 8	; "DataManager"
+	14	[30]	SELF     	1 1 9k	; "CreateReverseLookupTable"
+	15	[30]	GETTABUP 	3 0 2	; _ENV "_SP"
+	16	[30]	GETFIELD 	3 3 6	; "MsgEnum"
+	17	[30]	GETFIELD 	3 3 10	; "EnmTextCode"
+	18	[30]	CALL     	1 3 2	; 2 in 1 out
+	19	[31]	GETTABUP 	2 0 12	; _ENV "setmetatable"
+	20	[31]	NEWTABLE 	3 0 0	; 0
+	21	[31]	EXTRAARG 	0
+	22	[31]	NEWTABLE 	4 3 0	; 0
+	23	[31]	EXTRAARG 	0
+	24	[39]	CLOSURE  	5 0	; 0000020abaff9ba0
+	25	[39]	SETFIELD 	4 13 5	; "__index"
+	26	[40]	CLOSURE  	5 1	; 0000020abaff9c30
+	27	[40]	SETFIELD 	4 14 5	; "__newindex"
+	28	[41]	SETFIELD 	4 15 16k	; "__metatable" false
+	29	[31]	CALL     	2 3 2	; 2 in 1 out
+	30	[42]	SETFIELD 	0 11 2	; "ErrorCodeTable"
+	31	[44]	GETTABUP 	2 0 4	; _ENV "require"
+	32	[44]	LOADK    	3 18	; "Global/GlobalSystem/NetWorkManager/ConnectInfo/ConnectConfig"
+	33	[44]	CALL     	2 2 2	; 1 in 1 out
+	34	[44]	SETFIELD 	0 17 2	; "ConConfig"
+	35	[46]	SELF     	2 0 19k	; "OnInitialize_Internal"
+	36	[46]	CALL     	2 2 1	; 1 in 0 out
+	37	[48]	GETTABUP 	2 0 2	; _ENV "_SP"
+	38	[48]	GETFIELD 	2 2 21	; "LuaCoreTicker"
+	39	[48]	SELF     	2 2 22k	; "RegisterLuaCoreTick_FastTick"
+	40	[48]	MOVE     	4 0
+	41	[48]	GETFIELD 	5 0 23	; "OnSubCoreTick"
+	42	[48]	CALL     	2 4 2	; 3 in 1 out
+	43	[48]	SETFIELD 	0 20 2	; "CoreTickHandle"
+	44	[49]	GETTABUP 	2 0 2	; _ENV "_SP"
+	45	[49]	GETFIELD 	2 2 25	; "DeclarationUtil"
+	46	[49]	GETFIELD 	2 2 26	; "LuaMultiCastDelegate"
+	47	[49]	CALL     	2 1 2	; 0 in 1 out
+	48	[49]	SETFIELD 	0 24 2	; "SetDirCfgCallBack"
+	49	[51]	SETFIELD 	0 27 16k	; "StuckEscape" false
+	50	[54]	SELF     	2 0 29k	; "RegisterNetHandler"
+	51	[54]	GETTABUP 	4 0 2	; _ENV "_SP"
+	52	[54]	GETFIELD 	4 4 3	; "MsgInfo"
+	53	[54]	GETFIELD 	4 4 30	; "MsgType"
+	54	[54]	GETFIELD 	4 4 31	; "SC_RES_CREATE_ROLE"
+	55	[54]	GETFIELD 	4 4 32	; "cmd"
+	56	[54]	MOVE     	5 0
+	57	[54]	GETFIELD 	6 0 33	; "CreateRoleRet"
+	58	[54]	CALL     	2 5 2	; 4 in 1 out
+	59	[54]	SETFIELD 	0 28 2	; "CreateRoleRetID"
+	60	[55]	SELF     	2 0 29k	; "RegisterNetHandler"
+	61	[55]	GETTABUP 	4 0 2	; _ENV "_SP"
+	62	[55]	GETFIELD 	4 4 3	; "MsgInfo"
+	63	[55]	GETFIELD 	4 4 30	; "MsgType"
+	64	[55]	GETFIELD 	4 4 35	; "SC_RES_ROLE_LOGIN"
+	65	[55]	GETFIELD 	4 4 32	; "cmd"
+	66	[55]	MOVE     	5 0
+	67	[55]	GETFIELD 	6 0 36	; "RoleLoginRet"
+	68	[55]	CALL     	2 5 2	; 4 in 1 out
+	69	[55]	SETFIELD 	0 34 2	; "RoleLoginRetID"
+	70	[56]	SELF     	2 0 29k	; "RegisterNetHandler"
+	71	[56]	GETTABUP 	4 0 2	; _ENV "_SP"
+	72	[56]	GETFIELD 	4 4 3	; "MsgInfo"
+	73	[56]	GETFIELD 	4 4 30	; "MsgType"
+	74	[56]	GETFIELD 	4 4 38	; "SC_ROLE_LOGOUT"
+	75	[56]	GETFIELD 	4 4 32	; "cmd"
+	76	[56]	MOVE     	5 0
+	77	[56]	GETFIELD 	6 0 39	; "RoleLoginOutRet"
+	78	[56]	CALL     	2 5 2	; 4 in 1 out
+	79	[56]	SETFIELD 	0 37 2	; "RoleLoginOutReID"
+	80	[58]	GETTABUP 	2 0 2	; _ENV "_SP"
+	81	[58]	GETFIELD 	2 2 41	; "NetWork"
+	82	[58]	SELF     	2 2 29k	; "RegisterNetHandler"
+	83	[58]	GETTABUP 	4 0 2	; _ENV "_SP"
+	84	[58]	GETFIELD 	4 4 3	; "MsgInfo"
+	85	[58]	GETFIELD 	4 4 30	; "MsgType"
+	86	[58]	GETFIELD 	4 4 42	; "SC_BAN_USER_NTF"
+	87	[58]	GETFIELD 	4 4 32	; "cmd"
+	88	[58]	MOVE     	5 0
+	89	[58]	GETFIELD 	6 0 43	; "UserBan"
+	90	[58]	CALL     	2 5 2	; 4 in 1 out
+	91	[58]	SETFIELD 	0 40 2	; "LoginBanID"
+	92	[59]	GETTABUP 	2 0 2	; _ENV "_SP"
+	93	[59]	GETFIELD 	2 2 41	; "NetWork"
+	94	[59]	SELF     	2 2 29k	; "RegisterNetHandler"
+	95	[59]	GETTABUP 	4 0 2	; _ENV "_SP"
+	96	[59]	GETFIELD 	4 4 3	; "MsgInfo"
+	97	[59]	GETFIELD 	4 4 30	; "MsgType"
+	98	[59]	GETFIELD 	4 4 45	; "SC_FORBIDDEN_CMD_RESPONSE"
+	99	[59]	GETFIELD 	4 4 32	; "cmd"
+	100	[59]	MOVE     	5 0
+	101	[59]	GETFIELD 	6 0 46	; "OnCmdForbidden"
+	102	[59]	CALL     	2 5 2	; 4 in 1 out
+	103	[59]	SETFIELD 	0 44 2	; "ForbiddenCmdID"
+	104	[61]	GETTABUP 	2 0 4	; _ENV "require"
+	105	[61]	LOADK    	3 47	; "Global/GlobalSystem/NetWorkManager/ConnectInfo/TypeConfig"
+	106	[61]	CALL     	2 2 2	; 1 in 1 out
+	107	[62]	GETTABUP 	3 0 2	; _ENV "_SP"
+	108	[62]	GETFIELD 	3 3 41	; "NetWork"
+	109	[62]	SELF     	3 3 29k	; "RegisterNetHandler"
+	110	[62]	GETFIELD 	5 2 49	; "ConnectEvent"
+	111	[62]	GETFIELD 	5 5 50	; "Connected"
+	112	[62]	MOVE     	6 0
+	113	[62]	GETFIELD 	7 0 51	; "onConnected"
+	114	[62]	CALL     	3 5 2	; 4 in 1 out
+	115	[62]	SETFIELD 	0 48 3	; "NetConnected"
+	116	[63]	GETTABUP 	3 0 2	; _ENV "_SP"
+	117	[63]	GETFIELD 	3 3 41	; "NetWork"
+	118	[63]	SELF     	3 3 29k	; "RegisterNetHandler"
+	119	[63]	GETFIELD 	5 2 49	; "ConnectEvent"
+	120	[63]	GETFIELD 	5 5 53	; "OnEstablish"
+	121	[63]	MOVE     	6 0
+	122	[63]	GETFIELD 	7 0 54	; "onEstablished_Override"
+	123	[63]	CALL     	3 5 2	; 4 in 1 out
+	124	[63]	SETFIELD 	0 52 3	; "NetOnEstablish"
+	125	[64]	GETTABUP 	3 0 2	; _ENV "_SP"
+	126	[64]	GETFIELD 	3 3 41	; "NetWork"
+	127	[64]	SELF     	3 3 29k	; "RegisterNetHandler"
+	128	[64]	GETFIELD 	5 2 49	; "ConnectEvent"
+	129	[64]	GETFIELD 	5 5 56	; "DisConnected"
+	130	[64]	MOVE     	6 0
+	131	[64]	GETFIELD 	7 0 57	; "onDisConnected"
+	132	[64]	CALL     	3 5 2	; 4 in 1 out
+	133	[64]	SETFIELD 	0 55 3	; "NetDisConnected"
+	134	[66]	GETTABUP 	3 0 2	; _ENV "_SP"
+	135	[66]	GETFIELD 	3 3 25	; "DeclarationUtil"
+	136	[66]	GETFIELD 	3 3 59	; "LuaDelegate"
+	137	[66]	CALL     	3 1 2	; 0 in 1 out
+	138	[66]	SETFIELD 	0 58 3	; "roleLoginCallBack"
+	139	[67]	GETFIELD 	3 0 61	; "LoginType"
+	140	[67]	GETFIELD 	3 3 62	; "NotLogin"
+	141	[67]	SETFIELD 	0 60 3	; "loginState"
+	142	[70]	SELF     	3 0 63k	; "PlayerAttr_OnInitialize"
+	143	[70]	CALL     	3 2 1	; 1 in 0 out
+	144	[71]	RETURN   	3 1 0	; 0 out
+constants (64) for 0000020abaff63c0:
+	0	S	"profileName"
+	1	S	"g_NetWorkManager"
+	2	S	"_SP"
+	3	S	"MsgInfo"
+	4	S	"require"
+	5	S	"Global/GlobalSystem/NetWorkManager/ProtoMsgId"
+	6	S	"MsgEnum"
+	7	S	"Global/GlobalSystem/NetWorkManager/ProtoCommMacroEnum"
+	8	S	"DataManager"
+	9	S	"CreateReverseLookupTable"
+	10	S	"EnmTextCode"
+	11	S	"ErrorCodeTable"
+	12	S	"setmetatable"
+	13	S	"__index"
+	14	S	"__newindex"
+	15	S	"__metatable"
+	16	B	false
+	17	S	"ConConfig"
+	18	S	"Global/GlobalSystem/NetWorkManager/ConnectInfo/ConnectConfig"
+	19	S	"OnInitialize_Internal"
+	20	S	"CoreTickHandle"
+	21	S	"LuaCoreTicker"
+	22	S	"RegisterLuaCoreTick_FastTick"
+	23	S	"OnSubCoreTick"
+	24	S	"SetDirCfgCallBack"
+	25	S	"DeclarationUtil"
+	26	S	"LuaMultiCastDelegate"
+	27	S	"StuckEscape"
+	28	S	"CreateRoleRetID"
+	29	S	"RegisterNetHandler"
+	30	S	"MsgType"
+	31	S	"SC_RES_CREATE_ROLE"
+	32	S	"cmd"
+	33	S	"CreateRoleRet"
+	34	S	"RoleLoginRetID"
+	35	S	"SC_RES_ROLE_LOGIN"
+	36	S	"RoleLoginRet"
+	37	S	"RoleLoginOutReID"
+	38	S	"SC_ROLE_LOGOUT"
+	39	S	"RoleLoginOutRet"
+	40	S	"LoginBanID"
+	41	S	"NetWork"
+	42	S	"SC_BAN_USER_NTF"
+	43	S	"UserBan"
+	44	S	"ForbiddenCmdID"
+	45	S	"SC_FORBIDDEN_CMD_RESPONSE"
+	46	S	"OnCmdForbidden"
+	47	S	"Global/GlobalSystem/NetWorkManager/ConnectInfo/TypeConfig"
+	48	S	"NetConnected"
+	49	S	"ConnectEvent"
+	50	S	"Connected"
+	51	S	"onConnected"
+	52	S	"NetOnEstablish"
+	53	S	"OnEstablish"
+	54	S	"onEstablished_Override"
+	55	S	"NetDisConnected"
+	56	S	"DisConnected"
+	57	S	"onDisConnected"
+	58	S	"roleLoginCallBack"
+	59	S	"LuaDelegate"
+	60	S	"loginState"
+	61	S	"LoginType"
+	62	S	"NotLogin"
+	63	S	"PlayerAttr_OnInitialize"
+locals (3) for 0000020abaff63c0:
+	0	self	1	145
+	1	rawErrorCodeTable	19	145
+	2	TypeConfig	107	145
+upvalues (1) for 0000020abaff63c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:32,39> (15 instructions at 0000020abaff9ba0)
+2 params, 7 slots, 2 upvalues, 3 locals, 5 constants, 0 functions
+	1	[33]	GETUPVAL 	2 0	; rawErrorCodeTable
+	2	[33]	GETTABLE 	2 2 1
+	3	[34]	EQK      	2 0 1	; nil
+	4	[34]	JMP      	2	; to 7
+	5	[35]	RETURN1  	2
+	6	[35]	JMP      	8	; to 15
+	7	[37]	GETTABUP 	3 1 1	; _ENV "string"
+	8	[37]	GETFIELD 	3 3 2	; "format"
+	9	[37]	LOADK    	4 3	; "UnknownErrorCode: %s"
+	10	[37]	GETTABUP 	5 1 4	; _ENV "tostring"
+	11	[37]	MOVE     	6 1
+	12	[37]	CALL     	5 2 0	; 1 in all out
+	13	[37]	TAILCALL 	3 0 0	; -1 in
+	14	[37]	RETURN   	3 0 0	; all out
+	15	[39]	RETURN0  	
+constants (5) for 0000020abaff9ba0:
+	0	N	nil
+	1	S	"string"
+	2	S	"format"
+	3	S	"UnknownErrorCode: %s"
+	4	S	"tostring"
+locals (3) for 0000020abaff9ba0:
+	0	_	1	16
+	1	key	1	16
+	2	value	3	16
+upvalues (2) for 0000020abaff9ba0:
+	0	rawErrorCodeTable	1	1
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:40,40> (1 instruction at 0000020abaff9c30)
+3 params, 3 slots, 0 upvalues, 3 locals, 0 constants, 0 functions
+	1	[40]	RETURN0  	
+constants (0) for 0000020abaff9c30:
+locals (3) for 0000020abaff9c30:
+	0	_	1	2
+	1	key	1	2
+	2	value	1	2
+upvalues (0) for 0000020abaff9c30:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:73,96> (49 instructions at 0000020abafff720)
+1 param, 4 slots, 1 upvalue, 1 local, 16 constants, 0 functions
+	1	[74]	SELF     	1 0 0k	; "UnRegisterNetHandler"
+	2	[74]	GETFIELD 	3 0 1	; "CreateRoleRetID"
+	3	[74]	CALL     	1 3 1	; 2 in 0 out
+	4	[75]	SETFIELD 	0 1 2k	; "CreateRoleRetID" nil
+	5	[76]	SELF     	1 0 0k	; "UnRegisterNetHandler"
+	6	[76]	GETFIELD 	3 0 3	; "RoleLoginRetID"
+	7	[76]	CALL     	1 3 1	; 2 in 0 out
+	8	[77]	SETFIELD 	0 3 2k	; "RoleLoginRetID" nil
+	9	[78]	SELF     	1 0 0k	; "UnRegisterNetHandler"
+	10	[78]	GETFIELD 	3 0 4	; "RoleLoginOutReID"
+	11	[78]	CALL     	1 3 1	; 2 in 0 out
+	12	[79]	SETFIELD 	0 4 2k	; "RoleLoginOutReID" nil
+	13	[80]	SELF     	1 0 0k	; "UnRegisterNetHandler"
+	14	[80]	GETFIELD 	3 0 5	; "LoginBanID"
+	15	[80]	CALL     	1 3 1	; 2 in 0 out
+	16	[81]	SETFIELD 	0 5 2k	; "LoginBanID" nil
+	17	[82]	GETTABUP 	1 0 6	; _ENV "_SP"
+	18	[82]	GETFIELD 	1 1 7	; "NetWork"
+	19	[82]	SELF     	1 1 0k	; "UnRegisterNetHandler"
+	20	[82]	GETFIELD 	3 0 8	; "ForbiddenCmdID"
+	21	[82]	CALL     	1 3 1	; 2 in 0 out
+	22	[83]	SETFIELD 	0 8 2k	; "ForbiddenCmdID" nil
+	23	[85]	GETTABUP 	1 0 6	; _ENV "_SP"
+	24	[85]	GETFIELD 	1 1 7	; "NetWork"
+	25	[85]	SELF     	1 1 0k	; "UnRegisterNetHandler"
+	26	[85]	GETFIELD 	3 0 9	; "NetConnected"
+	27	[85]	CALL     	1 3 1	; 2 in 0 out
+	28	[86]	SETFIELD 	0 9 2k	; "NetConnected" nil
+	29	[87]	GETTABUP 	1 0 6	; _ENV "_SP"
+	30	[87]	GETFIELD 	1 1 7	; "NetWork"
+	31	[87]	SELF     	1 1 0k	; "UnRegisterNetHandler"
+	32	[87]	GETFIELD 	3 0 10	; "NetOnEstablish"
+	33	[87]	CALL     	1 3 1	; 2 in 0 out
+	34	[88]	SETFIELD 	0 10 2k	; "NetOnEstablish" nil
+	35	[89]	GETTABUP 	1 0 6	; _ENV "_SP"
+	36	[89]	GETFIELD 	1 1 7	; "NetWork"
+	37	[89]	SELF     	1 1 0k	; "UnRegisterNetHandler"
+	38	[89]	GETFIELD 	3 0 11	; "NetDisConnected"
+	39	[89]	CALL     	1 3 1	; 2 in 0 out
+	40	[90]	SETFIELD 	0 11 2k	; "NetDisConnected" nil
+	41	[92]	GETTABUP 	1 0 6	; _ENV "_SP"
+	42	[92]	GETFIELD 	1 1 12	; "LuaCoreTicker"
+	43	[92]	SELF     	1 1 13k	; "UnRegisterLuaCoreTick_FastTick"
+	44	[92]	GETFIELD 	3 0 14	; "CoreTickHandle"
+	45	[92]	CALL     	1 3 1	; 2 in 0 out
+	46	[93]	SETFIELD 	0 14 2k	; "CoreTickHandle" nil
+	47	[95]	SELF     	1 0 15k	; "PlayerAttr_OnUnInitialize"
+	48	[95]	CALL     	1 2 1	; 1 in 0 out
+	49	[96]	RETURN0  	
+constants (16) for 0000020abafff720:
+	0	S	"UnRegisterNetHandler"
+	1	S	"CreateRoleRetID"
+	2	N	nil
+	3	S	"RoleLoginRetID"
+	4	S	"RoleLoginOutReID"
+	5	S	"LoginBanID"
+	6	S	"_SP"
+	7	S	"NetWork"
+	8	S	"ForbiddenCmdID"
+	9	S	"NetConnected"
+	10	S	"NetOnEstablish"
+	11	S	"NetDisConnected"
+	12	S	"LuaCoreTicker"
+	13	S	"UnRegisterLuaCoreTick_FastTick"
+	14	S	"CoreTickHandle"
+	15	S	"PlayerAttr_OnUnInitialize"
+locals (1) for 0000020abafff720:
+	0	self	1	50
+upvalues (1) for 0000020abafff720:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:98,100> (4 instructions at 0000020abafff990)
+2 params, 5 slots, 0 upvalues, 2 locals, 1 constant, 0 functions
+	1	[99]	SELF     	2 0 0k	; "OnCoreTick"
+	2	[99]	MOVE     	4 1
+	3	[99]	CALL     	2 3 1	; 2 in 0 out
+	4	[100]	RETURN0  	
+constants (1) for 0000020abafff990:
+	0	S	"OnCoreTick"
+locals (2) for 0000020abafff990:
+	0	self	1	5
+	1	delta	1	5
+upvalues (0) for 0000020abafff990:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:102,113> (21 instructions at 0000020abafffa20)
+2 params, 4 slots, 1 upvalue, 2 locals, 6 constants, 0 functions
+	1	[103]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[103]	MOVE     	3 1
+	3	[103]	CALL     	2 2 2	; 1 in 1 out
+	4	[103]	EQK      	2 1 1	; "number"
+	5	[103]	JMP      	2	; to 8
+	6	[104]	LOADK    	2 2	; "InvalidErrorCode"
+	7	[104]	RETURN1  	2
+	8	[106]	EQK      	1 3 0	; nil
+	9	[106]	JMP      	2	; to 12
+	10	[107]	LOADK    	2 2	; "InvalidErrorCode"
+	11	[107]	RETURN1  	2
+	12	[109]	GETFIELD 	2 0 4	; "ErrorCodeTable"
+	13	[109]	GETTABLE 	2 2 1
+	14	[109]	TEST     	2 1
+	15	[109]	JMP      	2	; to 18
+	16	[110]	LOADK    	2 5	; "UnknownErrorCode"
+	17	[110]	RETURN1  	2
+	18	[112]	GETFIELD 	2 0 4	; "ErrorCodeTable"
+	19	[112]	GETTABLE 	2 2 1
+	20	[112]	RETURN1  	2
+	21	[113]	RETURN0  	
+constants (6) for 0000020abafffa20:
+	0	S	"type"
+	1	S	"number"
+	2	S	"InvalidErrorCode"
+	3	N	nil
+	4	S	"ErrorCodeTable"
+	5	S	"UnknownErrorCode"
+locals (2) for 0000020abafffa20:
+	0	self	1	22
+	1	errorCode	1	22
+upvalues (1) for 0000020abafffa20:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:116,122> (32 instructions at 0000020abb000330)
+2 params, 8 slots, 1 upvalue, 2 locals, 16 constants, 0 functions
+	1	[117]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[117]	GETFIELD 	2 2 1	; "Logger"
+	3	[117]	GETFIELD 	2 2 2	; "Log"
+	4	[117]	LOADK    	3 3	; "[LoginProcedure] NetWorkManager:ConnectServer server: "
+	5	[117]	GETFIELD 	4 1 4	; "addr"
+	6	[117]	GETFIELD 	4 4 5	; "ip"
+	7	[117]	LOADK    	5 6	; ":"
+	8	[117]	GETFIELD 	6 1 4	; "addr"
+	9	[117]	GETFIELD 	6 6 7	; "port"
+	10	[117]	CONCAT   	3 4
+	11	[117]	CALL     	2 2 1	; 1 in 0 out
+	12	[119]	SELF     	2 0 8k	; "Connect"
+	13	[119]	LOADI    	4 1
+	14	[119]	LOADK    	5 9	; "test"
+	15	[119]	GETFIELD 	6 1 4	; "addr"
+	16	[119]	GETFIELD 	6 6 5	; "ip"
+	17	[119]	GETFIELD 	7 1 4	; "addr"
+	18	[119]	GETFIELD 	7 7 7	; "port"
+	19	[119]	CALL     	2 6 1	; 5 in 0 out
+	20	[120]	GETTABUP 	2 0 11	; _ENV "math"
+	21	[120]	GETFIELD 	2 2 12	; "floor"
+	22	[120]	GETTABUP 	3 0 0	; _ENV "_SP"
+	23	[120]	GETFIELD 	3 3 13	; "socket"
+	24	[120]	GETFIELD 	3 3 14	; "gettime"
+	25	[120]	CALL     	3 1 2	; 0 in 1 out
+	26	[120]	MULK     	3 3 15	; 1000
+	27	[120]	MMBINK   	3 15 8 0	; __mul 1000
+	28	[120]	CALL     	2 2 2	; 1 in 1 out
+	29	[120]	SETFIELD 	0 10 2	; "StartConnectTime"
+	30	[121]	LOADTRUE 	2
+	31	[121]	RETURN1  	2
+	32	[122]	RETURN0  	
+constants (16) for 0000020abb000330:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] NetWorkManager:ConnectServer server: "
+	4	S	"addr"
+	5	S	"ip"
+	6	S	":"
+	7	S	"port"
+	8	S	"Connect"
+	9	S	"test"
+	10	S	"StartConnectTime"
+	11	S	"math"
+	12	S	"floor"
+	13	S	"socket"
+	14	S	"gettime"
+	15	I	1000
+locals (2) for 0000020abb000330:
+	0	self	1	33
+	1	serverInfo	1	33
+upvalues (1) for 0000020abb000330:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:126,139> (29 instructions at 0000020abb000880)
+2 params, 8 slots, 1 upvalue, 3 locals, 12 constants, 0 functions
+	1	[127]	GETFIELD 	2 0 0	; "PlayerInfo"
+	2	[127]	EQK      	2 1 1	; nil
+	3	[127]	JMP      	4	; to 8
+	4	[127]	GETFIELD 	2 0 0	; "PlayerInfo"
+	5	[127]	GETFIELD 	2 2 2	; "role_id"
+	6	[127]	EQK      	2 1 0	; nil
+	7	[127]	JMP      	6	; to 14
+	8	[128]	GETTABUP 	2 0 3	; _ENV "_SP"
+	9	[128]	GETFIELD 	2 2 4	; "Logger"
+	10	[128]	GETFIELD 	2 2 5	; "LogWarn"
+	11	[128]	LOADK    	3 6	; "[LoginProcedure] LogOutRole skipped: PlayerInfo or role_id is nil"
+	12	[128]	CALL     	2 2 1	; 1 in 0 out
+	13	[129]	RETURN0  	
+	14	[134]	NEWTABLE 	2 1 0	; 0
+	15	[134]	EXTRAARG 	0
+	16	[135]	GETFIELD 	3 0 0	; "PlayerInfo"
+	17	[135]	GETFIELD 	3 3 2	; "role_id"
+	18	[135]	SETFIELD 	2 2 3	; "role_id"
+	19	[138]	GETTABUP 	3 0 3	; _ENV "_SP"
+	20	[138]	GETFIELD 	3 3 7	; "NetWork"
+	21	[138]	SELF     	3 3 8k	; "SendPak"
+	22	[138]	GETTABUP 	5 0 3	; _ENV "_SP"
+	23	[138]	GETFIELD 	5 5 9	; "MsgInfo"
+	24	[138]	GETFIELD 	5 5 10	; "MsgType"
+	25	[138]	GETFIELD 	5 5 11	; "CS_REQ_ROLE_LOGOUT"
+	26	[138]	MOVE     	6 2
+	27	[138]	MOVE     	7 1
+	28	[138]	CALL     	3 5 1	; 4 in 0 out
+	29	[139]	RETURN0  	
+constants (12) for 0000020abb000880:
+	0	S	"PlayerInfo"
+	1	N	nil
+	2	S	"role_id"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"LogWarn"
+	6	S	"[LoginProcedure] LogOutRole skipped: PlayerInfo or role_id is nil"
+	7	S	"NetWork"
+	8	S	"SendPak"
+	9	S	"MsgInfo"
+	10	S	"MsgType"
+	11	S	"CS_REQ_ROLE_LOGOUT"
+locals (3) for 0000020abb000880:
+	0	self	1	30
+	1	bLockSend	1	30
+	2	body	19	30
+upvalues (1) for 0000020abb000880:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:141,152> (28 instructions at 0000020abb001210)
+1 param, 5 slots, 1 upvalue, 1 local, 16 constants, 0 functions
+	1	[143]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[143]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	3	[143]	SELF     	1 1 2k	; "IsWorldPakMountBlocked"
+	4	[143]	CALL     	1 2 2	; 1 in 1 out
+	5	[143]	TEST     	1 0
+	6	[143]	JMP      	10	; to 17
+	7	[144]	GETTABUP 	1 0 0	; _ENV "_SP"
+	8	[144]	GETFIELD 	1 1 3	; "Logger"
+	9	[144]	GETFIELD 	1 1 4	; "LogError"
+	10	[144]	LOADK    	2 5	; "[LoginProcedure] NetWorkManager:onRoleLoginAndUDPConnect blocked by world pak mount"
+	11	[144]	CALL     	1 2 1	; 1 in 0 out
+	12	[145]	SETFIELD 	0 6 7k	; "roleLoginDoneMsg" nil
+	13	[146]	GETFIELD 	1 0 9	; "LoginType"
+	14	[146]	GETFIELD 	1 1 10	; "NotLogin"
+	15	[146]	SETFIELD 	0 8 1	; "loginState"
+	16	[147]	RETURN0  	
+	17	[150]	SELF     	1 0 11k	; "BroadCastNetMsg"
+	18	[150]	GETFIELD 	3 0 9	; "LoginType"
+	19	[150]	GETFIELD 	3 3 12	; "RoleLoginDone"
+	20	[150]	GETFIELD 	4 0 6	; "roleLoginDoneMsg"
+	21	[150]	CALL     	1 4 1	; 3 in 0 out
+	22	[151]	GETTABUP 	1 0 0	; _ENV "_SP"
+	23	[151]	GETFIELD 	1 1 13	; "GameTimeClockSystem"
+	24	[151]	SELF     	1 1 14k	; "SetTimeZoneOffset"
+	25	[151]	GETFIELD 	3 0 6	; "roleLoginDoneMsg"
+	26	[151]	GETFIELD 	3 3 15	; "time_zone_offset_seconds"
+	27	[151]	CALL     	1 3 1	; 2 in 0 out
+	28	[152]	RETURN0  	
+constants (16) for 0000020abb001210:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"IsWorldPakMountBlocked"
+	3	S	"Logger"
+	4	S	"LogError"
+	5	S	"[LoginProcedure] NetWorkManager:onRoleLoginAndUDPConnect blocked by world pak mount"
+	6	S	"roleLoginDoneMsg"
+	7	N	nil
+	8	S	"loginState"
+	9	S	"LoginType"
+	10	S	"NotLogin"
+	11	S	"BroadCastNetMsg"
+	12	S	"RoleLoginDone"
+	13	S	"GameTimeClockSystem"
+	14	S	"SetTimeZoneOffset"
+	15	S	"time_zone_offset_seconds"
+locals (1) for 0000020abb001210:
+	0	self	1	29
+upvalues (1) for 0000020abb001210:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:154,173> (30 instructions at 0000020abb000b50)
+2 params, 6 slots, 1 upvalue, 2 locals, 16 constants, 0 functions
+	1	[155]	EQK      	1 0 0	; nil
+	2	[155]	JMP      	1	; to 4
+	3	[156]	RETURN0  	
+	4	[159]	SELF     	2 0 1k	; "onEstablished"
+	5	[159]	MOVE     	4 1
+	6	[159]	CALL     	2 3 1	; 2 in 0 out
+	7	[161]	GETFIELD 	2 0 2	; "loginState"
+	8	[161]	GETFIELD 	3 0 3	; "LoginType"
+	9	[161]	GETFIELD 	3 3 4	; "RoleLoginDone"
+	10	[161]	EQ       	2 3 0
+	11	[161]	JMP      	5	; to 17
+	12	[161]	GETFIELD 	2 1 5	; "ConnectType"
+	13	[161]	EQK      	2 6 1	; "ECONNECT_TYPE_TCP"
+	14	[161]	JMP      	2	; to 17
+	15	[162]	SELF     	2 0 7k	; "onRoleLoginAndUDPConnect"
+	16	[162]	CALL     	2 2 1	; 1 in 0 out
+	17	[165]	GETFIELD 	2 0 8	; "StartConnectTime"
+	18	[165]	EQK      	2 0 1	; nil
+	19	[165]	JMP      	10	; to 30
+	20	[167]	GETTABUP 	2 0 9	; _ENV "_SP"
+	21	[167]	GETFIELD 	2 2 10	; "TrackSystem"
+	22	[167]	SELF     	2 2 11k	; "ActiveAppLifecycleTrack"
+	23	[167]	NEWTABLE 	4 2 0	; 0
+	24	[167]	EXTRAARG 	0
+	25	[168]	SETFIELD 	4 12 13k	; "result" 0
+	26	[169]	SETFIELD 	4 14 15k	; "message" ""
+	27	[170]	LOADI    	5 172
+	28	[167]	CALL     	2 4 1	; 3 in 0 out
+	29	[171]	SETFIELD 	0 8 0k	; "StartConnectTime" nil
+	30	[173]	RETURN0  	
+constants (16) for 0000020abb000b50:
+	0	N	nil
+	1	S	"onEstablished"
+	2	S	"loginState"
+	3	S	"LoginType"
+	4	S	"RoleLoginDone"
+	5	S	"ConnectType"
+	6	S	"ECONNECT_TYPE_TCP"
+	7	S	"onRoleLoginAndUDPConnect"
+	8	S	"StartConnectTime"
+	9	S	"_SP"
+	10	S	"TrackSystem"
+	11	S	"ActiveAppLifecycleTrack"
+	12	S	"result"
+	13	I	0
+	14	S	"message"
+	15	S	""
+locals (2) for 0000020abb000b50:
+	0	self	1	31
+	1	info	1	31
+upvalues (1) for 0000020abb000b50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:178,185> (15 instructions at 0000020abb000d90)
+1 param, 3 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[179]	GETFIELD 	1 0 0	; "ConnectObj"
+	2	[179]	EQK      	1 1 0	; nil
+	3	[179]	JMP      	7	; to 11
+	4	[180]	GETTABUP 	1 0 2	; _ENV "_SP"
+	5	[180]	GETFIELD 	1 1 3	; "Logger"
+	6	[180]	GETFIELD 	1 1 4	; "LogWarn"
+	7	[180]	LOADK    	2 5	; "[LoginProcedure] NetWorkManager:CompleteEstablishPending ConnectObj is nil"
+	8	[180]	CALL     	1 2 1	; 1 in 0 out
+	9	[181]	LOADFALSE	1
+	10	[181]	RETURN1  	1
+	11	[184]	GETFIELD 	1 0 0	; "ConnectObj"
+	12	[184]	SELF     	1 1 6k	; "CompleteEstablishPending"
+	13	[184]	TAILCALL 	1 2 0	; 1 in
+	14	[184]	RETURN   	1 0 0	; all out
+	15	[185]	RETURN0  	
+constants (7) for 0000020abb000d90:
+	0	S	"ConnectObj"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[LoginProcedure] NetWorkManager:CompleteEstablishPending ConnectObj is nil"
+	6	S	"CompleteEstablishPending"
+locals (1) for 0000020abb000d90:
+	0	self	1	16
+upvalues (1) for 0000020abb000d90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:188,192> (22 instructions at 0000020abb000e20)
+1 param, 6 slots, 1 upvalue, 2 locals, 13 constants, 0 functions
+	1	[189]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[189]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	3	[189]	SELF     	1 1 2k	; "GetUserId"
+	4	[189]	CALL     	1 2 2	; 1 in 1 out
+	5	[190]	GETTABUP 	2 0 0	; _ENV "_SP"
+	6	[190]	GETFIELD 	2 2 3	; "NetWork"
+	7	[190]	SELF     	2 2 4k	; "SendPak"
+	8	[190]	GETTABUP 	4 0 0	; _ENV "_SP"
+	9	[190]	GETFIELD 	4 4 5	; "MsgInfo"
+	10	[190]	GETFIELD 	4 4 6	; "MsgType"
+	11	[190]	GETFIELD 	4 4 7	; "CS_REQ_CREATE_ROLE"
+	12	[190]	NEWTABLE 	5 2 0	; 0
+	13	[190]	EXTRAARG 	0
+	14	[190]	SETFIELD 	5 8 1	; "role_name"
+	15	[190]	SETFIELD 	5 9 1	; "second_role_name"
+	16	[190]	CALL     	2 4 1	; 3 in 0 out
+	17	[191]	GETTABUP 	2 0 0	; _ENV "_SP"
+	18	[191]	GETFIELD 	2 2 11	; "TrackSystem"
+	19	[191]	GETFIELD 	2 2 12	; "GetMilliSecond"
+	20	[191]	CALL     	2 1 2	; 0 in 1 out
+	21	[191]	SETFIELD 	0 10 2	; "CreateRoleMilliSecond"
+	22	[192]	RETURN0  	
+constants (13) for 0000020abb000e20:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"GetUserId"
+	3	S	"NetWork"
+	4	S	"SendPak"
+	5	S	"MsgInfo"
+	6	S	"MsgType"
+	7	S	"CS_REQ_CREATE_ROLE"
+	8	S	"role_name"
+	9	S	"second_role_name"
+	10	S	"CreateRoleMilliSecond"
+	11	S	"TrackSystem"
+	12	S	"GetMilliSecond"
+locals (2) for 0000020abb000e20:
+	0	self	1	23
+	1	user_id	5	23
+upvalues (1) for 0000020abb000e20:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:195,199> (7 instructions at 0000020abb0010f0)
+1 param, 2 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[196]	GETFIELD 	1 0 0	; "PlayerInfo"
+	2	[196]	EQK      	1 1 1	; nil
+	3	[196]	JMP      	3	; to 7
+	4	[197]	GETFIELD 	1 0 0	; "PlayerInfo"
+	5	[197]	GETFIELD 	1 1 2	; "role_name"
+	6	[197]	RETURN1  	1
+	7	[199]	RETURN0  	
+constants (3) for 0000020abb0010f0:
+	0	S	"PlayerInfo"
+	1	N	nil
+	2	S	"role_name"
+locals (1) for 0000020abb0010f0:
+	0	self	1	8
+upvalues (0) for 0000020abb0010f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:204,209> (20 instructions at 0000020abb0006d0)
+1 param, 2 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[205]	GETFIELD 	1 0 0	; "PlayerInfo"
+	2	[205]	EQK      	1 1 1	; nil
+	3	[205]	JMP      	7	; to 11
+	4	[205]	GETFIELD 	1 0 0	; "PlayerInfo"
+	5	[205]	GETFIELD 	1 1 2	; "second_role_name"
+	6	[205]	EQK      	1 1 1	; nil
+	7	[205]	JMP      	3	; to 11
+	8	[206]	GETFIELD 	1 0 0	; "PlayerInfo"
+	9	[206]	GETFIELD 	1 1 2	; "second_role_name"
+	10	[206]	RETURN1  	1
+	11	[208]	GETFIELD 	1 0 3	; "roleBaseInfo"
+	12	[208]	TEST     	1 0
+	13	[208]	JMP      	4	; to 18
+	14	[208]	GETFIELD 	1 0 3	; "roleBaseInfo"
+	15	[208]	GETFIELD 	1 1 2	; "second_role_name"
+	16	[208]	TEST     	1 1
+	17	[208]	JMP      	1	; to 19
+	18	[208]	LOADK    	1 4	; ""
+	19	[208]	RETURN1  	1
+	20	[209]	RETURN0  	
+constants (5) for 0000020abb0006d0:
+	0	S	"PlayerInfo"
+	1	N	nil
+	2	S	"second_role_name"
+	3	S	"roleBaseInfo"
+	4	S	""
+locals (1) for 0000020abb0006d0:
+	0	self	1	21
+upvalues (0) for 0000020abb0006d0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:211,225> (25 instructions at 0000020abb0007f0)
+2 params, 7 slots, 1 upvalue, 3 locals, 14 constants, 0 functions
+	1	[213]	NEWTABLE 	2 1 0	; 0
+	2	[213]	EXTRAARG 	0
+	3	[214]	SETFIELD 	2 0 1	; "role_id"
+	4	[218]	GETTABUP 	3 0 1	; _ENV "_SP"
+	5	[218]	GETFIELD 	3 3 2	; "NetWork"
+	6	[218]	SELF     	3 3 3k	; "SendPak"
+	7	[218]	GETTABUP 	5 0 1	; _ENV "_SP"
+	8	[218]	GETFIELD 	5 5 4	; "MsgInfo"
+	9	[218]	GETFIELD 	5 5 5	; "MsgType"
+	10	[218]	GETFIELD 	5 5 6	; "CS_REQ_ROLE_LOGIN"
+	11	[218]	MOVE     	6 2
+	12	[218]	CALL     	3 4 1	; 3 in 0 out
+	13	[220]	GETTABUP 	3 0 1	; _ENV "_SP"
+	14	[220]	GETFIELD 	3 3 8	; "TrackSystem"
+	15	[220]	GETFIELD 	3 3 9	; "GetMilliSecond"
+	16	[220]	CALL     	3 1 2	; 0 in 1 out
+	17	[220]	SETFIELD 	0 7 3	; "RoleLoginMilliSecond"
+	18	[224]	GETTABUP 	3 0 10	; _ENV "UE"
+	19	[224]	GETFIELD 	3 3 11	; "USPForensicWatermarkSubsystem"
+	20	[224]	GETFIELD 	3 3 12	; "ApplyRoleWatermarkInfo"
+	21	[224]	GETTABUP 	4 0 13	; _ENV "tostring"
+	22	[224]	MOVE     	5 1
+	23	[224]	CALL     	4 2 0	; 1 in all out
+	24	[224]	CALL     	3 0 1	; all in 0 out
+	25	[225]	RETURN0  	
+constants (14) for 0000020abb0007f0:
+	0	S	"role_id"
+	1	S	"_SP"
+	2	S	"NetWork"
+	3	S	"SendPak"
+	4	S	"MsgInfo"
+	5	S	"MsgType"
+	6	S	"CS_REQ_ROLE_LOGIN"
+	7	S	"RoleLoginMilliSecond"
+	8	S	"TrackSystem"
+	9	S	"GetMilliSecond"
+	10	S	"UE"
+	11	S	"USPForensicWatermarkSubsystem"
+	12	S	"ApplyRoleWatermarkInfo"
+	13	S	"tostring"
+locals (3) for 0000020abb0007f0:
+	0	self	1	26
+	1	RoleId	1	26
+	2	body	4	26
+upvalues (1) for 0000020abb0007f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:227,248> (72 instructions at 0000020abb001180)
+2 params, 8 slots, 1 upvalue, 2 locals, 23 constants, 0 functions
+	1	[228]	GETFIELD 	2 1 0	; "result"
+	2	[228]	EQI      	2 0 1
+	3	[228]	JMP      	10	; to 14
+	4	[229]	GETTABUP 	2 0 1	; _ENV "_SP"
+	5	[229]	GETFIELD 	2 2 2	; "Logger"
+	6	[229]	GETFIELD 	2 2 3	; "LogWarn"
+	7	[229]	LOADK    	3 4	; "[LoginProcedure] \229\136\155\229\187\186\232\167\146\232\137\178\229\164\177\232\180\165,\233\148\153\232\175\175\230\158\154\228\184\190: "
+	8	[229]	GETTABUP 	4 0 5	; _ENV "tostring"
+	9	[229]	GETFIELD 	5 1 0	; "result"
+	10	[229]	CALL     	4 2 2	; 1 in 1 out
+	11	[229]	CONCAT   	3 2
+	12	[229]	CALL     	2 2 1	; 1 in 0 out
+	13	[229]	JMP      	15	; to 29
+	14	[231]	GETFIELD 	2 1 7	; "brief_role"
+	15	[231]	SETFIELD 	0 6 2	; "PlayerInfo"
+	16	[232]	GETTABUP 	2 0 1	; _ENV "_SP"
+	17	[232]	GETFIELD 	2 2 8	; "TrackSystem"
+	18	[232]	SELF     	2 2 9k	; "UpdateUserInfo"
+	19	[232]	GETTABUP 	4 0 10	; _ENV "UE"
+	20	[232]	GETFIELD 	4 4 11	; "ESubmitType"
+	21	[232]	GETFIELD 	4 4 12	; "createRole"
+	22	[232]	GETTABUP 	5 0 5	; _ENV "tostring"
+	23	[232]	GETTABUP 	6 0 1	; _ENV "_SP"
+	24	[232]	GETFIELD 	6 6 13	; "GameTimeClockSystem"
+	25	[232]	SELF     	6 6 14k	; "GetGameServerTimeInSeconds"
+	26	[232]	CALL     	6 2 0	; 1 in all out
+	27	[232]	CALL     	5 0 0	; all in all out
+	28	[232]	CALL     	2 0 1	; all in 0 out
+	29	[235]	GETFIELD 	2 0 15	; "CreateRoleDoneCallBack"
+	30	[235]	SELF     	2 2 16k	; "ExecuteIfBind"
+	31	[235]	GETFIELD 	4 1 0	; "result"
+	32	[235]	GETFIELD 	5 0 6	; "PlayerInfo"
+	33	[235]	CALL     	2 4 1	; 3 in 0 out
+	34	[236]	GETFIELD 	2 0 17	; "CreateRoleMilliSecond"
+	35	[236]	EQK      	2 18 1	; nil
+	36	[236]	JMP      	35	; to 72
+	37	[238]	GETTABUP 	2 0 1	; _ENV "_SP"
+	38	[238]	GETFIELD 	2 2 8	; "TrackSystem"
+	39	[238]	SELF     	2 2 19k	; "ActiveAppLifecycleTrack"
+	40	[238]	NEWTABLE 	4 2 0	; 0
+	41	[238]	EXTRAARG 	0
+	42	[239]	GETFIELD 	5 1 0	; "result"
+	43	[239]	EQI      	5 0 0
+	44	[239]	JMP      	3	; to 48
+	45	[239]	LOADI    	5 0
+	46	[239]	TEST     	5 1
+	47	[239]	JMP      	1	; to 49
+	48	[239]	LOADI    	5 1
+	49	[239]	SETFIELD 	4 0 5	; "result"
+	50	[240]	GETFIELD 	5 1 0	; "result"
+	51	[240]	EQI      	5 0 0
+	52	[240]	JMP      	3	; to 56
+	53	[240]	LOADK    	5 21	; ""
+	54	[240]	TEST     	5 1
+	55	[240]	JMP      	5	; to 61
+	56	[240]	LOADK    	5 22	; "\229\136\155\229\187\186\232\167\146\232\137\178\229\164\177\232\180\165,\233\148\153\232\175\175\230\158\154\228\184\190: "
+	57	[240]	GETTABUP 	6 0 5	; _ENV "tostring"
+	58	[240]	GETFIELD 	7 1 0	; "result"
+	59	[240]	CALL     	6 2 2	; 1 in 1 out
+	60	[240]	CONCAT   	5 2
+	61	[240]	SETFIELD 	4 20 5	; "message"
+	62	[241]	LOADI    	5 177
+	63	[238]	CALL     	2 4 1	; 3 in 0 out
+	64	[244]	GETTABUP 	2 0 1	; _ENV "_SP"
+	65	[244]	GETFIELD 	2 2 8	; "TrackSystem"
+	66	[244]	SELF     	2 2 19k	; "ActiveAppLifecycleTrack"
+	67	[244]	NEWTABLE 	4 0 0	; 0
+	68	[244]	EXTRAARG 	0
+	69	[244]	LOADI    	5 179
+	70	[244]	CALL     	2 4 1	; 3 in 0 out
+	71	[246]	SETFIELD 	0 17 18k	; "CreateRoleMilliSecond" nil
+	72	[248]	RETURN0  	
+constants (23) for 0000020abb001180:
+	0	S	"result"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"[LoginProcedure] \229\136\155\229\187\186\232\167\146\232\137\178\229\164\177\232\180\165,\233\148\153\232\175\175\230\158\154\228\184\190: "
+	5	S	"tostring"
+	6	S	"PlayerInfo"
+	7	S	"brief_role"
+	8	S	"TrackSystem"
+	9	S	"UpdateUserInfo"
+	10	S	"UE"
+	11	S	"ESubmitType"
+	12	S	"createRole"
+	13	S	"GameTimeClockSystem"
+	14	S	"GetGameServerTimeInSeconds"
+	15	S	"CreateRoleDoneCallBack"
+	16	S	"ExecuteIfBind"
+	17	S	"CreateRoleMilliSecond"
+	18	N	nil
+	19	S	"ActiveAppLifecycleTrack"
+	20	S	"message"
+	21	S	""
+	22	S	"\229\136\155\229\187\186\232\167\146\232\137\178\229\164\177\232\180\165,\233\148\153\232\175\175\230\158\154\228\184\190: "
+locals (2) for 0000020abb001180:
+	0	self	1	73
+	1	msgInfo	1	73
+upvalues (1) for 0000020abb001180:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:251,270> (41 instructions at 0000020abb000760)
+2 params, 8 slots, 1 upvalue, 3 locals, 17 constants, 0 functions
+	1	[253]	GETFIELD 	2 1 0	; "result"
+	2	[253]	EQI      	2 0 0
+	3	[253]	JMP      	1	; to 5
+	4	[254]	RETURN0  	
+	5	[257]	GETTABUP 	2 0 1	; _ENV "_SP"
+	6	[257]	GETFIELD 	2 2 2	; "Logger"
+	7	[257]	GETFIELD 	2 2 3	; "LogWarn"
+	8	[257]	LOADK    	3 4	; "[LoginProcedure] NetWorkManager:RoleLoginOutRet: "
+	9	[257]	GETTABUP 	4 0 5	; _ENV "tostring"
+	10	[257]	GETFIELD 	5 1 0	; "result"
+	11	[257]	CALL     	4 2 2	; 1 in 1 out
+	12	[257]	CONCAT   	3 2
+	13	[257]	CALL     	2 2 1	; 1 in 0 out
+	14	[260]	GETFIELD 	2 1 0	; "result"
+	15	[260]	EQI      	2 117 0
+	16	[260]	JMP      	8	; to 25
+	17	[261]	GETTABUP 	2 0 1	; _ENV "_SP"
+	18	[261]	GETFIELD 	2 2 6	; "TrackSystem"
+	19	[261]	SELF     	2 2 7k	; "ActiveAppLifecycleTrack"
+	20	[261]	NEWTABLE 	4 1 0	; 0
+	21	[261]	EXTRAARG 	0
+	22	[261]	SETFIELD 	4 8 9k	; "logout_type" 6
+	23	[261]	LOADI    	5 300
+	24	[261]	CALL     	2 4 1	; 3 in 0 out
+	25	[265]	GETTABUP 	2 0 1	; _ENV "_SP"
+	26	[265]	GETFIELD 	2 2 6	; "TrackSystem"
+	27	[265]	SELF     	2 2 10k	; "UpdateUserInfo"
+	28	[265]	GETTABUP 	4 0 11	; _ENV "UE"
+	29	[265]	GETFIELD 	4 4 12	; "ESubmitType"
+	30	[265]	GETFIELD 	4 4 13	; "exitServer"
+	31	[265]	CALL     	2 3 1	; 2 in 0 out
+	32	[267]	GETFIELD 	2 1 0	; "result"
+	33	[269]	SELF     	3 0 14k	; "ForceLogOutUIByID"
+	34	[269]	LOADK    	5 15	; 1010000083
+	35	[269]	MOVE     	6 2
+	36	[269]	GETFIELD 	7 1 16	; "internal_error_code"
+	37	[269]	TEST     	7 1
+	38	[269]	JMP      	1	; to 40
+	39	[269]	LOADI    	7 0
+	40	[269]	CALL     	3 5 1	; 4 in 0 out
+	41	[270]	RETURN0  	
+constants (17) for 0000020abb000760:
+	0	S	"result"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"[LoginProcedure] NetWorkManager:RoleLoginOutRet: "
+	5	S	"tostring"
+	6	S	"TrackSystem"
+	7	S	"ActiveAppLifecycleTrack"
+	8	S	"logout_type"
+	9	I	6
+	10	S	"UpdateUserInfo"
+	11	S	"UE"
+	12	S	"ESubmitType"
+	13	S	"exitServer"
+	14	S	"ForceLogOutUIByID"
+	15	I	1010000083
+	16	S	"internal_error_code"
+locals (3) for 0000020abb000760:
+	0	self	1	42
+	1	msgInfo	1	42
+	2	errorCode	33	42
+upvalues (1) for 0000020abb000760:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:272,280> (28 instructions at 0000020abb0012a0)
+2 params, 6 slots, 1 upvalue, 2 locals, 13 constants, 0 functions
+	1	[273]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[273]	GETFIELD 	2 2 1	; "VersionUpdateManager"
+	3	[273]	GETFIELD 	2 2 2	; "Authentic"
+	4	[273]	SELF     	2 2 3k	; "HeLogout"
+	5	[273]	LOADFALSE	4
+	6	[273]	CALL     	2 3 1	; 2 in 0 out
+	7	[274]	TEST     	1 0
+	8	[274]	JMP      	14	; to 23
+	9	[275]	GETTABUP 	2 0 0	; _ENV "_SP"
+	10	[275]	GETFIELD 	2 2 4	; "Logger"
+	11	[275]	GETFIELD 	2 2 5	; "LogWarn"
+	12	[275]	LOADK    	3 6	; "[LoginProcedure] user ban: "
+	13	[275]	GETTABUP 	4 0 7	; _ENV "tostring"
+	14	[275]	GETFIELD 	5 1 8	; "reason_id"
+	15	[275]	CALL     	4 2 2	; 1 in 1 out
+	16	[275]	CONCAT   	3 2
+	17	[275]	CALL     	2 2 1	; 1 in 0 out
+	18	[276]	SELF     	2 0 9k	; "AccountBanReminder"
+	19	[276]	GETFIELD 	4 1 8	; "reason_id"
+	20	[276]	GETFIELD 	5 1 10	; "end_time"
+	21	[276]	CALL     	2 4 1	; 3 in 0 out
+	22	[276]	JMP      	5	; to 28
+	23	[278]	GETTABUP 	2 0 0	; _ENV "_SP"
+	24	[278]	GETFIELD 	2 2 4	; "Logger"
+	25	[278]	GETFIELD 	2 2 11	; "LogError"
+	26	[278]	LOADK    	3 12	; "[LoginProcedure] NetWorkManager:UserBan: msgInfo is nil"
+	27	[278]	CALL     	2 2 1	; 1 in 0 out
+	28	[280]	RETURN0  	
+constants (13) for 0000020abb0012a0:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"Authentic"
+	3	S	"HeLogout"
+	4	S	"Logger"
+	5	S	"LogWarn"
+	6	S	"[LoginProcedure] user ban: "
+	7	S	"tostring"
+	8	S	"reason_id"
+	9	S	"AccountBanReminder"
+	10	S	"end_time"
+	11	S	"LogError"
+	12	S	"[LoginProcedure] NetWorkManager:UserBan: msgInfo is nil"
+locals (2) for 0000020abb0012a0:
+	0	self	1	29
+	1	msgInfo	1	29
+upvalues (1) for 0000020abb0012a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:282,303> (66 instructions at 0000020abb000d00)
+2 params, 11 slots, 1 upvalue, 10 locals, 23 constants, 0 functions
+	1	[283]	LOADK    	2 0	; "Unknown"
+	2	[284]	GETTABUP 	3 0 1	; _ENV "pairs"
+	3	[284]	GETTABUP 	4 0 2	; _ENV "_SP"
+	4	[284]	GETFIELD 	4 4 3	; "MsgInfo"
+	5	[284]	GETFIELD 	4 4 4	; "MsgType"
+	6	[284]	CALL     	3 2 5	; 1 in 4 out
+	7	[284]	TFORPREP 	3 6	; to 14
+	8	[285]	GETFIELD 	9 8 5	; "cmd"
+	9	[285]	GETFIELD 	10 1 6	; "cmd_id"
+	10	[285]	EQ       	9 10 0
+	11	[285]	JMP      	2	; to 14
+	12	[286]	MOVE     	2 7
+	13	[287]	JMP      	2	; to 16
+	14	[284]	TFORCALL 	3 2
+	15	[284]	TFORLOOP 	3 8	; to 8
+	16	[289]	CLOSE    	3
+	17	[290]	GETTABUP 	3 0 2	; _ENV "_SP"
+	18	[290]	GETFIELD 	3 3 7	; "Logger"
+	19	[290]	GETFIELD 	3 3 8	; "Log"
+	20	[290]	GETTABUP 	4 0 9	; _ENV "string"
+	21	[290]	GETFIELD 	4 4 10	; "format"
+	22	[290]	LOADK    	5 11	; "[LoginProcedure] NetWorkManager.OnCmdForbidden: function is forbidden by server, cmd_id: %d (%s), result: %d"
+	23	[290]	GETFIELD 	6 1 6	; "cmd_id"
+	24	[290]	MOVE     	7 2
+	25	[290]	GETFIELD 	8 1 12	; "result"
+	26	[290]	CALL     	4 5 0	; 4 in all out
+	27	[290]	CALL     	3 0 1	; all in 0 out
+	28	[292]	GETTABUP 	3 0 2	; _ENV "_SP"
+	29	[292]	GETFIELD 	3 3 13	; "MultiLanguageManager"
+	30	[292]	SELF     	3 3 14k	; "GetLanguageTransData"
+	31	[292]	GETTABUP 	5 0 2	; _ENV "_SP"
+	32	[292]	GETFIELD 	5 5 3	; "MsgInfo"
+	33	[292]	GETFIELD 	5 5 4	; "MsgType"
+	34	[292]	GETFIELD 	5 5 15	; "SC_FORBIDDEN_CMD_RESPONSE"
+	35	[292]	GETFIELD 	5 5 5	; "cmd"
+	36	[292]	CALL     	3 3 2	; 2 in 1 out
+	37	[293]	GETTABUP 	4 0 2	; _ENV "_SP"
+	38	[293]	GETFIELD 	4 4 16	; "UIManager"
+	39	[293]	SELF     	4 4 17k	; "ShowToastWidget"
+	40	[293]	MOVE     	6 3
+	41	[293]	CALL     	4 3 1	; 2 in 0 out
+	42	[295]	GETFIELD 	4 0 18	; "ConnectObj"
+	43	[295]	TEST     	4 0
+	44	[295]	JMP      	21	; to 66
+	45	[298]	GETFIELD 	4 0 18	; "ConnectObj"
+	46	[298]	GETFIELD 	4 4 19	; "LockSend"
+	47	[298]	TEST     	4 0
+	48	[298]	JMP      	17	; to 66
+	49	[298]	GETFIELD 	4 0 18	; "ConnectObj"
+	50	[298]	GETFIELD 	4 4 20	; "lockCmdID"
+	51	[298]	GETFIELD 	5 1 6	; "cmd_id"
+	52	[298]	EQ       	4 5 0
+	53	[298]	JMP      	12	; to 66
+	54	[299]	GETTABUP 	4 0 2	; _ENV "_SP"
+	55	[299]	GETFIELD 	4 4 7	; "Logger"
+	56	[299]	GETFIELD 	4 4 8	; "Log"
+	57	[299]	LOADK    	5 21	; "[LoginProcedure] NetWorkManager.OnCmdForbidden: free lock"
+	58	[299]	CALL     	4 2 1	; 1 in 0 out
+	59	[300]	GETFIELD 	4 0 18	; "ConnectObj"
+	60	[300]	SELF     	4 4 22k	; "SetLockSend"
+	61	[300]	LOADFALSE	6
+	62	[300]	GETFIELD 	7 1 6	; "cmd_id"
+	63	[300]	ADDI     	7 7 1
+	64	[300]	MMBINI   	7 1 6 0	; __add
+	65	[300]	CALL     	4 4 1	; 3 in 0 out
+	66	[303]	RETURN   	4 1 0	; 0 out
+constants (23) for 0000020abb000d00:
+	0	S	"Unknown"
+	1	S	"pairs"
+	2	S	"_SP"
+	3	S	"MsgInfo"
+	4	S	"MsgType"
+	5	S	"cmd"
+	6	S	"cmd_id"
+	7	S	"Logger"
+	8	S	"Log"
+	9	S	"string"
+	10	S	"format"
+	11	S	"[LoginProcedure] NetWorkManager.OnCmdForbidden: function is forbidden by server, cmd_id: %d (%s), result: %d"
+	12	S	"result"
+	13	S	"MultiLanguageManager"
+	14	S	"GetLanguageTransData"
+	15	S	"SC_FORBIDDEN_CMD_RESPONSE"
+	16	S	"UIManager"
+	17	S	"ShowToastWidget"
+	18	S	"ConnectObj"
+	19	S	"LockSend"
+	20	S	"lockCmdID"
+	21	S	"[LoginProcedure] NetWorkManager.OnCmdForbidden: free lock"
+	22	S	"SetLockSend"
+locals (10) for 0000020abb000d00:
+	0	self	1	67
+	1	msgInfo	1	67
+	2	cmdName	2	67
+	3	(for state)	7	16
+	4	(for state)	7	16
+	5	(for state)	7	16
+	6	(for state)	7	16
+	7	k	8	14
+	8	v	8	14
+	9	toastMessage	37	67
+upvalues (1) for 0000020abb000d00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:305,321> (41 instructions at 0000020abb000640)
+3+ params, 7 slots, 1 upvalue, 4 locals, 18 constants, 0 functions
+	1	[305]	VARARGPREP	3
+	2	[306]	GETTABUP 	3 0 0	; _ENV "_SP"
+	3	[306]	GETFIELD 	3 3 1	; "MultiLanguageManager"
+	4	[306]	SELF     	3 3 2k	; "GetLanguageTransData"
+	5	[306]	MOVE     	5 1
+	6	[306]	CALL     	3 3 2	; 2 in 1 out
+	7	[306]	MOVE     	1 3
+	8	[307]	GETTABUP 	3 0 0	; _ENV "_SP"
+	9	[307]	GETFIELD 	3 3 1	; "MultiLanguageManager"
+	10	[307]	SELF     	3 3 2k	; "GetLanguageTransData"
+	11	[307]	MOVE     	5 2
+	12	[307]	CALL     	3 3 2	; 2 in 1 out
+	13	[307]	MOVE     	2 3
+	14	[308]	GETTABUP 	3 0 0	; _ENV "_SP"
+	15	[308]	GETFIELD 	3 3 3	; "LocalizeUtil"
+	16	[308]	GETFIELD 	3 3 4	; "FormatText"
+	17	[308]	MOVE     	4 2
+	18	[308]	VARARG   	5 0	; all out
+	19	[308]	CALL     	3 0 2	; all in 1 out
+	20	[308]	MOVE     	2 3
+	21	[310]	NEWTABLE 	3 0 0	; 0
+	22	[310]	EXTRAARG 	0
+	23	[311]	SETFIELD 	3 5 1	; "title"
+	24	[312]	SETFIELD 	3 6 2	; "content"
+	25	[313]	SETFIELD 	3 7 0	; "luaObject"
+	26	[314]	GETFIELD 	4 0 8	; "loginState"
+	27	[314]	GETFIELD 	5 0 9	; "LoginType"
+	28	[314]	GETFIELD 	5 5 10	; "RoleLoginDone"
+	29	[314]	EQ       	4 5 0
+	30	[314]	JMP      	2	; to 33
+	31	[316]	SELF     	4 0 11k	; "PauseGameAndDisableAllInput"
+	32	[316]	CALL     	4 2 1	; 1 in 0 out
+	33	[318]	GETFIELD 	4 0 13	; "OnForceLogOut"
+	34	[318]	SETFIELD 	3 12 4	; "confirmCallBack"
+	35	[319]	SETFIELD 	3 14 15k	; "isNotShowClose" true
+	36	[320]	GETTABUP 	4 0 0	; _ENV "_SP"
+	37	[320]	GETFIELD 	4 4 16	; "UIManager"
+	38	[320]	SELF     	4 4 17k	; "ShowCommonDialogWidget_Hover"
+	39	[320]	MOVE     	6 3
+	40	[320]	CALL     	4 3 1	; 2 in 0 out
+	41	[321]	RETURN   	4 1 4	; 0 out
+constants (18) for 0000020abb000640:
+	0	S	"_SP"
+	1	S	"MultiLanguageManager"
+	2	S	"GetLanguageTransData"
+	3	S	"LocalizeUtil"
+	4	S	"FormatText"
+	5	S	"title"
+	6	S	"content"
+	7	S	"luaObject"
+	8	S	"loginState"
+	9	S	"LoginType"
+	10	S	"RoleLoginDone"
+	11	S	"PauseGameAndDisableAllInput"
+	12	S	"confirmCallBack"
+	13	S	"OnForceLogOut"
+	14	S	"isNotShowClose"
+	15	B	true
+	16	S	"UIManager"
+	17	S	"ShowCommonDialogWidget_Hover"
+locals (4) for 0000020abb000640:
+	0	self	1	42
+	1	title	1	42
+	2	tip	1	42
+	3	args	23	42
+upvalues (1) for 0000020abb000640:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:323,336> (43 instructions at 0000020abb000be0)
+3 params, 10 slots, 1 upvalue, 5 locals, 22 constants, 0 functions
+	1	[324]	LOADK    	3 0	; 315360000
+	2	[325]	EQI      	2 -1 1
+	3	[325]	JMP      	13	; to 17
+	4	[326]	DIVK     	4 2 1	; 1000
+	5	[326]	MMBINK   	2 1 11 0	; __div 1000
+	6	[326]	GETTABUP 	5 0 2	; _ENV "_SP"
+	7	[326]	GETFIELD 	5 5 3	; "GameTimeClockSystem"
+	8	[326]	SELF     	5 5 4k	; "GetGameServerTimeInSeconds"
+	9	[326]	CALL     	5 2 2	; 1 in 1 out
+	10	[326]	TEST     	5 1
+	11	[326]	JMP      	3	; to 15
+	12	[326]	GETTABUP 	5 0 5	; _ENV "os"
+	13	[326]	GETFIELD 	5 5 6	; "time"
+	14	[326]	CALL     	5 1 2	; 0 in 1 out
+	15	[326]	SUB      	3 4 5
+	16	[326]	MMBIN    	4 5 7	; __sub
+	17	[328]	NEWTABLE 	4 0 0	; 0
+	18	[328]	EXTRAARG 	0
+	19	[329]	GETFIELD 	5 0 8	; "GetTextUseID"
+	20	[329]	LOADK    	6 9	; 1010310014
+	21	[329]	CALL     	5 2 2	; 1 in 1 out
+	22	[329]	SETFIELD 	4 7 5	; "title"
+	23	[330]	GETFIELD 	5 0 8	; "GetTextUseID"
+	24	[330]	LOADK    	6 11	; 1010310013
+	25	[330]	SELF     	7 0 12k	; "MinutesToTime"
+	26	[330]	MOVE     	9 3
+	27	[330]	CALL     	7 3 2	; 2 in 1 out
+	28	[330]	GETFIELD 	8 0 8	; "GetTextUseID"
+	29	[330]	MOVE     	9 1
+	30	[330]	CALL     	8 2 0	; 1 in all out
+	31	[330]	CALL     	5 0 2	; all in 1 out
+	32	[330]	SETFIELD 	4 10 5	; "content"
+	33	[331]	SETFIELD 	4 13 14k	; "ConfirmDescId" 1010310015
+	34	[332]	SETFIELD 	4 15 0	; "luaObject"
+	35	[333]	GETFIELD 	5 0 17	; "OnForceLogOut"
+	36	[333]	SETFIELD 	4 16 5	; "confirmCallBack"
+	37	[334]	SETFIELD 	4 18 19k	; "isNotShowClose" true
+	38	[335]	GETTABUP 	5 0 2	; _ENV "_SP"
+	39	[335]	GETFIELD 	5 5 20	; "UIManager"
+	40	[335]	SELF     	5 5 21k	; "ShowCommonDialogWidget_Hover"
+	41	[335]	MOVE     	7 4
+	42	[335]	CALL     	5 3 1	; 2 in 0 out
+	43	[336]	RETURN0  	
+constants (22) for 0000020abb000be0:
+	0	I	315360000
+	1	I	1000
+	2	S	"_SP"
+	3	S	"GameTimeClockSystem"
+	4	S	"GetGameServerTimeInSeconds"
+	5	S	"os"
+	6	S	"time"
+	7	S	"title"
+	8	S	"GetTextUseID"
+	9	I	1010310014
+	10	S	"content"
+	11	I	1010310013
+	12	S	"MinutesToTime"
+	13	S	"ConfirmDescId"
+	14	I	1010310015
+	15	S	"luaObject"
+	16	S	"confirmCallBack"
+	17	S	"OnForceLogOut"
+	18	S	"isNotShowClose"
+	19	B	true
+	20	S	"UIManager"
+	21	S	"ShowCommonDialogWidget_Hover"
+locals (5) for 0000020abb000be0:
+	0	self	1	44
+	1	BanTextID	1	44
+	2	EndTime	1	44
+	3	Time	2	44
+	4	args	19	44
+upvalues (1) for 0000020abb000be0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:338,343> (14 instructions at 0000020abb0009a0)
+1 param, 3 slots, 1 upvalue, 1 local, 8 constants, 0 functions
+	1	[339]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[339]	GETFIELD 	1 1 1	; "Logger"
+	3	[339]	GETFIELD 	1 1 2	; "Log"
+	4	[339]	LOADK    	2 3	; "[LoginProcedure] NetWorkManager:OnForceLogOut"
+	5	[339]	CALL     	1 2 1	; 1 in 0 out
+	6	[341]	GETTABUP 	1 0 0	; _ENV "_SP"
+	7	[341]	GETFIELD 	1 1 4	; "UIManager"
+	8	[341]	SELF     	1 1 5k	; "HideCommonDialogWidget_Hover"
+	9	[341]	CALL     	1 2 1	; 1 in 0 out
+	10	[342]	GETTABUP 	1 0 0	; _ENV "_SP"
+	11	[342]	GETFIELD 	1 1 6	; "SceneManager"
+	12	[342]	SELF     	1 1 7k	; "BackToStartUp"
+	13	[342]	CALL     	1 2 1	; 1 in 0 out
+	14	[343]	RETURN0  	
+constants (8) for 0000020abb0009a0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] NetWorkManager:OnForceLogOut"
+	4	S	"UIManager"
+	5	S	"HideCommonDialogWidget_Hover"
+	6	S	"SceneManager"
+	7	S	"BackToStartUp"
+locals (1) for 0000020abb0009a0:
+	0	self	1	15
+upvalues (1) for 0000020abb0009a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:346,381> (101 instructions at 0000020abb000910)
+2 params, 8 slots, 1 upvalue, 2 locals, 35 constants, 0 functions
+	1	[347]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[347]	GETFIELD 	2 2 1	; "Logger"
+	3	[347]	GETFIELD 	2 2 2	; "Log"
+	4	[347]	LOADK    	3 3	; "[LoginProcedure] NetWorkManager:RoleLoginRet"
+	5	[347]	CALL     	2 2 1	; 1 in 0 out
+	6	[350]	GETFIELD 	2 0 4	; "RoleLoginMilliSecond"
+	7	[350]	EQK      	2 5 1	; nil
+	8	[350]	JMP      	44	; to 53
+	9	[351]	GETTABUP 	2 0 0	; _ENV "_SP"
+	10	[351]	GETFIELD 	2 2 6	; "TrackSystem"
+	11	[351]	SELF     	2 2 7k	; "ActiveAppLifecycleTrack"
+	12	[351]	NEWTABLE 	4 3 0	; 0
+	13	[351]	EXTRAARG 	0
+	14	[352]	GETFIELD 	5 1 8	; "result"
+	15	[352]	EQI      	5 0 0
+	16	[352]	JMP      	3	; to 20
+	17	[352]	LOADI    	5 0
+	18	[352]	TEST     	5 1
+	19	[352]	JMP      	1	; to 21
+	20	[352]	LOADI    	5 1
+	21	[352]	SETFIELD 	4 8 5	; "result"
+	22	[353]	GETFIELD 	5 1 8	; "result"
+	23	[353]	EQI      	5 0 0
+	24	[353]	JMP      	4	; to 29
+	25	[353]	GETFIELD 	5 0 10	; "PlayerInfo"
+	26	[353]	GETFIELD 	5 5 11	; "role_id"
+	27	[353]	TEST     	5 1
+	28	[353]	JMP      	1	; to 30
+	29	[353]	LOADI    	5 -1
+	30	[353]	SETFIELD 	4 9 5	; "character_id"
+	31	[354]	GETFIELD 	5 1 8	; "result"
+	32	[354]	EQI      	5 0 0
+	33	[354]	JMP      	3	; to 37
+	34	[354]	LOADK    	5 13	; ""
+	35	[354]	TEST     	5 1
+	36	[354]	JMP      	5	; to 42
+	37	[354]	LOADK    	5 14	; "\232\167\146\232\137\178\231\153\187\229\189\149\229\164\177\232\180\165,\233\148\153\232\175\175\230\158\154\228\184\190: "
+	38	[354]	GETTABUP 	6 0 15	; _ENV "tostring"
+	39	[354]	GETFIELD 	7 1 8	; "result"
+	40	[354]	CALL     	6 2 2	; 1 in 1 out
+	41	[354]	CONCAT   	5 2
+	42	[354]	SETFIELD 	4 12 5	; "message"
+	43	[355]	LOADI    	5 180
+	44	[355]	GETTABUP 	6 0 0	; _ENV "_SP"
+	45	[355]	GETFIELD 	6 6 6	; "TrackSystem"
+	46	[355]	GETFIELD 	6 6 16	; "GetMilliSecond"
+	47	[355]	CALL     	6 1 2	; 0 in 1 out
+	48	[355]	GETFIELD 	7 0 4	; "RoleLoginMilliSecond"
+	49	[355]	SUB      	6 6 7
+	50	[355]	MMBIN    	6 7 7	; __sub
+	51	[351]	CALL     	2 5 1	; 4 in 0 out
+	52	[356]	SETFIELD 	0 4 5k	; "RoleLoginMilliSecond" nil
+	53	[359]	GETFIELD 	2 1 8	; "result"
+	54	[359]	EQI      	2 0 1
+	55	[359]	JMP      	10	; to 66
+	56	[360]	GETTABUP 	2 0 0	; _ENV "_SP"
+	57	[360]	GETFIELD 	2 2 1	; "Logger"
+	58	[360]	GETFIELD 	2 2 17	; "LogWarn"
+	59	[360]	LOADK    	3 18	; "[LoginProcedure] \232\167\146\232\137\178\231\153\187\229\189\149\229\164\177\232\180\165,\233\148\153\232\175\175\230\158\154\228\184\190: "
+	60	[360]	GETTABUP 	4 0 15	; _ENV "tostring"
+	61	[360]	GETFIELD 	5 1 8	; "result"
+	62	[360]	CALL     	4 2 2	; 1 in 1 out
+	63	[360]	CONCAT   	3 2
+	64	[360]	CALL     	2 2 1	; 1 in 0 out
+	65	[361]	RETURN0  	
+	66	[365]	GETTABUP 	2 0 0	; _ENV "_SP"
+	67	[365]	GETFIELD 	2 2 19	; "VersionUpdateManager"
+	68	[365]	SELF     	2 2 20k	; "IsWorldPakMountBlocked"
+	69	[365]	CALL     	2 2 2	; 1 in 1 out
+	70	[365]	TEST     	2 0
+	71	[365]	JMP      	10	; to 82
+	72	[366]	GETTABUP 	2 0 0	; _ENV "_SP"
+	73	[366]	GETFIELD 	2 2 1	; "Logger"
+	74	[366]	GETFIELD 	2 2 21	; "LogError"
+	75	[366]	LOADK    	3 22	; "[LoginProcedure] NetWorkManager:RoleLoginRet ignored because world pak mount is blocked"
+	76	[366]	CALL     	2 2 1	; 1 in 0 out
+	77	[367]	SETFIELD 	0 23 5k	; "roleLoginDoneMsg" nil
+	78	[368]	GETFIELD 	2 0 25	; "LoginType"
+	79	[368]	GETFIELD 	2 2 26	; "NotLogin"
+	80	[368]	SETFIELD 	0 24 2	; "loginState"
+	81	[369]	RETURN0  	
+	82	[373]	GETTABUP 	2 0 0	; _ENV "_SP"
+	83	[373]	GETFIELD 	2 2 6	; "TrackSystem"
+	84	[373]	GETTABUP 	3 0 15	; _ENV "tostring"
+	85	[373]	GETFIELD 	4 1 28	; "login_id"
+	86	[373]	CALL     	3 2 2	; 1 in 1 out
+	87	[373]	SETFIELD 	2 27 3	; "LoginID"
+	88	[375]	SETFIELD 	0 23 1	; "roleLoginDoneMsg"
+	89	[376]	GETFIELD 	2 0 25	; "LoginType"
+	90	[376]	GETFIELD 	2 2 29	; "RoleLoginDone"
+	91	[376]	SETFIELD 	0 24 2	; "loginState"
+	92	[378]	GETTABUP 	2 0 0	; _ENV "_SP"
+	93	[378]	GETFIELD 	2 2 6	; "TrackSystem"
+	94	[378]	SELF     	2 2 30k	; "UpdateUserInfo"
+	95	[378]	GETTABUP 	4 0 31	; _ENV "UE"
+	96	[378]	GETFIELD 	4 4 32	; "ESubmitType"
+	97	[378]	GETFIELD 	4 4 33	; "enterServer"
+	98	[378]	CALL     	2 3 1	; 2 in 0 out
+	99	[380]	SELF     	2 0 34k	; "onRoleLoginAndUDPConnect"
+	100	[380]	CALL     	2 2 1	; 1 in 0 out
+	101	[381]	RETURN0  	
+constants (35) for 0000020abb000910:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] NetWorkManager:RoleLoginRet"
+	4	S	"RoleLoginMilliSecond"
+	5	N	nil
+	6	S	"TrackSystem"
+	7	S	"ActiveAppLifecycleTrack"
+	8	S	"result"
+	9	S	"character_id"
+	10	S	"PlayerInfo"
+	11	S	"role_id"
+	12	S	"message"
+	13	S	""
+	14	S	"\232\167\146\232\137\178\231\153\187\229\189\149\229\164\177\232\180\165,\233\148\153\232\175\175\230\158\154\228\184\190: "
+	15	S	"tostring"
+	16	S	"GetMilliSecond"
+	17	S	"LogWarn"
+	18	S	"[LoginProcedure] \232\167\146\232\137\178\231\153\187\229\189\149\229\164\177\232\180\165,\233\148\153\232\175\175\230\158\154\228\184\190: "
+	19	S	"VersionUpdateManager"
+	20	S	"IsWorldPakMountBlocked"
+	21	S	"LogError"
+	22	S	"[LoginProcedure] NetWorkManager:RoleLoginRet ignored because world pak mount is blocked"
+	23	S	"roleLoginDoneMsg"
+	24	S	"loginState"
+	25	S	"LoginType"
+	26	S	"NotLogin"
+	27	S	"LoginID"
+	28	S	"login_id"
+	29	S	"RoleLoginDone"
+	30	S	"UpdateUserInfo"
+	31	S	"UE"
+	32	S	"ESubmitType"
+	33	S	"enterServer"
+	34	S	"onRoleLoginAndUDPConnect"
+locals (2) for 0000020abb000910:
+	0	self	1	102
+	1	msgInfo	1	102
+upvalues (1) for 0000020abb000910:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:383,385> (15 instructions at 0000020abb000a30)
+1 param, 3 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[384]	SELF     	1 0 0k	; "IsNetMode"
+	2	[384]	CALL     	1 2 2	; 1 in 1 out
+	3	[384]	TEST     	1 0
+	4	[384]	JMP      	9	; to 14
+	5	[384]	GETFIELD 	1 0 1	; "roleBaseInfo"
+	6	[384]	EQK      	1 2 1	; nil
+	7	[384]	JMP      	4	; to 12
+	8	[384]	GETFIELD 	1 0 1	; "roleBaseInfo"
+	9	[384]	GETFIELD 	1 1 3	; "role_name_inited"
+	10	[384]	NOT      	1 1
+	11	[384]	JMP      	2	; to 14
+	12	[384]	LFALSESKIP	1
+	13	[384]	LOADTRUE 	1
+	14	[384]	RETURN1  	1
+	15	[385]	RETURN0  	
+constants (4) for 0000020abb000a30:
+	0	S	"IsNetMode"
+	1	S	"roleBaseInfo"
+	2	N	nil
+	3	S	"role_name_inited"
+locals (1) for 0000020abb000a30:
+	0	self	1	16
+upvalues (0) for 0000020abb000a30:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:393,404> (25 instructions at 0000020abb000ac0)
+6 params, 11 slots, 1 upvalue, 6 locals, 9 constants, 0 functions
+	1	[394]	GETFIELD 	6 0 0	; "PlayerInfo"
+	2	[394]	EQK      	6 1 1	; nil
+	3	[394]	JMP      	4	; to 8
+	4	[395]	GETFIELD 	6 0 0	; "PlayerInfo"
+	5	[395]	SETFIELD 	6 2 1	; "gender"
+	6	[396]	GETFIELD 	6 0 0	; "PlayerInfo"
+	7	[396]	SETFIELD 	6 3 3	; "second_role_name"
+	8	[398]	GETFIELD 	6 0 4	; "roleBaseInfo"
+	9	[398]	EQK      	6 1 1	; nil
+	10	[398]	JMP      	4	; to 15
+	11	[399]	GETFIELD 	6 0 4	; "roleBaseInfo"
+	12	[399]	SETFIELD 	6 2 1	; "gender"
+	13	[400]	GETFIELD 	6 0 4	; "roleBaseInfo"
+	14	[400]	SETFIELD 	6 3 3	; "second_role_name"
+	15	[402]	SELF     	6 0 5k	; "UpdateRoleNameInfo"
+	16	[402]	MOVE     	8 2
+	17	[402]	MOVE     	9 4
+	18	[402]	MOVE     	10 5
+	19	[402]	CALL     	6 5 1	; 4 in 0 out
+	20	[403]	GETTABUP 	6 0 6	; _ENV "_SP"
+	21	[403]	GETFIELD 	6 6 7	; "AudioSystem"
+	22	[403]	SELF     	6 6 8k	; "SetPlayerGender"
+	23	[403]	MOVE     	8 1
+	24	[403]	CALL     	6 3 1	; 2 in 0 out
+	25	[404]	RETURN0  	
+constants (9) for 0000020abb000ac0:
+	0	S	"PlayerInfo"
+	1	N	nil
+	2	S	"gender"
+	3	S	"second_role_name"
+	4	S	"roleBaseInfo"
+	5	S	"UpdateRoleNameInfo"
+	6	S	"_SP"
+	7	S	"AudioSystem"
+	8	S	"SetPlayerGender"
+locals (6) for 0000020abb000ac0:
+	0	self	1	26
+	1	gender	1	26
+	2	role_name	1	26
+	3	second_role_name	1	26
+	4	name_code	1	26
+	5	next_rename_time	1	26
+upvalues (1) for 0000020abb000ac0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:410,433> (79 instructions at 0000020abb001330)
+4 params, 9 slots, 1 upvalue, 4 locals, 18 constants, 0 functions
+	1	[411]	GETTABUP 	4 0 0	; _ENV "type"
+	2	[411]	MOVE     	5 1
+	3	[411]	CALL     	4 2 2	; 1 in 1 out
+	4	[411]	EQK      	4 1 1	; "string"
+	5	[411]	JMP      	9	; to 15
+	6	[412]	GETTABUP 	4 0 2	; _ENV "_SP"
+	7	[412]	GETFIELD 	4 4 3	; "Logger"
+	8	[412]	GETFIELD 	4 4 4	; "LogError"
+	9	[412]	LOADK    	5 5	; "NetWorkManager:UpdateRoleNameInfo: role_name must be string, got %s"
+	10	[412]	GETTABUP 	6 0 0	; _ENV "type"
+	11	[412]	MOVE     	7 1
+	12	[412]	CALL     	6 2 0	; 1 in all out
+	13	[412]	CALL     	4 0 1	; all in 0 out
+	14	[413]	LOADK    	1 6	; ""
+	15	[415]	GETTABUP 	4 0 7	; _ENV "math"
+	16	[415]	GETFIELD 	4 4 0	; "type"
+	17	[415]	MOVE     	5 2
+	18	[415]	CALL     	4 2 2	; 1 in 1 out
+	19	[415]	EQK      	4 8 1	; "integer"
+	20	[415]	JMP      	17	; to 38
+	21	[416]	GETTABUP 	4 0 2	; _ENV "_SP"
+	22	[416]	GETFIELD 	4 4 3	; "Logger"
+	23	[416]	GETFIELD 	4 4 4	; "LogError"
+	24	[416]	LOADK    	5 9	; "NetWorkManager:UpdateRoleNameInfo: name_code must be integer, got %s"
+	25	[416]	GETTABUP 	6 0 10	; _ENV "tostring"
+	26	[416]	GETTABUP 	7 0 7	; _ENV "math"
+	27	[416]	GETFIELD 	7 7 0	; "type"
+	28	[416]	MOVE     	8 2
+	29	[416]	CALL     	7 2 2	; 1 in 1 out
+	30	[416]	TEST     	7 1
+	31	[416]	JMP      	3	; to 35
+	32	[416]	GETTABUP 	7 0 0	; _ENV "type"
+	33	[416]	MOVE     	8 2
+	34	[416]	CALL     	7 2 2	; 1 in 1 out
+	35	[416]	CALL     	6 2 0	; 1 in all out
+	36	[416]	CALL     	4 0 1	; all in 0 out
+	37	[417]	LOADI    	2 0
+	38	[419]	GETTABUP 	4 0 7	; _ENV "math"
+	39	[419]	GETFIELD 	4 4 0	; "type"
+	40	[419]	MOVE     	5 3
+	41	[419]	CALL     	4 2 2	; 1 in 1 out
+	42	[419]	EQK      	4 8 1	; "integer"
+	43	[419]	JMP      	17	; to 61
+	44	[420]	GETTABUP 	4 0 2	; _ENV "_SP"
+	45	[420]	GETFIELD 	4 4 3	; "Logger"
+	46	[420]	GETFIELD 	4 4 4	; "LogError"
+	47	[420]	LOADK    	5 11	; "NetWorkManager:UpdateRoleNameInfo: next_rename_time must be integer, got %s"
+	48	[420]	GETTABUP 	6 0 10	; _ENV "tostring"
+	49	[420]	GETTABUP 	7 0 7	; _ENV "math"
+	50	[420]	GETFIELD 	7 7 0	; "type"
+	51	[420]	MOVE     	8 3
+	52	[420]	CALL     	7 2 2	; 1 in 1 out
+	53	[420]	TEST     	7 1
+	54	[420]	JMP      	3	; to 58
+	55	[420]	GETTABUP 	7 0 0	; _ENV "type"
+	56	[420]	MOVE     	8 3
+	57	[420]	CALL     	7 2 2	; 1 in 1 out
+	58	[420]	CALL     	6 2 0	; 1 in all out
+	59	[420]	CALL     	4 0 1	; all in 0 out
+	60	[421]	LOADI    	3 0
+	61	[423]	GETFIELD 	4 0 12	; "PlayerInfo"
+	62	[423]	EQK      	4 13 1	; nil
+	63	[423]	JMP      	6	; to 70
+	64	[424]	GETFIELD 	4 0 12	; "PlayerInfo"
+	65	[424]	SETFIELD 	4 14 1	; "role_name"
+	66	[425]	GETFIELD 	4 0 12	; "PlayerInfo"
+	67	[425]	SETFIELD 	4 15 2	; "name_code"
+	68	[426]	GETFIELD 	4 0 12	; "PlayerInfo"
+	69	[426]	SETFIELD 	4 16 3	; "next_rename_time"
+	70	[428]	GETFIELD 	4 0 17	; "roleBaseInfo"
+	71	[428]	EQK      	4 13 1	; nil
+	72	[428]	JMP      	6	; to 79
+	73	[429]	GETFIELD 	4 0 17	; "roleBaseInfo"
+	74	[429]	SETFIELD 	4 14 1	; "role_name"
+	75	[430]	GETFIELD 	4 0 17	; "roleBaseInfo"
+	76	[430]	SETFIELD 	4 15 2	; "name_code"
+	77	[431]	GETFIELD 	4 0 17	; "roleBaseInfo"
+	78	[431]	SETFIELD 	4 16 3	; "next_rename_time"
+	79	[433]	RETURN0  	
+constants (18) for 0000020abb001330:
+	0	S	"type"
+	1	S	"string"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogError"
+	5	S	"NetWorkManager:UpdateRoleNameInfo: role_name must be string, got %s"
+	6	S	""
+	7	S	"math"
+	8	S	"integer"
+	9	S	"NetWorkManager:UpdateRoleNameInfo: name_code must be integer, got %s"
+	10	S	"tostring"
+	11	S	"NetWorkManager:UpdateRoleNameInfo: next_rename_time must be integer, got %s"
+	12	S	"PlayerInfo"
+	13	N	nil
+	14	S	"role_name"
+	15	S	"name_code"
+	16	S	"next_rename_time"
+	17	S	"roleBaseInfo"
+locals (4) for 0000020abb001330:
+	0	self	1	80
+	1	role_name	1	80
+	2	name_code	1	80
+	3	next_rename_time	1	80
+upvalues (1) for 0000020abb001330:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:439,456> (52 instructions at 0000020abb000eb0)
+3 params, 8 slots, 1 upvalue, 3 locals, 16 constants, 0 functions
+	1	[440]	GETTABUP 	3 0 0	; _ENV "type"
+	2	[440]	MOVE     	4 1
+	3	[440]	CALL     	3 2 2	; 1 in 1 out
+	4	[440]	EQK      	3 1 1	; "string"
+	5	[440]	JMP      	9	; to 15
+	6	[441]	GETTABUP 	3 0 2	; _ENV "_SP"
+	7	[441]	GETFIELD 	3 3 3	; "Logger"
+	8	[441]	GETFIELD 	3 3 4	; "LogError"
+	9	[441]	LOADK    	4 5	; "NetWorkManager:UpdateFamilyRoleNameInfo: family_role_name must be string, got %s"
+	10	[441]	GETTABUP 	5 0 0	; _ENV "type"
+	11	[441]	MOVE     	6 1
+	12	[441]	CALL     	5 2 0	; 1 in all out
+	13	[441]	CALL     	3 0 1	; all in 0 out
+	14	[442]	LOADK    	1 6	; ""
+	15	[444]	GETTABUP 	3 0 7	; _ENV "math"
+	16	[444]	GETFIELD 	3 3 0	; "type"
+	17	[444]	MOVE     	4 2
+	18	[444]	CALL     	3 2 2	; 1 in 1 out
+	19	[444]	EQK      	3 8 1	; "integer"
+	20	[444]	JMP      	17	; to 38
+	21	[445]	GETTABUP 	3 0 2	; _ENV "_SP"
+	22	[445]	GETFIELD 	3 3 3	; "Logger"
+	23	[445]	GETFIELD 	3 3 4	; "LogError"
+	24	[445]	LOADK    	4 9	; "NetWorkManager:UpdateFamilyRoleNameInfo: next_family_rename_time must be integer, got %s"
+	25	[445]	GETTABUP 	5 0 10	; _ENV "tostring"
+	26	[445]	GETTABUP 	6 0 7	; _ENV "math"
+	27	[445]	GETFIELD 	6 6 0	; "type"
+	28	[445]	MOVE     	7 2
+	29	[445]	CALL     	6 2 2	; 1 in 1 out
+	30	[445]	TEST     	6 1
+	31	[445]	JMP      	3	; to 35
+	32	[445]	GETTABUP 	6 0 0	; _ENV "type"
+	33	[445]	MOVE     	7 2
+	34	[445]	CALL     	6 2 2	; 1 in 1 out
+	35	[445]	CALL     	5 2 0	; 1 in all out
+	36	[445]	CALL     	3 0 1	; all in 0 out
+	37	[446]	LOADI    	2 0
+	38	[448]	GETFIELD 	3 0 11	; "PlayerInfo"
+	39	[448]	EQK      	3 12 1	; nil
+	40	[448]	JMP      	4	; to 45
+	41	[449]	GETFIELD 	3 0 11	; "PlayerInfo"
+	42	[449]	SETFIELD 	3 13 1	; "second_role_name"
+	43	[450]	GETFIELD 	3 0 11	; "PlayerInfo"
+	44	[450]	SETFIELD 	3 14 2	; "next_second_rename_time"
+	45	[452]	GETFIELD 	3 0 15	; "roleBaseInfo"
+	46	[452]	EQK      	3 12 1	; nil
+	47	[452]	JMP      	4	; to 52
+	48	[453]	GETFIELD 	3 0 15	; "roleBaseInfo"
+	49	[453]	SETFIELD 	3 13 1	; "second_role_name"
+	50	[454]	GETFIELD 	3 0 15	; "roleBaseInfo"
+	51	[454]	SETFIELD 	3 14 2	; "next_second_rename_time"
+	52	[456]	RETURN0  	
+constants (16) for 0000020abb000eb0:
+	0	S	"type"
+	1	S	"string"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogError"
+	5	S	"NetWorkManager:UpdateFamilyRoleNameInfo: family_role_name must be string, got %s"
+	6	S	""
+	7	S	"math"
+	8	S	"integer"
+	9	S	"NetWorkManager:UpdateFamilyRoleNameInfo: next_family_rename_time must be integer, got %s"
+	10	S	"tostring"
+	11	S	"PlayerInfo"
+	12	N	nil
+	13	S	"second_role_name"
+	14	S	"next_second_rename_time"
+	15	S	"roleBaseInfo"
+locals (3) for 0000020abb000eb0:
+	0	self	1	53
+	1	family_role_name	1	53
+	2	next_family_rename_time	1	53
+upvalues (1) for 0000020abb000eb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:460,465> (20 instructions at 0000020abb000f40)
+1 param, 2 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[461]	GETFIELD 	1 0 0	; "PlayerInfo"
+	2	[461]	EQK      	1 1 1	; nil
+	3	[461]	JMP      	7	; to 11
+	4	[461]	GETFIELD 	1 0 0	; "PlayerInfo"
+	5	[461]	GETFIELD 	1 1 2	; "name_code"
+	6	[461]	EQK      	1 1 1	; nil
+	7	[461]	JMP      	3	; to 11
+	8	[462]	GETFIELD 	1 0 0	; "PlayerInfo"
+	9	[462]	GETFIELD 	1 1 2	; "name_code"
+	10	[462]	RETURN1  	1
+	11	[464]	GETFIELD 	1 0 3	; "roleBaseInfo"
+	12	[464]	TEST     	1 0
+	13	[464]	JMP      	4	; to 18
+	14	[464]	GETFIELD 	1 0 3	; "roleBaseInfo"
+	15	[464]	GETFIELD 	1 1 2	; "name_code"
+	16	[464]	TEST     	1 1
+	17	[464]	JMP      	1	; to 19
+	18	[464]	LOADI    	1 0
+	19	[464]	RETURN1  	1
+	20	[465]	RETURN0  	
+constants (4) for 0000020abb000f40:
+	0	S	"PlayerInfo"
+	1	N	nil
+	2	S	"name_code"
+	3	S	"roleBaseInfo"
+locals (1) for 0000020abb000f40:
+	0	self	1	21
+upvalues (0) for 0000020abb000f40:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:469,474> (20 instructions at 0000020abb000fd0)
+1 param, 2 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[470]	GETFIELD 	1 0 0	; "PlayerInfo"
+	2	[470]	EQK      	1 1 1	; nil
+	3	[470]	JMP      	7	; to 11
+	4	[470]	GETFIELD 	1 0 0	; "PlayerInfo"
+	5	[470]	GETFIELD 	1 1 2	; "next_rename_time"
+	6	[470]	EQK      	1 1 1	; nil
+	7	[470]	JMP      	3	; to 11
+	8	[471]	GETFIELD 	1 0 0	; "PlayerInfo"
+	9	[471]	GETFIELD 	1 1 2	; "next_rename_time"
+	10	[471]	RETURN1  	1
+	11	[473]	GETFIELD 	1 0 3	; "roleBaseInfo"
+	12	[473]	TEST     	1 0
+	13	[473]	JMP      	4	; to 18
+	14	[473]	GETFIELD 	1 0 3	; "roleBaseInfo"
+	15	[473]	GETFIELD 	1 1 2	; "next_rename_time"
+	16	[473]	TEST     	1 1
+	17	[473]	JMP      	1	; to 19
+	18	[473]	LOADI    	1 0
+	19	[473]	RETURN1  	1
+	20	[474]	RETURN0  	
+constants (4) for 0000020abb000fd0:
+	0	S	"PlayerInfo"
+	1	N	nil
+	2	S	"next_rename_time"
+	3	S	"roleBaseInfo"
+locals (1) for 0000020abb000fd0:
+	0	self	1	21
+upvalues (0) for 0000020abb000fd0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:479,484> (20 instructions at 0000020abb001060)
+1 param, 2 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[480]	GETFIELD 	1 0 0	; "PlayerInfo"
+	2	[480]	EQK      	1 1 1	; nil
+	3	[480]	JMP      	7	; to 11
+	4	[480]	GETFIELD 	1 0 0	; "PlayerInfo"
+	5	[480]	GETFIELD 	1 1 2	; "next_second_rename_time"
+	6	[480]	EQK      	1 1 1	; nil
+	7	[480]	JMP      	3	; to 11
+	8	[481]	GETFIELD 	1 0 0	; "PlayerInfo"
+	9	[481]	GETFIELD 	1 1 2	; "next_second_rename_time"
+	10	[481]	RETURN1  	1
+	11	[483]	GETFIELD 	1 0 3	; "roleBaseInfo"
+	12	[483]	TEST     	1 0
+	13	[483]	JMP      	4	; to 18
+	14	[483]	GETFIELD 	1 0 3	; "roleBaseInfo"
+	15	[483]	GETFIELD 	1 1 2	; "next_second_rename_time"
+	16	[483]	TEST     	1 1
+	17	[483]	JMP      	1	; to 19
+	18	[483]	LOADI    	1 0
+	19	[483]	RETURN1  	1
+	20	[484]	RETURN0  	
+constants (4) for 0000020abb001060:
+	0	S	"PlayerInfo"
+	1	N	nil
+	2	S	"next_second_rename_time"
+	3	S	"roleBaseInfo"
+locals (1) for 0000020abb001060:
+	0	self	1	21
+upvalues (0) for 0000020abb001060:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:487,491> (10 instructions at 0000020abb0013c0)
+3 params, 7 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[488]	GETFIELD 	3 0 0	; "LoginDoneCallBack"
+	2	[488]	TEST     	3 0
+	3	[488]	JMP      	6	; to 10
+	4	[489]	GETFIELD 	3 0 0	; "LoginDoneCallBack"
+	5	[489]	SELF     	3 3 1k	; "Register"
+	6	[489]	MOVE     	5 1
+	7	[489]	MOVE     	6 2
+	8	[489]	TAILCALL 	3 4 0	; 3 in
+	9	[489]	RETURN   	3 0 0	; all out
+	10	[491]	RETURN0  	
+constants (2) for 0000020abb0013c0:
+	0	S	"LoginDoneCallBack"
+	1	S	"Register"
+locals (3) for 0000020abb0013c0:
+	0	self	1	11
+	1	obj	1	11
+	2	func	1	11
+upvalues (0) for 0000020abb0013c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:495,499> (9 instructions at 0000020abb0005b0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[496]	GETFIELD 	2 0 0	; "LoginDoneCallBack"
+	2	[496]	TEST     	2 0
+	3	[496]	JMP      	5	; to 9
+	4	[497]	GETFIELD 	2 0 0	; "LoginDoneCallBack"
+	5	[497]	SELF     	2 2 1k	; "UnRegister"
+	6	[497]	MOVE     	4 1
+	7	[497]	TAILCALL 	2 3 0	; 2 in
+	8	[497]	RETURN   	2 0 0	; all out
+	9	[499]	RETURN0  	
+constants (2) for 0000020abb0005b0:
+	0	S	"LoginDoneCallBack"
+	1	S	"UnRegister"
+locals (2) for 0000020abb0005b0:
+	0	self	1	10
+	1	bindId	1	10
+upvalues (0) for 0000020abb0005b0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:503,507> (10 instructions at 0000020abb0085b0)
+3 params, 7 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[504]	GETFIELD 	3 0 0	; "CreateRoleDoneCallBack"
+	2	[504]	TEST     	3 0
+	3	[504]	JMP      	6	; to 10
+	4	[505]	GETFIELD 	3 0 0	; "CreateRoleDoneCallBack"
+	5	[505]	SELF     	3 3 1k	; "Bind"
+	6	[505]	MOVE     	5 1
+	7	[505]	MOVE     	6 2
+	8	[505]	TAILCALL 	3 4 0	; 3 in
+	9	[505]	RETURN   	3 0 0	; all out
+	10	[507]	RETURN0  	
+constants (2) for 0000020abb0085b0:
+	0	S	"CreateRoleDoneCallBack"
+	1	S	"Bind"
+locals (3) for 0000020abb0085b0:
+	0	self	1	11
+	1	obj	1	11
+	2	func	1	11
+upvalues (0) for 0000020abb0085b0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:510,514> (8 instructions at 0000020abb0078c0)
+1 param, 3 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[511]	GETFIELD 	1 0 0	; "CreateRoleDoneCallBack"
+	2	[511]	TEST     	1 0
+	3	[511]	JMP      	4	; to 8
+	4	[512]	GETFIELD 	1 0 0	; "CreateRoleDoneCallBack"
+	5	[512]	SELF     	1 1 1k	; "UnBind"
+	6	[512]	TAILCALL 	1 2 0	; 1 in
+	7	[512]	RETURN   	1 0 0	; all out
+	8	[514]	RETURN0  	
+constants (2) for 0000020abb0078c0:
+	0	S	"CreateRoleDoneCallBack"
+	1	S	"UnBind"
+locals (1) for 0000020abb0078c0:
+	0	self	1	9
+upvalues (0) for 0000020abb0078c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:529,574> (145 instructions at 0000020abb0087f0)
+1 param, 6 slots, 1 upvalue, 1 local, 45 constants, 0 functions
+	1	[530]	GETTABUP 	1 0 1	; _ENV "_SP"
+	2	[530]	GETFIELD 	1 1 2	; "NetWork"
+	3	[530]	SELF     	1 1 3k	; "RegisterNetHandler"
+	4	[530]	GETTABUP 	3 0 1	; _ENV "_SP"
+	5	[530]	GETFIELD 	3 3 4	; "MsgInfo"
+	6	[530]	GETFIELD 	3 3 5	; "MsgType"
+	7	[530]	GETFIELD 	3 3 6	; "SC_RES_ENTER_MAP"
+	8	[530]	GETFIELD 	3 3 7	; "cmd"
+	9	[530]	MOVE     	4 0
+	10	[530]	GETFIELD 	5 0 8	; "OnEnterMapRsp"
+	11	[530]	CALL     	1 5 2	; 4 in 1 out
+	12	[530]	SETFIELD 	0 0 1	; "enterMapRspEventId"
+	13	[531]	GETTABUP 	1 0 1	; _ENV "_SP"
+	14	[531]	GETFIELD 	1 1 2	; "NetWork"
+	15	[531]	SELF     	1 1 3k	; "RegisterNetHandler"
+	16	[531]	GETTABUP 	3 0 1	; _ENV "_SP"
+	17	[531]	GETFIELD 	3 3 4	; "MsgInfo"
+	18	[531]	GETFIELD 	3 3 5	; "MsgType"
+	19	[531]	GETFIELD 	3 3 10	; "SC_FINISH_ENTER_MAP"
+	20	[531]	GETFIELD 	3 3 7	; "cmd"
+	21	[531]	MOVE     	4 0
+	22	[531]	GETFIELD 	5 0 11	; "OnEnterMapFinishRsp"
+	23	[531]	CALL     	1 5 2	; 4 in 1 out
+	24	[531]	SETFIELD 	0 9 1	; "enterMapFinishEventID"
+	25	[533]	NEWTABLE 	1 0 0	; 0
+	26	[533]	EXTRAARG 	0
+	27	[533]	SETFIELD 	0 12 1	; "ServerGlobalConfig"
+	28	[536]	GETTABUP 	1 0 1	; _ENV "_SP"
+	29	[536]	GETFIELD 	1 1 2	; "NetWork"
+	30	[536]	SELF     	1 1 3k	; "RegisterNetHandler"
+	31	[536]	GETTABUP 	3 0 1	; _ENV "_SP"
+	32	[536]	GETFIELD 	3 3 4	; "MsgInfo"
+	33	[536]	GETFIELD 	3 3 5	; "MsgType"
+	34	[536]	GETFIELD 	3 3 14	; "SC_PLAYER_ATTR_UPDATE_NTF"
+	35	[536]	GETFIELD 	3 3 7	; "cmd"
+	36	[536]	MOVE     	4 0
+	37	[536]	GETFIELD 	5 0 15	; "OnPlayerATTRUpdateRsp"
+	38	[536]	CALL     	1 5 2	; 4 in 1 out
+	39	[536]	SETFIELD 	0 13 1	; "PlayerATTRUpdateRspEventID"
+	40	[539]	GETTABUP 	1 0 1	; _ENV "_SP"
+	41	[539]	GETFIELD 	1 1 17	; "DeclarationUtil"
+	42	[539]	GETFIELD 	1 1 18	; "LuaMultiCastDelegate"
+	43	[539]	CALL     	1 1 2	; 0 in 1 out
+	44	[539]	SETFIELD 	0 16 1	; "OnSatietyValueChangeDelegate"
+	45	[541]	GETTABUP 	1 0 1	; _ENV "_SP"
+	46	[541]	GETFIELD 	1 1 17	; "DeclarationUtil"
+	47	[541]	GETFIELD 	1 1 18	; "LuaMultiCastDelegate"
+	48	[541]	CALL     	1 1 2	; 0 in 1 out
+	49	[541]	SETFIELD 	0 19 1	; "OnStaminaCurChangeDelegate"
+	50	[543]	GETTABUP 	1 0 1	; _ENV "_SP"
+	51	[543]	GETFIELD 	1 1 17	; "DeclarationUtil"
+	52	[543]	GETFIELD 	1 1 18	; "LuaMultiCastDelegate"
+	53	[543]	CALL     	1 1 2	; 0 in 1 out
+	54	[543]	SETFIELD 	0 20 1	; "OnStaminaFullTimeChangeDelegate"
+	55	[546]	GETTABUP 	1 0 1	; _ENV "_SP"
+	56	[546]	GETFIELD 	1 1 17	; "DeclarationUtil"
+	57	[546]	GETFIELD 	1 1 18	; "LuaMultiCastDelegate"
+	58	[546]	CALL     	1 1 2	; 0 in 1 out
+	59	[546]	SETFIELD 	0 21 1	; "OnTemporaryLiquidPoolChangeDelegate"
+	60	[549]	GETTABUP 	1 0 1	; _ENV "_SP"
+	61	[549]	GETFIELD 	1 1 17	; "DeclarationUtil"
+	62	[549]	GETFIELD 	1 1 18	; "LuaMultiCastDelegate"
+	63	[549]	CALL     	1 1 2	; 0 in 1 out
+	64	[549]	SETFIELD 	0 22 1	; "OnWorldLevelCurChangeDelegate"
+	65	[550]	GETTABUP 	1 0 1	; _ENV "_SP"
+	66	[550]	GETFIELD 	1 1 17	; "DeclarationUtil"
+	67	[550]	GETFIELD 	1 1 18	; "LuaMultiCastDelegate"
+	68	[550]	CALL     	1 1 2	; 0 in 1 out
+	69	[550]	SETFIELD 	0 23 1	; "OnWorldLevelMaxChangeDelegate"
+	70	[551]	GETTABUP 	1 0 1	; _ENV "_SP"
+	71	[551]	GETFIELD 	1 1 17	; "DeclarationUtil"
+	72	[551]	GETFIELD 	1 1 18	; "LuaMultiCastDelegate"
+	73	[551]	CALL     	1 1 2	; 0 in 1 out
+	74	[551]	SETFIELD 	0 24 1	; "OnTeamLevelChangeDelegate"
+	75	[552]	GETTABUP 	1 0 1	; _ENV "_SP"
+	76	[552]	GETFIELD 	1 1 17	; "DeclarationUtil"
+	77	[552]	GETFIELD 	1 1 18	; "LuaMultiCastDelegate"
+	78	[552]	CALL     	1 1 2	; 0 in 1 out
+	79	[552]	SETFIELD 	0 25 1	; "OnWorldAndTeamLevelChangeDelegate"
+	80	[553]	GETTABUP 	1 0 1	; _ENV "_SP"
+	81	[553]	GETFIELD 	1 1 17	; "DeclarationUtil"
+	82	[553]	GETFIELD 	1 1 18	; "LuaMultiCastDelegate"
+	83	[553]	CALL     	1 1 2	; 0 in 1 out
+	84	[553]	SETFIELD 	0 26 1	; "OnWorldAndTeamLevelErrorCodeDelegate"
+	85	[556]	GETTABUP 	1 0 1	; _ENV "_SP"
+	86	[556]	GETFIELD 	1 1 2	; "NetWork"
+	87	[556]	SELF     	1 1 3k	; "RegisterNetHandler"
+	88	[556]	GETTABUP 	3 0 1	; _ENV "_SP"
+	89	[556]	GETFIELD 	3 3 4	; "MsgInfo"
+	90	[556]	GETFIELD 	3 3 5	; "MsgType"
+	91	[556]	GETFIELD 	3 3 28	; "SC_PLAYER_LEVEL_DATA_NTF"
+	92	[556]	GETFIELD 	3 3 7	; "cmd"
+	93	[556]	MOVE     	4 0
+	94	[556]	GETFIELD 	5 0 29	; "OnPlayerLevelDataRsp"
+	95	[556]	CALL     	1 5 2	; 4 in 1 out
+	96	[556]	SETFIELD 	0 27 1	; "PlayerLevelDataRspEventID"
+	97	[557]	GETTABUP 	1 0 1	; _ENV "_SP"
+	98	[557]	GETFIELD 	1 1 2	; "NetWork"
+	99	[557]	SELF     	1 1 3k	; "RegisterNetHandler"
+	100	[557]	GETTABUP 	3 0 1	; _ENV "_SP"
+	101	[557]	GETFIELD 	3 3 4	; "MsgInfo"
+	102	[557]	GETFIELD 	3 3 5	; "MsgType"
+	103	[557]	GETFIELD 	3 3 31	; "SC_CHANGE_WORLD_LEVEL"
+	104	[557]	GETFIELD 	3 3 7	; "cmd"
+	105	[557]	MOVE     	4 0
+	106	[557]	GETFIELD 	5 0 32	; "OnChangeWorldLevelRsp"
+	107	[557]	CALL     	1 5 2	; 4 in 1 out
+	108	[557]	SETFIELD 	0 30 1	; "ChangeWorldLevelRspEventID"
+	109	[558]	GETTABUP 	1 0 1	; _ENV "_SP"
+	110	[558]	GETFIELD 	1 1 2	; "NetWork"
+	111	[558]	SELF     	1 1 3k	; "RegisterNetHandler"
+	112	[558]	GETTABUP 	3 0 1	; _ENV "_SP"
+	113	[558]	GETFIELD 	3 3 4	; "MsgInfo"
+	114	[558]	GETFIELD 	3 3 5	; "MsgType"
+	115	[558]	GETFIELD 	3 3 34	; "SC_MONEY_UPDATE"
+	116	[558]	GETFIELD 	3 3 7	; "cmd"
+	117	[558]	MOVE     	4 0
+	118	[558]	GETFIELD 	5 0 35	; "OnMoneyUpdateRsp"
+	119	[558]	CALL     	1 5 2	; 4 in 1 out
+	120	[558]	SETFIELD 	0 33 1	; "MoneyUpdateRspEventID"
+	121	[559]	GETTABUP 	1 0 1	; _ENV "_SP"
+	122	[559]	GETFIELD 	1 1 2	; "NetWork"
+	123	[559]	SELF     	1 1 3k	; "RegisterNetHandler"
+	124	[559]	GETTABUP 	3 0 1	; _ENV "_SP"
+	125	[559]	GETFIELD 	3 3 4	; "MsgInfo"
+	126	[559]	GETFIELD 	3 3 5	; "MsgType"
+	127	[559]	GETFIELD 	3 3 37	; "SC_ACCOUNT_INFO_QUERY_RSP"
+	128	[559]	GETFIELD 	3 3 7	; "cmd"
+	129	[559]	MOVE     	4 0
+	130	[559]	GETFIELD 	5 0 38	; "_OnAccountInfoQueryRsp"
+	131	[559]	CALL     	1 5 2	; 4 in 1 out
+	132	[559]	SETFIELD 	0 36 1	; "AccountInfoQueryRspEventID"
+	133	[561]	NEWTABLE 	1 0 0	; 0
+	134	[561]	EXTRAARG 	0
+	135	[561]	SETFIELD 	0 39 1	; "roleBaseInfo"
+	136	[562]	NEWTABLE 	1 0 0	; 0
+	137	[562]	EXTRAARG 	0
+	138	[562]	SETFIELD 	0 40 1	; "playerAttrData"
+	139	[570]	NEWTABLE 	1 0 0	; 0
+	140	[570]	EXTRAARG 	0
+	141	[570]	SETFIELD 	0 41 1	; "moneyData"
+	142	[571]	SELF     	1 0 42k	; "InitMoneyData"
+	143	[571]	CALL     	1 2 1	; 1 in 0 out
+	144	[573]	SETFIELD 	0 43 44k	; "TargetMapID" nil
+	145	[574]	RETURN0  	
+constants (45) for 0000020abb0087f0:
+	0	S	"enterMapRspEventId"
+	1	S	"_SP"
+	2	S	"NetWork"
+	3	S	"RegisterNetHandler"
+	4	S	"MsgInfo"
+	5	S	"MsgType"
+	6	S	"SC_RES_ENTER_MAP"
+	7	S	"cmd"
+	8	S	"OnEnterMapRsp"
+	9	S	"enterMapFinishEventID"
+	10	S	"SC_FINISH_ENTER_MAP"
+	11	S	"OnEnterMapFinishRsp"
+	12	S	"ServerGlobalConfig"
+	13	S	"PlayerATTRUpdateRspEventID"
+	14	S	"SC_PLAYER_ATTR_UPDATE_NTF"
+	15	S	"OnPlayerATTRUpdateRsp"
+	16	S	"OnSatietyValueChangeDelegate"
+	17	S	"DeclarationUtil"
+	18	S	"LuaMultiCastDelegate"
+	19	S	"OnStaminaCurChangeDelegate"
+	20	S	"OnStaminaFullTimeChangeDelegate"
+	21	S	"OnTemporaryLiquidPoolChangeDelegate"
+	22	S	"OnWorldLevelCurChangeDelegate"
+	23	S	"OnWorldLevelMaxChangeDelegate"
+	24	S	"OnTeamLevelChangeDelegate"
+	25	S	"OnWorldAndTeamLevelChangeDelegate"
+	26	S	"OnWorldAndTeamLevelErrorCodeDelegate"
+	27	S	"PlayerLevelDataRspEventID"
+	28	S	"SC_PLAYER_LEVEL_DATA_NTF"
+	29	S	"OnPlayerLevelDataRsp"
+	30	S	"ChangeWorldLevelRspEventID"
+	31	S	"SC_CHANGE_WORLD_LEVEL"
+	32	S	"OnChangeWorldLevelRsp"
+	33	S	"MoneyUpdateRspEventID"
+	34	S	"SC_MONEY_UPDATE"
+	35	S	"OnMoneyUpdateRsp"
+	36	S	"AccountInfoQueryRspEventID"
+	37	S	"SC_ACCOUNT_INFO_QUERY_RSP"
+	38	S	"_OnAccountInfoQueryRsp"
+	39	S	"roleBaseInfo"
+	40	S	"playerAttrData"
+	41	S	"moneyData"
+	42	S	"InitMoneyData"
+	43	S	"TargetMapID"
+	44	N	nil
+locals (1) for 0000020abb0087f0:
+	0	self	1	146
+upvalues (1) for 0000020abb0087f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:576,592> (43 instructions at 0000020abb008370)
+1 param, 4 slots, 1 upvalue, 1 local, 11 constants, 0 functions
+	1	[577]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[577]	GETFIELD 	1 1 1	; "NetWork"
+	3	[577]	SELF     	1 1 2k	; "UnRegisterNetHandler"
+	4	[577]	GETFIELD 	3 0 3	; "enterMapRspEventId"
+	5	[577]	CALL     	1 3 1	; 2 in 0 out
+	6	[578]	SETFIELD 	0 3 4k	; "enterMapRspEventId" nil
+	7	[579]	GETTABUP 	1 0 0	; _ENV "_SP"
+	8	[579]	GETFIELD 	1 1 1	; "NetWork"
+	9	[579]	SELF     	1 1 2k	; "UnRegisterNetHandler"
+	10	[579]	GETFIELD 	3 0 5	; "enterMapFinishEventID"
+	11	[579]	CALL     	1 3 1	; 2 in 0 out
+	12	[580]	SETFIELD 	0 5 4k	; "enterMapFinishEventID" nil
+	13	[581]	GETTABUP 	1 0 0	; _ENV "_SP"
+	14	[581]	GETFIELD 	1 1 1	; "NetWork"
+	15	[581]	SELF     	1 1 2k	; "UnRegisterNetHandler"
+	16	[581]	GETFIELD 	3 0 6	; "PlayerATTRUpdateRspEventID"
+	17	[581]	CALL     	1 3 1	; 2 in 0 out
+	18	[582]	SETFIELD 	0 6 4k	; "PlayerATTRUpdateRspEventID" nil
+	19	[584]	GETTABUP 	1 0 0	; _ENV "_SP"
+	20	[584]	GETFIELD 	1 1 1	; "NetWork"
+	21	[584]	SELF     	1 1 2k	; "UnRegisterNetHandler"
+	22	[584]	GETFIELD 	3 0 7	; "PlayerLevelDataRspEventID"
+	23	[584]	CALL     	1 3 1	; 2 in 0 out
+	24	[585]	SETFIELD 	0 7 4k	; "PlayerLevelDataRspEventID" nil
+	25	[586]	GETTABUP 	1 0 0	; _ENV "_SP"
+	26	[586]	GETFIELD 	1 1 1	; "NetWork"
+	27	[586]	SELF     	1 1 2k	; "UnRegisterNetHandler"
+	28	[586]	GETFIELD 	3 0 8	; "ChangeWorldLevelRspEventID"
+	29	[586]	CALL     	1 3 1	; 2 in 0 out
+	30	[587]	SETFIELD 	0 8 4k	; "ChangeWorldLevelRspEventID" nil
+	31	[588]	GETTABUP 	1 0 0	; _ENV "_SP"
+	32	[588]	GETFIELD 	1 1 1	; "NetWork"
+	33	[588]	SELF     	1 1 2k	; "UnRegisterNetHandler"
+	34	[588]	GETFIELD 	3 0 9	; "MoneyUpdateRspEventID"
+	35	[588]	CALL     	1 3 1	; 2 in 0 out
+	36	[589]	SETFIELD 	0 9 4k	; "MoneyUpdateRspEventID" nil
+	37	[590]	GETTABUP 	1 0 0	; _ENV "_SP"
+	38	[590]	GETFIELD 	1 1 1	; "NetWork"
+	39	[590]	SELF     	1 1 2k	; "UnRegisterNetHandler"
+	40	[590]	GETFIELD 	3 0 10	; "AccountInfoQueryRspEventID"
+	41	[590]	CALL     	1 3 1	; 2 in 0 out
+	42	[591]	SETFIELD 	0 10 4k	; "AccountInfoQueryRspEventID" nil
+	43	[592]	RETURN0  	
+constants (11) for 0000020abb008370:
+	0	S	"_SP"
+	1	S	"NetWork"
+	2	S	"UnRegisterNetHandler"
+	3	S	"enterMapRspEventId"
+	4	N	nil
+	5	S	"enterMapFinishEventID"
+	6	S	"PlayerATTRUpdateRspEventID"
+	7	S	"PlayerLevelDataRspEventID"
+	8	S	"ChangeWorldLevelRspEventID"
+	9	S	"MoneyUpdateRspEventID"
+	10	S	"AccountInfoQueryRspEventID"
+locals (1) for 0000020abb008370:
+	0	self	1	44
+upvalues (1) for 0000020abb008370:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:595,600> (17 instructions at 0000020abb0089a0)
+1 param, 4 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[596]	GETFIELD 	1 0 0	; "roleBaseInfo"
+	2	[596]	EQK      	1 1 0	; nil
+	3	[596]	JMP      	5	; to 9
+	4	[597]	GETTABUP 	1 0 2	; _ENV "_SP"
+	5	[597]	GETFIELD 	1 1 3	; "Logger"
+	6	[597]	GETFIELD 	1 1 4	; "LogWarn"
+	7	[597]	LOADK    	2 5	; "NetWorkManager:GetSatietyValue roleInfo is nil"
+	8	[597]	CALL     	1 2 1	; 1 in 0 out
+	9	[599]	SELF     	1 0 6k	; "GetPlayerAttrValue"
+	10	[599]	GETFIELD 	3 0 7	; "PlayerAttrType"
+	11	[599]	GETFIELD 	3 3 8	; "ENM_PLAYER_ATTR_SATIETY"
+	12	[599]	CALL     	1 3 2	; 2 in 1 out
+	13	[599]	TEST     	1 1
+	14	[599]	JMP      	1	; to 16
+	15	[599]	LOADI    	1 0
+	16	[599]	RETURN1  	1
+	17	[600]	RETURN0  	
+constants (9) for 0000020abb0089a0:
+	0	S	"roleBaseInfo"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"NetWorkManager:GetSatietyValue roleInfo is nil"
+	6	S	"GetPlayerAttrValue"
+	7	S	"PlayerAttrType"
+	8	S	"ENM_PLAYER_ATTR_SATIETY"
+locals (1) for 0000020abb0089a0:
+	0	self	1	18
+upvalues (1) for 0000020abb0089a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:603,608> (17 instructions at 0000020abb007e60)
+1 param, 4 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[604]	GETFIELD 	1 0 0	; "roleBaseInfo"
+	2	[604]	EQK      	1 1 0	; nil
+	3	[604]	JMP      	5	; to 9
+	4	[605]	GETTABUP 	1 0 2	; _ENV "_SP"
+	5	[605]	GETFIELD 	1 1 3	; "Logger"
+	6	[605]	GETFIELD 	1 1 4	; "LogWarn"
+	7	[605]	LOADK    	2 5	; "NetWorkManager:GetCoinNum roleInfo is nil"
+	8	[605]	CALL     	1 2 1	; 1 in 0 out
+	9	[607]	SELF     	1 0 6k	; "GetPlayerAttrValue"
+	10	[607]	GETFIELD 	3 0 7	; "PlayerAttrType"
+	11	[607]	GETFIELD 	3 3 8	; "ENM_PLAYER_ATTR_COIN"
+	12	[607]	CALL     	1 3 2	; 2 in 1 out
+	13	[607]	TEST     	1 1
+	14	[607]	JMP      	1	; to 16
+	15	[607]	LOADI    	1 0
+	16	[607]	RETURN1  	1
+	17	[608]	RETURN0  	
+constants (9) for 0000020abb007e60:
+	0	S	"roleBaseInfo"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"NetWorkManager:GetCoinNum roleInfo is nil"
+	6	S	"GetPlayerAttrValue"
+	7	S	"PlayerAttrType"
+	8	S	"ENM_PLAYER_ATTR_COIN"
+locals (1) for 0000020abb007e60:
+	0	self	1	18
+upvalues (1) for 0000020abb007e60:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:611,616> (17 instructions at 0000020abb008640)
+1 param, 4 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[612]	GETFIELD 	1 0 0	; "roleBaseInfo"
+	2	[612]	EQK      	1 1 0	; nil
+	3	[612]	JMP      	5	; to 9
+	4	[613]	GETTABUP 	1 0 2	; _ENV "_SP"
+	5	[613]	GETFIELD 	1 1 3	; "Logger"
+	6	[613]	GETFIELD 	1 1 4	; "LogWarn"
+	7	[613]	LOADK    	2 5	; "NetWorkManager:GetStaminaCur roleInfo is nil"
+	8	[613]	CALL     	1 2 1	; 1 in 0 out
+	9	[615]	SELF     	1 0 6k	; "GetPlayerAttrValue"
+	10	[615]	GETFIELD 	3 0 7	; "PlayerAttrType"
+	11	[615]	GETFIELD 	3 3 8	; "ENM_PLAYER_ATTR_STAMINA_CUR"
+	12	[615]	CALL     	1 3 2	; 2 in 1 out
+	13	[615]	TEST     	1 1
+	14	[615]	JMP      	1	; to 16
+	15	[615]	LOADI    	1 0
+	16	[615]	RETURN1  	1
+	17	[616]	RETURN0  	
+constants (9) for 0000020abb008640:
+	0	S	"roleBaseInfo"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"NetWorkManager:GetStaminaCur roleInfo is nil"
+	6	S	"GetPlayerAttrValue"
+	7	S	"PlayerAttrType"
+	8	S	"ENM_PLAYER_ATTR_STAMINA_CUR"
+locals (1) for 0000020abb008640:
+	0	self	1	18
+upvalues (1) for 0000020abb008640:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:619,624> (17 instructions at 0000020abb007290)
+1 param, 4 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[620]	GETFIELD 	1 0 0	; "roleBaseInfo"
+	2	[620]	EQK      	1 1 0	; nil
+	3	[620]	JMP      	5	; to 9
+	4	[621]	GETTABUP 	1 0 2	; _ENV "_SP"
+	5	[621]	GETFIELD 	1 1 3	; "Logger"
+	6	[621]	GETFIELD 	1 1 4	; "LogWarn"
+	7	[621]	LOADK    	2 5	; "NetWorkManager:GetStaminaFullTime roleInfo is nil"
+	8	[621]	CALL     	1 2 1	; 1 in 0 out
+	9	[623]	SELF     	1 0 6k	; "GetPlayerAttrValue"
+	10	[623]	GETFIELD 	3 0 7	; "PlayerAttrType"
+	11	[623]	GETFIELD 	3 3 8	; "ENM_PLAYER_ATTR_STAMINA_FULLTIME"
+	12	[623]	CALL     	1 3 2	; 2 in 1 out
+	13	[623]	TEST     	1 1
+	14	[623]	JMP      	1	; to 16
+	15	[623]	LOADI    	1 0
+	16	[623]	RETURN1  	1
+	17	[624]	RETURN0  	
+constants (9) for 0000020abb007290:
+	0	S	"roleBaseInfo"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"NetWorkManager:GetStaminaFullTime roleInfo is nil"
+	6	S	"GetPlayerAttrValue"
+	7	S	"PlayerAttrType"
+	8	S	"ENM_PLAYER_ATTR_STAMINA_FULLTIME"
+locals (1) for 0000020abb007290:
+	0	self	1	18
+upvalues (1) for 0000020abb007290:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:626,631> (16 instructions at 0000020abb007b90)
+1 param, 3 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[627]	GETFIELD 	1 0 0	; "roleBaseInfo"
+	2	[627]	EQK      	1 1 0	; nil
+	3	[627]	JMP      	5	; to 9
+	4	[628]	GETTABUP 	1 0 2	; _ENV "_SP"
+	5	[628]	GETFIELD 	1 1 3	; "Logger"
+	6	[628]	GETFIELD 	1 1 4	; "LogWarn"
+	7	[628]	LOADK    	2 5	; "NetWorkManager:GetTemporaryLiquidPool roleInfo is nil"
+	8	[628]	CALL     	1 2 1	; 1 in 0 out
+	9	[630]	GETFIELD 	1 0 0	; "roleBaseInfo"
+	10	[630]	GETFIELD 	1 1 6	; "temporary_liquid"
+	11	[630]	TEST     	1 1
+	12	[630]	JMP      	2	; to 15
+	13	[630]	NEWTABLE 	1 0 0	; 0
+	14	[630]	EXTRAARG 	0
+	15	[630]	RETURN1  	1
+	16	[631]	RETURN0  	
+constants (7) for 0000020abb007b90:
+	0	S	"roleBaseInfo"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"NetWorkManager:GetTemporaryLiquidPool roleInfo is nil"
+	6	S	"temporary_liquid"
+locals (1) for 0000020abb007b90:
+	0	self	1	17
+upvalues (1) for 0000020abb007b90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:641,664> (62 instructions at 0000020abb0077a0)
+3 params, 17 slots, 1 upvalue, 13 locals, 16 constants, 0 functions
+	1	[642]	GETTABUP 	3 0 0	; _ENV "_SP"
+	2	[642]	GETFIELD 	3 3 1	; "MsgEnum"
+	3	[642]	GETFIELD 	3 3 2	; "EBattleResultType"
+	4	[642]	GETFIELD 	3 3 3	; "ENM_BATTLE_RESULT_TYPE_SUCCESS"
+	5	[642]	EQ       	2 3 1
+	6	[642]	JMP      	1	; to 8
+	7	[642]	LFALSESKIP	3
+	8	[642]	LOADTRUE 	3
+	9	[643]	NEWTABLE 	4 0 0	; 0
+	10	[643]	EXTRAARG 	0
+	11	[644]	LOADI    	5 0
+	12	[645]	LOADI    	6 -1
+	13	[646]	LOADI    	7 1
+	14	[646]	SELF     	8 1 4k	; "Num"
+	15	[646]	CALL     	8 2 2	; 1 in 1 out
+	16	[646]	LOADI    	9 1
+	17	[646]	FORPREP  	7 30	; to 48
+	18	[647]	GETTABLE 	11 1 10
+	19	[648]	GETFIELD 	12 11 5	; "TemporaryLiquid"
+	20	[649]	TEST     	3 0
+	21	[649]	JMP      	6	; to 28
+	22	[649]	GETFIELD 	13 11 6	; "HP"
+	23	[649]	LEI      	13 0 0
+	24	[649]	JMP      	3	; to 28
+	25	[649]	GEI      	12 0 0
+	26	[649]	JMP      	1	; to 28
+	27	[650]	LOADI    	12 0
+	28	[652]	GEI      	12 0 0
+	29	[652]	JMP      	18	; to 48
+	30	[653]	LEN      	13 4
+	31	[653]	ADDI     	13 13 1
+	32	[653]	MMBINI   	13 1 6 0	; __add
+	33	[653]	NEWTABLE 	14 2 0	; 0
+	34	[653]	EXTRAARG 	0
+	35	[653]	GETFIELD 	15 11 8	; "InstID"
+	36	[653]	SETFIELD 	14 7 15	; "chara_uid"
+	37	[653]	GETTABUP 	15 0 10	; _ENV "math"
+	38	[653]	GETFIELD 	15 15 11	; "floor"
+	39	[653]	MULK     	16 12 12	; 10000
+	40	[653]	MMBINK   	12 12 8 0	; __mul 10000
+	41	[653]	CALL     	15 2 2	; 1 in 1 out
+	42	[653]	SETFIELD 	14 9 15	; "value"
+	43	[653]	SETTABLE 	4 13 14
+	44	[654]	LT       	6 12 0
+	45	[654]	JMP      	2	; to 48
+	46	[655]	MOVE     	6 12
+	47	[656]	LEN      	5 4
+	48	[646]	FORLOOP  	7 31	; to 18
+	49	[660]	GTI      	5 1 0
+	50	[660]	JMP      	10	; to 61
+	51	[661]	GETTABUP 	7 0 13	; _ENV "table"
+	52	[661]	GETFIELD 	7 7 14	; "insert"
+	53	[661]	MOVE     	8 4
+	54	[661]	LOADI    	9 1
+	55	[661]	GETTABUP 	10 0 13	; _ENV "table"
+	56	[661]	GETFIELD 	10 10 15	; "remove"
+	57	[661]	MOVE     	11 4
+	58	[661]	MOVE     	12 5
+	59	[661]	CALL     	10 3 0	; 2 in all out
+	60	[661]	CALL     	7 0 1	; all in 0 out
+	61	[663]	RETURN1  	4
+	62	[664]	RETURN0  	
+constants (16) for 0000020abb0077a0:
+	0	S	"_SP"
+	1	S	"MsgEnum"
+	2	S	"EBattleResultType"
+	3	S	"ENM_BATTLE_RESULT_TYPE_SUCCESS"
+	4	S	"Num"
+	5	S	"TemporaryLiquid"
+	6	S	"HP"
+	7	S	"chara_uid"
+	8	S	"InstID"
+	9	S	"value"
+	10	S	"math"
+	11	S	"floor"
+	12	I	10000
+	13	S	"table"
+	14	S	"insert"
+	15	S	"remove"
+locals (13) for 0000020abb0077a0:
+	0	self	1	63
+	1	Snapshots	1	63
+	2	BattleResult	1	63
+	3	bVictory	9	63
+	4	ProtoList	11	63
+	5	MaxIndex	12	63
+	6	MaxValue	13	63
+	7	(for state)	17	49
+	8	(for state)	17	49
+	9	(for state)	17	49
+	10	index	18	48
+	11	Snapshot	19	48
+	12	Value	20	48
+upvalues (1) for 0000020abb0077a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:667,677> (29 instructions at 0000020abb007200)
+1 param, 3 slots, 1 upvalue, 1 local, 8 constants, 0 functions
+	1	[668]	SELF     	1 0 0k	; "IsNetMode"
+	2	[668]	CALL     	1 2 2	; 1 in 1 out
+	3	[668]	TEST     	1 1
+	4	[668]	JMP      	2	; to 7
+	5	[669]	LOADI    	1 0
+	6	[669]	RETURN1  	1
+	7	[671]	GETFIELD 	1 0 1	; "roleBaseInfo"
+	8	[671]	TEST     	1 0
+	9	[671]	JMP      	12	; to 22
+	10	[671]	GETFIELD 	1 0 1	; "roleBaseInfo"
+	11	[671]	GETFIELD 	1 1 2	; "level_data"
+	12	[671]	TEST     	1 0
+	13	[671]	JMP      	8	; to 22
+	14	[672]	GETFIELD 	1 0 1	; "roleBaseInfo"
+	15	[672]	GETFIELD 	1 1 2	; "level_data"
+	16	[672]	GETFIELD 	1 1 3	; "world_level_cur"
+	17	[672]	TEST     	1 1
+	18	[672]	JMP      	1	; to 20
+	19	[672]	LOADI    	1 0
+	20	[672]	RETURN1  	1
+	21	[672]	JMP      	7	; to 29
+	22	[674]	GETTABUP 	1 0 4	; _ENV "_SP"
+	23	[674]	GETFIELD 	1 1 5	; "Logger"
+	24	[674]	GETFIELD 	1 1 6	; "LogWarn"
+	25	[674]	LOADK    	2 7	; "NetWorkManager:GetWorldLevelCur level_data is nil"
+	26	[674]	CALL     	1 2 1	; 1 in 0 out
+	27	[675]	LOADI    	1 0
+	28	[675]	RETURN1  	1
+	29	[677]	RETURN0  	
+constants (8) for 0000020abb007200:
+	0	S	"IsNetMode"
+	1	S	"roleBaseInfo"
+	2	S	"level_data"
+	3	S	"world_level_cur"
+	4	S	"_SP"
+	5	S	"Logger"
+	6	S	"LogWarn"
+	7	S	"NetWorkManager:GetWorldLevelCur level_data is nil"
+locals (1) for 0000020abb007200:
+	0	self	1	30
+upvalues (1) for 0000020abb007200:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:680,687> (23 instructions at 0000020abb008a30)
+1 param, 3 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[681]	GETFIELD 	1 0 0	; "roleBaseInfo"
+	2	[681]	TEST     	1 0
+	3	[681]	JMP      	12	; to 16
+	4	[681]	GETFIELD 	1 0 0	; "roleBaseInfo"
+	5	[681]	GETFIELD 	1 1 1	; "level_data"
+	6	[681]	TEST     	1 0
+	7	[681]	JMP      	8	; to 16
+	8	[682]	GETFIELD 	1 0 0	; "roleBaseInfo"
+	9	[682]	GETFIELD 	1 1 1	; "level_data"
+	10	[682]	GETFIELD 	1 1 2	; "world_level_max"
+	11	[682]	TEST     	1 1
+	12	[682]	JMP      	1	; to 14
+	13	[682]	LOADI    	1 0
+	14	[682]	RETURN1  	1
+	15	[682]	JMP      	7	; to 23
+	16	[684]	GETTABUP 	1 0 3	; _ENV "_SP"
+	17	[684]	GETFIELD 	1 1 4	; "Logger"
+	18	[684]	GETFIELD 	1 1 5	; "LogWarn"
+	19	[684]	LOADK    	2 6	; "NetWorkManager:GetWorldLevelMax level_data is nil"
+	20	[684]	CALL     	1 2 1	; 1 in 0 out
+	21	[685]	LOADI    	1 0
+	22	[685]	RETURN1  	1
+	23	[687]	RETURN0  	
+constants (7) for 0000020abb008a30:
+	0	S	"roleBaseInfo"
+	1	S	"level_data"
+	2	S	"world_level_max"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"LogWarn"
+	6	S	"NetWorkManager:GetWorldLevelMax level_data is nil"
+locals (1) for 0000020abb008a30:
+	0	self	1	24
+upvalues (1) for 0000020abb008a30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:690,700> (32 instructions at 0000020abb008010)
+2 params, 4 slots, 1 upvalue, 2 locals, 8 constants, 0 functions
+	1	[691]	GETFIELD 	2 0 0	; "roleBaseInfo"
+	2	[691]	TEST     	2 0
+	3	[691]	JMP      	18	; to 22
+	4	[691]	GETFIELD 	2 0 0	; "roleBaseInfo"
+	5	[691]	GETFIELD 	2 2 1	; "level_data"
+	6	[691]	TEST     	2 0
+	7	[691]	JMP      	14	; to 22
+	8	[692]	GETFIELD 	2 0 0	; "roleBaseInfo"
+	9	[692]	GETFIELD 	2 2 1	; "level_data"
+	10	[692]	GETFIELD 	2 2 2	; "team_level"
+	11	[692]	TEST     	2 1
+	12	[692]	JMP      	1	; to 14
+	13	[692]	LOADI    	2 0
+	14	[692]	GETFIELD 	3 0 0	; "roleBaseInfo"
+	15	[692]	GETFIELD 	3 3 1	; "level_data"
+	16	[692]	GETFIELD 	3 3 3	; "team_exp"
+	17	[692]	TEST     	3 1
+	18	[692]	JMP      	1	; to 20
+	19	[692]	LOADI    	3 0
+	20	[692]	RETURN   	2 3 0	; 2 out
+	21	[692]	JMP      	10	; to 32
+	22	[694]	TEST     	1 1
+	23	[694]	JMP      	5	; to 29
+	24	[695]	GETTABUP 	2 0 4	; _ENV "_SP"
+	25	[695]	GETFIELD 	2 2 5	; "Logger"
+	26	[695]	GETFIELD 	2 2 6	; "LogWarn"
+	27	[695]	LOADK    	3 7	; "NetWorkManager:GetPlayerTeamLevel level_data is nil"
+	28	[695]	CALL     	2 2 1	; 1 in 0 out
+	29	[698]	LOADI    	2 0
+	30	[698]	LOADI    	3 0
+	31	[698]	RETURN   	2 3 0	; 2 out
+	32	[700]	RETURN0  	
+constants (8) for 0000020abb008010:
+	0	S	"roleBaseInfo"
+	1	S	"level_data"
+	2	S	"team_level"
+	3	S	"team_exp"
+	4	S	"_SP"
+	5	S	"Logger"
+	6	S	"LogWarn"
+	7	S	"NetWorkManager:GetPlayerTeamLevel level_data is nil"
+locals (2) for 0000020abb008010:
+	0	self	1	33
+	1	ignore_warn	1	33
+upvalues (1) for 0000020abb008010:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:708,710> (9 instructions at 0000020abb008130)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[708]	VARARGPREP	3
+	2	[709]	GETFIELD 	3 0 0	; "OnWorldLevelCurChangeDelegate"
+	3	[709]	SELF     	3 3 1k	; "Register"
+	4	[709]	MOVE     	5 1
+	5	[709]	MOVE     	6 2
+	6	[709]	VARARG   	7 0	; all out
+	7	[709]	TAILCALL 	3 0 4	; -1 in
+	8	[709]	RETURN   	3 0 4	; all out
+	9	[710]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000020abb008130:
+	0	S	"OnWorldLevelCurChangeDelegate"
+	1	S	"Register"
+locals (3) for 0000020abb008130:
+	0	self	1	10
+	1	luaObj	1	10
+	2	func	1	10
+upvalues (0) for 0000020abb008130:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:714,716> (5 instructions at 0000020abb006fc0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[715]	GETFIELD 	2 0 0	; "OnWorldLevelCurChangeDelegate"
+	2	[715]	SELF     	2 2 1k	; "UnRegister"
+	3	[715]	MOVE     	4 1
+	4	[715]	CALL     	2 3 1	; 2 in 0 out
+	5	[716]	RETURN0  	
+constants (2) for 0000020abb006fc0:
+	0	S	"OnWorldLevelCurChangeDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000020abb006fc0:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000020abb006fc0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:724,726> (9 instructions at 0000020abb006ea0)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[724]	VARARGPREP	3
+	2	[725]	GETFIELD 	3 0 0	; "OnWorldLevelMaxChangeDelegate"
+	3	[725]	SELF     	3 3 1k	; "Register"
+	4	[725]	MOVE     	5 1
+	5	[725]	MOVE     	6 2
+	6	[725]	VARARG   	7 0	; all out
+	7	[725]	TAILCALL 	3 0 4	; -1 in
+	8	[725]	RETURN   	3 0 4	; all out
+	9	[726]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000020abb006ea0:
+	0	S	"OnWorldLevelMaxChangeDelegate"
+	1	S	"Register"
+locals (3) for 0000020abb006ea0:
+	0	self	1	10
+	1	luaObj	1	10
+	2	func	1	10
+upvalues (0) for 0000020abb006ea0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:730,732> (5 instructions at 0000020abb007d40)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[731]	GETFIELD 	2 0 0	; "OnWorldLevelMaxChangeDelegate"
+	2	[731]	SELF     	2 2 1k	; "UnRegister"
+	3	[731]	MOVE     	4 1
+	4	[731]	CALL     	2 3 1	; 2 in 0 out
+	5	[732]	RETURN0  	
+constants (2) for 0000020abb007d40:
+	0	S	"OnWorldLevelMaxChangeDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000020abb007d40:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000020abb007d40:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:742,744> (9 instructions at 0000020abb008490)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[742]	VARARGPREP	3
+	2	[743]	GETFIELD 	3 0 0	; "OnTeamLevelChangeDelegate"
+	3	[743]	SELF     	3 3 1k	; "Register"
+	4	[743]	MOVE     	5 1
+	5	[743]	MOVE     	6 2
+	6	[743]	VARARG   	7 0	; all out
+	7	[743]	TAILCALL 	3 0 4	; -1 in
+	8	[743]	RETURN   	3 0 4	; all out
+	9	[744]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000020abb008490:
+	0	S	"OnTeamLevelChangeDelegate"
+	1	S	"Register"
+locals (3) for 0000020abb008490:
+	0	self	1	10
+	1	luaObj	1	10
+	2	func	1	10
+upvalues (0) for 0000020abb008490:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:748,750> (5 instructions at 0000020abb0080a0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[749]	GETFIELD 	2 0 0	; "OnTeamLevelChangeDelegate"
+	2	[749]	SELF     	2 2 1k	; "UnRegister"
+	3	[749]	MOVE     	4 1
+	4	[749]	CALL     	2 3 1	; 2 in 0 out
+	5	[750]	RETURN0  	
+constants (2) for 0000020abb0080a0:
+	0	S	"OnTeamLevelChangeDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000020abb0080a0:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000020abb0080a0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:764,766> (9 instructions at 0000020abb007f80)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[764]	VARARGPREP	3
+	2	[765]	GETFIELD 	3 0 0	; "OnWorldAndTeamLevelChangeDelegate"
+	3	[765]	SELF     	3 3 1k	; "Register"
+	4	[765]	MOVE     	5 1
+	5	[765]	MOVE     	6 2
+	6	[765]	VARARG   	7 0	; all out
+	7	[765]	TAILCALL 	3 0 4	; -1 in
+	8	[765]	RETURN   	3 0 4	; all out
+	9	[766]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000020abb007f80:
+	0	S	"OnWorldAndTeamLevelChangeDelegate"
+	1	S	"Register"
+locals (3) for 0000020abb007f80:
+	0	self	1	10
+	1	luaObj	1	10
+	2	func	1	10
+upvalues (0) for 0000020abb007f80:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:770,772> (5 instructions at 0000020abb008250)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[771]	GETFIELD 	2 0 0	; "OnWorldAndTeamLevelChangeDelegate"
+	2	[771]	SELF     	2 2 1k	; "UnRegister"
+	3	[771]	MOVE     	4 1
+	4	[771]	CALL     	2 3 1	; 2 in 0 out
+	5	[772]	RETURN0  	
+constants (2) for 0000020abb008250:
+	0	S	"OnWorldAndTeamLevelChangeDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000020abb008250:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000020abb008250:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:778,780> (9 instructions at 0000020abb006f30)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[778]	VARARGPREP	3
+	2	[779]	GETFIELD 	3 0 0	; "OnWorldAndTeamLevelErrorCodeDelegate"
+	3	[779]	SELF     	3 3 1k	; "Register"
+	4	[779]	MOVE     	5 1
+	5	[779]	MOVE     	6 2
+	6	[779]	VARARG   	7 0	; all out
+	7	[779]	TAILCALL 	3 0 4	; -1 in
+	8	[779]	RETURN   	3 0 4	; all out
+	9	[780]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000020abb006f30:
+	0	S	"OnWorldAndTeamLevelErrorCodeDelegate"
+	1	S	"Register"
+locals (3) for 0000020abb006f30:
+	0	self	1	10
+	1	luaObj	1	10
+	2	func	1	10
+upvalues (0) for 0000020abb006f30:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:784,786> (5 instructions at 0000020abb0082e0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[785]	GETFIELD 	2 0 0	; "OnWorldAndTeamLevelErrorCodeDelegate"
+	2	[785]	SELF     	2 2 1k	; "UnRegister"
+	3	[785]	MOVE     	4 1
+	4	[785]	CALL     	2 3 1	; 2 in 0 out
+	5	[786]	RETURN0  	
+constants (2) for 0000020abb0082e0:
+	0	S	"OnWorldAndTeamLevelErrorCodeDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000020abb0082e0:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000020abb0082e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:788,790> (9 instructions at 0000020abb007050)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[788]	VARARGPREP	3
+	2	[789]	GETFIELD 	3 0 0	; "OnSatietyValueChangeDelegate"
+	3	[789]	SELF     	3 3 1k	; "Register"
+	4	[789]	MOVE     	5 1
+	5	[789]	MOVE     	6 2
+	6	[789]	VARARG   	7 0	; all out
+	7	[789]	TAILCALL 	3 0 4	; -1 in
+	8	[789]	RETURN   	3 0 4	; all out
+	9	[790]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000020abb007050:
+	0	S	"OnSatietyValueChangeDelegate"
+	1	S	"Register"
+locals (3) for 0000020abb007050:
+	0	self	1	10
+	1	luaObj	1	10
+	2	func	1	10
+upvalues (0) for 0000020abb007050:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:792,794> (9 instructions at 0000020abb007950)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[792]	VARARGPREP	3
+	2	[793]	GETFIELD 	3 0 0	; "OnStaminaCurChangeDelegate"
+	3	[793]	SELF     	3 3 1k	; "Register"
+	4	[793]	MOVE     	5 1
+	5	[793]	MOVE     	6 2
+	6	[793]	VARARG   	7 0	; all out
+	7	[793]	TAILCALL 	3 0 4	; -1 in
+	8	[793]	RETURN   	3 0 4	; all out
+	9	[794]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000020abb007950:
+	0	S	"OnStaminaCurChangeDelegate"
+	1	S	"Register"
+locals (3) for 0000020abb007950:
+	0	self	1	10
+	1	luaObj	1	10
+	2	func	1	10
+upvalues (0) for 0000020abb007950:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:796,798> (9 instructions at 0000020abb0070e0)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[796]	VARARGPREP	3
+	2	[797]	GETFIELD 	3 0 0	; "OnStaminaFullTimeChangeDelegate"
+	3	[797]	SELF     	3 3 1k	; "Register"
+	4	[797]	MOVE     	5 1
+	5	[797]	MOVE     	6 2
+	6	[797]	VARARG   	7 0	; all out
+	7	[797]	TAILCALL 	3 0 4	; -1 in
+	8	[797]	RETURN   	3 0 4	; all out
+	9	[798]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000020abb0070e0:
+	0	S	"OnStaminaFullTimeChangeDelegate"
+	1	S	"Register"
+locals (3) for 0000020abb0070e0:
+	0	self	1	10
+	1	luaObj	1	10
+	2	func	1	10
+upvalues (0) for 0000020abb0070e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:800,802> (9 instructions at 0000020abb008520)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[800]	VARARGPREP	3
+	2	[801]	GETFIELD 	3 0 0	; "OnTemporaryLiquidPoolChangeDelegate"
+	3	[801]	SELF     	3 3 1k	; "Register"
+	4	[801]	MOVE     	5 1
+	5	[801]	MOVE     	6 2
+	6	[801]	VARARG   	7 0	; all out
+	7	[801]	TAILCALL 	3 0 4	; -1 in
+	8	[801]	RETURN   	3 0 4	; all out
+	9	[802]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000020abb008520:
+	0	S	"OnTemporaryLiquidPoolChangeDelegate"
+	1	S	"Register"
+locals (3) for 0000020abb008520:
+	0	self	1	10
+	1	luaObj	1	10
+	2	func	1	10
+upvalues (0) for 0000020abb008520:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:804,806> (5 instructions at 0000020abb007170)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[805]	GETFIELD 	2 0 0	; "OnSatietyValueChangeDelegate"
+	2	[805]	SELF     	2 2 1k	; "UnRegister"
+	3	[805]	MOVE     	4 1
+	4	[805]	CALL     	2 3 1	; 2 in 0 out
+	5	[806]	RETURN0  	
+constants (2) for 0000020abb007170:
+	0	S	"OnSatietyValueChangeDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000020abb007170:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000020abb007170:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:808,810> (5 instructions at 0000020abb0086d0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[809]	GETFIELD 	2 0 0	; "OnStaminaCurChangeDelegate"
+	2	[809]	SELF     	2 2 1k	; "UnRegister"
+	3	[809]	MOVE     	4 1
+	4	[809]	CALL     	2 3 1	; 2 in 0 out
+	5	[810]	RETURN0  	
+constants (2) for 0000020abb0086d0:
+	0	S	"OnStaminaCurChangeDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000020abb0086d0:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000020abb0086d0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:812,814> (5 instructions at 0000020abb007b00)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[813]	GETFIELD 	2 0 0	; "OnStaminaFullTimeChangeDelegate"
+	2	[813]	SELF     	2 2 1k	; "UnRegister"
+	3	[813]	MOVE     	4 1
+	4	[813]	CALL     	2 3 1	; 2 in 0 out
+	5	[814]	RETURN0  	
+constants (2) for 0000020abb007b00:
+	0	S	"OnStaminaFullTimeChangeDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000020abb007b00:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000020abb007b00:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:816,818> (5 instructions at 0000020abb008400)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[817]	GETFIELD 	2 0 0	; "OnTemporaryLiquidPoolChangeDelegate"
+	2	[817]	SELF     	2 2 1k	; "UnRegister"
+	3	[817]	MOVE     	4 1
+	4	[817]	CALL     	2 3 1	; 2 in 0 out
+	5	[818]	RETURN0  	
+constants (2) for 0000020abb008400:
+	0	S	"OnTemporaryLiquidPoolChangeDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000020abb008400:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000020abb008400:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:821,826> (13 instructions at 0000020abb0073b0)
+2 params, 7 slots, 1 upvalue, 3 locals, 7 constants, 0 functions
+	1	[822]	NEWTABLE 	2 1 0	; 0
+	2	[822]	EXTRAARG 	0
+	3	[823]	SETFIELD 	2 0 1	; "world_level"
+	4	[825]	GETTABUP 	3 0 1	; _ENV "_SP"
+	5	[825]	GETFIELD 	3 3 2	; "NetWork"
+	6	[825]	SELF     	3 3 3k	; "SendPak"
+	7	[825]	GETTABUP 	5 0 1	; _ENV "_SP"
+	8	[825]	GETFIELD 	5 5 4	; "MsgInfo"
+	9	[825]	GETFIELD 	5 5 5	; "MsgType"
+	10	[825]	GETFIELD 	5 5 6	; "CS_CHANGE_WORLD_LEVEL"
+	11	[825]	MOVE     	6 2
+	12	[825]	CALL     	3 4 1	; 3 in 0 out
+	13	[826]	RETURN0  	
+constants (7) for 0000020abb0073b0:
+	0	S	"world_level"
+	1	S	"_SP"
+	2	S	"NetWork"
+	3	S	"SendPak"
+	4	S	"MsgInfo"
+	5	S	"MsgType"
+	6	S	"CS_CHANGE_WORLD_LEVEL"
+locals (3) for 0000020abb0073b0:
+	0	self	1	14
+	1	worldLevel	1	14
+	2	body	4	14
+upvalues (1) for 0000020abb0073b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:828,835> (28 instructions at 0000020abb008b50)
+2 params, 6 slots, 1 upvalue, 2 locals, 13 constants, 0 functions
+	1	[829]	TEST     	1 0
+	2	[829]	JMP      	19	; to 22
+	3	[829]	GETFIELD 	2 1 0	; "result"
+	4	[829]	EQI      	2 0 0
+	5	[829]	JMP      	16	; to 22
+	6	[830]	GETTABUP 	2 0 1	; _ENV "_SP"
+	7	[830]	GETFIELD 	2 2 2	; "Logger"
+	8	[830]	GETFIELD 	2 2 3	; "Log"
+	9	[830]	GETTABUP 	3 0 4	; _ENV "string"
+	10	[830]	GETFIELD 	3 3 5	; "format"
+	11	[830]	LOADK    	4 6	; "NetWorkManager:OnEnterMapRsp"
+	12	[830]	CALL     	3 2 0	; 1 in all out
+	13	[830]	CALL     	2 0 1	; all in 0 out
+	14	[831]	GETTABUP 	2 0 1	; _ENV "_SP"
+	15	[831]	GETFIELD 	2 2 2	; "Logger"
+	16	[831]	GETFIELD 	2 2 7	; "LogFormat"
+	17	[831]	LOADK    	3 8	; "NetWorkManager:OnEnterMapRsp: role_id: %q, map_id: %q"
+	18	[831]	GETFIELD 	4 1 9	; "role_id"
+	19	[831]	GETFIELD 	5 1 10	; "map_id"
+	20	[831]	CALL     	2 4 1	; 3 in 0 out
+	21	[831]	JMP      	6	; to 28
+	22	[833]	GETTABUP 	2 0 1	; _ENV "_SP"
+	23	[833]	GETFIELD 	2 2 2	; "Logger"
+	24	[833]	GETFIELD 	2 2 11	; "LogWarn"
+	25	[833]	LOADK    	3 12	; "NetWorkManager:OnEnterMapRsp: result: %q"
+	26	[833]	GETFIELD 	4 1 0	; "result"
+	27	[833]	CALL     	2 3 1	; 2 in 0 out
+	28	[835]	RETURN0  	
+constants (13) for 0000020abb008b50:
+	0	S	"result"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"string"
+	5	S	"format"
+	6	S	"NetWorkManager:OnEnterMapRsp"
+	7	S	"LogFormat"
+	8	S	"NetWorkManager:OnEnterMapRsp: role_id: %q, map_id: %q"
+	9	S	"role_id"
+	10	S	"map_id"
+	11	S	"LogWarn"
+	12	S	"NetWorkManager:OnEnterMapRsp: result: %q"
+locals (2) for 0000020abb008b50:
+	0	self	1	29
+	1	msgInfo	1	29
+upvalues (1) for 0000020abb008b50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:839,865> (56 instructions at 0000020abb007680)
+2 params, 5 slots, 1 upvalue, 2 locals, 19 constants, 0 functions
+	1	[840]	EQK      	1 0 0	; nil
+	2	[840]	JMP      	7	; to 10
+	3	[841]	GETTABUP 	2 0 1	; _ENV "_SP"
+	4	[841]	GETFIELD 	2 2 2	; "Logger"
+	5	[841]	GETFIELD 	2 2 3	; "LogWarn"
+	6	[841]	LOADK    	3 4	; "NetWorkManager:_UpdateRoleBaseInfo baseInfo is nil"
+	7	[841]	CALL     	2 2 1	; 1 in 0 out
+	8	[842]	LOADFALSE	2
+	9	[842]	RETURN1  	2
+	10	[845]	GETFIELD 	2 0 5	; "roleBaseInfo"
+	11	[845]	EQK      	2 0 0	; nil
+	12	[845]	JMP      	3	; to 16
+	13	[846]	NEWTABLE 	2 0 0	; 0
+	14	[846]	EXTRAARG 	0
+	15	[846]	SETFIELD 	0 5 2	; "roleBaseInfo"
+	16	[848]	GETTABUP 	2 0 1	; _ENV "_SP"
+	17	[848]	GETFIELD 	2 2 6	; "CopyTable"
+	18	[848]	MOVE     	3 1
+	19	[848]	GETFIELD 	4 0 5	; "roleBaseInfo"
+	20	[848]	CALL     	2 3 1	; 2 in 0 out
+	21	[850]	GETFIELD 	2 0 7	; "PlayerInfo"
+	22	[850]	EQK      	2 0 0	; nil
+	23	[850]	JMP      	3	; to 27
+	24	[851]	NEWTABLE 	2 0 0	; 0
+	25	[851]	EXTRAARG 	0
+	26	[851]	SETFIELD 	0 7 2	; "PlayerInfo"
+	27	[853]	GETFIELD 	2 0 7	; "PlayerInfo"
+	28	[853]	GETFIELD 	3 1 8	; "role_id"
+	29	[853]	SETFIELD 	2 8 3	; "role_id"
+	30	[854]	GETFIELD 	2 0 7	; "PlayerInfo"
+	31	[854]	GETFIELD 	3 1 9	; "gender"
+	32	[854]	SETFIELD 	2 9 3	; "gender"
+	33	[855]	GETFIELD 	2 0 7	; "PlayerInfo"
+	34	[855]	GETFIELD 	3 1 10	; "role_name"
+	35	[855]	SETFIELD 	2 10 3	; "role_name"
+	36	[856]	GETFIELD 	2 0 7	; "PlayerInfo"
+	37	[856]	GETFIELD 	3 1 11	; "second_role_name"
+	38	[856]	SETFIELD 	2 11 3	; "second_role_name"
+	39	[857]	GETFIELD 	2 0 7	; "PlayerInfo"
+	40	[857]	GETFIELD 	3 1 12	; "name_code"
+	41	[857]	SETFIELD 	2 12 3	; "name_code"
+	42	[858]	GETFIELD 	2 0 7	; "PlayerInfo"
+	43	[858]	GETFIELD 	3 1 13	; "next_rename_time"
+	44	[858]	SETFIELD 	2 13 3	; "next_rename_time"
+	45	[859]	GETFIELD 	2 0 7	; "PlayerInfo"
+	46	[859]	GETFIELD 	3 1 14	; "next_second_rename_time"
+	47	[859]	SETFIELD 	2 14 3	; "next_second_rename_time"
+	48	[861]	SELF     	2 0 15k	; "HandlePlayerAttrUpdate"
+	49	[861]	GETFIELD 	4 1 16	; "player_attr"
+	50	[861]	CALL     	2 3 1	; 2 in 0 out
+	51	[862]	SELF     	2 0 17k	; "HandleMoneyDataUpdate"
+	52	[862]	GETFIELD 	4 1 18	; "money"
+	53	[862]	CALL     	2 3 1	; 2 in 0 out
+	54	[864]	LOADTRUE 	2
+	55	[864]	RETURN1  	2
+	56	[865]	RETURN0  	
+constants (19) for 0000020abb007680:
+	0	N	nil
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"NetWorkManager:_UpdateRoleBaseInfo baseInfo is nil"
+	5	S	"roleBaseInfo"
+	6	S	"CopyTable"
+	7	S	"PlayerInfo"
+	8	S	"role_id"
+	9	S	"gender"
+	10	S	"role_name"
+	11	S	"second_role_name"
+	12	S	"name_code"
+	13	S	"next_rename_time"
+	14	S	"next_second_rename_time"
+	15	S	"HandlePlayerAttrUpdate"
+	16	S	"player_attr"
+	17	S	"HandleMoneyDataUpdate"
+	18	S	"money"
+locals (2) for 0000020abb007680:
+	0	self	1	57
+	1	baseInfo	1	57
+upvalues (1) for 0000020abb007680:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:867,933> (119 instructions at 0000020abb008760)
+2 params, 10 slots, 1 upvalue, 15 locals, 42 constants, 1 function
+	1	[868]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[868]	GETFIELD 	2 2 1	; "Logger"
+	3	[868]	GETFIELD 	2 2 2	; "Log"
+	4	[868]	GETTABUP 	3 0 3	; _ENV "string"
+	5	[868]	GETFIELD 	3 3 4	; "format"
+	6	[868]	LOADK    	4 5	; "NetWorkManager:OnEnterMapFinishRsp"
+	7	[868]	CALL     	3 2 0	; 1 in all out
+	8	[868]	CALL     	2 0 1	; all in 0 out
+	9	[870]	TEST     	1 0
+	10	[870]	JMP      	103	; to 114
+	11	[870]	GETFIELD 	2 1 6	; "role_info"
+	12	[870]	TEST     	2 0
+	13	[870]	JMP      	100	; to 114
+	14	[871]	GETFIELD 	2 1 6	; "role_info"
+	15	[871]	GETFIELD 	2 2 7	; "global_conf"
+	16	[871]	TEST     	2 0
+	17	[871]	JMP      	31	; to 49
+	18	[872]	NEWTABLE 	2 0 0	; 0
+	19	[872]	EXTRAARG 	0
+	20	[874]	GETTABUP 	3 0 8	; _ENV "pairs"
+	21	[874]	GETFIELD 	4 1 6	; "role_info"
+	22	[874]	GETFIELD 	4 4 7	; "global_conf"
+	23	[874]	CALL     	3 2 5	; 1 in 4 out
+	24	[874]	TFORPREP 	3 1	; to 26
+	25	[875]	SETTABLE 	2 7 8
+	26	[874]	TFORCALL 	3 2
+	27	[874]	TFORLOOP 	3 3	; to 25
+	28	[876]	CLOSE    	3
+	29	[879]	GETFIELD 	3 2 9	; "max_silver_creature_cost"
+	30	[879]	EQK      	3 10 0	; nil
+	31	[879]	JMP      	1	; to 33
+	32	[880]	SETFIELD 	2 9 11k	; "max_silver_creature_cost" 15
+	33	[882]	GETFIELD 	3 2 12	; "max_silver_creature_num"
+	34	[882]	EQK      	3 10 0	; nil
+	35	[882]	JMP      	1	; to 37
+	36	[883]	SETFIELD 	2 12 13k	; "max_silver_creature_num" 6
+	37	[897]	GETTABUP 	3 0 15	; _ENV "setmetatable"
+	38	[897]	NEWTABLE 	4 0 0	; 0
+	39	[897]	EXTRAARG 	0
+	40	[897]	NEWTABLE 	5 3 0	; 0
+	41	[897]	EXTRAARG 	0
+	42	[898]	SETFIELD 	5 16 2	; "__index"
+	43	[901]	CLOSURE  	6 0	; 0000020abb008be0
+	44	[901]	SETFIELD 	5 17 6	; "__newindex"
+	45	[902]	SETFIELD 	5 18 19k	; "__metatable" false
+	46	[897]	CALL     	3 3 2	; 2 in 1 out
+	47	[903]	SETFIELD 	0 14 3	; "ServerGlobalConfig"
+	48	[903]	JMP      	5	; to 54
+	49	[905]	GETTABUP 	2 0 0	; _ENV "_SP"
+	50	[905]	GETFIELD 	2 2 1	; "Logger"
+	51	[905]	GETFIELD 	2 2 20	; "LogWarn"
+	52	[905]	LOADK    	3 21	; "NetWorkManager:OnEnterMapFinishRsp global_conf is nil"
+	53	[905]	CALL     	2 2 1	; 1 in 0 out
+	54	[908]	GETFIELD 	2 1 6	; "role_info"
+	55	[908]	GETFIELD 	2 2 22	; "base_info"
+	56	[908]	TEST     	2 0
+	57	[908]	JMP      	50	; to 108
+	58	[909]	SELF     	2 0 23k	; "_UpdateRoleBaseInfo"
+	59	[909]	GETFIELD 	4 1 6	; "role_info"
+	60	[909]	GETFIELD 	4 4 22	; "base_info"
+	61	[909]	CALL     	2 3 1	; 2 in 0 out
+	62	[911]	GETFIELD 	2 0 24	; "roleBaseInfo"
+	63	[911]	GETFIELD 	2 2 25	; "temporary_liquid"
+	64	[911]	EQK      	2 10 1	; nil
+	65	[911]	JMP      	19	; to 85
+	66	[912]	GETTABUP 	2 0 8	; _ENV "pairs"
+	67	[912]	GETFIELD 	3 0 24	; "roleBaseInfo"
+	68	[912]	GETFIELD 	3 3 25	; "temporary_liquid"
+	69	[912]	CALL     	2 2 5	; 1 in 4 out
+	70	[912]	TFORPREP 	2 5	; to 76
+	71	[913]	GETFIELD 	8 0 24	; "roleBaseInfo"
+	72	[913]	GETFIELD 	8 8 25	; "temporary_liquid"
+	73	[913]	MULK     	9 7 26	; 0.0001
+	74	[913]	MMBINK   	7 26 8 0	; __mul 0.0001
+	75	[913]	SETTABLE 	8 6 9
+	76	[912]	TFORCALL 	2 2
+	77	[912]	TFORLOOP 	2 7	; to 71
+	78	[914]	CLOSE    	2
+	79	[915]	GETFIELD 	2 0 27	; "OnTemporaryLiquidPoolChangeDelegate"
+	80	[915]	SELF     	2 2 28k	; "Broadcast"
+	81	[915]	GETFIELD 	4 0 24	; "roleBaseInfo"
+	82	[915]	GETFIELD 	4 4 25	; "temporary_liquid"
+	83	[915]	CALL     	2 3 1	; 2 in 0 out
+	84	[915]	JMP      	5	; to 90
+	85	[917]	GETTABUP 	2 0 0	; _ENV "_SP"
+	86	[917]	GETFIELD 	2 2 1	; "Logger"
+	87	[917]	GETFIELD 	2 2 2	; "Log"
+	88	[917]	LOADK    	3 29	; "NetWorkManager:OnEnterMapFinishRsp temporary_liquid is nil, does the server have the latest version?"
+	89	[917]	CALL     	2 2 1	; 1 in 0 out
+	90	[920]	GETFIELD 	2 0 24	; "roleBaseInfo"
+	91	[920]	GETFIELD 	2 2 30	; "role_name_inited"
+	92	[920]	TEST     	2 0
+	93	[920]	JMP      	6	; to 100
+	94	[921]	GETTABUP 	2 0 0	; _ENV "_SP"
+	95	[921]	GETFIELD 	2 2 31	; "AudioSystem"
+	96	[921]	SELF     	2 2 32k	; "SetPlayerGender"
+	97	[921]	GETFIELD 	4 0 24	; "roleBaseInfo"
+	98	[921]	GETFIELD 	4 4 33	; "gender"
+	99	[921]	CALL     	2 3 1	; 2 in 0 out
+	100	[925]	GETTABUP 	2 0 0	; _ENV "_SP"
+	101	[925]	GETFIELD 	2 2 34	; "TrackSystem"
+	102	[925]	SELF     	2 2 35k	; "UpdateUserInfo"
+	103	[925]	GETTABUP 	4 0 36	; _ENV "UE"
+	104	[925]	GETFIELD 	4 4 37	; "ESubmitType"
+	105	[925]	GETFIELD 	4 4 38	; "levelUp"
+	106	[925]	CALL     	2 3 1	; 2 in 0 out
+	107	[925]	JMP      	11	; to 119
+	108	[927]	GETTABUP 	2 0 0	; _ENV "_SP"
+	109	[927]	GETFIELD 	2 2 1	; "Logger"
+	110	[927]	GETFIELD 	2 2 20	; "LogWarn"
+	111	[927]	LOADK    	3 39	; "NetWorkManager:OnEnterMapFinishRsp msgInfo.role_info.base_info is nil"
+	112	[927]	CALL     	2 2 1	; 1 in 0 out
+	113	[928]	JMP      	5	; to 119
+	114	[931]	GETTABUP 	2 0 0	; _ENV "_SP"
+	115	[931]	GETFIELD 	2 2 1	; "Logger"
+	116	[931]	GETFIELD 	2 2 40	; "LogFormat"
+	117	[931]	LOADK    	3 41	; "NetWorkManager:OnEnterMapFinishRsp msgInfo or msgInfo.role_info is nil"
+	118	[931]	CALL     	2 2 1	; 1 in 0 out
+	119	[933]	RETURN   	2 1 0	; 0 out
+constants (42) for 0000020abb008760:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"string"
+	4	S	"format"
+	5	S	"NetWorkManager:OnEnterMapFinishRsp"
+	6	S	"role_info"
+	7	S	"global_conf"
+	8	S	"pairs"
+	9	S	"max_silver_creature_cost"
+	10	N	nil
+	11	I	15
+	12	S	"max_silver_creature_num"
+	13	I	6
+	14	S	"ServerGlobalConfig"
+	15	S	"setmetatable"
+	16	S	"__index"
+	17	S	"__newindex"
+	18	S	"__metatable"
+	19	B	false
+	20	S	"LogWarn"
+	21	S	"NetWorkManager:OnEnterMapFinishRsp global_conf is nil"
+	22	S	"base_info"
+	23	S	"_UpdateRoleBaseInfo"
+	24	S	"roleBaseInfo"
+	25	S	"temporary_liquid"
+	26	F	0.0001
+	27	S	"OnTemporaryLiquidPoolChangeDelegate"
+	28	S	"Broadcast"
+	29	S	"NetWorkManager:OnEnterMapFinishRsp temporary_liquid is nil, does the server have the latest version?"
+	30	S	"role_name_inited"
+	31	S	"AudioSystem"
+	32	S	"SetPlayerGender"
+	33	S	"gender"
+	34	S	"TrackSystem"
+	35	S	"UpdateUserInfo"
+	36	S	"UE"
+	37	S	"ESubmitType"
+	38	S	"levelUp"
+	39	S	"NetWorkManager:OnEnterMapFinishRsp msgInfo.role_info.base_info is nil"
+	40	S	"LogFormat"
+	41	S	"NetWorkManager:OnEnterMapFinishRsp msgInfo or msgInfo.role_info is nil"
+locals (15) for 0000020abb008760:
+	0	self	1	120
+	1	msgInfo	1	120
+	2	rawConfig	20	48
+	3	(for state)	24	28
+	4	(for state)	24	28
+	5	(for state)	24	28
+	6	(for state)	24	28
+	7	k	25	26
+	8	v	25	26
+	9	(for state)	70	78
+	10	(for state)	70	78
+	11	(for state)	70	78
+	12	(for state)	70	78
+	13	k	71	76
+	14	v	71	76
+upvalues (1) for 0000020abb008760:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:899,901> (6 instructions at 0000020abb008be0)
+3 params, 5 slots, 1 upvalue, 3 locals, 4 constants, 0 functions
+	1	[900]	GETTABUP 	3 0 0	; _ENV "_SP"
+	2	[900]	GETFIELD 	3 3 1	; "Logger"
+	3	[900]	GETFIELD 	3 3 2	; "LogWarn"
+	4	[900]	LOADK    	4 3	; "NetWorkManager.ServerGlobalConfig global_conf is read-only"
+	5	[900]	CALL     	3 2 1	; 1 in 0 out
+	6	[901]	RETURN0  	
+constants (4) for 0000020abb008be0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"NetWorkManager.ServerGlobalConfig global_conf is read-only"
+locals (3) for 0000020abb008be0:
+	0	_	1	7
+	1	key	1	7
+	2	value	1	7
+upvalues (1) for 0000020abb008be0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:935,941> (15 instructions at 0000020abb007440)
+2 params, 5 slots, 1 upvalue, 2 locals, 6 constants, 0 functions
+	1	[936]	TEST     	1 0
+	2	[936]	JMP      	7	; to 10
+	3	[936]	GETFIELD 	2 1 0	; "update_attrs"
+	4	[936]	TEST     	2 0
+	5	[936]	JMP      	4	; to 10
+	6	[937]	SELF     	2 0 1k	; "HandlePlayerAttrUpdate"
+	7	[937]	GETFIELD 	4 1 0	; "update_attrs"
+	8	[937]	CALL     	2 3 1	; 2 in 0 out
+	9	[937]	JMP      	5	; to 15
+	10	[939]	GETTABUP 	2 0 2	; _ENV "_SP"
+	11	[939]	GETFIELD 	2 2 3	; "Logger"
+	12	[939]	GETFIELD 	2 2 4	; "LogWarn"
+	13	[939]	LOADK    	3 5	; "NetWorkManager:OnPlayerATTRUpdateRsp received nil or invalid msg"
+	14	[939]	CALL     	2 2 1	; 1 in 0 out
+	15	[941]	RETURN0  	
+constants (6) for 0000020abb007440:
+	0	S	"update_attrs"
+	1	S	"HandlePlayerAttrUpdate"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"NetWorkManager:OnPlayerATTRUpdateRsp received nil or invalid msg"
+locals (2) for 0000020abb007440:
+	0	self	1	16
+	1	msg	1	16
+upvalues (1) for 0000020abb007440:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:943,969> (74 instructions at 0000020abb008910)
+2 params, 4 slots, 1 upvalue, 2 locals, 13 constants, 0 functions
+	1	[944]	GETFIELD 	2 0 0	; "PlayerAttrType"
+	2	[944]	GETFIELD 	2 2 1	; "ENM_PLAYER_ATTR_INVALID"
+	3	[944]	EQ       	1 2 0
+	4	[944]	JMP      	8	; to 13
+	5	[945]	GETTABUP 	2 0 2	; _ENV "_SP"
+	6	[945]	GETFIELD 	2 2 3	; "Logger"
+	7	[945]	GETFIELD 	2 2 4	; "LogWarn"
+	8	[945]	LOADK    	3 5	; "NetWorkManager:GetPlayerAttrValue received invalid attr_type"
+	9	[945]	CALL     	2 2 1	; 1 in 0 out
+	10	[946]	LOADNIL  	2 0	; 1 out
+	11	[946]	RETURN1  	2
+	12	[946]	JMP      	59	; to 72
+	13	[947]	GETFIELD 	2 0 0	; "PlayerAttrType"
+	14	[947]	GETFIELD 	2 2 6	; "ENM_PLAYER_ATTR_COIN"
+	15	[947]	EQ       	1 2 0
+	16	[947]	JMP      	9	; to 26
+	17	[948]	GETFIELD 	2 0 7	; "playerAttrData"
+	18	[948]	GETTABLE 	2 2 1
+	19	[948]	EQK      	2 8 1	; nil
+	20	[948]	JMP      	51	; to 72
+	21	[949]	GETFIELD 	2 0 7	; "playerAttrData"
+	22	[949]	GETTABLE 	2 2 1
+	23	[949]	GETFIELD 	2 2 9	; "value"
+	24	[949]	RETURN1  	2
+	25	[950]	JMP      	46	; to 72
+	26	[951]	GETFIELD 	2 0 0	; "PlayerAttrType"
+	27	[951]	GETFIELD 	2 2 10	; "ENM_PLAYER_ATTR_SATIETY"
+	28	[951]	EQ       	1 2 0
+	29	[951]	JMP      	9	; to 39
+	30	[952]	GETFIELD 	2 0 7	; "playerAttrData"
+	31	[952]	GETTABLE 	2 2 1
+	32	[952]	EQK      	2 8 1	; nil
+	33	[952]	JMP      	38	; to 72
+	34	[953]	GETFIELD 	2 0 7	; "playerAttrData"
+	35	[953]	GETTABLE 	2 2 1
+	36	[953]	GETFIELD 	2 2 9	; "value"
+	37	[953]	RETURN1  	2
+	38	[954]	JMP      	33	; to 72
+	39	[955]	GETFIELD 	2 0 0	; "PlayerAttrType"
+	40	[955]	GETFIELD 	2 2 11	; "ENM_PLAYER_ATTR_STAMINA_CUR"
+	41	[955]	EQ       	1 2 0
+	42	[955]	JMP      	9	; to 52
+	43	[956]	GETFIELD 	2 0 7	; "playerAttrData"
+	44	[956]	GETTABLE 	2 2 1
+	45	[956]	EQK      	2 8 1	; nil
+	46	[956]	JMP      	25	; to 72
+	47	[957]	GETFIELD 	2 0 7	; "playerAttrData"
+	48	[957]	GETTABLE 	2 2 1
+	49	[957]	GETFIELD 	2 2 9	; "value"
+	50	[957]	RETURN1  	2
+	51	[958]	JMP      	20	; to 72
+	52	[959]	GETFIELD 	2 0 0	; "PlayerAttrType"
+	53	[959]	GETFIELD 	2 2 12	; "ENM_PLAYER_ATTR_STAMINA_FULLTIME"
+	54	[959]	EQ       	1 2 0
+	55	[959]	JMP      	9	; to 65
+	56	[960]	GETFIELD 	2 0 7	; "playerAttrData"
+	57	[960]	GETTABLE 	2 2 1
+	58	[960]	EQK      	2 8 1	; nil
+	59	[960]	JMP      	12	; to 72
+	60	[961]	GETFIELD 	2 0 7	; "playerAttrData"
+	61	[961]	GETTABLE 	2 2 1
+	62	[961]	GETFIELD 	2 2 9	; "value"
+	63	[961]	RETURN1  	2
+	64	[962]	JMP      	7	; to 72
+	65	[964]	GETTABUP 	2 0 2	; _ENV "_SP"
+	66	[964]	GETFIELD 	2 2 3	; "Logger"
+	67	[964]	GETFIELD 	2 2 4	; "LogWarn"
+	68	[964]	LOADK    	3 5	; "NetWorkManager:GetPlayerAttrValue received invalid attr_type"
+	69	[964]	CALL     	2 2 1	; 1 in 0 out
+	70	[965]	LOADNIL  	2 0	; 1 out
+	71	[965]	RETURN1  	2
+	72	[968]	LOADNIL  	2 0	; 1 out
+	73	[968]	RETURN1  	2
+	74	[969]	RETURN0  	
+constants (13) for 0000020abb008910:
+	0	S	"PlayerAttrType"
+	1	S	"ENM_PLAYER_ATTR_INVALID"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"NetWorkManager:GetPlayerAttrValue received invalid attr_type"
+	6	S	"ENM_PLAYER_ATTR_COIN"
+	7	S	"playerAttrData"
+	8	N	nil
+	9	S	"value"
+	10	S	"ENM_PLAYER_ATTR_SATIETY"
+	11	S	"ENM_PLAYER_ATTR_STAMINA_CUR"
+	12	S	"ENM_PLAYER_ATTR_STAMINA_FULLTIME"
+locals (2) for 0000020abb008910:
+	0	self	1	75
+	1	inPlayerAttrType	1	75
+upvalues (1) for 0000020abb008910:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:971,1018> (166 instructions at 0000020abb0075f0)
+2 params, 16 slots, 1 upvalue, 13 locals, 39 constants, 0 functions
+	1	[972]	TEST     	1 0
+	2	[972]	JMP      	158	; to 161
+	3	[973]	GETTABUP 	2 0 0	; _ENV "_SP"
+	4	[973]	GETFIELD 	2 2 1	; "GameTimeClockSystem"
+	5	[973]	SELF     	2 2 2k	; "IsServerTimeValid"
+	6	[973]	CALL     	2 2 2	; 1 in 1 out
+	7	[973]	TEST     	2 0
+	8	[973]	JMP      	11	; to 20
+	9	[974]	GETTABUP 	2 0 0	; _ENV "_SP"
+	10	[974]	GETFIELD 	2 2 1	; "GameTimeClockSystem"
+	11	[974]	SELF     	2 2 3k	; "FormatDate"
+	12	[974]	LOADK    	4 4	; "%Y-%m-%d %H:%M:%S"
+	13	[974]	CALL     	2 3 2	; 2 in 1 out
+	14	[975]	GETTABUP 	3 0 0	; _ENV "_SP"
+	15	[975]	GETFIELD 	3 3 5	; "Logger"
+	16	[975]	GETFIELD 	3 3 6	; "LogFormat"
+	17	[975]	LOADK    	4 7	; "NetWorkManager:HandlePlayerAttrUpdate CurrentServerTime: %q"
+	18	[975]	MOVE     	5 2
+	19	[975]	CALL     	3 3 1	; 2 in 0 out
+	20	[978]	GETTABUP 	2 0 8	; _ENV "pairs"
+	21	[978]	MOVE     	3 1
+	22	[978]	CALL     	2 2 5	; 1 in 4 out
+	23	[978]	TFORPREP 	2 133	; to 157
+	24	[979]	GETFIELD 	8 7 9	; "attr_type"
+	25	[979]	GETFIELD 	9 0 10	; "PlayerAttrType"
+	26	[979]	GETFIELD 	9 9 11	; "ENM_PLAYER_ATTR_INVALID"
+	27	[979]	EQ       	8 9 1
+	28	[979]	JMP      	123	; to 152
+	29	[980]	LOADI    	8 0
+	30	[981]	GETFIELD 	9 0 12	; "playerAttrData"
+	31	[981]	GETFIELD 	10 7 9	; "attr_type"
+	32	[981]	GETTABLE 	9 9 10
+	33	[982]	EQK      	9 13 1	; nil
+	34	[982]	JMP      	10	; to 45
+	35	[983]	GETFIELD 	10 9 14	; "value"
+	36	[983]	TESTSET  	8 10 1
+	37	[983]	JMP      	1	; to 39
+	38	[983]	LOADI    	8 0
+	39	[984]	GETTABUP 	10 0 0	; _ENV "_SP"
+	40	[984]	GETFIELD 	10 10 15	; "SPUtil"
+	41	[984]	GETFIELD 	10 10 16	; "ResetTable"
+	42	[984]	MOVE     	11 9
+	43	[984]	CALL     	10 2 1	; 1 in 0 out
+	44	[984]	JMP      	6	; to 51
+	45	[986]	NEWTABLE 	10 0 0	; 0
+	46	[986]	EXTRAARG 	0
+	47	[986]	MOVE     	9 10
+	48	[987]	GETFIELD 	10 0 12	; "playerAttrData"
+	49	[987]	GETFIELD 	11 7 9	; "attr_type"
+	50	[987]	SETTABLE 	10 11 9
+	51	[989]	GETTABUP 	10 0 0	; _ENV "_SP"
+	52	[989]	GETFIELD 	10 10 17	; "CopyTable"
+	53	[989]	MOVE     	11 7
+	54	[989]	MOVE     	12 9
+	55	[989]	CALL     	10 3 1	; 2 in 0 out
+	56	[991]	GETTABUP 	10 0 18	; _ENV "type"
+	57	[991]	GETFIELD 	11 7 14	; "value"
+	58	[991]	CALL     	10 2 2	; 1 in 1 out
+	59	[991]	EQK      	10 19 1	; "number"
+	60	[991]	JMP      	4	; to 65
+	61	[991]	GETFIELD 	10 7 14	; "value"
+	62	[991]	GETTABLE 	10 7 10
+	63	[991]	TEST     	10 1
+	64	[991]	JMP      	1	; to 66
+	65	[991]	GETFIELD 	10 7 14	; "value"
+	66	[992]	SETFIELD 	9 14 10	; "value"
+	67	[994]	GETFIELD 	11 7 9	; "attr_type"
+	68	[994]	GETFIELD 	12 0 10	; "PlayerAttrType"
+	69	[994]	GETFIELD 	12 12 20	; "ENM_PLAYER_ATTR_COIN"
+	70	[994]	EQ       	11 12 0
+	71	[994]	JMP      	7	; to 79
+	72	[995]	GETTABUP 	11 0 0	; _ENV "_SP"
+	73	[995]	GETFIELD 	11 11 5	; "Logger"
+	74	[995]	GETFIELD 	11 11 6	; "LogFormat"
+	75	[995]	LOADK    	12 21	; "NetWorkManager:HandlePlayerAttrUpdate: coin value change to: %q"
+	76	[995]	MOVE     	13 10
+	77	[995]	CALL     	11 3 1	; 2 in 0 out
+	78	[995]	JMP      	78	; to 157
+	79	[996]	GETFIELD 	11 7 9	; "attr_type"
+	80	[996]	GETFIELD 	12 0 10	; "PlayerAttrType"
+	81	[996]	GETFIELD 	12 12 22	; "ENM_PLAYER_ATTR_SATIETY"
+	82	[996]	EQ       	11 12 0
+	83	[996]	JMP      	11	; to 95
+	84	[997]	GETFIELD 	11 0 23	; "OnSatietyValueChangeDelegate"
+	85	[997]	SELF     	11 11 24k	; "Broadcast"
+	86	[997]	MOVE     	13 10
+	87	[997]	CALL     	11 3 1	; 2 in 0 out
+	88	[998]	GETTABUP 	11 0 0	; _ENV "_SP"
+	89	[998]	GETFIELD 	11 11 5	; "Logger"
+	90	[998]	GETFIELD 	11 11 6	; "LogFormat"
+	91	[998]	LOADK    	12 25	; "NetWorkManager:HandlePlayerAttrUpdate: satiety value change to: %q"
+	92	[998]	MOVE     	13 10
+	93	[998]	CALL     	11 3 1	; 2 in 0 out
+	94	[998]	JMP      	62	; to 157
+	95	[999]	GETFIELD 	11 7 9	; "attr_type"
+	96	[999]	GETFIELD 	12 0 10	; "PlayerAttrType"
+	97	[999]	GETFIELD 	12 12 26	; "ENM_PLAYER_ATTR_STAMINA_CUR"
+	98	[999]	EQ       	11 12 0
+	99	[999]	JMP      	12	; to 112
+	100	[1000]	GETFIELD 	11 0 27	; "OnStaminaCurChangeDelegate"
+	101	[1000]	SELF     	11 11 24k	; "Broadcast"
+	102	[1000]	MOVE     	13 10
+	103	[1000]	MOVE     	14 8
+	104	[1000]	CALL     	11 4 1	; 3 in 0 out
+	105	[1001]	GETTABUP 	11 0 0	; _ENV "_SP"
+	106	[1001]	GETFIELD 	11 11 5	; "Logger"
+	107	[1001]	GETFIELD 	11 11 6	; "LogFormat"
+	108	[1001]	LOADK    	12 28	; "NetWorkManager:HandlePlayerAttrUpdate: stamina cur value change to: %q"
+	109	[1001]	MOVE     	13 10
+	110	[1001]	CALL     	11 3 1	; 2 in 0 out
+	111	[1001]	JMP      	45	; to 157
+	112	[1002]	GETFIELD 	11 7 9	; "attr_type"
+	113	[1002]	GETFIELD 	12 0 10	; "PlayerAttrType"
+	114	[1002]	GETFIELD 	12 12 29	; "ENM_PLAYER_ATTR_STAMINA_FULLTIME"
+	115	[1002]	EQ       	11 12 0
+	116	[1002]	JMP      	40	; to 157
+	117	[1003]	GETTABUP 	11 0 0	; _ENV "_SP"
+	118	[1003]	GETFIELD 	11 11 1	; "GameTimeClockSystem"
+	119	[1003]	SELF     	11 11 2k	; "IsServerTimeValid"
+	120	[1003]	CALL     	11 2 2	; 1 in 1 out
+	121	[1003]	TEST     	11 0
+	122	[1003]	JMP      	18	; to 141
+	123	[1004]	GETTABUP 	11 0 0	; _ENV "_SP"
+	124	[1004]	GETFIELD 	11 11 1	; "GameTimeClockSystem"
+	125	[1004]	SELF     	11 11 3k	; "FormatDate"
+	126	[1004]	LOADK    	13 4	; "%Y-%m-%d %H:%M:%S"
+	127	[1004]	GETTABUP 	14 0 30	; _ENV "math"
+	128	[1004]	GETFIELD 	14 14 31	; "floor"
+	129	[1004]	DIVK     	15 10 32	; 1000
+	130	[1004]	MMBINK   	10 32 11 0	; __div 1000
+	131	[1004]	CALL     	14 2 0	; 1 in all out
+	132	[1004]	CALL     	11 0 2	; all in 1 out
+	133	[1005]	GETTABUP 	12 0 0	; _ENV "_SP"
+	134	[1005]	GETFIELD 	12 12 5	; "Logger"
+	135	[1005]	GETFIELD 	12 12 6	; "LogFormat"
+	136	[1005]	LOADK    	13 33	; "NetWorkManager:HandlePlayerAttrUpdate stamina full time change to: %q(%q)"
+	137	[1005]	MOVE     	14 10
+	138	[1005]	MOVE     	15 11
+	139	[1005]	CALL     	12 4 1	; 3 in 0 out
+	140	[1005]	JMP      	6	; to 147
+	141	[1007]	GETTABUP 	11 0 0	; _ENV "_SP"
+	142	[1007]	GETFIELD 	11 11 5	; "Logger"
+	143	[1007]	GETFIELD 	11 11 6	; "LogFormat"
+	144	[1007]	LOADK    	12 34	; "NetWorkManager:HandlePlayerAttrUpdate: stamina full time change to: %q"
+	145	[1007]	MOVE     	13 10
+	146	[1007]	CALL     	11 3 1	; 2 in 0 out
+	147	[1009]	GETFIELD 	11 0 35	; "OnStaminaFullTimeChangeDelegate"
+	148	[1009]	SELF     	11 11 24k	; "Broadcast"
+	149	[1009]	MOVE     	13 10
+	150	[1009]	CALL     	11 3 1	; 2 in 0 out
+	151	[1010]	JMP      	5	; to 157
+	152	[1012]	GETTABUP 	8 0 0	; _ENV "_SP"
+	153	[1012]	GETFIELD 	8 8 5	; "Logger"
+	154	[1012]	GETFIELD 	8 8 36	; "LogWarn"
+	155	[1012]	LOADK    	9 37	; "NetWorkManager:OnPlayerATTRUpdateRsp received invalid attr_type"
+	156	[1012]	CALL     	8 2 1	; 1 in 0 out
+	157	[978]	TFORCALL 	2 2
+	158	[978]	TFORLOOP 	2 135	; to 24
+	159	[1014]	CLOSE    	2
+	160	[1014]	JMP      	5	; to 166
+	161	[1016]	GETTABUP 	2 0 0	; _ENV "_SP"
+	162	[1016]	GETFIELD 	2 2 5	; "Logger"
+	163	[1016]	GETFIELD 	2 2 36	; "LogWarn"
+	164	[1016]	LOADK    	3 38	; "NetWorkManager:OnPlayerATTRUpdateRsp received nil or invalid msg"
+	165	[1016]	CALL     	2 2 1	; 1 in 0 out
+	166	[1018]	RETURN   	2 1 0	; 0 out
+constants (39) for 0000020abb0075f0:
+	0	S	"_SP"
+	1	S	"GameTimeClockSystem"
+	2	S	"IsServerTimeValid"
+	3	S	"FormatDate"
+	4	S	"%Y-%m-%d %H:%M:%S"
+	5	S	"Logger"
+	6	S	"LogFormat"
+	7	S	"NetWorkManager:HandlePlayerAttrUpdate CurrentServerTime: %q"
+	8	S	"pairs"
+	9	S	"attr_type"
+	10	S	"PlayerAttrType"
+	11	S	"ENM_PLAYER_ATTR_INVALID"
+	12	S	"playerAttrData"
+	13	N	nil
+	14	S	"value"
+	15	S	"SPUtil"
+	16	S	"ResetTable"
+	17	S	"CopyTable"
+	18	S	"type"
+	19	S	"number"
+	20	S	"ENM_PLAYER_ATTR_COIN"
+	21	S	"NetWorkManager:HandlePlayerAttrUpdate: coin value change to: %q"
+	22	S	"ENM_PLAYER_ATTR_SATIETY"
+	23	S	"OnSatietyValueChangeDelegate"
+	24	S	"Broadcast"
+	25	S	"NetWorkManager:HandlePlayerAttrUpdate: satiety value change to: %q"
+	26	S	"ENM_PLAYER_ATTR_STAMINA_CUR"
+	27	S	"OnStaminaCurChangeDelegate"
+	28	S	"NetWorkManager:HandlePlayerAttrUpdate: stamina cur value change to: %q"
+	29	S	"ENM_PLAYER_ATTR_STAMINA_FULLTIME"
+	30	S	"math"
+	31	S	"floor"
+	32	I	1000
+	33	S	"NetWorkManager:HandlePlayerAttrUpdate stamina full time change to: %q(%q)"
+	34	S	"NetWorkManager:HandlePlayerAttrUpdate: stamina full time change to: %q"
+	35	S	"OnStaminaFullTimeChangeDelegate"
+	36	S	"LogWarn"
+	37	S	"NetWorkManager:OnPlayerATTRUpdateRsp received invalid attr_type"
+	38	S	"NetWorkManager:OnPlayerATTRUpdateRsp received nil or invalid msg"
+locals (13) for 0000020abb0075f0:
+	0	self	1	167
+	1	playerAttr	1	167
+	2	formattedDate	14	20
+	3	(for state)	23	159
+	4	(for state)	23	159
+	5	(for state)	23	159
+	6	(for state)	23	159
+	7	k	24	157
+	8	v	24	157
+	9	old_value	30	151
+	10	attr_data	33	151
+	11	value	66	151
+	12	formattedDate	133	140
+upvalues (1) for 0000020abb0075f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1020,1028> (22 instructions at 0000020abb007710)
+1 param, 10 slots, 1 upvalue, 7 locals, 12 constants, 0 functions
+	1	[1021]	GETTABUP 	1 0 0	; _ENV "pairs"
+	2	[1021]	GETTABUP 	2 0 1	; _ENV "_SP"
+	3	[1021]	GETFIELD 	2 2 2	; "DataManager"
+	4	[1021]	GETFIELD 	2 2 3	; "DataEnumTypeConfig"
+	5	[1021]	GETFIELD 	2 2 4	; "MoneyType"
+	6	[1021]	CALL     	1 2 5	; 1 in 4 out
+	7	[1021]	TFORPREP 	1 11	; to 19
+	8	[1022]	GETFIELD 	7 0 5	; "moneyData"
+	9	[1022]	NEWTABLE 	8 3 0	; 0
+	10	[1022]	EXTRAARG 	0
+	11	[1023]	SETFIELD 	8 6 6	; "type"
+	12	[1024]	SETFIELD 	8 7 8k	; "amount" 0
+	13	[1025]	GETTABUP 	9 0 1	; _ENV "_SP"
+	14	[1025]	GETFIELD 	9 9 10	; "DeclarationUtil"
+	15	[1025]	GETFIELD 	9 9 11	; "LuaMultiCastDelegate"
+	16	[1025]	CALL     	9 1 2	; 0 in 1 out
+	17	[1025]	SETFIELD 	8 9 9	; "delegate"
+	18	[1026]	SETTABLE 	7 6 8
+	19	[1021]	TFORCALL 	1 2
+	20	[1021]	TFORLOOP 	1 13	; to 8
+	21	[1027]	CLOSE    	1
+	22	[1028]	RETURN   	1 1 0	; 0 out
+constants (12) for 0000020abb007710:
+	0	S	"pairs"
+	1	S	"_SP"
+	2	S	"DataManager"
+	3	S	"DataEnumTypeConfig"
+	4	S	"MoneyType"
+	5	S	"moneyData"
+	6	S	"type"
+	7	S	"amount"
+	8	I	0
+	9	S	"delegate"
+	10	S	"DeclarationUtil"
+	11	S	"LuaMultiCastDelegate"
+locals (7) for 0000020abb007710:
+	0	self	1	23
+	1	(for state)	7	21
+	2	(for state)	7	21
+	3	(for state)	7	21
+	4	(for state)	7	21
+	5	_	8	19
+	6	moneyType	8	19
+upvalues (1) for 0000020abb007710:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1031,1073> (61 instructions at 0000020abb0079e0)
+2 params, 18 slots, 1 upvalue, 19 locals, 13 constants, 0 functions
+	1	[1032]	TEST     	1 1
+	2	[1032]	JMP      	1	; to 4
+	3	[1033]	RETURN   	2 1 0	; 0 out
+	4	[1042]	NEWTABLE 	2 0 0	; 0
+	5	[1042]	EXTRAARG 	0
+	6	[1044]	GETTABUP 	3 0 0	; _ENV "pairs"
+	7	[1044]	MOVE     	4 1
+	8	[1044]	CALL     	3 2 5	; 1 in 4 out
+	9	[1044]	TFORPREP 	3 32	; to 42
+	10	[1045]	GETFIELD 	9 8 1	; "type"
+	11	[1046]	GETFIELD 	10 0 2	; "moneyData"
+	12	[1046]	GETTABLE 	10 10 9
+	13	[1048]	TEST     	10 1
+	14	[1048]	JMP      	7	; to 22
+	15	[1049]	GETTABUP 	11 0 3	; _ENV "_SP"
+	16	[1049]	GETFIELD 	11 11 4	; "Logger"
+	17	[1049]	GETFIELD 	11 11 5	; "LogWarn"
+	18	[1049]	LOADK    	12 6	; "NetWorkManager:HandleMoneyDataUpdate: money type: %q not found"
+	19	[1049]	MOVE     	13 9
+	20	[1049]	CALL     	11 3 1	; 2 in 0 out
+	21	[1049]	JMP      	20	; to 42
+	22	[1052]	GETFIELD 	11 10 7	; "amount"
+	23	[1053]	GETFIELD 	12 8 7	; "amount"
+	24	[1055]	SETFIELD 	10 7 12	; "amount"
+	25	[1057]	GETTABUP 	13 0 3	; _ENV "_SP"
+	26	[1057]	GETFIELD 	13 13 4	; "Logger"
+	27	[1057]	GETFIELD 	13 13 8	; "LogFormat"
+	28	[1058]	LOADK    	14 9	; "NetWorkManager:HandleMoneyDataUpdate: money type: %q, amount: %q, oldValue: %q"
+	29	[1059]	MOVE     	15 9
+	30	[1059]	MOVE     	16 12
+	31	[1059]	MOVE     	17 11
+	32	[1057]	CALL     	13 5 1	; 4 in 0 out
+	33	[1062]	LEN      	13 2
+	34	[1062]	ADDI     	13 13 1
+	35	[1062]	MMBINI   	13 1 6 0	; __add
+	36	[1062]	NEWTABLE 	14 3 0	; 0
+	37	[1062]	EXTRAARG 	0
+	38	[1063]	SETFIELD 	14 1 9	; "type"
+	39	[1064]	SETFIELD 	14 7 12	; "amount"
+	40	[1065]	SETFIELD 	14 10 11	; "oldValue"
+	41	[1066]	SETTABLE 	2 13 14
+	42	[1044]	TFORCALL 	3 2
+	43	[1044]	TFORLOOP 	3 34	; to 10
+	44	[1068]	CLOSE    	3
+	45	[1070]	GETTABUP 	3 0 0	; _ENV "pairs"
+	46	[1070]	MOVE     	4 2
+	47	[1070]	CALL     	3 2 5	; 1 in 4 out
+	48	[1070]	TFORPREP 	3 9	; to 58
+	49	[1071]	GETFIELD 	9 0 2	; "moneyData"
+	50	[1071]	GETFIELD 	10 8 1	; "type"
+	51	[1071]	GETTABLE 	9 9 10
+	52	[1071]	GETFIELD 	9 9 11	; "delegate"
+	53	[1071]	SELF     	9 9 12k	; "Broadcast"
+	54	[1071]	GETFIELD 	11 8 7	; "amount"
+	55	[1071]	GETFIELD 	12 8 10	; "oldValue"
+	56	[1071]	GETFIELD 	13 8 1	; "type"
+	57	[1071]	CALL     	9 5 1	; 4 in 0 out
+	58	[1070]	TFORCALL 	3 2
+	59	[1070]	TFORLOOP 	3 11	; to 49
+	60	[1072]	CLOSE    	3
+	61	[1073]	RETURN   	3 1 0	; 0 out
+constants (13) for 0000020abb0079e0:
+	0	S	"pairs"
+	1	S	"type"
+	2	S	"moneyData"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"LogWarn"
+	6	S	"NetWorkManager:HandleMoneyDataUpdate: money type: %q not found"
+	7	S	"amount"
+	8	S	"LogFormat"
+	9	S	"NetWorkManager:HandleMoneyDataUpdate: money type: %q, amount: %q, oldValue: %q"
+	10	S	"oldValue"
+	11	S	"delegate"
+	12	S	"Broadcast"
+locals (19) for 0000020abb0079e0:
+	0	self	1	62
+	1	moneyDataList	1	62
+	2	UpdateMoneyList	6	62
+	3	(for state)	9	44
+	4	(for state)	9	44
+	5	(for state)	9	44
+	6	(for state)	9	44
+	7	_	10	42
+	8	playerMoneyData	10	42
+	9	moneyType	11	42
+	10	typeData	13	42
+	11	oldValue	23	42
+	12	newValue	24	42
+	13	(for state)	48	60
+	14	(for state)	48	60
+	15	(for state)	48	60
+	16	(for state)	48	60
+	17	_	49	58
+	18	updateData	49	58
+upvalues (1) for 0000020abb0079e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1078,1083> (11 instructions at 0000020abb007a70)
+2 params, 3 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[1079]	GETFIELD 	2 0 0	; "moneyData"
+	2	[1079]	GETTABLE 	2 2 1
+	3	[1079]	TEST     	2 1
+	4	[1079]	JMP      	2	; to 7
+	5	[1080]	LOADNIL  	2 0	; 1 out
+	6	[1080]	RETURN1  	2
+	7	[1082]	GETFIELD 	2 0 0	; "moneyData"
+	8	[1082]	GETTABLE 	2 2 1
+	9	[1082]	GETFIELD 	2 2 1	; "delegate"
+	10	[1082]	RETURN1  	2
+	11	[1083]	RETURN0  	
+constants (2) for 0000020abb007a70:
+	0	S	"moneyData"
+	1	S	"delegate"
+locals (2) for 0000020abb007a70:
+	0	self	1	12
+	1	moneyType	1	12
+upvalues (0) for 0000020abb007a70:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1089,1094> (11 instructions at 0000020abb008ac0)
+2 params, 3 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[1090]	GETFIELD 	2 0 0	; "moneyData"
+	2	[1090]	GETTABLE 	2 2 1
+	3	[1090]	TEST     	2 1
+	4	[1090]	JMP      	2	; to 7
+	5	[1091]	LOADI    	2 0
+	6	[1091]	RETURN1  	2
+	7	[1093]	GETFIELD 	2 0 0	; "moneyData"
+	8	[1093]	GETTABLE 	2 2 1
+	9	[1093]	GETFIELD 	2 2 1	; "amount"
+	10	[1093]	RETURN1  	2
+	11	[1094]	RETURN0  	
+constants (2) for 0000020abb008ac0:
+	0	S	"moneyData"
+	1	S	"amount"
+locals (2) for 0000020abb008ac0:
+	0	self	1	12
+	1	moneyType	1	12
+upvalues (0) for 0000020abb008ac0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1096,1106> (35 instructions at 0000020abb006cf0)
+2 params, 10 slots, 1 upvalue, 8 locals, 8 constants, 0 functions
+	1	[1097]	TEST     	1 0
+	2	[1097]	JMP      	32	; to 35
+	3	[1098]	GETFIELD 	2 0 0	; "roleBaseInfo"
+	4	[1098]	GETFIELD 	3 0 0	; "roleBaseInfo"
+	5	[1098]	GETFIELD 	3 3 1	; "temporary_liquid"
+	6	[1098]	TEST     	3 1
+	7	[1098]	JMP      	2	; to 10
+	8	[1098]	NEWTABLE 	3 0 0	; 0
+	9	[1098]	EXTRAARG 	0
+	10	[1098]	SETFIELD 	2 1 3	; "temporary_liquid"
+	11	[1099]	GETTABUP 	2 0 2	; _ENV "_SP"
+	12	[1099]	GETFIELD 	2 2 3	; "CopyTable"
+	13	[1099]	GETFIELD 	3 1 1	; "temporary_liquid"
+	14	[1099]	GETFIELD 	4 0 0	; "roleBaseInfo"
+	15	[1099]	GETFIELD 	4 4 1	; "temporary_liquid"
+	16	[1099]	CALL     	2 3 1	; 2 in 0 out
+	17	[1101]	GETTABUP 	2 0 4	; _ENV "pairs"
+	18	[1101]	GETFIELD 	3 0 0	; "roleBaseInfo"
+	19	[1101]	GETFIELD 	3 3 1	; "temporary_liquid"
+	20	[1101]	CALL     	2 2 5	; 1 in 4 out
+	21	[1101]	TFORPREP 	2 5	; to 27
+	22	[1102]	GETFIELD 	8 0 0	; "roleBaseInfo"
+	23	[1102]	GETFIELD 	8 8 1	; "temporary_liquid"
+	24	[1102]	MULK     	9 7 5	; 0.0001
+	25	[1102]	MMBINK   	7 5 8 0	; __mul 0.0001
+	26	[1102]	SETTABLE 	8 6 9
+	27	[1101]	TFORCALL 	2 2
+	28	[1101]	TFORLOOP 	2 7	; to 22
+	29	[1103]	CLOSE    	2
+	30	[1104]	GETFIELD 	2 0 6	; "OnTemporaryLiquidPoolChangeDelegate"
+	31	[1104]	SELF     	2 2 7k	; "Broadcast"
+	32	[1104]	GETFIELD 	4 0 0	; "roleBaseInfo"
+	33	[1104]	GETFIELD 	4 4 1	; "temporary_liquid"
+	34	[1104]	CALL     	2 3 1	; 2 in 0 out
+	35	[1106]	RETURN   	2 1 0	; 0 out
+constants (8) for 0000020abb006cf0:
+	0	S	"roleBaseInfo"
+	1	S	"temporary_liquid"
+	2	S	"_SP"
+	3	S	"CopyTable"
+	4	S	"pairs"
+	5	F	0.0001
+	6	S	"OnTemporaryLiquidPoolChangeDelegate"
+	7	S	"Broadcast"
+locals (8) for 0000020abb006cf0:
+	0	self	1	36
+	1	msg	1	36
+	2	(for state)	21	29
+	3	(for state)	21	29
+	4	(for state)	21	29
+	5	(for state)	21	29
+	6	k	22	27
+	7	v	22	27
+upvalues (1) for 0000020abb006cf0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1108,1179> (209 instructions at 0000020abb006d80)
+2 params, 17 slots, 1 upvalue, 10 locals, 33 constants, 0 functions
+	1	[1109]	EQK      	1 0 0	; nil
+	2	[1109]	JMP      	6	; to 9
+	3	[1110]	GETTABUP 	2 0 1	; _ENV "_SP"
+	4	[1110]	GETFIELD 	2 2 2	; "Logger"
+	5	[1110]	GETFIELD 	2 2 3	; "LogWarn"
+	6	[1110]	LOADK    	3 4	; "NetWorkManager:OnPlayerLevelDataRsp received nil msgInfo"
+	7	[1110]	CALL     	2 2 1	; 1 in 0 out
+	8	[1111]	RETURN0  	
+	9	[1114]	GETFIELD 	2 1 5	; "result"
+	10	[1114]	EQI      	2 0 0
+	11	[1114]	JMP      	9	; to 21
+	12	[1114]	GETFIELD 	2 1 6	; "update_list"
+	13	[1114]	EQK      	2 0 0	; nil
+	14	[1114]	JMP      	6	; to 21
+	15	[1115]	GETTABUP 	2 0 1	; _ENV "_SP"
+	16	[1115]	GETFIELD 	2 2 2	; "Logger"
+	17	[1115]	GETFIELD 	2 2 3	; "LogWarn"
+	18	[1115]	LOADK    	3 7	; "NetWorkManager:OnPlayerLevelDataRsp received nil update_list"
+	19	[1115]	CALL     	2 2 1	; 1 in 0 out
+	20	[1116]	RETURN0  	
+	21	[1119]	GETFIELD 	2 1 5	; "result"
+	22	[1119]	EQI      	2 0 0
+	23	[1119]	JMP      	135	; to 159
+	24	[1119]	GETFIELD 	2 1 6	; "update_list"
+	25	[1119]	TEST     	2 0
+	26	[1119]	JMP      	132	; to 159
+	27	[1120]	GETFIELD 	2 0 8	; "roleBaseInfo"
+	28	[1120]	GETFIELD 	3 0 8	; "roleBaseInfo"
+	29	[1120]	GETFIELD 	3 3 9	; "level_data"
+	30	[1120]	TEST     	3 1
+	31	[1120]	JMP      	2	; to 34
+	32	[1120]	NEWTABLE 	3 0 0	; 0
+	33	[1120]	EXTRAARG 	0
+	34	[1120]	SETFIELD 	2 9 3	; "level_data"
+	35	[1123]	GETFIELD 	2 1 10	; "before_list"
+	36	[1123]	GETFIELD 	2 2 11	; "world_level_cur"
+	37	[1124]	GETFIELD 	3 1 10	; "before_list"
+	38	[1124]	GETFIELD 	3 3 12	; "world_level_max"
+	39	[1125]	GETFIELD 	4 1 10	; "before_list"
+	40	[1125]	GETFIELD 	4 4 13	; "team_level"
+	41	[1126]	GETFIELD 	5 1 10	; "before_list"
+	42	[1126]	GETFIELD 	5 5 14	; "team_exp"
+	43	[1129]	GETTABUP 	6 0 1	; _ENV "_SP"
+	44	[1129]	GETFIELD 	6 6 15	; "CopyTable"
+	45	[1129]	GETFIELD 	7 1 6	; "update_list"
+	46	[1129]	GETFIELD 	8 0 8	; "roleBaseInfo"
+	47	[1129]	GETFIELD 	8 8 9	; "level_data"
+	48	[1129]	CALL     	6 3 1	; 2 in 0 out
+	49	[1132]	GETFIELD 	6 0 8	; "roleBaseInfo"
+	50	[1132]	GETFIELD 	6 6 9	; "level_data"
+	51	[1132]	GETFIELD 	6 6 11	; "world_level_cur"
+	52	[1132]	EQ       	2 6 1
+	53	[1132]	JMP      	7	; to 61
+	54	[1133]	GETFIELD 	6 0 16	; "OnWorldLevelCurChangeDelegate"
+	55	[1133]	SELF     	6 6 17k	; "Broadcast"
+	56	[1133]	MOVE     	8 2
+	57	[1133]	GETFIELD 	9 0 8	; "roleBaseInfo"
+	58	[1133]	GETFIELD 	9 9 9	; "level_data"
+	59	[1133]	GETFIELD 	9 9 11	; "world_level_cur"
+	60	[1133]	CALL     	6 4 1	; 3 in 0 out
+	61	[1137]	GETFIELD 	6 0 8	; "roleBaseInfo"
+	62	[1137]	GETFIELD 	6 6 9	; "level_data"
+	63	[1137]	GETFIELD 	6 6 12	; "world_level_max"
+	64	[1137]	EQ       	3 6 1
+	65	[1137]	JMP      	7	; to 73
+	66	[1138]	GETFIELD 	6 0 18	; "OnWorldLevelMaxChangeDelegate"
+	67	[1138]	SELF     	6 6 17k	; "Broadcast"
+	68	[1138]	MOVE     	8 3
+	69	[1138]	GETFIELD 	9 0 8	; "roleBaseInfo"
+	70	[1138]	GETFIELD 	9 9 9	; "level_data"
+	71	[1138]	GETFIELD 	9 9 12	; "world_level_max"
+	72	[1138]	CALL     	6 4 1	; 3 in 0 out
+	73	[1142]	GETFIELD 	6 0 8	; "roleBaseInfo"
+	74	[1142]	GETFIELD 	6 6 9	; "level_data"
+	75	[1142]	GETFIELD 	6 6 13	; "team_level"
+	76	[1142]	EQ       	4 6 0
+	77	[1142]	JMP      	5	; to 83
+	78	[1142]	GETFIELD 	6 0 8	; "roleBaseInfo"
+	79	[1142]	GETFIELD 	6 6 9	; "level_data"
+	80	[1142]	GETFIELD 	6 6 14	; "team_exp"
+	81	[1142]	EQ       	5 6 1
+	82	[1142]	JMP      	11	; to 94
+	83	[1143]	GETFIELD 	6 0 19	; "OnTeamLevelChangeDelegate"
+	84	[1143]	SELF     	6 6 17k	; "Broadcast"
+	85	[1143]	MOVE     	8 4
+	86	[1143]	GETFIELD 	9 0 8	; "roleBaseInfo"
+	87	[1143]	GETFIELD 	9 9 9	; "level_data"
+	88	[1143]	GETFIELD 	9 9 13	; "team_level"
+	89	[1143]	MOVE     	10 5
+	90	[1143]	GETFIELD 	11 0 8	; "roleBaseInfo"
+	91	[1143]	GETFIELD 	11 11 9	; "level_data"
+	92	[1143]	GETFIELD 	11 11 14	; "team_exp"
+	93	[1143]	CALL     	6 6 1	; 5 in 0 out
+	94	[1147]	GETFIELD 	6 0 8	; "roleBaseInfo"
+	95	[1147]	GETFIELD 	6 6 9	; "level_data"
+	96	[1147]	GETFIELD 	6 6 11	; "world_level_cur"
+	97	[1147]	EQ       	2 6 0
+	98	[1147]	JMP      	16	; to 115
+	99	[1148]	GETFIELD 	6 0 8	; "roleBaseInfo"
+	100	[1148]	GETFIELD 	6 6 9	; "level_data"
+	101	[1148]	GETFIELD 	6 6 12	; "world_level_max"
+	102	[1148]	EQ       	3 6 0
+	103	[1148]	JMP      	11	; to 115
+	104	[1149]	GETFIELD 	6 0 8	; "roleBaseInfo"
+	105	[1149]	GETFIELD 	6 6 9	; "level_data"
+	106	[1149]	GETFIELD 	6 6 13	; "team_level"
+	107	[1149]	EQ       	4 6 0
+	108	[1149]	JMP      	6	; to 115
+	109	[1150]	GETFIELD 	6 0 8	; "roleBaseInfo"
+	110	[1150]	GETFIELD 	6 6 9	; "level_data"
+	111	[1150]	GETFIELD 	6 6 14	; "team_exp"
+	112	[1150]	EQ       	5 6 0
+	113	[1150]	JMP      	1	; to 115
+	114	[1150]	LFALSESKIP	6
+	115	[1150]	LOADTRUE 	6
+	116	[1153]	TEST     	6 0
+	117	[1153]	JMP      	19	; to 137
+	118	[1154]	GETFIELD 	7 0 20	; "OnWorldAndTeamLevelChangeDelegate"
+	119	[1154]	SELF     	7 7 17k	; "Broadcast"
+	120	[1155]	MOVE     	9 2
+	121	[1155]	GETFIELD 	10 0 8	; "roleBaseInfo"
+	122	[1155]	GETFIELD 	10 10 9	; "level_data"
+	123	[1155]	GETFIELD 	10 10 11	; "world_level_cur"
+	124	[1156]	MOVE     	11 3
+	125	[1156]	GETFIELD 	12 0 8	; "roleBaseInfo"
+	126	[1156]	GETFIELD 	12 12 9	; "level_data"
+	127	[1156]	GETFIELD 	12 12 12	; "world_level_max"
+	128	[1157]	MOVE     	13 4
+	129	[1157]	GETFIELD 	14 0 8	; "roleBaseInfo"
+	130	[1157]	GETFIELD 	14 14 9	; "level_data"
+	131	[1157]	GETFIELD 	14 14 13	; "team_level"
+	132	[1158]	MOVE     	15 5
+	133	[1158]	GETFIELD 	16 0 8	; "roleBaseInfo"
+	134	[1158]	GETFIELD 	16 16 9	; "level_data"
+	135	[1159]	GETFIELD 	16 16 14	; "team_exp"
+	136	[1154]	CALL     	7 10 1	; 9 in 0 out
+	137	[1162]	GETTABUP 	7 0 1	; _ENV "_SP"
+	138	[1162]	GETFIELD 	7 7 2	; "Logger"
+	139	[1162]	GETFIELD 	7 7 21	; "LogWithGFrameNumber"
+	140	[1163]	LOADK    	8 22	; "NetWorkManager:OnPlayerLevelDataRsp: world_level_cur: %q -> %q, world_level_max: %q -> %q, team_level: %q -> %q, team_exp: %q -> %q"
+	141	[1164]	MOVE     	9 2
+	142	[1164]	GETFIELD 	10 0 8	; "roleBaseInfo"
+	143	[1164]	GETFIELD 	10 10 9	; "level_data"
+	144	[1164]	GETFIELD 	10 10 11	; "world_level_cur"
+	145	[1165]	MOVE     	11 3
+	146	[1165]	GETFIELD 	12 0 8	; "roleBaseInfo"
+	147	[1165]	GETFIELD 	12 12 9	; "level_data"
+	148	[1165]	GETFIELD 	12 12 12	; "world_level_max"
+	149	[1166]	MOVE     	13 4
+	150	[1166]	GETFIELD 	14 0 8	; "roleBaseInfo"
+	151	[1166]	GETFIELD 	14 14 9	; "level_data"
+	152	[1166]	GETFIELD 	14 14 13	; "team_level"
+	153	[1167]	MOVE     	15 5
+	154	[1167]	GETFIELD 	16 0 8	; "roleBaseInfo"
+	155	[1167]	GETFIELD 	16 16 9	; "level_data"
+	156	[1168]	GETFIELD 	16 16 14	; "team_exp"
+	157	[1162]	CALL     	7 10 1	; 9 in 0 out
+	158	[1168]	JMP      	50	; to 209
+	159	[1170]	LOADFALSE	2
+	160	[1171]	GETFIELD 	3 0 8	; "roleBaseInfo"
+	161	[1171]	TEST     	3 0
+	162	[1171]	JMP      	28	; to 191
+	163	[1171]	GETFIELD 	3 0 8	; "roleBaseInfo"
+	164	[1171]	GETFIELD 	3 3 9	; "level_data"
+	165	[1171]	TEST     	3 0
+	166	[1171]	JMP      	24	; to 191
+	167	[1171]	GETFIELD 	3 0 8	; "roleBaseInfo"
+	168	[1171]	GETFIELD 	3 3 9	; "level_data"
+	169	[1171]	GETFIELD 	3 3 13	; "team_level"
+	170	[1171]	TEST     	3 0
+	171	[1171]	JMP      	19	; to 191
+	172	[1172]	GETFIELD 	3 0 8	; "roleBaseInfo"
+	173	[1172]	GETFIELD 	3 3 9	; "level_data"
+	174	[1172]	GETFIELD 	3 3 13	; "team_level"
+	175	[1172]	ADDI     	3 3 1
+	176	[1172]	MMBINI   	3 1 6 0	; __add
+	177	[1173]	GETTABUP 	4 0 1	; _ENV "_SP"
+	178	[1173]	GETFIELD 	4 4 23	; "DataManager"
+	179	[1173]	SELF     	4 4 24k	; "GetTableRowByID"
+	180	[1173]	GETTABUP 	6 0 1	; _ENV "_SP"
+	181	[1173]	GETFIELD 	6 6 23	; "DataManager"
+	182	[1173]	GETFIELD 	6 6 25	; "DBConfig"
+	183	[1173]	GETFIELD 	6 6 26	; "TableType"
+	184	[1173]	GETFIELD 	6 6 27	; "P_TeamLevelTable"
+	185	[1173]	MOVE     	7 3
+	186	[1173]	CALL     	4 4 2	; 3 in 1 out
+	187	[1174]	EQK      	4 0 1	; nil
+	188	[1174]	JMP      	1	; to 190
+	189	[1174]	LFALSESKIP	2
+	190	[1174]	LOADTRUE 	2
+	191	[1176]	GETTABUP 	3 0 1	; _ENV "_SP"
+	192	[1176]	GETFIELD 	3 3 2	; "Logger"
+	193	[1176]	GETFIELD 	3 3 21	; "LogWithGFrameNumber"
+	194	[1176]	LOADK    	4 28	; "NetWorkManager:OnPlayerLevelDataRsp: %s bCurrentMaxTeamLevel:%s"
+	195	[1176]	GETTABUP 	5 0 1	; _ENV "_SP"
+	196	[1176]	GETFIELD 	5 5 29	; "NetWork"
+	197	[1176]	GETFIELD 	5 5 30	; "GetErrorMessage"
+	198	[1176]	GETFIELD 	6 1 5	; "result"
+	199	[1176]	CALL     	5 2 2	; 1 in 1 out
+	200	[1176]	GETTABUP 	6 0 31	; _ENV "tostring"
+	201	[1176]	MOVE     	7 2
+	202	[1176]	CALL     	6 2 0	; 1 in all out
+	203	[1176]	CALL     	3 0 1	; all in 0 out
+	204	[1177]	GETFIELD 	3 0 32	; "OnWorldAndTeamLevelErrorCodeDelegate"
+	205	[1177]	SELF     	3 3 17k	; "Broadcast"
+	206	[1177]	GETFIELD 	5 1 5	; "result"
+	207	[1177]	MOVE     	6 2
+	208	[1177]	CALL     	3 4 1	; 3 in 0 out
+	209	[1179]	RETURN0  	
+constants (33) for 0000020abb006d80:
+	0	N	nil
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"NetWorkManager:OnPlayerLevelDataRsp received nil msgInfo"
+	5	S	"result"
+	6	S	"update_list"
+	7	S	"NetWorkManager:OnPlayerLevelDataRsp received nil update_list"
+	8	S	"roleBaseInfo"
+	9	S	"level_data"
+	10	S	"before_list"
+	11	S	"world_level_cur"
+	12	S	"world_level_max"
+	13	S	"team_level"
+	14	S	"team_exp"
+	15	S	"CopyTable"
+	16	S	"OnWorldLevelCurChangeDelegate"
+	17	S	"Broadcast"
+	18	S	"OnWorldLevelMaxChangeDelegate"
+	19	S	"OnTeamLevelChangeDelegate"
+	20	S	"OnWorldAndTeamLevelChangeDelegate"
+	21	S	"LogWithGFrameNumber"
+	22	S	"NetWorkManager:OnPlayerLevelDataRsp: world_level_cur: %q -> %q, world_level_max: %q -> %q, team_level: %q -> %q, team_exp: %q -> %q"
+	23	S	"DataManager"
+	24	S	"GetTableRowByID"
+	25	S	"DBConfig"
+	26	S	"TableType"
+	27	S	"P_TeamLevelTable"
+	28	S	"NetWorkManager:OnPlayerLevelDataRsp: %s bCurrentMaxTeamLevel:%s"
+	29	S	"NetWork"
+	30	S	"GetErrorMessage"
+	31	S	"tostring"
+	32	S	"OnWorldAndTeamLevelErrorCodeDelegate"
+locals (10) for 0000020abb006d80:
+	0	self	1	210
+	1	msgInfo	1	210
+	2	previousLevelCur	37	158
+	3	previousLevelMax	39	158
+	4	previousTeamLevel	41	158
+	5	previousTeamExp	43	158
+	6	hasChange	116	158
+	7	bCurrentMaxTeamLevel	160	209
+	8	NextTeamLevel	177	191
+	9	NextTeamLevelInfo	187	191
+upvalues (1) for 0000020abb006d80:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1183,1202> (52 instructions at 0000020abb007560)
+2 params, 8 slots, 1 upvalue, 4 locals, 18 constants, 0 functions
+	1	[1184]	TEST     	1 0
+	2	[1184]	JMP      	49	; to 52
+	3	[1185]	GETFIELD 	2 0 0	; "roleBaseInfo"
+	4	[1185]	GETFIELD 	2 2 1	; "level_data"
+	5	[1185]	GETFIELD 	2 2 2	; "world_level_cur"
+	6	[1186]	GETTABUP 	3 0 3	; _ENV "_SP"
+	7	[1186]	GETFIELD 	3 3 4	; "Logger"
+	8	[1186]	GETFIELD 	3 3 5	; "LogFormat"
+	9	[1186]	LOADK    	4 6	; "NetWorkManager:OnChangeWorldLevelRsp: result: %q, world_level: %q -> %q"
+	10	[1187]	GETFIELD 	5 1 7	; "result"
+	11	[1187]	MOVE     	6 2
+	12	[1187]	GETFIELD 	7 1 8	; "world_level"
+	13	[1186]	CALL     	3 5 1	; 4 in 0 out
+	14	[1189]	GETFIELD 	3 1 7	; "result"
+	15	[1189]	EQI      	3 0 0
+	16	[1189]	JMP      	17	; to 34
+	17	[1190]	GETFIELD 	3 0 0	; "roleBaseInfo"
+	18	[1190]	GETFIELD 	3 3 1	; "level_data"
+	19	[1190]	GETFIELD 	4 1 8	; "world_level"
+	20	[1190]	SETFIELD 	3 2 4	; "world_level_cur"
+	21	[1193]	GETFIELD 	3 0 0	; "roleBaseInfo"
+	22	[1193]	GETFIELD 	3 3 1	; "level_data"
+	23	[1193]	GETFIELD 	3 3 2	; "world_level_cur"
+	24	[1193]	EQ       	2 3 1
+	25	[1193]	JMP      	26	; to 52
+	26	[1194]	GETFIELD 	3 0 9	; "OnWorldLevelCurChangeDelegate"
+	27	[1194]	SELF     	3 3 10k	; "Broadcast"
+	28	[1194]	MOVE     	5 2
+	29	[1194]	GETFIELD 	6 0 0	; "roleBaseInfo"
+	30	[1194]	GETFIELD 	6 6 1	; "level_data"
+	31	[1194]	GETFIELD 	6 6 2	; "world_level_cur"
+	32	[1194]	CALL     	3 4 1	; 3 in 0 out
+	33	[1195]	JMP      	18	; to 52
+	34	[1197]	GETTABUP 	3 0 11	; _ENV "string"
+	35	[1197]	GETFIELD 	3 3 12	; "format"
+	36	[1197]	LOADK    	4 13	; "NetWorkManager:OnChangeWorldLevelRsp: %s"
+	37	[1197]	GETTABUP 	5 0 3	; _ENV "_SP"
+	38	[1197]	GETFIELD 	5 5 14	; "NetWork"
+	39	[1197]	GETFIELD 	5 5 15	; "GetErrorMessage"
+	40	[1197]	GETFIELD 	6 1 7	; "result"
+	41	[1197]	CALL     	5 2 0	; 1 in all out
+	42	[1197]	CALL     	3 0 2	; all in 1 out
+	43	[1198]	GETTABUP 	4 0 3	; _ENV "_SP"
+	44	[1198]	GETFIELD 	4 4 4	; "Logger"
+	45	[1198]	GETFIELD 	4 4 16	; "Log"
+	46	[1198]	MOVE     	5 3
+	47	[1198]	CALL     	4 2 1	; 1 in 0 out
+	48	[1199]	GETFIELD 	4 0 17	; "OnWorldAndTeamLevelErrorCodeDelegate"
+	49	[1199]	SELF     	4 4 10k	; "Broadcast"
+	50	[1199]	GETFIELD 	6 1 7	; "result"
+	51	[1199]	CALL     	4 3 1	; 2 in 0 out
+	52	[1202]	RETURN0  	
+constants (18) for 0000020abb007560:
+	0	S	"roleBaseInfo"
+	1	S	"level_data"
+	2	S	"world_level_cur"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"LogFormat"
+	6	S	"NetWorkManager:OnChangeWorldLevelRsp: result: %q, world_level: %q -> %q"
+	7	S	"result"
+	8	S	"world_level"
+	9	S	"OnWorldLevelCurChangeDelegate"
+	10	S	"Broadcast"
+	11	S	"string"
+	12	S	"format"
+	13	S	"NetWorkManager:OnChangeWorldLevelRsp: %s"
+	14	S	"NetWork"
+	15	S	"GetErrorMessage"
+	16	S	"Log"
+	17	S	"OnWorldAndTeamLevelErrorCodeDelegate"
+locals (4) for 0000020abb007560:
+	0	self	1	53
+	1	msgInfo	1	53
+	2	previousLevelCur	6	52
+	3	errMsg	43	52
+upvalues (1) for 0000020abb007560:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1204,1213> (29 instructions at 0000020abb007c20)
+2 params, 7 slots, 1 upvalue, 2 locals, 10 constants, 0 functions
+	1	[1205]	TEST     	1 1
+	2	[1205]	JMP      	1	; to 4
+	3	[1206]	RETURN0  	
+	4	[1208]	GETFIELD 	2 1 0	; "result"
+	5	[1208]	EQI      	2 0 1
+	6	[1208]	JMP      	11	; to 18
+	7	[1209]	GETTABUP 	2 0 1	; _ENV "_SP"
+	8	[1209]	GETFIELD 	2 2 2	; "Logger"
+	9	[1209]	GETFIELD 	2 2 3	; "LogError"
+	10	[1209]	LOADK    	3 4	; "NetWorkManager:OnMoneyUpdateRsp: result: %s"
+	11	[1209]	GETTABUP 	4 0 1	; _ENV "_SP"
+	12	[1209]	GETFIELD 	4 4 5	; "NetWork"
+	13	[1209]	GETFIELD 	4 4 6	; "GetErrorMessage"
+	14	[1209]	GETFIELD 	5 1 0	; "result"
+	15	[1209]	CALL     	4 2 0	; 1 in all out
+	16	[1209]	CALL     	2 0 1	; all in 0 out
+	17	[1210]	RETURN0  	
+	18	[1212]	SELF     	2 0 7k	; "HandleMoneyDataUpdate"
+	19	[1212]	NEWTABLE 	4 0 1	; 1
+	20	[1212]	EXTRAARG 	0
+	21	[1212]	NEWTABLE 	5 2 0	; 0
+	22	[1212]	EXTRAARG 	0
+	23	[1212]	GETFIELD 	6 1 8	; "type"
+	24	[1212]	SETFIELD 	5 8 6	; "type"
+	25	[1212]	GETFIELD 	6 1 9	; "amount"
+	26	[1212]	SETFIELD 	5 9 6	; "amount"
+	27	[1212]	SETLIST  	4 1 0
+	28	[1212]	CALL     	2 3 1	; 2 in 0 out
+	29	[1213]	RETURN0  	
+constants (10) for 0000020abb007c20:
+	0	S	"result"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogError"
+	4	S	"NetWorkManager:OnMoneyUpdateRsp: result: %s"
+	5	S	"NetWork"
+	6	S	"GetErrorMessage"
+	7	S	"HandleMoneyDataUpdate"
+	8	S	"type"
+	9	S	"amount"
+locals (2) for 0000020abb007c20:
+	0	self	1	30
+	1	msgInfo	1	30
+upvalues (1) for 0000020abb007c20:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1215,1229> (35 instructions at 0000020abb007cb0)
+2 params, 6 slots, 1 upvalue, 2 locals, 13 constants, 0 functions
+	1	[1216]	TEST     	1 1
+	2	[1216]	JMP      	6	; to 9
+	3	[1217]	GETTABUP 	2 0 0	; _ENV "_SP"
+	4	[1217]	GETFIELD 	2 2 1	; "Logger"
+	5	[1217]	GETFIELD 	2 2 2	; "LogError"
+	6	[1217]	LOADK    	3 3	; "NetWorkManager:_OnAccountInfoQueryRsp: msgInfo is nil !"
+	7	[1217]	CALL     	2 2 1	; 1 in 0 out
+	8	[1218]	RETURN0  	
+	9	[1220]	GETFIELD 	2 1 4	; "result"
+	10	[1220]	EQI      	2 0 1
+	11	[1220]	JMP      	11	; to 23
+	12	[1221]	GETTABUP 	2 0 0	; _ENV "_SP"
+	13	[1221]	GETFIELD 	2 2 1	; "Logger"
+	14	[1221]	GETFIELD 	2 2 2	; "LogError"
+	15	[1221]	LOADK    	3 5	; "NetWorkManager:_OnAccountInfoQueryRsp: result: %s"
+	16	[1221]	GETTABUP 	4 0 0	; _ENV "_SP"
+	17	[1221]	GETFIELD 	4 4 6	; "NetWork"
+	18	[1221]	GETFIELD 	4 4 7	; "GetErrorMessage"
+	19	[1221]	GETFIELD 	5 1 4	; "result"
+	20	[1221]	CALL     	4 2 0	; 1 in all out
+	21	[1221]	CALL     	2 0 1	; all in 0 out
+	22	[1222]	RETURN0  	
+	23	[1224]	GETFIELD 	2 1 8	; "base_info"
+	24	[1224]	EQK      	2 9 0	; nil
+	25	[1224]	JMP      	6	; to 32
+	26	[1225]	GETTABUP 	2 0 0	; _ENV "_SP"
+	27	[1225]	GETFIELD 	2 2 1	; "Logger"
+	28	[1225]	GETFIELD 	2 2 10	; "LogWarn"
+	29	[1225]	LOADK    	3 11	; "NetWorkManager:_OnAccountInfoQueryRsp: base_info is nil"
+	30	[1225]	CALL     	2 2 1	; 1 in 0 out
+	31	[1226]	RETURN0  	
+	32	[1228]	SELF     	2 0 12k	; "_UpdateRoleBaseInfo"
+	33	[1228]	GETFIELD 	4 1 8	; "base_info"
+	34	[1228]	CALL     	2 3 1	; 2 in 0 out
+	35	[1229]	RETURN0  	
+constants (13) for 0000020abb007cb0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogError"
+	3	S	"NetWorkManager:_OnAccountInfoQueryRsp: msgInfo is nil !"
+	4	S	"result"
+	5	S	"NetWorkManager:_OnAccountInfoQueryRsp: result: %s"
+	6	S	"NetWork"
+	7	S	"GetErrorMessage"
+	8	S	"base_info"
+	9	N	nil
+	10	S	"LogWarn"
+	11	S	"NetWorkManager:_OnAccountInfoQueryRsp: base_info is nil"
+	12	S	"_UpdateRoleBaseInfo"
+locals (2) for 0000020abb007cb0:
+	0	self	1	36
+	1	msgInfo	1	36
+upvalues (1) for 0000020abb007cb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1231,1233> (3 instructions at 0000020abb007dd0)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[1232]	GETFIELD 	1 0 0	; "PlayerInfo"
+	2	[1232]	RETURN1  	1
+	3	[1233]	RETURN0  	
+constants (1) for 0000020abb007dd0:
+	0	S	"PlayerInfo"
+locals (1) for 0000020abb007dd0:
+	0	self	1	4
+upvalues (0) for 0000020abb007dd0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1235,1237> (10 instructions at 0000020abb007ef0)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[1236]	GETFIELD 	1 0 0	; "PlayerInfo"
+	2	[1236]	TEST     	1 0
+	3	[1236]	JMP      	4	; to 8
+	4	[1236]	GETFIELD 	1 0 0	; "PlayerInfo"
+	5	[1236]	GETFIELD 	1 1 1	; "role_id"
+	6	[1236]	TEST     	1 1
+	7	[1236]	JMP      	1	; to 9
+	8	[1236]	LOADNIL  	1 0	; 1 out
+	9	[1236]	RETURN1  	1
+	10	[1237]	RETURN0  	
+constants (2) for 0000020abb007ef0:
+	0	S	"PlayerInfo"
+	1	S	"role_id"
+locals (1) for 0000020abb007ef0:
+	0	self	1	11
+upvalues (0) for 0000020abb007ef0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1239,1241> (2 instructions at 0000020abb013470)
+2 params, 2 slots, 0 upvalues, 2 locals, 1 constant, 0 functions
+	1	[1240]	SETFIELD 	0 0 1	; "TargetMapID"
+	2	[1241]	RETURN0  	
+constants (1) for 0000020abb013470:
+	0	S	"TargetMapID"
+locals (2) for 0000020abb013470:
+	0	self	1	3
+	1	targetMapID	1	3
+upvalues (0) for 0000020abb013470:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1243,1247> (12 instructions at 0000020abb0132c0)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[1243]	VARARGPREP	3
+	2	[1244]	GETFIELD 	3 0 0	; "SetDirCfgCallBack"
+	3	[1244]	TEST     	3 0
+	4	[1244]	JMP      	7	; to 12
+	5	[1245]	GETFIELD 	3 0 0	; "SetDirCfgCallBack"
+	6	[1245]	SELF     	3 3 1k	; "Register"
+	7	[1245]	MOVE     	5 1
+	8	[1245]	MOVE     	6 2
+	9	[1245]	VARARG   	7 0	; all out
+	10	[1245]	TAILCALL 	3 0 4	; -1 in
+	11	[1245]	RETURN   	3 0 4	; all out
+	12	[1247]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000020abb0132c0:
+	0	S	"SetDirCfgCallBack"
+	1	S	"Register"
+locals (3) for 0000020abb0132c0:
+	0	self	1	13
+	1	obj	1	13
+	2	func	1	13
+upvalues (0) for 0000020abb0132c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1249,1251> (5 instructions at 0000020abb0136b0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[1250]	GETFIELD 	2 0 0	; "SetDirCfgCallBack"
+	2	[1250]	SELF     	2 2 1k	; "UnRegister"
+	3	[1250]	MOVE     	4 1
+	4	[1250]	CALL     	2 3 1	; 2 in 0 out
+	5	[1251]	RETURN0  	
+constants (2) for 0000020abb0136b0:
+	0	S	"SetDirCfgCallBack"
+	1	S	"UnRegister"
+locals (2) for 0000020abb0136b0:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000020abb0136b0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1257,1259> (2 instructions at 0000020abb012c90)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[1258]	SETFIELD 	0 0 1k	; "StuckEscape" true
+	2	[1259]	RETURN0  	
+constants (2) for 0000020abb012c90:
+	0	S	"StuckEscape"
+	1	B	true
+locals (1) for 0000020abb012c90:
+	0	self	1	3
+upvalues (0) for 0000020abb012c90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1260,1262> (2 instructions at 0000020abb013f20)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[1261]	SETFIELD 	0 0 1k	; "StuckEscape" false
+	2	[1262]	RETURN0  	
+constants (2) for 0000020abb013f20:
+	0	S	"StuckEscape"
+	1	B	false
+locals (1) for 0000020abb013f20:
+	0	self	1	3
+upvalues (0) for 0000020abb013f20:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1263,1265> (3 instructions at 0000020abb013e90)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[1264]	GETFIELD 	1 0 0	; "StuckEscape"
+	2	[1264]	RETURN1  	1
+	3	[1265]	RETURN0  	
+constants (1) for 0000020abb013e90:
+	0	S	"StuckEscape"
+locals (1) for 0000020abb013e90:
+	0	self	1	4
+upvalues (0) for 0000020abb013e90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1270,1279> (32 instructions at 0000020abb013ce0)
+1 param, 6 slots, 1 upvalue, 3 locals, 17 constants, 0 functions
+	1	[1271]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[1271]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[1271]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[1271]	SELF     	1 1 3k	; "GetSubModule"
+	5	[1271]	LOADK    	3 4	; "TimeDilation"
+	6	[1271]	CALL     	1 3 2	; 2 in 1 out
+	7	[1272]	TEST     	1 0
+	8	[1272]	JMP      	6	; to 15
+	9	[1273]	SELF     	2 1 5k	; "RequestGamePause"
+	10	[1273]	GETTABUP 	4 0 0	; _ENV "_SP"
+	11	[1273]	GETFIELD 	4 4 6	; "CommonDefine"
+	12	[1273]	GETFIELD 	4 4 7	; "PauseGameReason"
+	13	[1273]	GETFIELD 	4 4 8	; "Reconnecting"
+	14	[1273]	CALL     	2 3 1	; 2 in 0 out
+	15	[1275]	GETTABUP 	2 0 9	; _ENV "UE"
+	16	[1275]	GETFIELD 	2 2 10	; "USPGameSystemManager"
+	17	[1275]	GETFIELD 	2 2 11	; "Get"
+	18	[1275]	GETTABUP 	3 0 0	; _ENV "_SP"
+	19	[1275]	GETFIELD 	3 3 12	; "OwningGameInstance"
+	20	[1275]	CALL     	2 2 2	; 1 in 1 out
+	21	[1275]	SELF     	2 2 13k	; "GetGameSystem"
+	22	[1275]	GETTABUP 	4 0 9	; _ENV "UE"
+	23	[1275]	GETFIELD 	4 4 14	; "USPRoleManagerSystem"
+	24	[1275]	GETFIELD 	4 4 15	; "StaticClass"
+	25	[1275]	CALL     	4 1 0	; 0 in all out
+	26	[1275]	CALL     	2 0 2	; all in 1 out
+	27	[1276]	TEST     	2 0
+	28	[1276]	JMP      	3	; to 32
+	29	[1277]	SELF     	3 2 16k	; "DisableAllInputAction"
+	30	[1277]	LOADTRUE 	5
+	31	[1277]	CALL     	3 3 1	; 2 in 0 out
+	32	[1279]	RETURN0  	
+constants (17) for 0000020abb013ce0:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"GetSubModule"
+	4	S	"TimeDilation"
+	5	S	"RequestGamePause"
+	6	S	"CommonDefine"
+	7	S	"PauseGameReason"
+	8	S	"Reconnecting"
+	9	S	"UE"
+	10	S	"USPGameSystemManager"
+	11	S	"Get"
+	12	S	"OwningGameInstance"
+	13	S	"GetGameSystem"
+	14	S	"USPRoleManagerSystem"
+	15	S	"StaticClass"
+	16	S	"DisableAllInputAction"
+locals (3) for 0000020abb013ce0:
+	0	self	1	33
+	1	TimeDilation	7	33
+	2	RoleManager	27	33
+upvalues (1) for 0000020abb013ce0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1284,1306> (65 instructions at 0000020abb013a10)
+2 params, 10 slots, 1 upvalue, 6 locals, 11 constants, 0 functions
+	1	[1285]	GETTABUP 	2 0 0	; _ENV "math"
+	2	[1285]	GETFIELD 	2 2 1	; "max"
+	3	[1285]	LOADI    	3 0
+	4	[1285]	GETTABUP 	4 0 0	; _ENV "math"
+	5	[1285]	GETFIELD 	4 4 2	; "floor"
+	6	[1285]	TESTSET  	5 1 1
+	7	[1285]	JMP      	1	; to 9
+	8	[1285]	LOADI    	5 0
+	9	[1285]	CALL     	4 2 0	; 1 in all out
+	10	[1285]	CALL     	2 0 2	; all in 1 out
+	11	[1285]	MOVE     	1 2
+	12	[1287]	GETTABUP 	2 0 0	; _ENV "math"
+	13	[1287]	GETFIELD 	2 2 2	; "floor"
+	14	[1287]	DIVK     	3 1 3	; 86400
+	15	[1287]	MMBINK   	1 3 11 0	; __div 86400
+	16	[1287]	CALL     	2 2 2	; 1 in 1 out
+	17	[1288]	GETTABUP 	3 0 0	; _ENV "math"
+	18	[1288]	GETFIELD 	3 3 2	; "floor"
+	19	[1288]	MODK     	4 1 3	; 86400
+	20	[1288]	MMBINK   	1 3 9 0	; __mod 86400
+	21	[1288]	DIVK     	4 4 4	; 3600
+	22	[1288]	MMBINK   	4 4 11 0	; __div 3600
+	23	[1288]	CALL     	3 2 2	; 1 in 1 out
+	24	[1289]	GETTABUP 	4 0 0	; _ENV "math"
+	25	[1289]	GETFIELD 	4 4 2	; "floor"
+	26	[1289]	MODK     	5 1 4	; 3600
+	27	[1289]	MMBINK   	1 4 9 0	; __mod 3600
+	28	[1289]	DIVK     	5 5 5	; 60
+	29	[1289]	MMBINK   	5 5 11 0	; __div 60
+	30	[1289]	CALL     	4 2 2	; 1 in 1 out
+	31	[1292]	EQI      	2 0 0
+	32	[1292]	JMP      	5	; to 38
+	33	[1292]	EQI      	3 0 0
+	34	[1292]	JMP      	3	; to 38
+	35	[1292]	EQI      	4 0 0
+	36	[1292]	JMP      	1	; to 38
+	37	[1293]	LOADI    	4 1
+	38	[1296]	LOADK    	5 6	; ""
+	39	[1297]	GTI      	2 0 0
+	40	[1297]	JMP      	7	; to 48
+	41	[1298]	MOVE     	6 5
+	42	[1298]	GETFIELD 	7 0 7	; "GetTextUseID"
+	43	[1298]	LOADK    	8 8	; 1010310016
+	44	[1298]	MOVE     	9 2
+	45	[1298]	CALL     	7 3 2	; 2 in 1 out
+	46	[1298]	CONCAT   	6 2
+	47	[1298]	MOVE     	5 6
+	48	[1300]	GTI      	3 0 0
+	49	[1300]	JMP      	7	; to 57
+	50	[1301]	MOVE     	6 5
+	51	[1301]	GETFIELD 	7 0 7	; "GetTextUseID"
+	52	[1301]	LOADK    	8 9	; 1010310017
+	53	[1301]	MOVE     	9 3
+	54	[1301]	CALL     	7 3 2	; 2 in 1 out
+	55	[1301]	CONCAT   	6 2
+	56	[1301]	MOVE     	5 6
+	57	[1303]	MOVE     	6 5
+	58	[1303]	GETFIELD 	7 0 7	; "GetTextUseID"
+	59	[1303]	LOADK    	8 10	; 1010310018
+	60	[1303]	MOVE     	9 4
+	61	[1303]	CALL     	7 3 2	; 2 in 1 out
+	62	[1303]	CONCAT   	6 2
+	63	[1303]	MOVE     	5 6
+	64	[1305]	RETURN1  	5
+	65	[1306]	RETURN0  	
+constants (11) for 0000020abb013a10:
+	0	S	"math"
+	1	S	"max"
+	2	S	"floor"
+	3	I	86400
+	4	I	3600
+	5	I	60
+	6	S	""
+	7	S	"GetTextUseID"
+	8	I	1010310016
+	9	I	1010310017
+	10	I	1010310018
+locals (6) for 0000020abb013a10:
+	0	self	1	66
+	1	InSeconds	1	66
+	2	Days	17	66
+	3	Hours	24	66
+	4	Minutes	31	66
+	5	TimeStr	39	66
+upvalues (1) for 0000020abb013a10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\Mgr\g_NetWorkManager.lua:1308,1314> (36 instructions at 0000020abb013350)
+1+ param, 13 slots, 1 upvalue, 8 locals, 12 constants, 0 functions
+	1	[1308]	VARARGPREP	1
+	2	[1309]	GETTABUP 	1 0 0	; _ENV "_SP"
+	3	[1309]	GETFIELD 	1 1 1	; "RichTextUtil"
+	4	[1309]	GETFIELD 	1 1 2	; "TryRichTextConversation"
+	5	[1309]	GETTABUP 	2 0 0	; _ENV "_SP"
+	6	[1309]	GETFIELD 	2 2 3	; "MultiLanguageManager"
+	7	[1309]	SELF     	2 2 4k	; "GetLanguageTransData"
+	8	[1309]	MOVE     	4 0
+	9	[1309]	CALL     	2 3 0	; 2 in all out
+	10	[1309]	CALL     	1 0 2	; all in 1 out
+	11	[1310]	GETTABUP 	2 0 5	; _ENV "ipairs"
+	12	[1310]	NEWTABLE 	3 0 0	; 0
+	13	[1310]	EXTRAARG 	0
+	14	[1310]	VARARG   	4 0	; all out
+	15	[1310]	SETLIST  	3 0 0
+	16	[1310]	CALL     	2 2 5	; 1 in 4 out
+	17	[1310]	TFORPREP 	2 14	; to 32
+	18	[1311]	GETTABUP 	8 0 6	; _ENV "string"
+	19	[1311]	GETFIELD 	8 8 7	; "gsub"
+	20	[1311]	MOVE     	9 1
+	21	[1311]	LOADK    	10 8	; "{"
+	22	[1311]	MOVE     	11 6
+	23	[1311]	LOADK    	12 9	; "}"
+	24	[1311]	CONCAT   	10 3
+	25	[1311]	GETTABUP 	11 0 10	; _ENV "tostring"
+	26	[1311]	TESTSET  	12 7 1
+	27	[1311]	JMP      	1	; to 29
+	28	[1311]	LOADK    	12 11	; ""
+	29	[1311]	CALL     	11 2 0	; 1 in all out
+	30	[1311]	CALL     	8 0 2	; all in 1 out
+	31	[1311]	MOVE     	1 8
+	32	[1310]	TFORCALL 	2 2
+	33	[1310]	TFORLOOP 	2 16	; to 18
+	34	[1312]	CLOSE    	2
+	35	[1313]	RETURN   	1 2 2	; 1 out
+	36	[1314]	RETURN   	2 1 2	; 0 out
+constants (12) for 0000020abb013350:
+	0	S	"_SP"
+	1	S	"RichTextUtil"
+	2	S	"TryRichTextConversation"
+	3	S	"MultiLanguageManager"
+	4	S	"GetLanguageTransData"
+	5	S	"ipairs"
+	6	S	"string"
+	7	S	"gsub"
+	8	S	"{"
+	9	S	"}"
+	10	S	"tostring"
+	11	S	""
+locals (8) for 0000020abb013350:
+	0	TextID	1	37
+	1	Text	11	37
+	2	(for state)	17	34
+	3	(for state)	17	34
+	4	(for state)	17	34
+	5	(for state)	17	34
+	6	index	18	32
+	7	value	18	32
+upvalues (1) for 0000020abb013350:
+	0	_ENV	0	0

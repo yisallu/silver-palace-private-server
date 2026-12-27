@@ -1,0 +1,121 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\HotUpdateStage.lua:0,0> (41 instructions at 000001d9fd9757c0)
+0+ params, 2 slots, 1 upvalue, 1 local, 72 constants, 0 functions
+	1	[1]	VARARGPREP	0
+	2	[2]	NEWTABLE 	0 7 0	; 0
+	3	[2]	EXTRAARG 	0
+	4	[3]	SETFIELD 	0 0 1k	; "None" 0
+	5	[6]	SETFIELD 	0 2 3k	; "Splash" 1
+	6	[9]	SETFIELD 	0 4 5k	; "SendVersion" 2
+	7	[10]	SETFIELD 	0 6 7k	; "ReceiveVersion" 3
+	8	[13]	SETFIELD 	0 8 9k	; "Wait" 4
+	9	[16]	SETFIELD 	0 10 11k	; "Downloading" 5
+	10	[17]	SETFIELD 	0 12 13k	; "DownloadComplete" 6
+	11	[19]	SETFIELD 	0 14 15k	; "MountPak" 8
+	12	[22]	SETFIELD 	0 16 17k	; "SwitchModule" 9
+	13	[23]	SETFIELD 	0 18 19k	; "SwitchTransition" 10
+	14	[26]	SETFIELD 	0 20 21k	; "CloseGame" 11
+	15	[27]	SETFIELD 	0 22 23k	; "NoticeUpdateApp" 12
+	16	[30]	SETFIELD 	0 24 25k	; "CheckDisclaimerAgreed" 14
+	17	[33]	SETFIELD 	0 26 27k	; "Authenticate" 15
+	18	[36]	SETFIELD 	0 28 29k	; "ResVerGetFailed" 16
+	19	[39]	SETFIELD 	0 30 31k	; "WaitExitConfirm" 17
+	20	[42]	SETFIELD 	0 32 33k	; "CheckNetworkStatusStart" 18
+	21	[45]	SETFIELD 	0 34 35k	; "PSOCompileStart" 19
+	22	[46]	SETFIELD 	0 36 37k	; "PSOCompiling" 20
+	23	[47]	SETFIELD 	0 38 39k	; "PSOCompileComplete" 21
+	24	[50]	SETFIELD 	0 40 41k	; "LocalCheckStart" 22
+	25	[51]	SETFIELD 	0 42 43k	; "LocalChecking" 23
+	26	[52]	SETFIELD 	0 44 45k	; "LocalCheckComplete" 24
+	27	[55]	SETFIELD 	0 46 47k	; "MountPaking" 25
+	28	[58]	SETFIELD 	0 48 49k	; "FirstLaunchSetting" 27
+	29	[61]	SETFIELD 	0 50 51k	; "SoHotUpdateStart" 28
+	30	[63]	SETFIELD 	0 52 53k	; "SoHotUpdate" 29
+	31	[65]	SETFIELD 	0 54 55k	; "SoHotUpdateComplete" 30
+	32	[68]	SETFIELD 	0 56 57k	; "BasePakStageStart" 31
+	33	[69]	SETFIELD 	0 58 59k	; "BasePakStaging" 32
+	34	[72]	SETFIELD 	0 60 61k	; "RestartGate" 33
+	35	[75]	SETFIELD 	0 62 63k	; "SendClientUrl" 34
+	36	[78]	SETFIELD 	0 64 65k	; "QueryPreDownloadInfo" 35
+	37	[81]	SETFIELD 	0 66 67k	; "CancelPreDownload" 36
+	38	[83]	SETFIELD 	0 68 69k	; "BasePackageDownloadFailed" 37
+	39	[86]	SETFIELD 	0 70 71k	; "ClientUrlGetFailed" 38
+	40	[89]	RETURN   	0 2 1	; 1 out
+	41	[89]	RETURN   	1 1 1	; 0 out
+constants (72) for 000001d9fd9757c0:
+	0	S	"None"
+	1	I	0
+	2	S	"Splash"
+	3	I	1
+	4	S	"SendVersion"
+	5	I	2
+	6	S	"ReceiveVersion"
+	7	I	3
+	8	S	"Wait"
+	9	I	4
+	10	S	"Downloading"
+	11	I	5
+	12	S	"DownloadComplete"
+	13	I	6
+	14	S	"MountPak"
+	15	I	8
+	16	S	"SwitchModule"
+	17	I	9
+	18	S	"SwitchTransition"
+	19	I	10
+	20	S	"CloseGame"
+	21	I	11
+	22	S	"NoticeUpdateApp"
+	23	I	12
+	24	S	"CheckDisclaimerAgreed"
+	25	I	14
+	26	S	"Authenticate"
+	27	I	15
+	28	S	"ResVerGetFailed"
+	29	I	16
+	30	S	"WaitExitConfirm"
+	31	I	17
+	32	S	"CheckNetworkStatusStart"
+	33	I	18
+	34	S	"PSOCompileStart"
+	35	I	19
+	36	S	"PSOCompiling"
+	37	I	20
+	38	S	"PSOCompileComplete"
+	39	I	21
+	40	S	"LocalCheckStart"
+	41	I	22
+	42	S	"LocalChecking"
+	43	I	23
+	44	S	"LocalCheckComplete"
+	45	I	24
+	46	S	"MountPaking"
+	47	I	25
+	48	S	"FirstLaunchSetting"
+	49	I	27
+	50	S	"SoHotUpdateStart"
+	51	I	28
+	52	S	"SoHotUpdate"
+	53	I	29
+	54	S	"SoHotUpdateComplete"
+	55	I	30
+	56	S	"BasePakStageStart"
+	57	I	31
+	58	S	"BasePakStaging"
+	59	I	32
+	60	S	"RestartGate"
+	61	I	33
+	62	S	"SendClientUrl"
+	63	I	34
+	64	S	"QueryPreDownloadInfo"
+	65	I	35
+	66	S	"CancelPreDownload"
+	67	I	36
+	68	S	"BasePackageDownloadFailed"
+	69	I	37
+	70	S	"ClientUrlGetFailed"
+	71	I	38
+locals (1) for 000001d9fd9757c0:
+	0	HotUpdateStage	40	42
+upvalues (1) for 000001d9fd9757c0:
+	0	_ENV	1	0

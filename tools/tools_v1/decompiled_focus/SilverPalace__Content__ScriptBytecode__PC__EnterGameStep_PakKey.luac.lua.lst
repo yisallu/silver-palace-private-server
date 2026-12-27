@@ -1,0 +1,1294 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:0,0> (48 instructions at 00000227a0b76e10)
+0+ params, 6 slots, 1 upvalue, 5 locals, 22 constants, 20 functions
+	1	[1]	VARARGPREP	0
+	2	[1]	GETTABUP 	0 0 0	; _ENV "require"
+	3	[1]	LOADK    	1 1	; "Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/EnterGame/EnterGameDefines"
+	4	[1]	CALL     	0 2 2	; 1 in 1 out
+	5	[7]	NEWTABLE 	1 0 0	; 0
+	6	[7]	EXTRAARG 	0
+	7	[8]	SETFIELD 	1 2 1	; "__index"
+	8	[10]	LOADK    	2 3	; "00000000000000000000000000000000"
+	9	[21]	CLOSURE  	3 0	; 00000227a0b784b0
+	10	[53]	CLOSURE  	4 1	; 00000227a0b78630
+	11	[71]	CLOSURE  	5 2	; 00000227a0b791e0
+	12	[56]	SETFIELD 	1 4 5	; "IsEnabled"
+	13	[79]	CLOSURE  	5 3	; 00000227a0b793d0
+	14	[73]	SETFIELD 	1 5 5	; "New"
+	15	[84]	CLOSURE  	5 4	; 00000227a0b794e0
+	16	[82]	SETFIELD 	1 6 5	; "IsPending"
+	17	[93]	CLOSURE  	5 5	; 00000227a0b79570
+	18	[87]	SETFIELD 	1 7 5	; "ResetRound"
+	19	[111]	CLOSURE  	5 6	; 00000227a0b79670
+	20	[96]	SETFIELD 	1 8 5	; "TryPass"
+	21	[116]	CLOSURE  	5 7	; 00000227a0b79850
+	22	[113]	SETFIELD 	1 9 5	; "Cancel"
+	23	[122]	CLOSURE  	5 8	; 00000227a0b7c650
+	24	[118]	SETFIELD 	1 10 5	; "Tick"
+	25	[131]	CLOSURE  	5 9	; 00000227a0b7c9b0
+	26	[125]	SETFIELD 	1 11 5	; "OnReconnecting"
+	27	[141]	CLOSURE  	5 10	; 00000227a0b7cd10
+	28	[134]	SETFIELD 	1 12 5	; "OnReestablished"
+	29	[162]	CLOSURE  	5 11	; 00000227a0b7cc80
+	30	[143]	SETFIELD 	1 13 5	; "Send"
+	31	[209]	CLOSURE  	5 12	; 00000227a0b7ce30
+	32	[165]	SETFIELD 	1 14 5	; "OnNtf"
+	33	[227]	CLOSURE  	5 13	; 00000227a0b7c020
+	34	[214]	SETFIELD 	1 15 5	; "Fail"
+	35	[234]	CLOSURE  	5 14	; 00000227a0b7c770
+	36	[229]	SETFIELD 	1 16 5	; "StopWaitTimer"
+	37	[241]	CLOSURE  	5 15	; 00000227a0b7c800
+	38	[236]	SETFIELD 	1 17 5	; "RestartWaitTimer"
+	39	[249]	CLOSURE  	5 16	; 00000227a0b7c530
+	40	[243]	SETFIELD 	1 18 5	; "OnWaitTimeout"
+	41	[270]	CLOSURE  	5 17	; 00000227a0b7cb60
+	42	[251]	SETFIELD 	1 19 5	; "CacheEntries"
+	43	[314]	CLOSURE  	5 18	; 00000227a0b7cda0
+	44	[274]	SETFIELD 	1 20 5	; "CollectMatchSet"
+	45	[354]	CLOSURE  	5 19	; 00000227a0b7c4a0
+	46	[317]	SETFIELD 	1 21 5	; "Apply"
+	47	[356]	RETURN   	1 2 1	; 1 out
+	48	[356]	RETURN   	5 1 1	; 0 out
+constants (22) for 00000227a0b76e10:
+	0	S	"require"
+	1	S	"Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/EnterGame/EnterGameDefines"
+	2	S	"__index"
+	3	S	"00000000000000000000000000000000"
+	4	S	"IsEnabled"
+	5	S	"New"
+	6	S	"IsPending"
+	7	S	"ResetRound"
+	8	S	"TryPass"
+	9	S	"Cancel"
+	10	S	"Tick"
+	11	S	"OnReconnecting"
+	12	S	"OnReestablished"
+	13	S	"Send"
+	14	S	"OnNtf"
+	15	S	"Fail"
+	16	S	"StopWaitTimer"
+	17	S	"RestartWaitTimer"
+	18	S	"OnWaitTimeout"
+	19	S	"CacheEntries"
+	20	S	"CollectMatchSet"
+	21	S	"Apply"
+locals (5) for 00000227a0b76e10:
+	0	EnterGameDefines	5	49
+	1	EnterGameStep_PakKey	7	49
+	2	ZERO_GUID	9	49
+	3	ExtractPakChunkNumber	10	49
+	4	ShouldExcludeFromMatch	11	49
+upvalues (1) for 00000227a0b76e10:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:12,21> (24 instructions at 00000227a0b784b0)
+1 param, 4 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[13]	GETTABUP 	1 0 0	; _ENV "type"
+	2	[13]	MOVE     	2 0
+	3	[13]	CALL     	1 2 2	; 1 in 1 out
+	4	[13]	EQK      	1 1 1	; "string"
+	5	[13]	JMP      	2	; to 8
+	6	[14]	LOADI    	1 -1
+	7	[14]	RETURN1  	1
+	8	[16]	GETTABUP 	1 0 1	; _ENV "string"
+	9	[16]	GETFIELD 	1 1 2	; "match"
+	10	[16]	GETTABUP 	2 0 1	; _ENV "string"
+	11	[16]	GETFIELD 	2 2 3	; "lower"
+	12	[16]	MOVE     	3 0
+	13	[16]	CALL     	2 2 2	; 1 in 1 out
+	14	[16]	LOADK    	3 4	; "^pakchunk(%d+)"
+	15	[16]	CALL     	1 3 2	; 2 in 1 out
+	16	[17]	EQK      	1 5 0	; nil
+	17	[17]	JMP      	2	; to 20
+	18	[18]	LOADI    	2 -1
+	19	[18]	RETURN1  	2
+	20	[20]	GETTABUP 	2 0 6	; _ENV "tonumber"
+	21	[20]	MOVE     	3 1
+	22	[20]	TAILCALL 	2 2 0	; 1 in
+	23	[20]	RETURN   	2 0 0	; all out
+	24	[21]	RETURN0  	
+constants (7) for 00000227a0b784b0:
+	0	S	"type"
+	1	S	"string"
+	2	S	"match"
+	3	S	"lower"
+	4	S	"^pakchunk(%d+)"
+	5	N	nil
+	6	S	"tonumber"
+locals (2) for 00000227a0b784b0:
+	0	filename	1	25
+	1	chunk	16	25
+upvalues (1) for 00000227a0b784b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:23,53> (66 instructions at 00000227a0b78630)
+1 param, 10 slots, 2 upvalues, 5 locals, 17 constants, 0 functions
+	1	[24]	GETFIELD 	1 0 0	; "filename"
+	2	[24]	TEST     	1 1
+	3	[24]	JMP      	1	; to 5
+	4	[24]	LOADK    	1 1	; ""
+	5	[26]	GETTABUP 	2 0 2	; _ENV "string"
+	6	[26]	GETFIELD 	2 2 3	; "lower"
+	7	[26]	MOVE     	3 1
+	8	[26]	CALL     	2 2 2	; 1 in 1 out
+	9	[27]	GETFIELD 	3 0 4	; "languageTag"
+	10	[31]	GETUPVAL 	4 1	; ExtractPakChunkNumber
+	11	[31]	MOVE     	5 1
+	12	[31]	CALL     	4 2 2	; 1 in 1 out
+	13	[32]	LTI      	4 0 0
+	14	[32]	JMP      	9	; to 24
+	15	[33]	GETTABUP 	5 0 5	; _ENV "_SP"
+	16	[33]	GETFIELD 	5 5 6	; "Logger"
+	17	[33]	GETFIELD 	5 5 7	; "LogError"
+	18	[34]	LOADK    	6 8	; "[LoginProcedure] EnterGameStep_PakKey pak filename without pakchunk prefix, excluded: "
+	19	[34]	MOVE     	7 1
+	20	[34]	CONCAT   	6 2
+	21	[33]	CALL     	5 2 1	; 1 in 0 out
+	22	[35]	LOADTRUE 	5
+	23	[35]	RETURN1  	5
+	24	[37]	LTI      	4 2 0
+	25	[37]	JMP      	2	; to 28
+	26	[38]	LOADTRUE 	5
+	27	[38]	RETURN1  	5
+	28	[40]	GETTABUP 	5 0 2	; _ENV "string"
+	29	[40]	GETFIELD 	5 5 9	; "find"
+	30	[40]	MOVE     	6 2
+	31	[40]	LOADK    	7 10	; "shaderbytecode"
+	32	[40]	LOADI    	8 1
+	33	[40]	LOADTRUE 	9
+	34	[40]	CALL     	5 5 2	; 4 in 1 out
+	35	[40]	TEST     	5 0
+	36	[40]	JMP      	2	; to 39
+	37	[41]	LOADTRUE 	5
+	38	[41]	RETURN1  	5
+	39	[43]	EQK      	3 11 1	; "SO"
+	40	[43]	JMP      	2	; to 43
+	41	[43]	EQK      	3 12 0	; "StartUp"
+	42	[43]	JMP      	2	; to 45
+	43	[44]	LOADTRUE 	5
+	44	[44]	RETURN1  	5
+	45	[46]	GETFIELD 	5 0 13	; "tag"
+	46	[46]	EQK      	5 14 1	; "BaseResource"
+	47	[46]	JMP      	3	; to 51
+	48	[46]	GETFIELD 	5 0 13	; "tag"
+	49	[46]	EQK      	5 15 0	; "BaseResource_PSO"
+	50	[46]	JMP      	2	; to 53
+	51	[47]	LOADTRUE 	5
+	52	[47]	RETURN1  	5
+	53	[49]	GETTABUP 	5 0 2	; _ENV "string"
+	54	[49]	GETFIELD 	5 5 9	; "find"
+	55	[49]	MOVE     	6 2
+	56	[49]	LOADK    	7 16	; "-base-"
+	57	[49]	LOADI    	8 1
+	58	[49]	LOADTRUE 	9
+	59	[49]	CALL     	5 5 2	; 4 in 1 out
+	60	[49]	TEST     	5 0
+	61	[49]	JMP      	2	; to 64
+	62	[50]	LOADTRUE 	5
+	63	[50]	RETURN1  	5
+	64	[52]	LOADFALSE	5
+	65	[52]	RETURN1  	5
+	66	[53]	RETURN0  	
+constants (17) for 00000227a0b78630:
+	0	S	"filename"
+	1	S	""
+	2	S	"string"
+	3	S	"lower"
+	4	S	"languageTag"
+	5	S	"_SP"
+	6	S	"Logger"
+	7	S	"LogError"
+	8	S	"[LoginProcedure] EnterGameStep_PakKey pak filename without pakchunk prefix, excluded: "
+	9	S	"find"
+	10	S	"shaderbytecode"
+	11	S	"SO"
+	12	S	"StartUp"
+	13	S	"tag"
+	14	S	"BaseResource"
+	15	S	"BaseResource_PSO"
+	16	S	"-base-"
+locals (5) for 00000227a0b78630:
+	0	pakInfo	1	67
+	1	filename	5	67
+	2	lowerFilename	9	67
+	3	languageTag	10	67
+	4	chunk	13	67
+upvalues (2) for 00000227a0b78630:
+	0	_ENV	0	0
+	1	ExtractPakChunkNumber	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:56,71> (36 instructions at 00000227a0b791e0)
+0 params, 3 slots, 1 upvalue, 1 local, 11 constants, 0 functions
+	1	[57]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[57]	GETFIELD 	0 0 1	; "VersionUpdateManager"
+	3	[57]	GETFIELD 	0 0 2	; "IsHotUpdate"
+	4	[57]	TEST     	0 1
+	5	[57]	JMP      	2	; to 8
+	6	[58]	LOADFALSE	0
+	7	[58]	RETURN1  	0
+	8	[60]	GETTABUP 	0 0 0	; _ENV "_SP"
+	9	[60]	GETFIELD 	0 0 3	; "NetWork"
+	10	[60]	GETFIELD 	0 0 4	; "IsStandAlone"
+	11	[60]	TEST     	0 0
+	12	[60]	JMP      	2	; to 15
+	13	[61]	LOADFALSE	0
+	14	[61]	RETURN1  	0
+	15	[63]	GETTABUP 	0 0 0	; _ENV "_SP"
+	16	[63]	GETFIELD 	0 0 3	; "NetWork"
+	17	[63]	GETFIELD 	0 0 5	; "ConnectLogin"
+	18	[63]	TEST     	0 1
+	19	[63]	JMP      	2	; to 22
+	20	[64]	LOADFALSE	0
+	21	[64]	RETURN1  	0
+	22	[66]	GETTABUP 	0 0 6	; _ENV "UE"
+	23	[66]	GETFIELD 	0 0 7	; "UPakMountExt"
+	24	[66]	GETFIELD 	0 0 8	; "Get"
+	25	[66]	CALL     	0 1 2	; 0 in 1 out
+	26	[67]	EQK      	0 9 1	; nil
+	27	[67]	JMP      	4	; to 32
+	28	[67]	SELF     	1 0 10k	; "IsRemotePakKeyEnabled"
+	29	[67]	CALL     	1 2 2	; 1 in 1 out
+	30	[67]	TEST     	1 1
+	31	[67]	JMP      	2	; to 34
+	32	[68]	LOADFALSE	1
+	33	[68]	RETURN1  	1
+	34	[70]	LOADTRUE 	1
+	35	[70]	RETURN1  	1
+	36	[71]	RETURN0  	
+constants (11) for 00000227a0b791e0:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"IsHotUpdate"
+	3	S	"NetWork"
+	4	S	"IsStandAlone"
+	5	S	"ConnectLogin"
+	6	S	"UE"
+	7	S	"UPakMountExt"
+	8	S	"Get"
+	9	N	nil
+	10	S	"IsRemotePakKeyEnabled"
+locals (1) for 00000227a0b791e0:
+	0	pakMountExt	26	37
+upvalues (1) for 00000227a0b791e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:73,79> (13 instructions at 00000227a0b793d0)
+0 params, 3 slots, 3 upvalues, 1 local, 7 constants, 0 functions
+	1	[74]	GETTABUP 	0 0 0	; _ENV "setmetatable"
+	2	[74]	NEWTABLE 	1 0 0	; 0
+	3	[74]	EXTRAARG 	0
+	4	[74]	GETUPVAL 	2 1	; EnterGameStep_PakKey
+	5	[74]	CALL     	0 3 2	; 2 in 1 out
+	6	[75]	GETTABUP 	1 2 2	; EnterGameDefines "StepName"
+	7	[75]	GETFIELD 	1 1 3	; "PakKey"
+	8	[75]	SETFIELD 	0 1 1	; "Name"
+	9	[76]	SETFIELD 	0 4 5k	; "chain" nil
+	10	[77]	SELF     	1 0 6k	; "ResetRound"
+	11	[77]	CALL     	1 2 1	; 1 in 0 out
+	12	[78]	RETURN1  	0
+	13	[79]	RETURN0  	
+constants (7) for 00000227a0b793d0:
+	0	S	"setmetatable"
+	1	S	"Name"
+	2	S	"StepName"
+	3	S	"PakKey"
+	4	S	"chain"
+	5	N	nil
+	6	S	"ResetRound"
+locals (1) for 00000227a0b793d0:
+	0	self	6	14
+upvalues (3) for 00000227a0b793d0:
+	0	_ENV	0	0
+	1	EnterGameStep_PakKey	1	1
+	2	EnterGameDefines	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:82,84> (7 instructions at 00000227a0b794e0)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[83]	GETFIELD 	1 0 0	; "pending"
+	2	[83]	EQK      	1 1 1	; true
+	3	[83]	JMP      	1	; to 5
+	4	[83]	LFALSESKIP	1
+	5	[83]	LOADTRUE 	1
+	6	[83]	RETURN1  	1
+	7	[84]	RETURN0  	
+constants (2) for 00000227a0b794e0:
+	0	S	"pending"
+	1	B	true
+locals (1) for 00000227a0b794e0:
+	0	self	1	8
+upvalues (0) for 00000227a0b794e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:87,93> (9 instructions at 00000227a0b79570)
+1 param, 3 slots, 0 upvalues, 1 local, 6 constants, 0 functions
+	1	[88]	NEWTABLE 	1 0 0	; 0
+	2	[88]	EXTRAARG 	0
+	3	[88]	SETFIELD 	0 0 1	; "cache"
+	4	[89]	SETFIELD 	0 1 2k	; "pending" false
+	5	[90]	SETFIELD 	0 3 2k	; "closed" false
+	6	[91]	SETFIELD 	0 4 2k	; "rolledBack" false
+	7	[92]	SELF     	1 0 5k	; "StopWaitTimer"
+	8	[92]	CALL     	1 2 1	; 1 in 0 out
+	9	[93]	RETURN0  	
+constants (6) for 00000227a0b79570:
+	0	S	"cache"
+	1	S	"pending"
+	2	B	false
+	3	S	"closed"
+	4	S	"rolledBack"
+	5	S	"StopWaitTimer"
+locals (1) for 00000227a0b79570:
+	0	self	1	10
+upvalues (0) for 00000227a0b79570:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:96,111> (31 instructions at 00000227a0b79670)
+2 params, 4 slots, 2 upvalues, 2 locals, 11 constants, 0 functions
+	1	[97]	GETFIELD 	2 0 0	; "closed"
+	2	[97]	TEST     	2 0
+	3	[97]	JMP      	5	; to 9
+	4	[97]	GETFIELD 	2 0 1	; "rolledBack"
+	5	[97]	TEST     	2 1
+	6	[97]	JMP      	2	; to 9
+	7	[98]	LOADTRUE 	2
+	8	[98]	RETURN1  	2
+	9	[100]	GETTABUP 	2 0 2	; EnterGameStep_PakKey "IsEnabled"
+	10	[100]	CALL     	2 1 2	; 0 in 1 out
+	11	[100]	TEST     	2 1
+	12	[100]	JMP      	8	; to 21
+	13	[101]	SETFIELD 	0 0 3k	; "closed" true
+	14	[102]	GETTABUP 	2 1 4	; _ENV "_SP"
+	15	[102]	GETFIELD 	2 2 5	; "Logger"
+	16	[102]	GETFIELD 	2 2 6	; "Log"
+	17	[102]	LOADK    	3 7	; "[LoginProcedure] EnterGameStep_PakKey skipped"
+	18	[102]	CALL     	2 2 1	; 1 in 0 out
+	19	[103]	LOADTRUE 	2
+	20	[103]	RETURN1  	2
+	21	[105]	GETFIELD 	2 0 8	; "pending"
+	22	[105]	TEST     	2 0
+	23	[105]	JMP      	2	; to 26
+	24	[106]	LOADFALSE	2
+	25	[106]	RETURN1  	2
+	26	[108]	SETFIELD 	0 9 1	; "chain"
+	27	[109]	SELF     	2 0 10k	; "Send"
+	28	[109]	CALL     	2 2 1	; 1 in 0 out
+	29	[110]	LOADFALSE	2
+	30	[110]	RETURN1  	2
+	31	[111]	RETURN0  	
+constants (11) for 00000227a0b79670:
+	0	S	"closed"
+	1	S	"rolledBack"
+	2	S	"IsEnabled"
+	3	B	true
+	4	S	"_SP"
+	5	S	"Logger"
+	6	S	"Log"
+	7	S	"[LoginProcedure] EnterGameStep_PakKey skipped"
+	8	S	"pending"
+	9	S	"chain"
+	10	S	"Send"
+locals (2) for 00000227a0b79670:
+	0	self	1	32
+	1	chain	1	32
+upvalues (2) for 00000227a0b79670:
+	0	EnterGameStep_PakKey	1	1
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:113,116> (4 instructions at 00000227a0b79850)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[114]	SETFIELD 	0 0 1k	; "chain" nil
+	2	[115]	SELF     	1 0 2k	; "ResetRound"
+	3	[115]	CALL     	1 2 1	; 1 in 0 out
+	4	[116]	RETURN0  	
+constants (3) for 00000227a0b79850:
+	0	S	"chain"
+	1	N	nil
+	2	S	"ResetRound"
+locals (1) for 00000227a0b79850:
+	0	self	1	5
+upvalues (0) for 00000227a0b79850:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:118,122> (8 instructions at 00000227a0b7c650)
+2 params, 5 slots, 0 upvalues, 2 locals, 3 constants, 0 functions
+	1	[119]	GETFIELD 	2 0 0	; "waitTimer"
+	2	[119]	EQK      	2 1 1	; nil
+	3	[119]	JMP      	4	; to 8
+	4	[120]	GETFIELD 	2 0 0	; "waitTimer"
+	5	[120]	SELF     	2 2 2k	; "TickEvent"
+	6	[120]	MOVE     	4 1
+	7	[120]	CALL     	2 3 1	; 2 in 0 out
+	8	[122]	RETURN0  	
+constants (3) for 00000227a0b7c650:
+	0	S	"waitTimer"
+	1	N	nil
+	2	S	"TickEvent"
+locals (2) for 00000227a0b7c650:
+	0	self	1	9
+	1	deltaTime	1	9
+upvalues (0) for 00000227a0b7c650:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:125,131> (12 instructions at 00000227a0b7c9b0)
+1 param, 3 slots, 1 upvalue, 1 local, 6 constants, 0 functions
+	1	[126]	GETFIELD 	1 0 0	; "pending"
+	2	[126]	TEST     	1 1
+	3	[126]	JMP      	1	; to 5
+	4	[127]	RETURN0  	
+	5	[129]	GETTABUP 	1 0 1	; _ENV "_SP"
+	6	[129]	GETFIELD 	1 1 2	; "Logger"
+	7	[129]	GETFIELD 	1 1 3	; "LogWarn"
+	8	[129]	LOADK    	2 4	; "[LoginProcedure] EnterGameStep_PakKey:OnReconnecting drop in-flight round"
+	9	[129]	CALL     	1 2 1	; 1 in 0 out
+	10	[130]	SELF     	1 0 5k	; "ResetRound"
+	11	[130]	CALL     	1 2 1	; 1 in 0 out
+	12	[131]	RETURN0  	
+constants (6) for 00000227a0b7c9b0:
+	0	S	"pending"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"[LoginProcedure] EnterGameStep_PakKey:OnReconnecting drop in-flight round"
+	5	S	"ResetRound"
+locals (1) for 00000227a0b7c9b0:
+	0	self	1	13
+upvalues (1) for 00000227a0b7c9b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:134,141> (13 instructions at 00000227a0b7cd10)
+2 params, 4 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[135]	GETFIELD 	2 0 0	; "closed"
+	2	[135]	TEST     	2 0
+	3	[135]	JMP      	1	; to 5
+	4	[136]	RETURN0  	
+	5	[138]	GETTABUP 	2 0 1	; _ENV "_SP"
+	6	[138]	GETFIELD 	2 2 2	; "Logger"
+	7	[138]	GETFIELD 	2 2 3	; "Log"
+	8	[138]	LOADK    	3 4	; "[LoginProcedure] EnterGameStep_PakKey:OnReestablished resend query"
+	9	[138]	CALL     	2 2 1	; 1 in 0 out
+	10	[139]	SETFIELD 	0 5 1	; "chain"
+	11	[140]	SELF     	2 0 6k	; "Send"
+	12	[140]	CALL     	2 2 1	; 1 in 0 out
+	13	[141]	RETURN0  	
+constants (7) for 00000227a0b7cd10:
+	0	S	"closed"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"[LoginProcedure] EnterGameStep_PakKey:OnReestablished resend query"
+	5	S	"chain"
+	6	S	"Send"
+locals (2) for 00000227a0b7cd10:
+	0	self	1	14
+	1	chain	1	14
+upvalues (1) for 00000227a0b7cd10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:143,162> (65 instructions at 00000227a0b7cc80)
+1 param, 13 slots, 1 upvalue, 4 locals, 30 constants, 0 functions
+	1	[144]	NEWTABLE 	1 0 0	; 0
+	2	[144]	EXTRAARG 	0
+	3	[144]	SETFIELD 	0 0 1	; "cache"
+	4	[145]	SETFIELD 	0 1 2k	; "pending" true
+	5	[146]	SETFIELD 	0 3 4k	; "closed" false
+	6	[147]	SETFIELD 	0 5 4k	; "rolledBack" false
+	7	[148]	GETTABUP 	1 0 6	; _ENV "_SP"
+	8	[148]	GETFIELD 	1 1 7	; "TrackSystem"
+	9	[148]	SELF     	1 1 8k	; "GetDecodedCommonInfo"
+	10	[148]	CALL     	1 2 2	; 1 in 1 out
+	11	[149]	GETTABUP 	2 0 6	; _ENV "_SP"
+	12	[149]	GETFIELD 	2 2 9	; "VersionUpdateManager"
+	13	[149]	GETFIELD 	2 2 10	; "VersionQuery"
+	14	[149]	SELF     	2 2 11k	; "GetIdentity"
+	15	[149]	CALL     	2 2 2	; 1 in 1 out
+	16	[150]	NEWTABLE 	3 4 0	; 0
+	17	[150]	EXTRAARG 	0
+	18	[151]	GETFIELD 	4 2 12	; "env"
+	19	[151]	SETFIELD 	3 12 4	; "env"
+	20	[152]	GETFIELD 	4 2 13	; "plat"
+	21	[152]	SETFIELD 	3 13 4	; "plat"
+	22	[153]	GETFIELD 	4 2 14	; "region"
+	23	[153]	SETFIELD 	3 14 4	; "region"
+	24	[154]	GETFIELD 	4 2 15	; "version"
+	25	[154]	SETFIELD 	3 15 4	; "version"
+	26	[155]	TESTSET  	4 1 0
+	27	[155]	JMP      	1	; to 29
+	28	[155]	GETFIELD 	4 1 17	; "user_platform"
+	29	[155]	SETFIELD 	3 16 4	; "platform"
+	30	[157]	GETTABUP 	4 0 6	; _ENV "_SP"
+	31	[157]	GETFIELD 	4 4 18	; "Logger"
+	32	[157]	GETFIELD 	4 4 19	; "Log"
+	33	[157]	GETTABUP 	5 0 20	; _ENV "string"
+	34	[157]	GETFIELD 	5 5 21	; "format"
+	35	[158]	LOADK    	6 22	; "[LoginProcedure] EnterGameStep_PakKey:Send env=%s plat=%s region=%s version=%s platform=%s"
+	36	[159]	GETTABUP 	7 0 23	; _ENV "tostring"
+	37	[159]	GETFIELD 	8 3 12	; "env"
+	38	[159]	CALL     	7 2 2	; 1 in 1 out
+	39	[159]	GETTABUP 	8 0 23	; _ENV "tostring"
+	40	[159]	GETFIELD 	9 3 13	; "plat"
+	41	[159]	CALL     	8 2 2	; 1 in 1 out
+	42	[159]	GETTABUP 	9 0 23	; _ENV "tostring"
+	43	[159]	GETFIELD 	10 3 14	; "region"
+	44	[159]	CALL     	9 2 2	; 1 in 1 out
+	45	[159]	GETTABUP 	10 0 23	; _ENV "tostring"
+	46	[159]	GETFIELD 	11 3 15	; "version"
+	47	[159]	CALL     	10 2 2	; 1 in 1 out
+	48	[159]	GETTABUP 	11 0 23	; _ENV "tostring"
+	49	[159]	GETFIELD 	12 3 16	; "platform"
+	50	[159]	CALL     	11 2 0	; 1 in all out
+	51	[157]	CALL     	5 0 0	; all in all out
+	52	[157]	CALL     	4 0 1	; all in 0 out
+	53	[160]	GETTABUP 	4 0 6	; _ENV "_SP"
+	54	[160]	GETFIELD 	4 4 24	; "NetWork"
+	55	[160]	SELF     	4 4 25k	; "SendPak"
+	56	[160]	GETTABUP 	6 0 6	; _ENV "_SP"
+	57	[160]	GETFIELD 	6 6 26	; "MsgInfo"
+	58	[160]	GETFIELD 	6 6 27	; "MsgType"
+	59	[160]	GETFIELD 	6 6 28	; "CS_PAK_KEY_QUERY"
+	60	[160]	MOVE     	7 3
+	61	[160]	LOADFALSE	8
+	62	[160]	CALL     	4 5 1	; 4 in 0 out
+	63	[161]	SELF     	4 0 29k	; "RestartWaitTimer"
+	64	[161]	CALL     	4 2 1	; 1 in 0 out
+	65	[162]	RETURN0  	
+constants (30) for 00000227a0b7cc80:
+	0	S	"cache"
+	1	S	"pending"
+	2	B	true
+	3	S	"closed"
+	4	B	false
+	5	S	"rolledBack"
+	6	S	"_SP"
+	7	S	"TrackSystem"
+	8	S	"GetDecodedCommonInfo"
+	9	S	"VersionUpdateManager"
+	10	S	"VersionQuery"
+	11	S	"GetIdentity"
+	12	S	"env"
+	13	S	"plat"
+	14	S	"region"
+	15	S	"version"
+	16	S	"platform"
+	17	S	"user_platform"
+	18	S	"Logger"
+	19	S	"Log"
+	20	S	"string"
+	21	S	"format"
+	22	S	"[LoginProcedure] EnterGameStep_PakKey:Send env=%s plat=%s region=%s version=%s platform=%s"
+	23	S	"tostring"
+	24	S	"NetWork"
+	25	S	"SendPak"
+	26	S	"MsgInfo"
+	27	S	"MsgType"
+	28	S	"CS_PAK_KEY_QUERY"
+	29	S	"RestartWaitTimer"
+locals (4) for 00000227a0b7cc80:
+	0	self	1	66
+	1	commonInfo	11	66
+	2	identity	16	66
+	3	body	30	66
+upvalues (1) for 00000227a0b7cc80:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:165,209> (89 instructions at 00000227a0b7ce30)
+2 params, 10 slots, 2 upvalues, 5 locals, 32 constants, 0 functions
+	1	[166]	GETFIELD 	2 0 0	; "closed"
+	2	[166]	TEST     	2 1
+	3	[166]	JMP      	3	; to 7
+	4	[166]	GETFIELD 	2 0 1	; "rolledBack"
+	5	[166]	TEST     	2 0
+	6	[166]	JMP      	6	; to 13
+	7	[167]	GETTABUP 	2 0 2	; _ENV "_SP"
+	8	[167]	GETFIELD 	2 2 3	; "Logger"
+	9	[167]	GETFIELD 	2 2 4	; "LogWarn"
+	10	[167]	LOADK    	3 5	; "[LoginProcedure] EnterGameStep_PakKey:OnNtf dropped as out-of-round"
+	11	[167]	CALL     	2 2 1	; 1 in 0 out
+	12	[168]	RETURN0  	
+	13	[170]	GETFIELD 	2 0 6	; "pending"
+	14	[170]	TEST     	2 1
+	15	[170]	JMP      	6	; to 22
+	16	[171]	GETTABUP 	2 0 2	; _ENV "_SP"
+	17	[171]	GETFIELD 	2 2 3	; "Logger"
+	18	[171]	GETFIELD 	2 2 4	; "LogWarn"
+	19	[171]	LOADK    	3 7	; "[LoginProcedure] EnterGameStep_PakKey:OnNtf dropped, query not pending"
+	20	[171]	CALL     	2 2 1	; 1 in 0 out
+	21	[172]	RETURN0  	
+	22	[174]	GETTABUP 	2 0 8	; _ENV "type"
+	23	[174]	MOVE     	3 1
+	24	[174]	CALL     	2 2 2	; 1 in 1 out
+	25	[174]	EQK      	2 9 1	; "table"
+	26	[174]	JMP      	1	; to 28
+	27	[175]	RETURN0  	
+	28	[178]	GETFIELD 	2 1 10	; "result"
+	29	[179]	GETTABUP 	3 0 8	; _ENV "type"
+	30	[179]	MOVE     	4 2
+	31	[179]	CALL     	3 2 2	; 1 in 1 out
+	32	[179]	EQK      	3 11 0	; "number"
+	33	[179]	JMP      	8	; to 42
+	34	[179]	EQI      	2 0 1
+	35	[179]	JMP      	6	; to 42
+	36	[181]	MOVE     	3 2
+	37	[182]	SELF     	4 0 12k	; "Fail"
+	38	[182]	MOVE     	6 3
+	39	[182]	MOVE     	7 2
+	40	[182]	CALL     	4 4 1	; 3 in 0 out
+	41	[183]	RETURN0  	
+	42	[186]	GETFIELD 	3 1 13	; "pak_keys"
+	43	[187]	SELF     	4 0 14k	; "CacheEntries"
+	44	[187]	MOVE     	6 3
+	45	[187]	CALL     	4 3 1	; 2 in 0 out
+	46	[188]	GETTABUP 	4 0 2	; _ENV "_SP"
+	47	[188]	GETFIELD 	4 4 3	; "Logger"
+	48	[188]	GETFIELD 	4 4 15	; "Log"
+	49	[188]	GETTABUP 	5 0 16	; _ENV "string"
+	50	[188]	GETFIELD 	5 5 17	; "format"
+	51	[189]	LOADK    	6 18	; "[LoginProcedure] EnterGameStep_PakKey:OnNtf received %d pak keys, is_finished=%s"
+	52	[190]	LEN      	7 3
+	53	[190]	GETTABUP 	8 0 19	; _ENV "tostring"
+	54	[190]	GETFIELD 	9 1 20	; "is_finished"
+	55	[190]	CALL     	8 2 0	; 1 in all out
+	56	[188]	CALL     	5 0 0	; all in all out
+	57	[188]	CALL     	4 0 1	; all in 0 out
+	58	[191]	GETFIELD 	4 1 20	; "is_finished"
+	59	[191]	EQK      	4 21 1	; true
+	60	[191]	JMP      	3	; to 64
+	61	[192]	SELF     	4 0 22k	; "RestartWaitTimer"
+	62	[192]	CALL     	4 2 1	; 1 in 0 out
+	63	[193]	RETURN0  	
+	64	[197]	SELF     	4 0 23k	; "StopWaitTimer"
+	65	[197]	CALL     	4 2 1	; 1 in 0 out
+	66	[198]	SELF     	4 0 24k	; "Apply"
+	67	[198]	CALL     	4 2 2	; 1 in 1 out
+	68	[198]	TEST     	4 1
+	69	[198]	JMP      	5	; to 75
+	70	[199]	SELF     	4 0 12k	; "Fail"
+	71	[199]	GETTABUP 	6 1 25	; EnterGameDefines "TextId"
+	72	[199]	GETFIELD 	6 6 26	; "PakKeyIncomplete"
+	73	[199]	CALL     	4 3 1	; 2 in 0 out
+	74	[200]	RETURN0  	
+	75	[203]	SETFIELD 	0 6 27k	; "pending" false
+	76	[204]	SETFIELD 	0 0 21k	; "closed" true
+	77	[205]	GETTABUP 	4 0 2	; _ENV "_SP"
+	78	[205]	GETFIELD 	4 4 3	; "Logger"
+	79	[205]	GETFIELD 	4 4 15	; "Log"
+	80	[205]	LOADK    	5 28	; "[LoginProcedure] EnterGameStep_PakKey applied"
+	81	[205]	CALL     	4 2 1	; 1 in 0 out
+	82	[206]	GETFIELD 	4 0 29	; "chain"
+	83	[206]	EQK      	4 30 1	; nil
+	84	[206]	JMP      	4	; to 89
+	85	[207]	GETFIELD 	4 0 29	; "chain"
+	86	[207]	SELF     	4 4 31k	; "OnStepPassed"
+	87	[207]	MOVE     	6 0
+	88	[207]	CALL     	4 3 1	; 2 in 0 out
+	89	[209]	RETURN0  	
+constants (32) for 00000227a0b7ce30:
+	0	S	"closed"
+	1	S	"rolledBack"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[LoginProcedure] EnterGameStep_PakKey:OnNtf dropped as out-of-round"
+	6	S	"pending"
+	7	S	"[LoginProcedure] EnterGameStep_PakKey:OnNtf dropped, query not pending"
+	8	S	"type"
+	9	S	"table"
+	10	S	"result"
+	11	S	"number"
+	12	S	"Fail"
+	13	S	"pak_keys"
+	14	S	"CacheEntries"
+	15	S	"Log"
+	16	S	"string"
+	17	S	"format"
+	18	S	"[LoginProcedure] EnterGameStep_PakKey:OnNtf received %d pak keys, is_finished=%s"
+	19	S	"tostring"
+	20	S	"is_finished"
+	21	B	true
+	22	S	"RestartWaitTimer"
+	23	S	"StopWaitTimer"
+	24	S	"Apply"
+	25	S	"TextId"
+	26	S	"PakKeyIncomplete"
+	27	B	false
+	28	S	"[LoginProcedure] EnterGameStep_PakKey applied"
+	29	S	"chain"
+	30	N	nil
+	31	S	"OnStepPassed"
+locals (5) for 00000227a0b7ce30:
+	0	self	1	90
+	1	msgInfo	1	90
+	2	errorCode	29	90
+	3	textId	37	42
+	4	pakKeys	43	90
+upvalues (2) for 00000227a0b7ce30:
+	0	_ENV	0	0
+	1	EnterGameDefines	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:214,227> (31 instructions at 00000227a0b7c020)
+3 params, 8 slots, 1 upvalue, 3 locals, 15 constants, 0 functions
+	1	[215]	GETFIELD 	3 0 0	; "rolledBack"
+	2	[215]	TEST     	3 0
+	3	[215]	JMP      	1	; to 5
+	4	[216]	RETURN0  	
+	5	[218]	SETFIELD 	0 0 1k	; "rolledBack" true
+	6	[219]	SETFIELD 	0 2 1k	; "closed" true
+	7	[220]	SETFIELD 	0 3 4k	; "pending" false
+	8	[221]	NEWTABLE 	3 0 0	; 0
+	9	[221]	EXTRAARG 	0
+	10	[221]	SETFIELD 	0 5 3	; "cache"
+	11	[222]	SELF     	3 0 6k	; "StopWaitTimer"
+	12	[222]	CALL     	3 2 1	; 1 in 0 out
+	13	[223]	GETTABUP 	3 0 7	; _ENV "_SP"
+	14	[223]	GETFIELD 	3 3 8	; "Logger"
+	15	[223]	GETFIELD 	3 3 9	; "LogError"
+	16	[223]	LOADK    	4 10	; "[LoginProcedure] EnterGameStep_PakKey:Fail textId="
+	17	[223]	GETTABUP 	5 0 11	; _ENV "tostring"
+	18	[223]	MOVE     	6 1
+	19	[223]	CALL     	5 2 2	; 1 in 1 out
+	20	[223]	CONCAT   	4 2
+	21	[223]	CALL     	3 2 1	; 1 in 0 out
+	22	[224]	GETFIELD 	3 0 12	; "chain"
+	23	[224]	EQK      	3 13 1	; nil
+	24	[224]	JMP      	6	; to 31
+	25	[225]	GETFIELD 	3 0 12	; "chain"
+	26	[225]	SELF     	3 3 14k	; "OnStepFailed"
+	27	[225]	MOVE     	5 0
+	28	[225]	MOVE     	6 1
+	29	[225]	MOVE     	7 2
+	30	[225]	CALL     	3 5 1	; 4 in 0 out
+	31	[227]	RETURN0  	
+constants (15) for 00000227a0b7c020:
+	0	S	"rolledBack"
+	1	B	true
+	2	S	"closed"
+	3	S	"pending"
+	4	B	false
+	5	S	"cache"
+	6	S	"StopWaitTimer"
+	7	S	"_SP"
+	8	S	"Logger"
+	9	S	"LogError"
+	10	S	"[LoginProcedure] EnterGameStep_PakKey:Fail textId="
+	11	S	"tostring"
+	12	S	"chain"
+	13	N	nil
+	14	S	"OnStepFailed"
+locals (3) for 00000227a0b7c020:
+	0	self	1	32
+	1	textId	1	32
+	2	errorCode	1	32
+upvalues (1) for 00000227a0b7c020:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:229,234> (8 instructions at 00000227a0b7c770)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[230]	GETFIELD 	1 0 0	; "waitTimer"
+	2	[230]	EQK      	1 1 1	; nil
+	3	[230]	JMP      	4	; to 8
+	4	[231]	GETFIELD 	1 0 0	; "waitTimer"
+	5	[231]	SELF     	1 1 2k	; "UnBind"
+	6	[231]	CALL     	1 2 1	; 1 in 0 out
+	7	[232]	SETFIELD 	0 0 1k	; "waitTimer" nil
+	8	[234]	RETURN0  	
+constants (3) for 00000227a0b7c770:
+	0	S	"waitTimer"
+	1	N	nil
+	2	S	"UnBind"
+locals (1) for 00000227a0b7c770:
+	0	self	1	9
+upvalues (0) for 00000227a0b7c770:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:236,241> (18 instructions at 00000227a0b7c800)
+1 param, 5 slots, 2 upvalues, 1 local, 9 constants, 0 functions
+	1	[237]	SELF     	1 0 0k	; "StopWaitTimer"
+	2	[237]	CALL     	1 2 1	; 1 in 0 out
+	3	[238]	GETTABUP 	1 0 2	; _ENV "_SP"
+	4	[238]	GETFIELD 	1 1 3	; "DeclarationUtil"
+	5	[238]	GETFIELD 	1 1 4	; "LuaTimerEvent"
+	6	[238]	CALL     	1 1 2	; 0 in 1 out
+	7	[238]	SETFIELD 	0 1 1	; "waitTimer"
+	8	[239]	GETFIELD 	1 0 1	; "waitTimer"
+	9	[239]	SELF     	1 1 5k	; "Bind"
+	10	[239]	MOVE     	3 0
+	11	[239]	GETFIELD 	4 0 6	; "OnWaitTimeout"
+	12	[239]	CALL     	1 4 1	; 3 in 0 out
+	13	[240]	GETFIELD 	1 0 1	; "waitTimer"
+	14	[240]	SELF     	1 1 7k	; "Start"
+	15	[240]	LOADFALSE	3
+	16	[240]	GETTABUP 	4 1 8	; EnterGameDefines "PakKeyWaitTimeoutSec"
+	17	[240]	CALL     	1 4 1	; 3 in 0 out
+	18	[241]	RETURN0  	
+constants (9) for 00000227a0b7c800:
+	0	S	"StopWaitTimer"
+	1	S	"waitTimer"
+	2	S	"_SP"
+	3	S	"DeclarationUtil"
+	4	S	"LuaTimerEvent"
+	5	S	"Bind"
+	6	S	"OnWaitTimeout"
+	7	S	"Start"
+	8	S	"PakKeyWaitTimeoutSec"
+locals (1) for 00000227a0b7c800:
+	0	self	1	19
+upvalues (2) for 00000227a0b7c800:
+	0	_ENV	0	0
+	1	EnterGameDefines	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:243,249> (17 instructions at 00000227a0b7c530)
+1 param, 4 slots, 2 upvalues, 1 local, 9 constants, 0 functions
+	1	[244]	GETFIELD 	1 0 0	; "pending"
+	2	[244]	TEST     	1 0
+	3	[244]	JMP      	3	; to 7
+	4	[244]	GETFIELD 	1 0 1	; "closed"
+	5	[244]	TEST     	1 0
+	6	[244]	JMP      	1	; to 8
+	7	[245]	RETURN0  	
+	8	[247]	GETTABUP 	1 0 2	; _ENV "_SP"
+	9	[247]	GETFIELD 	1 1 3	; "Logger"
+	10	[247]	GETFIELD 	1 1 4	; "LogWarn"
+	11	[247]	LOADK    	2 5	; "[LoginProcedure] EnterGameStep_PakKey:OnWaitTimeout"
+	12	[247]	CALL     	1 2 1	; 1 in 0 out
+	13	[248]	SELF     	1 0 6k	; "Fail"
+	14	[248]	GETTABUP 	3 1 7	; EnterGameDefines "TextId"
+	15	[248]	GETFIELD 	3 3 8	; "PakKeyIncomplete"
+	16	[248]	CALL     	1 3 1	; 2 in 0 out
+	17	[249]	RETURN0  	
+constants (9) for 00000227a0b7c530:
+	0	S	"pending"
+	1	S	"closed"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[LoginProcedure] EnterGameStep_PakKey:OnWaitTimeout"
+	6	S	"Fail"
+	7	S	"TextId"
+	8	S	"PakKeyIncomplete"
+locals (1) for 00000227a0b7c530:
+	0	self	1	18
+upvalues (2) for 00000227a0b7c530:
+	0	_ENV	0	0
+	1	EnterGameDefines	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:251,270> (65 instructions at 00000227a0b7cb60)
+2 params, 14 slots, 1 upvalue, 10 locals, 18 constants, 0 functions
+	1	[252]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[252]	MOVE     	3 1
+	3	[252]	CALL     	2 2 2	; 1 in 1 out
+	4	[252]	EQK      	2 1 1	; "table"
+	5	[252]	JMP      	1	; to 7
+	6	[253]	RETURN   	2 1 0	; 0 out
+	7	[255]	GETTABUP 	2 0 2	; _ENV "ipairs"
+	8	[255]	MOVE     	3 1
+	9	[255]	CALL     	2 2 5	; 1 in 4 out
+	10	[255]	TFORPREP 	2 51	; to 62
+	11	[256]	GETTABUP 	8 0 0	; _ENV "type"
+	12	[256]	MOVE     	9 7
+	13	[256]	CALL     	8 2 2	; 1 in 1 out
+	14	[256]	EQK      	8 1 1	; "table"
+	15	[256]	JMP      	6	; to 22
+	16	[257]	GETTABUP 	8 0 3	; _ENV "_SP"
+	17	[257]	GETFIELD 	8 8 4	; "Logger"
+	18	[257]	GETFIELD 	8 8 5	; "LogError"
+	19	[257]	LOADK    	9 6	; "[LoginProcedure] EnterGameStep_PakKey dirty pak key entry skipped"
+	20	[257]	CALL     	8 2 1	; 1 in 0 out
+	21	[257]	JMP      	40	; to 62
+	22	[259]	GETFIELD 	8 7 7	; "id"
+	23	[260]	GETFIELD 	9 7 8	; "key"
+	24	[261]	GETTABUP 	10 0 0	; _ENV "type"
+	25	[261]	MOVE     	11 8
+	26	[261]	CALL     	10 2 2	; 1 in 1 out
+	27	[261]	EQK      	10 9 0	; "number"
+	28	[261]	JMP      	7	; to 36
+	29	[261]	GETTABUP 	10 0 0	; _ENV "type"
+	30	[261]	MOVE     	11 9
+	31	[261]	CALL     	10 2 2	; 1 in 1 out
+	32	[261]	EQK      	10 10 0	; "string"
+	33	[261]	JMP      	2	; to 36
+	34	[261]	EQK      	9 11 0	; ""
+	35	[261]	JMP      	10	; to 46
+	36	[262]	GETTABUP 	10 0 3	; _ENV "_SP"
+	37	[262]	GETFIELD 	10 10 4	; "Logger"
+	38	[262]	GETFIELD 	10 10 5	; "LogError"
+	39	[262]	LOADK    	11 12	; "[LoginProcedure] EnterGameStep_PakKey dirty pak key entry skipped id="
+	40	[262]	GETTABUP 	12 0 13	; _ENV "tostring"
+	41	[262]	MOVE     	13 8
+	42	[262]	CALL     	12 2 2	; 1 in 1 out
+	43	[262]	CONCAT   	11 2
+	44	[262]	CALL     	10 2 1	; 1 in 0 out
+	45	[262]	JMP      	16	; to 62
+	46	[263]	GETFIELD 	10 0 14	; "cache"
+	47	[263]	GETTABLE 	10 10 8
+	48	[263]	EQK      	10 15 1	; nil
+	49	[263]	JMP      	10	; to 60
+	50	[264]	GETTABUP 	10 0 3	; _ENV "_SP"
+	51	[264]	GETFIELD 	10 10 4	; "Logger"
+	52	[264]	GETFIELD 	10 10 16	; "LogWarn"
+	53	[264]	LOADK    	11 17	; "[LoginProcedure] EnterGameStep_PakKey duplicate pak key id skipped id="
+	54	[264]	GETTABUP 	12 0 13	; _ENV "tostring"
+	55	[264]	MOVE     	13 8
+	56	[264]	CALL     	12 2 2	; 1 in 1 out
+	57	[264]	CONCAT   	11 2
+	58	[264]	CALL     	10 2 1	; 1 in 0 out
+	59	[264]	JMP      	2	; to 62
+	60	[266]	GETFIELD 	10 0 14	; "cache"
+	61	[266]	SETTABLE 	10 8 9
+	62	[255]	TFORCALL 	2 2
+	63	[255]	TFORLOOP 	2 53	; to 11
+	64	[269]	CLOSE    	2
+	65	[270]	RETURN   	2 1 0	; 0 out
+constants (18) for 00000227a0b7cb60:
+	0	S	"type"
+	1	S	"table"
+	2	S	"ipairs"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"LogError"
+	6	S	"[LoginProcedure] EnterGameStep_PakKey dirty pak key entry skipped"
+	7	S	"id"
+	8	S	"key"
+	9	S	"number"
+	10	S	"string"
+	11	S	""
+	12	S	"[LoginProcedure] EnterGameStep_PakKey dirty pak key entry skipped id="
+	13	S	"tostring"
+	14	S	"cache"
+	15	N	nil
+	16	S	"LogWarn"
+	17	S	"[LoginProcedure] EnterGameStep_PakKey duplicate pak key id skipped id="
+locals (10) for 00000227a0b7cb60:
+	0	self	1	66
+	1	pakKeys	1	66
+	2	(for state)	10	64
+	3	(for state)	10	64
+	4	(for state)	10	64
+	5	(for state)	10	64
+	6	_	11	62
+	7	pakKey	11	62
+	8	id	23	62
+	9	key	24	62
+upvalues (1) for 00000227a0b7cb60:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:274,314> (139 instructions at 00000227a0b7cda0)
+1 param, 18 slots, 3 upvalues, 14 locals, 35 constants, 0 functions
+	1	[275]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[275]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	3	[275]	GETFIELD 	1 1 2	; "PaksInfo"
+	4	[276]	GETTABUP 	2 0 3	; _ENV "type"
+	5	[276]	MOVE     	3 1
+	6	[276]	CALL     	2 2 2	; 1 in 1 out
+	7	[276]	EQK      	2 4 1	; "table"
+	8	[276]	JMP      	4	; to 13
+	9	[278]	NEWTABLE 	2 0 0	; 0
+	10	[278]	EXTRAARG 	0
+	11	[278]	LOADFALSE	3
+	12	[278]	RETURN   	2 3 0	; 2 out
+	13	[281]	GETTABUP 	2 0 5	; _ENV "UE"
+	14	[281]	GETFIELD 	2 2 6	; "UPakMountExt"
+	15	[281]	GETFIELD 	2 2 7	; "Get"
+	16	[281]	CALL     	2 1 2	; 0 in 1 out
+	17	[282]	GETTABUP 	3 0 5	; _ENV "UE"
+	18	[282]	GETFIELD 	3 3 8	; "UVersionUpdateExt"
+	19	[282]	GETFIELD 	3 3 7	; "Get"
+	20	[282]	CALL     	3 1 2	; 0 in 1 out
+	21	[283]	EQK      	2 9 1	; nil
+	22	[283]	JMP      	2	; to 25
+	23	[283]	EQK      	3 9 0	; nil
+	24	[283]	JMP      	23	; to 48
+	25	[285]	GETTABUP 	4 0 0	; _ENV "_SP"
+	26	[285]	GETFIELD 	4 4 10	; "Logger"
+	27	[285]	GETFIELD 	4 4 11	; "LogError"
+	28	[285]	GETTABUP 	5 0 12	; _ENV "string"
+	29	[285]	GETFIELD 	5 5 13	; "format"
+	30	[286]	LOADK    	6 14	; "[LoginProcedure] EnterGameStep_PakKey cpp ext unavailable, refuse to pass: pakMountExt=%s versionExt=%s"
+	31	[287]	GETTABUP 	7 0 15	; _ENV "tostring"
+	32	[287]	EQK      	2 9 0	; nil
+	33	[287]	JMP      	1	; to 35
+	34	[287]	LFALSESKIP	8
+	35	[287]	LOADTRUE 	8
+	36	[287]	CALL     	7 2 2	; 1 in 1 out
+	37	[287]	GETTABUP 	8 0 15	; _ENV "tostring"
+	38	[287]	EQK      	3 9 0	; nil
+	39	[287]	JMP      	1	; to 41
+	40	[287]	LFALSESKIP	9
+	41	[287]	LOADTRUE 	9
+	42	[287]	CALL     	8 2 0	; 1 in all out
+	43	[285]	CALL     	5 0 0	; all in all out
+	44	[285]	CALL     	4 0 1	; all in 0 out
+	45	[288]	LOADNIL  	4 0	; 1 out
+	46	[288]	LOADFALSE	5
+	47	[288]	RETURN   	4 3 0	; 2 out
+	48	[291]	NEWTABLE 	4 0 0	; 0
+	49	[291]	EXTRAARG 	0
+	50	[292]	LOADFALSE	5
+	51	[293]	GETTABUP 	6 0 16	; _ENV "pairs"
+	52	[293]	MOVE     	7 1
+	53	[293]	CALL     	6 2 5	; 1 in 4 out
+	54	[293]	TFORPREP 	6 78	; to 133
+	55	[294]	GETFIELD 	12 11 17	; "filename"
+	56	[294]	TEST     	12 1
+	57	[294]	JMP      	1	; to 59
+	58	[294]	LOADK    	12 18	; ""
+	59	[295]	GETTABUP 	13 0 12	; _ENV "string"
+	60	[295]	GETFIELD 	13 13 19	; "sub"
+	61	[295]	GETTABUP 	14 0 12	; _ENV "string"
+	62	[295]	GETFIELD 	14 14 20	; "lower"
+	63	[295]	MOVE     	15 12
+	64	[295]	CALL     	14 2 2	; 1 in 1 out
+	65	[295]	LOADI    	15 -4
+	66	[295]	CALL     	13 3 2	; 2 in 1 out
+	67	[295]	EQK      	13 21 0	; ".pak"
+	68	[295]	JMP      	64	; to 133
+	69	[295]	GETUPVAL 	13 1	; ShouldExcludeFromMatch
+	70	[295]	MOVE     	14 11
+	71	[295]	CALL     	13 2 2	; 1 in 1 out
+	72	[295]	TEST     	13 1
+	73	[295]	JMP      	59	; to 133
+	74	[296]	SELF     	13 3 22k	; "GetFileSize"
+	75	[296]	GETFIELD 	15 11 23	; "localPath"
+	76	[296]	CALL     	13 3 2	; 2 in 1 out
+	77	[296]	LEI      	13 0 0
+	78	[296]	JMP      	10	; to 89
+	79	[298]	GETTABUP 	13 0 0	; _ENV "_SP"
+	80	[298]	GETFIELD 	13 13 10	; "Logger"
+	81	[298]	GETFIELD 	13 13 24	; "LogWarn"
+	82	[298]	LOADK    	14 25	; "[LoginProcedure] EnterGameStep_PakKey fileinfo pak missing on disk, skip id="
+	83	[298]	GETTABUP 	15 0 15	; _ENV "tostring"
+	84	[298]	GETFIELD 	16 11 26	; "id"
+	85	[298]	CALL     	15 2 2	; 1 in 1 out
+	86	[298]	CONCAT   	14 2
+	87	[298]	CALL     	13 2 1	; 1 in 0 out
+	88	[298]	JMP      	44	; to 133
+	89	[300]	SELF     	13 2 27k	; "ReadPakEncryptionGuidDigits"
+	90	[300]	GETFIELD 	15 11 23	; "localPath"
+	91	[300]	CALL     	13 3 2	; 2 in 1 out
+	92	[302]	GETUPVAL 	14 2	; ZERO_GUID
+	93	[302]	EQ       	13 14 1
+	94	[302]	JMP      	5	; to 100
+	95	[302]	GETFIELD 	14 11 26	; "id"
+	96	[302]	EQK      	14 9 0	; nil
+	97	[302]	JMP      	2	; to 100
+	98	[303]	LOADTRUE 	5
+	99	[303]	JMP      	33	; to 133
+	100	[304]	EQK      	13 9 1	; nil
+	101	[304]	JMP      	2	; to 104
+	102	[304]	EQK      	13 18 0	; ""
+	103	[304]	JMP      	16	; to 120
+	104	[305]	GETTABUP 	14 0 0	; _ENV "_SP"
+	105	[305]	GETFIELD 	14 14 10	; "Logger"
+	106	[305]	GETFIELD 	14 14 11	; "LogError"
+	107	[305]	LOADK    	15 28	; "[LoginProcedure] EnterGameStep_PakKey footer unreadable: "
+	108	[305]	GETTABUP 	16 0 15	; _ENV "tostring"
+	109	[305]	GETFIELD 	17 11 23	; "localPath"
+	110	[305]	CALL     	16 2 2	; 1 in 1 out
+	111	[305]	CONCAT   	15 2
+	112	[305]	CALL     	14 2 1	; 1 in 0 out
+	113	[306]	GETFIELD 	14 11 26	; "id"
+	114	[306]	NEWTABLE 	15 2 0	; 0
+	115	[306]	EXTRAARG 	0
+	116	[306]	SETFIELD 	15 29 30k	; "failed" true
+	117	[306]	SETFIELD 	15 31 11	; "pakInfo"
+	118	[306]	SETTABLE 	4 14 15
+	119	[306]	JMP      	13	; to 133
+	120	[307]	GETUPVAL 	14 2	; ZERO_GUID
+	121	[307]	EQ       	13 14 1
+	122	[307]	JMP      	10	; to 133
+	123	[308]	GETFIELD 	14 11 26	; "id"
+	124	[308]	NEWTABLE 	15 3 0	; 0
+	125	[308]	EXTRAARG 	0
+	126	[308]	SETFIELD 	15 32 13	; "guid"
+	127	[308]	SETFIELD 	15 31 11	; "pakInfo"
+	128	[308]	GETFIELD 	16 0 34	; "cache"
+	129	[308]	GETFIELD 	17 11 26	; "id"
+	130	[308]	GETTABLE 	16 16 17
+	131	[308]	SETFIELD 	15 33 16	; "key"
+	132	[308]	SETTABLE 	4 14 15
+	133	[293]	TFORCALL 	6 2
+	134	[293]	TFORLOOP 	6 80	; to 55
+	135	[312]	CLOSE    	6
+	136	[313]	MOVE     	6 4
+	137	[313]	MOVE     	7 5
+	138	[313]	RETURN   	6 3 0	; 2 out
+	139	[314]	RETURN   	6 1 0	; 0 out
+constants (35) for 00000227a0b7cda0:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"PaksInfo"
+	3	S	"type"
+	4	S	"table"
+	5	S	"UE"
+	6	S	"UPakMountExt"
+	7	S	"Get"
+	8	S	"UVersionUpdateExt"
+	9	N	nil
+	10	S	"Logger"
+	11	S	"LogError"
+	12	S	"string"
+	13	S	"format"
+	14	S	"[LoginProcedure] EnterGameStep_PakKey cpp ext unavailable, refuse to pass: pakMountExt=%s versionExt=%s"
+	15	S	"tostring"
+	16	S	"pairs"
+	17	S	"filename"
+	18	S	""
+	19	S	"sub"
+	20	S	"lower"
+	21	S	".pak"
+	22	S	"GetFileSize"
+	23	S	"localPath"
+	24	S	"LogWarn"
+	25	S	"[LoginProcedure] EnterGameStep_PakKey fileinfo pak missing on disk, skip id="
+	26	S	"id"
+	27	S	"ReadPakEncryptionGuidDigits"
+	28	S	"[LoginProcedure] EnterGameStep_PakKey footer unreadable: "
+	29	S	"failed"
+	30	B	true
+	31	S	"pakInfo"
+	32	S	"guid"
+	33	S	"key"
+	34	S	"cache"
+locals (14) for 00000227a0b7cda0:
+	0	self	1	140
+	1	paksInfo	4	140
+	2	pakMountExt	17	140
+	3	versionExt	21	140
+	4	matchSet	50	140
+	5	missingId	51	140
+	6	(for state)	54	135
+	7	(for state)	54	135
+	8	(for state)	54	135
+	9	(for state)	54	135
+	10	_	55	133
+	11	pakInfo	55	133
+	12	filename	59	133
+	13	guid	92	133
+upvalues (3) for 00000227a0b7cda0:
+	0	_ENV	0	0
+	1	ShouldExcludeFromMatch	1	4
+	2	ZERO_GUID	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_PakKey.lua:317,354> (91 instructions at 00000227a0b7c4a0)
+1 param, 14 slots, 1 upvalue, 10 locals, 23 constants, 0 functions
+	1	[318]	SELF     	1 0 0k	; "CollectMatchSet"
+	2	[318]	CALL     	1 2 3	; 1 in 2 out
+	3	[319]	EQK      	1 1 0	; nil
+	4	[319]	JMP      	2	; to 7
+	5	[320]	LOADFALSE	3
+	6	[320]	RETURN   	3 2 0	; 1 out
+	7	[322]	TEST     	2 0
+	8	[322]	JMP      	12	; to 21
+	9	[322]	GETTABUP 	3 0 2	; _ENV "_SP"
+	10	[322]	GETFIELD 	3 3 3	; "VersionUpdateManager"
+	11	[322]	GETFIELD 	3 3 4	; "AuditNoDownload"
+	12	[322]	TEST     	3 0
+	13	[322]	JMP      	7	; to 21
+	14	[324]	GETTABUP 	3 0 2	; _ENV "_SP"
+	15	[324]	GETFIELD 	3 3 5	; "Logger"
+	16	[324]	GETFIELD 	3 3 6	; "LogError"
+	17	[324]	LOADK    	4 7	; "[LoginProcedure] EnterGameStep_PakKey present audit pak has no id"
+	18	[324]	CALL     	3 2 1	; 1 in 0 out
+	19	[325]	LOADFALSE	3
+	20	[325]	RETURN   	3 2 0	; 1 out
+	21	[327]	TEST     	2 0
+	22	[327]	JMP      	10	; to 33
+	23	[330]	GETTABUP 	3 0 2	; _ENV "_SP"
+	24	[330]	GETFIELD 	3 3 5	; "Logger"
+	25	[330]	GETFIELD 	3 3 8	; "LogWarn"
+	26	[330]	LOADK    	4 9	; "[LoginProcedure] EnterGameStep_PakKey fileinfo has no id, skip match"
+	27	[330]	CALL     	3 2 1	; 1 in 0 out
+	28	[331]	NEWTABLE 	3 0 0	; 0
+	29	[331]	EXTRAARG 	0
+	30	[331]	SETFIELD 	0 10 3	; "cache"
+	31	[332]	LOADTRUE 	3
+	32	[332]	RETURN   	3 2 0	; 1 out
+	33	[335]	GETTABUP 	3 0 11	; _ENV "UE"
+	34	[335]	GETFIELD 	3 3 12	; "UPakMountExt"
+	35	[335]	GETFIELD 	3 3 13	; "Get"
+	36	[335]	CALL     	3 1 2	; 0 in 1 out
+	37	[336]	EQK      	3 1 0	; nil
+	38	[336]	JMP      	7	; to 46
+	39	[337]	GETTABUP 	4 0 2	; _ENV "_SP"
+	40	[337]	GETFIELD 	4 4 5	; "Logger"
+	41	[337]	GETFIELD 	4 4 6	; "LogError"
+	42	[337]	LOADK    	5 14	; "[LoginProcedure] EnterGameStep_PakKey pakMountExt unavailable at register time"
+	43	[337]	CALL     	4 2 1	; 1 in 0 out
+	44	[338]	LOADFALSE	4
+	45	[338]	RETURN   	4 2 0	; 1 out
+	46	[340]	GETTABUP 	4 0 15	; _ENV "pairs"
+	47	[340]	MOVE     	5 1
+	48	[340]	CALL     	4 2 5	; 1 in 4 out
+	49	[340]	TFORPREP 	4 36	; to 86
+	50	[341]	GETFIELD 	10 9 16	; "failed"
+	51	[341]	TEST     	10 0
+	52	[341]	JMP      	2	; to 55
+	53	[342]	LOADFALSE	10
+	54	[342]	RETURN   	10 2 0	; 1 out
+	55	[344]	GETFIELD 	10 9 17	; "key"
+	56	[344]	EQK      	10 1 0	; nil
+	57	[344]	JMP      	11	; to 69
+	58	[345]	GETTABUP 	10 0 2	; _ENV "_SP"
+	59	[345]	GETFIELD 	10 10 5	; "Logger"
+	60	[345]	GETFIELD 	10 10 6	; "LogError"
+	61	[345]	LOADK    	11 18	; "[LoginProcedure] EnterGameStep_PakKey missing key for id="
+	62	[345]	GETTABUP 	12 0 19	; _ENV "tostring"
+	63	[345]	MOVE     	13 8
+	64	[345]	CALL     	12 2 2	; 1 in 1 out
+	65	[345]	CONCAT   	11 2
+	66	[345]	CALL     	10 2 1	; 1 in 0 out
+	67	[346]	LOADFALSE	10
+	68	[346]	RETURN   	10 2 0	; 1 out
+	69	[348]	SELF     	10 3 20k	; "RegisterPakKey"
+	70	[348]	GETFIELD 	12 9 21	; "guid"
+	71	[348]	GETFIELD 	13 9 17	; "key"
+	72	[348]	CALL     	10 4 2	; 3 in 1 out
+	73	[348]	TEST     	10 1
+	74	[348]	JMP      	11	; to 86
+	75	[349]	GETTABUP 	10 0 2	; _ENV "_SP"
+	76	[349]	GETFIELD 	10 10 5	; "Logger"
+	77	[349]	GETFIELD 	10 10 6	; "LogError"
+	78	[349]	LOADK    	11 22	; "[LoginProcedure] EnterGameStep_PakKey register failed id="
+	79	[349]	GETTABUP 	12 0 19	; _ENV "tostring"
+	80	[349]	MOVE     	13 8
+	81	[349]	CALL     	12 2 2	; 1 in 1 out
+	82	[349]	CONCAT   	11 2
+	83	[349]	CALL     	10 2 1	; 1 in 0 out
+	84	[350]	LOADFALSE	10
+	85	[350]	RETURN   	10 2 0	; 1 out
+	86	[340]	TFORCALL 	4 2
+	87	[340]	TFORLOOP 	4 38	; to 50
+	88	[352]	CLOSE    	4
+	89	[353]	LOADTRUE 	4
+	90	[353]	RETURN   	4 2 0	; 1 out
+	91	[354]	RETURN   	4 1 0	; 0 out
+constants (23) for 00000227a0b7c4a0:
+	0	S	"CollectMatchSet"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"VersionUpdateManager"
+	4	S	"AuditNoDownload"
+	5	S	"Logger"
+	6	S	"LogError"
+	7	S	"[LoginProcedure] EnterGameStep_PakKey present audit pak has no id"
+	8	S	"LogWarn"
+	9	S	"[LoginProcedure] EnterGameStep_PakKey fileinfo has no id, skip match"
+	10	S	"cache"
+	11	S	"UE"
+	12	S	"UPakMountExt"
+	13	S	"Get"
+	14	S	"[LoginProcedure] EnterGameStep_PakKey pakMountExt unavailable at register time"
+	15	S	"pairs"
+	16	S	"failed"
+	17	S	"key"
+	18	S	"[LoginProcedure] EnterGameStep_PakKey missing key for id="
+	19	S	"tostring"
+	20	S	"RegisterPakKey"
+	21	S	"guid"
+	22	S	"[LoginProcedure] EnterGameStep_PakKey register failed id="
+locals (10) for 00000227a0b7c4a0:
+	0	self	1	92
+	1	matchSet	3	92
+	2	missingId	3	92
+	3	pakMountExt	37	92
+	4	(for state)	49	88
+	5	(for state)	49	88
+	6	(for state)	49	88
+	7	(for state)	49	88
+	8	id	50	86
+	9	entry	50	86
+upvalues (1) for 00000227a0b7c4a0:
+	0	_ENV	0	0

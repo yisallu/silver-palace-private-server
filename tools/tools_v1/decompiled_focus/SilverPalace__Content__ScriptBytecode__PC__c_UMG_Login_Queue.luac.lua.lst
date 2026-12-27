@@ -1,0 +1,631 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:0,0> (41 instructions at 0000023130c47260)
+0+ params, 3 slots, 1 upvalue, 1 local, 19 constants, 14 functions
+	1	[1]	VARARGPREP	0
+	2	[3]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[3]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[3]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[3]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[3]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[3]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[3]	CALL     	0 2 2	; 1 in 1 out
+	9	[20]	CLOSURE  	1 0	; 0000023130c48860
+	10	[5]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[25]	CLOSURE  	1 1	; 0000023130c48c30
+	12	[23]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[31]	CLOSURE  	1 2	; 0000023130c48cc0
+	14	[27]	SETFIELD 	0 7 1	; "OnShow"
+	15	[41]	CLOSURE  	1 3	; 0000023130c48ea0
+	16	[34]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[62]	CLOSURE  	1 4	; 0000023130c49100
+	18	[53]	SETFIELD 	0 9 1	; "SetNewShowData"
+	19	[67]	LOADK    	1 10	; "BindEvent_UMG_Btn_Btn_2_ButtonClickedEvent"
+	20	[72]	CLOSURE  	2 5	; 0000023130c49340
+	21	[67]	SETTABLE 	0 1 2
+	22	[75]	LOADK    	1 11	; "BindEvent_UMG_Btn_Btn_1_ButtonClickedEvent"
+	23	[80]	CLOSURE  	2 6	; 0000023130c493d0
+	24	[75]	SETTABLE 	0 1 2
+	25	[83]	LOADK    	1 12	; "BindEvent_UMG_Popup_Top_UMG_Common_Btn_CloseGroup_ButtonClickedEvent"
+	26	[85]	CLOSURE  	2 7	; 0000023130c49460
+	27	[83]	SETTABLE 	0 1 2
+	28	[96]	CLOSURE  	1 8	; 0000023130c494f0
+	29	[92]	SETFIELD 	0 13 1	; "UpdateWaitingPrompt"
+	30	[109]	CLOSURE  	1 9	; 0000023130c4d5d0
+	31	[101]	SETFIELD 	0 14 1	; "UpdateWaitingPromptInformation"
+	32	[120]	CLOSURE  	1 10	; 0000023130c4ca90
+	33	[112]	SETFIELD 	0 15 1	; "OnUINavigationHappened"
+	34	[128]	CLOSURE  	1 11	; 0000023130c4d270
+	35	[126]	SETFIELD 	0 16 1	; "GetTextUseID"
+	36	[150]	CLOSURE  	1 12	; 0000023130c4cbb0
+	37	[133]	SETFIELD 	0 17 1	; "MinutesToTime"
+	38	[155]	CLOSURE  	1 13	; 0000023130c4cc40
+	39	[153]	SETFIELD 	0 18 1	; "ReplaceButtonIcon"
+	40	[158]	RETURN   	0 2 1	; 1 out
+	41	[158]	RETURN   	1 1 1	; 0 out
+constants (19) for 0000023130c47260:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"SetNewShowData"
+	10	S	"BindEvent_UMG_Btn_Btn_2_ButtonClickedEvent"
+	11	S	"BindEvent_UMG_Btn_Btn_1_ButtonClickedEvent"
+	12	S	"BindEvent_UMG_Popup_Top_UMG_Common_Btn_CloseGroup_ButtonClickedEvent"
+	13	S	"UpdateWaitingPrompt"
+	14	S	"UpdateWaitingPromptInformation"
+	15	S	"OnUINavigationHappened"
+	16	S	"GetTextUseID"
+	17	S	"MinutesToTime"
+	18	S	"ReplaceButtonIcon"
+locals (1) for 0000023130c47260:
+	0	c_UMG_Login_Queue	9	42
+upvalues (1) for 0000023130c47260:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:5,20> (67 instructions at 0000023130c48860)
+1 param, 6 slots, 1 upvalue, 1 local, 27 constants, 0 functions
+	1	[6]	NEWTABLE 	1 4 0	; 0
+	2	[6]	EXTRAARG 	0
+	3	[7]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[7]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[7]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[7]	GETFIELD 	2 2 5	; "FText"
+	7	[7]	SETFIELD 	1 1 2	; "Text_ShowWaingNumber"
+	8	[8]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[8]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[8]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[8]	GETFIELD 	2 2 5	; "FText"
+	12	[8]	SETFIELD 	1 6 2	; "Text_ShowWaitingCountdown"
+	13	[9]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[9]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[9]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	16	[9]	GETFIELD 	2 2 5	; "FText"
+	17	[9]	SETFIELD 	1 7 2	; "Text_PromptContent"
+	18	[10]	GETTABUP 	2 0 2	; _ENV "_SP"
+	19	[10]	GETFIELD 	2 2 3	; "CommonDefine"
+	20	[10]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	21	[10]	GETFIELD 	2 2 5	; "FText"
+	22	[10]	SETFIELD 	1 8 2	; "UMG_Popup_Top_TextBlock_Title_Text"
+	23	[11]	GETTABUP 	2 0 2	; _ENV "_SP"
+	24	[11]	GETFIELD 	2 2 3	; "CommonDefine"
+	25	[11]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	26	[11]	GETFIELD 	2 2 5	; "FText"
+	27	[11]	SETFIELD 	1 9 2	; "UMG_Btn_Btn_2_Text_Info_Text"
+	28	[12]	GETTABUP 	2 0 2	; _ENV "_SP"
+	29	[12]	GETFIELD 	2 2 3	; "CommonDefine"
+	30	[12]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	31	[12]	GETFIELD 	2 2 5	; "FText"
+	32	[12]	SETFIELD 	1 10 2	; "UMG_Btn_Btn_1_Text_Info_Text"
+	33	[13]	LOADK    	2 11	; "UMG_Popup_Top_UMG_Common_Btn_CloseGroup_Visibility"
+	34	[13]	GETTABUP 	3 0 2	; _ENV "_SP"
+	35	[13]	GETFIELD 	3 3 3	; "CommonDefine"
+	36	[13]	GETFIELD 	3 3 4	; "WidgetLuaBindingType"
+	37	[13]	GETFIELD 	3 3 12	; "uint8"
+	38	[13]	SETTABLE 	1 2 3
+	39	[14]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	40	[15]	GETFIELD 	1 0 13	; "WidgetBinding"
+	41	[15]	LOADK    	2 11	; "UMG_Popup_Top_UMG_Common_Btn_CloseGroup_Visibility"
+	42	[15]	GETTABUP 	3 0 14	; _ENV "UE"
+	43	[15]	GETFIELD 	3 3 15	; "ESlateVisibility"
+	44	[15]	GETFIELD 	3 3 16	; "Collapsed"
+	45	[15]	SETTABLE 	1 2 3
+	46	[16]	NEWTABLE 	1 0 0	; 0
+	47	[16]	EXTRAARG 	0
+	48	[16]	SETFIELD 	0 17 1	; "Handles"
+	49	[18]	GETFIELD 	1 0 18	; "WidgetBP"
+	50	[18]	GETFIELD 	1 1 19	; "UMG_Btn"
+	51	[18]	GETFIELD 	1 1 20	; "Btn_1"
+	52	[18]	GETFIELD 	1 1 21	; "Key_Console"
+	53	[18]	SELF     	1 1 22k	; "WBPSetText"
+	54	[18]	SELF     	3 0 23k	; "ReplaceButtonIcon"
+	55	[18]	LOADK    	5 24	; "Gamepad_FaceButton_Bottom"
+	56	[18]	CALL     	3 3 0	; 2 in all out
+	57	[18]	CALL     	1 0 1	; all in 0 out
+	58	[19]	GETFIELD 	1 0 18	; "WidgetBP"
+	59	[19]	GETFIELD 	1 1 19	; "UMG_Btn"
+	60	[19]	GETFIELD 	1 1 25	; "Btn_2"
+	61	[19]	GETFIELD 	1 1 21	; "Key_Console"
+	62	[19]	SELF     	1 1 22k	; "WBPSetText"
+	63	[19]	SELF     	3 0 23k	; "ReplaceButtonIcon"
+	64	[19]	LOADK    	5 26	; "Gamepad_FaceButton_Left"
+	65	[19]	CALL     	3 3 0	; 2 in all out
+	66	[19]	CALL     	1 0 1	; all in 0 out
+	67	[20]	RETURN0  	
+constants (27) for 0000023130c48860:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"Text_ShowWaingNumber"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"FText"
+	6	S	"Text_ShowWaitingCountdown"
+	7	S	"Text_PromptContent"
+	8	S	"UMG_Popup_Top_TextBlock_Title_Text"
+	9	S	"UMG_Btn_Btn_2_Text_Info_Text"
+	10	S	"UMG_Btn_Btn_1_Text_Info_Text"
+	11	S	"UMG_Popup_Top_UMG_Common_Btn_CloseGroup_Visibility"
+	12	S	"uint8"
+	13	S	"WidgetBinding"
+	14	S	"UE"
+	15	S	"ESlateVisibility"
+	16	S	"Collapsed"
+	17	S	"Handles"
+	18	S	"WidgetBP"
+	19	S	"UMG_Btn"
+	20	S	"Btn_1"
+	21	S	"Key_Console"
+	22	S	"WBPSetText"
+	23	S	"ReplaceButtonIcon"
+	24	S	"Gamepad_FaceButton_Bottom"
+	25	S	"Btn_2"
+	26	S	"Gamepad_FaceButton_Left"
+locals (1) for 0000023130c48860:
+	0	self	1	68
+upvalues (1) for 0000023130c48860:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:23,25> (1 instruction at 0000023130c48c30)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[25]	RETURN0  	
+constants (0) for 0000023130c48c30:
+locals (1) for 0000023130c48c30:
+	0	self	1	2
+upvalues (0) for 0000023130c48c30:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:27,31> (20 instructions at 0000023130c48cc0)
+1 param, 7 slots, 1 upvalue, 2 locals, 14 constants, 0 functions
+	1	[28]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[28]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[28]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[28]	GETFIELD 	1 1 3	; "SubModules"
+	5	[28]	GETFIELD 	1 1 4	; "LoginV1"
+	6	[28]	GETFIELD 	1 1 5	; "SubSystems"
+	7	[28]	GETFIELD 	1 1 6	; "QueueSystem"
+	8	[29]	GETFIELD 	2 0 7	; "Handles"
+	9	[29]	SELF     	3 1 9k	; "RegisterDelUpdateQueueInfo"
+	10	[29]	MOVE     	5 0
+	11	[29]	GETFIELD 	6 0 10	; "UpdateWaitingPrompt"
+	12	[29]	CALL     	3 4 2	; 3 in 1 out
+	13	[29]	SETFIELD 	2 8 3	; "DelUpdateQueueInfo"
+	14	[30]	SELF     	2 0 11k	; "UpdateWaitingPromptInformation"
+	15	[30]	SELF     	4 1 12k	; "GetCurQueuePos"
+	16	[30]	CALL     	4 2 2	; 1 in 1 out
+	17	[30]	SELF     	5 1 13k	; "GetRemainTime"
+	18	[30]	CALL     	5 2 0	; 1 in all out
+	19	[30]	CALL     	2 0 1	; all in 0 out
+	20	[31]	RETURN0  	
+constants (14) for 0000023130c48cc0:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"LoginV1"
+	5	S	"SubSystems"
+	6	S	"QueueSystem"
+	7	S	"Handles"
+	8	S	"DelUpdateQueueInfo"
+	9	S	"RegisterDelUpdateQueueInfo"
+	10	S	"UpdateWaitingPrompt"
+	11	S	"UpdateWaitingPromptInformation"
+	12	S	"GetCurQueuePos"
+	13	S	"GetRemainTime"
+locals (2) for 0000023130c48cc0:
+	0	self	1	21
+	1	LoginQueueSystem	8	21
+upvalues (1) for 0000023130c48cc0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:34,41> (23 instructions at 0000023130c48ea0)
+1 param, 5 slots, 1 upvalue, 2 locals, 14 constants, 0 functions
+	1	[35]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[35]	GETFIELD 	1 1 1	; "Logger"
+	3	[35]	GETFIELD 	1 1 2	; "Log"
+	4	[35]	LOADK    	2 3	; "[LoginProcedure] c_UMG_Login_Queue:OnHidden - queue popup hidden"
+	5	[35]	CALL     	1 2 1	; 1 in 0 out
+	6	[36]	GETTABUP 	1 0 0	; _ENV "_SP"
+	7	[36]	GETFIELD 	1 1 4	; "ModuleManager"
+	8	[36]	GETFIELD 	1 1 5	; "CurrentModule"
+	9	[36]	GETFIELD 	1 1 6	; "SubModules"
+	10	[36]	GETFIELD 	1 1 7	; "LoginV1"
+	11	[36]	GETFIELD 	1 1 8	; "SubSystems"
+	12	[36]	GETFIELD 	1 1 9	; "QueueSystem"
+	13	[37]	GETFIELD 	2 0 10	; "Handles"
+	14	[37]	GETFIELD 	2 2 11	; "DelUpdateQueueInfo"
+	15	[37]	TEST     	2 0
+	16	[37]	JMP      	6	; to 23
+	17	[38]	SELF     	2 1 12k	; "UnregisterDelUpdateQueueInfo"
+	18	[38]	GETFIELD 	4 0 10	; "Handles"
+	19	[38]	GETFIELD 	4 4 11	; "DelUpdateQueueInfo"
+	20	[38]	CALL     	2 3 1	; 2 in 0 out
+	21	[39]	GETFIELD 	2 0 10	; "Handles"
+	22	[39]	SETFIELD 	2 11 13k	; "DelUpdateQueueInfo" nil
+	23	[41]	RETURN0  	
+constants (14) for 0000023130c48ea0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] c_UMG_Login_Queue:OnHidden - queue popup hidden"
+	4	S	"ModuleManager"
+	5	S	"CurrentModule"
+	6	S	"SubModules"
+	7	S	"LoginV1"
+	8	S	"SubSystems"
+	9	S	"QueueSystem"
+	10	S	"Handles"
+	11	S	"DelUpdateQueueInfo"
+	12	S	"UnregisterDelUpdateQueueInfo"
+	13	N	nil
+locals (2) for 0000023130c48ea0:
+	0	self	1	24
+	1	LoginQueueSystem	13	24
+upvalues (1) for 0000023130c48ea0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:53,62> (35 instructions at 0000023130c49100)
+2 params, 6 slots, 0 upvalues, 2 locals, 16 constants, 0 functions
+	1	[55]	GETFIELD 	2 1 0	; "CallbackObject"
+	2	[55]	SETFIELD 	0 0 2	; "CallbackObject"
+	3	[56]	GETFIELD 	2 1 1	; "CancelCallBack"
+	4	[56]	SETFIELD 	0 1 2	; "CancelCallBack"
+	5	[57]	GETFIELD 	2 1 2	; "ConfirmCallBack"
+	6	[57]	SETFIELD 	0 2 2	; "ConfirmCallBack"
+	7	[58]	SELF     	2 0 3k	; "SetWidgetLuaBindingValue"
+	8	[58]	LOADK    	4 4	; "UMG_Popup_Top_TextBlock_Title_Text"
+	9	[58]	GETFIELD 	5 1 5	; "Title"
+	10	[58]	TEST     	5 1
+	11	[58]	JMP      	1	; to 13
+	12	[58]	LOADK    	5 6	; ""
+	13	[58]	CALL     	2 4 1	; 3 in 0 out
+	14	[59]	SELF     	2 0 3k	; "SetWidgetLuaBindingValue"
+	15	[59]	LOADK    	4 7	; "Text_PromptContent"
+	16	[59]	GETFIELD 	5 1 8	; "Content"
+	17	[59]	TEST     	5 1
+	18	[59]	JMP      	1	; to 20
+	19	[59]	LOADK    	5 6	; ""
+	20	[59]	CALL     	2 4 1	; 3 in 0 out
+	21	[60]	SELF     	2 0 9k	; "SetWidgetLuaBindingLocalizedText"
+	22	[60]	LOADK    	4 10	; "UMG_Btn_Btn_1_Text_Info_Text"
+	23	[60]	GETFIELD 	5 1 11	; "ConfirmContentID"
+	24	[60]	TEST     	5 1
+	25	[60]	JMP      	1	; to 27
+	26	[60]	LOADK    	5 12	; 1010300233
+	27	[60]	CALL     	2 4 1	; 3 in 0 out
+	28	[61]	SELF     	2 0 9k	; "SetWidgetLuaBindingLocalizedText"
+	29	[61]	LOADK    	4 13	; "UMG_Btn_Btn_2_Text_Info_Text"
+	30	[61]	GETFIELD 	5 1 14	; "CancelContentID"
+	31	[61]	TEST     	5 1
+	32	[61]	JMP      	1	; to 34
+	33	[61]	LOADK    	5 15	; 1010300232
+	34	[61]	CALL     	2 4 1	; 3 in 0 out
+	35	[62]	RETURN0  	
+constants (16) for 0000023130c49100:
+	0	S	"CallbackObject"
+	1	S	"CancelCallBack"
+	2	S	"ConfirmCallBack"
+	3	S	"SetWidgetLuaBindingValue"
+	4	S	"UMG_Popup_Top_TextBlock_Title_Text"
+	5	S	"Title"
+	6	S	""
+	7	S	"Text_PromptContent"
+	8	S	"Content"
+	9	S	"SetWidgetLuaBindingLocalizedText"
+	10	S	"UMG_Btn_Btn_1_Text_Info_Text"
+	11	S	"ConfirmContentID"
+	12	I	1010300233
+	13	S	"UMG_Btn_Btn_2_Text_Info_Text"
+	14	S	"CancelContentID"
+	15	I	1010300232
+locals (2) for 0000023130c49100:
+	0	self	1	36
+	1	InData	1	36
+upvalues (0) for 0000023130c49100:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:67,72> (14 instructions at 0000023130c49340)
+1 param, 4 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[68]	GETFIELD 	1 0 0	; "ViewModel"
+	2	[68]	SELF     	1 1 1k	; "CloseWidget"
+	3	[68]	LOADK    	3 2	; "UMG_Login_Queue"
+	4	[68]	CALL     	1 3 1	; 2 in 0 out
+	5	[69]	GETFIELD 	1 0 3	; "CallbackObject"
+	6	[69]	TEST     	1 0
+	7	[69]	JMP      	6	; to 14
+	8	[69]	GETFIELD 	1 0 4	; "CancelCallBack"
+	9	[69]	TEST     	1 0
+	10	[69]	JMP      	3	; to 14
+	11	[70]	GETFIELD 	1 0 4	; "CancelCallBack"
+	12	[70]	GETFIELD 	2 0 3	; "CallbackObject"
+	13	[70]	CALL     	1 2 1	; 1 in 0 out
+	14	[72]	RETURN0  	
+constants (5) for 0000023130c49340:
+	0	S	"ViewModel"
+	1	S	"CloseWidget"
+	2	S	"UMG_Login_Queue"
+	3	S	"CallbackObject"
+	4	S	"CancelCallBack"
+locals (1) for 0000023130c49340:
+	0	self	1	15
+upvalues (0) for 0000023130c49340:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:75,80> (14 instructions at 0000023130c493d0)
+1 param, 4 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[76]	GETFIELD 	1 0 0	; "ViewModel"
+	2	[76]	SELF     	1 1 1k	; "CloseWidget"
+	3	[76]	LOADK    	3 2	; "UMG_Login_Queue"
+	4	[76]	CALL     	1 3 1	; 2 in 0 out
+	5	[77]	GETFIELD 	1 0 3	; "CallbackObject"
+	6	[77]	TEST     	1 0
+	7	[77]	JMP      	6	; to 14
+	8	[77]	GETFIELD 	1 0 4	; "ConfirmCallBack"
+	9	[77]	TEST     	1 0
+	10	[77]	JMP      	3	; to 14
+	11	[78]	GETFIELD 	1 0 4	; "ConfirmCallBack"
+	12	[78]	GETFIELD 	2 0 3	; "CallbackObject"
+	13	[78]	CALL     	1 2 1	; 1 in 0 out
+	14	[80]	RETURN0  	
+constants (5) for 0000023130c493d0:
+	0	S	"ViewModel"
+	1	S	"CloseWidget"
+	2	S	"UMG_Login_Queue"
+	3	S	"CallbackObject"
+	4	S	"ConfirmCallBack"
+locals (1) for 0000023130c493d0:
+	0	self	1	15
+upvalues (0) for 0000023130c493d0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:83,85> (3 instructions at 0000023130c49460)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[84]	SELF     	1 0 0k	; "BindEvent_UMG_Btn_Btn_2_ButtonClickedEvent"
+	2	[84]	CALL     	1 2 1	; 1 in 0 out
+	3	[85]	RETURN0  	
+constants (1) for 0000023130c49460:
+	0	S	"BindEvent_UMG_Btn_Btn_2_ButtonClickedEvent"
+locals (1) for 0000023130c49460:
+	0	self	1	4
+upvalues (0) for 0000023130c49460:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:92,96> (7 instructions at 0000023130c494f0)
+5 params, 9 slots, 0 upvalues, 5 locals, 1 constant, 0 functions
+	1	[93]	TEST     	3 0
+	2	[93]	JMP      	4	; to 7
+	3	[94]	SELF     	5 0 0k	; "UpdateWaitingPromptInformation"
+	4	[94]	MOVE     	7 1
+	5	[94]	MOVE     	8 2
+	6	[94]	CALL     	5 4 1	; 3 in 0 out
+	7	[96]	RETURN0  	
+constants (1) for 0000023130c494f0:
+	0	S	"UpdateWaitingPromptInformation"
+locals (5) for 0000023130c494f0:
+	0	self	1	8
+	1	CurrentSorting	1	8
+	2	InCountdown	1	8
+	3	bSucceed	1	8
+	4	ErrStr	1	8
+upvalues (0) for 0000023130c494f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:101,109> (28 instructions at 0000023130c4d5d0)
+3 params, 11 slots, 1 upvalue, 5 locals, 11 constants, 0 functions
+	1	[103]	GETFIELD 	3 0 0	; "GetTextUseID"
+	2	[103]	LOADK    	4 1	; 1010000098
+	3	[103]	CALL     	3 2 2	; 1 in 1 out
+	4	[104]	GETTABUP 	4 0 2	; _ENV "string"
+	5	[104]	GETFIELD 	4 4 3	; "gsub"
+	6	[104]	MOVE     	5 3
+	7	[104]	LOADK    	6 4	; "{0}"
+	8	[104]	GETTABUP 	7 0 5	; _ENV "tostring"
+	9	[104]	TESTSET  	8 1 1
+	10	[104]	JMP      	1	; to 12
+	11	[104]	LOADI    	8 999
+	12	[104]	CALL     	7 2 0	; 1 in all out
+	13	[104]	CALL     	4 0 2	; all in 1 out
+	14	[105]	SELF     	5 0 6k	; "SetWidgetLuaBindingValue"
+	15	[105]	LOADK    	7 7	; "Text_ShowWaingNumber"
+	16	[105]	GETFIELD 	8 0 0	; "GetTextUseID"
+	17	[105]	LOADK    	9 8	; 1010000097
+	18	[105]	CALL     	8 2 2	; 1 in 1 out
+	19	[105]	MOVE     	9 4
+	20	[105]	CONCAT   	8 2
+	21	[105]	CALL     	5 4 1	; 3 in 0 out
+	22	[108]	SELF     	5 0 6k	; "SetWidgetLuaBindingValue"
+	23	[108]	LOADK    	7 9	; "Text_ShowWaitingCountdown"
+	24	[108]	SELF     	8 0 10k	; "MinutesToTime"
+	25	[108]	MOVE     	10 2
+	26	[108]	CALL     	8 3 0	; 2 in all out
+	27	[108]	CALL     	5 0 1	; all in 0 out
+	28	[109]	RETURN0  	
+constants (11) for 0000023130c4d5d0:
+	0	S	"GetTextUseID"
+	1	I	1010000098
+	2	S	"string"
+	3	S	"gsub"
+	4	S	"{0}"
+	5	S	"tostring"
+	6	S	"SetWidgetLuaBindingValue"
+	7	S	"Text_ShowWaingNumber"
+	8	I	1010000097
+	9	S	"Text_ShowWaitingCountdown"
+	10	S	"MinutesToTime"
+locals (5) for 0000023130c4d5d0:
+	0	self	1	29
+	1	CurrentSorting	1	29
+	2	InCountdown	1	29
+	3	WaitNumberText	4	29
+	4	WaitNumber	14	29
+upvalues (1) for 0000023130c4d5d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:112,120> (22 instructions at 0000023130c4ca90)
+5 params, 7 slots, 1 upvalue, 5 locals, 8 constants, 0 functions
+	1	[113]	TEST     	2 0
+	2	[113]	JMP      	19	; to 22
+	3	[114]	GETTABUP 	5 0 0	; _ENV "_SP"
+	4	[114]	GETFIELD 	5 5 1	; "UIManager"
+	5	[114]	GETFIELD 	5 5 2	; "UIManagerConfig"
+	6	[114]	GETFIELD 	5 5 3	; "UINavigationEvent"
+	7	[114]	GETFIELD 	5 5 4	; "Exit"
+	8	[114]	EQ       	3 5 0
+	9	[114]	JMP      	3	; to 13
+	10	[115]	SELF     	5 0 5k	; "BindEvent_UMG_Btn_Btn_2_ButtonClickedEvent"
+	11	[115]	CALL     	5 2 1	; 1 in 0 out
+	12	[115]	JMP      	9	; to 22
+	13	[116]	GETTABUP 	5 0 0	; _ENV "_SP"
+	14	[116]	GETFIELD 	5 5 1	; "UIManager"
+	15	[116]	GETFIELD 	5 5 2	; "UIManagerConfig"
+	16	[116]	GETFIELD 	5 5 3	; "UINavigationEvent"
+	17	[116]	GETFIELD 	5 5 6	; "Enter"
+	18	[116]	EQ       	3 5 0
+	19	[116]	JMP      	2	; to 22
+	20	[117]	SELF     	5 0 7k	; "BindEvent_UMG_Btn_Btn_1_ButtonClickedEvent"
+	21	[117]	CALL     	5 2 1	; 1 in 0 out
+	22	[120]	RETURN0  	
+constants (8) for 0000023130c4ca90:
+	0	S	"_SP"
+	1	S	"UIManager"
+	2	S	"UIManagerConfig"
+	3	S	"UINavigationEvent"
+	4	S	"Exit"
+	5	S	"BindEvent_UMG_Btn_Btn_2_ButtonClickedEvent"
+	6	S	"Enter"
+	7	S	"BindEvent_UMG_Btn_Btn_1_ButtonClickedEvent"
+locals (5) for 0000023130c4ca90:
+	0	self	1	23
+	1	WidgetPath	1	23
+	2	bIsTrigger	1	23
+	3	DirectionFor	1	23
+	4	CurrentNavigationInfo	1	23
+upvalues (1) for 0000023130c4ca90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:126,128> (7 instructions at 0000023130c4d270)
+1 param, 4 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[127]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[127]	GETFIELD 	1 1 1	; "MultiLanguageManager"
+	3	[127]	SELF     	1 1 2k	; "GetLanguageTransData"
+	4	[127]	MOVE     	3 0
+	5	[127]	TAILCALL 	1 3 0	; 2 in
+	6	[127]	RETURN   	1 0 0	; all out
+	7	[128]	RETURN0  	
+constants (3) for 0000023130c4d270:
+	0	S	"_SP"
+	1	S	"MultiLanguageManager"
+	2	S	"GetLanguageTransData"
+locals (1) for 0000023130c4d270:
+	0	TextID	1	8
+upvalues (1) for 0000023130c4d270:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:133,150> (64 instructions at 0000023130c4cbb0)
+2 params, 12 slots, 1 upvalue, 7 locals, 14 constants, 0 functions
+	1	[134]	EQK      	1 0 1	; nil
+	2	[134]	JMP      	2	; to 5
+	3	[134]	LTI      	1 0 0
+	4	[134]	JMP      	8	; to 13
+	5	[135]	GETFIELD 	2 0 1	; "GetTextUseID"
+	6	[135]	LOADK    	3 2	; 1010000099
+	7	[135]	CALL     	2 2 2	; 1 in 1 out
+	8	[135]	GETFIELD 	3 0 1	; "GetTextUseID"
+	9	[135]	LOADK    	4 3	; 1010000103
+	10	[135]	CALL     	3 2 2	; 1 in 1 out
+	11	[135]	CONCAT   	2 2
+	12	[135]	RETURN1  	2
+	13	[137]	GETTABUP 	2 0 4	; _ENV "math"
+	14	[137]	GETFIELD 	2 2 5	; "floor"
+	15	[137]	DIVK     	3 1 6	; 3600
+	16	[137]	MMBINK   	1 6 11 0	; __div 3600
+	17	[137]	CALL     	2 2 2	; 1 in 1 out
+	18	[138]	GETTABUP 	3 0 4	; _ENV "math"
+	19	[138]	GETFIELD 	3 3 5	; "floor"
+	20	[138]	MODK     	4 1 6	; 3600
+	21	[138]	MMBINK   	1 6 9 0	; __mod 3600
+	22	[138]	DIVK     	4 4 7	; 60
+	23	[138]	MMBINK   	4 7 11 0	; __div 60
+	24	[138]	CALL     	3 2 2	; 1 in 1 out
+	25	[139]	EQI      	2 0 0
+	26	[139]	JMP      	3	; to 30
+	27	[139]	EQI      	3 0 0
+	28	[139]	JMP      	1	; to 30
+	29	[140]	LOADI    	3 1
+	30	[142]	GETFIELD 	4 0 1	; "GetTextUseID"
+	31	[142]	LOADK    	5 2	; 1010000099
+	32	[142]	CALL     	4 2 2	; 1 in 1 out
+	33	[143]	GTI      	2 0 0
+	34	[143]	JMP      	14	; to 49
+	35	[144]	GETFIELD 	5 0 1	; "GetTextUseID"
+	36	[144]	LOADK    	6 8	; 1010000100
+	37	[144]	CALL     	5 2 2	; 1 in 1 out
+	38	[145]	MOVE     	6 4
+	39	[145]	GETTABUP 	7 0 9	; _ENV "string"
+	40	[145]	GETFIELD 	7 7 10	; "gsub"
+	41	[145]	MOVE     	8 5
+	42	[145]	LOADK    	9 11	; "{0}"
+	43	[145]	GETTABUP 	10 0 12	; _ENV "tostring"
+	44	[145]	MOVE     	11 2
+	45	[145]	CALL     	10 2 0	; 1 in all out
+	46	[145]	CALL     	7 0 2	; all in 1 out
+	47	[145]	CONCAT   	6 2
+	48	[145]	MOVE     	4 6
+	49	[147]	GETFIELD 	5 0 1	; "GetTextUseID"
+	50	[147]	LOADK    	6 13	; 1010000101
+	51	[147]	CALL     	5 2 2	; 1 in 1 out
+	52	[148]	MOVE     	6 4
+	53	[148]	GETTABUP 	7 0 9	; _ENV "string"
+	54	[148]	GETFIELD 	7 7 10	; "gsub"
+	55	[148]	MOVE     	8 5
+	56	[148]	LOADK    	9 11	; "{0}"
+	57	[148]	GETTABUP 	10 0 12	; _ENV "tostring"
+	58	[148]	MOVE     	11 3
+	59	[148]	CALL     	10 2 0	; 1 in all out
+	60	[148]	CALL     	7 0 2	; all in 1 out
+	61	[148]	CONCAT   	6 2
+	62	[148]	MOVE     	4 6
+	63	[149]	RETURN1  	4
+	64	[150]	RETURN0  	
+constants (14) for 0000023130c4cbb0:
+	0	N	nil
+	1	S	"GetTextUseID"
+	2	I	1010000099
+	3	I	1010000103
+	4	S	"math"
+	5	S	"floor"
+	6	I	3600
+	7	I	60
+	8	I	1010000100
+	9	S	"string"
+	10	S	"gsub"
+	11	S	"{0}"
+	12	S	"tostring"
+	13	I	1010000101
+locals (7) for 0000023130c4cbb0:
+	0	self	1	65
+	1	InSeconds	1	65
+	2	Hours	18	65
+	3	Minutes	25	65
+	4	Outstr	33	65
+	5	HoutText	38	49
+	6	MinuteText	52	65
+upvalues (1) for 0000023130c4cbb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_Login_Queue.lua:153,155> (8 instructions at 0000023130c4cc40)
+2 params, 5 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[154]	LOADK    	2 0	; "<img id=\""
+	2	[154]	GETTABUP 	3 0 1	; _ENV "tostring"
+	3	[154]	MOVE     	4 1
+	4	[154]	CALL     	3 2 2	; 1 in 1 out
+	5	[154]	LOADK    	4 2	; "\"/>"
+	6	[154]	CONCAT   	2 3
+	7	[154]	RETURN1  	2
+	8	[155]	RETURN0  	
+constants (3) for 0000023130c4cc40:
+	0	S	"<img id=\""
+	1	S	"tostring"
+	2	S	"\"/>"
+locals (2) for 0000023130c4cc40:
+	0	self	1	9
+	1	ButtonName	1	9
+upvalues (1) for 0000023130c4cc40:
+	0	_ENV	0	0

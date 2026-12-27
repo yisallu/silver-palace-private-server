@@ -1,0 +1,267 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Best_Server_Popup.lua:0,0> (28 instructions at 0000022da65e62d0)
+0+ params, 3 slots, 1 upvalue, 1 local, 13 constants, 8 functions
+	1	[1]	VARARGPREP	0
+	2	[3]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[3]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[3]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[3]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[3]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[3]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[3]	CALL     	0 2 2	; 1 in 1 out
+	9	[23]	CLOSURE  	1 0	; 0000022da65e7700
+	10	[5]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[26]	CLOSURE  	1 1	; 0000022da65e7a70
+	12	[25]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[30]	CLOSURE  	1 2	; 0000022da65e7b20
+	14	[28]	SETFIELD 	0 7 1	; "OnShow"
+	15	[34]	CLOSURE  	1 3	; 0000022da65e7bf0
+	16	[32]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[47]	CLOSURE  	1 4	; 0000022da65e7cc0
+	18	[37]	SETFIELD 	0 9 1	; "SetSeverPopupData"
+	19	[51]	LOADK    	1 10	; "BindEvent_UMG_Btn_Btn_1_ButtonClickedEvent"
+	20	[56]	CLOSURE  	2 5	; 0000022da65e7dc0
+	21	[51]	SETTABLE 	0 1 2
+	22	[59]	LOADK    	1 11	; "BindEvent_UMG_Btn_Btn_2_ButtonClickedEvent"
+	23	[61]	CLOSURE  	2 6	; 0000022da65e7eb0
+	24	[59]	SETTABLE 	0 1 2
+	25	[65]	CLOSURE  	1 7	; 0000022da65e7f60
+	26	[63]	SETFIELD 	0 12 1	; "ReplaceButtonIcon"
+	27	[68]	RETURN   	0 2 1	; 1 out
+	28	[68]	RETURN   	1 1 1	; 0 out
+constants (13) for 0000022da65e62d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"SetSeverPopupData"
+	10	S	"BindEvent_UMG_Btn_Btn_1_ButtonClickedEvent"
+	11	S	"BindEvent_UMG_Btn_Btn_2_ButtonClickedEvent"
+	12	S	"ReplaceButtonIcon"
+locals (1) for 0000022da65e62d0:
+	0	c_UMG_UserLogin_Best_Server_Popup	9	29
+upvalues (1) for 0000022da65e62d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Best_Server_Popup.lua:5,23> (73 instructions at 0000022da65e7700)
+1 param, 6 slots, 1 upvalue, 1 local, 26 constants, 0 functions
+	1	[6]	NEWTABLE 	1 4 0	; 0
+	2	[6]	EXTRAARG 	0
+	3	[7]	LOADK    	2 1	; "UMG_Popup_Top_Decision_TextBlock_Title_Text"
+	4	[7]	GETTABUP 	3 0 2	; _ENV "_SP"
+	5	[7]	GETFIELD 	3 3 3	; "CommonDefine"
+	6	[7]	GETFIELD 	3 3 4	; "WidgetLuaBindingType"
+	7	[7]	GETFIELD 	3 3 5	; "FText"
+	8	[7]	SETTABLE 	1 2 3
+	9	[8]	GETTABUP 	2 0 2	; _ENV "_SP"
+	10	[8]	GETFIELD 	2 2 3	; "CommonDefine"
+	11	[8]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	12	[8]	GETFIELD 	2 2 5	; "FText"
+	13	[8]	SETFIELD 	1 6 2	; "Txt_Server_Title_Text"
+	14	[9]	GETTABUP 	2 0 2	; _ENV "_SP"
+	15	[9]	GETFIELD 	2 2 3	; "CommonDefine"
+	16	[9]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	17	[9]	GETFIELD 	2 2 5	; "FText"
+	18	[9]	SETFIELD 	1 7 2	; "Txt_Server_Tips_Text"
+	19	[10]	GETTABUP 	2 0 2	; _ENV "_SP"
+	20	[10]	GETFIELD 	2 2 3	; "CommonDefine"
+	21	[10]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	22	[10]	GETFIELD 	2 2 5	; "FText"
+	23	[10]	SETFIELD 	1 8 2	; "UMG_Btn_Btn_2_Text_Info_Text"
+	24	[11]	GETTABUP 	2 0 2	; _ENV "_SP"
+	25	[11]	GETFIELD 	2 2 3	; "CommonDefine"
+	26	[11]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	27	[11]	GETFIELD 	2 2 5	; "FText"
+	28	[11]	SETFIELD 	1 9 2	; "UMG_Btn_Btn_1_Text_Info_Text"
+	29	[12]	GETTABUP 	2 0 2	; _ENV "_SP"
+	30	[12]	GETFIELD 	2 2 3	; "CommonDefine"
+	31	[12]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	32	[12]	GETFIELD 	2 2 5	; "FText"
+	33	[12]	SETFIELD 	1 10 2	; "Txt_Server_Text"
+	34	[13]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	35	[15]	SELF     	1 0 11k	; "SetWidgetLuaBindingLocalizedText"
+	36	[15]	LOADK    	3 1	; "UMG_Popup_Top_Decision_TextBlock_Title_Text"
+	37	[15]	LOADK    	4 12	; 1010310004
+	38	[15]	CALL     	1 4 1	; 3 in 0 out
+	39	[16]	SELF     	1 0 11k	; "SetWidgetLuaBindingLocalizedText"
+	40	[16]	LOADK    	3 6	; "Txt_Server_Title_Text"
+	41	[16]	LOADK    	4 13	; 1010310005
+	42	[16]	CALL     	1 4 1	; 3 in 0 out
+	43	[17]	SELF     	1 0 11k	; "SetWidgetLuaBindingLocalizedText"
+	44	[17]	LOADK    	3 7	; "Txt_Server_Tips_Text"
+	45	[17]	LOADK    	4 14	; 1010310006
+	46	[17]	CALL     	1 4 1	; 3 in 0 out
+	47	[18]	SELF     	1 0 11k	; "SetWidgetLuaBindingLocalizedText"
+	48	[18]	LOADK    	3 9	; "UMG_Btn_Btn_1_Text_Info_Text"
+	49	[18]	LOADK    	4 15	; 1010310008
+	50	[18]	CALL     	1 4 1	; 3 in 0 out
+	51	[19]	SELF     	1 0 11k	; "SetWidgetLuaBindingLocalizedText"
+	52	[19]	LOADK    	3 8	; "UMG_Btn_Btn_2_Text_Info_Text"
+	53	[19]	LOADK    	4 16	; 1010310007
+	54	[19]	CALL     	1 4 1	; 3 in 0 out
+	55	[21]	GETFIELD 	1 0 17	; "WidgetBP"
+	56	[21]	GETFIELD 	1 1 18	; "UMG_Btn"
+	57	[21]	GETFIELD 	1 1 19	; "Btn_1"
+	58	[21]	GETFIELD 	1 1 20	; "Key_Console"
+	59	[21]	SELF     	1 1 21k	; "WBPSetText"
+	60	[21]	SELF     	3 0 22k	; "ReplaceButtonIcon"
+	61	[21]	LOADK    	5 23	; "Gamepad_FaceButton_Bottom"
+	62	[21]	CALL     	3 3 0	; 2 in all out
+	63	[21]	CALL     	1 0 1	; all in 0 out
+	64	[22]	GETFIELD 	1 0 17	; "WidgetBP"
+	65	[22]	GETFIELD 	1 1 18	; "UMG_Btn"
+	66	[22]	GETFIELD 	1 1 24	; "Btn_2"
+	67	[22]	GETFIELD 	1 1 20	; "Key_Console"
+	68	[22]	SELF     	1 1 21k	; "WBPSetText"
+	69	[22]	SELF     	3 0 22k	; "ReplaceButtonIcon"
+	70	[22]	LOADK    	5 25	; "Gamepad_FaceButton_Right"
+	71	[22]	CALL     	3 3 0	; 2 in all out
+	72	[22]	CALL     	1 0 1	; all in 0 out
+	73	[23]	RETURN0  	
+constants (26) for 0000022da65e7700:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"UMG_Popup_Top_Decision_TextBlock_Title_Text"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"FText"
+	6	S	"Txt_Server_Title_Text"
+	7	S	"Txt_Server_Tips_Text"
+	8	S	"UMG_Btn_Btn_2_Text_Info_Text"
+	9	S	"UMG_Btn_Btn_1_Text_Info_Text"
+	10	S	"Txt_Server_Text"
+	11	S	"SetWidgetLuaBindingLocalizedText"
+	12	I	1010310004
+	13	I	1010310005
+	14	I	1010310006
+	15	I	1010310008
+	16	I	1010310007
+	17	S	"WidgetBP"
+	18	S	"UMG_Btn"
+	19	S	"Btn_1"
+	20	S	"Key_Console"
+	21	S	"WBPSetText"
+	22	S	"ReplaceButtonIcon"
+	23	S	"Gamepad_FaceButton_Bottom"
+	24	S	"Btn_2"
+	25	S	"Gamepad_FaceButton_Right"
+locals (1) for 0000022da65e7700:
+	0	self	1	74
+upvalues (1) for 0000022da65e7700:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Best_Server_Popup.lua:25,26> (1 instruction at 0000022da65e7a70)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[26]	RETURN0  	
+constants (0) for 0000022da65e7a70:
+locals (1) for 0000022da65e7a70:
+	0	self	1	2
+upvalues (0) for 0000022da65e7a70:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Best_Server_Popup.lua:28,30> (1 instruction at 0000022da65e7b20)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[30]	RETURN0  	
+constants (0) for 0000022da65e7b20:
+locals (1) for 0000022da65e7b20:
+	0	self	1	2
+upvalues (0) for 0000022da65e7b20:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Best_Server_Popup.lua:32,34> (1 instruction at 0000022da65e7bf0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[34]	RETURN0  	
+constants (0) for 0000022da65e7bf0:
+locals (1) for 0000022da65e7bf0:
+	0	self	1	2
+upvalues (0) for 0000022da65e7bf0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Best_Server_Popup.lua:37,47> (12 instructions at 0000022da65e7cc0)
+2 params, 6 slots, 0 upvalues, 2 locals, 6 constants, 0 functions
+	1	[43]	GETFIELD 	2 1 0	; "CallbackObject"
+	2	[43]	SETFIELD 	0 0 2	; "CallbackObject"
+	3	[44]	GETFIELD 	2 1 1	; "ConfirmCallBack"
+	4	[44]	SETFIELD 	0 1 2	; "ConfirmCallBack"
+	5	[46]	SELF     	2 0 2k	; "SetWidgetLuaBindingValue"
+	6	[46]	LOADK    	4 3	; "Txt_Server_Text"
+	7	[46]	GETFIELD 	5 1 4	; "SeverName"
+	8	[46]	TEST     	5 1
+	9	[46]	JMP      	1	; to 11
+	10	[46]	LOADK    	5 5	; ""
+	11	[46]	CALL     	2 4 1	; 3 in 0 out
+	12	[47]	RETURN0  	
+constants (6) for 0000022da65e7cc0:
+	0	S	"CallbackObject"
+	1	S	"ConfirmCallBack"
+	2	S	"SetWidgetLuaBindingValue"
+	3	S	"Txt_Server_Text"
+	4	S	"SeverName"
+	5	S	""
+locals (2) for 0000022da65e7cc0:
+	0	self	1	13
+	1	InData	1	13
+upvalues (0) for 0000022da65e7cc0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Best_Server_Popup.lua:51,56> (14 instructions at 0000022da65e7dc0)
+1 param, 4 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[52]	GETFIELD 	1 0 0	; "CallbackObject"
+	2	[52]	TEST     	1 0
+	3	[52]	JMP      	6	; to 10
+	4	[52]	GETFIELD 	1 0 1	; "ConfirmCallBack"
+	5	[52]	TEST     	1 0
+	6	[52]	JMP      	3	; to 10
+	7	[53]	GETFIELD 	1 0 1	; "ConfirmCallBack"
+	8	[53]	GETFIELD 	2 0 0	; "CallbackObject"
+	9	[53]	CALL     	1 2 1	; 1 in 0 out
+	10	[55]	GETFIELD 	1 0 2	; "ViewModel"
+	11	[55]	SELF     	1 1 3k	; "CloseWidget"
+	12	[55]	LOADK    	3 4	; "UMG_UserLogin_Best_Server_Popup"
+	13	[55]	CALL     	1 3 1	; 2 in 0 out
+	14	[56]	RETURN0  	
+constants (5) for 0000022da65e7dc0:
+	0	S	"CallbackObject"
+	1	S	"ConfirmCallBack"
+	2	S	"ViewModel"
+	3	S	"CloseWidget"
+	4	S	"UMG_UserLogin_Best_Server_Popup"
+locals (1) for 0000022da65e7dc0:
+	0	self	1	15
+upvalues (0) for 0000022da65e7dc0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Best_Server_Popup.lua:59,61> (5 instructions at 0000022da65e7eb0)
+1 param, 4 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[60]	GETFIELD 	1 0 0	; "ViewModel"
+	2	[60]	SELF     	1 1 1k	; "CloseWidget"
+	3	[60]	LOADK    	3 2	; "UMG_UserLogin_Best_Server_Popup"
+	4	[60]	CALL     	1 3 1	; 2 in 0 out
+	5	[61]	RETURN0  	
+constants (3) for 0000022da65e7eb0:
+	0	S	"ViewModel"
+	1	S	"CloseWidget"
+	2	S	"UMG_UserLogin_Best_Server_Popup"
+locals (1) for 0000022da65e7eb0:
+	0	self	1	6
+upvalues (0) for 0000022da65e7eb0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Best_Server_Popup.lua:63,65> (8 instructions at 0000022da65e7f60)
+2 params, 5 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[64]	LOADK    	2 0	; "<img id=\""
+	2	[64]	GETTABUP 	3 0 1	; _ENV "tostring"
+	3	[64]	MOVE     	4 1
+	4	[64]	CALL     	3 2 2	; 1 in 1 out
+	5	[64]	LOADK    	4 2	; "\"/>"
+	6	[64]	CONCAT   	2 3
+	7	[64]	RETURN1  	2
+	8	[65]	RETURN0  	
+constants (3) for 0000022da65e7f60:
+	0	S	"<img id=\""
+	1	S	"tostring"
+	2	S	"\"/>"
+locals (2) for 0000022da65e7f60:
+	0	self	1	9
+	1	ButtonName	1	9
+upvalues (1) for 0000022da65e7f60:
+	0	_ENV	0	0

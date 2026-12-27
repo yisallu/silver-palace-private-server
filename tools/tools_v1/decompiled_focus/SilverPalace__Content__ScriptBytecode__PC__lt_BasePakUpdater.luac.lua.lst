@@ -1,0 +1,926 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:0,0> (35 instructions at 000001a7c53657c0)
+0+ params, 6 slots, 1 upvalue, 5 locals, 14 constants, 13 functions
+	1	[1]	VARARGPREP	0
+	2	[2]	NEWTABLE 	0 0 0	; 0
+	3	[2]	EXTRAARG 	0
+	4	[4]	GETTABUP 	1 0 0	; _ENV "require"
+	5	[4]	LOADK    	2 1	; "StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateStage"
+	6	[4]	CALL     	1 2 2	; 1 in 1 out
+	7	[5]	GETTABUP 	2 0 0	; _ENV "require"
+	8	[5]	LOADK    	3 2	; "StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateRestartReason"
+	9	[5]	CALL     	2 2 2	; 1 in 1 out
+	10	[9]	CLOSURE  	3 0	; 000001a7c5366df0
+	11	[34]	CLOSURE  	4 1	; 000001a7c5366e80
+	12	[65]	CLOSURE  	5 2	; 000001a7c5367b40
+	13	[37]	SETFIELD 	0 3 5	; "ValidateFileInfoList"
+	14	[69]	CLOSURE  	5 3	; 000001a7c5367fb0
+	15	[67]	SETFIELD 	0 4 5	; "OnConstruct"
+	16	[75]	CLOSURE  	5 4	; 000001a7c5368040
+	17	[71]	SETFIELD 	0 5 5	; "Reset"
+	18	[89]	CLOSURE  	5 5	; 000001a7c53680d0
+	19	[77]	SETFIELD 	0 6 5	; "TryRegister"
+	20	[94]	CLOSURE  	5 6	; 000001a7c53682c0
+	21	[92]	SETFIELD 	0 7 5	; "HasWork"
+	22	[105]	CLOSURE  	5 7	; 000001a7c536b410
+	23	[97]	SETFIELD 	0 8 5	; "BuildPSOFileLists"
+	24	[138]	CLOSURE  	5 8	; 000001a7c536b020
+	25	[107]	SETFIELD 	0 9 5	; "IsCurrent"
+	26	[142]	CLOSURE  	5 9	; 000001a7c536b4a0
+	27	[140]	SETFIELD 	0 10 5	; "GetLastFailureReason"
+	28	[150]	CLOSURE  	5 10	; 000001a7c536b0b0
+	29	[144]	SETFIELD 	0 11 5	; "LogStageFailure"
+	30	[179]	CLOSURE  	5 11	; 000001a7c536b1d0
+	31	[152]	SETFIELD 	0 12 5	; "Prepare"
+	32	[218]	CLOSURE  	5 12	; 000001a7c536b260
+	33	[181]	SETFIELD 	0 13 5	; "Stage"
+	34	[220]	RETURN   	0 2 1	; 1 out
+	35	[220]	RETURN   	5 1 1	; 0 out
+constants (14) for 000001a7c53657c0:
+	0	S	"require"
+	1	S	"StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateStage"
+	2	S	"StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateRestartReason"
+	3	S	"ValidateFileInfoList"
+	4	S	"OnConstruct"
+	5	S	"Reset"
+	6	S	"TryRegister"
+	7	S	"HasWork"
+	8	S	"BuildPSOFileLists"
+	9	S	"IsCurrent"
+	10	S	"GetLastFailureReason"
+	11	S	"LogStageFailure"
+	12	S	"Prepare"
+	13	S	"Stage"
+locals (5) for 000001a7c53657c0:
+	0	lt_BasePakUpdater	4	36
+	1	Stage	7	36
+	2	RestartReason	10	36
+	3	IsBaseResourceTag	11	36
+	4	ValidateMetadata	12	36
+upvalues (1) for 000001a7c53657c0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:7,9> (8 instructions at 000001a7c5366df0)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[8]	EQK      	0 0 1	; "BaseResource"
+	2	[8]	JMP      	3	; to 6
+	3	[8]	EQK      	0 1 1	; "BaseResource_PSO"
+	4	[8]	JMP      	1	; to 6
+	5	[8]	LFALSESKIP	1
+	6	[8]	LOADTRUE 	1
+	7	[8]	RETURN1  	1
+	8	[9]	RETURN0  	
+constants (2) for 000001a7c5366df0:
+	0	S	"BaseResource"
+	1	S	"BaseResource_PSO"
+locals (1) for 000001a7c5366df0:
+	0	tag	1	9
+upvalues (0) for 000001a7c5366df0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:12,34> (98 instructions at 000001a7c5366e80)
+3 params, 12 slots, 1 upvalue, 8 locals, 24 constants, 0 functions
+	1	[13]	GETTABUP 	3 0 0	; _ENV "type"
+	2	[13]	MOVE     	4 0
+	3	[13]	CALL     	3 2 2	; 1 in 1 out
+	4	[13]	EQK      	3 1 0	; "string"
+	5	[13]	JMP      	7	; to 13
+	6	[13]	EQK      	0 2 1	; ""
+	7	[13]	JMP      	5	; to 13
+	8	[14]	SELF     	3 0 3k	; "find"
+	9	[14]	LOADK    	5 4	; "[<>:\"/\\|%?%*%c%s]"
+	10	[14]	CALL     	3 3 2	; 2 in 1 out
+	11	[14]	TEST     	3 0
+	12	[14]	JMP      	7	; to 20
+	13	[15]	LOADFALSE	3
+	14	[15]	LOADK    	4 5	; "metadata-invalid: invalid flat filename "
+	15	[15]	GETTABUP 	5 0 6	; _ENV "tostring"
+	16	[15]	MOVE     	6 0
+	17	[15]	CALL     	5 2 2	; 1 in 1 out
+	18	[15]	CONCAT   	4 2
+	19	[15]	RETURN   	3 3 0	; 2 out
+	20	[17]	SELF     	3 0 7k	; "lower"
+	21	[17]	CALL     	3 2 2	; 1 in 1 out
+	22	[18]	SELF     	4 3 8k	; "match"
+	23	[18]	LOADK    	6 9	; "^(.*)%.([^.]+)$"
+	24	[18]	CALL     	4 3 3	; 2 in 2 out
+	25	[19]	TESTSET  	6 4 0
+	26	[19]	JMP      	5	; to 32
+	27	[19]	GETTABUP 	6 0 10	; _ENV "tonumber"
+	28	[19]	SELF     	7 4 8k	; "match"
+	29	[19]	LOADK    	9 11	; "_(%d+)_p$"
+	30	[19]	CALL     	7 3 0	; 2 in all out
+	31	[19]	CALL     	6 0 2	; all in 1 out
+	32	[20]	SELF     	7 3 3k	; "find"
+	33	[20]	LOADK    	9 12	; "-base-"
+	34	[20]	LOADI    	10 1
+	35	[20]	LOADTRUE 	11
+	36	[20]	CALL     	7 5 2	; 4 in 1 out
+	37	[21]	TEST     	7 0
+	38	[21]	JMP      	11	; to 50
+	39	[21]	EQK      	5 13 1	; "pak"
+	40	[21]	JMP      	4	; to 45
+	41	[21]	EQK      	5 14 1	; "utoc"
+	42	[21]	JMP      	2	; to 45
+	43	[21]	EQK      	5 15 0	; "ucas"
+	44	[21]	JMP      	5	; to 50
+	45	[22]	TEST     	6 0
+	46	[22]	JMP      	3	; to 50
+	47	[22]	LOADK    	7 16	; 2147483647
+	48	[22]	LT       	7 6 0
+	49	[22]	JMP      	5	; to 55
+	50	[23]	LOADFALSE	7
+	51	[23]	LOADK    	8 17	; "metadata-invalid: invalid base container name "
+	52	[23]	MOVE     	9 0
+	53	[23]	CONCAT   	8 2
+	54	[23]	RETURN   	7 3 0	; 2 out
+	55	[25]	GETTABUP 	7 0 10	; _ENV "tonumber"
+	56	[25]	MOVE     	8 1
+	57	[25]	CALL     	7 2 2	; 1 in 1 out
+	58	[26]	TEST     	7 0
+	59	[26]	JMP      	13	; to 73
+	60	[26]	EQ       	7 7 0
+	61	[26]	JMP      	11	; to 73
+	62	[26]	LTI      	7 0 1
+	63	[26]	JMP      	9	; to 73
+	64	[27]	LOADK    	8 18	; 9.2233720368548e+18
+	65	[27]	LE       	8 7 1
+	66	[27]	JMP      	6	; to 73
+	67	[27]	GETTABUP 	8 0 19	; _ENV "math"
+	68	[27]	GETFIELD 	8 8 20	; "floor"
+	69	[27]	MOVE     	9 7
+	70	[27]	CALL     	8 2 2	; 1 in 1 out
+	71	[27]	EQ       	7 8 1
+	72	[27]	JMP      	5	; to 78
+	73	[28]	LOADFALSE	8
+	74	[28]	LOADK    	9 21	; "metadata-invalid: invalid size for "
+	75	[28]	MOVE     	10 0
+	76	[28]	CONCAT   	9 2
+	77	[28]	RETURN   	8 3 0	; 2 out
+	78	[30]	GETTABUP 	8 0 0	; _ENV "type"
+	79	[30]	MOVE     	9 2
+	80	[30]	CALL     	8 2 2	; 1 in 1 out
+	81	[30]	EQK      	8 1 0	; "string"
+	82	[30]	JMP      	8	; to 91
+	83	[30]	LEN      	8 2
+	84	[30]	EQI      	8 32 0
+	85	[30]	JMP      	5	; to 91
+	86	[30]	SELF     	8 2 3k	; "find"
+	87	[30]	LOADK    	10 22	; "[^0-9a-fA-F]"
+	88	[30]	CALL     	8 3 2	; 2 in 1 out
+	89	[30]	TEST     	8 0
+	90	[30]	JMP      	5	; to 96
+	91	[31]	LOADFALSE	8
+	92	[31]	LOADK    	9 23	; "metadata-invalid: invalid full_md5 for "
+	93	[31]	MOVE     	10 0
+	94	[31]	CONCAT   	9 2
+	95	[31]	RETURN   	8 3 0	; 2 out
+	96	[33]	LOADTRUE 	8
+	97	[33]	RETURN1  	8
+	98	[34]	RETURN0  	
+constants (24) for 000001a7c5366e80:
+	0	S	"type"
+	1	S	"string"
+	2	S	""
+	3	S	"find"
+	4	S	"[<>:\"/\\|%?%*%c%s]"
+	5	S	"metadata-invalid: invalid flat filename "
+	6	S	"tostring"
+	7	S	"lower"
+	8	S	"match"
+	9	S	"^(.*)%.([^.]+)$"
+	10	S	"tonumber"
+	11	S	"_(%d+)_p$"
+	12	S	"-base-"
+	13	S	"pak"
+	14	S	"utoc"
+	15	S	"ucas"
+	16	I	2147483647
+	17	S	"metadata-invalid: invalid base container name "
+	18	F	9.2233720368548e+18
+	19	S	"math"
+	20	S	"floor"
+	21	S	"metadata-invalid: invalid size for "
+	22	S	"[^0-9a-fA-F]"
+	23	S	"metadata-invalid: invalid full_md5 for "
+locals (8) for 000001a7c5366e80:
+	0	fileName	1	99
+	1	size	1	99
+	2	fullMD5	1	99
+	3	lowerName	22	99
+	4	stem	25	99
+	5	extension	25	99
+	6	patch	32	99
+	7	expectedSize	58	99
+upvalues (1) for 000001a7c5366e80:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:37,65> (80 instructions at 000001a7c5367b40)
+2 params, 18 slots, 3 upvalues, 15 locals, 18 constants, 0 functions
+	1	[38]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[38]	MOVE     	3 1
+	3	[38]	CALL     	2 2 2	; 1 in 1 out
+	4	[38]	EQK      	2 1 1	; "table"
+	5	[38]	JMP      	3	; to 9
+	6	[39]	LOADFALSE	2
+	7	[39]	LOADK    	3 2	; "metadata-invalid: fileinfo is not a table"
+	8	[39]	RETURN   	2 3 0	; 2 out
+	9	[41]	NEWTABLE 	2 0 0	; 0
+	10	[41]	EXTRAARG 	0
+	11	[42]	GETTABUP 	3 0 3	; _ENV "pairs"
+	12	[42]	MOVE     	4 1
+	13	[42]	CALL     	3 2 5	; 1 in 4 out
+	14	[42]	TFORPREP 	3 60	; to 75
+	15	[43]	GETTABUP 	9 0 0	; _ENV "type"
+	16	[43]	MOVE     	10 8
+	17	[43]	CALL     	9 2 2	; 1 in 1 out
+	18	[43]	EQK      	9 1 1	; "table"
+	19	[43]	JMP      	3	; to 23
+	20	[44]	LOADFALSE	9
+	21	[44]	LOADK    	10 4	; "metadata-invalid: invalid fileinfo entry"
+	22	[44]	RETURN   	9 3 0	; 2 out
+	23	[46]	GETFIELD 	9 8 5	; "filename"
+	24	[47]	GETUPVAL 	10 1	; IsBaseResourceTag
+	25	[47]	GETFIELD 	11 8 6	; "tag"
+	26	[47]	CALL     	10 2 2	; 1 in 1 out
+	27	[48]	GETTABUP 	11 0 0	; _ENV "type"
+	28	[48]	MOVE     	12 9
+	29	[48]	CALL     	11 2 2	; 1 in 1 out
+	30	[48]	EQK      	11 7 0	; "string"
+	31	[48]	JMP      	9	; to 41
+	32	[48]	SELF     	11 9 8k	; "lower"
+	33	[48]	CALL     	11 2 2	; 1 in 1 out
+	34	[48]	SELF     	11 11 9k	; "find"
+	35	[48]	LOADK    	13 10	; "-base-"
+	36	[48]	LOADI    	14 1
+	37	[48]	LOADTRUE 	15
+	38	[48]	CALL     	11 5 2	; 4 in 1 out
+	39	[48]	EQK      	11 11 0	; nil
+	40	[48]	JMP      	1	; to 42
+	41	[48]	LFALSESKIP	11
+	42	[48]	LOADTRUE 	11
+	43	[49]	EQ       	10 11 1
+	44	[49]	JMP      	7	; to 52
+	45	[50]	LOADFALSE	12
+	46	[50]	LOADK    	13 12	; "metadata-invalid: base tag/name mismatch for "
+	47	[50]	GETTABUP 	14 0 13	; _ENV "tostring"
+	48	[50]	MOVE     	15 9
+	49	[50]	CALL     	14 2 2	; 1 in 1 out
+	50	[50]	CONCAT   	13 2
+	51	[50]	RETURN   	12 3 0	; 2 out
+	52	[52]	TEST     	10 0
+	53	[52]	JMP      	21	; to 75
+	54	[53]	GETUPVAL 	12 2	; ValidateMetadata
+	55	[53]	MOVE     	13 9
+	56	[53]	GETFIELD 	14 8 14	; "size"
+	57	[53]	GETFIELD 	15 8 15	; "full_md5"
+	58	[53]	CALL     	12 4 3	; 3 in 2 out
+	59	[54]	TEST     	12 1
+	60	[54]	JMP      	3	; to 64
+	61	[55]	LOADFALSE	14
+	62	[55]	MOVE     	15 13
+	63	[55]	RETURN   	14 3 0	; 2 out
+	64	[57]	SELF     	14 9 8k	; "lower"
+	65	[57]	CALL     	14 2 2	; 1 in 1 out
+	66	[58]	GETTABLE 	15 2 14
+	67	[58]	TEST     	15 0
+	68	[58]	JMP      	5	; to 74
+	69	[59]	LOADFALSE	15
+	70	[59]	LOADK    	16 16	; "metadata-invalid: duplicate base filename "
+	71	[59]	MOVE     	17 9
+	72	[59]	CONCAT   	16 2
+	73	[59]	RETURN   	15 3 0	; 2 out
+	74	[61]	SETTABLE 	2 14 17k	; true
+	75	[42]	TFORCALL 	3 2
+	76	[42]	TFORLOOP 	3 62	; to 15
+	77	[63]	CLOSE    	3
+	78	[64]	LOADTRUE 	3
+	79	[64]	RETURN   	3 2 0	; 1 out
+	80	[65]	RETURN   	3 1 0	; 0 out
+constants (18) for 000001a7c5367b40:
+	0	S	"type"
+	1	S	"table"
+	2	S	"metadata-invalid: fileinfo is not a table"
+	3	S	"pairs"
+	4	S	"metadata-invalid: invalid fileinfo entry"
+	5	S	"filename"
+	6	S	"tag"
+	7	S	"string"
+	8	S	"lower"
+	9	S	"find"
+	10	S	"-base-"
+	11	N	nil
+	12	S	"metadata-invalid: base tag/name mismatch for "
+	13	S	"tostring"
+	14	S	"size"
+	15	S	"full_md5"
+	16	S	"metadata-invalid: duplicate base filename "
+	17	B	true
+locals (15) for 000001a7c5367b40:
+	0	self	1	81
+	1	fileInfoList	1	81
+	2	fileNames	11	81
+	3	(for state)	14	77
+	4	(for state)	14	77
+	5	(for state)	14	77
+	6	(for state)	14	77
+	7	_	15	75
+	8	fileInfo	15	75
+	9	fileName	24	75
+	10	isBaseTag	27	75
+	11	hasBaseName	43	75
+	12	valid	59	75
+	13	reason	59	75
+	14	nameKey	66	75
+upvalues (3) for 000001a7c5367b40:
+	0	_ENV	0	0
+	1	IsBaseResourceTag	1	3
+	2	ValidateMetadata	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:67,69> (3 instructions at 000001a7c5367fb0)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[68]	SELF     	1 0 0k	; "Reset"
+	2	[68]	CALL     	1 2 1	; 1 in 0 out
+	3	[69]	RETURN0  	
+constants (1) for 000001a7c5367fb0:
+	0	S	"Reset"
+locals (1) for 000001a7c5367fb0:
+	0	self	1	4
+upvalues (0) for 000001a7c5367fb0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:71,75> (8 instructions at 000001a7c5368040)
+1 param, 2 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[72]	NEWTABLE 	1 0 0	; 0
+	2	[72]	EXTRAARG 	0
+	3	[72]	SETFIELD 	0 0 1	; "PakInfos"
+	4	[73]	NEWTABLE 	1 0 0	; 0
+	5	[73]	EXTRAARG 	0
+	6	[73]	SETFIELD 	0 1 1	; "PSOPakInfos"
+	7	[74]	SETFIELD 	0 2 3k	; "LastFailureReason" nil
+	8	[75]	RETURN0  	
+constants (4) for 000001a7c5368040:
+	0	S	"PakInfos"
+	1	S	"PSOPakInfos"
+	2	S	"LastFailureReason"
+	3	N	nil
+locals (1) for 000001a7c5368040:
+	0	self	1	9
+upvalues (0) for 000001a7c5368040:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:77,89> (31 instructions at 000001a7c53680d0)
+3 params, 7 slots, 2 upvalues, 3 locals, 12 constants, 0 functions
+	1	[78]	GETUPVAL 	3 0	; IsBaseResourceTag
+	2	[78]	GETFIELD 	4 1 0	; "tag"
+	3	[78]	CALL     	3 2 2	; 1 in 1 out
+	4	[78]	TEST     	3 1
+	5	[78]	JMP      	2	; to 8
+	6	[79]	LOADFALSE	3
+	7	[79]	RETURN1  	3
+	8	[82]	GETTABUP 	3 1 1	; _ENV "table"
+	9	[82]	GETFIELD 	3 3 2	; "insert"
+	10	[82]	GETFIELD 	4 0 3	; "PakInfos"
+	11	[82]	MOVE     	5 2
+	12	[82]	CALL     	3 3 1	; 2 in 0 out
+	13	[83]	GETTABUP 	3 1 4	; _ENV "UE"
+	14	[83]	GETFIELD 	3 3 5	; "UPakMountExt"
+	15	[83]	GETFIELD 	3 3 6	; "Get"
+	16	[83]	CALL     	3 1 2	; 0 in 1 out
+	17	[83]	SELF     	3 3 7k	; "AddDeferredMountPak"
+	18	[83]	GETFIELD 	5 2 8	; "localPath"
+	19	[83]	LOADK    	6 9	; "BasePak"
+	20	[83]	CALL     	3 4 1	; 3 in 0 out
+	21	[84]	GETFIELD 	3 1 0	; "tag"
+	22	[84]	EQK      	3 10 0	; "BaseResource_PSO"
+	23	[84]	JMP      	5	; to 29
+	24	[85]	GETTABUP 	3 1 1	; _ENV "table"
+	25	[85]	GETFIELD 	3 3 2	; "insert"
+	26	[85]	GETFIELD 	4 0 11	; "PSOPakInfos"
+	27	[85]	MOVE     	5 2
+	28	[85]	CALL     	3 3 1	; 2 in 0 out
+	29	[88]	LOADTRUE 	3
+	30	[88]	RETURN1  	3
+	31	[89]	RETURN0  	
+constants (12) for 000001a7c53680d0:
+	0	S	"tag"
+	1	S	"table"
+	2	S	"insert"
+	3	S	"PakInfos"
+	4	S	"UE"
+	5	S	"UPakMountExt"
+	6	S	"Get"
+	7	S	"AddDeferredMountPak"
+	8	S	"localPath"
+	9	S	"BasePak"
+	10	S	"BaseResource_PSO"
+	11	S	"PSOPakInfos"
+locals (3) for 000001a7c53680d0:
+	0	self	1	32
+	1	fileInfo	1	32
+	2	pakInfo	1	32
+upvalues (2) for 000001a7c53680d0:
+	0	IsBaseResourceTag	1	3
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:92,94> (8 instructions at 000001a7c53682c0)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[93]	GETFIELD 	1 0 0	; "PakInfos"
+	2	[93]	LEN      	1 1
+	3	[93]	GTI      	1 0 1
+	4	[93]	JMP      	1	; to 6
+	5	[93]	LFALSESKIP	1
+	6	[93]	LOADTRUE 	1
+	7	[93]	RETURN1  	1
+	8	[94]	RETURN0  	
+constants (1) for 000001a7c53682c0:
+	0	S	"PakInfos"
+locals (1) for 000001a7c53682c0:
+	0	self	1	9
+upvalues (0) for 000001a7c53682c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:97,105> (25 instructions at 000001a7c536b410)
+1 param, 12 slots, 1 upvalue, 9 locals, 6 constants, 0 functions
+	1	[98]	NEWTABLE 	1 0 0	; 0
+	2	[98]	EXTRAARG 	0
+	3	[99]	NEWTABLE 	2 0 0	; 0
+	4	[99]	EXTRAARG 	0
+	5	[100]	GETTABUP 	3 0 0	; _ENV "ipairs"
+	6	[100]	GETFIELD 	4 0 1	; "PSOPakInfos"
+	7	[100]	CALL     	3 2 5	; 1 in 4 out
+	8	[100]	TFORPREP 	3 10	; to 19
+	9	[101]	GETTABUP 	9 0 2	; _ENV "table"
+	10	[101]	GETFIELD 	9 9 3	; "insert"
+	11	[101]	MOVE     	10 1
+	12	[101]	GETFIELD 	11 8 4	; "filename"
+	13	[101]	CALL     	9 3 1	; 2 in 0 out
+	14	[102]	GETTABUP 	9 0 2	; _ENV "table"
+	15	[102]	GETFIELD 	9 9 3	; "insert"
+	16	[102]	MOVE     	10 2
+	17	[102]	GETFIELD 	11 8 5	; "fullMD5"
+	18	[102]	CALL     	9 3 1	; 2 in 0 out
+	19	[100]	TFORCALL 	3 2
+	20	[100]	TFORLOOP 	3 12	; to 9
+	21	[103]	CLOSE    	3
+	22	[104]	MOVE     	3 1
+	23	[104]	MOVE     	4 2
+	24	[104]	RETURN   	3 3 0	; 2 out
+	25	[105]	RETURN   	3 1 0	; 0 out
+constants (6) for 000001a7c536b410:
+	0	S	"ipairs"
+	1	S	"PSOPakInfos"
+	2	S	"table"
+	3	S	"insert"
+	4	S	"filename"
+	5	S	"fullMD5"
+locals (9) for 000001a7c536b410:
+	0	self	1	26
+	1	fileNames	3	26
+	2	fullMD5s	5	26
+	3	(for state)	8	21
+	4	(for state)	8	21
+	5	(for state)	8	21
+	6	(for state)	8	21
+	7	_	9	19
+	8	pakInfo	9	19
+upvalues (1) for 000001a7c536b410:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:107,138> (79 instructions at 000001a7c536b020)
+1 param, 17 slots, 1 upvalue, 15 locals, 21 constants, 0 functions
+	1	[108]	SELF     	1 0 0k	; "HasWork"
+	2	[108]	CALL     	1 2 2	; 1 in 1 out
+	3	[108]	TEST     	1 1
+	4	[108]	JMP      	2	; to 7
+	5	[109]	LOADFALSE	1
+	6	[109]	RETURN   	1 2 0	; 1 out
+	7	[112]	GETTABUP 	1 0 1	; _ENV "UE"
+	8	[112]	GETFIELD 	1 1 2	; "UVersionUpdateExt"
+	9	[112]	GETFIELD 	1 1 3	; "Get"
+	10	[112]	CALL     	1 1 2	; 0 in 1 out
+	11	[113]	SELF     	2 1 4k	; "GetBasePakStateDir"
+	12	[113]	CALL     	2 2 2	; 1 in 1 out
+	13	[114]	SELF     	3 1 5k	; "IsBasePakStartupMountValid"
+	14	[114]	CALL     	3 2 2	; 1 in 1 out
+	15	[114]	TEST     	3 1
+	16	[114]	JMP      	2	; to 19
+	17	[115]	LOADFALSE	3
+	18	[115]	RETURN   	3 2 0	; 1 out
+	19	[118]	SELF     	3 1 6k	; "GetFileSize"
+	20	[118]	MOVE     	5 2
+	21	[118]	LOADK    	6 7	; "/basepaks.pending"
+	22	[118]	CONCAT   	5 2
+	23	[118]	CALL     	3 3 2	; 2 in 1 out
+	24	[118]	GEI      	3 0 0
+	25	[118]	JMP      	2	; to 28
+	26	[119]	LOADFALSE	3
+	27	[119]	RETURN   	3 2 0	; 1 out
+	28	[121]	SELF     	3 1 8k	; "LoadCacheFile"
+	29	[121]	MOVE     	5 2
+	30	[121]	LOADK    	6 9	; "basepaks.txt"
+	31	[121]	CALL     	3 4 2	; 3 in 1 out
+	32	[122]	TEST     	3 0
+	33	[122]	JMP      	2	; to 36
+	34	[122]	EQK      	3 10 0	; ""
+	35	[122]	JMP      	2	; to 38
+	36	[123]	LOADFALSE	4
+	37	[123]	RETURN   	4 2 0	; 1 out
+	38	[126]	NEWTABLE 	4 0 0	; 0
+	39	[126]	EXTRAARG 	0
+	40	[127]	NEWTABLE 	5 0 0	; 0
+	41	[127]	EXTRAARG 	0
+	42	[128]	NEWTABLE 	6 0 0	; 0
+	43	[128]	EXTRAARG 	0
+	44	[129]	GETTABUP 	7 0 11	; _ENV "ipairs"
+	45	[129]	GETFIELD 	8 0 12	; "PakInfos"
+	46	[129]	CALL     	7 2 5	; 1 in 4 out
+	47	[129]	TFORPREP 	7 17	; to 65
+	48	[130]	GETTABUP 	13 0 13	; _ENV "table"
+	49	[130]	GETFIELD 	13 13 14	; "insert"
+	50	[130]	MOVE     	14 4
+	51	[130]	GETFIELD 	15 12 15	; "filename"
+	52	[130]	CALL     	13 3 1	; 2 in 0 out
+	53	[131]	GETTABUP 	13 0 13	; _ENV "table"
+	54	[131]	GETFIELD 	13 13 14	; "insert"
+	55	[131]	MOVE     	14 5
+	56	[131]	GETTABUP 	15 0 16	; _ENV "tonumber"
+	57	[131]	GETFIELD 	16 12 17	; "size"
+	58	[131]	CALL     	15 2 0	; 1 in all out
+	59	[131]	CALL     	13 0 1	; all in 0 out
+	60	[132]	GETTABUP 	13 0 13	; _ENV "table"
+	61	[132]	GETFIELD 	13 13 14	; "insert"
+	62	[132]	MOVE     	14 6
+	63	[132]	GETFIELD 	15 12 18	; "fullMD5"
+	64	[132]	CALL     	13 3 1	; 2 in 0 out
+	65	[129]	TFORCALL 	7 2
+	66	[129]	TFORLOOP 	7 19	; to 48
+	67	[133]	CLOSE    	7
+	68	[134]	SELF     	7 0 19k	; "BuildPSOFileLists"
+	69	[134]	CALL     	7 2 3	; 1 in 2 out
+	70	[135]	SELF     	9 1 20k	; "IsBasePakManifestCurrent"
+	71	[136]	MOVE     	11 3
+	72	[137]	MOVE     	12 4
+	73	[137]	MOVE     	13 5
+	74	[137]	MOVE     	14 6
+	75	[137]	MOVE     	15 7
+	76	[137]	MOVE     	16 8
+	77	[135]	TAILCALL 	9 8 0	; 7 in
+	78	[137]	RETURN   	9 0 0	; all out
+	79	[138]	RETURN   	9 1 0	; 0 out
+constants (21) for 000001a7c536b020:
+	0	S	"HasWork"
+	1	S	"UE"
+	2	S	"UVersionUpdateExt"
+	3	S	"Get"
+	4	S	"GetBasePakStateDir"
+	5	S	"IsBasePakStartupMountValid"
+	6	S	"GetFileSize"
+	7	S	"/basepaks.pending"
+	8	S	"LoadCacheFile"
+	9	S	"basepaks.txt"
+	10	S	""
+	11	S	"ipairs"
+	12	S	"PakInfos"
+	13	S	"table"
+	14	S	"insert"
+	15	S	"filename"
+	16	S	"tonumber"
+	17	S	"size"
+	18	S	"fullMD5"
+	19	S	"BuildPSOFileLists"
+	20	S	"IsBasePakManifestCurrent"
+locals (15) for 000001a7c536b020:
+	0	self	1	80
+	1	versionExt	11	80
+	2	stateDir	13	80
+	3	manifestText	32	80
+	4	fileNames	40	80
+	5	expectedSizes	42	80
+	6	expectedMD5s	44	80
+	7	(for state)	47	67
+	8	(for state)	47	67
+	9	(for state)	47	67
+	10	(for state)	47	67
+	11	_	48	65
+	12	pakInfo	48	65
+	13	psoFileNames	70	80
+	14	psoFileMD5s	70	80
+upvalues (1) for 000001a7c536b020:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:140,142> (3 instructions at 000001a7c536b4a0)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[141]	GETFIELD 	1 0 0	; "LastFailureReason"
+	2	[141]	RETURN1  	1
+	3	[142]	RETURN0  	
+constants (1) for 000001a7c536b4a0:
+	0	S	"LastFailureReason"
+locals (1) for 000001a7c536b4a0:
+	0	self	1	4
+upvalues (0) for 000001a7c536b4a0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:144,150> (13 instructions at 000001a7c536b0b0)
+3 params, 8 slots, 1 upvalue, 3 locals, 6 constants, 0 functions
+	1	[145]	SETFIELD 	0 0 2	; "LastFailureReason"
+	2	[146]	GETTABUP 	3 0 1	; _ENV "_SP"
+	3	[146]	GETFIELD 	3 3 2	; "Logger"
+	4	[146]	GETFIELD 	3 3 3	; "LogWarn"
+	5	[147]	LOADK    	4 4	; "VersionUpdate:BasePakStage failed, continue without base pak. file=%s reason=%s"
+	6	[148]	GETTABUP 	5 0 5	; _ENV "tostring"
+	7	[148]	MOVE     	6 1
+	8	[148]	CALL     	5 2 2	; 1 in 1 out
+	9	[148]	GETTABUP 	6 0 5	; _ENV "tostring"
+	10	[148]	MOVE     	7 2
+	11	[148]	CALL     	6 2 0	; 1 in all out
+	12	[146]	CALL     	3 0 1	; all in 0 out
+	13	[150]	RETURN0  	
+constants (6) for 000001a7c536b0b0:
+	0	S	"LastFailureReason"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"VersionUpdate:BasePakStage failed, continue without base pak. file=%s reason=%s"
+	5	S	"tostring"
+locals (3) for 000001a7c536b0b0:
+	0	self	1	14
+	1	fileName	1	14
+	2	reason	1	14
+upvalues (1) for 000001a7c536b0b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:152,179> (63 instructions at 000001a7c536b1d0)
+1 param, 17 slots, 3 upvalues, 12 locals, 20 constants, 0 functions
+	1	[153]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[153]	GETFIELD 	1 1 1	; "Logger"
+	3	[153]	GETFIELD 	1 1 2	; "Log"
+	4	[153]	LOADK    	2 3	; "VersionUpdate:Stage_BasePakStageStart"
+	5	[153]	CALL     	1 2 1	; 1 in 0 out
+	6	[154]	SETFIELD 	0 4 5k	; "LastFailureReason" nil
+	7	[155]	SELF     	1 0 6k	; "HasWork"
+	8	[155]	CALL     	1 2 2	; 1 in 1 out
+	9	[155]	TEST     	1 1
+	10	[155]	JMP      	2	; to 13
+	11	[156]	GETTABUP 	1 1 7	; Stage "RestartGate"
+	12	[156]	RETURN   	1 2 0	; 1 out
+	13	[158]	NEWTABLE 	1 0 0	; 0
+	14	[158]	EXTRAARG 	0
+	15	[159]	GETTABUP 	2 0 8	; _ENV "ipairs"
+	16	[159]	GETFIELD 	3 0 9	; "PakInfos"
+	17	[159]	CALL     	2 2 5	; 1 in 4 out
+	18	[159]	TFORPREP 	2 28	; to 47
+	19	[160]	GETFIELD 	8 7 10	; "filename"
+	20	[162]	GETUPVAL 	9 2	; ValidateMetadata
+	21	[162]	MOVE     	10 8
+	22	[162]	GETFIELD 	11 7 11	; "size"
+	23	[162]	GETFIELD 	12 7 12	; "fullMD5"
+	24	[162]	CALL     	9 4 3	; 3 in 2 out
+	25	[163]	TEST     	9 1
+	26	[163]	JMP      	6	; to 33
+	27	[164]	SELF     	11 0 13k	; "LogStageFailure"
+	28	[164]	MOVE     	13 8
+	29	[164]	MOVE     	14 10
+	30	[164]	CALL     	11 4 1	; 3 in 0 out
+	31	[165]	GETTABUP 	11 1 7	; Stage "RestartGate"
+	32	[165]	RETURN   	11 2 0	; 1 out
+	33	[167]	SELF     	11 8 14k	; "lower"
+	34	[167]	CALL     	11 2 2	; 1 in 1 out
+	35	[168]	GETTABLE 	12 1 11
+	36	[168]	TEST     	12 0
+	37	[168]	JMP      	8	; to 46
+	38	[169]	SELF     	12 0 13k	; "LogStageFailure"
+	39	[169]	MOVE     	14 8
+	40	[169]	LOADK    	15 15	; "metadata-invalid: duplicate base filename "
+	41	[169]	MOVE     	16 8
+	42	[169]	CONCAT   	15 2
+	43	[169]	CALL     	12 4 1	; 3 in 0 out
+	44	[170]	GETTABUP 	12 1 7	; Stage "RestartGate"
+	45	[170]	RETURN   	12 2 0	; 1 out
+	46	[172]	SETTABLE 	1 11 16k	; true
+	47	[159]	TFORCALL 	2 2
+	48	[159]	TFORLOOP 	2 30	; to 19
+	49	[173]	CLOSE    	2
+	50	[174]	SELF     	2 0 17k	; "IsCurrent"
+	51	[174]	CALL     	2 2 2	; 1 in 1 out
+	52	[174]	TEST     	2 0
+	53	[174]	JMP      	7	; to 61
+	54	[175]	GETTABUP 	2 0 0	; _ENV "_SP"
+	55	[175]	GETFIELD 	2 2 1	; "Logger"
+	56	[175]	GETFIELD 	2 2 2	; "Log"
+	57	[175]	LOADK    	3 18	; "VersionUpdate:BasePakStage already current, skip staging"
+	58	[175]	CALL     	2 2 1	; 1 in 0 out
+	59	[176]	GETTABUP 	2 1 7	; Stage "RestartGate"
+	60	[176]	RETURN   	2 2 0	; 1 out
+	61	[178]	GETTABUP 	2 1 19	; Stage "BasePakStaging"
+	62	[178]	RETURN   	2 2 0	; 1 out
+	63	[179]	RETURN   	2 1 0	; 0 out
+constants (20) for 000001a7c536b1d0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"VersionUpdate:Stage_BasePakStageStart"
+	4	S	"LastFailureReason"
+	5	N	nil
+	6	S	"HasWork"
+	7	S	"RestartGate"
+	8	S	"ipairs"
+	9	S	"PakInfos"
+	10	S	"filename"
+	11	S	"size"
+	12	S	"fullMD5"
+	13	S	"LogStageFailure"
+	14	S	"lower"
+	15	S	"metadata-invalid: duplicate base filename "
+	16	B	true
+	17	S	"IsCurrent"
+	18	S	"VersionUpdate:BasePakStage already current, skip staging"
+	19	S	"BasePakStaging"
+locals (12) for 000001a7c536b1d0:
+	0	self	1	64
+	1	fileNames	15	64
+	2	(for state)	18	49
+	3	(for state)	18	49
+	4	(for state)	18	49
+	5	(for state)	18	49
+	6	_	19	47
+	7	pakInfo	19	47
+	8	fileName	20	47
+	9	valid	25	47
+	10	reason	25	47
+	11	nameKey	35	47
+upvalues (3) for 000001a7c536b1d0:
+	0	_ENV	0	0
+	1	Stage	1	1
+	2	ValidateMetadata	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:181,218> (97 instructions at 000001a7c536b260)
+2 params, 19 slots, 3 upvalues, 16 locals, 31 constants, 1 function
+	1	[182]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[182]	GETFIELD 	2 2 1	; "Logger"
+	3	[182]	GETFIELD 	2 2 2	; "Log"
+	4	[182]	LOADK    	3 3	; "VersionUpdate:Stage_BasePakStaging"
+	5	[182]	CALL     	2 2 1	; 1 in 0 out
+	6	[183]	SETFIELD 	0 4 5k	; "LastFailureReason" nil
+	7	[184]	GETTABUP 	2 0 6	; _ENV "UE"
+	8	[184]	GETFIELD 	2 2 7	; "UVersionUpdateExt"
+	9	[184]	GETFIELD 	2 2 8	; "Get"
+	10	[184]	CALL     	2 1 2	; 0 in 1 out
+	11	[185]	GETTABUP 	3 0 9	; _ENV "table"
+	12	[185]	GETFIELD 	3 3 10	; "sort"
+	13	[185]	GETFIELD 	4 0 11	; "PakInfos"
+	14	[187]	CLOSURE  	5 0	; 000001a7c536b2f0
+	15	[185]	CALL     	3 3 1	; 2 in 0 out
+	16	[189]	NEWTABLE 	3 0 0	; 0
+	17	[189]	EXTRAARG 	0
+	18	[190]	NEWTABLE 	4 0 0	; 0
+	19	[190]	EXTRAARG 	0
+	20	[191]	NEWTABLE 	5 0 0	; 0
+	21	[191]	EXTRAARG 	0
+	22	[192]	NEWTABLE 	6 0 0	; 0
+	23	[192]	EXTRAARG 	0
+	24	[194]	GETTABUP 	7 0 12	; _ENV "ipairs"
+	25	[194]	GETFIELD 	8 0 11	; "PakInfos"
+	26	[194]	CALL     	7 2 5	; 1 in 4 out
+	27	[194]	TFORPREP 	7 36	; to 64
+	28	[195]	GETFIELD 	13 12 13	; "isValid"
+	29	[195]	TEST     	13 1
+	30	[195]	JMP      	11	; to 42
+	31	[196]	SELF     	13 0 14k	; "LogStageFailure"
+	32	[196]	GETFIELD 	15 12 15	; "filename"
+	33	[196]	LOADK    	16 16	; "source-unverified: "
+	34	[196]	GETTABUP 	17 0 17	; _ENV "tostring"
+	35	[196]	GETFIELD 	18 12 18	; "localPath"
+	36	[196]	CALL     	17 2 2	; 1 in 1 out
+	37	[196]	CONCAT   	16 2
+	38	[196]	CALL     	13 4 1	; 3 in 0 out
+	39	[197]	GETTABUP 	13 1 19	; Stage "RestartGate"
+	40	[197]	LOADNIL  	14 0	; 1 out
+	41	[197]	RETURN   	13 3 0	; 2 out
+	42	[199]	GETTABUP 	13 0 9	; _ENV "table"
+	43	[199]	GETFIELD 	13 13 20	; "insert"
+	44	[199]	MOVE     	14 3
+	45	[199]	GETFIELD 	15 12 18	; "localPath"
+	46	[199]	CALL     	13 3 1	; 2 in 0 out
+	47	[200]	GETTABUP 	13 0 9	; _ENV "table"
+	48	[200]	GETFIELD 	13 13 20	; "insert"
+	49	[200]	MOVE     	14 4
+	50	[200]	GETFIELD 	15 12 15	; "filename"
+	51	[200]	CALL     	13 3 1	; 2 in 0 out
+	52	[201]	GETTABUP 	13 0 9	; _ENV "table"
+	53	[201]	GETFIELD 	13 13 20	; "insert"
+	54	[201]	MOVE     	14 5
+	55	[201]	GETTABUP 	15 0 21	; _ENV "tonumber"
+	56	[201]	GETFIELD 	16 12 22	; "size"
+	57	[201]	CALL     	15 2 0	; 1 in all out
+	58	[201]	CALL     	13 0 1	; all in 0 out
+	59	[202]	GETTABUP 	13 0 9	; _ENV "table"
+	60	[202]	GETFIELD 	13 13 20	; "insert"
+	61	[202]	MOVE     	14 6
+	62	[202]	GETFIELD 	15 12 23	; "fullMD5"
+	63	[202]	CALL     	13 3 1	; 2 in 0 out
+	64	[194]	TFORCALL 	7 2
+	65	[194]	TFORLOOP 	7 38	; to 28
+	66	[203]	CLOSE    	7
+	67	[205]	SELF     	7 0 24k	; "BuildPSOFileLists"
+	68	[205]	CALL     	7 2 3	; 1 in 2 out
+	69	[206]	SELF     	9 2 25k	; "StageBasePakBatch"
+	70	[207]	MOVE     	11 3
+	71	[207]	MOVE     	12 4
+	72	[207]	MOVE     	13 5
+	73	[207]	MOVE     	14 6
+	74	[208]	MOVE     	15 1
+	75	[208]	MOVE     	16 7
+	76	[208]	MOVE     	17 8
+	77	[206]	CALL     	9 9 2	; 8 in 1 out
+	78	[208]	TEST     	9 1
+	79	[208]	JMP      	14	; to 94
+	80	[209]	SELF     	9 2 26k	; "GetBasePakStagingError"
+	81	[209]	CALL     	9 2 2	; 1 in 1 out
+	82	[210]	TEST     	9 0
+	83	[210]	JMP      	2	; to 86
+	84	[210]	EQK      	9 27 0	; ""
+	85	[210]	JMP      	1	; to 87
+	86	[211]	LOADK    	9 28	; "staging-failed: no native error detail"
+	87	[213]	SELF     	10 0 14k	; "LogStageFailure"
+	88	[213]	LOADK    	12 29	; "<batch>"
+	89	[213]	MOVE     	13 9
+	90	[213]	CALL     	10 4 1	; 3 in 0 out
+	91	[214]	GETTABUP 	10 1 19	; Stage "RestartGate"
+	92	[214]	LOADNIL  	11 0	; 1 out
+	93	[214]	RETURN   	10 3 0	; 2 out
+	94	[217]	GETTABUP 	9 1 19	; Stage "RestartGate"
+	95	[217]	GETTABUP 	10 2 30	; RestartReason "BasePak"
+	96	[217]	RETURN   	9 3 0	; 2 out
+	97	[218]	RETURN   	9 1 0	; 0 out
+constants (31) for 000001a7c536b260:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"VersionUpdate:Stage_BasePakStaging"
+	4	S	"LastFailureReason"
+	5	N	nil
+	6	S	"UE"
+	7	S	"UVersionUpdateExt"
+	8	S	"Get"
+	9	S	"table"
+	10	S	"sort"
+	11	S	"PakInfos"
+	12	S	"ipairs"
+	13	S	"isValid"
+	14	S	"LogStageFailure"
+	15	S	"filename"
+	16	S	"source-unverified: "
+	17	S	"tostring"
+	18	S	"localPath"
+	19	S	"RestartGate"
+	20	S	"insert"
+	21	S	"tonumber"
+	22	S	"size"
+	23	S	"fullMD5"
+	24	S	"BuildPSOFileLists"
+	25	S	"StageBasePakBatch"
+	26	S	"GetBasePakStagingError"
+	27	S	""
+	28	S	"staging-failed: no native error detail"
+	29	S	"<batch>"
+	30	S	"BasePak"
+locals (16) for 000001a7c536b260:
+	0	self	1	98
+	1	targetVersion	1	98
+	2	versionExt	11	98
+	3	sourcePaths	18	98
+	4	fileNames	20	98
+	5	expectedSizes	22	98
+	6	fullMD5s	24	98
+	7	(for state)	27	66
+	8	(for state)	27	66
+	9	(for state)	27	66
+	10	(for state)	27	66
+	11	_	28	64
+	12	pakInfo	28	64
+	13	psoFileNames	69	98
+	14	psoFileMD5s	69	98
+	15	reason	82	94
+upvalues (3) for 000001a7c536b260:
+	0	_ENV	0	0
+	1	Stage	1	1
+	2	RestartReason	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\ModuleSystem\lt_BasePakUpdater.lua:185,187> (12 instructions at 000001a7c536b2f0)
+2 params, 5 slots, 1 upvalue, 2 locals, 2 constants, 0 functions
+	1	[186]	GETTABUP 	2 0 0	; _ENV "tostring"
+	2	[186]	GETFIELD 	3 0 1	; "filename"
+	3	[186]	CALL     	2 2 2	; 1 in 1 out
+	4	[186]	GETTABUP 	3 0 0	; _ENV "tostring"
+	5	[186]	GETFIELD 	4 1 1	; "filename"
+	6	[186]	CALL     	3 2 2	; 1 in 1 out
+	7	[186]	LT       	2 3 1
+	8	[186]	JMP      	1	; to 10
+	9	[186]	LFALSESKIP	2
+	10	[186]	LOADTRUE 	2
+	11	[186]	RETURN1  	2
+	12	[187]	RETURN0  	
+constants (2) for 000001a7c536b2f0:
+	0	S	"tostring"
+	1	S	"filename"
+locals (2) for 000001a7c536b2f0:
+	0	left	1	13
+	1	right	1	13
+upvalues (1) for 000001a7c536b2f0:
+	0	_ENV	0	0

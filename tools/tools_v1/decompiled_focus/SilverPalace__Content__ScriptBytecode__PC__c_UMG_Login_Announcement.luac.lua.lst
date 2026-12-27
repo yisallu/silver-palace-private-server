@@ -1,0 +1,608 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:0,0> (35 instructions at 0000017ea30b62d0)
+0+ params, 3 slots, 1 upvalue, 1 local, 17 constants, 12 functions
+	1	[1]	VARARGPREP	0
+	2	[4]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[4]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[4]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[4]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[4]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[4]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[4]	CALL     	0 2 2	; 1 in 1 out
+	9	[25]	CLOSURE  	1 0	; 0000017ea30b7840
+	10	[7]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[33]	CLOSURE  	1 1	; 0000017ea30b7b50
+	12	[28]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[46]	CLOSURE  	1 2	; 0000017ea30b7c40
+	14	[35]	SETFIELD 	0 7 1	; "OnShow"
+	15	[54]	CLOSURE  	1 3	; 0000017ea30b7eb0
+	16	[48]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[67]	CLOSURE  	1 4	; 0000017ea30b87c0
+	18	[56]	SETFIELD 	0 9 1	; "OnCoreTick"
+	19	[99]	CLOSURE  	1 5	; 0000017ea30b9120
+	20	[73]	SETFIELD 	0 10 1	; "Open"
+	21	[104]	LOADK    	1 11	; "BindEvent_Btn_AnnouncementConfirm_ButtonClickedEvent"
+	22	[115]	CLOSURE  	2 6	; 0000017ea30b9470
+	23	[104]	SETTABLE 	0 1 2
+	24	[119]	CLOSURE  	1 7	; 0000017ea30b56b0
+	25	[117]	SETFIELD 	0 12 1	; "BindEvent_Btn_refuse_ButtonClickedEvent"
+	26	[136]	CLOSURE  	1 8	; 0000017ea30b5740
+	27	[121]	SETFIELD 	0 13 1	; "Btn_refuse_OnButtonClicked"
+	28	[141]	CLOSURE  	1 9	; 0000017ea30be9e0
+	29	[139]	SETFIELD 	0 14 1	; "OnClickedReadAgreement"
+	30	[146]	CLOSURE  	1 10	; 0000017ea30be320
+	31	[143]	SETFIELD 	0 15 1	; "OnClickedRefuseAgreement"
+	32	[163]	CLOSURE  	1 11	; 0000017ea30be290
+	33	[152]	SETFIELD 	0 16 1	; "GetDisclaimerContentId"
+	34	[167]	RETURN   	0 2 1	; 1 out
+	35	[167]	RETURN   	1 1 1	; 0 out
+constants (17) for 0000017ea30b62d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"OnCoreTick"
+	10	S	"Open"
+	11	S	"BindEvent_Btn_AnnouncementConfirm_ButtonClickedEvent"
+	12	S	"BindEvent_Btn_refuse_ButtonClickedEvent"
+	13	S	"Btn_refuse_OnButtonClicked"
+	14	S	"OnClickedReadAgreement"
+	15	S	"OnClickedRefuseAgreement"
+	16	S	"GetDisclaimerContentId"
+locals (1) for 0000017ea30b62d0:
+	0	c_UMG_Login_Announcement	9	36
+upvalues (1) for 0000017ea30b62d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:7,25> (55 instructions at 0000017ea30b7840)
+1 param, 4 slots, 1 upvalue, 1 local, 24 constants, 0 functions
+	1	[8]	NEWTABLE 	1 4 0	; 0
+	2	[8]	EXTRAARG 	0
+	3	[9]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[9]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[9]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[9]	GETFIELD 	2 2 5	; "FText"
+	7	[9]	SETFIELD 	1 1 2	; "AnnouncementTitle"
+	8	[10]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[10]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[10]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[10]	GETFIELD 	2 2 5	; "FText"
+	12	[10]	SETFIELD 	1 6 2	; "AnnouncementContent"
+	13	[11]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[11]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[11]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	16	[11]	GETFIELD 	2 2 8	; "uint8"
+	17	[11]	SETFIELD 	1 7 2	; "Btn_refuse_Visibility"
+	18	[12]	GETTABUP 	2 0 2	; _ENV "_SP"
+	19	[12]	GETFIELD 	2 2 3	; "CommonDefine"
+	20	[12]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	21	[12]	GETFIELD 	2 2 5	; "FText"
+	22	[12]	SETFIELD 	1 9 2	; "Btn_refuse_Text_Info_Text"
+	23	[13]	GETTABUP 	2 0 2	; _ENV "_SP"
+	24	[13]	GETFIELD 	2 2 3	; "CommonDefine"
+	25	[13]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	26	[13]	GETFIELD 	2 2 8	; "uint8"
+	27	[13]	SETFIELD 	1 10 2	; "Btn_AnnouncementConfirm_Visibility"
+	28	[14]	GETTABUP 	2 0 2	; _ENV "_SP"
+	29	[14]	GETFIELD 	2 2 3	; "CommonDefine"
+	30	[14]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	31	[14]	GETFIELD 	2 2 5	; "FText"
+	32	[14]	SETFIELD 	1 11 2	; "Btn_AnnouncementConfirm_Text_Info_Text"
+	33	[15]	GETTABUP 	2 0 2	; _ENV "_SP"
+	34	[15]	GETFIELD 	2 2 3	; "CommonDefine"
+	35	[15]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	36	[15]	GETFIELD 	2 2 5	; "FText"
+	37	[15]	SETFIELD 	1 12 2	; "Btn_refuse_Key_Console_WBPText"
+	38	[16]	LOADK    	2 13	; "Btn_AnnouncementConfirm_Key_Console_WBPText"
+	39	[16]	GETTABUP 	3 0 2	; _ENV "_SP"
+	40	[16]	GETFIELD 	3 3 3	; "CommonDefine"
+	41	[16]	GETFIELD 	3 3 4	; "WidgetLuaBindingType"
+	42	[16]	GETFIELD 	3 3 5	; "FText"
+	43	[16]	SETTABLE 	1 2 3
+	44	[17]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	45	[19]	SETFIELD 	0 14 15k	; "bCoreTick" false
+	46	[20]	SETFIELD 	0 16 15k	; "bAnnouncementTickBound" false
+	47	[22]	SELF     	1 0 18k	; "GetSubModuleSystem"
+	48	[22]	LOADK    	3 19	; "VersionUpdate"
+	49	[22]	CALL     	1 3 2	; 2 in 1 out
+	50	[22]	SETFIELD 	0 17 1	; "VersionUpdateSystem"
+	51	[24]	GETFIELD 	1 0 21	; "ParentSubModule"
+	52	[24]	GETFIELD 	1 1 22	; "SubSystems"
+	53	[24]	GETFIELD 	1 1 23	; "StartUpDev"
+	54	[24]	SETFIELD 	0 20 1	; "SysStartUpDev"
+	55	[25]	RETURN0  	
+constants (24) for 0000017ea30b7840:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"AnnouncementTitle"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"FText"
+	6	S	"AnnouncementContent"
+	7	S	"Btn_refuse_Visibility"
+	8	S	"uint8"
+	9	S	"Btn_refuse_Text_Info_Text"
+	10	S	"Btn_AnnouncementConfirm_Visibility"
+	11	S	"Btn_AnnouncementConfirm_Text_Info_Text"
+	12	S	"Btn_refuse_Key_Console_WBPText"
+	13	S	"Btn_AnnouncementConfirm_Key_Console_WBPText"
+	14	S	"bCoreTick"
+	15	B	false
+	16	S	"bAnnouncementTickBound"
+	17	S	"VersionUpdateSystem"
+	18	S	"GetSubModuleSystem"
+	19	S	"VersionUpdate"
+	20	S	"SysStartUpDev"
+	21	S	"ParentSubModule"
+	22	S	"SubSystems"
+	23	S	"StartUpDev"
+locals (1) for 0000017ea30b7840:
+	0	self	1	56
+upvalues (1) for 0000017ea30b7840:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:28,33> (16 instructions at 0000017ea30b7b50)
+1 param, 3 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[29]	GETFIELD 	1 0 0	; "bAnnouncementTickBound"
+	2	[29]	TEST     	1 0
+	3	[29]	JMP      	12	; to 16
+	4	[29]	GETFIELD 	1 0 1	; "SysStartUpDev"
+	5	[29]	TEST     	1 0
+	6	[29]	JMP      	9	; to 16
+	7	[29]	GETFIELD 	1 0 1	; "SysStartUpDev"
+	8	[29]	GETFIELD 	1 1 2	; "OnAnnouncementTick"
+	9	[29]	TEST     	1 0
+	10	[29]	JMP      	5	; to 16
+	11	[30]	GETFIELD 	1 0 1	; "SysStartUpDev"
+	12	[30]	GETFIELD 	1 1 2	; "OnAnnouncementTick"
+	13	[30]	SELF     	1 1 3k	; "UnBind"
+	14	[30]	CALL     	1 2 1	; 1 in 0 out
+	15	[31]	SETFIELD 	0 0 4k	; "bAnnouncementTickBound" false
+	16	[33]	RETURN0  	
+constants (5) for 0000017ea30b7b50:
+	0	S	"bAnnouncementTickBound"
+	1	S	"SysStartUpDev"
+	2	S	"OnAnnouncementTick"
+	3	S	"UnBind"
+	4	B	false
+locals (1) for 0000017ea30b7b50:
+	0	self	1	17
+upvalues (0) for 0000017ea30b7b50:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:35,46> (38 instructions at 0000017ea30b7c40)
+1 param, 5 slots, 1 upvalue, 1 local, 19 constants, 0 functions
+	1	[36]	GETFIELD 	1 0 0	; "bAnnouncementTickBound"
+	2	[36]	TEST     	1 1
+	3	[36]	JMP      	14	; to 18
+	4	[36]	GETFIELD 	1 0 1	; "SysStartUpDev"
+	5	[36]	TEST     	1 0
+	6	[36]	JMP      	11	; to 18
+	7	[36]	GETFIELD 	1 0 1	; "SysStartUpDev"
+	8	[36]	GETFIELD 	1 1 2	; "OnAnnouncementTick"
+	9	[36]	TEST     	1 0
+	10	[36]	JMP      	7	; to 18
+	11	[37]	GETFIELD 	1 0 1	; "SysStartUpDev"
+	12	[37]	GETFIELD 	1 1 2	; "OnAnnouncementTick"
+	13	[37]	SELF     	1 1 3k	; "Bind"
+	14	[37]	MOVE     	3 0
+	15	[37]	GETFIELD 	4 0 4	; "OnCoreTick"
+	16	[37]	CALL     	1 4 1	; 3 in 0 out
+	17	[38]	SETFIELD 	0 0 5k	; "bAnnouncementTickBound" true
+	18	[43]	SELF     	1 0 6k	; "SetWidgetLuaBindingLocalizedText"
+	19	[43]	LOADK    	3 7	; "Btn_AnnouncementConfirm_Text_Info_Text"
+	20	[43]	LOADK    	4 8	; 1010000021
+	21	[43]	CALL     	1 4 1	; 3 in 0 out
+	22	[44]	SELF     	1 0 6k	; "SetWidgetLuaBindingLocalizedText"
+	23	[44]	LOADK    	3 9	; "Btn_refuse_Text_Info_Text"
+	24	[44]	LOADK    	4 10	; 1010000020
+	25	[44]	CALL     	1 4 1	; 3 in 0 out
+	26	[45]	GETTABUP 	1 0 11	; _ENV "_SP"
+	27	[45]	GETFIELD 	1 1 12	; "TrackSystem"
+	28	[45]	SELF     	1 1 13k	; "ActiveCommonTrack"
+	29	[45]	GETTABUP 	3 0 11	; _ENV "_SP"
+	30	[45]	GETFIELD 	3 3 12	; "TrackSystem"
+	31	[45]	GETFIELD 	3 3 14	; "Config"
+	32	[45]	GETFIELD 	3 3 15	; "Event_ID"
+	33	[45]	GETFIELD 	3 3 16	; "Device_Auth"
+	34	[45]	NEWTABLE 	4 1 0	; 0
+	35	[45]	EXTRAARG 	0
+	36	[45]	SETFIELD 	4 17 18k	; "auth_step" 0
+	37	[45]	CALL     	1 4 1	; 3 in 0 out
+	38	[46]	RETURN0  	
+constants (19) for 0000017ea30b7c40:
+	0	S	"bAnnouncementTickBound"
+	1	S	"SysStartUpDev"
+	2	S	"OnAnnouncementTick"
+	3	S	"Bind"
+	4	S	"OnCoreTick"
+	5	B	true
+	6	S	"SetWidgetLuaBindingLocalizedText"
+	7	S	"Btn_AnnouncementConfirm_Text_Info_Text"
+	8	I	1010000021
+	9	S	"Btn_refuse_Text_Info_Text"
+	10	I	1010000020
+	11	S	"_SP"
+	12	S	"TrackSystem"
+	13	S	"ActiveCommonTrack"
+	14	S	"Config"
+	15	S	"Event_ID"
+	16	S	"Device_Auth"
+	17	S	"auth_step"
+	18	I	0
+locals (1) for 0000017ea30b7c40:
+	0	self	1	39
+upvalues (1) for 0000017ea30b7c40:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:48,54> (8 instructions at 0000017ea30b7eb0)
+1 param, 3 slots, 0 upvalues, 1 local, 6 constants, 0 functions
+	1	[50]	GETFIELD 	1 0 0	; "CurPopupName"
+	2	[50]	EQK      	1 1 0	; "Disclaimer"
+	3	[50]	JMP      	4	; to 8
+	4	[51]	GETFIELD 	1 0 2	; "SysStartUpDev"
+	5	[51]	SELF     	1 1 3k	; "OnAnnouncementHidden"
+	6	[51]	CALL     	1 2 1	; 1 in 0 out
+	7	[52]	SETFIELD 	0 4 5k	; "bCoreTick" false
+	8	[54]	RETURN0  	
+constants (6) for 0000017ea30b7eb0:
+	0	S	"CurPopupName"
+	1	S	"Disclaimer"
+	2	S	"SysStartUpDev"
+	3	S	"OnAnnouncementHidden"
+	4	S	"bCoreTick"
+	5	B	false
+locals (1) for 0000017ea30b7eb0:
+	0	self	1	9
+upvalues (0) for 0000017ea30b7eb0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:56,67> (21 instructions at 0000017ea30b87c0)
+2 params, 7 slots, 1 upvalue, 4 locals, 11 constants, 0 functions
+	1	[57]	GETFIELD 	2 0 0	; "bCoreTick"
+	2	[57]	TEST     	2 1
+	3	[57]	JMP      	1	; to 5
+	4	[58]	RETURN0  	
+	5	[61]	GETFIELD 	2 0 1	; "WidgetBP"
+	6	[61]	GETFIELD 	2 2 2	; "Btn_AnnouncementConfirm"
+	7	[62]	GETFIELD 	3 0 1	; "WidgetBP"
+	8	[62]	GETFIELD 	3 3 3	; "ScrollBox_Content"
+	9	[63]	SELF     	4 3 4k	; "GetScrollOffset"
+	10	[63]	CALL     	4 2 2	; 1 in 1 out
+	11	[63]	SELF     	5 3 5k	; "GetScrollOffsetOfEnd"
+	12	[63]	CALL     	5 2 2	; 1 in 1 out
+	13	[63]	LE       	5 4 0
+	14	[63]	JMP      	6	; to 21
+	15	[64]	SELF     	4 2 6k	; "SetVisibility"
+	16	[64]	GETTABUP 	6 0 7	; _ENV "UE"
+	17	[64]	GETFIELD 	6 6 8	; "ESlateVisibility"
+	18	[64]	GETFIELD 	6 6 9	; "Visible"
+	19	[64]	CALL     	4 3 1	; 2 in 0 out
+	20	[65]	SETFIELD 	0 0 10k	; "bCoreTick" false
+	21	[67]	RETURN0  	
+constants (11) for 0000017ea30b87c0:
+	0	S	"bCoreTick"
+	1	S	"WidgetBP"
+	2	S	"Btn_AnnouncementConfirm"
+	3	S	"ScrollBox_Content"
+	4	S	"GetScrollOffset"
+	5	S	"GetScrollOffsetOfEnd"
+	6	S	"SetVisibility"
+	7	S	"UE"
+	8	S	"ESlateVisibility"
+	9	S	"Visible"
+	10	B	false
+locals (4) for 0000017ea30b87c0:
+	0	self	1	22
+	1	DeltaTime	1	22
+	2	button	7	22
+	3	scrollBox	9	22
+upvalues (1) for 0000017ea30b87c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:73,99> (63 instructions at 0000017ea30b9120)
+2 params, 7 slots, 1 upvalue, 3 locals, 26 constants, 0 functions
+	1	[74]	TEST     	1 1
+	2	[74]	JMP      	1	; to 4
+	3	[75]	RETURN0  	
+	4	[78]	SETFIELD 	0 0 1	; "CurPopupName"
+	5	[80]	EQK      	1 1 0	; "Disclaimer"
+	6	[80]	JMP      	27	; to 34
+	7	[81]	SELF     	2 0 2k	; "SetWidgetLuaBindingLocalizedText"
+	8	[81]	LOADK    	4 3	; "AnnouncementTitle"
+	9	[81]	LOADK    	5 4	; 1010000024
+	10	[81]	CALL     	2 4 1	; 3 in 0 out
+	11	[82]	SELF     	2 0 5k	; "GetDisclaimerContentId"
+	12	[82]	CALL     	2 2 2	; 1 in 1 out
+	13	[83]	SELF     	3 0 2k	; "SetWidgetLuaBindingLocalizedText"
+	14	[83]	LOADK    	5 6	; "AnnouncementContent"
+	15	[83]	MOVE     	6 2
+	16	[83]	CALL     	3 4 1	; 3 in 0 out
+	17	[84]	SELF     	3 0 7k	; "SetWidgetLuaBindingValue"
+	18	[84]	LOADK    	5 8	; "Btn_refuse_Visibility"
+	19	[84]	GETTABUP 	6 0 9	; _ENV "UE"
+	20	[84]	GETFIELD 	6 6 10	; "ESlateVisibility"
+	21	[84]	GETFIELD 	6 6 11	; "Visible"
+	22	[84]	CALL     	3 4 1	; 3 in 0 out
+	23	[85]	SELF     	3 0 7k	; "SetWidgetLuaBindingValue"
+	24	[85]	LOADK    	5 12	; "Btn_AnnouncementConfirm_Visibility"
+	25	[85]	GETTABUP 	6 0 9	; _ENV "UE"
+	26	[85]	GETFIELD 	6 6 10	; "ESlateVisibility"
+	27	[85]	GETFIELD 	6 6 13	; "Hidden"
+	28	[85]	CALL     	3 4 1	; 3 in 0 out
+	29	[86]	GETFIELD 	3 0 14	; "SysStartUpDev"
+	30	[86]	SELF     	3 3 15k	; "OnAnnouncementVisible"
+	31	[86]	CALL     	3 2 1	; 1 in 0 out
+	32	[87]	SETFIELD 	0 16 17k	; "bCoreTick" true
+	33	[87]	JMP      	25	; to 59
+	34	[88]	EQK      	1 18 0	; "LimitAge"
+	35	[88]	JMP      	22	; to 58
+	36	[89]	SELF     	2 0 2k	; "SetWidgetLuaBindingLocalizedText"
+	37	[89]	LOADK    	4 3	; "AnnouncementTitle"
+	38	[89]	LOADK    	5 19	; 1010000074
+	39	[89]	CALL     	2 4 1	; 3 in 0 out
+	40	[90]	SELF     	2 0 2k	; "SetWidgetLuaBindingLocalizedText"
+	41	[90]	LOADK    	4 6	; "AnnouncementContent"
+	42	[90]	LOADK    	5 20	; 1010000075
+	43	[90]	CALL     	2 4 1	; 3 in 0 out
+	44	[91]	SELF     	2 0 7k	; "SetWidgetLuaBindingValue"
+	45	[91]	LOADK    	4 8	; "Btn_refuse_Visibility"
+	46	[91]	GETTABUP 	5 0 9	; _ENV "UE"
+	47	[91]	GETFIELD 	5 5 10	; "ESlateVisibility"
+	48	[91]	GETFIELD 	5 5 21	; "Collapsed"
+	49	[91]	CALL     	2 4 1	; 3 in 0 out
+	50	[92]	SELF     	2 0 7k	; "SetWidgetLuaBindingValue"
+	51	[92]	LOADK    	4 12	; "Btn_AnnouncementConfirm_Visibility"
+	52	[92]	GETTABUP 	5 0 9	; _ENV "UE"
+	53	[92]	GETFIELD 	5 5 10	; "ESlateVisibility"
+	54	[92]	GETFIELD 	5 5 11	; "Visible"
+	55	[92]	CALL     	2 4 1	; 3 in 0 out
+	56	[93]	SETFIELD 	0 16 22k	; "bCoreTick" false
+	57	[93]	JMP      	1	; to 59
+	58	[95]	RETURN0  	
+	59	[98]	GETFIELD 	2 0 23	; "ViewModel"
+	60	[98]	SELF     	2 2 24k	; "OpenWidget"
+	61	[98]	GETFIELD 	4 0 25	; "WidgetName"
+	62	[98]	CALL     	2 3 1	; 2 in 0 out
+	63	[99]	RETURN0  	
+constants (26) for 0000017ea30b9120:
+	0	S	"CurPopupName"
+	1	S	"Disclaimer"
+	2	S	"SetWidgetLuaBindingLocalizedText"
+	3	S	"AnnouncementTitle"
+	4	I	1010000024
+	5	S	"GetDisclaimerContentId"
+	6	S	"AnnouncementContent"
+	7	S	"SetWidgetLuaBindingValue"
+	8	S	"Btn_refuse_Visibility"
+	9	S	"UE"
+	10	S	"ESlateVisibility"
+	11	S	"Visible"
+	12	S	"Btn_AnnouncementConfirm_Visibility"
+	13	S	"Hidden"
+	14	S	"SysStartUpDev"
+	15	S	"OnAnnouncementVisible"
+	16	S	"bCoreTick"
+	17	B	true
+	18	S	"LimitAge"
+	19	I	1010000074
+	20	I	1010000075
+	21	S	"Collapsed"
+	22	B	false
+	23	S	"ViewModel"
+	24	S	"OpenWidget"
+	25	S	"WidgetName"
+locals (3) for 0000017ea30b9120:
+	0	self	1	64
+	1	PopupName	1	64
+	2	locId	13	33
+upvalues (1) for 0000017ea30b9120:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:104,115> (38 instructions at 0000017ea30b9470)
+1 param, 7 slots, 1 upvalue, 1 local, 17 constants, 0 functions
+	1	[105]	GETFIELD 	1 0 0	; "CurPopupName"
+	2	[105]	EQK      	1 1 0	; "LimitAge"
+	3	[105]	JMP      	5	; to 9
+	4	[106]	GETFIELD 	1 0 2	; "ViewModel"
+	5	[106]	SELF     	1 1 3k	; "CloseWidget"
+	6	[106]	GETFIELD 	3 0 4	; "WidgetName"
+	7	[106]	CALL     	1 3 1	; 2 in 0 out
+	8	[106]	JMP      	29	; to 38
+	9	[107]	GETFIELD 	1 0 0	; "CurPopupName"
+	10	[107]	EQK      	1 5 0	; "Disclaimer"
+	11	[107]	JMP      	26	; to 38
+	12	[108]	GETTABUP 	1 0 6	; _ENV "_SP"
+	13	[108]	GETFIELD 	1 1 7	; "TrackSystem"
+	14	[108]	SELF     	1 1 8k	; "ProcessPrivacy"
+	15	[108]	LOADTRUE 	3
+	16	[108]	CALL     	1 3 1	; 2 in 0 out
+	17	[109]	GETFIELD 	1 0 2	; "ViewModel"
+	18	[109]	SELF     	1 1 3k	; "CloseWidget"
+	19	[109]	GETFIELD 	3 0 4	; "WidgetName"
+	20	[109]	CALL     	1 3 1	; 2 in 0 out
+	21	[110]	GETTABUP 	1 0 6	; _ENV "_SP"
+	22	[110]	GETFIELD 	1 1 9	; "LocalCacheManager"
+	23	[110]	SELF     	1 1 10k	; "SaveCommonSetting"
+	24	[110]	LOADI    	3 1
+	25	[110]	GETTABUP 	4 0 6	; _ENV "_SP"
+	26	[110]	GETFIELD 	4 4 9	; "LocalCacheManager"
+	27	[110]	GETFIELD 	4 4 11	; "SystemType"
+	28	[110]	GETFIELD 	4 4 12	; "Login"
+	29	[110]	LOADK    	5 13	; "DisclaimerAgree"
+	30	[110]	LOADK    	6 14	; "true"
+	31	[110]	CALL     	1 6 1	; 5 in 0 out
+	32	[111]	GETFIELD 	1 0 15	; "VersionUpdateSystem"
+	33	[111]	TEST     	1 0
+	34	[111]	JMP      	3	; to 38
+	35	[112]	GETFIELD 	1 0 15	; "VersionUpdateSystem"
+	36	[112]	SELF     	1 1 16k	; "ContinueLogin"
+	37	[112]	CALL     	1 2 1	; 1 in 0 out
+	38	[115]	RETURN0  	
+constants (17) for 0000017ea30b9470:
+	0	S	"CurPopupName"
+	1	S	"LimitAge"
+	2	S	"ViewModel"
+	3	S	"CloseWidget"
+	4	S	"WidgetName"
+	5	S	"Disclaimer"
+	6	S	"_SP"
+	7	S	"TrackSystem"
+	8	S	"ProcessPrivacy"
+	9	S	"LocalCacheManager"
+	10	S	"SaveCommonSetting"
+	11	S	"SystemType"
+	12	S	"Login"
+	13	S	"DisclaimerAgree"
+	14	S	"true"
+	15	S	"VersionUpdateSystem"
+	16	S	"ContinueLogin"
+locals (1) for 0000017ea30b9470:
+	0	self	1	39
+upvalues (1) for 0000017ea30b9470:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:117,119> (3 instructions at 0000017ea30b56b0)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[118]	SELF     	1 0 0k	; "Btn_refuse_OnButtonClicked"
+	2	[118]	CALL     	1 2 1	; 1 in 0 out
+	3	[119]	RETURN0  	
+constants (1) for 0000017ea30b56b0:
+	0	S	"Btn_refuse_OnButtonClicked"
+locals (1) for 0000017ea30b56b0:
+	0	self	1	4
+upvalues (0) for 0000017ea30b56b0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:121,136> (46 instructions at 0000017ea30b5740)
+1 param, 6 slots, 1 upvalue, 3 locals, 25 constants, 0 functions
+	1	[122]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[122]	GETFIELD 	1 1 1	; "TrackSystem"
+	3	[122]	SELF     	1 1 2k	; "ProcessPrivacy"
+	4	[122]	LOADFALSE	3
+	5	[122]	CALL     	1 3 1	; 2 in 0 out
+	6	[124]	NEWTABLE 	1 0 0	; 0
+	7	[124]	EXTRAARG 	0
+	8	[125]	GETTABUP 	2 0 0	; _ENV "_SP"
+	9	[125]	GETFIELD 	2 2 4	; "MultiLanguageManager"
+	10	[125]	SELF     	2 2 5k	; "GetLanguageTransData"
+	11	[125]	LOADK    	4 6	; 1010000050
+	12	[125]	CALL     	2 3 2	; 2 in 1 out
+	13	[125]	SETFIELD 	1 3 2	; "title"
+	14	[126]	GETTABUP 	2 0 0	; _ENV "_SP"
+	15	[126]	GETFIELD 	2 2 4	; "MultiLanguageManager"
+	16	[126]	SELF     	2 2 5k	; "GetLanguageTransData"
+	17	[126]	LOADK    	4 7	; 1010000018
+	18	[126]	CALL     	2 3 2	; 2 in 1 out
+	19	[127]	GETTABUP 	3 0 9	; _ENV "string"
+	20	[127]	GETFIELD 	3 3 10	; "format"
+	21	[127]	MOVE     	4 2
+	22	[127]	CALL     	3 2 2	; 1 in 1 out
+	23	[127]	SETFIELD 	1 8 3	; "content"
+	24	[128]	GETFIELD 	3 0 12	; "OnClickedReadAgreement"
+	25	[128]	SETFIELD 	1 11 3	; "confirmCallBack"
+	26	[129]	GETFIELD 	3 0 14	; "OnClickedRefuseAgreement"
+	27	[129]	SETFIELD 	1 13 3	; "cancelCallBack"
+	28	[130]	SETFIELD 	1 15 16k	; "CancelDescId" 1010000016
+	29	[131]	SETFIELD 	1 17 18k	; "ConfirmDescId" 1010000017
+	30	[132]	SETFIELD 	1 19 0	; "luaObject"
+	31	[133]	GETTABUP 	3 0 0	; _ENV "_SP"
+	32	[133]	GETFIELD 	3 3 20	; "ModuleManager"
+	33	[133]	GETFIELD 	3 3 21	; "CurrentModule"
+	34	[133]	GETFIELD 	3 3 22	; "SubModules"
+	35	[133]	GETFIELD 	3 3 23	; "VersionUpdate"
+	36	[133]	TEST     	3 0
+	37	[133]	JMP      	8	; to 46
+	38	[134]	GETTABUP 	3 0 0	; _ENV "_SP"
+	39	[134]	GETFIELD 	3 3 20	; "ModuleManager"
+	40	[134]	GETFIELD 	3 3 21	; "CurrentModule"
+	41	[134]	GETFIELD 	3 3 22	; "SubModules"
+	42	[134]	GETFIELD 	3 3 23	; "VersionUpdate"
+	43	[134]	SELF     	3 3 24k	; "OnOpenDialog"
+	44	[134]	MOVE     	5 1
+	45	[134]	CALL     	3 3 1	; 2 in 0 out
+	46	[136]	RETURN0  	
+constants (25) for 0000017ea30b5740:
+	0	S	"_SP"
+	1	S	"TrackSystem"
+	2	S	"ProcessPrivacy"
+	3	S	"title"
+	4	S	"MultiLanguageManager"
+	5	S	"GetLanguageTransData"
+	6	I	1010000050
+	7	I	1010000018
+	8	S	"content"
+	9	S	"string"
+	10	S	"format"
+	11	S	"confirmCallBack"
+	12	S	"OnClickedReadAgreement"
+	13	S	"cancelCallBack"
+	14	S	"OnClickedRefuseAgreement"
+	15	S	"CancelDescId"
+	16	I	1010000016
+	17	S	"ConfirmDescId"
+	18	I	1010000017
+	19	S	"luaObject"
+	20	S	"ModuleManager"
+	21	S	"CurrentModule"
+	22	S	"SubModules"
+	23	S	"VersionUpdate"
+	24	S	"OnOpenDialog"
+locals (3) for 0000017ea30b5740:
+	0	self	1	47
+	1	args	8	47
+	2	tips	19	47
+upvalues (1) for 0000017ea30b5740:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:139,141> (1 instruction at 0000017ea30be9e0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[141]	RETURN0  	
+constants (0) for 0000017ea30be9e0:
+locals (1) for 0000017ea30be9e0:
+	0	self	1	2
+upvalues (0) for 0000017ea30be9e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:143,146> (5 instructions at 0000017ea30be320)
+1 param, 2 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[145]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[145]	GETFIELD 	1 1 1	; "SPUtil"
+	3	[145]	GETFIELD 	1 1 2	; "ExitGame"
+	4	[145]	CALL     	1 1 1	; 0 in 0 out
+	5	[146]	RETURN0  	
+constants (3) for 0000017ea30be320:
+	0	S	"_SP"
+	1	S	"SPUtil"
+	2	S	"ExitGame"
+locals (1) for 0000017ea30be320:
+	0	self	1	6
+upvalues (1) for 0000017ea30be320:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_VersionUpdate\Controller\c_UMG_Login_Announcement.lua:152,163> (12 instructions at 0000017ea30be290)
+1 param, 3 slots, 1 upvalue, 2 locals, 5 constants, 0 functions
+	1	[153]	LOADK    	1 0	; 1010000036
+	2	[155]	GETTABUP 	2 0 1	; _ENV "_SP"
+	3	[155]	GETFIELD 	2 2 2	; "CPPUtil"
+	4	[155]	GETFIELD 	2 2 3	; "IsCNRegion"
+	5	[155]	CALL     	2 1 2	; 0 in 1 out
+	6	[155]	TEST     	2 0
+	7	[155]	JMP      	2	; to 10
+	8	[157]	LOADK    	1 0	; 1010000036
+	9	[157]	JMP      	1	; to 11
+	10	[160]	LOADK    	1 4	; 1010000124
+	11	[162]	RETURN1  	1
+	12	[163]	RETURN0  	
+constants (5) for 0000017ea30be290:
+	0	I	1010000036
+	1	S	"_SP"
+	2	S	"CPPUtil"
+	3	S	"IsCNRegion"
+	4	I	1010000124
+locals (2) for 0000017ea30be290:
+	0	self	1	13
+	1	resId	2	13
+upvalues (1) for 0000017ea30be290:
+	0	_ENV	0	0

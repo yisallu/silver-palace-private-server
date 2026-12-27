@@ -1,0 +1,262 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_LoginMethod_Base.lua:0,0> (29 instructions at 000002ad1aa462d0)
+0+ params, 3 slots, 1 upvalue, 1 local, 13 constants, 8 functions
+	1	[1]	VARARGPREP	0
+	2	[21]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[21]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[21]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[21]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[21]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[21]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[21]	CALL     	0 2 2	; 1 in 1 out
+	9	[50]	CLOSURE  	1 0	; 000002ad1aa47700
+	10	[33]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[96]	CLOSURE  	1 1	; 000002ad1aa47a50
+	12	[94]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[100]	CLOSURE  	1 2	; 000002ad1aa47b60
+	14	[98]	SETFIELD 	0 7 1	; "OnShow"
+	15	[104]	CLOSURE  	1 3	; 000002ad1aa47c90
+	16	[102]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[108]	LOADK    	1 9	; "BindEvent_ScrollBox_LoginMethod_OnUserScrolled"
+	18	[110]	CLOSURE  	2 4	; 000002ad1aa47dc0
+	19	[108]	SETTABLE 	0 1 2
+	20	[113]	LOADK    	1 10	; "BindEvent_ScrollBox_LoginMethod_OnScrollBarVisibilityChanged"
+	21	[115]	CLOSURE  	2 5	; 000002ad1aa48720
+	22	[113]	SETTABLE 	0 1 2
+	23	[120]	CLOSURE  	1 6	; 000002ad1aa48880
+	24	[118]	SETFIELD 	0 11 1	; "BindEvent_SPButton_loginExist_OnClicked"
+	25	[123]	LOADK    	1 12	; "BindEvent_SPButton_CreateAccount_OnClicked"
+	26	[125]	CLOSURE  	2 7	; 000002ad1aa489d0
+	27	[123]	SETTABLE 	0 1 2
+	28	[127]	RETURN   	0 2 1	; 1 out
+	29	[127]	RETURN   	1 1 1	; 0 out
+constants (13) for 000002ad1aa462d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"BindEvent_ScrollBox_LoginMethod_OnUserScrolled"
+	10	S	"BindEvent_ScrollBox_LoginMethod_OnScrollBarVisibilityChanged"
+	11	S	"BindEvent_SPButton_loginExist_OnClicked"
+	12	S	"BindEvent_SPButton_CreateAccount_OnClicked"
+locals (1) for 000002ad1aa462d0:
+	0	c_UMG_PSNBind_LoginMethod_Base	9	30
+upvalues (1) for 000002ad1aa462d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_LoginMethod_Base.lua:33,50> (59 instructions at 000002ad1aa47700)
+1 param, 3 slots, 1 upvalue, 1 local, 19 constants, 0 functions
+	1	[36]	NEWTABLE 	1 5 0	; 0
+	2	[36]	EXTRAARG 	0
+	3	[37]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[37]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[37]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[37]	GETFIELD 	2 2 5	; "FText"
+	7	[37]	SETFIELD 	1 1 2	; "TextBlock_LoginMethodTitle_Text"
+	8	[38]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[38]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[38]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[38]	GETFIELD 	2 2 5	; "FText"
+	12	[38]	SETFIELD 	1 6 2	; "TextBlock_LoginMethodBody_Text"
+	13	[39]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[39]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[39]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	16	[39]	GETFIELD 	2 2 5	; "FText"
+	17	[39]	SETFIELD 	1 7 2	; "TextBlock_LoginExist_Text"
+	18	[40]	GETTABUP 	2 0 2	; _ENV "_SP"
+	19	[40]	GETFIELD 	2 2 3	; "CommonDefine"
+	20	[40]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	21	[40]	GETFIELD 	2 2 5	; "FText"
+	22	[40]	SETFIELD 	1 8 2	; "TextBlock_LoginExist_Selected_Text"
+	23	[41]	GETTABUP 	2 0 2	; _ENV "_SP"
+	24	[41]	GETFIELD 	2 2 3	; "CommonDefine"
+	25	[41]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	26	[41]	GETFIELD 	2 2 5	; "FText"
+	27	[41]	SETFIELD 	1 9 2	; "TextBlock_CreateAccout_Text"
+	28	[42]	GETTABUP 	2 0 2	; _ENV "_SP"
+	29	[42]	GETFIELD 	2 2 3	; "CommonDefine"
+	30	[42]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	31	[42]	GETFIELD 	2 2 5	; "FText"
+	32	[42]	SETFIELD 	1 10 2	; "TextBlock_CreateAccout_Selected_Text"
+	33	[43]	GETTABUP 	2 0 2	; _ENV "_SP"
+	34	[43]	GETFIELD 	2 2 3	; "CommonDefine"
+	35	[43]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	36	[43]	GETFIELD 	2 2 12	; "uint8"
+	37	[43]	SETFIELD 	1 11 2	; "HorizontalBox_Scroll_Visibility"
+	38	[44]	GETTABUP 	2 0 2	; _ENV "_SP"
+	39	[44]	GETFIELD 	2 2 3	; "CommonDefine"
+	40	[44]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	41	[44]	GETFIELD 	2 2 5	; "FText"
+	42	[44]	SETFIELD 	1 13 2	; "TextBlock_Scroll_Text"
+	43	[45]	GETTABUP 	2 0 2	; _ENV "_SP"
+	44	[45]	GETFIELD 	2 2 3	; "CommonDefine"
+	45	[45]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	46	[45]	GETFIELD 	2 2 5	; "FText"
+	47	[45]	SETFIELD 	1 14 2	; "TextBlock_Select_Text"
+	48	[46]	GETTABUP 	2 0 2	; _ENV "_SP"
+	49	[46]	GETFIELD 	2 2 3	; "CommonDefine"
+	50	[46]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	51	[46]	GETFIELD 	2 2 5	; "FText"
+	52	[46]	SETFIELD 	1 15 2	; "TextBlock_Close_Text"
+	53	[47]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	54	[49]	GETTABUP 	1 0 2	; _ENV "_SP"
+	55	[49]	GETFIELD 	1 1 16	; "Logger"
+	56	[49]	GETFIELD 	1 1 17	; "LogWarn"
+	57	[49]	LOADK    	2 18	; "c_UMG_PSNBind_LoginMethod_Base:OnInitialize Please override this function on Controller"
+	58	[49]	CALL     	1 2 1	; 1 in 0 out
+	59	[50]	RETURN0  	
+constants (19) for 000002ad1aa47700:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"TextBlock_LoginMethodTitle_Text"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"FText"
+	6	S	"TextBlock_LoginMethodBody_Text"
+	7	S	"TextBlock_LoginExist_Text"
+	8	S	"TextBlock_LoginExist_Selected_Text"
+	9	S	"TextBlock_CreateAccout_Text"
+	10	S	"TextBlock_CreateAccout_Selected_Text"
+	11	S	"HorizontalBox_Scroll_Visibility"
+	12	S	"uint8"
+	13	S	"TextBlock_Scroll_Text"
+	14	S	"TextBlock_Select_Text"
+	15	S	"TextBlock_Close_Text"
+	16	S	"Logger"
+	17	S	"LogWarn"
+	18	S	"c_UMG_PSNBind_LoginMethod_Base:OnInitialize Please override this function on Controller"
+locals (1) for 000002ad1aa47700:
+	0	self	1	60
+upvalues (1) for 000002ad1aa47700:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_LoginMethod_Base.lua:94,96> (6 instructions at 000002ad1aa47a50)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[95]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[95]	GETFIELD 	1 1 1	; "Logger"
+	3	[95]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[95]	LOADK    	2 3	; "c_UMG_PSNBind_LoginMethod_Base:OnUnInitialize Please override this function on Controller"
+	5	[95]	CALL     	1 2 1	; 1 in 0 out
+	6	[96]	RETURN0  	
+constants (4) for 000002ad1aa47a50:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_LoginMethod_Base:OnUnInitialize Please override this function on Controller"
+locals (1) for 000002ad1aa47a50:
+	0	self	1	7
+upvalues (1) for 000002ad1aa47a50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_LoginMethod_Base.lua:98,100> (6 instructions at 000002ad1aa47b60)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[99]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[99]	GETFIELD 	1 1 1	; "Logger"
+	3	[99]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[99]	LOADK    	2 3	; "c_UMG_PSNBind_LoginMethod_Base:OnShow Please override this function on Controller"
+	5	[99]	CALL     	1 2 1	; 1 in 0 out
+	6	[100]	RETURN0  	
+constants (4) for 000002ad1aa47b60:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_LoginMethod_Base:OnShow Please override this function on Controller"
+locals (1) for 000002ad1aa47b60:
+	0	self	1	7
+upvalues (1) for 000002ad1aa47b60:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_LoginMethod_Base.lua:102,104> (6 instructions at 000002ad1aa47c90)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[103]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[103]	GETFIELD 	1 1 1	; "Logger"
+	3	[103]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[103]	LOADK    	2 3	; "c_UMG_PSNBind_LoginMethod_Base:OnHidden Please override this function on Controller"
+	5	[103]	CALL     	1 2 1	; 1 in 0 out
+	6	[104]	RETURN0  	
+constants (4) for 000002ad1aa47c90:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_LoginMethod_Base:OnHidden Please override this function on Controller"
+locals (1) for 000002ad1aa47c90:
+	0	self	1	7
+upvalues (1) for 000002ad1aa47c90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_LoginMethod_Base.lua:108,110> (6 instructions at 000002ad1aa47dc0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[109]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[109]	GETFIELD 	1 1 1	; "Logger"
+	3	[109]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[109]	LOADK    	2 3	; "c_UMG_PSNBind_LoginMethod_Base:BindEvent_ScrollBox_LoginMethod_OnUserScrolled Please override this function on Controller"
+	5	[109]	CALL     	1 2 1	; 1 in 0 out
+	6	[110]	RETURN0  	
+constants (4) for 000002ad1aa47dc0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_LoginMethod_Base:BindEvent_ScrollBox_LoginMethod_OnUserScrolled Please override this function on Controller"
+locals (1) for 000002ad1aa47dc0:
+	0	self	1	7
+upvalues (1) for 000002ad1aa47dc0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_LoginMethod_Base.lua:113,115> (6 instructions at 000002ad1aa48720)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[114]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[114]	GETFIELD 	1 1 1	; "Logger"
+	3	[114]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[114]	LOADK    	2 3	; "c_UMG_PSNBind_LoginMethod_Base:BindEvent_ScrollBox_LoginMethod_OnScrollBarVisibilityChanged Please override this function on Controller"
+	5	[114]	CALL     	1 2 1	; 1 in 0 out
+	6	[115]	RETURN0  	
+constants (4) for 000002ad1aa48720:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_LoginMethod_Base:BindEvent_ScrollBox_LoginMethod_OnScrollBarVisibilityChanged Please override this function on Controller"
+locals (1) for 000002ad1aa48720:
+	0	self	1	7
+upvalues (1) for 000002ad1aa48720:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_LoginMethod_Base.lua:118,120> (6 instructions at 000002ad1aa48880)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[119]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[119]	GETFIELD 	1 1 1	; "Logger"
+	3	[119]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[119]	LOADK    	2 3	; "c_UMG_PSNBind_LoginMethod_Base:BindEvent_SPButton_loginExist_OnClicked Please override this function on Controller"
+	5	[119]	CALL     	1 2 1	; 1 in 0 out
+	6	[120]	RETURN0  	
+constants (4) for 000002ad1aa48880:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_LoginMethod_Base:BindEvent_SPButton_loginExist_OnClicked Please override this function on Controller"
+locals (1) for 000002ad1aa48880:
+	0	self	1	7
+upvalues (1) for 000002ad1aa48880:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\StartUpDev\MainModule_VersionUpdate\SM_VU_PSNBind\ControllerBase\c_UMG_PSNBind_LoginMethod_Base.lua:123,125> (6 instructions at 000002ad1aa489d0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[124]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[124]	GETFIELD 	1 1 1	; "Logger"
+	3	[124]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[124]	LOADK    	2 3	; "c_UMG_PSNBind_LoginMethod_Base:BindEvent_SPButton_CreateAccount_OnClicked Please override this function on Controller"
+	5	[124]	CALL     	1 2 1	; 1 in 0 out
+	6	[125]	RETURN0  	
+constants (4) for 000002ad1aa489d0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_PSNBind_LoginMethod_Base:BindEvent_SPButton_CreateAccount_OnClicked Please override this function on Controller"
+locals (1) for 000002ad1aa489d0:
+	0	self	1	7
+upvalues (1) for 000002ad1aa489d0:
+	0	_ENV	0	0

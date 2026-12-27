@@ -1,0 +1,1455 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:0,0> (135 instructions at 000001bba7066d60)
+0+ params, 15 slots, 1 upvalue, 11 locals, 45 constants, 23 functions
+	1	[1]	VARARGPREP	0
+	2	[2]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[2]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[2]	LOADK    	1 2	; "Global/GlobalSystem/GlobalSystemBase"
+	5	[2]	CALL     	0 2 2	; 1 in 1 out
+	6	[3]	GETTABUP 	1 0 3	; _ENV "require"
+	7	[3]	LOADK    	2 4	; "Global/GlobalSystem/HESDKExtSystem/ReportApi"
+	8	[3]	CALL     	1 2 2	; 1 in 1 out
+	9	[4]	GETTABUP 	2 0 3	; _ENV "require"
+	10	[4]	LOADK    	3 5	; "Global/GlobalSystem/HESDKExtSystem/PlayerGameEventApi"
+	11	[4]	CALL     	2 2 2	; 1 in 1 out
+	12	[5]	LOADK    	3 6	; 2147483647
+	13	[6]	LOADI    	4 0
+	14	[16]	CLOSURE  	5 0	; 000001bba7068680
+	15	[18]	LOADK    	6 6	; 2147483647
+	16	[19]	LOADI    	7 0
+	17	[29]	CLOSURE  	8 1	; 000001bba7068710
+	18	[54]	CLOSURE  	9 2	; 000001bba70687a0
+	19	[31]	SETFIELD 	0 7 9	; "OnInitialize"
+	20	[79]	CLOSURE  	9 3	; 000001bba7069ac0
+	21	[56]	SETFIELD 	0 8 9	; "OnUnInitialize"
+	22	[144]	CLOSURE  	9 4	; 000001bba7069c20
+	23	[89]	SETFIELD 	0 9 9	; "ShowCommunity"
+	24	[153]	CLOSURE  	9 5	; 000001bba7066140
+	25	[148]	SETFIELD 	0 10 9	; "IsCommunityCloseCallbackSupported"
+	26	[162]	CLOSURE  	9 6	; 000001bba70661d0
+	27	[156]	SETFIELD 	0 11 9	; "OnCommunityClosed"
+	28	[168]	CLOSURE  	9 7	; 000001bba7066260
+	29	[166]	SETFIELD 	0 12 9	; "PlayerGameEvent"
+	30	[174]	CLOSURE  	9 8	; 000001bba70662f0
+	31	[172]	SETFIELD 	0 13 9	; "PlayerGameEventList"
+	32	[180]	CLOSURE  	9 9	; 000001bba706fa40
+	33	[178]	SETFIELD 	0 14 9	; "OnGamepadKeyInput"
+	34	[193]	CLOSURE  	9 10	; 000001bba706f0b0
+	35	[184]	SETFIELD 	0 15 9	; "ShowPersonColl"
+	36	[234]	CLOSURE  	9 11	; 000001bba706f020
+	37	[209]	SETFIELD 	0 16 9	; "GetIpInfo"
+	38	[262]	CLOSURE  	9 12	; 000001bba706f6e0
+	39	[240]	SETFIELD 	0 17 9	; "ReportPlatformEvent"
+	40	[276]	CLOSURE  	9 13	; 000001bba706f410
+	41	[264]	SETFIELD 	0 18 9	; "OnPlatformEventResult"
+	42	[303]	CLOSURE  	9 14	; 000001bba706fd10
+	43	[281]	SETFIELD 	0 19 9	; "ShowProfileCenter"
+	44	[311]	CLOSURE  	9 15	; 000001bba706f4a0
+	45	[305]	SETFIELD 	0 20 9	; "OnProfileCenterResult"
+	46	[353]	CLOSURE  	9 16	; 000001bba706fc80
+	47	[330]	SETFIELD 	0 21 9	; "ShowWebPageByHeSDK"
+	48	[361]	CLOSURE  	9 17	; 000001bba706fbf0
+	49	[359]	SETFIELD 	0 22 9	; "SubmitPlayerReport"
+	50	[382]	CLOSURE  	9 18	; 000001bba706f530
+	51	[366]	SETFIELD 	0 23 9	; "FetchProfileAuthorizeTicket"
+	52	[395]	CLOSURE  	9 19	; 000001bba706f920
+	53	[384]	SETFIELD 	0 24 9	; "OnFetchProfileAuthorizeTicketResult"
+	54	[406]	NEWTABLE 	9 4 0	; 0
+	55	[406]	EXTRAARG 	0
+	56	[407]	SETFIELD 	9 26 26k	; "Photo" "Photo"
+	57	[408]	SETFIELD 	9 27 27k	; "Push" "Push"
+	58	[409]	SETFIELD 	9 28 28k	; "IDFA" "IDFA"
+	59	[410]	SETFIELD 	9 29 29k	; "Camera" "Camera"
+	60	[411]	SETFIELD 	9 30 30k	; "Location" "Location"
+	61	[412]	SETFIELD 	9 31 31k	; "Storage" "Storage"
+	62	[413]	SETFIELD 	0 25 9	; "PermissionType"
+	63	[416]	NEWTABLE 	9 2 0	; 0
+	64	[416]	EXTRAARG 	0
+	65	[417]	NEWTABLE 	10 4 0	; 0
+	66	[417]	EXTRAARG 	0
+	67	[418]	GETFIELD 	11 0 25	; "PermissionType"
+	68	[418]	GETFIELD 	11 11 29	; "Camera"
+	69	[418]	NEWTABLE 	12 0 1	; 1
+	70	[418]	EXTRAARG 	0
+	71	[418]	LOADK    	13 33	; "android.permission.CAMERA"
+	72	[418]	SETLIST  	12 1 0
+	73	[418]	SETTABLE 	10 11 12
+	74	[419]	GETFIELD 	11 0 25	; "PermissionType"
+	75	[419]	GETFIELD 	11 11 27	; "Push"
+	76	[419]	NEWTABLE 	12 0 1	; 1
+	77	[419]	EXTRAARG 	0
+	78	[419]	LOADK    	13 34	; "android.permission.POST_NOTIFICATIONS"
+	79	[419]	SETLIST  	12 1 0
+	80	[419]	SETTABLE 	10 11 12
+	81	[420]	GETFIELD 	11 0 25	; "PermissionType"
+	82	[420]	GETFIELD 	11 11 30	; "Location"
+	83	[420]	NEWTABLE 	12 0 2	; 2
+	84	[420]	EXTRAARG 	0
+	85	[421]	LOADK    	13 35	; "android.permission.ACCESS_FINE_LOCATION"
+	86	[423]	LOADK    	14 36	; "android.permission.ACCESS_COARSE_LOCATION"
+	87	[423]	SETLIST  	12 2 0
+	88	[423]	SETTABLE 	10 11 12
+	89	[424]	GETFIELD 	11 0 25	; "PermissionType"
+	90	[424]	GETFIELD 	11 11 31	; "Storage"
+	91	[424]	NEWTABLE 	12 0 2	; 2
+	92	[424]	EXTRAARG 	0
+	93	[425]	LOADK    	13 37	; "android.permission.READ_EXTERNAL_STORAGE"
+	94	[427]	LOADK    	14 38	; "android.permission.WRITE_EXTERNAL_STORAGE"
+	95	[427]	SETLIST  	12 2 0
+	96	[427]	SETTABLE 	10 11 12
+	97	[428]	GETFIELD 	11 0 25	; "PermissionType"
+	98	[428]	GETFIELD 	11 11 26	; "Photo"
+	99	[428]	NEWTABLE 	12 0 1	; 1
+	100	[428]	EXTRAARG 	0
+	101	[430]	LOADK    	13 38	; "android.permission.WRITE_EXTERNAL_STORAGE"
+	102	[430]	SETLIST  	12 1 0
+	103	[430]	SETTABLE 	10 11 12
+	104	[431]	SETFIELD 	9 32 10	; "Android"
+	105	[432]	NEWTABLE 	10 3 0	; 0
+	106	[432]	EXTRAARG 	0
+	107	[433]	GETFIELD 	11 0 25	; "PermissionType"
+	108	[433]	GETFIELD 	11 11 28	; "IDFA"
+	109	[433]	NEWTABLE 	12 0 1	; 1
+	110	[433]	EXTRAARG 	0
+	111	[433]	LOADK    	13 40	; "NSUserTrackingUsageDescription"
+	112	[433]	SETLIST  	12 1 0
+	113	[433]	SETTABLE 	10 11 12
+	114	[434]	GETFIELD 	11 0 25	; "PermissionType"
+	115	[434]	GETFIELD 	11 11 26	; "Photo"
+	116	[434]	NEWTABLE 	12 0 1	; 1
+	117	[434]	EXTRAARG 	0
+	118	[434]	LOADK    	13 41	; "NSPhotoLibraryUsageDescription"
+	119	[434]	SETLIST  	12 1 0
+	120	[434]	SETTABLE 	10 11 12
+	121	[435]	GETFIELD 	11 0 25	; "PermissionType"
+	122	[435]	GETFIELD 	11 11 27	; "Push"
+	123	[435]	NEWTABLE 	12 0 1	; 1
+	124	[435]	EXTRAARG 	0
+	125	[435]	LOADK    	13 42	; "UNNotificationStatusAuthorized"
+	126	[435]	SETLIST  	12 1 0
+	127	[435]	SETTABLE 	10 11 12
+	128	[436]	SETFIELD 	9 39 10	; "IOS"
+	129	[451]	CLOSURE  	10 20	; 000001bba706fda0
+	130	[473]	CLOSURE  	11 21	; 000001bba706f770
+	131	[456]	SETFIELD 	0 43 11	; "RequestPermission"
+	132	[482]	CLOSURE  	11 22	; 000001bba706f890
+	133	[476]	SETFIELD 	0 44 11	; "IsGooglePlay"
+	134	[484]	RETURN   	0 2 1	; 1 out
+	135	[484]	RETURN   	11 1 1	; 0 out
+constants (45) for 000001bba7066d60:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"Global/GlobalSystem/GlobalSystemBase"
+	3	S	"require"
+	4	S	"Global/GlobalSystem/HESDKExtSystem/ReportApi"
+	5	S	"Global/GlobalSystem/HESDKExtSystem/PlayerGameEventApi"
+	6	I	2147483647
+	7	S	"OnInitialize"
+	8	S	"OnUnInitialize"
+	9	S	"ShowCommunity"
+	10	S	"IsCommunityCloseCallbackSupported"
+	11	S	"OnCommunityClosed"
+	12	S	"PlayerGameEvent"
+	13	S	"PlayerGameEventList"
+	14	S	"OnGamepadKeyInput"
+	15	S	"ShowPersonColl"
+	16	S	"GetIpInfo"
+	17	S	"ReportPlatformEvent"
+	18	S	"OnPlatformEventResult"
+	19	S	"ShowProfileCenter"
+	20	S	"OnProfileCenterResult"
+	21	S	"ShowWebPageByHeSDK"
+	22	S	"SubmitPlayerReport"
+	23	S	"FetchProfileAuthorizeTicket"
+	24	S	"OnFetchProfileAuthorizeTicketResult"
+	25	S	"PermissionType"
+	26	S	"Photo"
+	27	S	"Push"
+	28	S	"IDFA"
+	29	S	"Camera"
+	30	S	"Location"
+	31	S	"Storage"
+	32	S	"Android"
+	33	S	"android.permission.CAMERA"
+	34	S	"android.permission.POST_NOTIFICATIONS"
+	35	S	"android.permission.ACCESS_FINE_LOCATION"
+	36	S	"android.permission.ACCESS_COARSE_LOCATION"
+	37	S	"android.permission.READ_EXTERNAL_STORAGE"
+	38	S	"android.permission.WRITE_EXTERNAL_STORAGE"
+	39	S	"IOS"
+	40	S	"NSUserTrackingUsageDescription"
+	41	S	"NSPhotoLibraryUsageDescription"
+	42	S	"UNNotificationStatusAuthorized"
+	43	S	"RequestPermission"
+	44	S	"IsGooglePlay"
+locals (11) for 000001bba7066d60:
+	0	HESDKExt	6	136
+	1	ReportApi	9	136
+	2	PlayerGameEventApi	12	136
+	3	MaxPlatformEventRequestId	13	136
+	4	NextPlatformEventRequestId	14	136
+	5	AllocatePlatformEventRequestId	15	136
+	6	MaxProfileAuthorizeRequestId	16	136
+	7	NextProfileAuthorizeRequestId	17	136
+	8	AllocateProfileAuthorizeRequestId	18	136
+	9	PermissionKeysByPlatform	129	136
+	10	GetPermissionKeys	130	136
+upvalues (1) for 000001bba7066d60:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:8,16> (17 instructions at 000001bba7068680)
+1 param, 3 slots, 2 upvalues, 1 local, 1 constant, 0 functions
+	1	[10]	GETUPVAL 	1 0	; NextPlatformEventRequestId
+	2	[10]	ADDI     	1 1 1
+	3	[10]	MMBINI   	1 1 6 0	; __add
+	4	[10]	SETUPVAL 	1 0	; NextPlatformEventRequestId
+	5	[11]	GETUPVAL 	1 0	; NextPlatformEventRequestId
+	6	[11]	GETUPVAL 	2 1	; MaxPlatformEventRequestId
+	7	[11]	LT       	2 1 0
+	8	[11]	JMP      	2	; to 11
+	9	[12]	LOADI    	1 1
+	10	[12]	SETUPVAL 	1 0	; NextPlatformEventRequestId
+	11	[14]	GETUPVAL 	1 0	; NextPlatformEventRequestId
+	12	[14]	GETTABLE 	1 0 1
+	13	[14]	EQK      	1 0 0	; nil
+	14	[14]	JMP      	-14	; to 1
+	15	[15]	GETUPVAL 	1 0	; NextPlatformEventRequestId
+	16	[15]	RETURN1  	1
+	17	[16]	RETURN0  	
+constants (1) for 000001bba7068680:
+	0	N	nil
+locals (1) for 000001bba7068680:
+	0	Callbacks	1	18
+upvalues (2) for 000001bba7068680:
+	0	NextPlatformEventRequestId	1	4
+	1	MaxPlatformEventRequestId	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:21,29> (17 instructions at 000001bba7068710)
+1 param, 3 slots, 2 upvalues, 1 local, 1 constant, 0 functions
+	1	[23]	GETUPVAL 	1 0	; NextProfileAuthorizeRequestId
+	2	[23]	ADDI     	1 1 1
+	3	[23]	MMBINI   	1 1 6 0	; __add
+	4	[23]	SETUPVAL 	1 0	; NextProfileAuthorizeRequestId
+	5	[24]	GETUPVAL 	1 0	; NextProfileAuthorizeRequestId
+	6	[24]	GETUPVAL 	2 1	; MaxProfileAuthorizeRequestId
+	7	[24]	LT       	2 1 0
+	8	[24]	JMP      	2	; to 11
+	9	[25]	LOADI    	1 1
+	10	[25]	SETUPVAL 	1 0	; NextProfileAuthorizeRequestId
+	11	[27]	GETUPVAL 	1 0	; NextProfileAuthorizeRequestId
+	12	[27]	GETTABLE 	1 0 1
+	13	[27]	EQK      	1 0 0	; nil
+	14	[27]	JMP      	-14	; to 1
+	15	[28]	GETUPVAL 	1 0	; NextProfileAuthorizeRequestId
+	16	[28]	RETURN1  	1
+	17	[29]	RETURN0  	
+constants (1) for 000001bba7068710:
+	0	N	nil
+locals (1) for 000001bba7068710:
+	0	Callbacks	1	18
+upvalues (2) for 000001bba7068710:
+	0	NextProfileAuthorizeRequestId	1	7
+	1	MaxProfileAuthorizeRequestId	1	6
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:31,54> (55 instructions at 000001bba70687a0)
+1 param, 6 slots, 1 upvalue, 1 local, 24 constants, 0 functions
+	1	[32]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[32]	GETFIELD 	1 1 1	; "Logger"
+	3	[32]	GETFIELD 	1 1 2	; "Log"
+	4	[32]	LOADK    	2 3	; "[HESDKExt] OnInitialize"
+	5	[32]	CALL     	1 2 1	; 1 in 0 out
+	6	[33]	GETTABUP 	1 0 0	; _ENV "_SP"
+	7	[33]	GETFIELD 	1 1 5	; "ThirdPartyCppEventCenter"
+	8	[33]	SELF     	1 1 6k	; "RegisterCppEvent"
+	9	[34]	GETTABUP 	3 0 7	; _ENV "UE"
+	10	[34]	GETFIELD 	3 3 8	; "EThirdPartyLuaEvent"
+	11	[34]	GETFIELD 	3 3 9	; "OnPlatformEventResult"
+	12	[35]	MOVE     	4 0
+	13	[36]	GETFIELD 	5 0 9	; "OnPlatformEventResult"
+	14	[33]	CALL     	1 5 2	; 4 in 1 out
+	15	[36]	SETFIELD 	0 4 1	; "OnPlatformEventResultEventID"
+	16	[37]	NEWTABLE 	1 0 0	; 0
+	17	[37]	EXTRAARG 	0
+	18	[37]	SETFIELD 	0 10 1	; "PlatformEventCallbacks"
+	19	[38]	GETTABUP 	1 0 0	; _ENV "_SP"
+	20	[38]	GETFIELD 	1 1 5	; "ThirdPartyCppEventCenter"
+	21	[38]	SELF     	1 1 6k	; "RegisterCppEvent"
+	22	[39]	GETTABUP 	3 0 7	; _ENV "UE"
+	23	[39]	GETFIELD 	3 3 8	; "EThirdPartyLuaEvent"
+	24	[39]	GETFIELD 	3 3 12	; "OnProfileCenterResult"
+	25	[40]	MOVE     	4 0
+	26	[41]	GETFIELD 	5 0 12	; "OnProfileCenterResult"
+	27	[38]	CALL     	1 5 2	; 4 in 1 out
+	28	[41]	SETFIELD 	0 11 1	; "OnProfileCenterResultEventID"
+	29	[42]	SETFIELD 	0 13 14k	; "ProfileCenterCallback" nil
+	30	[43]	SETFIELD 	0 15 16k	; "IpInfoPending" false
+	31	[44]	GETTABUP 	1 0 0	; _ENV "_SP"
+	32	[44]	GETFIELD 	1 1 5	; "ThirdPartyCppEventCenter"
+	33	[44]	SELF     	1 1 6k	; "RegisterCppEvent"
+	34	[45]	GETTABUP 	3 0 7	; _ENV "UE"
+	35	[45]	GETFIELD 	3 3 8	; "EThirdPartyLuaEvent"
+	36	[45]	GETFIELD 	3 3 18	; "OnFetchProfileAuthorizeTicket"
+	37	[46]	MOVE     	4 0
+	38	[47]	GETFIELD 	5 0 19	; "OnFetchProfileAuthorizeTicketResult"
+	39	[44]	CALL     	1 5 2	; 4 in 1 out
+	40	[47]	SETFIELD 	0 17 1	; "OnFetchProfileAuthorizeTicketEventID"
+	41	[48]	NEWTABLE 	1 0 0	; 0
+	42	[48]	EXTRAARG 	0
+	43	[48]	SETFIELD 	0 20 1	; "ProfileAuthorizeCallbacks"
+	44	[49]	GETTABUP 	1 0 0	; _ENV "_SP"
+	45	[49]	GETFIELD 	1 1 5	; "ThirdPartyCppEventCenter"
+	46	[49]	SELF     	1 1 6k	; "RegisterCppEvent"
+	47	[50]	GETTABUP 	3 0 7	; _ENV "UE"
+	48	[50]	GETFIELD 	3 3 8	; "EThirdPartyLuaEvent"
+	49	[50]	GETFIELD 	3 3 22	; "OnCommunityClosed"
+	50	[51]	MOVE     	4 0
+	51	[52]	GETFIELD 	5 0 22	; "OnCommunityClosed"
+	52	[49]	CALL     	1 5 2	; 4 in 1 out
+	53	[52]	SETFIELD 	0 21 1	; "OnCommunityClosedEventID"
+	54	[53]	SETFIELD 	0 23 14k	; "CommunityClosedCallback" nil
+	55	[54]	RETURN0  	
+constants (24) for 000001bba70687a0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[HESDKExt] OnInitialize"
+	4	S	"OnPlatformEventResultEventID"
+	5	S	"ThirdPartyCppEventCenter"
+	6	S	"RegisterCppEvent"
+	7	S	"UE"
+	8	S	"EThirdPartyLuaEvent"
+	9	S	"OnPlatformEventResult"
+	10	S	"PlatformEventCallbacks"
+	11	S	"OnProfileCenterResultEventID"
+	12	S	"OnProfileCenterResult"
+	13	S	"ProfileCenterCallback"
+	14	N	nil
+	15	S	"IpInfoPending"
+	16	B	false
+	17	S	"OnFetchProfileAuthorizeTicketEventID"
+	18	S	"OnFetchProfileAuthorizeTicket"
+	19	S	"OnFetchProfileAuthorizeTicketResult"
+	20	S	"ProfileAuthorizeCallbacks"
+	21	S	"OnCommunityClosedEventID"
+	22	S	"OnCommunityClosed"
+	23	S	"CommunityClosedCallback"
+locals (1) for 000001bba70687a0:
+	0	self	1	56
+upvalues (1) for 000001bba70687a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:56,79> (47 instructions at 000001bba7069ac0)
+1 param, 4 slots, 1 upvalue, 1 local, 16 constants, 0 functions
+	1	[57]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[57]	GETFIELD 	1 1 1	; "Logger"
+	3	[57]	GETFIELD 	1 1 2	; "Log"
+	4	[57]	LOADK    	2 3	; "[HESDKExt] OnUnInitialize"
+	5	[57]	CALL     	1 2 1	; 1 in 0 out
+	6	[58]	GETFIELD 	1 0 4	; "OnPlatformEventResultEventID"
+	7	[58]	TEST     	1 0
+	8	[58]	JMP      	6	; to 15
+	9	[59]	GETTABUP 	1 0 0	; _ENV "_SP"
+	10	[59]	GETFIELD 	1 1 5	; "ThirdPartyCppEventCenter"
+	11	[59]	SELF     	1 1 6k	; "UnRegisterCppEvent"
+	12	[59]	GETFIELD 	3 0 4	; "OnPlatformEventResultEventID"
+	13	[59]	CALL     	1 3 1	; 2 in 0 out
+	14	[60]	SETFIELD 	0 4 7k	; "OnPlatformEventResultEventID" nil
+	15	[62]	GETFIELD 	1 0 8	; "OnProfileCenterResultEventID"
+	16	[62]	TEST     	1 0
+	17	[62]	JMP      	6	; to 24
+	18	[63]	GETTABUP 	1 0 0	; _ENV "_SP"
+	19	[63]	GETFIELD 	1 1 5	; "ThirdPartyCppEventCenter"
+	20	[63]	SELF     	1 1 6k	; "UnRegisterCppEvent"
+	21	[63]	GETFIELD 	3 0 8	; "OnProfileCenterResultEventID"
+	22	[63]	CALL     	1 3 1	; 2 in 0 out
+	23	[64]	SETFIELD 	0 8 7k	; "OnProfileCenterResultEventID" nil
+	24	[66]	GETFIELD 	1 0 9	; "OnFetchProfileAuthorizeTicketEventID"
+	25	[66]	TEST     	1 0
+	26	[66]	JMP      	6	; to 33
+	27	[67]	GETTABUP 	1 0 0	; _ENV "_SP"
+	28	[67]	GETFIELD 	1 1 5	; "ThirdPartyCppEventCenter"
+	29	[67]	SELF     	1 1 6k	; "UnRegisterCppEvent"
+	30	[67]	GETFIELD 	3 0 9	; "OnFetchProfileAuthorizeTicketEventID"
+	31	[67]	CALL     	1 3 1	; 2 in 0 out
+	32	[68]	SETFIELD 	0 9 7k	; "OnFetchProfileAuthorizeTicketEventID" nil
+	33	[70]	GETFIELD 	1 0 10	; "OnCommunityClosedEventID"
+	34	[70]	TEST     	1 0
+	35	[70]	JMP      	6	; to 42
+	36	[71]	GETTABUP 	1 0 0	; _ENV "_SP"
+	37	[71]	GETFIELD 	1 1 5	; "ThirdPartyCppEventCenter"
+	38	[71]	SELF     	1 1 6k	; "UnRegisterCppEvent"
+	39	[71]	GETFIELD 	3 0 10	; "OnCommunityClosedEventID"
+	40	[71]	CALL     	1 3 1	; 2 in 0 out
+	41	[72]	SETFIELD 	0 10 7k	; "OnCommunityClosedEventID" nil
+	42	[74]	SETFIELD 	0 11 7k	; "PlatformEventCallbacks" nil
+	43	[75]	SETFIELD 	0 12 7k	; "ProfileCenterCallback" nil
+	44	[76]	SETFIELD 	0 13 7k	; "IpInfoPending" nil
+	45	[77]	SETFIELD 	0 14 7k	; "ProfileAuthorizeCallbacks" nil
+	46	[78]	SETFIELD 	0 15 7k	; "CommunityClosedCallback" nil
+	47	[79]	RETURN0  	
+constants (16) for 000001bba7069ac0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[HESDKExt] OnUnInitialize"
+	4	S	"OnPlatformEventResultEventID"
+	5	S	"ThirdPartyCppEventCenter"
+	6	S	"UnRegisterCppEvent"
+	7	N	nil
+	8	S	"OnProfileCenterResultEventID"
+	9	S	"OnFetchProfileAuthorizeTicketEventID"
+	10	S	"OnCommunityClosedEventID"
+	11	S	"PlatformEventCallbacks"
+	12	S	"ProfileCenterCallback"
+	13	S	"IpInfoPending"
+	14	S	"ProfileAuthorizeCallbacks"
+	15	S	"CommunityClosedCallback"
+locals (1) for 000001bba7069ac0:
+	0	self	1	48
+upvalues (1) for 000001bba7069ac0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:89,144> (117 instructions at 000001bba7069c20)
+5 params, 9 slots, 2 upvalues, 6 locals, 45 constants, 0 functions
+	1	[90]	EQK      	4 0 1	; nil
+	2	[90]	JMP      	12	; to 15
+	3	[90]	GETTABUP 	5 0 1	; _ENV "type"
+	4	[90]	MOVE     	6 4
+	5	[90]	CALL     	5 2 2	; 1 in 1 out
+	6	[90]	EQK      	5 2 1	; "function"
+	7	[90]	JMP      	7	; to 15
+	8	[91]	GETTABUP 	5 0 3	; _ENV "_SP"
+	9	[91]	GETFIELD 	5 5 4	; "Logger"
+	10	[91]	GETFIELD 	5 5 5	; "LogWarn"
+	11	[91]	LOADK    	6 6	; "[HESDKExt] ShowCommunity callback must be a function or nil"
+	12	[91]	CALL     	5 2 1	; 1 in 0 out
+	13	[92]	LOADFALSE	5
+	14	[92]	RETURN1  	5
+	15	[95]	GETTABUP 	5 0 7	; _ENV "UE"
+	16	[95]	GETFIELD 	5 5 8	; "FHeCommunityInfo"
+	17	[95]	CALL     	5 1 2	; 0 in 1 out
+	18	[98]	GETTABUP 	6 0 3	; _ENV "_SP"
+	19	[98]	GETFIELD 	6 6 10	; "VersionUpdateManager"
+	20	[98]	GETFIELD 	6 6 11	; "Version"
+	21	[98]	TEST     	6 1
+	22	[98]	JMP      	1	; to 24
+	23	[98]	LOADK    	6 12	; ""
+	24	[98]	SETFIELD 	5 9 6	; "Uver"
+	25	[100]	GETTABUP 	6 0 3	; _ENV "_SP"
+	26	[100]	GETFIELD 	6 6 13	; "NetWork"
+	27	[100]	EQK      	6 0 1	; nil
+	28	[100]	JMP      	13	; to 42
+	29	[100]	GETTABUP 	6 0 3	; _ENV "_SP"
+	30	[100]	GETFIELD 	6 6 13	; "NetWork"
+	31	[100]	GETFIELD 	6 6 14	; "PlayerInfo"
+	32	[100]	EQK      	6 0 1	; nil
+	33	[100]	JMP      	8	; to 42
+	34	[101]	GETTABUP 	6 0 16	; _ENV "tostring"
+	35	[101]	GETTABUP 	7 0 3	; _ENV "_SP"
+	36	[101]	GETFIELD 	7 7 13	; "NetWork"
+	37	[101]	GETFIELD 	7 7 14	; "PlayerInfo"
+	38	[101]	GETFIELD 	7 7 17	; "role_id"
+	39	[101]	CALL     	6 2 2	; 1 in 1 out
+	40	[101]	SETFIELD 	5 15 6	; "Roleid"
+	41	[101]	JMP      	6	; to 48
+	42	[103]	GETTABUP 	6 0 3	; _ENV "_SP"
+	43	[103]	GETFIELD 	6 6 4	; "Logger"
+	44	[103]	GETFIELD 	6 6 5	; "LogWarn"
+	45	[103]	LOADK    	7 18	; "[HESDKExt] ShowCommunity: PlayerInfo is nil, Roleid will be empty"
+	46	[103]	CALL     	6 2 1	; 1 in 0 out
+	47	[104]	SETFIELD 	5 15 12k	; "Roleid" ""
+	48	[107]	GETTABUP 	6 0 3	; _ENV "_SP"
+	49	[107]	GETFIELD 	6 6 13	; "NetWork"
+	50	[107]	EQK      	6 0 1	; nil
+	51	[107]	JMP      	29	; to 81
+	52	[108]	GETTABUP 	6 0 3	; _ENV "_SP"
+	53	[108]	GETFIELD 	6 6 13	; "NetWork"
+	54	[108]	SELF     	6 6 20k	; "GetUserID"
+	55	[108]	CALL     	6 2 2	; 1 in 1 out
+	56	[108]	TEST     	6 1
+	57	[108]	JMP      	1	; to 59
+	58	[108]	LOADK    	6 12	; ""
+	59	[108]	SETFIELD 	5 19 6	; "UserId"
+	60	[109]	GETTABUP 	6 0 16	; _ENV "tostring"
+	61	[109]	GETTABUP 	7 0 3	; _ENV "_SP"
+	62	[109]	GETFIELD 	7 7 13	; "NetWork"
+	63	[109]	SELF     	7 7 22k	; "GetServerID"
+	64	[109]	CALL     	7 2 0	; 1 in all out
+	65	[109]	CALL     	6 0 2	; all in 1 out
+	66	[109]	TEST     	6 1
+	67	[109]	JMP      	1	; to 69
+	68	[109]	LOADK    	6 12	; ""
+	69	[109]	SETFIELD 	5 21 6	; "Rolesid"
+	70	[114]	GETTABUP 	6 1 24	; ReportApi "UrlEncode"
+	71	[114]	GETTABUP 	7 0 3	; _ENV "_SP"
+	72	[114]	GETFIELD 	7 7 13	; "NetWork"
+	73	[114]	SELF     	7 7 25k	; "GetMainRoleName"
+	74	[114]	CALL     	7 2 2	; 1 in 1 out
+	75	[114]	TEST     	7 1
+	76	[114]	JMP      	1	; to 78
+	77	[114]	LOADK    	7 12	; ""
+	78	[114]	CALL     	6 2 2	; 1 in 1 out
+	79	[114]	SETFIELD 	5 23 6	; "UserName"
+	80	[114]	JMP      	3	; to 84
+	81	[117]	SETFIELD 	5 19 12k	; "UserId" ""
+	82	[118]	SETFIELD 	5 21 12k	; "Rolesid" ""
+	83	[119]	SETFIELD 	5 23 12k	; "UserName" ""
+	84	[123]	SETFIELD 	5 26 27k	; "Vip" "1"
+	85	[125]	SETFIELD 	5 28 12k	; "Roleavatar" ""
+	86	[128]	SETFIELD 	5 29 27k	; "Gold" "1"
+	87	[129]	TESTSET  	6 1 1
+	88	[129]	JMP      	1	; to 90
+	89	[129]	LOADK    	6 12	; ""
+	90	[129]	SETFIELD 	5 30 6	; "PoorNetworkTips"
+	91	[130]	TESTSET  	6 2 1
+	92	[130]	JMP      	1	; to 94
+	93	[130]	LOADK    	6 12	; ""
+	94	[130]	SETFIELD 	5 31 6	; "SureTips"
+	95	[131]	TESTSET  	6 3 1
+	96	[131]	JMP      	1	; to 98
+	97	[131]	LOADK    	6 12	; ""
+	98	[131]	SETFIELD 	5 32 6	; "LoadFailedTips"
+	99	[134]	SETFIELD 	5 33 34k	; "useCustomerService" true
+	100	[135]	SETFIELD 	5 35 36k	; "useCommunity" false
+	101	[136]	SETFIELD 	5 37 36k	; "useRaiders" false
+	102	[137]	SETFIELD 	5 38 12k	; "Url" ""
+	103	[138]	SETFIELD 	5 39 12k	; "First" ""
+	104	[140]	SETFIELD 	0 40 4	; "CommunityClosedCallback"
+	105	[141]	GETTABUP 	6 0 7	; _ENV "UE"
+	106	[141]	GETFIELD 	6 6 41	; "UCommunityExtension"
+	107	[141]	GETFIELD 	6 6 42	; "ShowCommunityWithCallback"
+	108	[141]	MOVE     	7 5
+	109	[141]	CALL     	6 2 1	; 1 in 0 out
+	110	[142]	GETTABUP 	6 0 3	; _ENV "_SP"
+	111	[142]	GETFIELD 	6 6 4	; "Logger"
+	112	[142]	GETFIELD 	6 6 43	; "Log"
+	113	[142]	LOADK    	7 44	; "[HESDKExt] ShowCommunity called"
+	114	[142]	CALL     	6 2 1	; 1 in 0 out
+	115	[143]	LOADTRUE 	6
+	116	[143]	RETURN1  	6
+	117	[144]	RETURN0  	
+constants (45) for 000001bba7069c20:
+	0	N	nil
+	1	S	"type"
+	2	S	"function"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"LogWarn"
+	6	S	"[HESDKExt] ShowCommunity callback must be a function or nil"
+	7	S	"UE"
+	8	S	"FHeCommunityInfo"
+	9	S	"Uver"
+	10	S	"VersionUpdateManager"
+	11	S	"Version"
+	12	S	""
+	13	S	"NetWork"
+	14	S	"PlayerInfo"
+	15	S	"Roleid"
+	16	S	"tostring"
+	17	S	"role_id"
+	18	S	"[HESDKExt] ShowCommunity: PlayerInfo is nil, Roleid will be empty"
+	19	S	"UserId"
+	20	S	"GetUserID"
+	21	S	"Rolesid"
+	22	S	"GetServerID"
+	23	S	"UserName"
+	24	S	"UrlEncode"
+	25	S	"GetMainRoleName"
+	26	S	"Vip"
+	27	S	"1"
+	28	S	"Roleavatar"
+	29	S	"Gold"
+	30	S	"PoorNetworkTips"
+	31	S	"SureTips"
+	32	S	"LoadFailedTips"
+	33	S	"useCustomerService"
+	34	B	true
+	35	S	"useCommunity"
+	36	B	false
+	37	S	"useRaiders"
+	38	S	"Url"
+	39	S	"First"
+	40	S	"CommunityClosedCallback"
+	41	S	"UCommunityExtension"
+	42	S	"ShowCommunityWithCallback"
+	43	S	"Log"
+	44	S	"[HESDKExt] ShowCommunity called"
+locals (6) for 000001bba7069c20:
+	0	self	1	118
+	1	PoorNetworkTips	1	118
+	2	SureTips	1	118
+	3	LoadFailedTips	1	118
+	4	Callback	1	118
+	5	info	18	118
+upvalues (2) for 000001bba7069c20:
+	0	_ENV	0	0
+	1	ReportApi	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:148,153> (15 instructions at 000001bba7066140)
+1 param, 2 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[149]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[149]	EQK      	1 1 1	; nil
+	3	[149]	JMP      	4	; to 8
+	4	[149]	GETTABUP 	1 0 0	; _ENV "UE"
+	5	[149]	GETFIELD 	1 1 2	; "UCommunityExtension"
+	6	[149]	EQK      	1 1 0	; nil
+	7	[149]	JMP      	2	; to 10
+	8	[150]	LOADFALSE	1
+	9	[150]	RETURN1  	1
+	10	[152]	GETTABUP 	1 0 0	; _ENV "UE"
+	11	[152]	GETFIELD 	1 1 2	; "UCommunityExtension"
+	12	[152]	GETFIELD 	1 1 3	; "IsCommunityCloseCallbackSupported"
+	13	[152]	TAILCALL 	1 1 0	; 0 in
+	14	[152]	RETURN   	1 0 0	; all out
+	15	[153]	RETURN0  	
+constants (4) for 000001bba7066140:
+	0	S	"UE"
+	1	N	nil
+	2	S	"UCommunityExtension"
+	3	S	"IsCommunityCloseCallbackSupported"
+locals (1) for 000001bba7066140:
+	0	self	1	16
+upvalues (1) for 000001bba7066140:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:156,162> (7 instructions at 000001bba70661d0)
+1 param, 3 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[157]	GETFIELD 	1 0 0	; "CommunityClosedCallback"
+	2	[158]	SETFIELD 	0 0 1k	; "CommunityClosedCallback" nil
+	3	[159]	TEST     	1 0
+	4	[159]	JMP      	2	; to 7
+	5	[160]	MOVE     	2 1
+	6	[160]	CALL     	2 1 1	; 0 in 0 out
+	7	[162]	RETURN0  	
+constants (2) for 000001bba70661d0:
+	0	S	"CommunityClosedCallback"
+	1	N	nil
+locals (2) for 000001bba70661d0:
+	0	self	1	8
+	1	Callback	2	8
+upvalues (0) for 000001bba70661d0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:166,168> (5 instructions at 000001bba7066260)
+2 params, 4 slots, 1 upvalue, 2 locals, 1 constant, 0 functions
+	1	[167]	GETTABUP 	2 0 0	; PlayerGameEventApi "PlayerGameEvent"
+	2	[167]	MOVE     	3 1
+	3	[167]	TAILCALL 	2 2 0	; 1 in
+	4	[167]	RETURN   	2 0 0	; all out
+	5	[168]	RETURN0  	
+constants (1) for 000001bba7066260:
+	0	S	"PlayerGameEvent"
+locals (2) for 000001bba7066260:
+	0	self	1	6
+	1	EventData	1	6
+upvalues (1) for 000001bba7066260:
+	0	PlayerGameEventApi	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:172,174> (5 instructions at 000001bba70662f0)
+2 params, 4 slots, 1 upvalue, 2 locals, 1 constant, 0 functions
+	1	[173]	GETTABUP 	2 0 0	; PlayerGameEventApi "PlayerGameEventList"
+	2	[173]	MOVE     	3 1
+	3	[173]	TAILCALL 	2 2 0	; 1 in
+	4	[173]	RETURN   	2 0 0	; all out
+	5	[174]	RETURN0  	
+constants (1) for 000001bba70662f0:
+	0	S	"PlayerGameEventList"
+locals (2) for 000001bba70662f0:
+	0	self	1	6
+	1	EventList	1	6
+upvalues (1) for 000001bba70662f0:
+	0	PlayerGameEventApi	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:178,180> (6 instructions at 000001bba706fa40)
+2 params, 4 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[179]	GETTABUP 	2 0 0	; _ENV "UE"
+	2	[179]	GETFIELD 	2 2 1	; "USPGameLuaFunctionLibrary"
+	3	[179]	GETFIELD 	2 2 2	; "OnGamepadKeyInput"
+	4	[179]	MOVE     	3 1
+	5	[179]	CALL     	2 2 1	; 1 in 0 out
+	6	[180]	RETURN0  	
+constants (3) for 000001bba706fa40:
+	0	S	"UE"
+	1	S	"USPGameLuaFunctionLibrary"
+	2	S	"OnGamepadKeyInput"
+locals (2) for 000001bba706fa40:
+	0	self	1	7
+	1	KeyCode	1	7
+upvalues (1) for 000001bba706fa40:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:184,193> (26 instructions at 000001bba706f0b0)
+1 param, 3 slots, 1 upvalue, 1 local, 8 constants, 0 functions
+	1	[185]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[185]	EQK      	1 1 1	; nil
+	3	[185]	JMP      	9	; to 13
+	4	[185]	GETTABUP 	1 0 0	; _ENV "UE"
+	5	[185]	GETFIELD 	1 1 2	; "USPGameLuaFunctionLibrary"
+	6	[185]	EQK      	1 1 1	; nil
+	7	[185]	JMP      	5	; to 13
+	8	[186]	GETTABUP 	1 0 0	; _ENV "UE"
+	9	[186]	GETFIELD 	1 1 2	; "USPGameLuaFunctionLibrary"
+	10	[186]	GETFIELD 	1 1 3	; "ShowPersonColl"
+	11	[186]	EQK      	1 1 0	; nil
+	12	[186]	JMP      	7	; to 20
+	13	[187]	GETTABUP 	1 0 4	; _ENV "_SP"
+	14	[187]	GETFIELD 	1 1 5	; "Logger"
+	15	[187]	GETFIELD 	1 1 6	; "LogWarn"
+	16	[187]	LOADK    	2 7	; "[HESDKExt] ShowPersonColl is unavailable"
+	17	[187]	CALL     	1 2 1	; 1 in 0 out
+	18	[188]	LOADFALSE	1
+	19	[188]	RETURN1  	1
+	20	[191]	GETTABUP 	1 0 0	; _ENV "UE"
+	21	[191]	GETFIELD 	1 1 2	; "USPGameLuaFunctionLibrary"
+	22	[191]	GETFIELD 	1 1 3	; "ShowPersonColl"
+	23	[191]	CALL     	1 1 1	; 0 in 0 out
+	24	[192]	LOADTRUE 	1
+	25	[192]	RETURN1  	1
+	26	[193]	RETURN0  	
+constants (8) for 000001bba706f0b0:
+	0	S	"UE"
+	1	N	nil
+	2	S	"USPGameLuaFunctionLibrary"
+	3	S	"ShowPersonColl"
+	4	S	"_SP"
+	5	S	"Logger"
+	6	S	"LogWarn"
+	7	S	"[HESDKExt] ShowPersonColl is unavailable"
+locals (1) for 000001bba706f0b0:
+	0	self	1	27
+upvalues (1) for 000001bba706f0b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:209,234> (58 instructions at 000001bba706f020)
+2 params, 5 slots, 1 upvalue, 2 locals, 14 constants, 1 function
+	1	[210]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[210]	MOVE     	3 1
+	3	[210]	CALL     	2 2 2	; 1 in 1 out
+	4	[210]	EQK      	2 1 1	; "function"
+	5	[210]	JMP      	7	; to 13
+	6	[211]	GETTABUP 	2 0 2	; _ENV "_SP"
+	7	[211]	GETFIELD 	2 2 3	; "Logger"
+	8	[211]	GETFIELD 	2 2 4	; "LogWarn"
+	9	[211]	LOADK    	3 5	; "[HESDKExt] GetIpInfo callback must be a function"
+	10	[211]	CALL     	2 2 1	; 1 in 0 out
+	11	[212]	LOADFALSE	2
+	12	[212]	RETURN   	2 2 0	; 1 out
+	13	[215]	GETTABUP 	2 0 6	; _ENV "UE"
+	14	[215]	EQK      	2 7 1	; nil
+	15	[215]	JMP      	9	; to 25
+	16	[215]	GETTABUP 	2 0 6	; _ENV "UE"
+	17	[215]	GETFIELD 	2 2 8	; "USPGameLuaFunctionLibrary"
+	18	[215]	EQK      	2 7 1	; nil
+	19	[215]	JMP      	5	; to 25
+	20	[216]	GETTABUP 	2 0 6	; _ENV "UE"
+	21	[216]	GETFIELD 	2 2 8	; "USPGameLuaFunctionLibrary"
+	22	[216]	GETFIELD 	2 2 9	; "GetIpInfo"
+	23	[216]	EQK      	2 7 0	; nil
+	24	[216]	JMP      	11	; to 36
+	25	[217]	GETTABUP 	2 0 2	; _ENV "_SP"
+	26	[217]	GETFIELD 	2 2 3	; "Logger"
+	27	[217]	GETFIELD 	2 2 4	; "LogWarn"
+	28	[217]	LOADK    	3 10	; "[HESDKExt] GetIpInfo is unavailable"
+	29	[217]	CALL     	2 2 1	; 1 in 0 out
+	30	[218]	MOVE     	2 1
+	31	[218]	LOADI    	3 0
+	32	[218]	LOADNIL  	4 0	; 1 out
+	33	[218]	CALL     	2 3 1	; 2 in 0 out
+	34	[219]	LOADFALSE	2
+	35	[219]	RETURN   	2 2 0	; 1 out
+	36	[222]	GETFIELD 	2 0 11	; "IpInfoPending"
+	37	[222]	TEST     	2 0
+	38	[222]	JMP      	11	; to 50
+	39	[223]	GETTABUP 	2 0 2	; _ENV "_SP"
+	40	[223]	GETFIELD 	2 2 3	; "Logger"
+	41	[223]	GETFIELD 	2 2 4	; "LogWarn"
+	42	[223]	LOADK    	3 12	; "[HESDKExt] GetIpInfo request is already pending"
+	43	[223]	CALL     	2 2 1	; 1 in 0 out
+	44	[224]	MOVE     	2 1
+	45	[224]	LOADI    	3 0
+	46	[224]	LOADNIL  	4 0	; 1 out
+	47	[224]	CALL     	2 3 1	; 2 in 0 out
+	48	[225]	LOADFALSE	2
+	49	[225]	RETURN   	2 2 0	; 1 out
+	50	[228]	SETFIELD 	0 11 13k	; "IpInfoPending" true
+	51	[229]	GETTABUP 	2 0 6	; _ENV "UE"
+	52	[229]	GETFIELD 	2 2 8	; "USPGameLuaFunctionLibrary"
+	53	[229]	GETFIELD 	2 2 9	; "GetIpInfo"
+	54	[232]	CLOSURE  	3 0	; 000001bba706f140
+	55	[229]	CALL     	2 2 1	; 1 in 0 out
+	56	[233]	LOADTRUE 	2
+	57	[233]	RETURN   	2 2 0	; 1 out
+	58	[234]	RETURN   	2 1 0	; 0 out
+constants (14) for 000001bba706f020:
+	0	S	"type"
+	1	S	"function"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[HESDKExt] GetIpInfo callback must be a function"
+	6	S	"UE"
+	7	N	nil
+	8	S	"USPGameLuaFunctionLibrary"
+	9	S	"GetIpInfo"
+	10	S	"[HESDKExt] GetIpInfo is unavailable"
+	11	S	"IpInfoPending"
+	12	S	"[HESDKExt] GetIpInfo request is already pending"
+	13	B	true
+locals (2) for 000001bba706f020:
+	0	self	1	59
+	1	Callback	1	59
+upvalues (1) for 000001bba706f020:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:229,232> (6 instructions at 000001bba706f140)
+3 params, 6 slots, 2 upvalues, 3 locals, 2 constants, 0 functions
+	1	[230]	SETTABUP 	0 0 1k	; self "IpInfoPending" false
+	2	[231]	GETUPVAL 	3 1	; Callback
+	3	[231]	MOVE     	4 1
+	4	[231]	MOVE     	5 2
+	5	[231]	CALL     	3 3 1	; 2 in 0 out
+	6	[232]	RETURN0  	
+constants (2) for 000001bba706f140:
+	0	S	"IpInfoPending"
+	1	B	false
+locals (3) for 000001bba706f140:
+	0	_	1	7
+	1	Status	1	7
+	2	IpInfo	1	7
+upvalues (2) for 000001bba706f140:
+	0	self	1	0
+	1	Callback	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:240,262> (59 instructions at 000001bba706f6e0)
+4 params, 9 slots, 2 upvalues, 5 locals, 15 constants, 0 functions
+	1	[241]	GETTABUP 	4 0 0	; _ENV "type"
+	2	[241]	MOVE     	5 3
+	3	[241]	CALL     	4 2 2	; 1 in 1 out
+	4	[241]	EQK      	4 1 1	; "function"
+	5	[241]	JMP      	6	; to 12
+	6	[242]	GETTABUP 	4 0 2	; _ENV "_SP"
+	7	[242]	GETFIELD 	4 4 3	; "Logger"
+	8	[242]	GETFIELD 	4 4 4	; "LogWarn"
+	9	[242]	LOADK    	5 5	; "[HESDKExt] ReportPlatformEvent callback must be a function"
+	10	[242]	CALL     	4 2 1	; 1 in 0 out
+	11	[243]	RETURN0  	
+	12	[246]	GETFIELD 	4 0 6	; "PlatformEventCallbacks"
+	13	[246]	EQK      	4 7 0	; nil
+	14	[246]	JMP      	10	; to 25
+	15	[247]	GETTABUP 	4 0 2	; _ENV "_SP"
+	16	[247]	GETFIELD 	4 4 3	; "Logger"
+	17	[247]	GETFIELD 	4 4 4	; "LogWarn"
+	18	[247]	LOADK    	5 8	; "[HESDKExt] ReportPlatformEvent is not initialized"
+	19	[247]	CALL     	4 2 1	; 1 in 0 out
+	20	[248]	MOVE     	4 3
+	21	[248]	LOADI    	5 0
+	22	[248]	LOADK    	6 9	; "ReportPlatformEvent is not initialized"
+	23	[248]	CALL     	4 3 1	; 2 in 0 out
+	24	[249]	RETURN0  	
+	25	[252]	GETTABUP 	4 0 10	; _ENV "UE"
+	26	[252]	EQK      	4 7 1	; nil
+	27	[252]	JMP      	9	; to 37
+	28	[252]	GETTABUP 	4 0 10	; _ENV "UE"
+	29	[252]	GETFIELD 	4 4 11	; "UPlatformEventExtension"
+	30	[252]	EQK      	4 7 1	; nil
+	31	[252]	JMP      	5	; to 37
+	32	[253]	GETTABUP 	4 0 10	; _ENV "UE"
+	33	[253]	GETFIELD 	4 4 11	; "UPlatformEventExtension"
+	34	[253]	GETFIELD 	4 4 12	; "ReportPlatformEvent"
+	35	[253]	EQK      	4 7 0	; nil
+	36	[253]	JMP      	10	; to 47
+	37	[254]	GETTABUP 	4 0 2	; _ENV "_SP"
+	38	[254]	GETFIELD 	4 4 3	; "Logger"
+	39	[254]	GETFIELD 	4 4 4	; "LogWarn"
+	40	[254]	LOADK    	5 13	; "[HESDKExt] ReportPlatformEvent is unavailable"
+	41	[254]	CALL     	4 2 1	; 1 in 0 out
+	42	[255]	MOVE     	4 3
+	43	[255]	LOADI    	5 0
+	44	[255]	LOADK    	6 14	; "ReportPlatformEvent is unavailable"
+	45	[255]	CALL     	4 3 1	; 2 in 0 out
+	46	[256]	RETURN0  	
+	47	[259]	GETUPVAL 	4 1	; AllocatePlatformEventRequestId
+	48	[259]	GETFIELD 	5 0 6	; "PlatformEventCallbacks"
+	49	[259]	CALL     	4 2 2	; 1 in 1 out
+	50	[260]	GETFIELD 	5 0 6	; "PlatformEventCallbacks"
+	51	[260]	SETTABLE 	5 4 3
+	52	[261]	GETTABUP 	5 0 10	; _ENV "UE"
+	53	[261]	GETFIELD 	5 5 11	; "UPlatformEventExtension"
+	54	[261]	GETFIELD 	5 5 12	; "ReportPlatformEvent"
+	55	[261]	MOVE     	6 4
+	56	[261]	MOVE     	7 1
+	57	[261]	MOVE     	8 2
+	58	[261]	CALL     	5 4 1	; 3 in 0 out
+	59	[262]	RETURN0  	
+constants (15) for 000001bba706f6e0:
+	0	S	"type"
+	1	S	"function"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[HESDKExt] ReportPlatformEvent callback must be a function"
+	6	S	"PlatformEventCallbacks"
+	7	N	nil
+	8	S	"[HESDKExt] ReportPlatformEvent is not initialized"
+	9	S	"ReportPlatformEvent is not initialized"
+	10	S	"UE"
+	11	S	"UPlatformEventExtension"
+	12	S	"ReportPlatformEvent"
+	13	S	"[HESDKExt] ReportPlatformEvent is unavailable"
+	14	S	"ReportPlatformEvent is unavailable"
+locals (5) for 000001bba706f6e0:
+	0	self	1	60
+	1	EventName	1	60
+	2	PropertiesJson	1	60
+	3	Callback	1	60
+	4	RequestId	50	60
+upvalues (2) for 000001bba706f6e0:
+	0	_ENV	0	0
+	1	AllocatePlatformEventRequestId	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:264,276> (26 instructions at 000001bba706f410)
+5 params, 11 slots, 1 upvalue, 6 locals, 7 constants, 0 functions
+	1	[265]	GETFIELD 	5 0 0	; "PlatformEventCallbacks"
+	2	[265]	TEST     	5 0
+	3	[265]	JMP      	2	; to 6
+	4	[265]	GETFIELD 	5 0 0	; "PlatformEventCallbacks"
+	5	[265]	GETTABLE 	5 5 2
+	6	[266]	EQK      	5 1 0	; nil
+	7	[266]	JMP      	12	; to 20
+	8	[267]	GETTABUP 	6 0 2	; _ENV "_SP"
+	9	[267]	GETFIELD 	6 6 3	; "Logger"
+	10	[267]	GETFIELD 	6 6 4	; "LogWarn"
+	11	[268]	LOADK    	7 5	; "[HESDKExt] ReportPlatformEvent callback not found: EventName=%s RequestId=%s"
+	12	[269]	GETTABUP 	8 0 6	; _ENV "tostring"
+	13	[269]	MOVE     	9 1
+	14	[269]	CALL     	8 2 2	; 1 in 1 out
+	15	[270]	GETTABUP 	9 0 6	; _ENV "tostring"
+	16	[270]	MOVE     	10 2
+	17	[270]	CALL     	9 2 0	; 1 in all out
+	18	[267]	CALL     	6 0 1	; all in 0 out
+	19	[271]	RETURN0  	
+	20	[274]	GETFIELD 	6 0 0	; "PlatformEventCallbacks"
+	21	[274]	SETTABLE 	6 2 1k	; nil
+	22	[275]	MOVE     	6 5
+	23	[275]	MOVE     	7 3
+	24	[275]	MOVE     	8 4
+	25	[275]	CALL     	6 3 1	; 2 in 0 out
+	26	[276]	RETURN0  	
+constants (7) for 000001bba706f410:
+	0	S	"PlatformEventCallbacks"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[HESDKExt] ReportPlatformEvent callback not found: EventName=%s RequestId=%s"
+	6	S	"tostring"
+locals (6) for 000001bba706f410:
+	0	self	1	27
+	1	EventName	1	27
+	2	RequestId	1	27
+	3	States	1	27
+	4	Message	1	27
+	5	Callback	6	27
+upvalues (1) for 000001bba706f410:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:281,303> (57 instructions at 000001bba706fd10)
+2 params, 5 slots, 1 upvalue, 2 locals, 15 constants, 0 functions
+	1	[282]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[282]	MOVE     	3 1
+	3	[282]	CALL     	2 2 2	; 1 in 1 out
+	4	[282]	EQK      	2 1 1	; "function"
+	5	[282]	JMP      	7	; to 13
+	6	[283]	GETTABUP 	2 0 2	; _ENV "_SP"
+	7	[283]	GETFIELD 	2 2 3	; "Logger"
+	8	[283]	GETFIELD 	2 2 4	; "LogWarn"
+	9	[283]	LOADK    	3 5	; "[HESDKExt] ShowProfileCenter callback must be a function"
+	10	[283]	CALL     	2 2 1	; 1 in 0 out
+	11	[284]	LOADFALSE	2
+	12	[284]	RETURN1  	2
+	13	[287]	GETTABUP 	2 0 6	; _ENV "UE"
+	14	[287]	EQK      	2 7 1	; nil
+	15	[287]	JMP      	9	; to 25
+	16	[287]	GETTABUP 	2 0 6	; _ENV "UE"
+	17	[287]	GETFIELD 	2 2 8	; "UProfileCenterExtension"
+	18	[287]	EQK      	2 7 1	; nil
+	19	[287]	JMP      	5	; to 25
+	20	[288]	GETTABUP 	2 0 6	; _ENV "UE"
+	21	[288]	GETFIELD 	2 2 8	; "UProfileCenterExtension"
+	22	[288]	GETFIELD 	2 2 9	; "ShowProfileCenter"
+	23	[288]	EQK      	2 7 0	; nil
+	24	[288]	JMP      	11	; to 36
+	25	[289]	GETTABUP 	2 0 2	; _ENV "_SP"
+	26	[289]	GETFIELD 	2 2 3	; "Logger"
+	27	[289]	GETFIELD 	2 2 4	; "LogWarn"
+	28	[289]	LOADK    	3 10	; "[HESDKExt] ShowProfileCenter is unavailable"
+	29	[289]	CALL     	2 2 1	; 1 in 0 out
+	30	[290]	MOVE     	2 1
+	31	[290]	LOADI    	3 0
+	32	[290]	LOADK    	4 11	; "ShowProfileCenter is unavailable"
+	33	[290]	CALL     	2 3 1	; 2 in 0 out
+	34	[291]	LOADFALSE	2
+	35	[291]	RETURN1  	2
+	36	[294]	GETFIELD 	2 0 12	; "ProfileCenterCallback"
+	37	[294]	EQK      	2 7 1	; nil
+	38	[294]	JMP      	11	; to 50
+	39	[295]	GETTABUP 	2 0 2	; _ENV "_SP"
+	40	[295]	GETFIELD 	2 2 3	; "Logger"
+	41	[295]	GETFIELD 	2 2 4	; "LogWarn"
+	42	[295]	LOADK    	3 13	; "[HESDKExt] ShowProfileCenter request is already pending"
+	43	[295]	CALL     	2 2 1	; 1 in 0 out
+	44	[296]	MOVE     	2 1
+	45	[296]	LOADI    	3 0
+	46	[296]	LOADK    	4 14	; "ShowProfileCenter request is already pending"
+	47	[296]	CALL     	2 3 1	; 2 in 0 out
+	48	[297]	LOADFALSE	2
+	49	[297]	RETURN1  	2
+	50	[300]	SETFIELD 	0 12 1	; "ProfileCenterCallback"
+	51	[301]	GETTABUP 	2 0 6	; _ENV "UE"
+	52	[301]	GETFIELD 	2 2 8	; "UProfileCenterExtension"
+	53	[301]	GETFIELD 	2 2 9	; "ShowProfileCenter"
+	54	[301]	CALL     	2 1 1	; 0 in 0 out
+	55	[302]	LOADTRUE 	2
+	56	[302]	RETURN1  	2
+	57	[303]	RETURN0  	
+constants (15) for 000001bba706fd10:
+	0	S	"type"
+	1	S	"function"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[HESDKExt] ShowProfileCenter callback must be a function"
+	6	S	"UE"
+	7	N	nil
+	8	S	"UProfileCenterExtension"
+	9	S	"ShowProfileCenter"
+	10	S	"[HESDKExt] ShowProfileCenter is unavailable"
+	11	S	"ShowProfileCenter is unavailable"
+	12	S	"ProfileCenterCallback"
+	13	S	"[HESDKExt] ShowProfileCenter request is already pending"
+	14	S	"ShowProfileCenter request is already pending"
+locals (2) for 000001bba706fd10:
+	0	self	1	58
+	1	Callback	1	58
+upvalues (1) for 000001bba706fd10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:305,311> (9 instructions at 000001bba706f4a0)
+3 params, 7 slots, 0 upvalues, 4 locals, 2 constants, 0 functions
+	1	[306]	GETFIELD 	3 0 0	; "ProfileCenterCallback"
+	2	[307]	SETFIELD 	0 0 1k	; "ProfileCenterCallback" nil
+	3	[308]	TEST     	3 0
+	4	[308]	JMP      	4	; to 9
+	5	[309]	MOVE     	4 3
+	6	[309]	MOVE     	5 1
+	7	[309]	MOVE     	6 2
+	8	[309]	CALL     	4 3 1	; 2 in 0 out
+	9	[311]	RETURN0  	
+constants (2) for 000001bba706f4a0:
+	0	S	"ProfileCenterCallback"
+	1	N	nil
+locals (4) for 000001bba706f4a0:
+	0	self	1	10
+	1	States	1	10
+	2	Message	1	10
+	3	Callback	2	10
+upvalues (0) for 000001bba706f4a0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:330,353> (48 instructions at 000001bba706fc80)
+3 params, 11 slots, 1 upvalue, 10 locals, 14 constants, 1 function
+	1	[331]	EQK      	1 0 1	; nil
+	2	[331]	JMP      	5	; to 8
+	3	[331]	GETTABUP 	3 0 1	; _ENV "type"
+	4	[331]	MOVE     	4 1
+	5	[331]	CALL     	3 2 2	; 1 in 1 out
+	6	[331]	EQK      	3 2 1	; "table"
+	7	[331]	JMP      	7	; to 15
+	8	[332]	GETTABUP 	3 0 3	; _ENV "_SP"
+	9	[332]	GETFIELD 	3 3 4	; "Logger"
+	10	[332]	GETFIELD 	3 3 5	; "LogWarn"
+	11	[332]	LOADK    	4 6	; "[HESDKExt] ShowWebPageByHeSDK WebConfig is invalid"
+	12	[332]	CALL     	3 2 1	; 1 in 0 out
+	13	[333]	LOADFALSE	3
+	14	[333]	RETURN   	3 2 0	; 1 out
+	15	[336]	EQK      	2 0 1	; nil
+	16	[336]	JMP      	12	; to 29
+	17	[336]	GETTABUP 	3 0 1	; _ENV "type"
+	18	[336]	MOVE     	4 2
+	19	[336]	CALL     	3 2 2	; 1 in 1 out
+	20	[336]	EQK      	3 7 1	; "function"
+	21	[336]	JMP      	7	; to 29
+	22	[337]	GETTABUP 	3 0 3	; _ENV "_SP"
+	23	[337]	GETFIELD 	3 3 4	; "Logger"
+	24	[337]	GETFIELD 	3 3 5	; "LogWarn"
+	25	[337]	LOADK    	4 8	; "[HESDKExt] ShowWebPageByHeSDK callback must be a function or nil"
+	26	[337]	CALL     	3 2 1	; 1 in 0 out
+	27	[338]	LOADFALSE	3
+	28	[338]	RETURN   	3 2 0	; 1 out
+	29	[341]	GETTABUP 	3 0 9	; _ENV "UE"
+	30	[341]	GETFIELD 	3 3 10	; "FHeWebPageInfo"
+	31	[341]	CALL     	3 1 2	; 0 in 1 out
+	32	[342]	GETTABUP 	4 0 11	; _ENV "pairs"
+	33	[342]	MOVE     	5 1
+	34	[342]	CALL     	4 2 5	; 1 in 4 out
+	35	[342]	TFORPREP 	4 1	; to 37
+	36	[343]	SETTABLE 	3 8 9
+	37	[342]	TFORCALL 	4 2
+	38	[342]	TFORLOOP 	4 3	; to 36
+	39	[344]	CLOSE    	4
+	40	[346]	GETTABUP 	4 0 9	; _ENV "UE"
+	41	[346]	GETFIELD 	4 4 12	; "USPUIFunctionLibrary"
+	42	[346]	GETFIELD 	4 4 13	; "ShowWebPageWithCallbackByHeSDK"
+	43	[346]	MOVE     	5 3
+	44	[350]	CLOSURE  	6 0	; 000001bba706fb60
+	45	[346]	CALL     	4 3 1	; 2 in 0 out
+	46	[352]	LOADTRUE 	4
+	47	[352]	RETURN   	4 2 0	; 1 out
+	48	[353]	RETURN   	4 1 0	; 0 out
+constants (14) for 000001bba706fc80:
+	0	N	nil
+	1	S	"type"
+	2	S	"table"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"LogWarn"
+	6	S	"[HESDKExt] ShowWebPageByHeSDK WebConfig is invalid"
+	7	S	"function"
+	8	S	"[HESDKExt] ShowWebPageByHeSDK callback must be a function or nil"
+	9	S	"UE"
+	10	S	"FHeWebPageInfo"
+	11	S	"pairs"
+	12	S	"USPUIFunctionLibrary"
+	13	S	"ShowWebPageWithCallbackByHeSDK"
+locals (10) for 000001bba706fc80:
+	0	self	1	49
+	1	WebConfig	1	49
+	2	Callback	1	49
+	3	WebPageInfo	32	49
+	4	(for state)	35	39
+	5	(for state)	35	39
+	6	(for state)	35	39
+	7	(for state)	35	39
+	8	FieldName	36	37
+	9	Value	36	37
+upvalues (1) for 000001bba706fc80:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:346,350> (8 instructions at 000001bba706fb60)
+3 params, 6 slots, 1 upvalue, 3 locals, 0 constants, 0 functions
+	1	[347]	GETUPVAL 	3 0	; Callback
+	2	[347]	TEST     	3 0
+	3	[347]	JMP      	4	; to 8
+	4	[348]	GETUPVAL 	3 0	; Callback
+	5	[348]	MOVE     	4 1
+	6	[348]	MOVE     	5 2
+	7	[348]	CALL     	3 3 1	; 2 in 0 out
+	8	[350]	RETURN0  	
+constants (0) for 000001bba706fb60:
+locals (3) for 000001bba706fb60:
+	0	_	1	9
+	1	States	1	9
+	2	Message	1	9
+upvalues (1) for 000001bba706fb60:
+	0	Callback	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:359,361> (6 instructions at 000001bba706fbf0)
+3 params, 6 slots, 1 upvalue, 3 locals, 1 constant, 0 functions
+	1	[360]	GETTABUP 	3 0 0	; ReportApi "SubmitReport"
+	2	[360]	MOVE     	4 1
+	3	[360]	MOVE     	5 2
+	4	[360]	TAILCALL 	3 3 0	; 2 in
+	5	[360]	RETURN   	3 0 0	; all out
+	6	[361]	RETURN0  	
+constants (1) for 000001bba706fbf0:
+	0	S	"SubmitReport"
+locals (3) for 000001bba706fbf0:
+	0	self	1	7
+	1	Params	1	7
+	2	Callback	1	7
+upvalues (1) for 000001bba706fbf0:
+	0	ReportApi	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:366,382> (36 instructions at 000001bba706f530)
+2 params, 5 slots, 2 upvalues, 3 locals, 13 constants, 0 functions
+	1	[367]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[367]	MOVE     	3 1
+	3	[367]	CALL     	2 2 2	; 1 in 1 out
+	4	[367]	EQK      	2 1 1	; "function"
+	5	[367]	JMP      	6	; to 12
+	6	[368]	GETTABUP 	2 0 2	; _ENV "_SP"
+	7	[368]	GETFIELD 	2 2 3	; "Logger"
+	8	[368]	GETFIELD 	2 2 4	; "LogWarn"
+	9	[368]	LOADK    	3 5	; "[HESDKExt] FetchProfileAuthorizeTicket callback must be a function"
+	10	[368]	CALL     	2 2 1	; 1 in 0 out
+	11	[369]	RETURN0  	
+	12	[372]	GETFIELD 	2 0 6	; "ProfileAuthorizeCallbacks"
+	13	[372]	EQK      	2 7 0	; nil
+	14	[372]	JMP      	10	; to 25
+	15	[373]	GETTABUP 	2 0 2	; _ENV "_SP"
+	16	[373]	GETFIELD 	2 2 3	; "Logger"
+	17	[373]	GETFIELD 	2 2 4	; "LogWarn"
+	18	[373]	LOADK    	3 8	; "[HESDKExt] FetchProfileAuthorizeTicket is not initialized"
+	19	[373]	CALL     	2 2 1	; 1 in 0 out
+	20	[374]	MOVE     	2 1
+	21	[374]	LOADI    	3 0
+	22	[374]	LOADK    	4 9	; "FetchProfileAuthorizeTicket is not initialized"
+	23	[374]	CALL     	2 3 1	; 2 in 0 out
+	24	[375]	RETURN0  	
+	25	[378]	GETUPVAL 	2 1	; AllocateProfileAuthorizeRequestId
+	26	[378]	GETFIELD 	3 0 6	; "ProfileAuthorizeCallbacks"
+	27	[378]	CALL     	2 2 2	; 1 in 1 out
+	28	[379]	GETFIELD 	3 0 6	; "ProfileAuthorizeCallbacks"
+	29	[379]	SETTABLE 	3 2 1
+	30	[380]	GETTABUP 	3 0 10	; _ENV "UE"
+	31	[380]	GETFIELD 	3 3 11	; "ULoginExtension"
+	32	[380]	GETFIELD 	3 3 12	; "FetchProfileAuthorizeTicket"
+	33	[380]	MOVE     	4 2
+	34	[380]	CALL     	3 2 1	; 1 in 0 out
+	35	[381]	RETURN1  	2
+	36	[382]	RETURN0  	
+constants (13) for 000001bba706f530:
+	0	S	"type"
+	1	S	"function"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[HESDKExt] FetchProfileAuthorizeTicket callback must be a function"
+	6	S	"ProfileAuthorizeCallbacks"
+	7	N	nil
+	8	S	"[HESDKExt] FetchProfileAuthorizeTicket is not initialized"
+	9	S	"FetchProfileAuthorizeTicket is not initialized"
+	10	S	"UE"
+	11	S	"ULoginExtension"
+	12	S	"FetchProfileAuthorizeTicket"
+locals (3) for 000001bba706f530:
+	0	self	1	37
+	1	Callback	1	37
+	2	RequestId	28	37
+upvalues (2) for 000001bba706f530:
+	0	_ENV	0	0
+	1	AllocateProfileAuthorizeRequestId	1	8
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:384,395> (23 instructions at 000001bba706f920)
+4 params, 9 slots, 1 upvalue, 5 locals, 7 constants, 0 functions
+	1	[385]	GETFIELD 	4 0 0	; "ProfileAuthorizeCallbacks"
+	2	[385]	TEST     	4 0
+	3	[385]	JMP      	2	; to 6
+	4	[385]	GETFIELD 	4 0 0	; "ProfileAuthorizeCallbacks"
+	5	[385]	GETTABLE 	4 4 1
+	6	[386]	EQK      	4 1 0	; nil
+	7	[386]	JMP      	9	; to 17
+	8	[387]	GETTABUP 	5 0 2	; _ENV "_SP"
+	9	[387]	GETFIELD 	5 5 3	; "Logger"
+	10	[387]	GETFIELD 	5 5 4	; "LogWarn"
+	11	[388]	LOADK    	6 5	; "[HESDKExt] FetchProfileAuthorizeTicket callback not found: RequestId=%s"
+	12	[389]	GETTABUP 	7 0 6	; _ENV "tostring"
+	13	[389]	MOVE     	8 1
+	14	[389]	CALL     	7 2 0	; 1 in all out
+	15	[387]	CALL     	5 0 1	; all in 0 out
+	16	[390]	RETURN0  	
+	17	[393]	GETFIELD 	5 0 0	; "ProfileAuthorizeCallbacks"
+	18	[393]	SETTABLE 	5 1 1k	; nil
+	19	[394]	MOVE     	5 4
+	20	[394]	MOVE     	6 2
+	21	[394]	MOVE     	7 3
+	22	[394]	CALL     	5 3 1	; 2 in 0 out
+	23	[395]	RETURN0  	
+constants (7) for 000001bba706f920:
+	0	S	"ProfileAuthorizeCallbacks"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[HESDKExt] FetchProfileAuthorizeTicket callback not found: RequestId=%s"
+	6	S	"tostring"
+locals (5) for 000001bba706f920:
+	0	self	1	24
+	1	RequestId	1	24
+	2	States	1	24
+	3	Ticket	1	24
+	4	Callback	6	24
+upvalues (1) for 000001bba706f920:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:442,451> (32 instructions at 000001bba706fda0)
+1 param, 4 slots, 2 upvalues, 3 locals, 11 constants, 0 functions
+	1	[443]	GETTABUP 	1 0 0	; _ENV "string"
+	2	[443]	GETFIELD 	1 1 1	; "lower"
+	3	[443]	GETTABUP 	2 0 2	; _ENV "tostring"
+	4	[443]	GETTABUP 	3 0 3	; _ENV "_SP"
+	5	[443]	GETFIELD 	3 3 4	; "GEnv"
+	6	[443]	TEST     	3 0
+	7	[443]	JMP      	5	; to 13
+	8	[443]	GETTABUP 	3 0 3	; _ENV "_SP"
+	9	[443]	GETFIELD 	3 3 4	; "GEnv"
+	10	[443]	GETFIELD 	3 3 5	; "Platform"
+	11	[443]	TEST     	3 1
+	12	[443]	JMP      	1	; to 14
+	13	[443]	LOADK    	3 6	; ""
+	14	[443]	CALL     	2 2 0	; 1 in all out
+	15	[443]	CALL     	1 0 2	; all in 1 out
+	16	[444]	GETTABUP 	2 1 7	; PermissionKeysByPlatform "IOS"
+	17	[445]	EQK      	1 8 0	; "android"
+	18	[445]	JMP      	2	; to 21
+	19	[446]	GETTABUP 	2 1 9	; PermissionKeysByPlatform "Android"
+	20	[446]	JMP      	5	; to 26
+	21	[447]	EQK      	1 10 1	; "ios"
+	22	[447]	JMP      	3	; to 26
+	23	[448]	NEWTABLE 	3 0 0	; 0
+	24	[448]	EXTRAARG 	0
+	25	[448]	RETURN1  	3
+	26	[450]	GETTABLE 	3 2 0
+	27	[450]	TEST     	3 1
+	28	[450]	JMP      	2	; to 31
+	29	[450]	NEWTABLE 	3 0 0	; 0
+	30	[450]	EXTRAARG 	0
+	31	[450]	RETURN1  	3
+	32	[451]	RETURN0  	
+constants (11) for 000001bba706fda0:
+	0	S	"string"
+	1	S	"lower"
+	2	S	"tostring"
+	3	S	"_SP"
+	4	S	"GEnv"
+	5	S	"Platform"
+	6	S	""
+	7	S	"IOS"
+	8	S	"android"
+	9	S	"Android"
+	10	S	"ios"
+locals (3) for 000001bba706fda0:
+	0	PermissionType	1	33
+	1	Platform	16	33
+	2	KeyTable	17	33
+upvalues (2) for 000001bba706fda0:
+	0	_ENV	0	0
+	1	PermissionKeysByPlatform	1	9
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:456,473> (34 instructions at 000001bba706f770)
+3 params, 7 slots, 2 upvalues, 3 locals, 9 constants, 1 function
+	1	[457]	GETTABUP 	3 0 0	; _ENV "UE"
+	2	[457]	EQK      	3 1 1	; nil
+	3	[457]	JMP      	9	; to 13
+	4	[457]	GETTABUP 	3 0 0	; _ENV "UE"
+	5	[457]	GETFIELD 	3 3 2	; "USPUIFunctionLibrary"
+	6	[457]	EQK      	3 1 1	; nil
+	7	[457]	JMP      	5	; to 13
+	8	[457]	GETTABUP 	3 0 0	; _ENV "UE"
+	9	[457]	GETFIELD 	3 3 2	; "USPUIFunctionLibrary"
+	10	[457]	GETFIELD 	3 3 3	; "RequestPermissions"
+	11	[457]	EQK      	3 1 0	; nil
+	12	[457]	JMP      	13	; to 26
+	13	[458]	GETTABUP 	3 0 4	; _ENV "_SP"
+	14	[458]	GETFIELD 	3 3 5	; "Logger"
+	15	[458]	GETFIELD 	3 3 6	; "LogWarn"
+	16	[458]	LOADK    	4 7	; "[HESDKExt] RequestPermissions is unavailable"
+	17	[458]	CALL     	3 2 1	; 1 in 0 out
+	18	[460]	TEST     	2 0
+	19	[460]	JMP      	5	; to 25
+	20	[461]	MOVE     	3 2
+	21	[461]	LOADTRUE 	4
+	22	[461]	LOADI    	5 1
+	23	[461]	LOADK    	6 8	; ""
+	24	[461]	CALL     	3 4 1	; 3 in 0 out
+	25	[463]	RETURN   	3 1 0	; 0 out
+	26	[466]	GETTABUP 	3 0 0	; _ENV "UE"
+	27	[466]	GETFIELD 	3 3 2	; "USPUIFunctionLibrary"
+	28	[466]	GETFIELD 	3 3 3	; "RequestPermissions"
+	29	[466]	GETUPVAL 	4 1	; GetPermissionKeys
+	30	[466]	MOVE     	5 1
+	31	[466]	CALL     	4 2 2	; 1 in 1 out
+	32	[472]	CLOSURE  	5 0	; 000001bba706f650
+	33	[466]	CALL     	3 3 1	; 2 in 0 out
+	34	[473]	RETURN   	3 1 0	; 0 out
+constants (9) for 000001bba706f770:
+	0	S	"UE"
+	1	N	nil
+	2	S	"USPUIFunctionLibrary"
+	3	S	"RequestPermissions"
+	4	S	"_SP"
+	5	S	"Logger"
+	6	S	"LogWarn"
+	7	S	"[HESDKExt] RequestPermissions is unavailable"
+	8	S	""
+locals (3) for 000001bba706f770:
+	0	self	1	35
+	1	PermissionType	1	35
+	2	Callback	1	35
+upvalues (2) for 000001bba706f770:
+	0	_ENV	0	0
+	1	GetPermissionKeys	1	10
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:467,472> (20 instructions at 000001bba706f650)
+3 params, 8 slots, 2 upvalues, 4 locals, 2 constants, 0 functions
+	1	[468]	GETTABUP 	3 0 0	; _ENV "tonumber"
+	2	[468]	MOVE     	4 1
+	3	[468]	CALL     	3 2 2	; 1 in 1 out
+	4	[468]	TEST     	3 1
+	5	[468]	JMP      	1	; to 7
+	6	[468]	LOADI    	3 0
+	7	[469]	GETUPVAL 	4 1	; Callback
+	8	[469]	TEST     	4 0
+	9	[469]	JMP      	10	; to 20
+	10	[470]	GETUPVAL 	4 1	; Callback
+	11	[470]	EQI      	3 1 1
+	12	[470]	JMP      	1	; to 14
+	13	[470]	LFALSESKIP	5
+	14	[470]	LOADTRUE 	5
+	15	[470]	MOVE     	6 3
+	16	[470]	TESTSET  	7 2 1
+	17	[470]	JMP      	1	; to 19
+	18	[470]	LOADK    	7 1	; ""
+	19	[470]	CALL     	4 4 1	; 3 in 0 out
+	20	[472]	RETURN0  	
+constants (2) for 000001bba706f650:
+	0	S	"tonumber"
+	1	S	""
+locals (4) for 000001bba706f650:
+	0	_	1	21
+	1	States	1	21
+	2	GrantedKeys	1	21
+	3	NumberStates	7	21
+upvalues (2) for 000001bba706f650:
+	0	_ENV	0	0
+	1	Callback	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\HESDKExtSystem\g_HESDKExt.lua:476,482> (24 instructions at 000001bba706f890)
+1 param, 4 slots, 1 upvalue, 3 locals, 8 constants, 0 functions
+	1	[477]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[477]	GETFIELD 	1 1 1	; "TrackSystem"
+	3	[477]	TEST     	1 0
+	4	[477]	JMP      	4	; to 9
+	5	[477]	GETTABUP 	1 0 0	; _ENV "_SP"
+	6	[477]	GETFIELD 	1 1 1	; "TrackSystem"
+	7	[477]	SELF     	1 1 2k	; "GetDecodedCommonInfo"
+	8	[477]	CALL     	1 2 2	; 1 in 1 out
+	9	[478]	TEST     	1 0
+	10	[478]	JMP      	3	; to 14
+	11	[478]	GETFIELD 	2 1 3	; "user_platform"
+	12	[478]	TEST     	2 1
+	13	[478]	JMP      	1	; to 15
+	14	[478]	LOADK    	2 4	; ""
+	15	[479]	EQK      	2 5 1	; "google_oversea_beta"
+	16	[479]	JMP      	5	; to 22
+	17	[480]	EQK      	2 6 1	; "google_oversea_release"
+	18	[480]	JMP      	3	; to 22
+	19	[481]	EQK      	2 7 1	; "windows_google"
+	20	[481]	JMP      	1	; to 22
+	21	[481]	LFALSESKIP	3
+	22	[481]	LOADTRUE 	3
+	23	[481]	RETURN1  	3
+	24	[482]	RETURN0  	
+constants (8) for 000001bba706f890:
+	0	S	"_SP"
+	1	S	"TrackSystem"
+	2	S	"GetDecodedCommonInfo"
+	3	S	"user_platform"
+	4	S	""
+	5	S	"google_oversea_beta"
+	6	S	"google_oversea_release"
+	7	S	"windows_google"
+locals (3) for 000001bba706f890:
+	0	self	1	25
+	1	commonInfo	9	25
+	2	userPlatform	15	25
+upvalues (1) for 000001bba706f890:
+	0	_ENV	0	0

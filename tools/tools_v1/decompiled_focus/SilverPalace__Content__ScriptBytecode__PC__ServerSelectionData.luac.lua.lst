@@ -1,0 +1,3736 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:0,0> (148 instructions at 0000029898ed6e00)
+0+ params, 22 slots, 1 upvalue, 21 locals, 81 constants, 52 functions
+	1	[1]	VARARGPREP	0
+	2	[5]	NEWTABLE 	0 0 0	; 0
+	3	[5]	EXTRAARG 	0
+	4	[6]	SETFIELD 	0 0 0	; "__index"
+	5	[8]	GETTABUP 	1 0 1	; _ENV "require"
+	6	[8]	LOADK    	2 2	; "Util/Json/dkjson"
+	7	[8]	CALL     	1 2 2	; 1 in 1 out
+	8	[11]	LOADI    	2 128
+	9	[13]	LOADI    	3 256
+	10	[15]	ADDI     	4 2 1
+	11	[15]	MMBINI   	2 1 6 0	; __add
+	12	[15]	MUL      	4 3 4
+	13	[15]	MMBIN    	3 4 8	; __mul
+	14	[17]	LOADK    	5 3	; 9007199254740992
+	15	[19]	SETFIELD 	0 4 3	; "MAX_IDS"
+	16	[26]	NEWTABLE 	6 3 0	; 0
+	17	[26]	EXTRAARG 	0
+	18	[27]	SETFIELD 	6 6 7k	; "Pending" "pending"
+	19	[28]	SETFIELD 	6 8 9k	; "Available" "available"
+	20	[29]	SETFIELD 	6 10 11k	; "Maintenance" "maintenance"
+	21	[30]	SETFIELD 	6 12 13k	; "Unavailable" "unavailable"
+	22	[31]	SETFIELD 	0 5 6	; "DirState"
+	23	[32]	GETFIELD 	6 0 5	; "DirState"
+	24	[39]	NEWTABLE 	7 4 0	; 0
+	25	[39]	EXTRAARG 	0
+	26	[40]	SETFIELD 	7 15 16k	; "Known" "known"
+	27	[41]	SETFIELD 	7 17 18k	; "Absent" "absent"
+	28	[42]	SETFIELD 	7 19 20k	; "Unknown" "unknown"
+	29	[43]	SETFIELD 	7 21 22k	; "Missing" "missing"
+	30	[44]	SETFIELD 	7 23 24k	; "Invalid" "invalid"
+	31	[45]	SETFIELD 	0 14 7	; "RoleState"
+	32	[46]	GETFIELD 	7 0 14	; "RoleState"
+	33	[49]	NEWTABLE 	8 4 0	; 0
+	34	[49]	EXTRAARG 	0
+	35	[50]	SETFIELD 	8 26 27k	; "Unrequested" "unrequested"
+	36	[51]	SETFIELD 	8 28 29k	; "Loading" "loading"
+	37	[52]	SETFIELD 	8 30 31k	; "Success" "success"
+	38	[53]	SETFIELD 	8 32 33k	; "Partial" "partial"
+	39	[54]	SETFIELD 	8 34 35k	; "Failed" "failed"
+	40	[55]	SETFIELD 	0 25 8	; "RoleQueryState"
+	41	[56]	GETFIELD 	8 0 25	; "RoleQueryState"
+	42	[59]	NEWTABLE 	9 2 0	; 0
+	43	[59]	EXTRAARG 	0
+	44	[60]	SETFIELD 	9 30 31k	; "Success" "success"
+	45	[61]	SETFIELD 	9 34 35k	; "Failed" "failed"
+	46	[62]	SETFIELD 	0 36 9	; "DirResult"
+	47	[63]	GETFIELD 	9 0 36	; "DirResult"
+	48	[66]	GETTABUP 	10 0 1	; _ENV "require"
+	49	[66]	LOADK    	11 38	; "Global/GlobalSystem/VersionSystem/RegionUtil"
+	50	[66]	CALL     	10 2 2	; 1 in 1 out
+	51	[66]	GETFIELD 	10 10 37	; "RegionOrder"
+	52	[66]	SETFIELD 	0 37 10	; "RegionOrder"
+	53	[80]	CLOSURE  	10 0	; 0000029898ed9250
+	54	[106]	CLOSURE  	11 1	; 0000029898ed9bd0
+	55	[107]	SETFIELD 	0 39 11	; "NormalizeId"
+	56	[137]	CLOSURE  	12 2	; 0000029898ed62a0
+	57	[141]	CLOSURE  	13 3	; 0000029898edc8d0
+	58	[177]	CLOSURE  	14 4	; 0000029898edc960
+	59	[213]	CLOSURE  	15 5	; 0000029898edd700
+	60	[182]	SETFIELD 	0 40 15	; "ParseIds"
+	61	[229]	CLOSURE  	15 6	; 0000029898ede310
+	62	[217]	SETFIELD 	0 41 15	; "New"
+	63	[244]	CLOSURE  	15 7	; 0000029898ede4e0
+	64	[232]	SETFIELD 	0 42 15	; "SetAccount"
+	65	[255]	CLOSURE  	15 8	; 0000029898ede7c0
+	66	[247]	SETFIELD 	0 43 15	; "ResetAccount"
+	67	[260]	CLOSURE  	15 9	; 0000029898ededc0
+	68	[258]	SETFIELD 	0 44 15	; "GetAccountToken"
+	69	[266]	CLOSURE  	15 10	; 0000029898edf2d0
+	70	[262]	SETFIELD 	0 45 15	; "IsAccountTokenCurrent"
+	71	[274]	CLOSURE  	15 11	; 0000029898eded30
+	72	[269]	SETFIELD 	0 46 15	; "GetSdkRecommendIds"
+	73	[278]	CLOSURE  	15 12	; 0000029898edf7e0
+	74	[276]	SETFIELD 	0 47 15	; "GetWhitelistState"
+	75	[296]	CLOSURE  	15 13	; 0000029898ede940
+	76	[311]	CLOSURE  	16 14	; 0000029898edf6c0
+	77	[303]	SETFIELD 	0 48 16	; "IsServerWhitelisted"
+	78	[330]	CLOSURE  	16 15	; 0000029898edeb80
+	79	[315]	SETFIELD 	0 49 16	; "ClearCatalog"
+	80	[337]	CLOSURE  	16 16	; 0000029898edee50
+	81	[376]	CLOSURE  	17 17	; 0000029898edf360
+	82	[342]	SETFIELD 	0 50 17	; "UpdateCatalog"
+	83	[381]	CLOSURE  	17 18	; 0000029898edf3f0
+	84	[379]	SETFIELD 	0 51 17	; "GetRegions"
+	85	[385]	CLOSURE  	17 19	; 0000029898edf090
+	86	[383]	SETFIELD 	0 52 17	; "HasRegion"
+	87	[401]	CLOSURE  	17 20	; 0000029898edf120
+	88	[388]	SETFIELD 	0 53 17	; "ResetDirStates"
+	89	[405]	CLOSURE  	17 21	; 0000029898edf480
+	90	[456]	CLOSURE  	18 22	; 0000029898edf510
+	91	[412]	SETFIELD 	0 54 18	; "ApplyDirRegion"
+	92	[461]	CLOSURE  	18 23	; 0000029898edec10
+	93	[459]	SETFIELD 	0 55 18	; "GetDirResult"
+	94	[467]	CLOSURE  	18 24	; 0000029898edeca0
+	95	[465]	SETFIELD 	0 56 18	; "GetEntries"
+	96	[473]	CLOSURE  	18 25	; 0000029898edeee0
+	97	[470]	SETFIELD 	0 57 18	; "GetEntry"
+	98	[512]	CLOSURE  	18 26	; 0000029898edf5a0
+	99	[479]	SETFIELD 	0 58 18	; "GetOptions"
+	100	[570]	CLOSURE  	18 27	; 0000029898edf1b0
+	101	[516]	SETFIELD 	0 59 18	; "ChooseRecommendation"
+	102	[582]	CLOSURE  	18 28	; 0000029898edf750
+	103	[574]	SETFIELD 	0 60 18	; "MakeToken"
+	104	[590]	CLOSURE  	18 29	; 0000029898edef70
+	105	[584]	SETFIELD 	0 61 18	; "IsTokenCurrent"
+	106	[598]	CLOSURE  	18 30	; 0000029898edf000
+	107	[594]	SETFIELD 	0 62 18	; "ClearRoles"
+	108	[604]	CLOSURE  	18 31	; 0000029898edf240
+	109	[600]	SETFIELD 	0 63 18	; "BeginRoleQuery"
+	110	[615]	CLOSURE  	18 32	; 0000029898edf630
+	111	[627]	CLOSURE  	19 33	; 0000029898ede9d0
+	112	[637]	CLOSURE  	20 34	; 0000029898edea60
+	113	[692]	CLOSURE  	21 35	; 0000029898ee7a00
+	114	[641]	SETFIELD 	0 64 21	; "ApplyRoleResult"
+	115	[731]	CLOSURE  	21 36	; 0000029898ee6800
+	116	[697]	SETFIELD 	0 65 21	; "SetSdkRoles"
+	117	[737]	CLOSURE  	21 37	; 0000029898ee6ec0
+	118	[733]	SETFIELD 	0 66 21	; "ReplaySdkRoles"
+	119	[764]	CLOSURE  	21 38	; 0000029898ee5c30
+	120	[743]	SETFIELD 	0 67 21	; "IsFirstLogin"
+	121	[770]	CLOSURE  	21 39	; 0000029898ee6380
+	122	[768]	SETFIELD 	0 68 21	; "HasRole"
+	123	[774]	CLOSURE  	21 40	; 0000029898ee5cc0
+	124	[772]	SETFIELD 	0 69 21	; "GetRoleQueryState"
+	125	[783]	CLOSURE  	21 41	; 0000029898ee6650
+	126	[777]	SETFIELD 	0 70 21	; "GetRole"
+	127	[803]	CLOSURE  	21 42	; 0000029898ee7730
+	128	[788]	SETFIELD 	0 71 21	; "GetRecentRoleServers"
+	129	[817]	CLOSURE  	21 43	; 0000029898ee6920
+	130	[808]	SETFIELD 	0 72 21	; "GetProbeTargets"
+	131	[828]	CLOSURE  	21 44	; 0000029898ee5e70
+	132	[820]	SETFIELD 	0 73 21	; "ResetRegionProbes"
+	133	[839]	CLOSURE  	21 45	; 0000029898ee6260
+	134	[830]	SETFIELD 	0 74 21	; "BeginRegionProbe"
+	135	[870]	CLOSURE  	21 46	; 0000029898ee6fe0
+	136	[843]	SETFIELD 	0 75 21	; "ApplyRegionProbe"
+	137	[879]	CLOSURE  	21 47	; 0000029898ee6e30
+	138	[873]	SETFIELD 	0 76 21	; "GetRegionLatency"
+	139	[887]	CLOSURE  	21 48	; 0000029898ee6770
+	140	[882]	SETFIELD 	0 77 21	; "FreezeLatencyOrder"
+	141	[891]	CLOSURE  	21 49	; 0000029898ee6bf0
+	142	[889]	SETFIELD 	0 78 21	; "IsLatencyOrderFrozen"
+	143	[896]	CLOSURE  	21 50	; 0000029898ee5f00
+	144	[894]	SETFIELD 	0 79 21	; "GetLatencyRegion"
+	145	[916]	CLOSURE  	21 51	; 0000029898ee7610
+	146	[900]	SETFIELD 	0 80 21	; "GetLatencyOrder"
+	147	[919]	RETURN   	0 2 1	; 1 out
+	148	[919]	RETURN   	21 1 1	; 0 out
+constants (81) for 0000029898ed6e00:
+	0	S	"__index"
+	1	S	"require"
+	2	S	"Util/Json/dkjson"
+	3	I	9007199254740992
+	4	S	"MAX_IDS"
+	5	S	"DirState"
+	6	S	"Pending"
+	7	S	"pending"
+	8	S	"Available"
+	9	S	"available"
+	10	S	"Maintenance"
+	11	S	"maintenance"
+	12	S	"Unavailable"
+	13	S	"unavailable"
+	14	S	"RoleState"
+	15	S	"Known"
+	16	S	"known"
+	17	S	"Absent"
+	18	S	"absent"
+	19	S	"Unknown"
+	20	S	"unknown"
+	21	S	"Missing"
+	22	S	"missing"
+	23	S	"Invalid"
+	24	S	"invalid"
+	25	S	"RoleQueryState"
+	26	S	"Unrequested"
+	27	S	"unrequested"
+	28	S	"Loading"
+	29	S	"loading"
+	30	S	"Success"
+	31	S	"success"
+	32	S	"Partial"
+	33	S	"partial"
+	34	S	"Failed"
+	35	S	"failed"
+	36	S	"DirResult"
+	37	S	"RegionOrder"
+	38	S	"Global/GlobalSystem/VersionSystem/RegionUtil"
+	39	S	"NormalizeId"
+	40	S	"ParseIds"
+	41	S	"New"
+	42	S	"SetAccount"
+	43	S	"ResetAccount"
+	44	S	"GetAccountToken"
+	45	S	"IsAccountTokenCurrent"
+	46	S	"GetSdkRecommendIds"
+	47	S	"GetWhitelistState"
+	48	S	"IsServerWhitelisted"
+	49	S	"ClearCatalog"
+	50	S	"UpdateCatalog"
+	51	S	"GetRegions"
+	52	S	"HasRegion"
+	53	S	"ResetDirStates"
+	54	S	"ApplyDirRegion"
+	55	S	"GetDirResult"
+	56	S	"GetEntries"
+	57	S	"GetEntry"
+	58	S	"GetOptions"
+	59	S	"ChooseRecommendation"
+	60	S	"MakeToken"
+	61	S	"IsTokenCurrent"
+	62	S	"ClearRoles"
+	63	S	"BeginRoleQuery"
+	64	S	"ApplyRoleResult"
+	65	S	"SetSdkRoles"
+	66	S	"ReplaySdkRoles"
+	67	S	"IsFirstLogin"
+	68	S	"HasRole"
+	69	S	"GetRoleQueryState"
+	70	S	"GetRole"
+	71	S	"GetRecentRoleServers"
+	72	S	"GetProbeTargets"
+	73	S	"ResetRegionProbes"
+	74	S	"BeginRegionProbe"
+	75	S	"ApplyRegionProbe"
+	76	S	"GetRegionLatency"
+	77	S	"FreezeLatencyOrder"
+	78	S	"IsLatencyOrderFrozen"
+	79	S	"GetLatencyRegion"
+	80	S	"GetLatencyOrder"
+locals (21) for 0000029898ed6e00:
+	0	ServerSelectionData	4	149
+	1	json	8	149
+	2	MAX_ID_BYTES	9	149
+	3	MAX_IDS	10	149
+	4	MAX_RAW_BYTES	14	149
+	5	UNSAFE_NUMBER	15	149
+	6	DirState	24	149
+	7	RoleState	33	149
+	8	RoleQueryState	42	149
+	9	DirResult	48	149
+	10	Trim	54	149
+	11	NormalizeId	55	149
+	12	ReadArray	57	149
+	13	MakeParseResult	58	149
+	14	ReadStringItems	59	149
+	15	WhitelistContains	76	149
+	16	ParseHost	81	149
+	17	DirStateOfRecord	90	149
+	18	ReadRoleLevel	111	149
+	19	CopyRoleRecord	112	149
+	20	ReadRoleUpdatedAt	113	149
+upvalues (1) for 0000029898ed6e00:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:70,80> (23 instructions at 0000029898ed9250)
+1 param, 7 slots, 0 upvalues, 3 locals, 6 constants, 0 functions
+	1	[71]	SELF     	1 0 0k	; "find"
+	2	[71]	LOADK    	3 1	; "%S"
+	3	[71]	CALL     	1 3 2	; 2 in 1 out
+	4	[72]	EQK      	1 2 0	; nil
+	5	[72]	JMP      	2	; to 8
+	6	[73]	LOADK    	2 3	; ""
+	7	[73]	RETURN1  	2
+	8	[75]	LEN      	2 0
+	9	[76]	SELF     	3 0 0k	; "find"
+	10	[76]	LOADK    	5 4	; "^%s"
+	11	[76]	MOVE     	6 2
+	12	[76]	CALL     	3 4 2	; 3 in 1 out
+	13	[76]	TEST     	3 0
+	14	[76]	JMP      	3	; to 18
+	15	[77]	ADDI     	2 2 -1
+	16	[77]	MMBINI   	2 1 7 0	; __sub
+	17	[77]	JMP      	-9	; to 9
+	18	[79]	SELF     	3 0 5k	; "sub"
+	19	[79]	MOVE     	5 1
+	20	[79]	MOVE     	6 2
+	21	[79]	TAILCALL 	3 4 0	; 3 in
+	22	[79]	RETURN   	3 0 0	; all out
+	23	[80]	RETURN0  	
+constants (6) for 0000029898ed9250:
+	0	S	"find"
+	1	S	"%S"
+	2	N	nil
+	3	S	""
+	4	S	"^%s"
+	5	S	"sub"
+locals (3) for 0000029898ed9250:
+	0	text	1	24
+	1	first	4	24
+	2	last	9	24
+upvalues (0) for 0000029898ed9250:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:84,106> (57 instructions at 0000029898ed9bd0)
+1 param, 6 slots, 5 upvalues, 4 locals, 11 constants, 0 functions
+	1	[85]	GETTABUP 	1 0 0	; _ENV "type"
+	2	[85]	MOVE     	2 0
+	3	[85]	CALL     	1 2 2	; 1 in 1 out
+	4	[86]	EQK      	1 1 0	; "number"
+	5	[86]	JMP      	24	; to 30
+	6	[87]	EQ       	0 0 0
+	7	[87]	JMP      	5	; to 13
+	8	[87]	LTI      	0 0 1
+	9	[87]	JMP      	3	; to 13
+	10	[87]	GETUPVAL 	2 1	; UNSAFE_NUMBER
+	11	[87]	LE       	2 0 0
+	12	[87]	JMP      	2	; to 15
+	13	[88]	LOADNIL  	2 0	; 1 out
+	14	[88]	RETURN1  	2
+	15	[90]	GETTABUP 	2 0 2	; _ENV "math"
+	16	[90]	GETFIELD 	2 2 3	; "tointeger"
+	17	[90]	MOVE     	3 0
+	18	[90]	CALL     	2 2 2	; 1 in 1 out
+	19	[91]	EQK      	2 4 0	; nil
+	20	[91]	JMP      	2	; to 23
+	21	[92]	LOADNIL  	3 0	; 1 out
+	22	[92]	RETURN1  	3
+	23	[94]	GETTABUP 	3 0 5	; _ENV "string"
+	24	[94]	GETFIELD 	3 3 6	; "format"
+	25	[94]	LOADK    	4 7	; "%d"
+	26	[94]	MOVE     	5 2
+	27	[94]	TAILCALL 	3 3 0	; 2 in
+	28	[94]	RETURN   	3 0 0	; all out
+	29	[94]	JMP      	25	; to 55
+	30	[95]	EQK      	1 5 0	; "string"
+	31	[95]	JMP      	23	; to 55
+	32	[96]	LEN      	2 0
+	33	[96]	GETUPVAL 	3 2	; MAX_RAW_BYTES
+	34	[96]	LT       	3 2 0
+	35	[96]	JMP      	2	; to 38
+	36	[97]	LOADNIL  	2 0	; 1 out
+	37	[97]	RETURN1  	2
+	38	[99]	GETUPVAL 	2 3	; Trim
+	39	[99]	MOVE     	3 0
+	40	[99]	CALL     	2 2 2	; 1 in 1 out
+	41	[100]	EQK      	2 8 1	; ""
+	42	[100]	JMP      	9	; to 52
+	43	[100]	LEN      	3 2
+	44	[100]	GETUPVAL 	4 4	; MAX_ID_BYTES
+	45	[100]	LT       	4 3 1
+	46	[100]	JMP      	5	; to 52
+	47	[100]	SELF     	3 2 9k	; "find"
+	48	[100]	LOADK    	5 10	; "[%s%c,%[%]{}\"]"
+	49	[100]	CALL     	3 3 2	; 2 in 1 out
+	50	[100]	TEST     	3 0
+	51	[100]	JMP      	2	; to 54
+	52	[101]	LOADNIL  	3 0	; 1 out
+	53	[101]	RETURN1  	3
+	54	[103]	RETURN1  	2
+	55	[105]	LOADNIL  	2 0	; 1 out
+	56	[105]	RETURN1  	2
+	57	[106]	RETURN0  	
+constants (11) for 0000029898ed9bd0:
+	0	S	"type"
+	1	S	"number"
+	2	S	"math"
+	3	S	"tointeger"
+	4	N	nil
+	5	S	"string"
+	6	S	"format"
+	7	S	"%d"
+	8	S	""
+	9	S	"find"
+	10	S	"[%s%c,%[%]{}\"]"
+locals (4) for 0000029898ed9bd0:
+	0	value	1	58
+	1	valueType	4	58
+	2	integer	19	29
+	3	id	41	55
+upvalues (5) for 0000029898ed9bd0:
+	0	_ENV	0	0
+	1	UNSAFE_NUMBER	1	5
+	2	MAX_RAW_BYTES	1	4
+	3	Trim	1	10
+	4	MAX_ID_BYTES	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:111,137> (64 instructions at 0000029898ed62a0)
+1 param, 11 slots, 2 upvalues, 14 locals, 11 constants, 0 functions
+	1	[112]	GETTABUP 	1 0 0	; _ENV "getmetatable"
+	2	[112]	MOVE     	2 0
+	3	[112]	CALL     	1 2 2	; 1 in 1 out
+	4	[113]	EQK      	1 1 1	; nil
+	5	[113]	JMP      	16	; to 22
+	6	[114]	GETTABUP 	2 0 2	; _ENV "type"
+	7	[114]	MOVE     	3 1
+	8	[114]	CALL     	2 2 2	; 1 in 1 out
+	9	[114]	EQK      	2 3 0	; "table"
+	10	[114]	JMP      	9	; to 20
+	11	[114]	GETTABUP 	2 0 4	; _ENV "rawequal"
+	12	[114]	GETTABUP 	3 0 5	; _ENV "rawget"
+	13	[114]	MOVE     	4 1
+	14	[114]	LOADK    	5 6	; "__jsontype"
+	15	[114]	CALL     	3 3 2	; 2 in 1 out
+	16	[114]	LOADK    	4 7	; "array"
+	17	[114]	CALL     	2 3 2	; 2 in 1 out
+	18	[114]	TEST     	2 1
+	19	[114]	JMP      	2	; to 22
+	20	[115]	LOADNIL  	2 0	; 1 out
+	21	[115]	RETURN   	2 2 0	; 1 out
+	22	[118]	LOADI    	2 0
+	23	[119]	GETTABUP 	3 0 8	; _ENV "next"
+	24	[119]	MOVE     	4 0
+	25	[119]	LOADNIL  	5 1	; 2 out
+	26	[119]	TFORPREP 	3 17	; to 44
+	27	[120]	GETTABUP 	8 0 9	; _ENV "math"
+	28	[120]	GETFIELD 	8 8 2	; "type"
+	29	[120]	MOVE     	9 7
+	30	[120]	CALL     	8 2 2	; 1 in 1 out
+	31	[120]	EQK      	8 10 0	; "integer"
+	32	[120]	JMP      	2	; to 35
+	33	[120]	LTI      	7 1 0
+	34	[120]	JMP      	2	; to 37
+	35	[121]	LOADNIL  	8 0	; 1 out
+	36	[121]	RETURN   	8 2 0	; 1 out
+	37	[123]	ADDI     	2 2 1
+	38	[123]	MMBINI   	2 1 6 0	; __add
+	39	[124]	GETUPVAL 	8 1	; MAX_IDS
+	40	[124]	LT       	8 2 0
+	41	[124]	JMP      	2	; to 44
+	42	[125]	LOADNIL  	8 0	; 1 out
+	43	[125]	RETURN   	8 2 0	; 1 out
+	44	[119]	TFORCALL 	3 1
+	45	[119]	TFORLOOP 	3 19	; to 27
+	46	[127]	CLOSE    	3
+	47	[128]	NEWTABLE 	3 0 0	; 0
+	48	[128]	EXTRAARG 	0
+	49	[129]	LOADI    	4 1
+	50	[129]	MOVE     	5 2
+	51	[129]	LOADI    	6 1
+	52	[129]	FORPREP  	4 9	; to 62
+	53	[130]	GETTABUP 	8 0 5	; _ENV "rawget"
+	54	[130]	MOVE     	9 0
+	55	[130]	MOVE     	10 7
+	56	[130]	CALL     	8 3 2	; 2 in 1 out
+	57	[131]	EQK      	8 1 0	; nil
+	58	[131]	JMP      	2	; to 61
+	59	[132]	LOADNIL  	9 0	; 1 out
+	60	[132]	RETURN   	9 2 0	; 1 out
+	61	[134]	SETTABLE 	3 7 8
+	62	[129]	FORLOOP  	4 10	; to 53
+	63	[136]	RETURN   	3 2 0	; 1 out
+	64	[137]	RETURN   	4 1 0	; 0 out
+constants (11) for 0000029898ed62a0:
+	0	S	"getmetatable"
+	1	N	nil
+	2	S	"type"
+	3	S	"table"
+	4	S	"rawequal"
+	5	S	"rawget"
+	6	S	"__jsontype"
+	7	S	"array"
+	8	S	"next"
+	9	S	"math"
+	10	S	"integer"
+locals (14) for 0000029898ed62a0:
+	0	value	1	65
+	1	meta	4	65
+	2	count	23	65
+	3	(for state)	26	46
+	4	(for state)	26	46
+	5	(for state)	26	46
+	6	(for state)	26	46
+	7	key	27	44
+	8	items	49	65
+	9	(for state)	52	63
+	10	(for state)	52	63
+	11	(for state)	52	63
+	12	index	53	62
+	13	item	57	62
+upvalues (2) for 0000029898ed62a0:
+	0	_ENV	0	0
+	1	MAX_IDS	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:139,141> (10 instructions at 0000029898edc8d0)
+2 params, 4 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[140]	NEWTABLE 	2 2 0	; 0
+	2	[140]	EXTRAARG 	0
+	3	[140]	SETFIELD 	2 0 0	; "state"
+	4	[140]	TESTSET  	3 1 1
+	5	[140]	JMP      	2	; to 8
+	6	[140]	NEWTABLE 	3 0 0	; 0
+	7	[140]	EXTRAARG 	0
+	8	[140]	SETFIELD 	2 1 3	; "ids"
+	9	[140]	RETURN1  	2
+	10	[141]	RETURN0  	
+constants (2) for 0000029898edc8d0:
+	0	S	"state"
+	1	S	"ids"
+locals (2) for 0000029898edc8d0:
+	0	state	1	11
+	1	ids	1	11
+upvalues (0) for 0000029898edc8d0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:144,177> (111 instructions at 0000029898edc960)
+1 param, 12 slots, 6 upvalues, 13 locals, 21 constants, 0 functions
+	1	[145]	LEN      	1 0
+	2	[145]	GETUPVAL 	2 0	; MAX_RAW_BYTES
+	3	[145]	LT       	2 1 0
+	4	[145]	JMP      	2	; to 7
+	5	[146]	LOADNIL  	1 0	; 1 out
+	6	[146]	RETURN   	1 2 0	; 1 out
+	7	[148]	GETUPVAL 	1 1	; Trim
+	8	[148]	MOVE     	2 0
+	9	[148]	CALL     	1 2 2	; 1 in 1 out
+	10	[149]	EQK      	1 0 0	; ""
+	11	[149]	JMP      	3	; to 15
+	12	[150]	NEWTABLE 	2 0 0	; 0
+	13	[150]	EXTRAARG 	0
+	14	[150]	RETURN   	2 2 0	; 1 out
+	15	[152]	SELF     	2 1 1k	; "sub"
+	16	[152]	LOADI    	4 1
+	17	[152]	LOADI    	5 1
+	18	[152]	CALL     	2 4 2	; 3 in 1 out
+	19	[153]	EQK      	2 2 1	; "["
+	20	[153]	JMP      	10	; to 31
+	21	[153]	EQK      	2 3 1	; "{"
+	22	[153]	JMP      	8	; to 31
+	23	[153]	EQK      	2 4 1	; "\""
+	24	[153]	JMP      	6	; to 31
+	25	[153]	EQK      	1 5 1	; "null"
+	26	[153]	JMP      	4	; to 31
+	27	[153]	EQK      	1 6 1	; "true"
+	28	[153]	JMP      	2	; to 31
+	29	[153]	EQK      	1 7 0	; "false"
+	30	[153]	JMP      	44	; to 75
+	31	[154]	GETTABUP 	3 2 8	; _ENV "pcall"
+	32	[154]	GETTABUP 	4 3 9	; json "decode"
+	33	[154]	MOVE     	5 1
+	34	[154]	LOADI    	6 1
+	35	[154]	GETTABUP 	7 3 5	; json "null"
+	36	[154]	CALL     	3 5 4	; 4 in 3 out
+	37	[155]	TEST     	3 0
+	38	[155]	JMP      	13	; to 52
+	39	[155]	EQK      	4 10 1	; nil
+	40	[155]	JMP      	11	; to 52
+	41	[155]	GETTABUP 	6 2 11	; _ENV "type"
+	42	[155]	MOVE     	7 5
+	43	[155]	CALL     	6 2 2	; 1 in 1 out
+	44	[155]	EQK      	6 12 0	; "number"
+	45	[155]	JMP      	6	; to 52
+	46	[155]	SELF     	6 1 13k	; "find"
+	47	[155]	LOADK    	8 14	; "^%s*$"
+	48	[155]	MOVE     	9 5
+	49	[155]	CALL     	6 4 2	; 3 in 1 out
+	50	[155]	TEST     	6 1
+	51	[155]	JMP      	2	; to 54
+	52	[156]	LOADNIL  	6 0	; 1 out
+	53	[156]	RETURN   	6 2 0	; 1 out
+	54	[158]	GETTABUP 	6 2 11	; _ENV "type"
+	55	[158]	MOVE     	7 4
+	56	[158]	CALL     	6 2 2	; 1 in 1 out
+	57	[159]	EQK      	6 15 0	; "table"
+	58	[159]	JMP      	5	; to 64
+	59	[160]	GETUPVAL 	7 4	; ReadArray
+	60	[160]	MOVE     	8 4
+	61	[160]	TAILCALL 	7 2 0	; 1 in
+	62	[160]	RETURN   	7 0 0	; all out
+	63	[160]	JMP      	9	; to 73
+	64	[161]	EQK      	6 16 1	; "string"
+	65	[161]	JMP      	2	; to 68
+	66	[161]	EQK      	6 12 0	; "number"
+	67	[161]	JMP      	5	; to 73
+	68	[162]	NEWTABLE 	7 0 1	; 1
+	69	[162]	EXTRAARG 	0
+	70	[162]	MOVE     	8 4
+	71	[162]	SETLIST  	7 1 0
+	72	[162]	RETURN   	7 2 0	; 1 out
+	73	[164]	LOADNIL  	7 0	; 1 out
+	74	[164]	RETURN   	7 2 0	; 1 out
+	75	[166]	SELF     	3 1 13k	; "find"
+	76	[166]	LOADK    	5 17	; ","
+	77	[166]	LOADI    	6 1
+	78	[166]	LOADTRUE 	7
+	79	[166]	CALL     	3 5 2	; 4 in 1 out
+	80	[166]	TEST     	3 0
+	81	[166]	JMP      	24	; to 106
+	82	[167]	NEWTABLE 	3 0 0	; 0
+	83	[167]	EXTRAARG 	0
+	84	[168]	MOVE     	4 1
+	85	[168]	LOADK    	5 17	; ","
+	86	[168]	CONCAT   	4 2
+	87	[168]	SELF     	4 4 18k	; "gmatch"
+	88	[168]	LOADK    	6 19	; "(.-),"
+	89	[168]	CALL     	4 3 5	; 2 in 4 out
+	90	[168]	TFORPREP 	4 11	; to 102
+	91	[169]	LEN      	9 3
+	92	[169]	GETUPVAL 	10 5	; MAX_IDS
+	93	[169]	LE       	10 9 0
+	94	[169]	JMP      	2	; to 97
+	95	[170]	LOADNIL  	9 0	; 1 out
+	96	[170]	RETURN   	9 2 0	; 1 out
+	97	[172]	GETTABUP 	9 2 15	; _ENV "table"
+	98	[172]	GETFIELD 	9 9 20	; "insert"
+	99	[172]	MOVE     	10 3
+	100	[172]	MOVE     	11 8
+	101	[172]	CALL     	9 3 1	; 2 in 0 out
+	102	[168]	TFORCALL 	4 1
+	103	[168]	TFORLOOP 	4 13	; to 91
+	104	[173]	CLOSE    	4
+	105	[174]	RETURN   	3 2 0	; 1 out
+	106	[176]	NEWTABLE 	3 0 1	; 1
+	107	[176]	EXTRAARG 	0
+	108	[176]	MOVE     	4 1
+	109	[176]	SETLIST  	3 1 0
+	110	[176]	RETURN   	3 2 0	; 1 out
+	111	[177]	RETURN   	3 1 0	; 0 out
+constants (21) for 0000029898edc960:
+	0	S	""
+	1	S	"sub"
+	2	S	"["
+	3	S	"{"
+	4	S	"\""
+	5	S	"null"
+	6	S	"true"
+	7	S	"false"
+	8	S	"pcall"
+	9	S	"decode"
+	10	N	nil
+	11	S	"type"
+	12	S	"number"
+	13	S	"find"
+	14	S	"^%s*$"
+	15	S	"table"
+	16	S	"string"
+	17	S	","
+	18	S	"gmatch"
+	19	S	"(.-),"
+	20	S	"insert"
+locals (13) for 0000029898edc960:
+	0	raw	1	112
+	1	text	10	112
+	2	first	19	112
+	3	ok	37	75
+	4	decoded	37	75
+	5	nextPos	37	75
+	6	decodedType	57	75
+	7	items	84	106
+	8	(for state)	90	104
+	9	(for state)	90	104
+	10	(for state)	90	104
+	11	(for state)	90	104
+	12	part	91	102
+upvalues (6) for 0000029898edc960:
+	0	MAX_RAW_BYTES	1	4
+	1	Trim	1	10
+	2	_ENV	0	0
+	3	json	1	1
+	4	ReadArray	1	12
+	5	MAX_IDS	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:182,213> (83 instructions at 0000029898edd700)
+1 param, 15 slots, 5 upvalues, 12 locals, 13 constants, 0 functions
+	1	[183]	GETTABUP 	1 0 0	; _ENV "rawequal"
+	2	[183]	MOVE     	2 0
+	3	[183]	LOADNIL  	3 0	; 1 out
+	4	[183]	CALL     	1 3 2	; 2 in 1 out
+	5	[183]	TEST     	1 0
+	6	[183]	JMP      	4	; to 11
+	7	[184]	GETUPVAL 	1 1	; MakeParseResult
+	8	[184]	LOADK    	2 1	; "missing"
+	9	[184]	TAILCALL 	1 2 0	; 1 in
+	10	[184]	RETURN   	1 0 0	; all out
+	11	[186]	GETTABUP 	1 0 2	; _ENV "type"
+	12	[186]	MOVE     	2 0
+	13	[186]	CALL     	1 2 2	; 1 in 1 out
+	14	[187]	LOADNIL  	2 0	; 1 out
+	15	[188]	EQK      	1 3 0	; "number"
+	16	[188]	JMP      	6	; to 23
+	17	[189]	NEWTABLE 	3 0 1	; 1
+	18	[189]	EXTRAARG 	0
+	19	[189]	MOVE     	4 0
+	20	[189]	SETLIST  	3 1 0
+	21	[189]	MOVE     	2 3
+	22	[189]	JMP      	13	; to 36
+	23	[190]	EQK      	1 4 0	; "string"
+	24	[190]	JMP      	5	; to 30
+	25	[191]	GETUPVAL 	3 2	; ReadStringItems
+	26	[191]	MOVE     	4 0
+	27	[191]	CALL     	3 2 2	; 1 in 1 out
+	28	[191]	MOVE     	2 3
+	29	[191]	JMP      	6	; to 36
+	30	[192]	EQK      	1 5 0	; "table"
+	31	[192]	JMP      	4	; to 36
+	32	[193]	GETUPVAL 	3 3	; ReadArray
+	33	[193]	MOVE     	4 0
+	34	[193]	CALL     	3 2 2	; 1 in 1 out
+	35	[193]	MOVE     	2 3
+	36	[195]	EQK      	2 6 0	; nil
+	37	[195]	JMP      	4	; to 42
+	38	[196]	GETUPVAL 	3 1	; MakeParseResult
+	39	[196]	LOADK    	4 7	; "invalid"
+	40	[196]	TAILCALL 	3 2 0	; 1 in
+	41	[196]	RETURN   	3 0 0	; all out
+	42	[198]	LEN      	3 2
+	43	[198]	EQI      	3 0 0
+	44	[198]	JMP      	4	; to 49
+	45	[199]	GETUPVAL 	3 1	; MakeParseResult
+	46	[199]	LOADK    	4 8	; "empty"
+	47	[199]	TAILCALL 	3 2 0	; 1 in
+	48	[199]	RETURN   	3 0 0	; all out
+	49	[201]	NEWTABLE 	3 0 0	; 0
+	50	[201]	EXTRAARG 	0
+	51	[201]	NEWTABLE 	4 0 0	; 0
+	52	[201]	EXTRAARG 	0
+	53	[202]	GETTABUP 	5 0 9	; _ENV "ipairs"
+	54	[202]	MOVE     	6 2
+	55	[202]	CALL     	5 2 5	; 1 in 4 out
+	56	[202]	TFORPREP 	5 18	; to 75
+	57	[203]	GETUPVAL 	11 4	; NormalizeId
+	58	[203]	MOVE     	12 10
+	59	[203]	CALL     	11 2 2	; 1 in 1 out
+	60	[204]	EQK      	11 6 0	; nil
+	61	[204]	JMP      	4	; to 66
+	62	[205]	GETUPVAL 	12 1	; MakeParseResult
+	63	[205]	LOADK    	13 7	; "invalid"
+	64	[205]	CALL     	12 2 0	; 1 in all out
+	65	[205]	RETURN   	12 0 0	; all out
+	66	[207]	GETTABLE 	12 4 11
+	67	[207]	TEST     	12 1
+	68	[207]	JMP      	6	; to 75
+	69	[208]	SETTABLE 	4 11 10k	; true
+	70	[209]	GETTABUP 	12 0 5	; _ENV "table"
+	71	[209]	GETFIELD 	12 12 11	; "insert"
+	72	[209]	MOVE     	13 3
+	73	[209]	MOVE     	14 11
+	74	[209]	CALL     	12 3 1	; 2 in 0 out
+	75	[202]	TFORCALL 	5 2
+	76	[202]	TFORLOOP 	5 20	; to 57
+	77	[211]	CLOSE    	5
+	78	[212]	GETUPVAL 	5 1	; MakeParseResult
+	79	[212]	LOADK    	6 12	; "valid"
+	80	[212]	MOVE     	7 3
+	81	[212]	TAILCALL 	5 3 0	; 2 in
+	82	[212]	RETURN   	5 0 0	; all out
+	83	[213]	RETURN   	5 1 0	; 0 out
+constants (13) for 0000029898edd700:
+	0	S	"rawequal"
+	1	S	"missing"
+	2	S	"type"
+	3	S	"number"
+	4	S	"string"
+	5	S	"table"
+	6	N	nil
+	7	S	"invalid"
+	8	S	"empty"
+	9	S	"ipairs"
+	10	B	true
+	11	S	"insert"
+	12	S	"valid"
+locals (12) for 0000029898edd700:
+	0	raw	1	84
+	1	rawType	14	84
+	2	items	15	84
+	3	ids	53	84
+	4	seen	53	84
+	5	(for state)	56	77
+	6	(for state)	56	77
+	7	(for state)	56	77
+	8	(for state)	56	77
+	9	_	57	75
+	10	item	57	75
+	11	id	60	75
+upvalues (5) for 0000029898edd700:
+	0	_ENV	0	0
+	1	MakeParseResult	1	13
+	2	ReadStringItems	1	14
+	3	ReadArray	1	12
+	4	NormalizeId	1	11
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:217,229> (25 instructions at 0000029898ede310)
+0 params, 3 slots, 3 upvalues, 1 local, 12 constants, 0 functions
+	1	[218]	GETTABUP 	0 0 0	; _ENV "setmetatable"
+	2	[218]	NEWTABLE 	1 0 0	; 0
+	3	[218]	EXTRAARG 	0
+	4	[218]	GETUPVAL 	2 1	; ServerSelectionData
+	5	[218]	CALL     	0 3 2	; 2 in 1 out
+	6	[220]	NEWTABLE 	1 0 0	; 0
+	7	[220]	EXTRAARG 	0
+	8	[220]	SETFIELD 	0 1 1	; "instanceKey"
+	9	[221]	SETFIELD 	0 2 3k	; "accountGeneration" 0
+	10	[222]	SETFIELD 	0 4 3k	; "catalogGeneration" 0
+	11	[223]	SETFIELD 	0 5 6k	; "sdkUid" nil
+	12	[224]	GETUPVAL 	1 2	; MakeParseResult
+	13	[224]	LOADK    	2 8	; "missing"
+	14	[224]	CALL     	1 2 2	; 1 in 1 out
+	15	[224]	SETFIELD 	0 7 1	; "sdkRecommend"
+	16	[225]	GETUPVAL 	1 2	; MakeParseResult
+	17	[225]	LOADK    	2 8	; "missing"
+	18	[225]	CALL     	1 2 2	; 1 in 1 out
+	19	[225]	SETFIELD 	0 9 1	; "whitelist"
+	20	[226]	SELF     	1 0 10k	; "ClearCatalog"
+	21	[226]	CALL     	1 2 1	; 1 in 0 out
+	22	[227]	SELF     	1 0 11k	; "ClearRoles"
+	23	[227]	CALL     	1 2 1	; 1 in 0 out
+	24	[228]	RETURN1  	0
+	25	[229]	RETURN0  	
+constants (12) for 0000029898ede310:
+	0	S	"setmetatable"
+	1	S	"instanceKey"
+	2	S	"accountGeneration"
+	3	I	0
+	4	S	"catalogGeneration"
+	5	S	"sdkUid"
+	6	N	nil
+	7	S	"sdkRecommend"
+	8	S	"missing"
+	9	S	"whitelist"
+	10	S	"ClearCatalog"
+	11	S	"ClearRoles"
+locals (1) for 0000029898ede310:
+	0	self	6	26
+upvalues (3) for 0000029898ede310:
+	0	_ENV	0	0
+	1	ServerSelectionData	1	0
+	2	MakeParseResult	1	13
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:232,244> (40 instructions at 0000029898ede4e0)
+4 params, 13 slots, 2 upvalues, 6 locals, 18 constants, 0 functions
+	1	[233]	GETTABUP 	4 0 0	; ServerSelectionData "ParseIds"
+	2	[233]	MOVE     	5 2
+	3	[233]	CALL     	4 2 2	; 1 in 1 out
+	4	[234]	GETTABUP 	5 0 0	; ServerSelectionData "ParseIds"
+	5	[234]	MOVE     	6 3
+	6	[234]	CALL     	5 2 2	; 1 in 1 out
+	7	[235]	GETFIELD 	6 0 1	; "accountGeneration"
+	8	[235]	ADDI     	6 6 1
+	9	[235]	MMBINI   	6 1 6 0	; __add
+	10	[235]	SETFIELD 	0 1 6	; "accountGeneration"
+	11	[236]	GETTABUP 	6 1 3	; _ENV "type"
+	12	[236]	MOVE     	7 1
+	13	[236]	CALL     	6 2 2	; 1 in 1 out
+	14	[236]	EQK      	6 4 0	; "string"
+	15	[236]	JMP      	2	; to 18
+	16	[236]	TESTSET  	6 1 1
+	17	[236]	JMP      	1	; to 19
+	18	[236]	LOADNIL  	6 0	; 1 out
+	19	[236]	SETFIELD 	0 2 6	; "sdkUid"
+	20	[237]	SETFIELD 	0 5 4	; "sdkRecommend"
+	21	[238]	SETFIELD 	0 6 5	; "whitelist"
+	22	[239]	SETFIELD 	0 7 8k	; "sdkRoleRecords" nil
+	23	[240]	SETFIELD 	0 9 8k	; "sdkRoleServerIds" nil
+	24	[241]	SELF     	6 0 10k	; "ClearRoles"
+	25	[241]	CALL     	6 2 1	; 1 in 0 out
+	26	[242]	GETTABUP 	6 1 11	; _ENV "_SP"
+	27	[242]	GETFIELD 	6 6 12	; "Logger"
+	28	[242]	GETFIELD 	6 6 13	; "Log"
+	29	[242]	GETTABUP 	7 1 4	; _ENV "string"
+	30	[242]	GETFIELD 	7 7 14	; "format"
+	31	[242]	LOADK    	8 15	; "[ServerSelection] SetAccount recommend=%s(%d) whitelist=%s(%d)"
+	32	[243]	GETFIELD 	9 4 16	; "state"
+	33	[243]	GETFIELD 	10 4 17	; "ids"
+	34	[243]	LEN      	10 10
+	35	[243]	GETFIELD 	11 5 16	; "state"
+	36	[243]	GETFIELD 	12 5 17	; "ids"
+	37	[243]	LEN      	12 12
+	38	[242]	CALL     	7 6 0	; 5 in all out
+	39	[242]	CALL     	6 0 1	; all in 0 out
+	40	[244]	RETURN0  	
+constants (18) for 0000029898ede4e0:
+	0	S	"ParseIds"
+	1	S	"accountGeneration"
+	2	S	"sdkUid"
+	3	S	"type"
+	4	S	"string"
+	5	S	"sdkRecommend"
+	6	S	"whitelist"
+	7	S	"sdkRoleRecords"
+	8	N	nil
+	9	S	"sdkRoleServerIds"
+	10	S	"ClearRoles"
+	11	S	"_SP"
+	12	S	"Logger"
+	13	S	"Log"
+	14	S	"format"
+	15	S	"[ServerSelection] SetAccount recommend=%s(%d) whitelist=%s(%d)"
+	16	S	"state"
+	17	S	"ids"
+locals (6) for 0000029898ede4e0:
+	0	self	1	41
+	1	uid	1	41
+	2	serverIdRaw	1	41
+	3	whiteListRaw	1	41
+	4	recommend	4	41
+	5	whitelist	7	41
+upvalues (2) for 0000029898ede4e0:
+	0	ServerSelectionData	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:247,255> (18 instructions at 0000029898ede7c0)
+1 param, 3 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[248]	GETFIELD 	1 0 0	; "accountGeneration"
+	2	[248]	ADDI     	1 1 1
+	3	[248]	MMBINI   	1 1 6 0	; __add
+	4	[248]	SETFIELD 	0 0 1	; "accountGeneration"
+	5	[249]	SETFIELD 	0 1 2k	; "sdkUid" nil
+	6	[250]	GETUPVAL 	1 0	; MakeParseResult
+	7	[250]	LOADK    	2 4	; "missing"
+	8	[250]	CALL     	1 2 2	; 1 in 1 out
+	9	[250]	SETFIELD 	0 3 1	; "sdkRecommend"
+	10	[251]	GETUPVAL 	1 0	; MakeParseResult
+	11	[251]	LOADK    	2 4	; "missing"
+	12	[251]	CALL     	1 2 2	; 1 in 1 out
+	13	[251]	SETFIELD 	0 5 1	; "whitelist"
+	14	[252]	SETFIELD 	0 6 2k	; "sdkRoleRecords" nil
+	15	[253]	SETFIELD 	0 7 2k	; "sdkRoleServerIds" nil
+	16	[254]	SELF     	1 0 8k	; "ClearRoles"
+	17	[254]	CALL     	1 2 1	; 1 in 0 out
+	18	[255]	RETURN0  	
+constants (9) for 0000029898ede7c0:
+	0	S	"accountGeneration"
+	1	S	"sdkUid"
+	2	N	nil
+	3	S	"sdkRecommend"
+	4	S	"missing"
+	5	S	"whitelist"
+	6	S	"sdkRoleRecords"
+	7	S	"sdkRoleServerIds"
+	8	S	"ClearRoles"
+locals (1) for 0000029898ede7c0:
+	0	self	1	19
+upvalues (1) for 0000029898ede7c0:
+	0	MakeParseResult	1	13
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:258,260> (8 instructions at 0000029898ededc0)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[259]	NEWTABLE 	1 2 0	; 0
+	2	[259]	EXTRAARG 	0
+	3	[259]	GETFIELD 	2 0 1	; "instanceKey"
+	4	[259]	SETFIELD 	1 0 2	; "source"
+	5	[259]	GETFIELD 	2 0 2	; "accountGeneration"
+	6	[259]	SETFIELD 	1 2 2	; "accountGeneration"
+	7	[259]	RETURN1  	1
+	8	[260]	RETURN0  	
+constants (3) for 0000029898ededc0:
+	0	S	"source"
+	1	S	"instanceKey"
+	2	S	"accountGeneration"
+locals (1) for 0000029898ededc0:
+	0	self	1	9
+upvalues (0) for 0000029898ededc0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:262,266> (25 instructions at 0000029898edf2d0)
+2 params, 6 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[263]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[263]	MOVE     	3 1
+	3	[263]	CALL     	2 2 2	; 1 in 1 out
+	4	[263]	EQK      	2 1 0	; "table"
+	5	[263]	JMP      	16	; to 22
+	6	[264]	GETTABUP 	2 0 2	; _ENV "rawequal"
+	7	[264]	GETTABUP 	3 0 3	; _ENV "rawget"
+	8	[264]	MOVE     	4 1
+	9	[264]	LOADK    	5 4	; "source"
+	10	[264]	CALL     	3 3 2	; 2 in 1 out
+	11	[264]	GETFIELD 	4 0 5	; "instanceKey"
+	12	[264]	CALL     	2 3 2	; 2 in 1 out
+	13	[265]	TEST     	2 0
+	14	[265]	JMP      	9	; to 24
+	15	[265]	GETTABUP 	2 0 3	; _ENV "rawget"
+	16	[265]	MOVE     	3 1
+	17	[265]	LOADK    	4 6	; "accountGeneration"
+	18	[265]	CALL     	2 3 2	; 2 in 1 out
+	19	[265]	GETFIELD 	3 0 6	; "accountGeneration"
+	20	[265]	EQ       	2 3 1
+	21	[265]	JMP      	1	; to 23
+	22	[265]	LFALSESKIP	2
+	23	[265]	LOADTRUE 	2
+	24	[265]	RETURN1  	2
+	25	[266]	RETURN0  	
+constants (7) for 0000029898edf2d0:
+	0	S	"type"
+	1	S	"table"
+	2	S	"rawequal"
+	3	S	"rawget"
+	4	S	"source"
+	5	S	"instanceKey"
+	6	S	"accountGeneration"
+locals (2) for 0000029898edf2d0:
+	0	self	1	26
+	1	token	1	26
+upvalues (1) for 0000029898edf2d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:269,274> (17 instructions at 0000029898eded30)
+1 param, 4 slots, 1 upvalue, 1 local, 6 constants, 0 functions
+	1	[270]	GETFIELD 	1 0 0	; "sdkRecommend"
+	2	[270]	GETFIELD 	1 1 1	; "state"
+	3	[270]	EQK      	1 2 1	; "valid"
+	4	[270]	JMP      	3	; to 8
+	5	[271]	NEWTABLE 	1 0 0	; 0
+	6	[271]	EXTRAARG 	0
+	7	[271]	RETURN1  	1
+	8	[273]	NEWTABLE 	1 0 0	; 0
+	9	[273]	EXTRAARG 	0
+	10	[273]	GETTABUP 	2 0 3	; _ENV "table"
+	11	[273]	GETFIELD 	2 2 4	; "unpack"
+	12	[273]	GETFIELD 	3 0 0	; "sdkRecommend"
+	13	[273]	GETFIELD 	3 3 5	; "ids"
+	14	[273]	CALL     	2 2 0	; 1 in all out
+	15	[273]	SETLIST  	1 0 0
+	16	[273]	RETURN1  	1
+	17	[274]	RETURN0  	
+constants (6) for 0000029898eded30:
+	0	S	"sdkRecommend"
+	1	S	"state"
+	2	S	"valid"
+	3	S	"table"
+	4	S	"unpack"
+	5	S	"ids"
+locals (1) for 0000029898eded30:
+	0	self	1	18
+upvalues (1) for 0000029898eded30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:276,278> (7 instructions at 0000029898edf7e0)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[277]	GETFIELD 	1 0 0	; "whitelist"
+	2	[277]	GETFIELD 	1 1 1	; "state"
+	3	[277]	GETFIELD 	2 0 0	; "whitelist"
+	4	[277]	GETFIELD 	2 2 2	; "ids"
+	5	[277]	LEN      	2 2
+	6	[277]	RETURN   	1 3 0	; 2 out
+	7	[278]	RETURN0  	
+constants (3) for 0000029898edf7e0:
+	0	S	"whitelist"
+	1	S	"state"
+	2	S	"ids"
+locals (1) for 0000029898edf7e0:
+	0	self	1	8
+upvalues (0) for 0000029898edf7e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:281,296> (36 instructions at 0000029898ede940)
+1+ param, 13 slots, 2 upvalues, 12 locals, 7 constants, 0 functions
+	1	[281]	VARARGPREP	1
+	2	[282]	GETFIELD 	1 0 0	; "state"
+	3	[282]	EQK      	1 1 1	; "valid"
+	4	[282]	JMP      	2	; to 7
+	5	[283]	LOADFALSE	1
+	6	[283]	RETURN   	1 2 2	; 1 out
+	7	[285]	LOADI    	1 1
+	8	[285]	GETTABUP 	2 0 2	; _ENV "select"
+	9	[285]	LOADK    	3 3	; "#"
+	10	[285]	VARARG   	4 0	; all out
+	11	[285]	CALL     	2 0 2	; all in 1 out
+	12	[285]	LOADI    	3 1
+	13	[285]	FORPREP  	1 19	; to 33
+	14	[286]	GETUPVAL 	5 1	; NormalizeId
+	15	[286]	GETTABUP 	6 0 2	; _ENV "select"
+	16	[286]	MOVE     	7 4
+	17	[286]	VARARG   	8 0	; all out
+	18	[286]	CALL     	6 0 2	; all in 1 out
+	19	[286]	CALL     	5 2 2	; 1 in 1 out
+	20	[287]	EQK      	5 4 1	; nil
+	21	[287]	JMP      	11	; to 33
+	22	[288]	GETTABUP 	6 0 5	; _ENV "ipairs"
+	23	[288]	GETFIELD 	7 0 6	; "ids"
+	24	[288]	CALL     	6 2 5	; 1 in 4 out
+	25	[288]	TFORPREP 	6 4	; to 30
+	26	[289]	EQ       	11 5 0
+	27	[289]	JMP      	2	; to 30
+	28	[290]	LOADTRUE 	12
+	29	[290]	RETURN   	12 2 2	; 1 out
+	30	[288]	TFORCALL 	6 2
+	31	[288]	TFORLOOP 	6 6	; to 26
+	32	[292]	CLOSE    	6
+	33	[285]	FORLOOP  	1 20	; to 14
+	34	[295]	LOADFALSE	1
+	35	[295]	RETURN   	1 2 2	; 1 out
+	36	[296]	RETURN   	1 1 2	; 0 out
+constants (7) for 0000029898ede940:
+	0	S	"state"
+	1	S	"valid"
+	2	S	"select"
+	3	S	"#"
+	4	N	nil
+	5	S	"ipairs"
+	6	S	"ids"
+locals (12) for 0000029898ede940:
+	0	whitelist	1	37
+	1	(for state)	13	34
+	2	(for state)	13	34
+	3	(for state)	13	34
+	4	i	14	33
+	5	key	20	33
+	6	(for state)	25	32
+	7	(for state)	25	32
+	8	(for state)	25	32
+	9	(for state)	25	32
+	10	_	26	30
+	11	allowed	26	30
+upvalues (2) for 0000029898ede940:
+	0	_ENV	0	0
+	1	NormalizeId	1	11
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:303,311> (25 instructions at 0000029898edf6c0)
+3 params, 9 slots, 1 upvalue, 4 locals, 7 constants, 0 functions
+	1	[304]	EQK      	2 0 0	; nil
+	2	[304]	JMP      	16	; to 19
+	3	[305]	SELF     	3 0 1k	; "GetEntry"
+	4	[305]	MOVE     	5 1
+	5	[305]	CALL     	3 3 2	; 2 in 1 out
+	6	[306]	EQK      	3 0 1	; nil
+	7	[306]	JMP      	11	; to 19
+	8	[307]	GETUPVAL 	4 0	; WhitelistContains
+	9	[307]	GETFIELD 	5 0 2	; "whitelist"
+	10	[307]	GETFIELD 	6 3 3	; "dir"
+	11	[307]	TEST     	6 0
+	12	[307]	JMP      	2	; to 15
+	13	[307]	GETFIELD 	6 3 3	; "dir"
+	14	[307]	GETFIELD 	6 6 4	; "name"
+	15	[307]	GETFIELD 	7 3 5	; "displayName"
+	16	[307]	GETFIELD 	8 3 6	; "serverId"
+	17	[307]	TAILCALL 	4 5 0	; 4 in
+	18	[307]	RETURN   	4 0 0	; all out
+	19	[310]	GETUPVAL 	3 0	; WhitelistContains
+	20	[310]	GETFIELD 	4 0 2	; "whitelist"
+	21	[310]	MOVE     	5 2
+	22	[310]	MOVE     	6 1
+	23	[310]	TAILCALL 	3 4 0	; 3 in
+	24	[310]	RETURN   	3 0 0	; all out
+	25	[311]	RETURN0  	
+constants (7) for 0000029898edf6c0:
+	0	N	nil
+	1	S	"GetEntry"
+	2	S	"whitelist"
+	3	S	"dir"
+	4	S	"name"
+	5	S	"displayName"
+	6	S	"serverId"
+locals (4) for 0000029898edf6c0:
+	0	self	1	26
+	1	serverId	1	26
+	2	serverName	1	26
+	3	entry	6	19
+upvalues (1) for 0000029898edf6c0:
+	0	WhitelistContains	1	15
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:315,330> (36 instructions at 0000029898edeb80)
+1 param, 2 slots, 0 upvalues, 1 local, 12 constants, 0 functions
+	1	[316]	NEWTABLE 	1 0 0	; 0
+	2	[316]	EXTRAARG 	0
+	3	[316]	SETFIELD 	0 0 1	; "regions"
+	4	[317]	NEWTABLE 	1 0 0	; 0
+	5	[317]	EXTRAARG 	0
+	6	[317]	SETFIELD 	0 1 1	; "regionSet"
+	7	[318]	NEWTABLE 	1 0 0	; 0
+	8	[318]	EXTRAARG 	0
+	9	[318]	SETFIELD 	0 2 1	; "regionHosts"
+	10	[320]	NEWTABLE 	1 0 0	; 0
+	11	[320]	EXTRAARG 	0
+	12	[320]	SETFIELD 	0 3 1	; "entries"
+	13	[321]	NEWTABLE 	1 0 0	; 0
+	14	[321]	EXTRAARG 	0
+	15	[321]	SETFIELD 	0 4 1	; "byId"
+	16	[323]	NEWTABLE 	1 0 0	; 0
+	17	[323]	EXTRAARG 	0
+	18	[323]	SETFIELD 	0 5 1	; "dirResult"
+	19	[324]	NEWTABLE 	1 0 0	; 0
+	20	[324]	EXTRAARG 	0
+	21	[324]	SETFIELD 	0 6 1	; "latency"
+	22	[325]	GETFIELD 	1 0 7	; "latencyRevision"
+	23	[325]	TEST     	1 1
+	24	[325]	JMP      	1	; to 26
+	25	[325]	LOADI    	1 0
+	26	[325]	ADDI     	1 1 1
+	27	[325]	MMBINI   	1 1 6 0	; __add
+	28	[325]	SETFIELD 	0 7 1	; "latencyRevision"
+	29	[326]	NEWTABLE 	1 0 0	; 0
+	30	[326]	EXTRAARG 	0
+	31	[326]	SETFIELD 	0 8 1	; "probeSeq"
+	32	[328]	NEWTABLE 	1 0 0	; 0
+	33	[328]	EXTRAARG 	0
+	34	[328]	SETFIELD 	0 9 1	; "latencyOrder"
+	35	[329]	SETFIELD 	0 10 11k	; "bLatencyOrderFrozen" false
+	36	[330]	RETURN0  	
+constants (12) for 0000029898edeb80:
+	0	S	"regions"
+	1	S	"regionSet"
+	2	S	"regionHosts"
+	3	S	"entries"
+	4	S	"byId"
+	5	S	"dirResult"
+	6	S	"latency"
+	7	S	"latencyRevision"
+	8	S	"probeSeq"
+	9	S	"latencyOrder"
+	10	S	"bLatencyOrderFrozen"
+	11	B	false
+locals (1) for 0000029898edeb80:
+	0	self	1	37
+upvalues (0) for 0000029898edeb80:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:332,337> (12 instructions at 0000029898edee50)
+1 param, 4 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[333]	GETTABUP 	1 0 0	; _ENV "type"
+	2	[333]	MOVE     	2 0
+	3	[333]	CALL     	1 2 2	; 1 in 1 out
+	4	[333]	EQK      	1 1 1	; "string"
+	5	[333]	JMP      	2	; to 8
+	6	[334]	LOADNIL  	1 0	; 1 out
+	7	[334]	RETURN1  	1
+	8	[336]	SELF     	1 0 2k	; "match"
+	9	[336]	LOADK    	3 3	; "^%a[%w+%.%-]*://([^/:%?#]+)"
+	10	[336]	TAILCALL 	1 3 0	; 2 in
+	11	[336]	RETURN   	1 0 0	; all out
+	12	[337]	RETURN0  	
+constants (4) for 0000029898edee50:
+	0	S	"type"
+	1	S	"string"
+	2	S	"match"
+	3	S	"^%a[%w+%.%-]*://([^/:%?#]+)"
+locals (1) for 0000029898edee50:
+	0	url	1	13
+upvalues (1) for 0000029898edee50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:342,376> (122 instructions at 0000029898edf360)
+3 params, 21 slots, 4 upvalues, 18 locals, 33 constants, 0 functions
+	1	[343]	SELF     	3 0 0k	; "ClearCatalog"
+	2	[343]	CALL     	3 2 1	; 1 in 0 out
+	3	[344]	GETFIELD 	3 0 1	; "catalogGeneration"
+	4	[344]	ADDI     	3 3 1
+	5	[344]	MMBINI   	3 1 6 0	; __add
+	6	[344]	SETFIELD 	0 1 3	; "catalogGeneration"
+	7	[345]	GETTABUP 	3 0 2	; _ENV "ipairs"
+	8	[345]	TESTSET  	4 2 1
+	9	[345]	JMP      	2	; to 12
+	10	[345]	NEWTABLE 	4 0 0	; 0
+	11	[345]	EXTRAARG 	0
+	12	[345]	CALL     	3 2 5	; 1 in 4 out
+	13	[345]	TFORPREP 	3 88	; to 102
+	14	[346]	GETTABUP 	9 0 3	; _ENV "type"
+	15	[346]	MOVE     	10 1
+	16	[346]	CALL     	9 2 2	; 1 in 1 out
+	17	[346]	EQK      	9 4 0	; "table"
+	18	[346]	JMP      	3	; to 22
+	19	[346]	GETTABLE 	9 1 8
+	20	[346]	TEST     	9 1
+	21	[346]	JMP      	1	; to 23
+	22	[346]	LOADNIL  	9 0	; 1 out
+	23	[348]	GETFIELD 	10 0 5	; "regionSet"
+	24	[348]	GETTABLE 	10 10 8
+	25	[348]	TEST     	10 1
+	26	[348]	JMP      	7	; to 34
+	27	[349]	GETFIELD 	10 0 5	; "regionSet"
+	28	[349]	SETTABLE 	10 8 6k	; true
+	29	[350]	GETTABUP 	10 0 4	; _ENV "table"
+	30	[350]	GETFIELD 	10 10 7	; "insert"
+	31	[350]	GETFIELD 	11 0 8	; "regions"
+	32	[350]	MOVE     	12 8
+	33	[350]	CALL     	10 3 1	; 2 in 0 out
+	34	[352]	GETTABUP 	10 0 3	; _ENV "type"
+	35	[352]	MOVE     	11 9
+	36	[352]	CALL     	10 2 2	; 1 in 1 out
+	37	[352]	EQK      	10 4 0	; "table"
+	38	[352]	JMP      	63	; to 102
+	39	[353]	GETFIELD 	10 0 9	; "regionHosts"
+	40	[353]	GETUPVAL 	11 1	; ParseHost
+	41	[353]	GETFIELD 	12 9 10	; "ServerUrl"
+	42	[353]	CALL     	11 2 2	; 1 in 1 out
+	43	[353]	SETTABLE 	10 8 11
+	44	[354]	GETTABUP 	10 0 2	; _ENV "ipairs"
+	45	[354]	GETTABUP 	11 0 3	; _ENV "type"
+	46	[354]	GETFIELD 	12 9 11	; "worlds"
+	47	[354]	CALL     	11 2 2	; 1 in 1 out
+	48	[354]	EQK      	11 4 0	; "table"
+	49	[354]	JMP      	3	; to 53
+	50	[354]	GETFIELD 	11 9 11	; "worlds"
+	51	[354]	TEST     	11 1
+	52	[354]	JMP      	2	; to 55
+	53	[354]	NEWTABLE 	11 0 0	; 0
+	54	[354]	EXTRAARG 	0
+	55	[354]	CALL     	10 2 5	; 1 in 4 out
+	56	[354]	TFORPREP 	10 42	; to 99
+	57	[355]	GETTABUP 	16 0 3	; _ENV "type"
+	58	[355]	MOVE     	17 15
+	59	[355]	CALL     	16 2 2	; 1 in 1 out
+	60	[355]	EQK      	16 4 0	; "table"
+	61	[355]	JMP      	5	; to 67
+	62	[355]	GETUPVAL 	16 2	; NormalizeId
+	63	[355]	GETFIELD 	17 15 12	; "world"
+	64	[355]	CALL     	16 2 2	; 1 in 1 out
+	65	[355]	TEST     	16 1
+	66	[355]	JMP      	1	; to 68
+	67	[355]	LOADNIL  	16 0	; 1 out
+	68	[357]	EQK      	16 13 1	; nil
+	69	[357]	JMP      	29	; to 99
+	70	[357]	GETFIELD 	17 0 14	; "byId"
+	71	[357]	GETTABLE 	17 17 16
+	72	[357]	EQK      	17 13 0	; nil
+	73	[357]	JMP      	25	; to 99
+	74	[358]	NEWTABLE 	17 4 0	; 0
+	75	[358]	EXTRAARG 	0
+	76	[359]	SETFIELD 	17 15 16	; "serverId"
+	77	[360]	SETFIELD 	17 16 8	; "region"
+	78	[361]	GETTABUP 	18 0 3	; _ENV "type"
+	79	[361]	GETFIELD 	19 15 18	; "name"
+	80	[361]	CALL     	18 2 2	; 1 in 1 out
+	81	[361]	EQK      	18 19 0	; "string"
+	82	[361]	JMP      	3	; to 86
+	83	[361]	GETFIELD 	18 15 18	; "name"
+	84	[361]	TEST     	18 1
+	85	[361]	JMP      	1	; to 87
+	86	[361]	LOADNIL  	18 0	; 1 out
+	87	[361]	SETFIELD 	17 17 18	; "displayName"
+	88	[362]	SETFIELD 	17 20 21k	; "source" "url"
+	89	[363]	GETTABUP 	18 3 23	; DirState "Pending"
+	90	[363]	SETFIELD 	17 22 18	; "dirState"
+	91	[364]	SETFIELD 	17 24 13k	; "dir" nil
+	92	[366]	GETFIELD 	18 0 14	; "byId"
+	93	[366]	SETTABLE 	18 16 17
+	94	[367]	GETTABUP 	18 0 4	; _ENV "table"
+	95	[367]	GETFIELD 	18 18 7	; "insert"
+	96	[367]	GETFIELD 	19 0 25	; "entries"
+	97	[367]	MOVE     	20 17
+	98	[367]	CALL     	18 3 1	; 2 in 0 out
+	99	[354]	TFORCALL 	10 2
+	100	[354]	TFORLOOP 	10 44	; to 57
+	101	[369]	CLOSE    	10
+	102	[345]	TFORCALL 	3 2
+	103	[345]	TFORLOOP 	3 90	; to 14
+	104	[371]	CLOSE    	3
+	105	[372]	SELF     	3 0 26k	; "ClearRoles"
+	106	[372]	CALL     	3 2 1	; 1 in 0 out
+	107	[373]	SELF     	3 0 27k	; "ReplaySdkRoles"
+	108	[373]	CALL     	3 2 1	; 1 in 0 out
+	109	[374]	GETTABUP 	3 0 28	; _ENV "_SP"
+	110	[374]	GETFIELD 	3 3 29	; "Logger"
+	111	[374]	GETFIELD 	3 3 30	; "Log"
+	112	[374]	GETTABUP 	4 0 19	; _ENV "string"
+	113	[374]	GETFIELD 	4 4 31	; "format"
+	114	[374]	LOADK    	5 32	; "[ServerSelection] UpdateCatalog regions=%d servers=%d generation=%d"
+	115	[375]	GETFIELD 	6 0 8	; "regions"
+	116	[375]	LEN      	6 6
+	117	[375]	GETFIELD 	7 0 25	; "entries"
+	118	[375]	LEN      	7 7
+	119	[375]	GETFIELD 	8 0 1	; "catalogGeneration"
+	120	[374]	CALL     	4 5 0	; 4 in all out
+	121	[374]	CALL     	3 0 1	; all in 0 out
+	122	[376]	RETURN   	3 1 0	; 0 out
+constants (33) for 0000029898edf360:
+	0	S	"ClearCatalog"
+	1	S	"catalogGeneration"
+	2	S	"ipairs"
+	3	S	"type"
+	4	S	"table"
+	5	S	"regionSet"
+	6	B	true
+	7	S	"insert"
+	8	S	"regions"
+	9	S	"regionHosts"
+	10	S	"ServerUrl"
+	11	S	"worlds"
+	12	S	"world"
+	13	N	nil
+	14	S	"byId"
+	15	S	"serverId"
+	16	S	"region"
+	17	S	"displayName"
+	18	S	"name"
+	19	S	"string"
+	20	S	"source"
+	21	S	"url"
+	22	S	"dirState"
+	23	S	"Pending"
+	24	S	"dir"
+	25	S	"entries"
+	26	S	"ClearRoles"
+	27	S	"ReplaySdkRoles"
+	28	S	"_SP"
+	29	S	"Logger"
+	30	S	"Log"
+	31	S	"format"
+	32	S	"[ServerSelection] UpdateCatalog regions=%d servers=%d generation=%d"
+locals (18) for 0000029898edf360:
+	0	self	1	123
+	1	urlMap	1	123
+	2	regions	1	123
+	3	(for state)	13	104
+	4	(for state)	13	104
+	5	(for state)	13	104
+	6	(for state)	13	104
+	7	_	14	102
+	8	region	14	102
+	9	regionInfo	23	102
+	10	(for state)	56	101
+	11	(for state)	56	101
+	12	(for state)	56	101
+	13	(for state)	56	101
+	14	_	57	99
+	15	world	57	99
+	16	id	68	99
+	17	entry	92	99
+upvalues (4) for 0000029898edf360:
+	0	_ENV	0	0
+	1	ParseHost	1	16
+	2	NormalizeId	1	11
+	3	DirState	1	6
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:379,381> (9 instructions at 0000029898edf3f0)
+1 param, 4 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[380]	NEWTABLE 	1 0 0	; 0
+	2	[380]	EXTRAARG 	0
+	3	[380]	GETTABUP 	2 0 0	; _ENV "table"
+	4	[380]	GETFIELD 	2 2 1	; "unpack"
+	5	[380]	GETFIELD 	3 0 2	; "regions"
+	6	[380]	CALL     	2 2 0	; 1 in all out
+	7	[380]	SETLIST  	1 0 0
+	8	[380]	RETURN1  	1
+	9	[381]	RETURN0  	
+constants (3) for 0000029898edf3f0:
+	0	S	"table"
+	1	S	"unpack"
+	2	S	"regions"
+locals (1) for 0000029898edf3f0:
+	0	self	1	10
+upvalues (1) for 0000029898edf3f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:383,385> (8 instructions at 0000029898edf090)
+2 params, 3 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[384]	GETFIELD 	2 0 0	; "regionSet"
+	2	[384]	GETTABLE 	2 2 1
+	3	[384]	EQK      	2 1 1	; true
+	4	[384]	JMP      	1	; to 6
+	5	[384]	LFALSESKIP	2
+	6	[384]	LOADTRUE 	2
+	7	[384]	RETURN1  	2
+	8	[385]	RETURN0  	
+constants (2) for 0000029898edf090:
+	0	S	"regionSet"
+	1	B	true
+locals (2) for 0000029898edf090:
+	0	self	1	9
+	1	region	1	9
+upvalues (0) for 0000029898edf090:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:388,401> (27 instructions at 0000029898edf120)
+1 param, 9 slots, 2 upvalues, 6 locals, 11 constants, 0 functions
+	1	[389]	GETFIELD 	1 0 0	; "entries"
+	2	[389]	LEN      	1 1
+	3	[389]	LOADI    	2 1
+	4	[389]	LOADI    	3 -1
+	5	[389]	FORPREP  	1 17	; to 23
+	6	[390]	GETFIELD 	5 0 0	; "entries"
+	7	[390]	GETTABLE 	5 5 4
+	8	[391]	GETFIELD 	6 5 1	; "source"
+	9	[391]	EQK      	6 2 0	; "dir"
+	10	[391]	JMP      	9	; to 20
+	11	[393]	GETFIELD 	6 0 3	; "byId"
+	12	[393]	GETFIELD 	7 5 4	; "serverId"
+	13	[393]	SETTABLE 	6 7 5k	; nil
+	14	[394]	GETTABUP 	6 0 6	; _ENV "table"
+	15	[394]	GETFIELD 	6 6 7	; "remove"
+	16	[394]	GETFIELD 	7 0 0	; "entries"
+	17	[394]	MOVE     	8 4
+	18	[394]	CALL     	6 3 1	; 2 in 0 out
+	19	[394]	JMP      	3	; to 23
+	20	[396]	GETTABUP 	6 1 9	; DirState "Pending"
+	21	[396]	SETFIELD 	5 8 6	; "dirState"
+	22	[397]	SETFIELD 	5 2 5k	; "dir" nil
+	23	[389]	FORLOOP  	1 18	; to 6
+	24	[400]	NEWTABLE 	1 0 0	; 0
+	25	[400]	EXTRAARG 	0
+	26	[400]	SETFIELD 	0 10 1	; "dirResult"
+	27	[401]	RETURN0  	
+constants (11) for 0000029898edf120:
+	0	S	"entries"
+	1	S	"source"
+	2	S	"dir"
+	3	S	"byId"
+	4	S	"serverId"
+	5	N	nil
+	6	S	"table"
+	7	S	"remove"
+	8	S	"dirState"
+	9	S	"Pending"
+	10	S	"dirResult"
+locals (6) for 0000029898edf120:
+	0	self	1	28
+	1	(for state)	5	24
+	2	(for state)	5	24
+	3	(for state)	5	24
+	4	i	6	23
+	5	entry	8	23
+upvalues (2) for 0000029898edf120:
+	0	_ENV	0	0
+	1	DirState	1	6
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:403,405> (9 instructions at 0000029898edf480)
+1 param, 2 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[404]	GETFIELD 	1 0 0	; "status"
+	2	[404]	EQI      	1 1 0
+	3	[404]	JMP      	3	; to 7
+	4	[404]	GETTABUP 	1 0 1	; DirState "Available"
+	5	[404]	TEST     	1 1
+	6	[404]	JMP      	1	; to 8
+	7	[404]	GETTABUP 	1 0 2	; DirState "Maintenance"
+	8	[404]	RETURN1  	1
+	9	[405]	RETURN0  	
+constants (3) for 0000029898edf480:
+	0	S	"status"
+	1	S	"Available"
+	2	S	"Maintenance"
+locals (1) for 0000029898edf480:
+	0	record	1	10
+upvalues (1) for 0000029898edf480:
+	0	DirState	1	6
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:412,456> (145 instructions at 0000029898edf510)
+4 params, 16 slots, 5 upvalues, 25 locals, 24 constants, 0 functions
+	1	[413]	GETFIELD 	4 0 0	; "regionSet"
+	2	[413]	GETTABLE 	4 4 1
+	3	[413]	TEST     	4 1
+	4	[413]	JMP      	2	; to 7
+	5	[414]	LOADFALSE	4
+	6	[414]	RETURN   	4 2 0	; 1 out
+	7	[417]	GETTABUP 	4 0 1	; _ENV "type"
+	8	[417]	MOVE     	5 2
+	9	[417]	CALL     	4 2 2	; 1 in 1 out
+	10	[417]	EQK      	4 2 1	; "table"
+	11	[417]	JMP      	2	; to 14
+	12	[417]	EQK      	3 3 1	; true
+	13	[417]	JMP      	22	; to 36
+	14	[418]	GETFIELD 	4 0 4	; "entries"
+	15	[418]	LEN      	4 4
+	16	[418]	LOADI    	5 1
+	17	[418]	LOADI    	6 -1
+	18	[418]	FORPREP  	4 16	; to 35
+	19	[419]	GETFIELD 	8 0 4	; "entries"
+	20	[419]	GETTABLE 	8 8 7
+	21	[420]	GETFIELD 	9 8 5	; "source"
+	22	[420]	EQK      	9 6 0	; "dir"
+	23	[420]	JMP      	11	; to 35
+	24	[420]	GETFIELD 	9 8 7	; "region"
+	25	[420]	EQ       	9 1 0
+	26	[420]	JMP      	8	; to 35
+	27	[421]	GETFIELD 	9 0 8	; "byId"
+	28	[421]	GETFIELD 	10 8 9	; "serverId"
+	29	[421]	SETTABLE 	9 10 10k	; nil
+	30	[422]	GETTABUP 	9 0 2	; _ENV "table"
+	31	[422]	GETFIELD 	9 9 11	; "remove"
+	32	[422]	GETFIELD 	10 0 4	; "entries"
+	33	[422]	MOVE     	11 7
+	34	[422]	CALL     	9 3 1	; 2 in 0 out
+	35	[418]	FORLOOP  	4 17	; to 19
+	36	[426]	NEWTABLE 	4 0 0	; 0
+	37	[426]	EXTRAARG 	0
+	38	[427]	GETTABUP 	5 0 1	; _ENV "type"
+	39	[427]	MOVE     	6 2
+	40	[427]	CALL     	5 2 2	; 1 in 1 out
+	41	[427]	EQK      	5 2 0	; "table"
+	42	[427]	JMP      	63	; to 106
+	43	[428]	GETTABUP 	5 0 12	; _ENV "ipairs"
+	44	[428]	MOVE     	6 2
+	45	[428]	CALL     	5 2 5	; 1 in 4 out
+	46	[428]	TFORPREP 	5 56	; to 103
+	47	[429]	GETTABUP 	11 0 1	; _ENV "type"
+	48	[429]	MOVE     	12 10
+	49	[429]	CALL     	11 2 2	; 1 in 1 out
+	50	[429]	EQK      	11 2 0	; "table"
+	51	[429]	JMP      	5	; to 57
+	52	[429]	GETUPVAL 	11 1	; NormalizeId
+	53	[429]	GETFIELD 	12 10 13	; "world_id"
+	54	[429]	CALL     	11 2 2	; 1 in 1 out
+	55	[429]	TEST     	11 1
+	56	[429]	JMP      	1	; to 58
+	57	[429]	LOADNIL  	11 0	; 1 out
+	58	[430]	EQK      	11 10 1	; nil
+	59	[430]	JMP      	4	; to 64
+	60	[430]	GETFIELD 	12 0 8	; "byId"
+	61	[430]	GETTABLE 	12 12 11
+	62	[430]	TEST     	12 1
+	63	[430]	JMP      	1	; to 65
+	64	[430]	LOADNIL  	12 0	; 1 out
+	65	[432]	EQK      	12 10 0	; nil
+	66	[432]	JMP      	27	; to 94
+	67	[432]	EQK      	11 10 1	; nil
+	68	[432]	JMP      	25	; to 94
+	69	[432]	EQK      	3 3 0	; true
+	70	[432]	JMP      	23	; to 94
+	71	[433]	NEWTABLE 	13 3 0	; 0
+	72	[433]	EXTRAARG 	0
+	73	[433]	SETFIELD 	13 9 11	; "serverId"
+	74	[433]	SETFIELD 	13 7 1	; "region"
+	75	[434]	GETTABUP 	14 0 1	; _ENV "type"
+	76	[434]	GETFIELD 	15 10 15	; "name"
+	77	[434]	CALL     	14 2 2	; 1 in 1 out
+	78	[434]	EQK      	14 16 0	; "string"
+	79	[434]	JMP      	3	; to 83
+	80	[434]	GETFIELD 	14 10 15	; "name"
+	81	[434]	TEST     	14 1
+	82	[434]	JMP      	1	; to 84
+	83	[434]	MOVE     	14 11
+	84	[434]	SETFIELD 	13 14 14	; "displayName"
+	85	[434]	SETFIELD 	13 5 6k	; "source" "dir"
+	86	[434]	MOVE     	12 13
+	87	[435]	GETFIELD 	13 0 8	; "byId"
+	88	[435]	SETTABLE 	13 11 12
+	89	[436]	GETTABUP 	13 0 2	; _ENV "table"
+	90	[436]	GETFIELD 	13 13 17	; "insert"
+	91	[436]	GETFIELD 	14 0 4	; "entries"
+	92	[436]	MOVE     	15 12
+	93	[436]	CALL     	13 3 1	; 2 in 0 out
+	94	[439]	EQK      	12 10 1	; nil
+	95	[439]	JMP      	7	; to 103
+	96	[439]	GETFIELD 	13 12 7	; "region"
+	97	[439]	EQ       	13 1 0
+	98	[439]	JMP      	4	; to 103
+	99	[439]	GETTABLE 	13 4 11
+	100	[439]	EQK      	13 10 0	; nil
+	101	[439]	JMP      	1	; to 103
+	102	[440]	SETTABLE 	4 11 10
+	103	[428]	TFORCALL 	5 2
+	104	[428]	TFORLOOP 	5 58	; to 47
+	105	[442]	CLOSE    	5
+	106	[444]	GETTABUP 	5 0 12	; _ENV "ipairs"
+	107	[444]	GETFIELD 	6 0 4	; "entries"
+	108	[444]	CALL     	5 2 5	; 1 in 4 out
+	109	[444]	TFORPREP 	5 15	; to 125
+	110	[445]	GETFIELD 	11 10 7	; "region"
+	111	[445]	EQ       	11 1 0
+	112	[445]	JMP      	12	; to 125
+	113	[446]	GETFIELD 	11 10 9	; "serverId"
+	114	[446]	GETTABLE 	11 4 11
+	115	[447]	SETFIELD 	10 6 11	; "dir"
+	116	[448]	EQK      	11 10 1	; nil
+	117	[448]	JMP      	5	; to 123
+	118	[448]	GETUPVAL 	12 2	; DirStateOfRecord
+	119	[448]	MOVE     	13 11
+	120	[448]	CALL     	12 2 2	; 1 in 1 out
+	121	[448]	TEST     	12 1
+	122	[448]	JMP      	1	; to 124
+	123	[448]	GETTABUP 	12 3 19	; DirState "Unavailable"
+	124	[448]	SETFIELD 	10 18 12	; "dirState"
+	125	[444]	TFORCALL 	5 2
+	126	[444]	TFORLOOP 	5 17	; to 110
+	127	[450]	CLOSE    	5
+	128	[451]	GETFIELD 	5 0 20	; "dirResult"
+	129	[451]	GETTABUP 	6 0 1	; _ENV "type"
+	130	[451]	MOVE     	7 2
+	131	[451]	CALL     	6 2 2	; 1 in 1 out
+	132	[451]	EQK      	6 2 0	; "table"
+	133	[451]	JMP      	3	; to 137
+	134	[451]	GETTABUP 	6 4 21	; DirResult "Success"
+	135	[451]	TEST     	6 1
+	136	[451]	JMP      	1	; to 138
+	137	[451]	GETTABUP 	6 4 22	; DirResult "Failed"
+	138	[451]	SETTABLE 	5 1 6
+	139	[452]	EQK      	3 3 0	; true
+	140	[452]	JMP      	2	; to 143
+	141	[453]	SELF     	5 0 23k	; "ReplaySdkRoles"
+	142	[453]	CALL     	5 2 1	; 1 in 0 out
+	143	[455]	LOADTRUE 	5
+	144	[455]	RETURN   	5 2 0	; 1 out
+	145	[456]	RETURN   	5 1 0	; 0 out
+constants (24) for 0000029898edf510:
+	0	S	"regionSet"
+	1	S	"type"
+	2	S	"table"
+	3	B	true
+	4	S	"entries"
+	5	S	"source"
+	6	S	"dir"
+	7	S	"region"
+	8	S	"byId"
+	9	S	"serverId"
+	10	N	nil
+	11	S	"remove"
+	12	S	"ipairs"
+	13	S	"world_id"
+	14	S	"displayName"
+	15	S	"name"
+	16	S	"string"
+	17	S	"insert"
+	18	S	"dirState"
+	19	S	"Unavailable"
+	20	S	"dirResult"
+	21	S	"Success"
+	22	S	"Failed"
+	23	S	"ReplaySdkRoles"
+locals (25) for 0000029898edf510:
+	0	self	1	146
+	1	region	1	146
+	2	records	1	146
+	3	allowDirOnly	1	146
+	4	(for state)	18	36
+	5	(for state)	18	36
+	6	(for state)	18	36
+	7	i	19	35
+	8	entry	21	35
+	9	matched	38	146
+	10	(for state)	46	105
+	11	(for state)	46	105
+	12	(for state)	46	105
+	13	(for state)	46	105
+	14	_	47	103
+	15	record	47	103
+	16	id	58	103
+	17	entry	65	103
+	18	(for state)	109	127
+	19	(for state)	109	127
+	20	(for state)	109	127
+	21	(for state)	109	127
+	22	_	110	125
+	23	entry	110	125
+	24	record	115	125
+upvalues (5) for 0000029898edf510:
+	0	_ENV	0	0
+	1	NormalizeId	1	11
+	2	DirStateOfRecord	1	17
+	3	DirState	1	6
+	4	DirResult	1	9
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:459,461> (4 instructions at 0000029898edec10)
+2 params, 3 slots, 0 upvalues, 2 locals, 1 constant, 0 functions
+	1	[460]	GETFIELD 	2 0 0	; "dirResult"
+	2	[460]	GETTABLE 	2 2 1
+	3	[460]	RETURN1  	2
+	4	[461]	RETURN0  	
+constants (1) for 0000029898edec10:
+	0	S	"dirResult"
+locals (2) for 0000029898edec10:
+	0	self	1	5
+	1	region	1	5
+upvalues (0) for 0000029898edec10:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:465,467> (9 instructions at 0000029898edeca0)
+1 param, 4 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[466]	NEWTABLE 	1 0 0	; 0
+	2	[466]	EXTRAARG 	0
+	3	[466]	GETTABUP 	2 0 0	; _ENV "table"
+	4	[466]	GETFIELD 	2 2 1	; "unpack"
+	5	[466]	GETFIELD 	3 0 2	; "entries"
+	6	[466]	CALL     	2 2 0	; 1 in all out
+	7	[466]	SETLIST  	1 0 0
+	8	[466]	RETURN1  	1
+	9	[467]	RETURN0  	
+constants (3) for 0000029898edeca0:
+	0	S	"table"
+	1	S	"unpack"
+	2	S	"entries"
+locals (1) for 0000029898edeca0:
+	0	self	1	10
+upvalues (1) for 0000029898edeca0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:470,473> (12 instructions at 0000029898edeee0)
+2 params, 4 slots, 1 upvalue, 3 locals, 2 constants, 0 functions
+	1	[471]	GETUPVAL 	2 0	; NormalizeId
+	2	[471]	MOVE     	3 1
+	3	[471]	CALL     	2 2 2	; 1 in 1 out
+	4	[472]	EQK      	2 0 1	; nil
+	5	[472]	JMP      	4	; to 10
+	6	[472]	GETFIELD 	3 0 1	; "byId"
+	7	[472]	GETTABLE 	3 3 2
+	8	[472]	TEST     	3 1
+	9	[472]	JMP      	1	; to 11
+	10	[472]	LOADNIL  	3 0	; 1 out
+	11	[472]	RETURN1  	3
+	12	[473]	RETURN0  	
+constants (2) for 0000029898edeee0:
+	0	N	nil
+	1	S	"byId"
+locals (3) for 0000029898edeee0:
+	0	self	1	13
+	1	serverId	1	13
+	2	id	4	13
+upvalues (1) for 0000029898edeee0:
+	0	NormalizeId	1	11
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:479,512> (101 instructions at 0000029898edf5a0)
+2 params, 19 slots, 2 upvalues, 20 locals, 25 constants, 0 functions
+	1	[480]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[480]	MOVE     	3 1
+	3	[480]	CALL     	2 2 2	; 1 in 1 out
+	4	[480]	EQK      	2 1 0	; "table"
+	5	[480]	JMP      	5	; to 11
+	6	[480]	GETTABUP 	2 0 0	; _ENV "type"
+	7	[480]	GETFIELD 	3 1 2	; "eligibleIds"
+	8	[480]	CALL     	2 2 2	; 1 in 1 out
+	9	[480]	EQK      	2 1 1	; "table"
+	10	[480]	JMP      	3	; to 14
+	11	[481]	LOADNIL  	2 0	; 1 out
+	12	[481]	LOADK    	3 3	; "policy_missing"
+	13	[481]	RETURN   	2 3 0	; 2 out
+	14	[483]	NEWTABLE 	2 0 0	; 0
+	15	[483]	EXTRAARG 	0
+	16	[484]	GETTABUP 	3 0 4	; _ENV "ipairs"
+	17	[484]	GETFIELD 	4 1 2	; "eligibleIds"
+	18	[484]	CALL     	3 2 5	; 1 in 4 out
+	19	[484]	TFORPREP 	3 6	; to 26
+	20	[485]	GETUPVAL 	9 1	; NormalizeId
+	21	[485]	MOVE     	10 8
+	22	[485]	CALL     	9 2 2	; 1 in 1 out
+	23	[486]	EQK      	9 5 1	; nil
+	24	[486]	JMP      	1	; to 26
+	25	[487]	SETTABLE 	2 9 6k	; true
+	26	[484]	TFORCALL 	3 2
+	27	[484]	TFORLOOP 	3 8	; to 20
+	28	[489]	CLOSE    	3
+	29	[490]	GETFIELD 	3 1 7	; "whitelistRequired"
+	30	[490]	EQK      	3 6 1	; true
+	31	[490]	JMP      	1	; to 33
+	32	[490]	LFALSESKIP	3
+	33	[490]	LOADTRUE 	3
+	34	[491]	NEWTABLE 	4 0 0	; 0
+	35	[491]	EXTRAARG 	0
+	36	[491]	LOADFALSE	5
+	37	[492]	GETTABUP 	6 0 4	; _ENV "ipairs"
+	38	[492]	SELF     	7 0 8k	; "GetEntries"
+	39	[492]	CALL     	7 2 0	; 1 in all out
+	40	[492]	CALL     	6 0 5	; all in 4 out
+	41	[492]	TFORPREP 	6 38	; to 80
+	42	[494]	GETFIELD 	12 11 9	; "serverId"
+	43	[494]	GETTABLE 	12 2 12
+	44	[494]	EQK      	12 6 0	; true
+	45	[494]	JMP      	6	; to 52
+	46	[495]	TEST     	3 0
+	47	[495]	JMP      	5	; to 53
+	48	[495]	SELF     	12 0 10k	; "IsServerWhitelisted"
+	49	[495]	GETFIELD 	14 11 9	; "serverId"
+	50	[495]	CALL     	12 3 2	; 2 in 1 out
+	51	[495]	JMP      	2	; to 54
+	52	[495]	LFALSESKIP	12
+	53	[495]	LOADTRUE 	12
+	54	[496]	TEST     	5 1
+	55	[496]	JMP      	1	; to 57
+	56	[496]	MOVE     	5 12
+	57	[497]	GETTABUP 	13 0 1	; _ENV "table"
+	58	[497]	GETFIELD 	13 13 11	; "insert"
+	59	[497]	MOVE     	14 4
+	60	[497]	NEWTABLE 	15 4 0	; 0
+	61	[497]	EXTRAARG 	0
+	62	[498]	GETFIELD 	16 11 9	; "serverId"
+	63	[498]	SETFIELD 	15 9 16	; "serverId"
+	64	[499]	GETFIELD 	16 11 12	; "region"
+	65	[499]	SETFIELD 	15 12 16	; "region"
+	66	[500]	GETFIELD 	16 11 13	; "displayName"
+	67	[500]	SETFIELD 	15 13 16	; "displayName"
+	68	[501]	GETFIELD 	16 11 14	; "dirState"
+	69	[501]	SETFIELD 	15 14 16	; "dirState"
+	70	[502]	SETFIELD 	15 15 12	; "canEnter"
+	71	[503]	SELF     	16 0 17k	; "GetRegionLatency"
+	72	[503]	GETFIELD 	18 11 12	; "region"
+	73	[503]	CALL     	16 3 2	; 2 in 1 out
+	74	[503]	SETFIELD 	15 16 16	; "latency"
+	75	[504]	SELF     	16 0 19k	; "GetRole"
+	76	[504]	GETFIELD 	18 11 9	; "serverId"
+	77	[504]	CALL     	16 3 2	; 2 in 1 out
+	78	[504]	SETFIELD 	15 18 16	; "role"
+	79	[497]	CALL     	13 3 1	; 2 in 0 out
+	80	[492]	TFORCALL 	6 2
+	81	[492]	TFORLOOP 	6 40	; to 42
+	82	[506]	CLOSE    	6
+	83	[507]	TEST     	5 1
+	84	[507]	JMP      	13	; to 98
+	85	[508]	MOVE     	6 4
+	86	[508]	GETFIELD 	7 1 7	; "whitelistRequired"
+	87	[508]	EQK      	7 6 0	; true
+	88	[508]	JMP      	7	; to 96
+	89	[508]	GETFIELD 	7 0 20	; "whitelist"
+	90	[508]	GETFIELD 	7 7 21	; "state"
+	91	[508]	EQK      	7 22 1	; "valid"
+	92	[508]	JMP      	3	; to 96
+	93	[509]	LOADK    	7 23	; "not_authorized"
+	94	[509]	TEST     	7 1
+	95	[509]	JMP      	1	; to 97
+	96	[509]	LOADK    	7 24	; "no_eligible_server"
+	97	[509]	RETURN   	6 3 0	; 2 out
+	98	[511]	MOVE     	6 4
+	99	[511]	LOADNIL  	7 0	; 1 out
+	100	[511]	RETURN   	6 3 0	; 2 out
+	101	[512]	RETURN   	6 1 0	; 0 out
+constants (25) for 0000029898edf5a0:
+	0	S	"type"
+	1	S	"table"
+	2	S	"eligibleIds"
+	3	S	"policy_missing"
+	4	S	"ipairs"
+	5	N	nil
+	6	B	true
+	7	S	"whitelistRequired"
+	8	S	"GetEntries"
+	9	S	"serverId"
+	10	S	"IsServerWhitelisted"
+	11	S	"insert"
+	12	S	"region"
+	13	S	"displayName"
+	14	S	"dirState"
+	15	S	"canEnter"
+	16	S	"latency"
+	17	S	"GetRegionLatency"
+	18	S	"role"
+	19	S	"GetRole"
+	20	S	"whitelist"
+	21	S	"state"
+	22	S	"valid"
+	23	S	"not_authorized"
+	24	S	"no_eligible_server"
+locals (20) for 0000029898edf5a0:
+	0	self	1	102
+	1	policy	1	102
+	2	eligible	16	102
+	3	(for state)	19	28
+	4	(for state)	19	28
+	5	(for state)	19	28
+	6	(for state)	19	28
+	7	_	20	26
+	8	id	20	26
+	9	normalized	23	26
+	10	whitelistRequired	34	102
+	11	options	37	102
+	12	anyEnter	37	102
+	13	(for state)	41	82
+	14	(for state)	41	82
+	15	(for state)	41	82
+	16	(for state)	41	82
+	17	_	42	80
+	18	entry	42	80
+	19	canEnter	54	80
+upvalues (2) for 0000029898edf5a0:
+	0	_ENV	0	0
+	1	NormalizeId	1	11
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:516,570> (159 instructions at 0000029898edf1b0)
+2 params, 21 slots, 2 upvalues, 44 locals, 25 constants, 0 functions
+	1	[517]	SELF     	2 0 0k	; "GetOptions"
+	2	[517]	MOVE     	4 1
+	3	[517]	CALL     	2 3 3	; 2 in 2 out
+	4	[518]	EQK      	2 1 0	; nil
+	5	[518]	JMP      	3	; to 9
+	6	[519]	LOADNIL  	4 0	; 1 out
+	7	[519]	MOVE     	5 3
+	8	[519]	RETURN   	4 3 0	; 2 out
+	9	[521]	NEWTABLE 	4 0 0	; 0
+	10	[521]	EXTRAARG 	0
+	11	[521]	NEWTABLE 	5 0 0	; 0
+	12	[521]	EXTRAARG 	0
+	13	[521]	NEWTABLE 	6 0 0	; 0
+	14	[521]	EXTRAARG 	0
+	15	[522]	GETTABUP 	7 0 2	; _ENV "type"
+	16	[522]	GETFIELD 	8 1 3	; "maxPingMs"
+	17	[522]	CALL     	7 2 2	; 1 in 1 out
+	18	[522]	EQK      	7 4 0	; "number"
+	19	[522]	JMP      	3	; to 23
+	20	[522]	GETFIELD 	7 1 3	; "maxPingMs"
+	21	[522]	TEST     	7 1
+	22	[522]	JMP      	1	; to 24
+	23	[522]	LOADI    	7 460
+	24	[523]	LOADFALSE	8
+	25	[524]	GETTABUP 	9 0 5	; _ENV "ipairs"
+	26	[524]	MOVE     	10 2
+	27	[524]	CALL     	9 2 5	; 1 in 4 out
+	28	[524]	TFORPREP 	9 43	; to 72
+	29	[525]	GETFIELD 	15 14 6	; "canEnter"
+	30	[525]	TEST     	15 0
+	31	[525]	JMP      	40	; to 72
+	32	[525]	GETFIELD 	15 14 7	; "dirState"
+	33	[525]	GETTABUP 	16 1 8	; DirState "Unavailable"
+	34	[525]	EQ       	15 16 1
+	35	[525]	JMP      	36	; to 72
+	36	[525]	GETFIELD 	15 14 7	; "dirState"
+	37	[525]	GETTABUP 	16 1 9	; DirState "Maintenance"
+	38	[525]	EQ       	15 16 1
+	39	[525]	JMP      	32	; to 72
+	40	[526]	GETTABUP 	15 0 10	; _ENV "table"
+	41	[526]	GETFIELD 	15 15 11	; "insert"
+	42	[526]	MOVE     	16 4
+	43	[526]	MOVE     	17 14
+	44	[526]	CALL     	15 3 1	; 2 in 0 out
+	45	[527]	GETFIELD 	15 14 12	; "serverId"
+	46	[527]	SETTABLE 	5 15 14
+	47	[528]	GETFIELD 	15 14 13	; "latency"
+	48	[529]	TEST     	8 1
+	49	[529]	JMP      	5	; to 55
+	50	[529]	GETFIELD 	16 15 14	; "state"
+	51	[529]	EQK      	16 15 1	; "loading"
+	52	[529]	JMP      	1	; to 54
+	53	[529]	LFALSESKIP	8
+	54	[529]	LOADTRUE 	8
+	55	[530]	GETFIELD 	16 15 14	; "state"
+	56	[530]	EQK      	16 16 0	; "success"
+	57	[530]	JMP      	14	; to 72
+	58	[530]	GETTABUP 	16 0 2	; _ENV "type"
+	59	[530]	GETFIELD 	17 15 17	; "milliseconds"
+	60	[530]	CALL     	16 2 2	; 1 in 1 out
+	61	[530]	EQK      	16 4 0	; "number"
+	62	[530]	JMP      	9	; to 72
+	63	[531]	GETFIELD 	16 15 17	; "milliseconds"
+	64	[531]	GTI      	16 0 0
+	65	[531]	JMP      	6	; to 72
+	66	[531]	GETFIELD 	16 15 17	; "milliseconds"
+	67	[531]	LE       	16 7 0
+	68	[531]	JMP      	3	; to 72
+	69	[532]	GETFIELD 	16 14 18	; "region"
+	70	[532]	GETFIELD 	17 15 17	; "milliseconds"
+	71	[532]	SETTABLE 	6 16 17
+	72	[524]	TFORCALL 	9 2
+	73	[524]	TFORLOOP 	9 45	; to 29
+	74	[535]	CLOSE    	9
+	75	[537]	LOADNIL  	9 1	; 2 out
+	76	[537]	LOADFALSE	11
+	77	[538]	GETTABUP 	12 0 5	; _ENV "ipairs"
+	78	[538]	GETFIELD 	13 0 19	; "regions"
+	79	[538]	CALL     	12 2 5	; 1 in 4 out
+	80	[538]	TFORPREP 	12 16	; to 97
+	81	[539]	GETTABLE 	18 6 17
+	82	[540]	EQK      	18 1 1	; nil
+	83	[540]	JMP      	13	; to 97
+	84	[541]	EQK      	10 1 1	; nil
+	85	[541]	JMP      	2	; to 88
+	86	[541]	LT       	18 10 0
+	87	[541]	JMP      	6	; to 94
+	88	[542]	MOVE     	19 17
+	89	[542]	MOVE     	20 18
+	90	[542]	LOADFALSE	11
+	91	[542]	MOVE     	10 20
+	92	[542]	MOVE     	9 19
+	93	[542]	JMP      	3	; to 97
+	94	[543]	EQ       	18 10 0
+	95	[543]	JMP      	1	; to 97
+	96	[544]	LOADTRUE 	11
+	97	[538]	TFORCALL 	12 2
+	98	[538]	TFORLOOP 	12 18	; to 81
+	99	[547]	CLOSE    	12
+	100	[548]	TEST     	8 1
+	101	[548]	JMP      	17	; to 119
+	102	[548]	EQK      	9 1 1	; nil
+	103	[548]	JMP      	15	; to 119
+	104	[548]	TEST     	11 1
+	105	[548]	JMP      	13	; to 119
+	106	[549]	GETTABUP 	12 0 5	; _ENV "ipairs"
+	107	[549]	MOVE     	13 4
+	108	[549]	CALL     	12 2 5	; 1 in 4 out
+	109	[549]	TFORPREP 	12 6	; to 116
+	110	[550]	GETFIELD 	18 17 18	; "region"
+	111	[550]	EQ       	18 9 0
+	112	[550]	JMP      	3	; to 116
+	113	[551]	GETFIELD 	18 17 12	; "serverId"
+	114	[551]	LOADK    	19 20	; "ping"
+	115	[551]	RETURN   	18 3 0	; 2 out
+	116	[549]	TFORCALL 	12 2
+	117	[549]	TFORLOOP 	12 8	; to 110
+	118	[553]	CLOSE    	12
+	119	[556]	GETTABUP 	12 0 5	; _ENV "ipairs"
+	120	[556]	SELF     	13 0 21k	; "GetSdkRecommendIds"
+	121	[556]	CALL     	13 2 0	; 1 in all out
+	122	[556]	CALL     	12 0 5	; all in 4 out
+	123	[556]	TFORPREP 	12 6	; to 130
+	124	[557]	GETTABLE 	18 5 17
+	125	[557]	EQK      	18 1 1	; nil
+	126	[557]	JMP      	3	; to 130
+	127	[558]	MOVE     	18 17
+	128	[558]	LOADK    	19 18	; "region"
+	129	[558]	RETURN   	18 3 0	; 2 out
+	130	[556]	TFORCALL 	12 2
+	131	[556]	TFORLOOP 	12 8	; to 124
+	132	[560]	CLOSE    	12
+	133	[561]	GETTABUP 	12 0 5	; _ENV "ipairs"
+	134	[561]	MOVE     	13 4
+	135	[561]	CALL     	12 2 5	; 1 in 4 out
+	136	[561]	TFORPREP 	12 7	; to 144
+	137	[562]	GETFIELD 	18 17 18	; "region"
+	138	[562]	GETFIELD 	19 1 22	; "currentRegion"
+	139	[562]	EQ       	18 19 0
+	140	[562]	JMP      	3	; to 144
+	141	[563]	GETFIELD 	18 17 12	; "serverId"
+	142	[563]	LOADK    	19 18	; "region"
+	143	[563]	RETURN   	18 3 0	; 2 out
+	144	[561]	TFORCALL 	12 2
+	145	[561]	TFORLOOP 	12 9	; to 137
+	146	[565]	CLOSE    	12
+	147	[566]	GETI     	12 4 1
+	148	[566]	EQK      	12 1 1	; nil
+	149	[566]	JMP      	4	; to 154
+	150	[567]	GETI     	12 4 1
+	151	[567]	GETFIELD 	12 12 12	; "serverId"
+	152	[567]	LOADK    	13 23	; "config"
+	153	[567]	RETURN   	12 3 0	; 2 out
+	154	[569]	LOADNIL  	12 0	; 1 out
+	155	[569]	TESTSET  	13 3 1
+	156	[569]	JMP      	1	; to 158
+	157	[569]	LOADK    	13 24	; "no_recommendation"
+	158	[569]	RETURN   	12 3 0	; 2 out
+	159	[570]	RETURN   	12 1 0	; 0 out
+constants (25) for 0000029898edf1b0:
+	0	S	"GetOptions"
+	1	N	nil
+	2	S	"type"
+	3	S	"maxPingMs"
+	4	S	"number"
+	5	S	"ipairs"
+	6	S	"canEnter"
+	7	S	"dirState"
+	8	S	"Unavailable"
+	9	S	"Maintenance"
+	10	S	"table"
+	11	S	"insert"
+	12	S	"serverId"
+	13	S	"latency"
+	14	S	"state"
+	15	S	"loading"
+	16	S	"success"
+	17	S	"milliseconds"
+	18	S	"region"
+	19	S	"regions"
+	20	S	"ping"
+	21	S	"GetSdkRecommendIds"
+	22	S	"currentRegion"
+	23	S	"config"
+	24	S	"no_recommendation"
+locals (44) for 0000029898edf1b0:
+	0	self	1	160
+	1	policy	1	160
+	2	options	4	160
+	3	reason	4	160
+	4	eligible	15	160
+	5	byId	15	160
+	6	regionMs	15	160
+	7	maxPingMs	24	160
+	8	loading	25	160
+	9	(for state)	28	74
+	10	(for state)	28	74
+	11	(for state)	28	74
+	12	(for state)	28	74
+	13	_	29	72
+	14	option	29	72
+	15	latency	48	72
+	16	bestRegion	77	160
+	17	bestMs	77	160
+	18	tied	77	160
+	19	(for state)	80	99
+	20	(for state)	80	99
+	21	(for state)	80	99
+	22	(for state)	80	99
+	23	_	81	97
+	24	region	81	97
+	25	ms	82	97
+	26	(for state)	109	118
+	27	(for state)	109	118
+	28	(for state)	109	118
+	29	(for state)	109	118
+	30	_	110	116
+	31	option	110	116
+	32	(for state)	123	132
+	33	(for state)	123	132
+	34	(for state)	123	132
+	35	(for state)	123	132
+	36	_	124	130
+	37	id	124	130
+	38	(for state)	136	146
+	39	(for state)	136	146
+	40	(for state)	136	146
+	41	(for state)	136	146
+	42	_	137	144
+	43	option	137	144
+upvalues (2) for 0000029898edf1b0:
+	0	_ENV	0	0
+	1	DirState	1	6
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:574,582> (12 instructions at 0000029898edf750)
+3 params, 5 slots, 0 upvalues, 3 locals, 6 constants, 0 functions
+	1	[575]	NEWTABLE 	3 4 0	; 0
+	2	[575]	EXTRAARG 	0
+	3	[576]	GETFIELD 	4 0 1	; "instanceKey"
+	4	[576]	SETFIELD 	3 0 4	; "source"
+	5	[577]	GETFIELD 	4 0 2	; "accountGeneration"
+	6	[577]	SETFIELD 	3 2 4	; "accountGeneration"
+	7	[578]	GETFIELD 	4 0 3	; "catalogGeneration"
+	8	[578]	SETFIELD 	3 3 4	; "catalogGeneration"
+	9	[579]	SETFIELD 	3 4 1	; "seq"
+	10	[580]	SETFIELD 	3 5 2	; "region"
+	11	[581]	RETURN1  	3
+	12	[582]	RETURN0  	
+constants (6) for 0000029898edf750:
+	0	S	"source"
+	1	S	"instanceKey"
+	2	S	"accountGeneration"
+	3	S	"catalogGeneration"
+	4	S	"seq"
+	5	S	"region"
+locals (3) for 0000029898edf750:
+	0	self	1	13
+	1	seq	1	13
+	2	region	1	13
+upvalues (0) for 0000029898edf750:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:584,590> (38 instructions at 0000029898edef70)
+3 params, 7 slots, 1 upvalue, 3 locals, 9 constants, 0 functions
+	1	[585]	GETTABUP 	3 0 0	; _ENV "type"
+	2	[585]	MOVE     	4 1
+	3	[585]	CALL     	3 2 2	; 1 in 1 out
+	4	[585]	EQK      	3 1 0	; "table"
+	5	[585]	JMP      	29	; to 35
+	6	[586]	GETTABUP 	3 0 2	; _ENV "rawequal"
+	7	[586]	GETTABUP 	4 0 3	; _ENV "rawget"
+	8	[586]	MOVE     	5 1
+	9	[586]	LOADK    	6 4	; "source"
+	10	[586]	CALL     	4 3 2	; 2 in 1 out
+	11	[586]	GETFIELD 	5 0 5	; "instanceKey"
+	12	[586]	CALL     	3 3 2	; 2 in 1 out
+	13	[587]	TEST     	3 0
+	14	[587]	JMP      	22	; to 37
+	15	[587]	GETTABUP 	3 0 3	; _ENV "rawget"
+	16	[587]	MOVE     	4 1
+	17	[587]	LOADK    	5 6	; "accountGeneration"
+	18	[587]	CALL     	3 3 2	; 2 in 1 out
+	19	[587]	GETFIELD 	4 0 6	; "accountGeneration"
+	20	[587]	EQ       	3 4 0
+	21	[587]	JMP      	13	; to 35
+	22	[588]	GETTABUP 	3 0 3	; _ENV "rawget"
+	23	[588]	MOVE     	4 1
+	24	[588]	LOADK    	5 7	; "catalogGeneration"
+	25	[588]	CALL     	3 3 2	; 2 in 1 out
+	26	[588]	GETFIELD 	4 0 7	; "catalogGeneration"
+	27	[588]	EQ       	3 4 0
+	28	[588]	JMP      	6	; to 35
+	29	[589]	GETTABUP 	3 0 3	; _ENV "rawget"
+	30	[589]	MOVE     	4 1
+	31	[589]	LOADK    	5 8	; "seq"
+	32	[589]	CALL     	3 3 2	; 2 in 1 out
+	33	[589]	EQ       	3 2 1
+	34	[589]	JMP      	1	; to 36
+	35	[589]	LFALSESKIP	3
+	36	[589]	LOADTRUE 	3
+	37	[589]	RETURN1  	3
+	38	[590]	RETURN0  	
+constants (9) for 0000029898edef70:
+	0	S	"type"
+	1	S	"table"
+	2	S	"rawequal"
+	3	S	"rawget"
+	4	S	"source"
+	5	S	"instanceKey"
+	6	S	"accountGeneration"
+	7	S	"catalogGeneration"
+	8	S	"seq"
+locals (3) for 0000029898edef70:
+	0	self	1	39
+	1	token	1	39
+	2	seq	1	39
+upvalues (1) for 0000029898edef70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:594,598> (13 instructions at 0000029898edf000)
+1 param, 2 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[595]	NEWTABLE 	1 0 0	; 0
+	2	[595]	EXTRAARG 	0
+	3	[595]	SETFIELD 	0 0 1	; "roles"
+	4	[596]	GETTABUP 	1 0 2	; RoleQueryState "Unrequested"
+	5	[596]	SETFIELD 	0 1 1	; "roleQueryState"
+	6	[597]	GETFIELD 	1 0 3	; "roleSeq"
+	7	[597]	TEST     	1 1
+	8	[597]	JMP      	1	; to 10
+	9	[597]	LOADI    	1 0
+	10	[597]	ADDI     	1 1 1
+	11	[597]	MMBINI   	1 1 6 0	; __add
+	12	[597]	SETFIELD 	0 3 1	; "roleSeq"
+	13	[598]	RETURN0  	
+constants (4) for 0000029898edf000:
+	0	S	"roles"
+	1	S	"roleQueryState"
+	2	S	"Unrequested"
+	3	S	"roleSeq"
+locals (1) for 0000029898edf000:
+	0	self	1	14
+upvalues (1) for 0000029898edf000:
+	0	RoleQueryState	1	8
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:600,604> (11 instructions at 0000029898edf240)
+1 param, 4 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[601]	GETFIELD 	1 0 0	; "roleSeq"
+	2	[601]	ADDI     	1 1 1
+	3	[601]	MMBINI   	1 1 6 0	; __add
+	4	[601]	SETFIELD 	0 0 1	; "roleSeq"
+	5	[602]	GETTABUP 	1 0 2	; RoleQueryState "Loading"
+	6	[602]	SETFIELD 	0 1 1	; "roleQueryState"
+	7	[603]	SELF     	1 0 3k	; "MakeToken"
+	8	[603]	GETFIELD 	3 0 0	; "roleSeq"
+	9	[603]	TAILCALL 	1 3 0	; 2 in
+	10	[603]	RETURN   	1 0 0	; all out
+	11	[604]	RETURN0  	
+constants (4) for 0000029898edf240:
+	0	S	"roleSeq"
+	1	S	"roleQueryState"
+	2	S	"Loading"
+	3	S	"MakeToken"
+locals (1) for 0000029898edf240:
+	0	self	1	12
+upvalues (1) for 0000029898edf240:
+	0	RoleQueryState	1	8
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:606,615> (37 instructions at 0000029898edf630)
+1 param, 4 slots, 2 upvalues, 2 locals, 10 constants, 0 functions
+	1	[607]	EQK      	0 0 0	; nil
+	2	[607]	JMP      	5	; to 8
+	3	[608]	NEWTABLE 	1 1 0	; 0
+	4	[608]	EXTRAARG 	0
+	5	[608]	GETTABUP 	2 0 2	; RoleState "Missing"
+	6	[608]	SETFIELD 	1 1 2	; "state"
+	7	[608]	RETURN1  	1
+	8	[610]	GETTABUP 	1 1 3	; _ENV "type"
+	9	[610]	MOVE     	2 0
+	10	[610]	CALL     	1 2 2	; 1 in 1 out
+	11	[610]	EQK      	1 4 0	; "number"
+	12	[610]	JMP      	8	; to 21
+	13	[610]	EQ       	0 0 0
+	14	[610]	JMP      	6	; to 21
+	15	[610]	GETTABUP 	1 1 5	; _ENV "math"
+	16	[610]	GETFIELD 	1 1 6	; "tointeger"
+	17	[610]	MOVE     	2 0
+	18	[610]	CALL     	1 2 2	; 1 in 1 out
+	19	[610]	TEST     	1 1
+	20	[610]	JMP      	1	; to 22
+	21	[610]	LOADNIL  	1 0	; 1 out
+	22	[611]	EQK      	1 0 1	; nil
+	23	[611]	JMP      	2	; to 26
+	24	[611]	LTI      	1 0 0
+	25	[611]	JMP      	5	; to 31
+	26	[612]	NEWTABLE 	2 1 0	; 0
+	27	[612]	EXTRAARG 	0
+	28	[612]	GETTABUP 	3 0 7	; RoleState "Invalid"
+	29	[612]	SETFIELD 	2 1 3	; "state"
+	30	[612]	RETURN1  	2
+	31	[614]	NEWTABLE 	2 2 0	; 0
+	32	[614]	EXTRAARG 	0
+	33	[614]	GETTABUP 	3 0 8	; RoleState "Known"
+	34	[614]	SETFIELD 	2 1 3	; "state"
+	35	[614]	SETFIELD 	2 9 1	; "level"
+	36	[614]	RETURN1  	2
+	37	[615]	RETURN0  	
+constants (10) for 0000029898edf630:
+	0	N	nil
+	1	S	"state"
+	2	S	"Missing"
+	3	S	"type"
+	4	S	"number"
+	5	S	"math"
+	6	S	"tointeger"
+	7	S	"Invalid"
+	8	S	"Known"
+	9	S	"level"
+locals (2) for 0000029898edf630:
+	0	level	1	38
+	1	integer	22	38
+upvalues (2) for 0000029898edf630:
+	0	RoleState	1	7
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:618,627> (26 instructions at 0000029898ede9d0)
+1 param, 11 slots, 1 upvalue, 9 locals, 5 constants, 0 functions
+	1	[619]	NEWTABLE 	1 0 0	; 0
+	2	[619]	EXTRAARG 	0
+	3	[620]	GETTABUP 	2 0 0	; _ENV "next"
+	4	[620]	MOVE     	3 0
+	5	[620]	LOADNIL  	4 1	; 2 out
+	6	[620]	TFORPREP 	2 15	; to 22
+	7	[621]	GETTABUP 	8 0 1	; _ENV "type"
+	8	[621]	MOVE     	9 7
+	9	[621]	CALL     	8 2 2	; 1 in 1 out
+	10	[622]	GETTABUP 	9 0 1	; _ENV "type"
+	11	[622]	MOVE     	10 6
+	12	[622]	CALL     	9 2 2	; 1 in 1 out
+	13	[622]	EQK      	9 2 0	; "string"
+	14	[622]	JMP      	7	; to 22
+	15	[622]	EQK      	8 2 1	; "string"
+	16	[622]	JMP      	4	; to 21
+	17	[622]	EQK      	8 3 1	; "number"
+	18	[622]	JMP      	2	; to 21
+	19	[622]	EQK      	8 4 0	; "boolean"
+	20	[622]	JMP      	1	; to 22
+	21	[623]	SETTABLE 	1 6 7
+	22	[620]	TFORCALL 	2 2
+	23	[620]	TFORLOOP 	2 17	; to 7
+	24	[625]	CLOSE    	2
+	25	[626]	RETURN   	1 2 0	; 1 out
+	26	[627]	RETURN   	2 1 0	; 0 out
+constants (5) for 0000029898ede9d0:
+	0	S	"next"
+	1	S	"type"
+	2	S	"string"
+	3	S	"number"
+	4	S	"boolean"
+locals (9) for 0000029898ede9d0:
+	0	record	1	27
+	1	result	3	27
+	2	(for state)	6	24
+	3	(for state)	6	24
+	4	(for state)	6	24
+	5	(for state)	6	24
+	6	key	7	22
+	7	value	7	22
+	8	valueType	10	22
+upvalues (1) for 0000029898ede9d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:629,637> (36 instructions at 0000029898edea60)
+1 param, 4 slots, 2 upvalues, 2 locals, 9 constants, 0 functions
+	1	[630]	EQK      	0 0 1	; nil
+	2	[630]	JMP      	2	; to 5
+	3	[630]	EQI      	0 0 0
+	4	[630]	JMP      	2	; to 7
+	5	[630]	LOADNIL  	1 0	; 1 out
+	6	[630]	RETURN1  	1
+	7	[631]	GETTABUP 	1 0 1	; _ENV "type"
+	8	[631]	MOVE     	2 0
+	9	[631]	CALL     	1 2 2	; 1 in 1 out
+	10	[631]	EQK      	1 2 0	; "number"
+	11	[631]	JMP      	11	; to 23
+	12	[631]	EQ       	0 0 0
+	13	[631]	JMP      	9	; to 23
+	14	[631]	GETUPVAL 	1 1	; UNSAFE_NUMBER
+	15	[631]	LT       	0 1 0
+	16	[631]	JMP      	6	; to 23
+	17	[631]	GETTABUP 	1 0 3	; _ENV "math"
+	18	[631]	GETFIELD 	1 1 4	; "tointeger"
+	19	[631]	MOVE     	2 0
+	20	[631]	CALL     	1 2 2	; 1 in 1 out
+	21	[631]	TEST     	1 1
+	22	[631]	JMP      	1	; to 24
+	23	[631]	LOADNIL  	1 0	; 1 out
+	24	[632]	EQK      	1 0 1	; nil
+	25	[632]	JMP      	2	; to 28
+	26	[632]	LEI      	1 0 0
+	27	[632]	JMP      	7	; to 35
+	28	[633]	GETTABUP 	2 0 5	; _ENV "_SP"
+	29	[633]	GETFIELD 	2 2 6	; "Logger"
+	30	[633]	GETFIELD 	2 2 7	; "LogWarn"
+	31	[633]	LOADK    	3 8	; "[ServerSelection] invalid role UpdatedAt; excluded from activity ordering"
+	32	[633]	CALL     	2 2 1	; 1 in 0 out
+	33	[634]	LOADNIL  	2 0	; 1 out
+	34	[634]	RETURN1  	2
+	35	[636]	RETURN1  	1
+	36	[637]	RETURN0  	
+constants (9) for 0000029898edea60:
+	0	N	nil
+	1	S	"type"
+	2	S	"number"
+	3	S	"math"
+	4	S	"tointeger"
+	5	S	"_SP"
+	6	S	"Logger"
+	7	S	"LogWarn"
+	8	S	"[ServerSelection] invalid role UpdatedAt; excluded from activity ordering"
+locals (2) for 0000029898edea60:
+	0	value	1	37
+	1	integer	24	37
+upvalues (2) for 0000029898edea60:
+	0	_ENV	0	0
+	1	UNSAFE_NUMBER	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:641,692> (180 instructions at 0000029898ee7a00)
+4 params, 22 slots, 8 upvalues, 30 locals, 30 constants, 0 functions
+	1	[642]	SELF     	4 0 0k	; "IsTokenCurrent"
+	2	[642]	MOVE     	6 1
+	3	[642]	GETFIELD 	7 0 1	; "roleSeq"
+	4	[642]	CALL     	4 4 2	; 3 in 1 out
+	5	[642]	TEST     	4 0
+	6	[642]	JMP      	4	; to 11
+	7	[642]	GETFIELD 	4 0 2	; "roleQueryState"
+	8	[642]	GETTABUP 	5 0 3	; RoleQueryState "Loading"
+	9	[642]	EQ       	4 5 1
+	10	[642]	JMP      	3	; to 14
+	11	[643]	LOADFALSE	4
+	12	[643]	LOADK    	5 4	; "stale_role_result"
+	13	[643]	RETURN   	4 3 0	; 2 out
+	14	[645]	NEWTABLE 	4 0 0	; 0
+	15	[645]	EXTRAARG 	0
+	16	[645]	GETTABUP 	5 0 5	; RoleQueryState "Failed"
+	17	[646]	GETTABUP 	6 1 6	; _ENV "rawequal"
+	18	[646]	MOVE     	7 2
+	19	[646]	LOADNIL  	8 0	; 1 out
+	20	[646]	CALL     	6 3 2	; 2 in 1 out
+	21	[646]	TEST     	6 1
+	22	[646]	JMP      	123	; to 146
+	23	[647]	GETTABUP 	6 1 7	; _ENV "type"
+	24	[647]	MOVE     	7 2
+	25	[647]	CALL     	6 2 2	; 1 in 1 out
+	26	[647]	EQK      	6 8 0	; "table"
+	27	[647]	JMP      	5	; to 33
+	28	[647]	GETUPVAL 	6 2	; ReadArray
+	29	[647]	MOVE     	7 2
+	30	[647]	CALL     	6 2 2	; 1 in 1 out
+	31	[647]	TEST     	6 1
+	32	[647]	JMP      	1	; to 34
+	33	[647]	LOADNIL  	6 0	; 1 out
+	34	[648]	EQK      	3 9 0	; true
+	35	[648]	JMP      	3	; to 39
+	36	[648]	EQK      	6 10 1	; nil
+	37	[648]	JMP      	1	; to 39
+	38	[648]	LFALSESKIP	7
+	39	[648]	LOADTRUE 	7
+	40	[649]	NEWTABLE 	8 0 0	; 0
+	41	[649]	EXTRAARG 	0
+	42	[650]	GETTABUP 	9 1 11	; _ENV "ipairs"
+	43	[650]	TESTSET  	10 6 1
+	44	[650]	JMP      	2	; to 47
+	45	[650]	NEWTABLE 	10 0 0	; 0
+	46	[650]	EXTRAARG 	0
+	47	[650]	CALL     	9 2 5	; 1 in 4 out
+	48	[650]	TFORPREP 	9 74	; to 123
+	49	[651]	GETTABUP 	15 1 7	; _ENV "type"
+	50	[651]	MOVE     	16 14
+	51	[651]	CALL     	15 2 2	; 1 in 1 out
+	52	[651]	EQK      	15 8 0	; "table"
+	53	[651]	JMP      	8	; to 62
+	54	[651]	GETUPVAL 	15 3	; NormalizeId
+	55	[651]	GETTABUP 	16 1 12	; _ENV "rawget"
+	56	[651]	MOVE     	17 14
+	57	[651]	LOADK    	18 13	; "serverId"
+	58	[651]	CALL     	16 3 0	; 2 in all out
+	59	[651]	CALL     	15 0 2	; all in 1 out
+	60	[651]	TEST     	15 1
+	61	[651]	JMP      	1	; to 63
+	62	[651]	LOADNIL  	15 0	; 1 out
+	63	[652]	EQK      	15 10 1	; nil
+	64	[652]	JMP      	4	; to 69
+	65	[652]	GETFIELD 	16 0 14	; "byId"
+	66	[652]	GETTABLE 	16 16 15
+	67	[652]	EQK      	16 10 0	; nil
+	68	[652]	JMP      	2	; to 71
+	69	[653]	LOADTRUE 	7
+	70	[653]	JMP      	52	; to 123
+	71	[655]	GETUPVAL 	16 4	; ReadRoleLevel
+	72	[655]	GETTABUP 	17 1 12	; _ENV "rawget"
+	73	[655]	MOVE     	18 14
+	74	[655]	LOADK    	19 15	; "level"
+	75	[655]	CALL     	17 3 0	; 2 in all out
+	76	[655]	CALL     	16 0 2	; all in 1 out
+	77	[656]	GETUPVAL 	17 5	; CopyRoleRecord
+	78	[656]	MOVE     	18 14
+	79	[656]	CALL     	17 2 2	; 1 in 1 out
+	80	[658]	GETFIELD 	18 16 16	; "state"
+	81	[658]	GETFIELD 	19 16 15	; "level"
+	82	[658]	SETFIELD 	17 17 10k	; "ambiguous" nil
+	83	[658]	SETFIELD 	17 15 19	; "level"
+	84	[658]	SETFIELD 	17 16 18	; "state"
+	85	[659]	SETFIELD 	17 13 15	; "serverId"
+	86	[660]	GETUPVAL 	18 6	; ReadRoleUpdatedAt
+	87	[660]	GETTABUP 	19 1 12	; _ENV "rawget"
+	88	[660]	MOVE     	20 14
+	89	[660]	LOADK    	21 18	; "updatedAt"
+	90	[660]	CALL     	19 3 0	; 2 in all out
+	91	[660]	CALL     	18 0 2	; all in 1 out
+	92	[660]	SETFIELD 	17 18 18	; "updatedAt"
+	93	[661]	GETTABLE 	18 4 15
+	94	[663]	GETFIELD 	19 17 18	; "updatedAt"
+	95	[663]	EQK      	19 10 1	; nil
+	96	[663]	JMP      	12	; to 109
+	97	[664]	EQK      	18 10 1	; nil
+	98	[664]	JMP      	7	; to 106
+	99	[664]	GETFIELD 	19 18 18	; "updatedAt"
+	100	[664]	EQK      	19 10 1	; nil
+	101	[664]	JMP      	4	; to 106
+	102	[664]	GETFIELD 	19 17 18	; "updatedAt"
+	103	[664]	GETFIELD 	20 18 18	; "updatedAt"
+	104	[664]	LT       	20 19 0
+	105	[664]	JMP      	17	; to 123
+	106	[665]	SETTABLE 	4 15 17
+	107	[666]	SETTABLE 	8 15 10k	; nil
+	108	[667]	JMP      	14	; to 123
+	109	[668]	EQK      	18 10 0	; nil
+	110	[668]	JMP      	5	; to 116
+	111	[668]	GETTABLE 	19 8 15
+	112	[668]	TEST     	19 1
+	113	[668]	JMP      	2	; to 116
+	114	[669]	SETTABLE 	4 15 17
+	115	[669]	JMP      	7	; to 123
+	116	[670]	EQK      	18 10 1	; nil
+	117	[670]	JMP      	3	; to 121
+	118	[670]	GETFIELD 	19 18 18	; "updatedAt"
+	119	[670]	EQK      	19 10 0	; nil
+	120	[670]	JMP      	2	; to 123
+	121	[672]	SETTABLE 	4 15 10k	; nil
+	122	[673]	SETTABLE 	8 15 9k	; true
+	123	[650]	TFORCALL 	9 2
+	124	[650]	TFORLOOP 	9 76	; to 49
+	125	[676]	CLOSE    	9
+	126	[677]	GETTABUP 	9 1 19	; _ENV "pairs"
+	127	[677]	MOVE     	10 8
+	128	[677]	CALL     	9 2 5	; 1 in 4 out
+	129	[677]	TFORPREP 	9 7	; to 137
+	130	[678]	LOADTRUE 	7
+	131	[679]	NEWTABLE 	14 2 0	; 0
+	132	[679]	EXTRAARG 	0
+	133	[679]	GETTABUP 	15 7 20	; RoleState "Unknown"
+	134	[679]	SETFIELD 	14 16 15	; "state"
+	135	[679]	SETFIELD 	14 17 9k	; "ambiguous" true
+	136	[679]	SETTABLE 	4 13 14
+	137	[677]	TFORCALL 	9 1
+	138	[677]	TFORLOOP 	9 9	; to 130
+	139	[680]	CLOSE    	9
+	140	[681]	TEST     	7 0
+	141	[681]	JMP      	3	; to 145
+	142	[681]	GETTABUP 	9 0 21	; RoleQueryState "Partial"
+	143	[681]	TESTSET  	5 9 1
+	144	[681]	JMP      	1	; to 146
+	145	[681]	GETTABUP 	5 0 22	; RoleQueryState "Success"
+	146	[683]	GETTABUP 	6 1 11	; _ENV "ipairs"
+	147	[683]	GETFIELD 	7 0 23	; "entries"
+	148	[683]	CALL     	6 2 5	; 1 in 4 out
+	149	[683]	TFORPREP 	6 16	; to 166
+	150	[684]	GETFIELD 	12 11 13	; "serverId"
+	151	[684]	GETTABLE 	12 4 12
+	152	[684]	EQK      	12 10 0	; nil
+	153	[684]	JMP      	12	; to 166
+	154	[685]	GETFIELD 	12 11 13	; "serverId"
+	155	[685]	NEWTABLE 	13 1 0	; 0
+	156	[685]	EXTRAARG 	0
+	157	[685]	GETTABUP 	14 0 22	; RoleQueryState "Success"
+	158	[685]	EQ       	5 14 0
+	159	[685]	JMP      	3	; to 163
+	160	[685]	GETTABUP 	14 7 24	; RoleState "Absent"
+	161	[685]	TEST     	14 1
+	162	[685]	JMP      	1	; to 164
+	163	[685]	GETTABUP 	14 7 20	; RoleState "Unknown"
+	164	[685]	SETFIELD 	13 16 14	; "state"
+	165	[685]	SETTABLE 	4 12 13
+	166	[683]	TFORCALL 	6 2
+	167	[683]	TFORLOOP 	6 18	; to 150
+	168	[687]	CLOSE    	6
+	169	[688]	SETFIELD 	0 25 4	; "roles"
+	170	[689]	SETFIELD 	0 2 5	; "roleQueryState"
+	171	[690]	GETTABUP 	6 1 26	; _ENV "_SP"
+	172	[690]	GETFIELD 	6 6 27	; "Logger"
+	173	[690]	GETFIELD 	6 6 28	; "Log"
+	174	[690]	LOADK    	7 29	; "[ServerSelection] ApplyRoleResult state="
+	175	[690]	MOVE     	8 5
+	176	[690]	CONCAT   	7 2
+	177	[690]	CALL     	6 2 1	; 1 in 0 out
+	178	[691]	LOADTRUE 	6
+	179	[691]	RETURN   	6 2 0	; 1 out
+	180	[692]	RETURN   	6 1 0	; 0 out
+constants (30) for 0000029898ee7a00:
+	0	S	"IsTokenCurrent"
+	1	S	"roleSeq"
+	2	S	"roleQueryState"
+	3	S	"Loading"
+	4	S	"stale_role_result"
+	5	S	"Failed"
+	6	S	"rawequal"
+	7	S	"type"
+	8	S	"table"
+	9	B	true
+	10	N	nil
+	11	S	"ipairs"
+	12	S	"rawget"
+	13	S	"serverId"
+	14	S	"byId"
+	15	S	"level"
+	16	S	"state"
+	17	S	"ambiguous"
+	18	S	"updatedAt"
+	19	S	"pairs"
+	20	S	"Unknown"
+	21	S	"Partial"
+	22	S	"Success"
+	23	S	"entries"
+	24	S	"Absent"
+	25	S	"roles"
+	26	S	"_SP"
+	27	S	"Logger"
+	28	S	"Log"
+	29	S	"[ServerSelection] ApplyRoleResult state="
+locals (30) for 0000029898ee7a00:
+	0	self	1	181
+	1	token	1	181
+	2	records	1	181
+	3	complete	1	181
+	4	roles	17	181
+	5	state	17	181
+	6	items	34	146
+	7	partial	40	146
+	8	conflicted	42	146
+	9	(for state)	48	125
+	10	(for state)	48	125
+	11	(for state)	48	125
+	12	(for state)	48	125
+	13	_	49	123
+	14	item	49	123
+	15	id	63	123
+	16	levelInfo	77	123
+	17	role	80	123
+	18	previous	94	123
+	19	(for state)	129	139
+	20	(for state)	129	139
+	21	(for state)	129	139
+	22	(for state)	129	139
+	23	id	130	137
+	24	(for state)	149	168
+	25	(for state)	149	168
+	26	(for state)	149	168
+	27	(for state)	149	168
+	28	_	150	166
+	29	entry	150	166
+upvalues (8) for 0000029898ee7a00:
+	0	RoleQueryState	1	8
+	1	_ENV	0	0
+	2	ReadArray	1	12
+	3	NormalizeId	1	11
+	4	ReadRoleLevel	1	18
+	5	CopyRoleRecord	1	19
+	6	ReadRoleUpdatedAt	1	20
+	7	RoleState	1	7
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:697,731> (137 instructions at 0000029898ee6800)
+2 params, 25 slots, 3 upvalues, 15 locals, 53 constants, 0 functions
+	1	[698]	EQK      	1 0 0	; nil
+	2	[698]	JMP      	4	; to 7
+	3	[698]	NEWTABLE 	2 0 0	; 0
+	4	[698]	EXTRAARG 	0
+	5	[698]	TEST     	2 1
+	6	[698]	JMP      	9	; to 16
+	7	[698]	GETTABUP 	2 0 1	; _ENV "type"
+	8	[698]	MOVE     	3 1
+	9	[698]	CALL     	2 2 2	; 1 in 1 out
+	10	[698]	EQK      	2 2 0	; "table"
+	11	[698]	JMP      	2	; to 14
+	12	[698]	TESTSET  	2 1 1
+	13	[698]	JMP      	2	; to 16
+	14	[698]	SELF     	2 1 3k	; "ToTable"
+	15	[698]	CALL     	2 2 2	; 1 in 1 out
+	16	[699]	NEWTABLE 	3 0 0	; 0
+	17	[699]	EXTRAARG 	0
+	18	[699]	LOADI    	4 0
+	19	[699]	NEWTABLE 	5 0 0	; 0
+	20	[699]	EXTRAARG 	0
+	21	[702]	EQK      	1 0 1	; nil
+	22	[702]	JMP      	4	; to 27
+	23	[702]	NEWTABLE 	6 0 0	; 0
+	24	[702]	EXTRAARG 	0
+	25	[702]	TEST     	6 1
+	26	[702]	JMP      	1	; to 28
+	27	[702]	LOADNIL  	6 0	; 1 out
+	28	[703]	GETTABUP 	7 0 4	; _ENV "ipairs"
+	29	[703]	MOVE     	8 2
+	30	[703]	CALL     	7 2 5	; 1 in 4 out
+	31	[703]	TFORPREP 	7 79	; to 111
+	32	[704]	GETUPVAL 	13 1	; NormalizeId
+	33	[704]	GETFIELD 	14 12 5	; "ServerId"
+	34	[704]	CALL     	13 2 2	; 1 in 1 out
+	35	[705]	EQK      	13 0 1	; nil
+	36	[705]	JMP      	1	; to 38
+	37	[706]	SETTABLE 	6 13 6k	; true
+	38	[708]	GETFIELD 	14 12 7	; "Level"
+	39	[709]	GETTABUP 	15 0 1	; _ENV "type"
+	40	[709]	MOVE     	16 14
+	41	[709]	CALL     	15 2 2	; 1 in 1 out
+	42	[709]	EQK      	15 8 0	; "number"
+	43	[709]	JMP      	42	; to 86
+	44	[709]	GEI      	14 0 0
+	45	[709]	JMP      	40	; to 86
+	46	[710]	GETTABUP 	15 0 2	; _ENV "table"
+	47	[710]	GETFIELD 	15 15 9	; "insert"
+	48	[710]	MOVE     	16 3
+	49	[710]	NEWTABLE 	17 5 0	; 0
+	50	[710]	EXTRAARG 	0
+	51	[711]	GETFIELD 	18 12 5	; "ServerId"
+	52	[711]	SETFIELD 	17 10 18	; "serverId"
+	53	[711]	SETFIELD 	17 11 14	; "level"
+	54	[712]	GETUPVAL 	18 2	; ReadRoleUpdatedAt
+	55	[712]	GETFIELD 	19 12 13	; "UpdatedAt"
+	56	[712]	CALL     	18 2 2	; 1 in 1 out
+	57	[712]	SETFIELD 	17 12 18	; "updatedAt"
+	58	[713]	GETFIELD 	18 12 15	; "AppId"
+	59	[713]	SETFIELD 	17 14 18	; "appId"
+	60	[713]	GETFIELD 	18 12 17	; "AppName"
+	61	[713]	SETFIELD 	17 16 18	; "appName"
+	62	[714]	GETFIELD 	18 12 19	; "ServerKeyName"
+	63	[714]	SETFIELD 	17 18 18	; "serverKeyName"
+	64	[714]	GETFIELD 	18 12 21	; "ServerName"
+	65	[714]	SETFIELD 	17 20 18	; "serverName"
+	66	[715]	GETFIELD 	18 12 23	; "RoleUid"
+	67	[715]	SETFIELD 	17 22 18	; "roleUid"
+	68	[715]	GETFIELD 	18 12 25	; "RoleName"
+	69	[715]	SETFIELD 	17 24 18	; "roleName"
+	70	[715]	GETFIELD 	18 12 27	; "HeadImg"
+	71	[715]	SETFIELD 	17 26 18	; "headImg"
+	72	[716]	GETFIELD 	18 12 29	; "ServerType"
+	73	[716]	SETFIELD 	17 28 18	; "serverType"
+	74	[716]	GETFIELD 	18 12 31	; "BindingType"
+	75	[716]	SETFIELD 	17 30 18	; "bindingType"
+	76	[716]	GETFIELD 	18 12 33	; "BindAt"
+	77	[716]	SETFIELD 	17 32 18	; "bindAt"
+	78	[717]	GETFIELD 	18 12 35	; "ChannelName"
+	79	[717]	SETFIELD 	17 34 18	; "channelName"
+	80	[717]	GETFIELD 	18 12 37	; "RoleStatus"
+	81	[717]	SETFIELD 	17 36 18	; "roleStatus"
+	82	[717]	GETFIELD 	18 12 39	; "ExtParams"
+	83	[717]	SETFIELD 	17 38 18	; "extParams"
+	84	[710]	CALL     	15 3 1	; 2 in 0 out
+	85	[718]	JMP      	2	; to 88
+	86	[720]	ADDI     	4 4 1
+	87	[720]	MMBINI   	4 1 6 0	; __add
+	88	[722]	GETTABUP 	15 0 2	; _ENV "table"
+	89	[722]	GETFIELD 	15 15 9	; "insert"
+	90	[722]	MOVE     	16 5
+	91	[722]	GETTABUP 	17 0 40	; _ENV "string"
+	92	[722]	GETFIELD 	17 17 41	; "format"
+	93	[722]	LOADK    	18 42	; "{ServerId=%s,RoleUid=%s,RoleName=%s,ServerType=%s,Level=%s}"
+	94	[723]	GETTABUP 	19 0 43	; _ENV "tostring"
+	95	[723]	GETFIELD 	20 12 5	; "ServerId"
+	96	[723]	CALL     	19 2 2	; 1 in 1 out
+	97	[723]	GETTABUP 	20 0 43	; _ENV "tostring"
+	98	[723]	GETFIELD 	21 12 23	; "RoleUid"
+	99	[723]	CALL     	20 2 2	; 1 in 1 out
+	100	[723]	GETTABUP 	21 0 43	; _ENV "tostring"
+	101	[723]	GETFIELD 	22 12 25	; "RoleName"
+	102	[723]	CALL     	21 2 2	; 1 in 1 out
+	103	[723]	GETTABUP 	22 0 43	; _ENV "tostring"
+	104	[723]	GETFIELD 	23 12 29	; "ServerType"
+	105	[723]	CALL     	22 2 2	; 1 in 1 out
+	106	[723]	GETTABUP 	23 0 43	; _ENV "tostring"
+	107	[723]	MOVE     	24 14
+	108	[723]	CALL     	23 2 0	; 1 in all out
+	109	[722]	CALL     	17 0 0	; all in all out
+	110	[722]	CALL     	15 0 1	; all in 0 out
+	111	[703]	TFORCALL 	7 2
+	112	[703]	TFORLOOP 	7 81	; to 32
+	113	[724]	CLOSE    	7
+	114	[725]	GETTABUP 	7 0 44	; _ENV "_SP"
+	115	[725]	GETFIELD 	7 7 45	; "Logger"
+	116	[725]	GETFIELD 	7 7 46	; "Log"
+	117	[725]	GETTABUP 	8 0 40	; _ENV "string"
+	118	[725]	GETFIELD 	8 8 41	; "format"
+	119	[725]	LOADK    	9 47	; "[ServerSelection] SetSdkRoles listType=%s raw=%d kept=%d filteredInvalidLevel=%d roles=[%s]"
+	120	[726]	GETTABUP 	10 0 1	; _ENV "type"
+	121	[726]	MOVE     	11 1
+	122	[726]	CALL     	10 2 2	; 1 in 1 out
+	123	[726]	LEN      	11 2
+	124	[726]	LEN      	12 3
+	125	[726]	MOVE     	13 4
+	126	[726]	GETTABUP 	14 0 2	; _ENV "table"
+	127	[726]	GETFIELD 	14 14 48	; "concat"
+	128	[726]	MOVE     	15 5
+	129	[726]	LOADK    	16 49	; ","
+	130	[726]	CALL     	14 3 0	; 2 in all out
+	131	[725]	CALL     	8 0 0	; all in all out
+	132	[725]	CALL     	7 0 1	; all in 0 out
+	133	[728]	SETFIELD 	0 50 3	; "sdkRoleRecords"
+	134	[729]	SETFIELD 	0 51 6	; "sdkRoleServerIds"
+	135	[730]	SELF     	7 0 52k	; "ReplaySdkRoles"
+	136	[730]	CALL     	7 2 1	; 1 in 0 out
+	137	[731]	RETURN   	7 1 0	; 0 out
+constants (53) for 0000029898ee6800:
+	0	N	nil
+	1	S	"type"
+	2	S	"table"
+	3	S	"ToTable"
+	4	S	"ipairs"
+	5	S	"ServerId"
+	6	B	true
+	7	S	"Level"
+	8	S	"number"
+	9	S	"insert"
+	10	S	"serverId"
+	11	S	"level"
+	12	S	"updatedAt"
+	13	S	"UpdatedAt"
+	14	S	"appId"
+	15	S	"AppId"
+	16	S	"appName"
+	17	S	"AppName"
+	18	S	"serverKeyName"
+	19	S	"ServerKeyName"
+	20	S	"serverName"
+	21	S	"ServerName"
+	22	S	"roleUid"
+	23	S	"RoleUid"
+	24	S	"roleName"
+	25	S	"RoleName"
+	26	S	"headImg"
+	27	S	"HeadImg"
+	28	S	"serverType"
+	29	S	"ServerType"
+	30	S	"bindingType"
+	31	S	"BindingType"
+	32	S	"bindAt"
+	33	S	"BindAt"
+	34	S	"channelName"
+	35	S	"ChannelName"
+	36	S	"roleStatus"
+	37	S	"RoleStatus"
+	38	S	"extParams"
+	39	S	"ExtParams"
+	40	S	"string"
+	41	S	"format"
+	42	S	"{ServerId=%s,RoleUid=%s,RoleName=%s,ServerType=%s,Level=%s}"
+	43	S	"tostring"
+	44	S	"_SP"
+	45	S	"Logger"
+	46	S	"Log"
+	47	S	"[ServerSelection] SetSdkRoles listType=%s raw=%d kept=%d filteredInvalidLevel=%d roles=[%s]"
+	48	S	"concat"
+	49	S	","
+	50	S	"sdkRoleRecords"
+	51	S	"sdkRoleServerIds"
+	52	S	"ReplaySdkRoles"
+locals (15) for 0000029898ee6800:
+	0	self	1	138
+	1	roleList	1	138
+	2	items	16	138
+	3	records	21	138
+	4	filtered	21	138
+	5	details	21	138
+	6	serverIds	28	138
+	7	(for state)	31	113
+	8	(for state)	31	113
+	9	(for state)	31	113
+	10	(for state)	31	113
+	11	_	32	111
+	12	role	32	111
+	13	serverId	35	111
+	14	level	39	111
+upvalues (3) for 0000029898ee6800:
+	0	_ENV	0	0
+	1	NormalizeId	1	11
+	2	ReadRoleUpdatedAt	1	20
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:733,737> (10 instructions at 0000029898ee6ec0)
+1 param, 6 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[734]	GETFIELD 	1 0 0	; "sdkRoleRecords"
+	2	[734]	EQK      	1 1 1	; nil
+	3	[734]	JMP      	6	; to 10
+	4	[735]	SELF     	1 0 2k	; "ApplyRoleResult"
+	5	[735]	SELF     	3 0 3k	; "BeginRoleQuery"
+	6	[735]	CALL     	3 2 2	; 1 in 1 out
+	7	[735]	GETFIELD 	4 0 0	; "sdkRoleRecords"
+	8	[735]	LOADTRUE 	5
+	9	[735]	CALL     	1 5 1	; 4 in 0 out
+	10	[737]	RETURN0  	
+constants (4) for 0000029898ee6ec0:
+	0	S	"sdkRoleRecords"
+	1	N	nil
+	2	S	"ApplyRoleResult"
+	3	S	"BeginRoleQuery"
+locals (1) for 0000029898ee6ec0:
+	0	self	1	11
+upvalues (0) for 0000029898ee6ec0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:743,764> (53 instructions at 0000029898ee5c30)
+1 param, 11 slots, 1 upvalue, 8 locals, 14 constants, 0 functions
+	1	[744]	GETFIELD 	1 0 0	; "sdkRoleServerIds"
+	2	[744]	EQK      	1 1 0	; nil
+	3	[744]	JMP      	7	; to 11
+	4	[745]	GETTABUP 	1 0 2	; _ENV "_SP"
+	5	[745]	GETFIELD 	1 1 3	; "Logger"
+	6	[745]	GETFIELD 	1 1 4	; "Log"
+	7	[745]	LOADK    	2 5	; "[ServerSelection] IsFirstLogin result=nil reason=sdk_roles_not_ready"
+	8	[745]	CALL     	1 2 1	; 1 in 0 out
+	9	[746]	LOADNIL  	1 0	; 1 out
+	10	[746]	RETURN   	1 2 0	; 1 out
+	11	[748]	LOADFALSE	1
+	12	[749]	GETTABUP 	2 0 6	; _ENV "ipairs"
+	13	[749]	GETFIELD 	3 0 7	; "entries"
+	14	[749]	CALL     	2 2 5	; 1 in 4 out
+	15	[749]	TFORPREP 	2 18	; to 34
+	16	[750]	GETFIELD 	8 7 8	; "source"
+	17	[750]	EQK      	8 9 0	; "url"
+	18	[750]	JMP      	15	; to 34
+	19	[751]	LOADTRUE 	1
+	20	[752]	GETFIELD 	8 0 0	; "sdkRoleServerIds"
+	21	[752]	GETFIELD 	9 7 10	; "serverId"
+	22	[752]	GETTABLE 	8 8 9
+	23	[752]	TEST     	8 0
+	24	[752]	JMP      	9	; to 34
+	25	[753]	GETTABUP 	8 0 2	; _ENV "_SP"
+	26	[753]	GETFIELD 	8 8 3	; "Logger"
+	27	[753]	GETFIELD 	8 8 4	; "Log"
+	28	[753]	LOADK    	9 11	; "[ServerSelection] IsFirstLogin result=false matchedServerId="
+	29	[753]	GETFIELD 	10 7 10	; "serverId"
+	30	[753]	CONCAT   	9 2
+	31	[753]	CALL     	8 2 1	; 1 in 0 out
+	32	[754]	LOADFALSE	8
+	33	[754]	RETURN   	8 2 0	; 1 out
+	34	[749]	TFORCALL 	2 2
+	35	[749]	TFORLOOP 	2 20	; to 16
+	36	[757]	CLOSE    	2
+	37	[758]	TEST     	1 1
+	38	[758]	JMP      	7	; to 46
+	39	[759]	GETTABUP 	2 0 2	; _ENV "_SP"
+	40	[759]	GETFIELD 	2 2 3	; "Logger"
+	41	[759]	GETFIELD 	2 2 4	; "Log"
+	42	[759]	LOADK    	3 12	; "[ServerSelection] IsFirstLogin result=nil reason=url_catalog_not_ready"
+	43	[759]	CALL     	2 2 1	; 1 in 0 out
+	44	[760]	LOADNIL  	2 0	; 1 out
+	45	[760]	RETURN   	2 2 0	; 1 out
+	46	[762]	GETTABUP 	2 0 2	; _ENV "_SP"
+	47	[762]	GETFIELD 	2 2 3	; "Logger"
+	48	[762]	GETFIELD 	2 2 4	; "Log"
+	49	[762]	LOADK    	3 13	; "[ServerSelection] IsFirstLogin result=true reason=no_matching_role_server"
+	50	[762]	CALL     	2 2 1	; 1 in 0 out
+	51	[763]	LOADTRUE 	2
+	52	[763]	RETURN   	2 2 0	; 1 out
+	53	[764]	RETURN   	2 1 0	; 0 out
+constants (14) for 0000029898ee5c30:
+	0	S	"sdkRoleServerIds"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"Log"
+	5	S	"[ServerSelection] IsFirstLogin result=nil reason=sdk_roles_not_ready"
+	6	S	"ipairs"
+	7	S	"entries"
+	8	S	"source"
+	9	S	"url"
+	10	S	"serverId"
+	11	S	"[ServerSelection] IsFirstLogin result=false matchedServerId="
+	12	S	"[ServerSelection] IsFirstLogin result=nil reason=url_catalog_not_ready"
+	13	S	"[ServerSelection] IsFirstLogin result=true reason=no_matching_role_server"
+locals (8) for 0000029898ee5c30:
+	0	self	1	54
+	1	hasUrlServer	12	54
+	2	(for state)	15	36
+	3	(for state)	15	36
+	4	(for state)	15	36
+	5	(for state)	15	36
+	6	_	16	34
+	7	entry	16	34
+upvalues (1) for 0000029898ee5c30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:768,770> (11 instructions at 0000029898ee6380)
+2 params, 5 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[769]	SELF     	2 0 0k	; "GetRole"
+	2	[769]	MOVE     	4 1
+	3	[769]	CALL     	2 3 2	; 2 in 1 out
+	4	[769]	GETFIELD 	2 2 1	; "state"
+	5	[769]	GETTABUP 	3 0 2	; RoleState "Known"
+	6	[769]	EQ       	2 3 1
+	7	[769]	JMP      	1	; to 9
+	8	[769]	LFALSESKIP	2
+	9	[769]	LOADTRUE 	2
+	10	[769]	RETURN1  	2
+	11	[770]	RETURN0  	
+constants (3) for 0000029898ee6380:
+	0	S	"GetRole"
+	1	S	"state"
+	2	S	"Known"
+locals (2) for 0000029898ee6380:
+	0	self	1	12
+	1	serverId	1	12
+upvalues (1) for 0000029898ee6380:
+	0	RoleState	1	7
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:772,774> (3 instructions at 0000029898ee5cc0)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[773]	GETFIELD 	1 0 0	; "roleQueryState"
+	2	[773]	RETURN1  	1
+	3	[774]	RETURN0  	
+constants (1) for 0000029898ee5cc0:
+	0	S	"roleQueryState"
+locals (1) for 0000029898ee5cc0:
+	0	self	1	4
+upvalues (0) for 0000029898ee5cc0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:777,783> (20 instructions at 0000029898ee6650)
+2 params, 5 slots, 3 upvalues, 3 locals, 5 constants, 0 functions
+	1	[778]	GETFIELD 	2 0 0	; "roles"
+	2	[778]	GETUPVAL 	3 0	; NormalizeId
+	3	[778]	MOVE     	4 1
+	4	[778]	CALL     	3 2 2	; 1 in 1 out
+	5	[778]	TEST     	3 1
+	6	[778]	JMP      	1	; to 8
+	7	[778]	LOADK    	3 1	; ""
+	8	[778]	GETTABLE 	2 2 3
+	9	[779]	EQK      	2 2 0	; nil
+	10	[779]	JMP      	5	; to 16
+	11	[780]	NEWTABLE 	3 1 0	; 0
+	12	[780]	EXTRAARG 	0
+	13	[780]	GETTABUP 	4 1 4	; RoleState "Unknown"
+	14	[780]	SETFIELD 	3 3 4	; "state"
+	15	[780]	RETURN1  	3
+	16	[782]	GETUPVAL 	3 2	; CopyRoleRecord
+	17	[782]	MOVE     	4 2
+	18	[782]	TAILCALL 	3 2 0	; 1 in
+	19	[782]	RETURN   	3 0 0	; all out
+	20	[783]	RETURN0  	
+constants (5) for 0000029898ee6650:
+	0	S	"roles"
+	1	S	""
+	2	N	nil
+	3	S	"state"
+	4	S	"Unknown"
+locals (3) for 0000029898ee6650:
+	0	self	1	21
+	1	serverId	1	21
+	2	role	9	21
+upvalues (3) for 0000029898ee6650:
+	0	NormalizeId	1	11
+	1	RoleState	1	7
+	2	CopyRoleRecord	1	19
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:788,803> (34 instructions at 0000029898ee7730)
+2 params, 14 slots, 3 upvalues, 11 locals, 11 constants, 1 function
+	1	[789]	GETUPVAL 	2 0	; NormalizeId
+	2	[789]	MOVE     	3 1
+	3	[789]	CALL     	2 2 2	; 1 in 1 out
+	4	[790]	NEWTABLE 	3 0 0	; 0
+	5	[790]	EXTRAARG 	0
+	6	[791]	GETTABUP 	4 1 0	; _ENV "ipairs"
+	7	[791]	GETFIELD 	5 0 1	; "entries"
+	8	[791]	CALL     	4 2 5	; 1 in 4 out
+	9	[791]	TFORPREP 	4 15	; to 25
+	10	[792]	SELF     	10 0 2k	; "GetRole"
+	11	[792]	GETFIELD 	12 9 3	; "serverId"
+	12	[792]	CALL     	10 3 2	; 2 in 1 out
+	13	[793]	GETFIELD 	11 10 4	; "state"
+	14	[793]	GETTABUP 	12 2 5	; RoleState "Known"
+	15	[793]	EQ       	11 12 0
+	16	[793]	JMP      	8	; to 25
+	17	[793]	GETFIELD 	11 10 6	; "updatedAt"
+	18	[793]	EQK      	11 7 1	; nil
+	19	[793]	JMP      	5	; to 25
+	20	[794]	GETTABUP 	11 1 8	; _ENV "table"
+	21	[794]	GETFIELD 	11 11 9	; "insert"
+	22	[794]	MOVE     	12 3
+	23	[794]	MOVE     	13 10
+	24	[794]	CALL     	11 3 1	; 2 in 0 out
+	25	[791]	TFORCALL 	4 2
+	26	[791]	TFORLOOP 	4 17	; to 10
+	27	[796]	CLOSE    	4
+	28	[797]	GETTABUP 	4 1 8	; _ENV "table"
+	29	[797]	GETFIELD 	4 4 10	; "sort"
+	30	[797]	MOVE     	5 3
+	31	[801]	CLOSURE  	6 0	; 0000029898ee66e0
+	32	[797]	CALL     	4 3 1	; 2 in 0 out
+	33	[802]	RETURN   	3 2 0	; 1 out
+	34	[803]	RETURN   	4 1 0	; 0 out
+constants (11) for 0000029898ee7730:
+	0	S	"ipairs"
+	1	S	"entries"
+	2	S	"GetRole"
+	3	S	"serverId"
+	4	S	"state"
+	5	S	"Known"
+	6	S	"updatedAt"
+	7	N	nil
+	8	S	"table"
+	9	S	"insert"
+	10	S	"sort"
+locals (11) for 0000029898ee7730:
+	0	self	1	35
+	1	localHistoryId	1	35
+	2	historyId	4	35
+	3	result	6	35
+	4	(for state)	9	27
+	5	(for state)	9	27
+	6	(for state)	9	27
+	7	(for state)	9	27
+	8	_	10	25
+	9	entry	10	25
+	10	role	13	25
+upvalues (3) for 0000029898ee7730:
+	0	NormalizeId	1	11
+	1	_ENV	0	0
+	2	RoleState	1	7
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:797,801> (48 instructions at 0000029898ee66e0)
+2 params, 5 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[798]	GETFIELD 	2 0 0	; "updatedAt"
+	2	[798]	GETFIELD 	3 1 0	; "updatedAt"
+	3	[798]	EQ       	2 3 1
+	4	[798]	JMP      	7	; to 12
+	5	[798]	GETFIELD 	2 0 0	; "updatedAt"
+	6	[798]	GETFIELD 	3 1 0	; "updatedAt"
+	7	[798]	LT       	3 2 1
+	8	[798]	JMP      	1	; to 10
+	9	[798]	LFALSESKIP	2
+	10	[798]	LOADTRUE 	2
+	11	[798]	RETURN1  	2
+	12	[799]	GETFIELD 	2 0 1	; "serverId"
+	13	[799]	GETUPVAL 	3 0	; historyId
+	14	[799]	EQ       	2 3 1
+	15	[799]	JMP      	1	; to 17
+	16	[799]	LFALSESKIP	2
+	17	[799]	LOADTRUE 	2
+	18	[799]	GETFIELD 	3 1 1	; "serverId"
+	19	[799]	GETUPVAL 	4 0	; historyId
+	20	[799]	EQ       	3 4 1
+	21	[799]	JMP      	1	; to 23
+	22	[799]	LFALSESKIP	3
+	23	[799]	LOADTRUE 	3
+	24	[799]	EQ       	2 3 1
+	25	[799]	JMP      	7	; to 33
+	26	[799]	GETFIELD 	2 0 1	; "serverId"
+	27	[799]	GETUPVAL 	3 0	; historyId
+	28	[799]	EQ       	2 3 1
+	29	[799]	JMP      	1	; to 31
+	30	[799]	LFALSESKIP	2
+	31	[799]	LOADTRUE 	2
+	32	[799]	RETURN1  	2
+	33	[800]	GETFIELD 	2 0 2	; "level"
+	34	[800]	GETFIELD 	3 1 2	; "level"
+	35	[800]	LT       	3 2 1
+	36	[800]	JMP      	9	; to 46
+	37	[800]	GETFIELD 	2 0 2	; "level"
+	38	[800]	GETFIELD 	3 1 2	; "level"
+	39	[800]	EQ       	2 3 0
+	40	[800]	JMP      	4	; to 45
+	41	[800]	GETFIELD 	2 0 1	; "serverId"
+	42	[800]	GETFIELD 	3 1 1	; "serverId"
+	43	[800]	LT       	2 3 1
+	44	[800]	JMP      	1	; to 46
+	45	[800]	LFALSESKIP	2
+	46	[800]	LOADTRUE 	2
+	47	[800]	RETURN1  	2
+	48	[801]	RETURN0  	
+constants (3) for 0000029898ee66e0:
+	0	S	"updatedAt"
+	1	S	"serverId"
+	2	S	"level"
+locals (2) for 0000029898ee66e0:
+	0	a	1	49
+	1	b	1	49
+upvalues (1) for 0000029898ee66e0:
+	0	historyId	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:808,817> (23 instructions at 0000029898ee6920)
+1 param, 12 slots, 1 upvalue, 9 locals, 8 constants, 0 functions
+	1	[809]	NEWTABLE 	1 0 0	; 0
+	2	[809]	EXTRAARG 	0
+	3	[810]	GETTABUP 	2 0 0	; _ENV "ipairs"
+	4	[810]	GETFIELD 	3 0 1	; "regions"
+	5	[810]	CALL     	2 2 5	; 1 in 4 out
+	6	[810]	TFORPREP 	2 12	; to 19
+	7	[811]	GETFIELD 	8 0 2	; "regionHosts"
+	8	[811]	GETTABLE 	8 8 7
+	9	[812]	EQK      	8 3 1	; nil
+	10	[812]	JMP      	8	; to 19
+	11	[813]	GETTABUP 	9 0 4	; _ENV "table"
+	12	[813]	GETFIELD 	9 9 5	; "insert"
+	13	[813]	MOVE     	10 1
+	14	[813]	NEWTABLE 	11 2 0	; 0
+	15	[813]	EXTRAARG 	0
+	16	[813]	SETFIELD 	11 6 7	; "region"
+	17	[813]	SETFIELD 	11 7 8	; "host"
+	18	[813]	CALL     	9 3 1	; 2 in 0 out
+	19	[810]	TFORCALL 	2 2
+	20	[810]	TFORLOOP 	2 14	; to 7
+	21	[815]	CLOSE    	2
+	22	[816]	RETURN   	1 2 0	; 1 out
+	23	[817]	RETURN   	2 1 0	; 0 out
+constants (8) for 0000029898ee6920:
+	0	S	"ipairs"
+	1	S	"regions"
+	2	S	"regionHosts"
+	3	N	nil
+	4	S	"table"
+	5	S	"insert"
+	6	S	"region"
+	7	S	"host"
+locals (9) for 0000029898ee6920:
+	0	self	1	24
+	1	targets	3	24
+	2	(for state)	6	21
+	3	(for state)	6	21
+	4	(for state)	6	21
+	5	(for state)	6	21
+	6	_	7	19
+	7	region	7	19
+	8	host	9	19
+upvalues (1) for 0000029898ee6920:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:820,828> (31 instructions at 0000029898ee5e70)
+1 param, 9 slots, 1 upvalue, 7 locals, 8 constants, 0 functions
+	1	[821]	NEWTABLE 	1 0 0	; 0
+	2	[821]	EXTRAARG 	0
+	3	[821]	SETFIELD 	0 0 1	; "latency"
+	4	[822]	NEWTABLE 	1 0 0	; 0
+	5	[822]	EXTRAARG 	0
+	6	[822]	SETFIELD 	0 1 1	; "latencyOrder"
+	7	[823]	SETFIELD 	0 2 3k	; "bLatencyOrderFrozen" false
+	8	[824]	GETFIELD 	1 0 4	; "latencyRevision"
+	9	[824]	TEST     	1 1
+	10	[824]	JMP      	1	; to 12
+	11	[824]	LOADI    	1 0
+	12	[824]	ADDI     	1 1 1
+	13	[824]	MMBINI   	1 1 6 0	; __add
+	14	[824]	SETFIELD 	0 4 1	; "latencyRevision"
+	15	[825]	GETTABUP 	1 0 5	; _ENV "ipairs"
+	16	[825]	GETFIELD 	2 0 6	; "regions"
+	17	[825]	CALL     	1 2 5	; 1 in 4 out
+	18	[825]	TFORPREP 	1 9	; to 28
+	19	[826]	GETFIELD 	7 0 7	; "probeSeq"
+	20	[826]	GETFIELD 	8 0 7	; "probeSeq"
+	21	[826]	GETTABLE 	8 8 6
+	22	[826]	TEST     	8 1
+	23	[826]	JMP      	1	; to 25
+	24	[826]	LOADI    	8 0
+	25	[826]	ADDI     	8 8 1
+	26	[826]	MMBINI   	8 1 6 0	; __add
+	27	[826]	SETTABLE 	7 6 8
+	28	[825]	TFORCALL 	1 2
+	29	[825]	TFORLOOP 	1 11	; to 19
+	30	[827]	CLOSE    	1
+	31	[828]	RETURN   	1 1 0	; 0 out
+constants (8) for 0000029898ee5e70:
+	0	S	"latency"
+	1	S	"latencyOrder"
+	2	S	"bLatencyOrderFrozen"
+	3	B	false
+	4	S	"latencyRevision"
+	5	S	"ipairs"
+	6	S	"regions"
+	7	S	"probeSeq"
+locals (7) for 0000029898ee5e70:
+	0	self	1	32
+	1	(for state)	18	30
+	2	(for state)	18	30
+	3	(for state)	18	30
+	4	(for state)	18	30
+	5	_	19	28
+	6	region	19	28
+upvalues (1) for 0000029898ee5e70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:830,839> (34 instructions at 0000029898ee6260)
+2 params, 7 slots, 0 upvalues, 3 locals, 9 constants, 0 functions
+	1	[831]	GETFIELD 	2 0 0	; "regionSet"
+	2	[831]	GETTABLE 	2 2 1
+	3	[831]	TEST     	2 0
+	4	[831]	JMP      	4	; to 9
+	5	[831]	GETFIELD 	2 0 1	; "regionHosts"
+	6	[831]	GETTABLE 	2 2 1
+	7	[831]	EQK      	2 2 0	; nil
+	8	[831]	JMP      	2	; to 11
+	9	[832]	LOADNIL  	2 0	; 1 out
+	10	[832]	RETURN1  	2
+	11	[834]	GETFIELD 	2 0 3	; "probeSeq"
+	12	[834]	GETTABLE 	2 2 1
+	13	[834]	TEST     	2 1
+	14	[834]	JMP      	1	; to 16
+	15	[834]	LOADI    	2 0
+	16	[834]	ADDI     	2 2 1
+	17	[834]	MMBINI   	2 1 6 0	; __add
+	18	[835]	GETFIELD 	3 0 3	; "probeSeq"
+	19	[835]	SETTABLE 	3 1 2
+	20	[836]	GETFIELD 	3 0 4	; "latency"
+	21	[836]	NEWTABLE 	4 1 0	; 0
+	22	[836]	EXTRAARG 	0
+	23	[836]	SETFIELD 	4 5 6k	; "state" "loading"
+	24	[836]	SETTABLE 	3 1 4
+	25	[837]	GETFIELD 	3 0 7	; "latencyRevision"
+	26	[837]	ADDI     	3 3 1
+	27	[837]	MMBINI   	3 1 6 0	; __add
+	28	[837]	SETFIELD 	0 7 3	; "latencyRevision"
+	29	[838]	SELF     	3 0 8k	; "MakeToken"
+	30	[838]	MOVE     	5 2
+	31	[838]	MOVE     	6 1
+	32	[838]	TAILCALL 	3 4 0	; 3 in
+	33	[838]	RETURN   	3 0 0	; all out
+	34	[839]	RETURN0  	
+constants (9) for 0000029898ee6260:
+	0	S	"regionSet"
+	1	S	"regionHosts"
+	2	N	nil
+	3	S	"probeSeq"
+	4	S	"latency"
+	5	S	"state"
+	6	S	"loading"
+	7	S	"latencyRevision"
+	8	S	"MakeToken"
+locals (3) for 0000029898ee6260:
+	0	self	1	35
+	1	region	1	35
+	2	seq	18	35
+upvalues (0) for 0000029898ee6260:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:843,870> (120 instructions at 0000029898ee6fe0)
+4 params, 12 slots, 1 upvalue, 5 locals, 34 constants, 0 functions
+	1	[844]	GETTABUP 	4 0 0	; _ENV "type"
+	2	[844]	MOVE     	5 1
+	3	[844]	CALL     	4 2 2	; 1 in 1 out
+	4	[844]	EQK      	4 1 0	; "table"
+	5	[844]	JMP      	6	; to 12
+	6	[844]	GETTABUP 	4 0 2	; _ENV "rawget"
+	7	[844]	MOVE     	5 1
+	8	[844]	LOADK    	6 3	; "region"
+	9	[844]	CALL     	4 3 2	; 2 in 1 out
+	10	[844]	TEST     	4 1
+	11	[844]	JMP      	1	; to 13
+	12	[844]	LOADNIL  	4 0	; 1 out
+	13	[846]	GETTABUP 	5 0 0	; _ENV "type"
+	14	[846]	MOVE     	6 4
+	15	[846]	CALL     	5 2 2	; 1 in 1 out
+	16	[846]	EQK      	5 4 0	; "string"
+	17	[846]	JMP      	33	; to 51
+	18	[846]	GETTABUP 	5 0 5	; _ENV "rawequal"
+	19	[846]	GETTABUP 	6 0 2	; _ENV "rawget"
+	20	[846]	MOVE     	7 1
+	21	[846]	LOADK    	8 6	; "source"
+	22	[846]	CALL     	6 3 2	; 2 in 1 out
+	23	[846]	GETFIELD 	7 0 7	; "instanceKey"
+	24	[846]	CALL     	5 3 2	; 2 in 1 out
+	25	[847]	TEST     	5 0
+	26	[847]	JMP      	24	; to 51
+	27	[847]	GETTABUP 	5 0 2	; _ENV "rawget"
+	28	[847]	MOVE     	6 1
+	29	[847]	LOADK    	7 8	; "catalogGeneration"
+	30	[847]	CALL     	5 3 2	; 2 in 1 out
+	31	[847]	GETFIELD 	6 0 8	; "catalogGeneration"
+	32	[847]	EQ       	5 6 0
+	33	[847]	JMP      	17	; to 51
+	34	[848]	GETTABUP 	5 0 2	; _ENV "rawget"
+	35	[848]	MOVE     	6 1
+	36	[848]	LOADK    	7 9	; "seq"
+	37	[848]	CALL     	5 3 2	; 2 in 1 out
+	38	[848]	GETFIELD 	6 0 10	; "probeSeq"
+	39	[848]	GETTABLE 	6 6 4
+	40	[848]	EQ       	5 6 0
+	41	[848]	JMP      	9	; to 51
+	42	[849]	GETFIELD 	5 0 11	; "latency"
+	43	[849]	GETTABLE 	5 5 4
+	44	[849]	EQK      	5 12 1	; nil
+	45	[849]	JMP      	5	; to 51
+	46	[849]	GETFIELD 	5 0 11	; "latency"
+	47	[849]	GETTABLE 	5 5 4
+	48	[849]	GETFIELD 	5 5 13	; "state"
+	49	[849]	EQK      	5 14 1	; "loading"
+	50	[849]	JMP      	3	; to 54
+	51	[850]	LOADFALSE	5
+	52	[850]	LOADK    	6 15	; "stale_probe"
+	53	[850]	RETURN   	5 3 0	; 2 out
+	54	[852]	EQK      	2 16 0	; "success"
+	55	[852]	JMP      	45	; to 101
+	56	[853]	GETTABUP 	5 0 0	; _ENV "type"
+	57	[853]	MOVE     	6 3
+	58	[853]	CALL     	5 2 2	; 1 in 1 out
+	59	[853]	EQK      	5 17 0	; "number"
+	60	[853]	JMP      	8	; to 69
+	61	[853]	EQ       	3 3 0
+	62	[853]	JMP      	6	; to 69
+	63	[854]	LTI      	3 0 1
+	64	[854]	JMP      	4	; to 69
+	65	[854]	GETTABUP 	5 0 18	; _ENV "math"
+	66	[854]	GETFIELD 	5 5 19	; "huge"
+	67	[854]	EQ       	3 5 0
+	68	[854]	JMP      	3	; to 72
+	69	[855]	LOADFALSE	5
+	70	[855]	LOADK    	6 20	; "invalid_probe"
+	71	[855]	RETURN   	5 3 0	; 2 out
+	72	[857]	GETFIELD 	5 0 11	; "latency"
+	73	[857]	NEWTABLE 	6 2 0	; 0
+	74	[857]	EXTRAARG 	0
+	75	[857]	SETFIELD 	6 13 16k	; "state" "success"
+	76	[857]	SETFIELD 	6 21 3	; "milliseconds"
+	77	[857]	SETTABLE 	5 4 6
+	78	[858]	GETFIELD 	5 0 22	; "bLatencyOrderFrozen"
+	79	[858]	TEST     	5 1
+	80	[858]	JMP      	33	; to 114
+	81	[859]	GETTABUP 	5 0 1	; _ENV "table"
+	82	[859]	GETFIELD 	5 5 23	; "insert"
+	83	[859]	GETFIELD 	6 0 24	; "latencyOrder"
+	84	[859]	MOVE     	7 4
+	85	[859]	CALL     	5 3 1	; 2 in 0 out
+	86	[860]	GETTABUP 	5 0 25	; _ENV "_SP"
+	87	[860]	GETFIELD 	5 5 26	; "Logger"
+	88	[860]	GETFIELD 	5 5 27	; "Log"
+	89	[860]	GETTABUP 	6 0 4	; _ENV "string"
+	90	[860]	GETFIELD 	6 6 28	; "format"
+	91	[860]	LOADK    	7 29	; "[ServerSelection] region latency arrived #%d %s ms=%s"
+	92	[861]	GETFIELD 	8 0 24	; "latencyOrder"
+	93	[861]	LEN      	8 8
+	94	[861]	MOVE     	9 4
+	95	[861]	GETTABUP 	10 0 30	; _ENV "tostring"
+	96	[861]	MOVE     	11 3
+	97	[861]	CALL     	10 2 0	; 1 in all out
+	98	[860]	CALL     	6 0 0	; all in all out
+	99	[860]	CALL     	5 0 1	; all in 0 out
+	100	[862]	JMP      	13	; to 114
+	101	[863]	EQK      	2 31 1	; "failed"
+	102	[863]	JMP      	2	; to 105
+	103	[863]	EQK      	2 32 0	; "timeout"
+	104	[863]	JMP      	6	; to 111
+	105	[864]	GETFIELD 	5 0 11	; "latency"
+	106	[864]	NEWTABLE 	6 1 0	; 0
+	107	[864]	EXTRAARG 	0
+	108	[864]	SETFIELD 	6 13 2	; "state"
+	109	[864]	SETTABLE 	5 4 6
+	110	[864]	JMP      	3	; to 114
+	111	[866]	LOADFALSE	5
+	112	[866]	LOADK    	6 20	; "invalid_probe"
+	113	[866]	RETURN   	5 3 0	; 2 out
+	114	[868]	GETFIELD 	5 0 33	; "latencyRevision"
+	115	[868]	ADDI     	5 5 1
+	116	[868]	MMBINI   	5 1 6 0	; __add
+	117	[868]	SETFIELD 	0 33 5	; "latencyRevision"
+	118	[869]	LOADTRUE 	5
+	119	[869]	RETURN1  	5
+	120	[870]	RETURN0  	
+constants (34) for 0000029898ee6fe0:
+	0	S	"type"
+	1	S	"table"
+	2	S	"rawget"
+	3	S	"region"
+	4	S	"string"
+	5	S	"rawequal"
+	6	S	"source"
+	7	S	"instanceKey"
+	8	S	"catalogGeneration"
+	9	S	"seq"
+	10	S	"probeSeq"
+	11	S	"latency"
+	12	N	nil
+	13	S	"state"
+	14	S	"loading"
+	15	S	"stale_probe"
+	16	S	"success"
+	17	S	"number"
+	18	S	"math"
+	19	S	"huge"
+	20	S	"invalid_probe"
+	21	S	"milliseconds"
+	22	S	"bLatencyOrderFrozen"
+	23	S	"insert"
+	24	S	"latencyOrder"
+	25	S	"_SP"
+	26	S	"Logger"
+	27	S	"Log"
+	28	S	"format"
+	29	S	"[ServerSelection] region latency arrived #%d %s ms=%s"
+	30	S	"tostring"
+	31	S	"failed"
+	32	S	"timeout"
+	33	S	"latencyRevision"
+locals (5) for 0000029898ee6fe0:
+	0	self	1	121
+	1	token	1	121
+	2	status	1	121
+	3	milliseconds	1	121
+	4	region	13	121
+upvalues (1) for 0000029898ee6fe0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:873,879> (16 instructions at 0000029898ee6e30)
+2 params, 5 slots, 0 upvalues, 3 locals, 5 constants, 0 functions
+	1	[874]	GETFIELD 	2 0 0	; "latency"
+	2	[874]	GETTABLE 	2 2 1
+	3	[875]	EQK      	2 1 0	; nil
+	4	[875]	JMP      	4	; to 9
+	5	[876]	NEWTABLE 	3 1 0	; 0
+	6	[876]	EXTRAARG 	0
+	7	[876]	SETFIELD 	3 2 3k	; "state" "unrequested"
+	8	[876]	RETURN1  	3
+	9	[878]	NEWTABLE 	3 2 0	; 0
+	10	[878]	EXTRAARG 	0
+	11	[878]	GETFIELD 	4 2 2	; "state"
+	12	[878]	SETFIELD 	3 2 4	; "state"
+	13	[878]	GETFIELD 	4 2 4	; "milliseconds"
+	14	[878]	SETFIELD 	3 4 4	; "milliseconds"
+	15	[878]	RETURN1  	3
+	16	[879]	RETURN0  	
+constants (5) for 0000029898ee6e30:
+	0	S	"latency"
+	1	N	nil
+	2	S	"state"
+	3	S	"unrequested"
+	4	S	"milliseconds"
+locals (3) for 0000029898ee6e30:
+	0	self	1	17
+	1	region	1	17
+	2	latency	3	17
+upvalues (0) for 0000029898ee6e30:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:882,887> (16 instructions at 0000029898ee6770)
+1 param, 6 slots, 1 upvalue, 1 local, 10 constants, 0 functions
+	1	[883]	GETFIELD 	1 0 0	; "bLatencyOrderFrozen"
+	2	[883]	TEST     	1 1
+	3	[883]	JMP      	12	; to 16
+	4	[884]	SETFIELD 	0 0 1k	; "bLatencyOrderFrozen" true
+	5	[885]	GETTABUP 	1 0 2	; _ENV "_SP"
+	6	[885]	GETFIELD 	1 1 3	; "Logger"
+	7	[885]	GETFIELD 	1 1 4	; "Log"
+	8	[885]	LOADK    	2 5	; "[ServerSelection] FreezeLatencyOrder order="
+	9	[885]	GETTABUP 	3 0 6	; _ENV "table"
+	10	[885]	GETFIELD 	3 3 7	; "concat"
+	11	[885]	GETFIELD 	4 0 8	; "latencyOrder"
+	12	[885]	LOADK    	5 9	; ","
+	13	[885]	CALL     	3 3 2	; 2 in 1 out
+	14	[885]	CONCAT   	2 2
+	15	[885]	CALL     	1 2 1	; 1 in 0 out
+	16	[887]	RETURN0  	
+constants (10) for 0000029898ee6770:
+	0	S	"bLatencyOrderFrozen"
+	1	B	true
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"Log"
+	5	S	"[ServerSelection] FreezeLatencyOrder order="
+	6	S	"table"
+	7	S	"concat"
+	8	S	"latencyOrder"
+	9	S	","
+locals (1) for 0000029898ee6770:
+	0	self	1	17
+upvalues (1) for 0000029898ee6770:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:889,891> (3 instructions at 0000029898ee6bf0)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[890]	GETFIELD 	1 0 0	; "bLatencyOrderFrozen"
+	2	[890]	RETURN1  	1
+	3	[891]	RETURN0  	
+constants (1) for 0000029898ee6bf0:
+	0	S	"bLatencyOrderFrozen"
+locals (1) for 0000029898ee6bf0:
+	0	self	1	4
+upvalues (0) for 0000029898ee6bf0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:894,896> (5 instructions at 0000029898ee5f00)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[895]	SELF     	1 0 0k	; "GetLatencyOrder"
+	2	[895]	CALL     	1 2 2	; 1 in 1 out
+	3	[895]	GETI     	1 1 1
+	4	[895]	RETURN1  	1
+	5	[896]	RETURN0  	
+constants (1) for 0000029898ee5f00:
+	0	S	"GetLatencyOrder"
+locals (1) for 0000029898ee5f00:
+	0	self	1	6
+upvalues (0) for 0000029898ee5f00:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:900,916> (49 instructions at 0000029898ee7610)
+1 param, 13 slots, 1 upvalue, 16 locals, 12 constants, 1 function
+	1	[901]	NEWTABLE 	1 0 0	; 0
+	2	[901]	EXTRAARG 	0
+	3	[902]	GETTABUP 	2 0 0	; _ENV "ipairs"
+	4	[902]	GETFIELD 	3 0 1	; "regions"
+	5	[902]	CALL     	2 2 5	; 1 in 4 out
+	6	[902]	TFORPREP 	2 19	; to 26
+	7	[903]	SELF     	8 0 2k	; "GetRegionLatency"
+	8	[903]	MOVE     	10 7
+	9	[903]	CALL     	8 3 2	; 2 in 1 out
+	10	[904]	GETFIELD 	9 8 3	; "state"
+	11	[904]	EQK      	9 4 0	; "success"
+	12	[904]	JMP      	13	; to 26
+	13	[904]	GETFIELD 	9 8 5	; "milliseconds"
+	14	[904]	GTI      	9 0 0
+	15	[904]	JMP      	10	; to 26
+	16	[905]	GETTABUP 	9 0 6	; _ENV "table"
+	17	[905]	GETFIELD 	9 9 7	; "insert"
+	18	[905]	MOVE     	10 1
+	19	[905]	NEWTABLE 	11 3 0	; 0
+	20	[905]	EXTRAARG 	0
+	21	[905]	SETFIELD 	11 8 7	; "region"
+	22	[905]	GETFIELD 	12 8 5	; "milliseconds"
+	23	[905]	SETFIELD 	11 9 12	; "ms"
+	24	[905]	SETFIELD 	11 10 6	; "order"
+	25	[905]	CALL     	9 3 1	; 2 in 0 out
+	26	[902]	TFORCALL 	2 2
+	27	[902]	TFORLOOP 	2 21	; to 7
+	28	[907]	CLOSE    	2
+	29	[908]	GETTABUP 	2 0 6	; _ENV "table"
+	30	[908]	GETFIELD 	2 2 11	; "sort"
+	31	[908]	MOVE     	3 1
+	32	[910]	CLOSURE  	4 0	; 0000029898ee5f90
+	33	[908]	CALL     	2 3 1	; 2 in 0 out
+	34	[911]	NEWTABLE 	2 0 0	; 0
+	35	[911]	EXTRAARG 	0
+	36	[912]	GETTABUP 	3 0 0	; _ENV "ipairs"
+	37	[912]	MOVE     	4 1
+	38	[912]	CALL     	3 2 5	; 1 in 4 out
+	39	[912]	TFORPREP 	3 5	; to 45
+	40	[913]	GETTABUP 	9 0 6	; _ENV "table"
+	41	[913]	GETFIELD 	9 9 7	; "insert"
+	42	[913]	MOVE     	10 2
+	43	[913]	GETFIELD 	11 8 8	; "region"
+	44	[913]	CALL     	9 3 1	; 2 in 0 out
+	45	[912]	TFORCALL 	3 2
+	46	[912]	TFORLOOP 	3 7	; to 40
+	47	[914]	CLOSE    	3
+	48	[915]	RETURN   	2 2 0	; 1 out
+	49	[916]	RETURN   	3 1 0	; 0 out
+constants (12) for 0000029898ee7610:
+	0	S	"ipairs"
+	1	S	"regions"
+	2	S	"GetRegionLatency"
+	3	S	"state"
+	4	S	"success"
+	5	S	"milliseconds"
+	6	S	"table"
+	7	S	"insert"
+	8	S	"region"
+	9	S	"ms"
+	10	S	"order"
+	11	S	"sort"
+locals (16) for 0000029898ee7610:
+	0	self	1	50
+	1	ordered	3	50
+	2	(for state)	6	28
+	3	(for state)	6	28
+	4	(for state)	6	28
+	5	(for state)	6	28
+	6	i	7	26
+	7	region	7	26
+	8	latency	10	26
+	9	result	36	50
+	10	(for state)	39	47
+	11	(for state)	39	47
+	12	(for state)	39	47
+	13	(for state)	39	47
+	14	_	40	45
+	15	item	40	45
+upvalues (1) for 0000029898ee7610:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\ServerSelectionData.lua:908,910> (16 instructions at 0000029898ee5f90)
+2 params, 4 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[909]	GETFIELD 	2 0 0	; "ms"
+	2	[909]	GETFIELD 	3 1 0	; "ms"
+	3	[909]	LT       	2 3 1
+	4	[909]	JMP      	9	; to 14
+	5	[909]	GETFIELD 	2 0 0	; "ms"
+	6	[909]	GETFIELD 	3 1 0	; "ms"
+	7	[909]	EQ       	2 3 0
+	8	[909]	JMP      	4	; to 13
+	9	[909]	GETFIELD 	2 0 1	; "order"
+	10	[909]	GETFIELD 	3 1 1	; "order"
+	11	[909]	LT       	2 3 1
+	12	[909]	JMP      	1	; to 14
+	13	[909]	LFALSESKIP	2
+	14	[909]	LOADTRUE 	2
+	15	[909]	RETURN1  	2
+	16	[910]	RETURN0  	
+constants (2) for 0000029898ee5f90:
+	0	S	"ms"
+	1	S	"order"
+locals (2) for 0000029898ee5f90:
+	0	a	1	17
+	1	b	1	17
+upvalues (0) for 0000029898ee5f90:

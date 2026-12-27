@@ -1,0 +1,1877 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:0,0> (54 instructions at 00000269e6fb6e00)
+0+ params, 6 slots, 1 upvalue, 5 locals, 25 constants, 19 functions
+	1	[1]	VARARGPREP	0
+	2	[5]	NEWTABLE 	0 0 0	; 0
+	3	[5]	EXTRAARG 	0
+	4	[6]	SETFIELD 	0 0 0	; "__index"
+	5	[8]	GETTABUP 	1 0 1	; _ENV "require"
+	6	[8]	LOADK    	2 2	; "Global/GlobalSystem/VersionSystem/ServerSelectionData"
+	7	[8]	CALL     	1 2 2	; 1 in 1 out
+	8	[9]	GETFIELD 	2 1 3	; "NormalizeId"
+	9	[10]	GETTABUP 	3 0 1	; _ENV "require"
+	10	[10]	LOADK    	4 4	; "Util/Json/dkjson"
+	11	[10]	CALL     	3 2 2	; 1 in 1 out
+	12	[11]	GETTABUP 	4 0 1	; _ENV "require"
+	13	[11]	LOADK    	5 5	; "Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/ServerSelect/ServerListBuilder"
+	14	[11]	CALL     	4 2 2	; 1 in 1 out
+	15	[15]	CLOSURE  	5 0	; 00000269e6fb8530
+	16	[13]	SETFIELD 	0 6 5	; "New"
+	17	[45]	CLOSURE  	5 1	; 00000269e6fb85c0
+	18	[18]	SETFIELD 	0 7 5	; "Init"
+	19	[50]	CLOSURE  	5 2	; 00000269e6fb9160
+	20	[47]	SETFIELD 	0 8 5	; "UnInit"
+	21	[64]	CLOSURE  	5 3	; 00000269e6fb9a00
+	22	[53]	SETFIELD 	0 9 5	; "UnregisterAccountCallbacks"
+	23	[80]	CLOSURE  	5 4	; 00000269e6fb9b30
+	24	[66]	SETFIELD 	0 10 5	; "Tick"
+	25	[86]	CLOSURE  	5 5	; 00000269e6fb9c60
+	26	[84]	SETFIELD 	0 11 5	; "OnSdkLoginSucceeded"
+	27	[110]	CLOSURE  	5 6	; 00000269e6fbd0f0
+	28	[89]	SETFIELD 	0 12 5	; "OnAccountReady"
+	29	[124]	CLOSURE  	5 7	; 00000269e6fbd3f0
+	30	[112]	SETFIELD 	0 13 5	; "OnSdkLogout"
+	31	[149]	CLOSURE  	5 8	; 00000269e6fbd630
+	32	[130]	SETFIELD 	0 14 5	; "GetHistoryCacheKey"
+	33	[166]	CLOSURE  	5 9	; 00000269e6fbf0b0
+	34	[152]	SETFIELD 	0 15 5	; "SaveLastLoginServerInfo"
+	35	[192]	CLOSURE  	5 10	; 00000269e6fbf140
+	36	[169]	SETFIELD 	0 16 5	; "GetLocalLastLoginServerInfo"
+	37	[214]	CLOSURE  	5 11	; 00000269e6fbf1d0
+	38	[195]	SETFIELD 	0 17 5	; "GetLastLoginServerInfo"
+	39	[237]	CLOSURE  	5 12	; 00000269e6fbee70
+	40	[219]	SETFIELD 	0 18 5	; "RequestLastLoginServerInfo"
+	41	[272]	CLOSURE  	5 13	; 00000269e6fbe9f0
+	42	[241]	SETFIELD 	0 19 5	; "RebuildServerList"
+	43	[335]	CLOSURE  	5 14	; 00000269e6fbef00
+	44	[274]	SETFIELD 	0 20 5	; "ApplyDefaultSelection"
+	45	[363]	CLOSURE  	5 15	; 00000269e6fbf260
+	46	[337]	SETFIELD 	0 21 5	; "ApplyDefaultCandidates"
+	47	[375]	CLOSURE  	5 16	; 00000269e6fbed50
+	48	[365]	SETFIELD 	0 22 5	; "EnsureServerRecommendation"
+	49	[409]	CLOSURE  	5 17	; 00000269e6fbf020
+	50	[381]	SETFIELD 	0 23 5	; "RefreshServerList"
+	51	[438]	CLOSURE  	5 18	; 00000269e6fbf530
+	52	[411]	SETFIELD 	0 24 5	; "OnDisplayRoundFinished"
+	53	[441]	RETURN   	0 2 1	; 1 out
+	54	[441]	RETURN   	5 1 1	; 0 out
+constants (25) for 00000269e6fb6e00:
+	0	S	"__index"
+	1	S	"require"
+	2	S	"Global/GlobalSystem/VersionSystem/ServerSelectionData"
+	3	S	"NormalizeId"
+	4	S	"Util/Json/dkjson"
+	5	S	"Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/ServerSelect/ServerListBuilder"
+	6	S	"New"
+	7	S	"Init"
+	8	S	"UnInit"
+	9	S	"UnregisterAccountCallbacks"
+	10	S	"Tick"
+	11	S	"OnSdkLoginSucceeded"
+	12	S	"OnAccountReady"
+	13	S	"OnSdkLogout"
+	14	S	"GetHistoryCacheKey"
+	15	S	"SaveLastLoginServerInfo"
+	16	S	"GetLocalLastLoginServerInfo"
+	17	S	"GetLastLoginServerInfo"
+	18	S	"RequestLastLoginServerInfo"
+	19	S	"RebuildServerList"
+	20	S	"ApplyDefaultSelection"
+	21	S	"ApplyDefaultCandidates"
+	22	S	"EnsureServerRecommendation"
+	23	S	"RefreshServerList"
+	24	S	"OnDisplayRoundFinished"
+locals (5) for 00000269e6fb6e00:
+	0	ServerSelectionFlow	4	55
+	1	Data	8	55
+	2	NormalizeId	9	55
+	3	json	12	55
+	4	ServerListBuilder	15	55
+upvalues (1) for 00000269e6fb6e00:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:13,15> (8 instructions at 00000269e6fb8530)
+1 param, 4 slots, 2 upvalues, 1 local, 2 constants, 0 functions
+	1	[14]	GETTABUP 	1 0 0	; _ENV "setmetatable"
+	2	[14]	NEWTABLE 	2 1 0	; 0
+	3	[14]	EXTRAARG 	0
+	4	[14]	SETFIELD 	2 1 0	; "owner"
+	5	[14]	GETUPVAL 	3 1	; ServerSelectionFlow
+	6	[14]	TAILCALL 	1 3 0	; 2 in
+	7	[14]	RETURN   	1 0 0	; all out
+	8	[15]	RETURN0  	
+constants (2) for 00000269e6fb8530:
+	0	S	"setmetatable"
+	1	S	"owner"
+locals (1) for 00000269e6fb8530:
+	0	owner	1	9
+upvalues (2) for 00000269e6fb8530:
+	0	_ENV	0	0
+	1	ServerSelectionFlow	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:18,45> (66 instructions at 00000269e6fb85c0)
+1 param, 8 slots, 1 upvalue, 5 locals, 24 constants, 0 functions
+	1	[19]	GETFIELD 	1 0 0	; "owner"
+	2	[21]	GETFIELD 	2 1 1	; "DirScheduler"
+	3	[21]	SELF     	2 2 2k	; "Init"
+	4	[21]	CALL     	2 2 1	; 1 in 0 out
+	5	[22]	GETTABUP 	2 0 3	; _ENV "_SP"
+	6	[22]	GETFIELD 	2 2 4	; "GEnv"
+	7	[22]	GETFIELD 	2 2 5	; "AuthRequired"
+	8	[22]	TEST     	2 1
+	9	[22]	JMP      	12	; to 22
+	10	[23]	GETFIELD 	2 1 6	; "ParentSubModule"
+	11	[23]	TEST     	2 0
+	12	[23]	JMP      	2	; to 15
+	13	[23]	GETFIELD 	2 1 6	; "ParentSubModule"
+	14	[23]	GETFIELD 	2 2 7	; "MainModule"
+	15	[24]	GETFIELD 	3 1 8	; "UnauthUid"
+	16	[24]	TEST     	3 1
+	17	[24]	JMP      	3	; to 21
+	18	[24]	TESTSET  	3 2 0
+	19	[24]	JMP      	1	; to 21
+	20	[24]	GETFIELD 	3 2 9	; "InputId"
+	21	[24]	SETFIELD 	1 8 3	; "UnauthUid"
+	22	[27]	GETTABUP 	2 0 3	; _ENV "_SP"
+	23	[27]	GETFIELD 	2 2 4	; "GEnv"
+	24	[27]	GETFIELD 	2 2 5	; "AuthRequired"
+	25	[27]	TEST     	2 0
+	26	[27]	JMP      	5	; to 32
+	27	[28]	GETTABUP 	2 0 3	; _ENV "_SP"
+	28	[28]	GETFIELD 	2 2 10	; "VersionUpdateManager"
+	29	[28]	GETFIELD 	2 2 11	; "RegionLatencyProbe"
+	30	[28]	SELF     	2 2 12k	; "StartHttpProbe"
+	31	[28]	CALL     	2 2 1	; 1 in 0 out
+	32	[31]	SELF     	2 1 13k	; "RebuildServerList"
+	33	[31]	CALL     	2 2 1	; 1 in 0 out
+	34	[32]	SELF     	2 1 14k	; "ApplyDefaultSelection"
+	35	[32]	CALL     	2 2 1	; 1 in 0 out
+	36	[34]	GETFIELD 	2 1 1	; "DirScheduler"
+	37	[35]	GETTABUP 	3 0 3	; _ENV "_SP"
+	38	[35]	GETFIELD 	3 3 4	; "GEnv"
+	39	[35]	GETFIELD 	3 3 5	; "AuthRequired"
+	40	[35]	TEST     	3 0
+	41	[35]	JMP      	22	; to 64
+	42	[36]	GETTABUP 	3 0 3	; _ENV "_SP"
+	43	[36]	GETFIELD 	3 3 10	; "VersionUpdateManager"
+	44	[36]	GETFIELD 	3 3 15	; "Authentic"
+	45	[37]	SELF     	4 3 17k	; "RegisterHeLoginDelegate"
+	46	[37]	MOVE     	6 1
+	47	[37]	GETFIELD 	7 1 18	; "OnSdkLoginSucceeded"
+	48	[37]	CALL     	4 4 2	; 3 in 1 out
+	49	[37]	SETFIELD 	1 16 4	; "HeLoginBindID"
+	50	[38]	SELF     	4 3 20k	; "RegisterHeLogoutDelegate"
+	51	[38]	MOVE     	6 1
+	52	[38]	GETFIELD 	7 1 21	; "OnSdkLogout"
+	53	[38]	CALL     	4 4 2	; 3 in 1 out
+	54	[38]	SETFIELD 	1 19 4	; "HeLogoutBindID"
+	55	[39]	GETTABUP 	4 0 3	; _ENV "_SP"
+	56	[39]	GETFIELD 	4 4 10	; "VersionUpdateManager"
+	57	[39]	SELF     	4 4 22k	; "IsOnHeLogin"
+	58	[39]	CALL     	4 2 2	; 1 in 1 out
+	59	[39]	TEST     	4 0
+	60	[39]	JMP      	5	; to 66
+	61	[40]	SELF     	4 1 18k	; "OnSdkLoginSucceeded"
+	62	[40]	CALL     	4 2 1	; 1 in 0 out
+	63	[41]	JMP      	2	; to 66
+	64	[43]	SELF     	3 2 23k	; "StartRefresh"
+	65	[43]	CALL     	3 2 1	; 1 in 0 out
+	66	[45]	RETURN0  	
+constants (24) for 00000269e6fb85c0:
+	0	S	"owner"
+	1	S	"DirScheduler"
+	2	S	"Init"
+	3	S	"_SP"
+	4	S	"GEnv"
+	5	S	"AuthRequired"
+	6	S	"ParentSubModule"
+	7	S	"MainModule"
+	8	S	"UnauthUid"
+	9	S	"InputId"
+	10	S	"VersionUpdateManager"
+	11	S	"RegionLatencyProbe"
+	12	S	"StartHttpProbe"
+	13	S	"RebuildServerList"
+	14	S	"ApplyDefaultSelection"
+	15	S	"Authentic"
+	16	S	"HeLoginBindID"
+	17	S	"RegisterHeLoginDelegate"
+	18	S	"OnSdkLoginSucceeded"
+	19	S	"HeLogoutBindID"
+	20	S	"RegisterHeLogoutDelegate"
+	21	S	"OnSdkLogout"
+	22	S	"IsOnHeLogin"
+	23	S	"StartRefresh"
+locals (5) for 00000269e6fb85c0:
+	0	self	1	67
+	1	owner	2	67
+	2	mainModule	15	22
+	3	scheduler	37	67
+	4	authentic	45	63
+upvalues (1) for 00000269e6fb85c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:47,50> (7 instructions at 00000269e6fb9160)
+1 param, 3 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[48]	GETFIELD 	1 0 0	; "owner"
+	2	[48]	SETFIELD 	1 1 2k	; "bServerListRetryPending" false
+	3	[49]	GETFIELD 	1 0 0	; "owner"
+	4	[49]	GETFIELD 	1 1 3	; "DirScheduler"
+	5	[49]	SELF     	1 1 4k	; "UnInit"
+	6	[49]	CALL     	1 2 1	; 1 in 0 out
+	7	[50]	RETURN0  	
+constants (5) for 00000269e6fb9160:
+	0	S	"owner"
+	1	S	"bServerListRetryPending"
+	2	B	false
+	3	S	"DirScheduler"
+	4	S	"UnInit"
+locals (1) for 00000269e6fb9160:
+	0	self	1	8
+upvalues (0) for 00000269e6fb9160:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:53,64> (19 instructions at 00000269e6fb9a00)
+1 param, 6 slots, 1 upvalue, 3 locals, 9 constants, 0 functions
+	1	[54]	GETFIELD 	1 0 0	; "owner"
+	2	[55]	GETTABUP 	2 0 1	; _ENV "_SP"
+	3	[55]	GETFIELD 	2 2 2	; "VersionUpdateManager"
+	4	[55]	GETFIELD 	2 2 3	; "Authentic"
+	5	[56]	GETFIELD 	3 1 4	; "HeLoginBindID"
+	6	[56]	EQK      	3 5 1	; nil
+	7	[56]	JMP      	4	; to 12
+	8	[57]	SELF     	3 2 6k	; "UnRegisterHeLoginDelegate"
+	9	[57]	GETFIELD 	5 1 4	; "HeLoginBindID"
+	10	[57]	CALL     	3 3 1	; 2 in 0 out
+	11	[58]	SETFIELD 	1 4 5k	; "HeLoginBindID" nil
+	12	[60]	GETFIELD 	3 1 7	; "HeLogoutBindID"
+	13	[60]	EQK      	3 5 1	; nil
+	14	[60]	JMP      	4	; to 19
+	15	[61]	SELF     	3 2 8k	; "UnRegisterHeLogoutDelegate"
+	16	[61]	GETFIELD 	5 1 7	; "HeLogoutBindID"
+	17	[61]	CALL     	3 3 1	; 2 in 0 out
+	18	[62]	SETFIELD 	1 7 5k	; "HeLogoutBindID" nil
+	19	[64]	RETURN0  	
+constants (9) for 00000269e6fb9a00:
+	0	S	"owner"
+	1	S	"_SP"
+	2	S	"VersionUpdateManager"
+	3	S	"Authentic"
+	4	S	"HeLoginBindID"
+	5	N	nil
+	6	S	"UnRegisterHeLoginDelegate"
+	7	S	"HeLogoutBindID"
+	8	S	"UnRegisterHeLogoutDelegate"
+locals (3) for 00000269e6fb9a00:
+	0	self	1	20
+	1	owner	2	20
+	2	authentic	5	20
+upvalues (1) for 00000269e6fb9a00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:66,80> (35 instructions at 00000269e6fb9b30)
+2 params, 7 slots, 1 upvalue, 5 locals, 16 constants, 0 functions
+	1	[67]	GETFIELD 	2 0 0	; "owner"
+	2	[68]	GETTABUP 	3 0 1	; _ENV "_SP"
+	3	[68]	GETFIELD 	3 3 2	; "VersionUpdateManager"
+	4	[70]	GETTABUP 	4 0 1	; _ENV "_SP"
+	5	[70]	GETFIELD 	4 4 3	; "GEnv"
+	6	[70]	GETFIELD 	4 4 4	; "AuthRequired"
+	7	[70]	TEST     	4 1
+	8	[70]	JMP      	1	; to 10
+	9	[70]	RETURN0  	
+	10	[71]	GETFIELD 	4 3 5	; "RegionLatencyProbe"
+	11	[71]	SELF     	4 4 6k	; "Tick"
+	12	[71]	MOVE     	6 1
+	13	[71]	CALL     	4 3 1	; 2 in 0 out
+	14	[72]	SELF     	4 3 7k	; "GetServerSelectionData"
+	15	[72]	CALL     	4 2 2	; 1 in 1 out
+	16	[73]	GETFIELD 	5 4 8	; "latencyRevision"
+	17	[73]	GETFIELD 	6 2 9	; "LastLatencyRevision"
+	18	[73]	EQ       	5 6 1
+	19	[73]	JMP      	15	; to 35
+	20	[74]	SELF     	5 2 10k	; "RebuildServerList"
+	21	[74]	CALL     	5 2 1	; 1 in 0 out
+	22	[75]	SELF     	5 2 11k	; "IsConnectionActive"
+	23	[75]	CALL     	5 2 2	; 1 in 1 out
+	24	[75]	TEST     	5 1
+	25	[75]	JMP      	7	; to 33
+	26	[75]	GETFIELD 	5 2 12	; "DirScheduler"
+	27	[75]	SELF     	5 5 13k	; "IsLoginPending"
+	28	[75]	CALL     	5 2 2	; 1 in 1 out
+	29	[75]	TEST     	5 1
+	30	[75]	JMP      	2	; to 33
+	31	[76]	SELF     	5 2 14k	; "RestoreSelection"
+	32	[76]	CALL     	5 2 1	; 1 in 0 out
+	33	[78]	SELF     	5 2 15k	; "BroadcastServerList"
+	34	[78]	CALL     	5 2 1	; 1 in 0 out
+	35	[80]	RETURN0  	
+constants (16) for 00000269e6fb9b30:
+	0	S	"owner"
+	1	S	"_SP"
+	2	S	"VersionUpdateManager"
+	3	S	"GEnv"
+	4	S	"AuthRequired"
+	5	S	"RegionLatencyProbe"
+	6	S	"Tick"
+	7	S	"GetServerSelectionData"
+	8	S	"latencyRevision"
+	9	S	"LastLatencyRevision"
+	10	S	"RebuildServerList"
+	11	S	"IsConnectionActive"
+	12	S	"DirScheduler"
+	13	S	"IsLoginPending"
+	14	S	"RestoreSelection"
+	15	S	"BroadcastServerList"
+locals (5) for 00000269e6fb9b30:
+	0	self	1	36
+	1	delta	1	36
+	2	owner	2	36
+	3	manager	4	36
+	4	data	16	36
+upvalues (1) for 00000269e6fb9b30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:84,86> (4 instructions at 00000269e6fb9c60)
+1 param, 4 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[85]	SELF     	1 0 0k	; "OnAccountReady"
+	2	[85]	LOADTRUE 	3
+	3	[85]	CALL     	1 3 1	; 2 in 0 out
+	4	[86]	RETURN0  	
+constants (1) for 00000269e6fb9c60:
+	0	S	"OnAccountReady"
+locals (1) for 00000269e6fb9c60:
+	0	self	1	5
+upvalues (0) for 00000269e6fb9c60:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:89,110> (43 instructions at 00000269e6fbd0f0)
+2 params, 6 slots, 1 upvalue, 4 locals, 26 constants, 0 functions
+	1	[90]	GETFIELD 	2 0 0	; "owner"
+	2	[91]	GETFIELD 	3 2 1	; "DirScheduler"
+	3	[91]	SELF     	3 3 2k	; "StopRefresh"
+	4	[91]	CALL     	3 2 1	; 1 in 0 out
+	5	[92]	SETFIELD 	2 3 4k	; "bServerListRetryPending" false
+	6	[93]	GETFIELD 	3 2 5	; "Selection"
+	7	[93]	SELF     	3 3 6k	; "ClearTarget"
+	8	[93]	CALL     	3 2 1	; 1 in 0 out
+	9	[94]	GETFIELD 	3 2 5	; "Selection"
+	10	[94]	SELF     	3 3 7k	; "ClearPlayerChoice"
+	11	[94]	CALL     	3 2 1	; 1 in 0 out
+	12	[95]	SETFIELD 	2 8 9k	; "SelectedWorldId" nil
+	13	[96]	SETFIELD 	2 10 9k	; "selectedIndex" nil
+	14	[97]	SETFIELD 	2 11 12k	; "bSelectedByDefault" true
+	15	[98]	SETFIELD 	2 13 9k	; "LastDirRegion" nil
+	16	[99]	GETTABUP 	3 0 14	; _ENV "_SP"
+	17	[99]	GETFIELD 	3 3 15	; "VersionUpdateManager"
+	18	[99]	SELF     	3 3 16k	; "GetServerSelectionData"
+	19	[99]	CALL     	3 2 2	; 1 in 1 out
+	20	[100]	SELF     	4 3 17k	; "ResetDirStates"
+	21	[100]	CALL     	4 2 1	; 1 in 0 out
+	22	[101]	GETTABUP 	4 0 14	; _ENV "_SP"
+	23	[101]	GETFIELD 	4 4 18	; "GEnv"
+	24	[101]	GETFIELD 	4 4 19	; "AuthRequired"
+	25	[101]	TEST     	4 0
+	26	[101]	JMP      	5	; to 32
+	27	[102]	GETTABUP 	4 0 14	; _ENV "_SP"
+	28	[102]	GETFIELD 	4 4 15	; "VersionUpdateManager"
+	29	[102]	GETFIELD 	4 4 20	; "RegionLatencyProbe"
+	30	[102]	SELF     	4 4 21k	; "StartHttpProbe"
+	31	[102]	CALL     	4 2 1	; 1 in 0 out
+	32	[104]	SELF     	4 2 22k	; "RebuildServerList"
+	33	[104]	CALL     	4 2 1	; 1 in 0 out
+	34	[105]	SELF     	4 2 23k	; "ApplyDefaultSelection"
+	35	[105]	CALL     	4 2 1	; 1 in 0 out
+	36	[106]	SELF     	4 2 24k	; "BroadcastServerList"
+	37	[106]	CALL     	4 2 1	; 1 in 0 out
+	38	[107]	TEST     	1 0
+	39	[107]	JMP      	3	; to 43
+	40	[108]	GETFIELD 	4 2 1	; "DirScheduler"
+	41	[108]	SELF     	4 4 25k	; "StartRefresh"
+	42	[108]	CALL     	4 2 1	; 1 in 0 out
+	43	[110]	RETURN0  	
+constants (26) for 00000269e6fbd0f0:
+	0	S	"owner"
+	1	S	"DirScheduler"
+	2	S	"StopRefresh"
+	3	S	"bServerListRetryPending"
+	4	B	false
+	5	S	"Selection"
+	6	S	"ClearTarget"
+	7	S	"ClearPlayerChoice"
+	8	S	"SelectedWorldId"
+	9	N	nil
+	10	S	"selectedIndex"
+	11	S	"bSelectedByDefault"
+	12	B	true
+	13	S	"LastDirRegion"
+	14	S	"_SP"
+	15	S	"VersionUpdateManager"
+	16	S	"GetServerSelectionData"
+	17	S	"ResetDirStates"
+	18	S	"GEnv"
+	19	S	"AuthRequired"
+	20	S	"RegionLatencyProbe"
+	21	S	"StartHttpProbe"
+	22	S	"RebuildServerList"
+	23	S	"ApplyDefaultSelection"
+	24	S	"BroadcastServerList"
+	25	S	"StartRefresh"
+locals (4) for 00000269e6fbd0f0:
+	0	self	1	44
+	1	startRefresh	1	44
+	2	owner	2	44
+	3	data	20	44
+upvalues (1) for 00000269e6fbd0f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:112,124> (25 instructions at 00000269e6fbd3f0)
+1 param, 4 slots, 1 upvalue, 2 locals, 19 constants, 0 functions
+	1	[113]	GETFIELD 	1 0 0	; "owner"
+	2	[114]	GETFIELD 	2 1 1	; "DirScheduler"
+	3	[114]	SELF     	2 2 2k	; "StopRefresh"
+	4	[114]	CALL     	2 2 1	; 1 in 0 out
+	5	[115]	SETFIELD 	1 3 4k	; "bServerListRetryPending" false
+	6	[116]	GETFIELD 	2 1 5	; "Selection"
+	7	[116]	SELF     	2 2 6k	; "ClearTarget"
+	8	[116]	CALL     	2 2 1	; 1 in 0 out
+	9	[117]	GETFIELD 	2 1 5	; "Selection"
+	10	[117]	SELF     	2 2 7k	; "ClearPlayerChoice"
+	11	[117]	CALL     	2 2 1	; 1 in 0 out
+	12	[118]	SETFIELD 	1 8 9k	; "SelectedWorldId" nil
+	13	[119]	SETFIELD 	1 10 9k	; "selectedIndex" nil
+	14	[120]	SETFIELD 	1 11 12k	; "bSelectedByDefault" true
+	15	[121]	GETTABUP 	2 0 13	; _ENV "_SP"
+	16	[121]	GETFIELD 	2 2 14	; "VersionUpdateManager"
+	17	[121]	SELF     	2 2 15k	; "GetServerSelectionData"
+	18	[121]	CALL     	2 2 2	; 1 in 1 out
+	19	[121]	SELF     	2 2 16k	; "ResetDirStates"
+	20	[121]	CALL     	2 2 1	; 1 in 0 out
+	21	[122]	SELF     	2 1 17k	; "RebuildServerList"
+	22	[122]	CALL     	2 2 1	; 1 in 0 out
+	23	[123]	SELF     	2 1 18k	; "BroadcastServerList"
+	24	[123]	CALL     	2 2 1	; 1 in 0 out
+	25	[124]	RETURN0  	
+constants (19) for 00000269e6fbd3f0:
+	0	S	"owner"
+	1	S	"DirScheduler"
+	2	S	"StopRefresh"
+	3	S	"bServerListRetryPending"
+	4	B	false
+	5	S	"Selection"
+	6	S	"ClearTarget"
+	7	S	"ClearPlayerChoice"
+	8	S	"SelectedWorldId"
+	9	N	nil
+	10	S	"selectedIndex"
+	11	S	"bSelectedByDefault"
+	12	B	true
+	13	S	"_SP"
+	14	S	"VersionUpdateManager"
+	15	S	"GetServerSelectionData"
+	16	S	"ResetDirStates"
+	17	S	"RebuildServerList"
+	18	S	"BroadcastServerList"
+locals (2) for 00000269e6fbd3f0:
+	0	self	1	26
+	1	owner	2	26
+upvalues (1) for 00000269e6fbd3f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:130,149> (76 instructions at 00000269e6fbd630)
+1 param, 9 slots, 1 upvalue, 8 locals, 23 constants, 0 functions
+	1	[131]	GETFIELD 	1 0 0	; "owner"
+	2	[132]	GETTABUP 	2 0 1	; _ENV "_SP"
+	3	[132]	GETFIELD 	2 2 2	; "VersionUpdateManager"
+	4	[133]	GETTABUP 	3 0 1	; _ENV "_SP"
+	5	[133]	GETFIELD 	3 3 3	; "GEnv"
+	6	[133]	GETFIELD 	3 3 4	; "AuthRequired"
+	7	[133]	TEST     	3 1
+	8	[133]	JMP      	13	; to 22
+	9	[134]	GETFIELD 	3 2 5	; "RegionUtil"
+	10	[134]	SELF     	3 3 6k	; "GetCacheKey"
+	11	[134]	LOADK    	5 7	; "internal"
+	12	[134]	CALL     	3 3 2	; 2 in 1 out
+	13	[135]	TEST     	3 0
+	14	[135]	JMP      	5	; to 20
+	15	[135]	LOADK    	4 8	; "lastConnectedServer:unauth:"
+	16	[135]	MOVE     	5 3
+	17	[135]	CONCAT   	4 2
+	18	[135]	TEST     	4 1
+	19	[135]	JMP      	1	; to 21
+	20	[135]	LOADNIL  	4 0	; 1 out
+	21	[135]	RETURN1  	4
+	22	[137]	LOADNIL  	3 1	; 2 out
+	23	[138]	GETTABUP 	5 0 1	; _ENV "_SP"
+	24	[138]	GETFIELD 	5 5 3	; "GEnv"
+	25	[138]	GETFIELD 	5 5 4	; "AuthRequired"
+	26	[138]	TEST     	5 0
+	27	[138]	JMP      	5	; to 33
+	28	[139]	SELF     	5 2 9k	; "GetUserId"
+	29	[139]	CALL     	5 2 2	; 1 in 1 out
+	30	[139]	LOADK    	4 10	; "sdk:"
+	31	[139]	MOVE     	3 5
+	32	[139]	JMP      	13	; to 46
+	33	[141]	GETFIELD 	5 1 11	; "ParentSubModule"
+	34	[141]	TEST     	5 0
+	35	[141]	JMP      	2	; to 38
+	36	[141]	GETFIELD 	5 1 11	; "ParentSubModule"
+	37	[141]	GETFIELD 	5 5 12	; "MainModule"
+	38	[142]	GETFIELD 	6 1 13	; "UnauthUid"
+	39	[142]	TEST     	6 1
+	40	[142]	JMP      	3	; to 44
+	41	[142]	TESTSET  	6 5 0
+	42	[142]	JMP      	1	; to 44
+	43	[142]	GETFIELD 	6 5 14	; "InputId"
+	44	[142]	LOADK    	4 15	; "unauth:"
+	45	[142]	MOVE     	3 6
+	46	[144]	GETTABUP 	5 0 16	; _ENV "type"
+	47	[144]	MOVE     	6 3
+	48	[144]	CALL     	5 2 2	; 1 in 1 out
+	49	[144]	EQK      	5 17 1	; "string"
+	50	[144]	JMP      	5	; to 56
+	51	[144]	GETTABUP 	5 0 16	; _ENV "type"
+	52	[144]	MOVE     	6 3
+	53	[144]	CALL     	5 2 2	; 1 in 1 out
+	54	[144]	EQK      	5 18 0	; "number"
+	55	[144]	JMP      	2	; to 58
+	56	[144]	EQK      	3 19 0	; ""
+	57	[144]	JMP      	2	; to 60
+	58	[145]	LOADNIL  	5 0	; 1 out
+	59	[145]	RETURN1  	5
+	60	[147]	GETFIELD 	5 2 5	; "RegionUtil"
+	61	[147]	SELF     	5 5 6k	; "GetCacheKey"
+	62	[147]	GETTABUP 	7 0 20	; _ENV "tostring"
+	63	[147]	MOVE     	8 3
+	64	[147]	CALL     	7 2 0	; 1 in all out
+	65	[147]	CALL     	5 0 2	; all in 1 out
+	66	[148]	EQK      	5 21 1	; nil
+	67	[148]	JMP      	6	; to 74
+	68	[148]	LOADK    	6 22	; "lastLoginServer:"
+	69	[148]	MOVE     	7 4
+	70	[148]	MOVE     	8 5
+	71	[148]	CONCAT   	6 3
+	72	[148]	TEST     	6 1
+	73	[148]	JMP      	1	; to 75
+	74	[148]	LOADNIL  	6 0	; 1 out
+	75	[148]	RETURN1  	6
+	76	[149]	RETURN0  	
+constants (23) for 00000269e6fbd630:
+	0	S	"owner"
+	1	S	"_SP"
+	2	S	"VersionUpdateManager"
+	3	S	"GEnv"
+	4	S	"AuthRequired"
+	5	S	"RegionUtil"
+	6	S	"GetCacheKey"
+	7	S	"internal"
+	8	S	"lastConnectedServer:unauth:"
+	9	S	"GetUserId"
+	10	S	"sdk:"
+	11	S	"ParentSubModule"
+	12	S	"MainModule"
+	13	S	"UnauthUid"
+	14	S	"InputId"
+	15	S	"unauth:"
+	16	S	"type"
+	17	S	"string"
+	18	S	"number"
+	19	S	""
+	20	S	"tostring"
+	21	N	nil
+	22	S	"lastLoginServer:"
+locals (8) for 00000269e6fbd630:
+	0	self	1	77
+	1	owner	2	77
+	2	manager	4	77
+	3	key	13	22
+	4	uid	23	77
+	5	kind	23	77
+	6	mainModule	38	46
+	7	accountKey	66	77
+upvalues (1) for 00000269e6fbd630:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:152,166> (64 instructions at 00000269e6fbf0b0)
+2 params, 13 slots, 3 upvalues, 6 locals, 20 constants, 0 functions
+	1	[153]	SELF     	2 0 0k	; "GetHistoryCacheKey"
+	2	[153]	CALL     	2 2 2	; 1 in 1 out
+	3	[154]	GETTABUP 	3 0 1	; _ENV "type"
+	4	[154]	MOVE     	4 1
+	5	[154]	CALL     	3 2 2	; 1 in 1 out
+	6	[154]	EQK      	3 2 0	; "table"
+	7	[154]	JMP      	5	; to 13
+	8	[154]	GETUPVAL 	3 1	; NormalizeId
+	9	[154]	GETFIELD 	4 1 3	; "world_id"
+	10	[154]	CALL     	3 2 2	; 1 in 1 out
+	11	[154]	TEST     	3 1
+	12	[154]	JMP      	1	; to 14
+	13	[154]	LOADNIL  	3 0	; 1 out
+	14	[155]	EQK      	2 4 1	; nil
+	15	[155]	JMP      	4	; to 20
+	16	[155]	EQK      	3 4 1	; nil
+	17	[155]	JMP      	2	; to 20
+	18	[155]	EQK      	3 5 0	; "-1"
+	19	[155]	JMP      	7	; to 27
+	20	[156]	GETTABUP 	4 0 6	; _ENV "_SP"
+	21	[156]	GETFIELD 	4 4 7	; "Logger"
+	22	[156]	GETFIELD 	4 4 8	; "LogWarn"
+	23	[156]	LOADK    	5 9	; "[ServerSelection] cannot save last server without account/valid world_id"
+	24	[156]	CALL     	4 2 1	; 1 in 0 out
+	25	[157]	LOADFALSE	4
+	26	[157]	RETURN1  	4
+	27	[159]	GETTABUP 	4 0 6	; _ENV "_SP"
+	28	[159]	GETFIELD 	4 4 10	; "LocalCacheManager"
+	29	[160]	NEWTABLE 	5 3 0	; 0
+	30	[160]	EXTRAARG 	0
+	31	[160]	SETFIELD 	5 3 3	; "world_id"
+	32	[160]	GETTABUP 	6 0 1	; _ENV "type"
+	33	[160]	GETFIELD 	7 1 11	; "name"
+	34	[160]	CALL     	6 2 2	; 1 in 1 out
+	35	[160]	EQK      	6 12 0	; "string"
+	36	[160]	JMP      	3	; to 40
+	37	[160]	GETFIELD 	6 1 11	; "name"
+	38	[160]	TEST     	6 1
+	39	[160]	JMP      	1	; to 41
+	40	[160]	LOADK    	6 13	; ""
+	41	[160]	SETFIELD 	5 11 6	; "name"
+	42	[160]	GETFIELD 	6 1 14	; "region"
+	43	[160]	SETFIELD 	5 14 6	; "region"
+	44	[161]	SELF     	6 4 15k	; "SaveCommonSetting"
+	45	[161]	LOADI    	8 1
+	46	[161]	GETFIELD 	9 4 16	; "SystemType"
+	47	[161]	GETFIELD 	9 9 17	; "Login"
+	48	[161]	MOVE     	10 2
+	49	[161]	GETTABUP 	11 2 18	; json "encode"
+	50	[161]	MOVE     	12 5
+	51	[161]	CALL     	11 2 0	; 1 in all out
+	52	[161]	CALL     	6 0 2	; all in 1 out
+	53	[161]	TEST     	6 1
+	54	[161]	JMP      	7	; to 62
+	55	[162]	GETTABUP 	6 0 6	; _ENV "_SP"
+	56	[162]	GETFIELD 	6 6 7	; "Logger"
+	57	[162]	GETFIELD 	6 6 8	; "LogWarn"
+	58	[162]	LOADK    	7 19	; "[ServerSelection] failed to save account-specific last server"
+	59	[162]	CALL     	6 2 1	; 1 in 0 out
+	60	[163]	LOADFALSE	6
+	61	[163]	RETURN1  	6
+	62	[165]	LOADTRUE 	6
+	63	[165]	RETURN1  	6
+	64	[166]	RETURN0  	
+constants (20) for 00000269e6fbf0b0:
+	0	S	"GetHistoryCacheKey"
+	1	S	"type"
+	2	S	"table"
+	3	S	"world_id"
+	4	N	nil
+	5	S	"-1"
+	6	S	"_SP"
+	7	S	"Logger"
+	8	S	"LogWarn"
+	9	S	"[ServerSelection] cannot save last server without account/valid world_id"
+	10	S	"LocalCacheManager"
+	11	S	"name"
+	12	S	"string"
+	13	S	""
+	14	S	"region"
+	15	S	"SaveCommonSetting"
+	16	S	"SystemType"
+	17	S	"Login"
+	18	S	"encode"
+	19	S	"[ServerSelection] failed to save account-specific last server"
+locals (6) for 00000269e6fbf0b0:
+	0	self	1	65
+	1	serverInfo	1	65
+	2	key	3	65
+	3	worldId	14	65
+	4	cache	29	65
+	5	info	44	65
+upvalues (3) for 00000269e6fbf0b0:
+	0	_ENV	0	0
+	1	NormalizeId	1	2
+	2	json	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:169,192> (98 instructions at 00000269e6fbf140)
+1 param, 10 slots, 3 upvalues, 7 locals, 25 constants, 0 functions
+	1	[170]	SELF     	1 0 0k	; "GetHistoryCacheKey"
+	2	[170]	CALL     	1 2 2	; 1 in 1 out
+	3	[171]	EQK      	1 1 0	; nil
+	4	[171]	JMP      	2	; to 7
+	5	[172]	LOADNIL  	2 0	; 1 out
+	6	[172]	RETURN1  	2
+	7	[174]	GETTABUP 	2 0 2	; _ENV "_SP"
+	8	[174]	GETFIELD 	2 2 3	; "LocalCacheManager"
+	9	[175]	SELF     	3 2 4k	; "GetLCCommonSetting"
+	10	[175]	LOADI    	5 1
+	11	[175]	GETFIELD 	6 2 5	; "SystemType"
+	12	[175]	GETFIELD 	6 6 6	; "Login"
+	13	[175]	MOVE     	7 1
+	14	[175]	CALL     	3 5 2	; 4 in 1 out
+	15	[176]	EQK      	3 1 1	; nil
+	16	[176]	JMP      	2	; to 19
+	17	[176]	EQK      	3 7 0	; ""
+	18	[176]	JMP      	2	; to 21
+	19	[177]	LOADNIL  	4 0	; 1 out
+	20	[177]	RETURN1  	4
+	21	[179]	GETTABUP 	4 0 8	; _ENV "type"
+	22	[179]	MOVE     	5 3
+	23	[179]	CALL     	4 2 2	; 1 in 1 out
+	24	[179]	EQK      	4 9 0	; "string"
+	25	[179]	JMP      	5	; to 31
+	26	[179]	GETTABUP 	4 1 10	; json "decode"
+	27	[179]	MOVE     	5 3
+	28	[179]	CALL     	4 2 2	; 1 in 1 out
+	29	[179]	TEST     	4 1
+	30	[179]	JMP      	1	; to 32
+	31	[179]	LOADNIL  	4 0	; 1 out
+	32	[180]	GETTABUP 	5 0 8	; _ENV "type"
+	33	[180]	MOVE     	6 4
+	34	[180]	CALL     	5 2 2	; 1 in 1 out
+	35	[180]	EQK      	5 11 0	; "table"
+	36	[180]	JMP      	5	; to 42
+	37	[180]	GETUPVAL 	5 2	; NormalizeId
+	38	[180]	GETFIELD 	6 4 12	; "world_id"
+	39	[180]	CALL     	5 2 2	; 1 in 1 out
+	40	[180]	TEST     	5 1
+	41	[180]	JMP      	1	; to 43
+	42	[180]	LOADNIL  	5 0	; 1 out
+	43	[181]	EQK      	5 1 1	; nil
+	44	[181]	JMP      	2	; to 47
+	45	[181]	EQK      	5 13 0	; "-1"
+	46	[181]	JMP      	7	; to 54
+	47	[182]	GETTABUP 	6 0 2	; _ENV "_SP"
+	48	[182]	GETFIELD 	6 6 14	; "Logger"
+	49	[182]	GETFIELD 	6 6 15	; "LogWarn"
+	50	[182]	LOADK    	7 16	; "[ServerSelection] invalid account-specific last server cache"
+	51	[182]	CALL     	6 2 1	; 1 in 0 out
+	52	[183]	LOADNIL  	6 0	; 1 out
+	53	[183]	RETURN1  	6
+	54	[185]	LOADNIL  	6 0	; 1 out
+	55	[186]	GETTABUP 	7 0 2	; _ENV "_SP"
+	56	[186]	GETFIELD 	7 7 17	; "GEnv"
+	57	[186]	GETFIELD 	7 7 18	; "AuthRequired"
+	58	[186]	TEST     	7 0
+	59	[186]	JMP      	12	; to 72
+	60	[187]	GETTABUP 	7 0 2	; _ENV "_SP"
+	61	[187]	GETFIELD 	7 7 19	; "VersionUpdateManager"
+	62	[187]	SELF     	7 7 20k	; "GetServerSelectionData"
+	63	[187]	CALL     	7 2 2	; 1 in 1 out
+	64	[187]	SELF     	7 7 21k	; "GetEntry"
+	65	[187]	MOVE     	9 5
+	66	[187]	CALL     	7 3 2	; 2 in 1 out
+	67	[187]	MOVE     	6 7
+	68	[188]	EQK      	6 1 0	; nil
+	69	[188]	JMP      	2	; to 72
+	70	[188]	LOADNIL  	7 0	; 1 out
+	71	[188]	RETURN1  	7
+	72	[190]	NEWTABLE 	7 3 0	; 0
+	73	[190]	EXTRAARG 	0
+	74	[190]	SETFIELD 	7 12 5	; "world_id"
+	75	[190]	TEST     	6 0
+	76	[190]	JMP      	3	; to 80
+	77	[190]	GETFIELD 	8 6 23	; "displayName"
+	78	[190]	TEST     	8 1
+	79	[190]	JMP      	9	; to 89
+	80	[190]	GETTABUP 	8 0 8	; _ENV "type"
+	81	[190]	GETFIELD 	9 4 22	; "name"
+	82	[190]	CALL     	8 2 2	; 1 in 1 out
+	83	[190]	EQK      	8 9 0	; "string"
+	84	[190]	JMP      	3	; to 88
+	85	[190]	GETFIELD 	8 4 22	; "name"
+	86	[190]	TEST     	8 1
+	87	[190]	JMP      	1	; to 89
+	88	[190]	LOADK    	8 7	; ""
+	89	[190]	SETFIELD 	7 22 8	; "name"
+	90	[191]	TEST     	6 0
+	91	[191]	JMP      	3	; to 95
+	92	[191]	GETFIELD 	8 6 24	; "region"
+	93	[191]	TEST     	8 1
+	94	[191]	JMP      	1	; to 96
+	95	[191]	GETFIELD 	8 4 24	; "region"
+	96	[191]	SETFIELD 	7 24 8	; "region"
+	97	[191]	RETURN1  	7
+	98	[192]	RETURN0  	
+constants (25) for 00000269e6fbf140:
+	0	S	"GetHistoryCacheKey"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"LocalCacheManager"
+	4	S	"GetLCCommonSetting"
+	5	S	"SystemType"
+	6	S	"Login"
+	7	S	""
+	8	S	"type"
+	9	S	"string"
+	10	S	"decode"
+	11	S	"table"
+	12	S	"world_id"
+	13	S	"-1"
+	14	S	"Logger"
+	15	S	"LogWarn"
+	16	S	"[ServerSelection] invalid account-specific last server cache"
+	17	S	"GEnv"
+	18	S	"AuthRequired"
+	19	S	"VersionUpdateManager"
+	20	S	"GetServerSelectionData"
+	21	S	"GetEntry"
+	22	S	"name"
+	23	S	"displayName"
+	24	S	"region"
+locals (7) for 00000269e6fbf140:
+	0	self	1	99
+	1	key	3	99
+	2	cache	9	99
+	3	raw	15	99
+	4	info	32	99
+	5	worldId	43	99
+	6	entry	55	99
+upvalues (3) for 00000269e6fbf140:
+	0	_ENV	0	0
+	1	json	1	3
+	2	NormalizeId	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:195,214> (67 instructions at 00000269e6fbf1d0)
+1 param, 10 slots, 1 upvalue, 6 locals, 23 constants, 0 functions
+	1	[196]	SELF     	1 0 0k	; "GetLocalLastLoginServerInfo"
+	2	[196]	CALL     	1 2 2	; 1 in 1 out
+	3	[198]	GETTABUP 	2 0 1	; _ENV "_SP"
+	4	[198]	GETFIELD 	2 2 2	; "GEnv"
+	5	[198]	GETFIELD 	2 2 3	; "AuthRequired"
+	6	[198]	TEST     	2 1
+	7	[198]	JMP      	1	; to 9
+	8	[198]	RETURN1  	1
+	9	[199]	GETTABUP 	2 0 1	; _ENV "_SP"
+	10	[199]	GETFIELD 	2 2 4	; "VersionUpdateManager"
+	11	[199]	SELF     	2 2 5k	; "GetServerSelectionData"
+	12	[199]	CALL     	2 2 2	; 1 in 1 out
+	13	[201]	SELF     	3 2 6k	; "GetRecentRoleServers"
+	14	[201]	TESTSET  	5 1 0
+	15	[201]	JMP      	1	; to 17
+	16	[201]	GETFIELD 	5 1 7	; "world_id"
+	17	[201]	CALL     	3 3 2	; 2 in 1 out
+	18	[202]	GETTABUP 	4 0 8	; _ENV "type"
+	19	[202]	MOVE     	5 3
+	20	[202]	CALL     	4 2 2	; 1 in 1 out
+	21	[202]	EQK      	4 9 1	; "table"
+	22	[202]	JMP      	10	; to 33
+	23	[203]	GETTABUP 	4 0 1	; _ENV "_SP"
+	24	[203]	GETFIELD 	4 4 10	; "Logger"
+	25	[203]	GETFIELD 	4 4 11	; "LogWarn"
+	26	[203]	LOADK    	5 12	; "[ServerSelection] GetRecentRoleServers returned invalid list: "
+	27	[203]	GETTABUP 	6 0 8	; _ENV "type"
+	28	[203]	MOVE     	7 3
+	29	[203]	CALL     	6 2 2	; 1 in 1 out
+	30	[203]	CONCAT   	5 2
+	31	[203]	CALL     	4 2 1	; 1 in 0 out
+	32	[204]	RETURN1  	1
+	33	[206]	GETI     	4 3 1
+	34	[207]	EQK      	4 13 0	; nil
+	35	[207]	JMP      	1	; to 37
+	36	[207]	RETURN1  	1
+	37	[208]	SELF     	5 2 14k	; "GetEntry"
+	38	[208]	GETFIELD 	7 4 15	; "serverId"
+	39	[208]	CALL     	5 3 2	; 2 in 1 out
+	40	[209]	EQK      	5 13 0	; nil
+	41	[209]	JMP      	10	; to 52
+	42	[210]	GETTABUP 	6 0 1	; _ENV "_SP"
+	43	[210]	GETFIELD 	6 6 10	; "Logger"
+	44	[210]	GETFIELD 	6 6 11	; "LogWarn"
+	45	[210]	LOADK    	7 16	; "[ServerSelection] recent role server missing from catalog: "
+	46	[210]	GETTABUP 	8 0 17	; _ENV "tostring"
+	47	[210]	GETFIELD 	9 4 15	; "serverId"
+	48	[210]	CALL     	8 2 2	; 1 in 1 out
+	49	[210]	CONCAT   	7 2
+	50	[210]	CALL     	6 2 1	; 1 in 0 out
+	51	[211]	RETURN1  	1
+	52	[213]	NEWTABLE 	6 3 0	; 0
+	53	[213]	EXTRAARG 	0
+	54	[213]	GETFIELD 	7 4 15	; "serverId"
+	55	[213]	SETFIELD 	6 7 7	; "world_id"
+	56	[213]	GETFIELD 	7 5 19	; "displayName"
+	57	[213]	TEST     	7 1
+	58	[213]	JMP      	4	; to 63
+	59	[213]	GETFIELD 	7 4 20	; "serverName"
+	60	[213]	TEST     	7 1
+	61	[213]	JMP      	1	; to 63
+	62	[213]	LOADK    	7 21	; ""
+	63	[213]	SETFIELD 	6 18 7	; "name"
+	64	[213]	GETFIELD 	7 5 22	; "region"
+	65	[213]	SETFIELD 	6 22 7	; "region"
+	66	[213]	RETURN1  	6
+	67	[214]	RETURN0  	
+constants (23) for 00000269e6fbf1d0:
+	0	S	"GetLocalLastLoginServerInfo"
+	1	S	"_SP"
+	2	S	"GEnv"
+	3	S	"AuthRequired"
+	4	S	"VersionUpdateManager"
+	5	S	"GetServerSelectionData"
+	6	S	"GetRecentRoleServers"
+	7	S	"world_id"
+	8	S	"type"
+	9	S	"table"
+	10	S	"Logger"
+	11	S	"LogWarn"
+	12	S	"[ServerSelection] GetRecentRoleServers returned invalid list: "
+	13	N	nil
+	14	S	"GetEntry"
+	15	S	"serverId"
+	16	S	"[ServerSelection] recent role server missing from catalog: "
+	17	S	"tostring"
+	18	S	"name"
+	19	S	"displayName"
+	20	S	"serverName"
+	21	S	""
+	22	S	"region"
+locals (6) for 00000269e6fbf1d0:
+	0	self	1	68
+	1	history	3	68
+	2	data	13	68
+	3	roles	18	68
+	4	role	34	68
+	5	entry	40	68
+upvalues (1) for 00000269e6fbf1d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:219,237> (46 instructions at 00000269e6fbee70)
+3 params, 10 slots, 1 upvalue, 6 locals, 14 constants, 0 functions
+	1	[220]	GETFIELD 	3 0 0	; "owner"
+	2	[221]	EQK      	1 1 1	; nil
+	3	[221]	JMP      	5	; to 9
+	4	[221]	GETTABUP 	4 0 2	; _ENV "type"
+	5	[221]	MOVE     	5 2
+	6	[221]	CALL     	4 2 2	; 1 in 1 out
+	7	[221]	EQK      	4 3 1	; "function"
+	8	[221]	JMP      	6	; to 15
+	9	[222]	GETTABUP 	4 0 4	; _ENV "_SP"
+	10	[222]	GETFIELD 	4 4 5	; "Logger"
+	11	[222]	GETFIELD 	4 4 6	; "LogError"
+	12	[222]	LOADK    	5 7	; "[LoginProcedure] s_Login_SystemV1:RequestLastLoginServerInfo requires luaobj and function callback"
+	13	[222]	CALL     	4 2 1	; 1 in 0 out
+	14	[223]	RETURN0  	
+	15	[225]	SELF     	4 3 8k	; "GetLastLoginServerInfo"
+	16	[225]	CALL     	4 2 2	; 1 in 1 out
+	17	[226]	EQK      	4 1 0	; nil
+	18	[226]	JMP      	6	; to 25
+	19	[227]	MOVE     	5 2
+	20	[227]	MOVE     	6 1
+	21	[227]	LOADI    	7 -1
+	22	[227]	LOADNIL  	8 0	; 1 out
+	23	[227]	CALL     	5 4 1	; 3 in 0 out
+	24	[228]	RETURN0  	
+	25	[230]	GETTABUP 	5 0 9	; _ENV "tonumber"
+	26	[230]	GETFIELD 	6 4 10	; "world_id"
+	27	[230]	CALL     	5 2 2	; 1 in 1 out
+	28	[231]	EQK      	5 1 0	; nil
+	29	[231]	JMP      	11	; to 41
+	30	[232]	GETTABUP 	6 0 4	; _ENV "_SP"
+	31	[232]	GETFIELD 	6 6 5	; "Logger"
+	32	[232]	GETFIELD 	6 6 11	; "LogWarn"
+	33	[232]	LOADK    	7 12	; "[ServerSelection] non-numeric last server ID cannot be returned to UI"
+	34	[232]	CALL     	6 2 1	; 1 in 0 out
+	35	[233]	MOVE     	6 2
+	36	[233]	MOVE     	7 1
+	37	[233]	LOADI    	8 -1
+	38	[233]	LOADNIL  	9 0	; 1 out
+	39	[233]	CALL     	6 4 1	; 3 in 0 out
+	40	[234]	RETURN0  	
+	41	[236]	MOVE     	6 2
+	42	[236]	MOVE     	7 1
+	43	[236]	MOVE     	8 5
+	44	[236]	GETFIELD 	9 4 13	; "name"
+	45	[236]	CALL     	6 4 1	; 3 in 0 out
+	46	[237]	RETURN0  	
+constants (14) for 00000269e6fbee70:
+	0	S	"owner"
+	1	N	nil
+	2	S	"type"
+	3	S	"function"
+	4	S	"_SP"
+	5	S	"Logger"
+	6	S	"LogError"
+	7	S	"[LoginProcedure] s_Login_SystemV1:RequestLastLoginServerInfo requires luaobj and function callback"
+	8	S	"GetLastLoginServerInfo"
+	9	S	"tonumber"
+	10	S	"world_id"
+	11	S	"LogWarn"
+	12	S	"[ServerSelection] non-numeric last server ID cannot be returned to UI"
+	13	S	"name"
+locals (6) for 00000269e6fbee70:
+	0	self	1	47
+	1	luaobj	1	47
+	2	callback	1	47
+	3	owner	2	47
+	4	serverInfo	17	47
+	5	worldId	28	47
+upvalues (1) for 00000269e6fbee70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:241,272> (118 instructions at 00000269e6fbe9f0)
+1 param, 21 slots, 2 upvalues, 18 locals, 42 constants, 0 functions
+	1	[242]	GETFIELD 	1 0 0	; "owner"
+	2	[243]	GETTABUP 	2 0 1	; _ENV "_SP"
+	3	[243]	GETFIELD 	2 2 2	; "VersionUpdateManager"
+	4	[244]	SELF     	3 2 4k	; "GetServerSelectionData"
+	5	[244]	CALL     	3 2 2	; 1 in 1 out
+	6	[244]	GETFIELD 	3 3 5	; "latencyRevision"
+	7	[244]	SETFIELD 	1 3 3	; "LastLatencyRevision"
+	8	[245]	LOADNIL  	3 2	; 3 out
+	9	[246]	GETTABUP 	6 0 1	; _ENV "_SP"
+	10	[246]	GETFIELD 	6 6 6	; "GEnv"
+	11	[246]	GETFIELD 	6 6 7	; "AuthRequired"
+	12	[246]	TEST     	6 1
+	13	[246]	JMP      	36	; to 50
+	14	[247]	NEWTABLE 	6 0 0	; 0
+	15	[247]	EXTRAARG 	0
+	16	[247]	LOADK    	5 8	; "disabled"
+	17	[247]	MOVE     	3 6
+	18	[248]	GETTABUP 	6 0 9	; _ENV "ipairs"
+	19	[248]	SELF     	7 2 4k	; "GetServerSelectionData"
+	20	[248]	CALL     	7 2 2	; 1 in 1 out
+	21	[248]	SELF     	7 7 10k	; "GetRegions"
+	22	[248]	CALL     	7 2 0	; 1 in all out
+	23	[248]	CALL     	6 0 5	; all in 4 out
+	24	[248]	TFORPREP 	6 21	; to 46
+	25	[249]	GETTABUP 	12 0 9	; _ENV "ipairs"
+	26	[249]	GETFIELD 	13 1 11	; "DirServerLists"
+	27	[249]	TEST     	13 1
+	28	[249]	JMP      	2	; to 31
+	29	[249]	NEWTABLE 	13 0 0	; 0
+	30	[249]	EXTRAARG 	0
+	31	[249]	GETTABLE 	13 13 11
+	32	[249]	TEST     	13 1
+	33	[249]	JMP      	2	; to 36
+	34	[249]	NEWTABLE 	13 0 0	; 0
+	35	[249]	EXTRAARG 	0
+	36	[249]	CALL     	12 2 5	; 1 in 4 out
+	37	[249]	TFORPREP 	12 5	; to 43
+	38	[250]	GETTABUP 	18 0 12	; _ENV "table"
+	39	[250]	GETFIELD 	18 18 13	; "insert"
+	40	[250]	MOVE     	19 3
+	41	[250]	MOVE     	20 17
+	42	[250]	CALL     	18 3 1	; 2 in 0 out
+	43	[249]	TFORCALL 	12 2
+	44	[249]	TFORLOOP 	12 7	; to 38
+	45	[251]	CLOSE    	12
+	46	[248]	TFORCALL 	6 2
+	47	[248]	TFORLOOP 	6 23	; to 25
+	48	[252]	CLOSE    	6
+	49	[252]	JMP      	39	; to 89
+	50	[254]	GETTABUP 	6 1 14	; ServerListBuilder "Build"
+	51	[254]	SELF     	7 2 4k	; "GetServerSelectionData"
+	52	[254]	CALL     	7 2 2	; 1 in 1 out
+	53	[254]	NEWTABLE 	8 4 0	; 0
+	54	[254]	EXTRAARG 	0
+	55	[255]	GETFIELD 	9 2 16	; "RegionUtil"
+	56	[255]	SELF     	9 9 17k	; "GetUserRegion"
+	57	[255]	CALL     	9 2 2	; 1 in 1 out
+	58	[255]	SETFIELD 	8 15 9	; "currentRegion"
+	59	[256]	GETFIELD 	9 2 16	; "RegionUtil"
+	60	[256]	SELF     	9 9 19k	; "GetRawUserInfoRegion"
+	61	[256]	CALL     	9 2 2	; 1 in 1 out
+	62	[256]	SETFIELD 	8 18 9	; "accountRegion"
+	63	[257]	GETFIELD 	9 1 21	; "RecommendServerIds"
+	64	[257]	SETFIELD 	8 20 9	; "recommendServerIds"
+	65	[258]	GETFIELD 	9 2 16	; "RegionUtil"
+	66	[258]	SELF     	9 9 23k	; "IsOverseaPkg"
+	67	[258]	CALL     	9 2 2	; 1 in 1 out
+	68	[258]	SETFIELD 	8 22 9	; "isOversea"
+	69	[260]	SELF     	9 1 25k	; "IsServerSelectable"
+	70	[260]	CALL     	9 2 2	; 1 in 1 out
+	71	[260]	TEST     	9 0
+	72	[260]	JMP      	4	; to 77
+	73	[260]	SELF     	9 1 26k	; "IsWhitelistRequired"
+	74	[260]	CALL     	9 2 2	; 1 in 1 out
+	75	[260]	JMP      	2	; to 78
+	76	[260]	LFALSESKIP	9
+	77	[260]	LOADTRUE 	9
+	78	[260]	SETFIELD 	8 24 9	; "bNoRecommend"
+	79	[261]	SELF     	9 1 26k	; "IsWhitelistRequired"
+	80	[261]	CALL     	9 2 2	; 1 in 1 out
+	81	[261]	SETFIELD 	8 27 9	; "bWhitelistRequired"
+	82	[262]	SELF     	9 1 29k	; "IsWhitelistBypassed"
+	83	[262]	CALL     	9 2 2	; 1 in 1 out
+	84	[262]	SETFIELD 	8 28 9	; "bBypassWhitelist"
+	85	[254]	CALL     	6 3 4	; 2 in 3 out
+	86	[263]	MOVE     	5 8
+	87	[263]	MOVE     	4 7
+	88	[263]	MOVE     	3 6
+	89	[265]	NEWTABLE 	6 1 0	; 0
+	90	[265]	EXTRAARG 	0
+	91	[265]	SETFIELD 	6 31 3	; "server_info"
+	92	[265]	SETFIELD 	1 30 6	; "listServerInfo"
+	93	[266]	GETFIELD 	6 1 32	; "RecommendWorldId"
+	94	[266]	EQ       	6 4 0
+	95	[266]	JMP      	3	; to 99
+	96	[266]	GETFIELD 	6 1 33	; "RecommendSource"
+	97	[266]	EQ       	6 5 1
+	98	[266]	JMP      	13	; to 112
+	99	[267]	GETTABUP 	6 0 1	; _ENV "_SP"
+	100	[267]	GETFIELD 	6 6 34	; "Logger"
+	101	[267]	GETFIELD 	6 6 35	; "Log"
+	102	[267]	LOADK    	7 36	; "[ServerSelection] recommendation source="
+	103	[267]	GETTABUP 	8 0 37	; _ENV "tostring"
+	104	[267]	MOVE     	9 5
+	105	[267]	CALL     	8 2 2	; 1 in 1 out
+	106	[267]	LOADK    	9 38	; ", worldId="
+	107	[267]	GETTABUP 	10 0 37	; _ENV "tostring"
+	108	[267]	MOVE     	11 4
+	109	[267]	CALL     	10 2 2	; 1 in 1 out
+	110	[267]	CONCAT   	7 4
+	111	[267]	CALL     	6 2 1	; 1 in 0 out
+	112	[269]	SETFIELD 	1 32 4	; "RecommendWorldId"
+	113	[270]	SETFIELD 	1 33 5	; "RecommendSource"
+	114	[271]	SELF     	6 1 40k	; "FindServerIndexByWorldId"
+	115	[271]	GETFIELD 	8 1 41	; "SelectedWorldId"
+	116	[271]	CALL     	6 3 2	; 2 in 1 out
+	117	[271]	SETFIELD 	1 39 6	; "selectedIndex"
+	118	[272]	RETURN   	6 1 0	; 0 out
+constants (42) for 00000269e6fbe9f0:
+	0	S	"owner"
+	1	S	"_SP"
+	2	S	"VersionUpdateManager"
+	3	S	"LastLatencyRevision"
+	4	S	"GetServerSelectionData"
+	5	S	"latencyRevision"
+	6	S	"GEnv"
+	7	S	"AuthRequired"
+	8	S	"disabled"
+	9	S	"ipairs"
+	10	S	"GetRegions"
+	11	S	"DirServerLists"
+	12	S	"table"
+	13	S	"insert"
+	14	S	"Build"
+	15	S	"currentRegion"
+	16	S	"RegionUtil"
+	17	S	"GetUserRegion"
+	18	S	"accountRegion"
+	19	S	"GetRawUserInfoRegion"
+	20	S	"recommendServerIds"
+	21	S	"RecommendServerIds"
+	22	S	"isOversea"
+	23	S	"IsOverseaPkg"
+	24	S	"bNoRecommend"
+	25	S	"IsServerSelectable"
+	26	S	"IsWhitelistRequired"
+	27	S	"bWhitelistRequired"
+	28	S	"bBypassWhitelist"
+	29	S	"IsWhitelistBypassed"
+	30	S	"listServerInfo"
+	31	S	"server_info"
+	32	S	"RecommendWorldId"
+	33	S	"RecommendSource"
+	34	S	"Logger"
+	35	S	"Log"
+	36	S	"[ServerSelection] recommendation source="
+	37	S	"tostring"
+	38	S	", worldId="
+	39	S	"selectedIndex"
+	40	S	"FindServerIndexByWorldId"
+	41	S	"SelectedWorldId"
+locals (18) for 00000269e6fbe9f0:
+	0	self	1	119
+	1	owner	2	119
+	2	manager	4	119
+	3	list	9	119
+	4	recommendId	9	119
+	5	recommendSource	9	119
+	6	(for state)	24	48
+	7	(for state)	24	48
+	8	(for state)	24	48
+	9	(for state)	24	48
+	10	_	25	46
+	11	region	25	46
+	12	(for state)	37	45
+	13	(for state)	37	45
+	14	(for state)	37	45
+	15	(for state)	37	45
+	16	_	38	43
+	17	info	38	43
+upvalues (2) for 00000269e6fbe9f0:
+	0	_ENV	0	0
+	1	ServerListBuilder	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:274,335> (211 instructions at 00000269e6fbef00)
+2 params, 20 slots, 1 upvalue, 28 locals, 39 constants, 1 function
+	1	[275]	GETFIELD 	2 0 0	; "owner"
+	2	[276]	NEWTABLE 	3 0 0	; 0
+	3	[276]	EXTRAARG 	0
+	4	[277]	GETTABUP 	4 0 1	; _ENV "_SP"
+	5	[277]	GETFIELD 	4 4 2	; "GEnv"
+	6	[277]	GETFIELD 	4 4 3	; "AuthRequired"
+	7	[277]	TEST     	4 1
+	8	[277]	JMP      	24	; to 33
+	9	[278]	SELF     	4 2 4k	; "GetLastLoginServerInfo"
+	10	[278]	CALL     	4 2 2	; 1 in 1 out
+	11	[279]	EQK      	4 5 1	; nil
+	12	[279]	JMP      	8	; to 21
+	13	[279]	GETTABUP 	5 0 6	; _ENV "table"
+	14	[279]	GETFIELD 	5 5 7	; "insert"
+	15	[279]	MOVE     	6 3
+	16	[279]	NEWTABLE 	7 1 0	; 0
+	17	[279]	EXTRAARG 	0
+	18	[279]	GETFIELD 	8 4 9	; "world_id"
+	19	[279]	SETFIELD 	7 8 8	; "worldId"
+	20	[279]	CALL     	5 3 1	; 2 in 0 out
+	21	[280]	GETTABUP 	5 0 6	; _ENV "table"
+	22	[280]	GETFIELD 	5 5 7	; "insert"
+	23	[280]	MOVE     	6 3
+	24	[280]	NEWTABLE 	7 1 0	; 0
+	25	[280]	EXTRAARG 	0
+	26	[280]	SETFIELD 	7 10 11k	; "any" true
+	27	[280]	CALL     	5 3 1	; 2 in 0 out
+	28	[281]	SELF     	5 2 12k	; "ApplyDefaultCandidates"
+	29	[281]	MOVE     	7 3
+	30	[281]	MOVE     	8 1
+	31	[281]	TAILCALL 	5 4 0	; 3 in
+	32	[281]	RETURN   	5 0 0	; all out
+	33	[283]	SELF     	4 2 13k	; "IsServerSelectable"
+	34	[283]	CALL     	4 2 2	; 1 in 1 out
+	35	[283]	TEST     	4 1
+	36	[283]	JMP      	12	; to 49
+	37	[284]	GETTABUP 	4 0 6	; _ENV "table"
+	38	[284]	GETFIELD 	4 4 7	; "insert"
+	39	[284]	MOVE     	5 3
+	40	[284]	NEWTABLE 	6 1 0	; 0
+	41	[284]	EXTRAARG 	0
+	42	[284]	SETFIELD 	6 10 11k	; "any" true
+	43	[284]	CALL     	4 3 1	; 2 in 0 out
+	44	[285]	SELF     	4 2 12k	; "ApplyDefaultCandidates"
+	45	[285]	MOVE     	6 3
+	46	[285]	MOVE     	7 1
+	47	[285]	TAILCALL 	4 4 0	; 3 in
+	48	[285]	RETURN   	4 0 0	; all out
+	49	[287]	SELF     	4 0 14k	; "GetLocalLastLoginServerInfo"
+	50	[287]	CALL     	4 2 2	; 1 in 1 out
+	51	[288]	TEST     	4 0
+	52	[288]	JMP      	3	; to 56
+	53	[288]	GETFIELD 	5 4 9	; "world_id"
+	54	[288]	TEST     	5 1
+	55	[288]	JMP      	1	; to 57
+	56	[288]	LOADNIL  	5 0	; 1 out
+	57	[289]	GETTABUP 	6 0 1	; _ENV "_SP"
+	58	[289]	GETFIELD 	6 6 15	; "Logger"
+	59	[289]	GETFIELD 	6 6 16	; "Log"
+	60	[289]	GETTABUP 	7 0 17	; _ENV "string"
+	61	[289]	GETFIELD 	7 7 18	; "format"
+	62	[289]	LOADK    	8 19	; "[ServerSelection] default_input history=%s region=%s recommend=%s"
+	63	[290]	GETTABUP 	9 0 20	; _ENV "tostring"
+	64	[290]	MOVE     	10 5
+	65	[290]	CALL     	9 2 2	; 1 in 1 out
+	66	[290]	GETTABUP 	10 0 20	; _ENV "tostring"
+	67	[290]	TESTSET  	11 4 0
+	68	[290]	JMP      	1	; to 70
+	69	[290]	GETFIELD 	11 4 21	; "region"
+	70	[290]	CALL     	10 2 2	; 1 in 1 out
+	71	[290]	GETTABUP 	11 0 20	; _ENV "tostring"
+	72	[290]	GETFIELD 	12 2 22	; "RecommendWorldId"
+	73	[290]	CALL     	11 2 0	; 1 in all out
+	74	[289]	CALL     	7 0 0	; all in all out
+	75	[289]	CALL     	6 0 1	; all in 0 out
+	76	[291]	GETTABUP 	6 0 1	; _ENV "_SP"
+	77	[291]	GETFIELD 	6 6 23	; "VersionUpdateManager"
+	78	[291]	SELF     	6 6 24k	; "GetServerSelectionData"
+	79	[291]	CALL     	6 2 2	; 1 in 1 out
+	80	[293]	GETTABUP 	7 0 25	; _ENV "ipairs"
+	81	[293]	SELF     	8 6 26k	; "GetRecentRoleServers"
+	82	[293]	MOVE     	10 5
+	83	[293]	CALL     	8 3 0	; 2 in all out
+	84	[293]	CALL     	7 0 5	; all in 4 out
+	85	[293]	TFORPREP 	7 8	; to 94
+	86	[294]	GETTABUP 	13 0 6	; _ENV "table"
+	87	[294]	GETFIELD 	13 13 7	; "insert"
+	88	[294]	MOVE     	14 3
+	89	[294]	NEWTABLE 	15 1 0	; 0
+	90	[294]	EXTRAARG 	0
+	91	[294]	GETFIELD 	16 12 27	; "serverId"
+	92	[294]	SETFIELD 	15 8 16	; "worldId"
+	93	[294]	CALL     	13 3 1	; 2 in 0 out
+	94	[293]	TFORCALL 	7 2
+	95	[293]	TFORLOOP 	7 10	; to 86
+	96	[295]	CLOSE    	7
+	97	[296]	EQK      	5 5 1	; nil
+	98	[296]	JMP      	7	; to 106
+	99	[297]	GETTABUP 	7 0 6	; _ENV "table"
+	100	[297]	GETFIELD 	7 7 7	; "insert"
+	101	[297]	MOVE     	8 3
+	102	[297]	NEWTABLE 	9 1 0	; 0
+	103	[297]	EXTRAARG 	0
+	104	[297]	SETFIELD 	9 8 5	; "worldId"
+	105	[297]	CALL     	7 3 1	; 2 in 0 out
+	106	[301]	NEWTABLE 	7 0 0	; 0
+	107	[301]	EXTRAARG 	0
+	108	[302]	GETTABUP 	8 0 25	; _ENV "ipairs"
+	109	[302]	SELF     	9 6 28k	; "GetEntries"
+	110	[302]	CALL     	9 2 0	; 1 in all out
+	111	[302]	CALL     	8 0 5	; all in 4 out
+	112	[302]	TFORPREP 	8 18	; to 131
+	113	[303]	SELF     	14 6 29k	; "HasRole"
+	114	[303]	GETFIELD 	16 13 27	; "serverId"
+	115	[303]	CALL     	14 3 2	; 2 in 1 out
+	116	[303]	TEST     	14 0
+	117	[303]	JMP      	13	; to 131
+	118	[304]	GETTABUP 	14 0 6	; _ENV "table"
+	119	[304]	GETFIELD 	14 14 7	; "insert"
+	120	[304]	MOVE     	15 7
+	121	[304]	NEWTABLE 	16 2 0	; 0
+	122	[304]	EXTRAARG 	0
+	123	[304]	GETFIELD 	17 13 27	; "serverId"
+	124	[304]	SETFIELD 	16 30 17	; "id"
+	125	[304]	SELF     	17 6 32k	; "GetRole"
+	126	[304]	GETFIELD 	19 13 27	; "serverId"
+	127	[304]	CALL     	17 3 2	; 2 in 1 out
+	128	[304]	GETFIELD 	17 17 31	; "level"
+	129	[304]	SETFIELD 	16 31 17	; "level"
+	130	[304]	CALL     	14 3 1	; 2 in 0 out
+	131	[302]	TFORCALL 	8 2
+	132	[302]	TFORLOOP 	8 20	; to 113
+	133	[306]	CLOSE    	8
+	134	[307]	GETTABUP 	8 0 6	; _ENV "table"
+	135	[307]	GETFIELD 	8 8 33	; "sort"
+	136	[307]	MOVE     	9 7
+	137	[309]	CLOSURE  	10 0	; 00000269e6fbf5c0
+	138	[307]	CALL     	8 3 1	; 2 in 0 out
+	139	[310]	GETTABUP 	8 0 25	; _ENV "ipairs"
+	140	[310]	MOVE     	9 7
+	141	[310]	CALL     	8 2 5	; 1 in 4 out
+	142	[310]	TFORPREP 	8 8	; to 151
+	143	[311]	GETTABUP 	14 0 6	; _ENV "table"
+	144	[311]	GETFIELD 	14 14 7	; "insert"
+	145	[311]	MOVE     	15 3
+	146	[311]	NEWTABLE 	16 1 0	; 0
+	147	[311]	EXTRAARG 	0
+	148	[311]	GETFIELD 	17 13 34	; "id"
+	149	[311]	SETFIELD 	16 8 17	; "worldId"
+	150	[311]	CALL     	14 3 1	; 2 in 0 out
+	151	[310]	TFORCALL 	8 2
+	152	[310]	TFORLOOP 	8 10	; to 143
+	153	[312]	CLOSE    	8
+	154	[313]	GETTABUP 	8 0 1	; _ENV "_SP"
+	155	[313]	GETFIELD 	8 8 2	; "GEnv"
+	156	[313]	GETFIELD 	8 8 3	; "AuthRequired"
+	157	[313]	TEST     	8 1
+	158	[313]	JMP      	5	; to 164
+	159	[313]	TEST     	4 0
+	160	[313]	JMP      	3	; to 164
+	161	[313]	GETFIELD 	8 4 35	; "name"
+	162	[313]	TEST     	8 1
+	163	[313]	JMP      	1	; to 165
+	164	[313]	LOADK    	8 36	; ""
+	165	[326]	EQK      	8 5 1	; nil
+	166	[326]	JMP      	9	; to 176
+	167	[326]	EQK      	8 36 1	; ""
+	168	[326]	JMP      	7	; to 176
+	169	[327]	GETTABUP 	9 0 6	; _ENV "table"
+	170	[327]	GETFIELD 	9 9 7	; "insert"
+	171	[327]	MOVE     	10 3
+	172	[327]	NEWTABLE 	11 1 0	; 0
+	173	[327]	EXTRAARG 	0
+	174	[327]	SETFIELD 	11 35 8	; "name"
+	175	[327]	CALL     	9 3 1	; 2 in 0 out
+	176	[329]	GETFIELD 	9 2 22	; "RecommendWorldId"
+	177	[329]	EQK      	9 5 1	; nil
+	178	[329]	JMP      	8	; to 187
+	179	[330]	GETTABUP 	9 0 6	; _ENV "table"
+	180	[330]	GETFIELD 	9 9 7	; "insert"
+	181	[330]	MOVE     	10 3
+	182	[330]	NEWTABLE 	11 1 0	; 0
+	183	[330]	EXTRAARG 	0
+	184	[330]	GETFIELD 	12 2 22	; "RecommendWorldId"
+	185	[330]	SETFIELD 	11 8 12	; "worldId"
+	186	[330]	CALL     	9 3 1	; 2 in 0 out
+	187	[332]	GETTABUP 	9 0 6	; _ENV "table"
+	188	[332]	GETFIELD 	9 9 7	; "insert"
+	189	[332]	MOVE     	10 3
+	190	[332]	NEWTABLE 	11 1 0	; 0
+	191	[332]	EXTRAARG 	0
+	192	[332]	GETTABUP 	12 0 1	; _ENV "_SP"
+	193	[332]	GETFIELD 	12 12 23	; "VersionUpdateManager"
+	194	[332]	GETFIELD 	12 12 37	; "RegionUtil"
+	195	[332]	SELF     	12 12 38k	; "GetUserRegion"
+	196	[332]	CALL     	12 2 2	; 1 in 1 out
+	197	[332]	SETFIELD 	11 21 12	; "region"
+	198	[332]	CALL     	9 3 1	; 2 in 0 out
+	199	[333]	GETTABUP 	9 0 6	; _ENV "table"
+	200	[333]	GETFIELD 	9 9 7	; "insert"
+	201	[333]	MOVE     	10 3
+	202	[333]	NEWTABLE 	11 1 0	; 0
+	203	[333]	EXTRAARG 	0
+	204	[333]	SETFIELD 	11 10 11k	; "any" true
+	205	[333]	CALL     	9 3 1	; 2 in 0 out
+	206	[334]	SELF     	9 2 12k	; "ApplyDefaultCandidates"
+	207	[334]	MOVE     	11 3
+	208	[334]	MOVE     	12 1
+	209	[334]	TAILCALL 	9 4 0	; 3 in
+	210	[334]	RETURN   	9 0 0	; all out
+	211	[335]	RETURN   	9 1 0	; 0 out
+constants (39) for 00000269e6fbef00:
+	0	S	"owner"
+	1	S	"_SP"
+	2	S	"GEnv"
+	3	S	"AuthRequired"
+	4	S	"GetLastLoginServerInfo"
+	5	N	nil
+	6	S	"table"
+	7	S	"insert"
+	8	S	"worldId"
+	9	S	"world_id"
+	10	S	"any"
+	11	B	true
+	12	S	"ApplyDefaultCandidates"
+	13	S	"IsServerSelectable"
+	14	S	"GetLocalLastLoginServerInfo"
+	15	S	"Logger"
+	16	S	"Log"
+	17	S	"string"
+	18	S	"format"
+	19	S	"[ServerSelection] default_input history=%s region=%s recommend=%s"
+	20	S	"tostring"
+	21	S	"region"
+	22	S	"RecommendWorldId"
+	23	S	"VersionUpdateManager"
+	24	S	"GetServerSelectionData"
+	25	S	"ipairs"
+	26	S	"GetRecentRoleServers"
+	27	S	"serverId"
+	28	S	"GetEntries"
+	29	S	"HasRole"
+	30	S	"id"
+	31	S	"level"
+	32	S	"GetRole"
+	33	S	"sort"
+	34	S	"id"
+	35	S	"name"
+	36	S	""
+	37	S	"RegionUtil"
+	38	S	"GetUserRegion"
+locals (28) for 00000269e6fbef00:
+	0	self	1	212
+	1	onlyRegion	1	212
+	2	owner	2	212
+	3	candidates	4	212
+	4	history	11	33
+	5	lastServer	51	212
+	6	lastServerWorldId	57	212
+	7	data	80	212
+	8	(for state)	85	96
+	9	(for state)	85	96
+	10	(for state)	85	96
+	11	(for state)	85	96
+	12	_	86	94
+	13	role	86	94
+	14	roleCandidates	108	212
+	15	(for state)	112	133
+	16	(for state)	112	133
+	17	(for state)	112	133
+	18	(for state)	112	133
+	19	_	113	131
+	20	entry	113	131
+	21	(for state)	142	153
+	22	(for state)	142	153
+	23	(for state)	142	153
+	24	(for state)	142	153
+	25	_	143	151
+	26	role	143	151
+	27	lastServerName	165	212
+upvalues (1) for 00000269e6fbef00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:307,309> (16 instructions at 00000269e6fbf5c0)
+2 params, 4 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[308]	GETFIELD 	2 0 0	; "level"
+	2	[308]	GETFIELD 	3 1 0	; "level"
+	3	[308]	LT       	3 2 1
+	4	[308]	JMP      	9	; to 14
+	5	[308]	GETFIELD 	2 0 0	; "level"
+	6	[308]	GETFIELD 	3 1 0	; "level"
+	7	[308]	EQ       	2 3 0
+	8	[308]	JMP      	4	; to 13
+	9	[308]	GETFIELD 	2 0 1	; "id"
+	10	[308]	GETFIELD 	3 1 1	; "id"
+	11	[308]	LT       	2 3 1
+	12	[308]	JMP      	1	; to 14
+	13	[308]	LFALSESKIP	2
+	14	[308]	LOADTRUE 	2
+	15	[308]	RETURN1  	2
+	16	[309]	RETURN0  	
+constants (2) for 00000269e6fbf5c0:
+	0	S	"level"
+	1	S	"id"
+locals (2) for 00000269e6fbf5c0:
+	0	a	1	17
+	1	b	1	17
+upvalues (0) for 00000269e6fbf5c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:337,363> (63 instructions at 00000269e6fbf260)
+3 params, 16 slots, 2 upvalues, 7 locals, 20 constants, 0 functions
+	1	[338]	GETFIELD 	3 0 0	; "owner"
+	2	[340]	GETFIELD 	4 3 1	; "SelectedWorldId"
+	3	[340]	EQK      	4 2 1	; nil
+	4	[340]	JMP      	2	; to 7
+	5	[341]	LOADFALSE	4
+	6	[341]	RETURN1  	4
+	7	[343]	SELF     	4 3 3k	; "GetServerInfoList"
+	8	[343]	CALL     	4 2 2	; 1 in 1 out
+	9	[344]	GETTABUP 	5 0 4	; ServerListBuilder "FindDefaultIndex"
+	10	[344]	MOVE     	6 4
+	11	[344]	MOVE     	7 1
+	12	[344]	MOVE     	8 2
+	13	[344]	CALL     	5 4 2	; 3 in 1 out
+	14	[345]	EQK      	5 2 0	; nil
+	15	[345]	JMP      	9	; to 25
+	16	[345]	EQK      	2 2 0	; nil
+	17	[345]	JMP      	7	; to 25
+	18	[347]	GETTABUP 	6 0 4	; ServerListBuilder "FindDefaultIndex"
+	19	[347]	MOVE     	7 4
+	20	[347]	MOVE     	8 1
+	21	[347]	LOADNIL  	9 0	; 1 out
+	22	[347]	LOADTRUE 	10
+	23	[347]	CALL     	6 5 2	; 4 in 1 out
+	24	[347]	MOVE     	5 6
+	25	[349]	EQK      	5 2 1	; nil
+	26	[349]	JMP      	30	; to 57
+	27	[350]	SETFIELD 	3 5 6k	; "bSelectedByDefault" true
+	28	[351]	SELF     	6 3 7k	; "ApplySelectIndex"
+	29	[351]	MOVE     	8 5
+	30	[351]	CALL     	6 3 1	; 2 in 0 out
+	31	[352]	GETTABLE 	6 4 5
+	32	[353]	GETTABUP 	7 1 8	; _ENV "_SP"
+	33	[353]	GETFIELD 	7 7 9	; "Logger"
+	34	[353]	GETFIELD 	7 7 10	; "Log"
+	35	[353]	GETTABUP 	8 1 11	; _ENV "string"
+	36	[353]	GETFIELD 	8 8 12	; "format"
+	37	[353]	LOADK    	9 13	; "[ServerSelection] default_selected id=%s name=%s dir=%s recommend=%s onlyRegion=%s"
+	38	[354]	GETTABUP 	10 1 14	; _ENV "tostring"
+	39	[354]	GETFIELD 	11 6 15	; "world_id"
+	40	[354]	CALL     	10 2 2	; 1 in 1 out
+	41	[354]	GETTABUP 	11 1 14	; _ENV "tostring"
+	42	[354]	GETFIELD 	12 6 16	; "name"
+	43	[354]	CALL     	11 2 2	; 1 in 1 out
+	44	[354]	GETTABUP 	12 1 14	; _ENV "tostring"
+	45	[354]	GETFIELD 	13 6 17	; "dirState"
+	46	[354]	CALL     	12 2 2	; 1 in 1 out
+	47	[354]	GETTABUP 	13 1 14	; _ENV "tostring"
+	48	[354]	GETFIELD 	14 3 18	; "RecommendWorldId"
+	49	[354]	CALL     	13 2 2	; 1 in 1 out
+	50	[354]	GETTABUP 	14 1 14	; _ENV "tostring"
+	51	[354]	MOVE     	15 2
+	52	[354]	CALL     	14 2 0	; 1 in all out
+	53	[353]	CALL     	8 0 0	; all in all out
+	54	[353]	CALL     	7 0 1	; all in 0 out
+	55	[355]	LOADTRUE 	7
+	56	[355]	RETURN1  	7
+	57	[357]	EQK      	2 2 0	; nil
+	58	[357]	JMP      	2	; to 61
+	59	[358]	SETFIELD 	3 19 2k	; "selectedIndex" nil
+	60	[359]	SETFIELD 	3 1 2k	; "SelectedWorldId" nil
+	61	[362]	LOADFALSE	6
+	62	[362]	RETURN1  	6
+	63	[363]	RETURN0  	
+constants (20) for 00000269e6fbf260:
+	0	S	"owner"
+	1	S	"SelectedWorldId"
+	2	N	nil
+	3	S	"GetServerInfoList"
+	4	S	"FindDefaultIndex"
+	5	S	"bSelectedByDefault"
+	6	B	true
+	7	S	"ApplySelectIndex"
+	8	S	"_SP"
+	9	S	"Logger"
+	10	S	"Log"
+	11	S	"string"
+	12	S	"format"
+	13	S	"[ServerSelection] default_selected id=%s name=%s dir=%s recommend=%s onlyRegion=%s"
+	14	S	"tostring"
+	15	S	"world_id"
+	16	S	"name"
+	17	S	"dirState"
+	18	S	"RecommendWorldId"
+	19	S	"selectedIndex"
+locals (7) for 00000269e6fbf260:
+	0	self	1	64
+	1	candidates	1	64
+	2	onlyRegion	1	64
+	3	owner	2	64
+	4	list	9	64
+	5	index	14	64
+	6	info	32	57
+upvalues (2) for 00000269e6fbf260:
+	0	ServerListBuilder	1	4
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:365,375> (27 instructions at 00000269e6fbed50)
+1 param, 4 slots, 1 upvalue, 2 locals, 13 constants, 0 functions
+	1	[366]	GETFIELD 	1 0 0	; "owner"
+	2	[367]	GETTABUP 	2 0 1	; _ENV "_SP"
+	3	[367]	GETFIELD 	2 2 2	; "GEnv"
+	4	[367]	GETFIELD 	2 2 3	; "AuthRequired"
+	5	[367]	TEST     	2 0
+	6	[367]	JMP      	5	; to 12
+	7	[368]	GETTABUP 	2 0 1	; _ENV "_SP"
+	8	[368]	GETFIELD 	2 2 4	; "VersionUpdateManager"
+	9	[368]	GETFIELD 	2 2 5	; "RegionLatencyProbe"
+	10	[368]	SELF     	2 2 6k	; "StartHttpProbe"
+	11	[368]	CALL     	2 2 1	; 1 in 0 out
+	12	[370]	SELF     	2 1 7k	; "RebuildServerList"
+	13	[370]	CALL     	2 2 1	; 1 in 0 out
+	14	[371]	SELF     	2 1 8k	; "IsConnectionActive"
+	15	[371]	CALL     	2 2 2	; 1 in 1 out
+	16	[371]	TEST     	2 1
+	17	[371]	JMP      	7	; to 25
+	18	[371]	GETFIELD 	2 1 9	; "DirScheduler"
+	19	[371]	SELF     	2 2 10k	; "IsLoginPending"
+	20	[371]	CALL     	2 2 2	; 1 in 1 out
+	21	[371]	TEST     	2 1
+	22	[371]	JMP      	2	; to 25
+	23	[372]	SELF     	2 1 11k	; "RestoreSelection"
+	24	[372]	CALL     	2 2 1	; 1 in 0 out
+	25	[374]	SELF     	2 1 12k	; "BroadcastServerList"
+	26	[374]	CALL     	2 2 1	; 1 in 0 out
+	27	[375]	RETURN0  	
+constants (13) for 00000269e6fbed50:
+	0	S	"owner"
+	1	S	"_SP"
+	2	S	"GEnv"
+	3	S	"AuthRequired"
+	4	S	"VersionUpdateManager"
+	5	S	"RegionLatencyProbe"
+	6	S	"StartHttpProbe"
+	7	S	"RebuildServerList"
+	8	S	"IsConnectionActive"
+	9	S	"DirScheduler"
+	10	S	"IsLoginPending"
+	11	S	"RestoreSelection"
+	12	S	"BroadcastServerList"
+locals (2) for 00000269e6fbed50:
+	0	self	1	28
+	1	owner	2	28
+upvalues (1) for 00000269e6fbed50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:381,409> (69 instructions at 00000269e6fbf020)
+1 param, 6 slots, 1 upvalue, 4 locals, 24 constants, 0 functions
+	1	[382]	GETFIELD 	1 0 0	; "owner"
+	2	[383]	GETTABUP 	2 0 1	; _ENV "_SP"
+	3	[383]	GETFIELD 	2 2 2	; "GEnv"
+	4	[383]	GETFIELD 	2 2 3	; "AuthRequired"
+	5	[383]	TEST     	2 0
+	6	[383]	JMP      	9	; to 16
+	7	[383]	GETTABUP 	2 0 1	; _ENV "_SP"
+	8	[383]	GETFIELD 	2 2 4	; "VersionUpdateManager"
+	9	[383]	SELF     	2 2 5k	; "IsOnHeLogin"
+	10	[383]	CALL     	2 2 2	; 1 in 1 out
+	11	[383]	TEST     	2 1
+	12	[383]	JMP      	3	; to 16
+	13	[384]	LOADFALSE	2
+	14	[384]	LOADK    	3 6	; "auth_required"
+	15	[384]	RETURN   	2 3 0	; 2 out
+	16	[386]	GETFIELD 	2 1 7	; "DirScheduler"
+	17	[387]	SELF     	3 2 8k	; "IsBlocked"
+	18	[387]	CALL     	3 2 2	; 1 in 1 out
+	19	[387]	TEST     	3 0
+	20	[387]	JMP      	3	; to 24
+	21	[388]	LOADFALSE	3
+	22	[388]	LOADK    	4 9	; "login_busy"
+	23	[388]	RETURN   	3 3 0	; 2 out
+	24	[390]	GETFIELD 	3 2 10	; "bRoundRunning"
+	25	[390]	TEST     	3 0
+	26	[390]	JMP      	3	; to 30
+	27	[391]	LOADFALSE	3
+	28	[391]	LOADK    	4 11	; "refreshing"
+	29	[391]	RETURN   	3 3 0	; 2 out
+	30	[393]	GETFIELD 	3 2 12	; "bRefreshEnabled"
+	31	[393]	TEST     	3 1
+	32	[393]	JMP      	6	; to 39
+	33	[393]	GETFIELD 	3 1 13	; "bServerListRetryPending"
+	34	[393]	TEST     	3 1
+	35	[393]	JMP      	3	; to 39
+	36	[394]	LOADFALSE	3
+	37	[394]	LOADK    	4 14	; "not_ready"
+	38	[394]	RETURN   	3 3 0	; 2 out
+	39	[396]	GETFIELD 	3 1 13	; "bServerListRetryPending"
+	40	[396]	EQK      	3 15 1	; true
+	41	[396]	JMP      	1	; to 43
+	42	[396]	LFALSESKIP	3
+	43	[396]	LOADTRUE 	3
+	44	[397]	SETFIELD 	1 13 16k	; "bServerListRetryPending" false
+	45	[398]	SETFIELD 	2 12 15k	; "bRefreshEnabled" true
+	46	[399]	TEST     	3 0
+	47	[399]	JMP      	12	; to 60
+	48	[400]	GETTABUP 	4 0 1	; _ENV "_SP"
+	49	[400]	GETFIELD 	4 4 4	; "VersionUpdateManager"
+	50	[400]	SELF     	4 4 17k	; "GetServerSelectionData"
+	51	[400]	CALL     	4 2 2	; 1 in 1 out
+	52	[400]	SELF     	4 4 18k	; "ResetDirStates"
+	53	[400]	CALL     	4 2 1	; 1 in 0 out
+	54	[401]	SELF     	4 1 19k	; "RebuildServerList"
+	55	[401]	CALL     	4 2 1	; 1 in 0 out
+	56	[402]	SELF     	4 1 20k	; "RestoreSelection"
+	57	[402]	CALL     	4 2 1	; 1 in 0 out
+	58	[403]	SELF     	4 1 21k	; "BroadcastServerList"
+	59	[403]	CALL     	4 2 1	; 1 in 0 out
+	60	[405]	SELF     	4 2 22k	; "StartRound"
+	61	[405]	CALL     	4 2 2	; 1 in 1 out
+	62	[405]	TEST     	4 1
+	63	[405]	JMP      	3	; to 67
+	64	[406]	LOADFALSE	4
+	65	[406]	LOADK    	5 23	; "no_regions"
+	66	[406]	RETURN   	4 3 0	; 2 out
+	67	[408]	LOADTRUE 	4
+	68	[408]	RETURN1  	4
+	69	[409]	RETURN0  	
+constants (24) for 00000269e6fbf020:
+	0	S	"owner"
+	1	S	"_SP"
+	2	S	"GEnv"
+	3	S	"AuthRequired"
+	4	S	"VersionUpdateManager"
+	5	S	"IsOnHeLogin"
+	6	S	"auth_required"
+	7	S	"DirScheduler"
+	8	S	"IsBlocked"
+	9	S	"login_busy"
+	10	S	"bRoundRunning"
+	11	S	"refreshing"
+	12	S	"bRefreshEnabled"
+	13	S	"bServerListRetryPending"
+	14	S	"not_ready"
+	15	B	true
+	16	B	false
+	17	S	"GetServerSelectionData"
+	18	S	"ResetDirStates"
+	19	S	"RebuildServerList"
+	20	S	"RestoreSelection"
+	21	S	"BroadcastServerList"
+	22	S	"StartRound"
+	23	S	"no_regions"
+locals (4) for 00000269e6fbf020:
+	0	self	1	70
+	1	owner	2	70
+	2	scheduler	17	70
+	3	retry	44	70
+upvalues (1) for 00000269e6fbf020:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:411,438> (61 instructions at 00000269e6fbf530)
+2 params, 9 slots, 1 upvalue, 6 locals, 26 constants, 1 function
+	1	[412]	GETFIELD 	2 0 0	; "owner"
+	2	[413]	GETTABUP 	3 0 1	; _ENV "_SP"
+	3	[413]	GETFIELD 	3 3 2	; "VersionUpdateManager"
+	4	[413]	SELF     	3 3 3k	; "GetServerSelectionData"
+	5	[413]	CALL     	3 2 2	; 1 in 1 out
+	6	[414]	SELF     	4 3 4k	; "IsAccountTokenCurrent"
+	7	[414]	GETFIELD 	6 1 5	; "accountToken"
+	8	[414]	CALL     	4 3 2	; 2 in 1 out
+	9	[414]	TEST     	4 0
+	10	[414]	JMP      	10	; to 21
+	11	[414]	GETFIELD 	4 1 6	; "total"
+	12	[414]	EQI      	4 0 1
+	13	[414]	JMP      	7	; to 21
+	14	[415]	GETFIELD 	4 1 7	; "failed"
+	15	[415]	GETFIELD 	5 1 6	; "total"
+	16	[415]	EQ       	4 5 0
+	17	[415]	JMP      	3	; to 21
+	18	[415]	GETFIELD 	4 2 8	; "bServerListRetryPending"
+	19	[415]	TEST     	4 0
+	20	[415]	JMP      	1	; to 22
+	21	[416]	RETURN   	4 1 0	; 0 out
+	22	[418]	SELF     	4 2 9k	; "IsConnectionActive"
+	23	[418]	CALL     	4 2 2	; 1 in 1 out
+	24	[418]	TEST     	4 1
+	25	[418]	JMP      	5	; to 31
+	26	[418]	GETFIELD 	4 2 10	; "DirScheduler"
+	27	[418]	SELF     	4 4 11k	; "IsLoginPending"
+	28	[418]	CALL     	4 2 2	; 1 in 1 out
+	29	[418]	TEST     	4 0
+	30	[418]	JMP      	1	; to 32
+	31	[419]	RETURN   	4 1 0	; 0 out
+	32	[421]	SETFIELD 	2 8 12k	; "bServerListRetryPending" true
+	33	[422]	GETFIELD 	4 2 10	; "DirScheduler"
+	34	[422]	SELF     	4 4 13k	; "StopRefresh"
+	35	[422]	CALL     	4 2 1	; 1 in 0 out
+	36	[423]	GETFIELD 	4 1 5	; "accountToken"
+	37	[424]	NEWTABLE 	5 4 0	; 0
+	38	[424]	EXTRAARG 	0
+	39	[425]	GETTABUP 	6 0 1	; _ENV "_SP"
+	40	[425]	GETFIELD 	6 6 15	; "MultiLanguageManager"
+	41	[425]	SELF     	6 6 16k	; "GetLanguageTransData"
+	42	[425]	LOADI    	8 1040
+	43	[425]	CALL     	6 3 2	; 2 in 1 out
+	44	[425]	SETFIELD 	5 14 6	; "title"
+	45	[426]	GETTABUP 	6 0 1	; _ENV "_SP"
+	46	[426]	GETFIELD 	6 6 15	; "MultiLanguageManager"
+	47	[426]	SELF     	6 6 16k	; "GetLanguageTransData"
+	48	[426]	LOADK    	8 18	; 1010010009
+	49	[426]	CALL     	6 3 2	; 2 in 1 out
+	50	[426]	SETFIELD 	5 17 6	; "content"
+	51	[427]	SETFIELD 	5 19 20k	; "ConfirmDescId" 1010300233
+	52	[428]	SETFIELD 	5 21 12k	; "isNotShowClose" true
+	53	[429]	SETFIELD 	5 22 2	; "luaObject"
+	54	[435]	CLOSURE  	6 0	; 00000269e6fbf2f0
+	55	[435]	SETFIELD 	5 23 6	; "confirmCallBack"
+	56	[437]	GETTABUP 	6 0 1	; _ENV "_SP"
+	57	[437]	GETFIELD 	6 6 24	; "UIManager"
+	58	[437]	SELF     	6 6 25k	; "ShowCommonDialogWidget_Hover"
+	59	[437]	MOVE     	8 5
+	60	[437]	CALL     	6 3 1	; 2 in 0 out
+	61	[438]	RETURN   	6 1 0	; 0 out
+constants (26) for 00000269e6fbf530:
+	0	S	"owner"
+	1	S	"_SP"
+	2	S	"VersionUpdateManager"
+	3	S	"GetServerSelectionData"
+	4	S	"IsAccountTokenCurrent"
+	5	S	"accountToken"
+	6	S	"total"
+	7	S	"failed"
+	8	S	"bServerListRetryPending"
+	9	S	"IsConnectionActive"
+	10	S	"DirScheduler"
+	11	S	"IsLoginPending"
+	12	B	true
+	13	S	"StopRefresh"
+	14	S	"title"
+	15	S	"MultiLanguageManager"
+	16	S	"GetLanguageTransData"
+	17	S	"content"
+	18	I	1010010009
+	19	S	"ConfirmDescId"
+	20	I	1010300233
+	21	S	"isNotShowClose"
+	22	S	"luaObject"
+	23	S	"confirmCallBack"
+	24	S	"UIManager"
+	25	S	"ShowCommonDialogWidget_Hover"
+locals (6) for 00000269e6fbf530:
+	0	self	1	62
+	1	result	1	62
+	2	owner	2	62
+	3	data	6	62
+	4	accountToken	37	62
+	5	args	56	62
+upvalues (1) for 00000269e6fbf530:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerSelectionFlow.lua:430,435> (12 instructions at 00000269e6fbf2f0)
+1 param, 4 slots, 2 upvalues, 1 local, 3 constants, 0 functions
+	1	[432]	GETUPVAL 	1 0	; data
+	2	[432]	SELF     	1 1 0k	; "IsAccountTokenCurrent"
+	3	[432]	GETUPVAL 	3 1	; accountToken
+	4	[432]	CALL     	1 3 2	; 2 in 1 out
+	5	[432]	TEST     	1 0
+	6	[432]	JMP      	5	; to 12
+	7	[432]	GETFIELD 	1 0 1	; "bServerListRetryPending"
+	8	[432]	TEST     	1 0
+	9	[432]	JMP      	2	; to 12
+	10	[433]	SELF     	1 0 2k	; "RefreshServerList"
+	11	[433]	CALL     	1 2 1	; 1 in 0 out
+	12	[435]	RETURN0  	
+constants (3) for 00000269e6fbf2f0:
+	0	S	"IsAccountTokenCurrent"
+	1	S	"bServerListRetryPending"
+	2	S	"RefreshServerList"
+locals (1) for 00000269e6fbf2f0:
+	0	owner	1	13
+upvalues (2) for 00000269e6fbf2f0:
+	0	data	1	3
+	1	accountToken	1	4

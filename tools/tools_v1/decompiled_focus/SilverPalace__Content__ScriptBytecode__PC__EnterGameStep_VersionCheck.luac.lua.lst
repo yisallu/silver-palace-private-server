@@ -1,0 +1,198 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_VersionCheck.lua:0,0> (19 instructions at 00000217beb06e20)
+0+ params, 3 slots, 1 upvalue, 2 locals, 8 constants, 5 functions
+	1	[1]	VARARGPREP	0
+	2	[1]	GETTABUP 	0 0 0	; _ENV "require"
+	3	[1]	LOADK    	1 1	; "Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/EnterGame/EnterGameDefines"
+	4	[1]	CALL     	0 2 2	; 1 in 1 out
+	5	[6]	NEWTABLE 	1 0 0	; 0
+	6	[6]	EXTRAARG 	0
+	7	[7]	SETFIELD 	1 2 1	; "__index"
+	8	[16]	CLOSURE  	2 0	; 00000217beb08270
+	9	[9]	SETFIELD 	1 3 2	; "New"
+	10	[21]	CLOSURE  	2 1	; 00000217beb08390
+	11	[19]	SETFIELD 	1 4 2	; "IsEnabled"
+	12	[43]	CLOSURE  	2 2	; 00000217beb08420
+	13	[24]	SETFIELD 	1 5 2	; "TryPass"
+	14	[48]	CLOSURE  	2 3	; 00000217beb08730
+	15	[45]	SETFIELD 	1 6 2	; "Cancel"
+	16	[67]	CLOSURE  	2 4	; 00000217beb087c0
+	17	[54]	SETFIELD 	1 7 2	; "OnVersionChecked"
+	18	[69]	RETURN   	1 2 1	; 1 out
+	19	[69]	RETURN   	2 1 1	; 0 out
+constants (8) for 00000217beb06e20:
+	0	S	"require"
+	1	S	"Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/EnterGame/EnterGameDefines"
+	2	S	"__index"
+	3	S	"New"
+	4	S	"IsEnabled"
+	5	S	"TryPass"
+	6	S	"Cancel"
+	7	S	"OnVersionChecked"
+locals (2) for 00000217beb06e20:
+	0	EnterGameDefines	5	20
+	1	EnterGameStep_VersionCheck	7	20
+upvalues (1) for 00000217beb06e20:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_VersionCheck.lua:9,16> (12 instructions at 00000217beb08270)
+0 params, 3 slots, 3 upvalues, 1 local, 8 constants, 0 functions
+	1	[10]	GETTABUP 	0 0 0	; _ENV "setmetatable"
+	2	[10]	NEWTABLE 	1 0 0	; 0
+	3	[10]	EXTRAARG 	0
+	4	[10]	GETUPVAL 	2 1	; EnterGameStep_VersionCheck
+	5	[10]	CALL     	0 3 2	; 2 in 1 out
+	6	[11]	GETTABUP 	1 2 2	; EnterGameDefines "StepName"
+	7	[11]	GETFIELD 	1 1 3	; "VersionCheck"
+	8	[11]	SETFIELD 	0 1 1	; "Name"
+	9	[13]	SETFIELD 	0 4 5k	; "waiting" false
+	10	[14]	SETFIELD 	0 6 7k	; "chain" nil
+	11	[15]	RETURN1  	0
+	12	[16]	RETURN0  	
+constants (8) for 00000217beb08270:
+	0	S	"setmetatable"
+	1	S	"Name"
+	2	S	"StepName"
+	3	S	"VersionCheck"
+	4	S	"waiting"
+	5	B	false
+	6	S	"chain"
+	7	N	nil
+locals (1) for 00000217beb08270:
+	0	self	6	13
+upvalues (3) for 00000217beb08270:
+	0	_ENV	0	0
+	1	EnterGameStep_VersionCheck	1	1
+	2	EnterGameDefines	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_VersionCheck.lua:19,21> (9 instructions at 00000217beb08390)
+0 params, 2 slots, 1 upvalue, 0 locals, 4 constants, 0 functions
+	1	[20]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[20]	GETFIELD 	0 0 1	; "VersionUpdateManager"
+	3	[20]	GETFIELD 	0 0 2	; "IsHotUpdate"
+	4	[20]	EQK      	0 3 1	; true
+	5	[20]	JMP      	1	; to 7
+	6	[20]	LFALSESKIP	0
+	7	[20]	LOADTRUE 	0
+	8	[20]	RETURN1  	0
+	9	[21]	RETURN0  	
+constants (4) for 00000217beb08390:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"IsHotUpdate"
+	3	B	true
+locals (0) for 00000217beb08390:
+upvalues (1) for 00000217beb08390:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_VersionCheck.lua:24,43> (41 instructions at 00000217beb08420)
+2 params, 5 slots, 2 upvalues, 2 locals, 13 constants, 0 functions
+	1	[25]	GETTABUP 	2 0 0	; EnterGameStep_VersionCheck "IsEnabled"
+	2	[25]	CALL     	2 1 2	; 0 in 1 out
+	3	[25]	TEST     	2 1
+	4	[25]	JMP      	7	; to 12
+	5	[26]	GETTABUP 	2 1 1	; _ENV "_SP"
+	6	[26]	GETFIELD 	2 2 2	; "Logger"
+	7	[26]	GETFIELD 	2 2 3	; "Log"
+	8	[26]	LOADK    	3 4	; "[LoginProcedure] EnterGameStep_VersionCheck skipped (not hot-update package)"
+	9	[26]	CALL     	2 2 1	; 1 in 0 out
+	10	[27]	LOADTRUE 	2
+	11	[27]	RETURN1  	2
+	12	[29]	GETTABUP 	2 1 1	; _ENV "_SP"
+	13	[29]	GETFIELD 	2 2 5	; "VersionUpdateManager"
+	14	[29]	GETFIELD 	2 2 6	; "VersionQuery"
+	15	[29]	SELF     	2 2 7k	; "IsPassed"
+	16	[29]	CALL     	2 2 2	; 1 in 1 out
+	17	[29]	TEST     	2 0
+	18	[29]	JMP      	2	; to 21
+	19	[30]	LOADTRUE 	2
+	20	[30]	RETURN1  	2
+	21	[32]	GETFIELD 	2 0 8	; "waiting"
+	22	[32]	TEST     	2 0
+	23	[32]	JMP      	2	; to 26
+	24	[34]	LOADFALSE	2
+	25	[34]	RETURN1  	2
+	26	[37]	GETTABUP 	2 1 1	; _ENV "_SP"
+	27	[37]	GETFIELD 	2 2 2	; "Logger"
+	28	[37]	GETFIELD 	2 2 3	; "Log"
+	29	[37]	LOADK    	3 9	; "[LoginProcedure] EnterGameStep_VersionCheck:TryPass version not checked, forcing query"
+	30	[37]	CALL     	2 2 1	; 1 in 0 out
+	31	[38]	SETFIELD 	0 8 10k	; "waiting" true
+	32	[39]	SETFIELD 	0 11 1	; "chain"
+	33	[41]	GETTABUP 	2 1 1	; _ENV "_SP"
+	34	[41]	GETFIELD 	2 2 5	; "VersionUpdateManager"
+	35	[41]	GETFIELD 	2 2 6	; "VersionQuery"
+	36	[41]	SELF     	2 2 12k	; "Query"
+	37	[41]	LOADTRUE 	4
+	38	[41]	CALL     	2 3 1	; 2 in 0 out
+	39	[42]	LOADFALSE	2
+	40	[42]	RETURN1  	2
+	41	[43]	RETURN0  	
+constants (13) for 00000217beb08420:
+	0	S	"IsEnabled"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"[LoginProcedure] EnterGameStep_VersionCheck skipped (not hot-update package)"
+	5	S	"VersionUpdateManager"
+	6	S	"VersionQuery"
+	7	S	"IsPassed"
+	8	S	"waiting"
+	9	S	"[LoginProcedure] EnterGameStep_VersionCheck:TryPass version not checked, forcing query"
+	10	B	true
+	11	S	"chain"
+	12	S	"Query"
+locals (2) for 00000217beb08420:
+	0	self	1	42
+	1	chain	1	42
+upvalues (2) for 00000217beb08420:
+	0	EnterGameStep_VersionCheck	1	1
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_VersionCheck.lua:45,48> (3 instructions at 00000217beb08730)
+1 param, 2 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[46]	SETFIELD 	0 0 1k	; "waiting" false
+	2	[47]	SETFIELD 	0 2 3k	; "chain" nil
+	3	[48]	RETURN0  	
+constants (4) for 00000217beb08730:
+	0	S	"waiting"
+	1	B	false
+	2	S	"chain"
+	3	N	nil
+locals (1) for 00000217beb08730:
+	0	self	1	4
+upvalues (0) for 00000217beb08730:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\EnterGame\EnterGameStep_VersionCheck.lua:54,67> (18 instructions at 00000217beb087c0)
+3 params, 8 slots, 0 upvalues, 4 locals, 6 constants, 0 functions
+	1	[55]	GETFIELD 	3 0 0	; "waiting"
+	2	[55]	TEST     	3 1
+	3	[55]	JMP      	1	; to 5
+	4	[56]	RETURN0  	
+	5	[58]	GETFIELD 	3 0 1	; "chain"
+	6	[59]	SETFIELD 	0 0 2k	; "waiting" false
+	7	[60]	SETFIELD 	0 1 3k	; "chain" nil
+	8	[62]	TEST     	1 0
+	9	[62]	JMP      	4	; to 14
+	10	[63]	SELF     	4 3 4k	; "OnStepPassed"
+	11	[63]	MOVE     	6 0
+	12	[63]	CALL     	4 3 1	; 2 in 0 out
+	13	[63]	JMP      	4	; to 18
+	14	[65]	SELF     	4 3 5k	; "OnStepFailed"
+	15	[65]	MOVE     	6 0
+	16	[65]	MOVE     	7 2
+	17	[65]	CALL     	4 4 1	; 3 in 0 out
+	18	[67]	RETURN0  	
+constants (6) for 00000217beb087c0:
+	0	S	"waiting"
+	1	S	"chain"
+	2	B	false
+	3	N	nil
+	4	S	"OnStepPassed"
+	5	S	"OnStepFailed"
+locals (4) for 00000217beb087c0:
+	0	self	1	19
+	1	bPassed	1	19
+	2	textId	1	19
+	3	chain	6	19
+upvalues (0) for 00000217beb087c0:

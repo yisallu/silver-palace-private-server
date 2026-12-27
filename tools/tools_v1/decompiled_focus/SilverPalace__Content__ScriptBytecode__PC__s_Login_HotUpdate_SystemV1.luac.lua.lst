@@ -1,0 +1,172 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_HotUpdate_SystemV1.lua:0,0> (26 instructions at 0000025f76c362d0)
+0+ params, 2 slots, 1 upvalue, 1 local, 13 constants, 8 functions
+	1	[1]	VARARGPREP	0
+	2	[1]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[1]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[1]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[1]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[1]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[1]	GETFIELD 	1 1 4	; "SubModuleSystemBase"
+	8	[1]	CALL     	0 2 2	; 1 in 1 out
+	9	[8]	CLOSURE  	1 0	; 0000025f76c37760
+	10	[3]	SETFIELD 	0 5 1	; "OnConstruct"
+	11	[12]	CLOSURE  	1 1	; 0000025f76c378a0
+	12	[10]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[16]	CLOSURE  	1 2	; 0000025f76c37930
+	14	[14]	SETFIELD 	0 7 1	; "StartHotUpdate"
+	15	[20]	CLOSURE  	1 3	; 0000025f76c379c0
+	16	[18]	SETFIELD 	0 8 1	; "EndHotUpdate"
+	17	[27]	CLOSURE  	1 4	; 0000025f76c37a50
+	18	[22]	SETFIELD 	0 9 1	; "OnCoreTick"
+	19	[31]	CLOSURE  	1 5	; 0000025f76c37b70
+	20	[29]	SETFIELD 	0 10 1	; "OnGlobalSystemLoadOver"
+	21	[35]	CLOSURE  	1 6	; 0000025f76c37c40
+	22	[33]	SETFIELD 	0 11 1	; "GetLoadingPercent"
+	23	[39]	CLOSURE  	1 7	; 0000025f76c38500
+	24	[37]	SETFIELD 	0 12 1	; "NeedHotUpdate"
+	25	[41]	RETURN   	0 2 1	; 1 out
+	26	[41]	RETURN   	1 1 1	; 0 out
+constants (13) for 0000025f76c362d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleSystemBase"
+	5	S	"OnConstruct"
+	6	S	"OnUnInitialize"
+	7	S	"StartHotUpdate"
+	8	S	"EndHotUpdate"
+	9	S	"OnCoreTick"
+	10	S	"OnGlobalSystemLoadOver"
+	11	S	"GetLoadingPercent"
+	12	S	"NeedHotUpdate"
+locals (1) for 0000025f76c362d0:
+	0	s_Login_HotUpdate_SystemV1	9	27
+upvalues (1) for 0000025f76c362d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_HotUpdate_SystemV1.lua:3,8> (9 instructions at 0000025f76c37760)
+1 param, 2 slots, 1 upvalue, 1 local, 10 constants, 0 functions
+	1	[4]	SETFIELD 	0 0 1k	; "LoadingPercent" 0
+	2	[5]	SETFIELD 	0 2 3k	; "maxLoadingPercent" 100
+	3	[6]	SETFIELD 	0 4 5k	; "bStartHotUpdate" false
+	4	[7]	GETTABUP 	1 0 7	; _ENV "_SP"
+	5	[7]	GETFIELD 	1 1 8	; "DeclarationUtil"
+	6	[7]	GETFIELD 	1 1 9	; "LuaMultiCastDelegate"
+	7	[7]	CALL     	1 1 2	; 0 in 1 out
+	8	[7]	SETFIELD 	0 6 1	; "OnPercentChanged"
+	9	[8]	RETURN0  	
+constants (10) for 0000025f76c37760:
+	0	S	"LoadingPercent"
+	1	I	0
+	2	S	"maxLoadingPercent"
+	3	I	100
+	4	S	"bStartHotUpdate"
+	5	B	false
+	6	S	"OnPercentChanged"
+	7	S	"_SP"
+	8	S	"DeclarationUtil"
+	9	S	"LuaMultiCastDelegate"
+locals (1) for 0000025f76c37760:
+	0	self	1	10
+upvalues (1) for 0000025f76c37760:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_HotUpdate_SystemV1.lua:10,12> (1 instruction at 0000025f76c378a0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[12]	RETURN0  	
+constants (0) for 0000025f76c378a0:
+locals (1) for 0000025f76c378a0:
+	0	self	1	2
+upvalues (0) for 0000025f76c378a0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_HotUpdate_SystemV1.lua:14,16> (2 instructions at 0000025f76c37930)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[15]	SETFIELD 	0 0 1k	; "bStartHotUpdate" true
+	2	[16]	RETURN0  	
+constants (2) for 0000025f76c37930:
+	0	S	"bStartHotUpdate"
+	1	B	true
+locals (1) for 0000025f76c37930:
+	0	self	1	3
+upvalues (0) for 0000025f76c37930:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_HotUpdate_SystemV1.lua:18,20> (2 instructions at 0000025f76c379c0)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[19]	SETFIELD 	0 0 1k	; "bStartHotUpdate" false
+	2	[20]	RETURN0  	
+constants (2) for 0000025f76c379c0:
+	0	S	"bStartHotUpdate"
+	1	B	false
+locals (1) for 0000025f76c379c0:
+	0	self	1	3
+upvalues (0) for 0000025f76c379c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_HotUpdate_SystemV1.lua:22,27> (15 instructions at 0000025f76c37a50)
+1 param, 4 slots, 1 upvalue, 1 local, 8 constants, 0 functions
+	1	[23]	GETFIELD 	1 0 0	; "bStartHotUpdate"
+	2	[23]	EQK      	1 1 0	; true
+	3	[23]	JMP      	11	; to 15
+	4	[24]	GETTABUP 	1 0 3	; _ENV "math"
+	5	[24]	GETFIELD 	1 1 4	; "min"
+	6	[24]	GETFIELD 	2 0 2	; "LoadingPercent"
+	7	[24]	ADDI     	2 2 5
+	8	[24]	MMBINI   	2 5 6 0	; __add
+	9	[24]	GETFIELD 	3 0 5	; "maxLoadingPercent"
+	10	[24]	CALL     	1 3 2	; 2 in 1 out
+	11	[24]	SETFIELD 	0 2 1	; "LoadingPercent"
+	12	[25]	GETFIELD 	1 0 6	; "OnPercentChanged"
+	13	[25]	SELF     	1 1 7k	; "Broadcast"
+	14	[25]	CALL     	1 2 1	; 1 in 0 out
+	15	[27]	RETURN0  	
+constants (8) for 0000025f76c37a50:
+	0	S	"bStartHotUpdate"
+	1	B	true
+	2	S	"LoadingPercent"
+	3	S	"math"
+	4	S	"min"
+	5	S	"maxLoadingPercent"
+	6	S	"OnPercentChanged"
+	7	S	"Broadcast"
+locals (1) for 0000025f76c37a50:
+	0	self	1	16
+upvalues (1) for 0000025f76c37a50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_HotUpdate_SystemV1.lua:29,31> (1 instruction at 0000025f76c37b70)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[31]	RETURN0  	
+constants (0) for 0000025f76c37b70:
+locals (1) for 0000025f76c37b70:
+	0	self	1	2
+upvalues (0) for 0000025f76c37b70:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_HotUpdate_SystemV1.lua:33,35> (5 instructions at 0000025f76c37c40)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[34]	GETFIELD 	1 0 0	; "LoadingPercent"
+	2	[34]	DIVK     	1 1 1	; 100
+	3	[34]	MMBINK   	1 1 11 0	; __div 100
+	4	[34]	RETURN1  	1
+	5	[35]	RETURN0  	
+constants (2) for 0000025f76c37c40:
+	0	S	"LoadingPercent"
+	1	I	100
+locals (1) for 0000025f76c37c40:
+	0	self	1	6
+upvalues (0) for 0000025f76c37c40:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_HotUpdate_SystemV1.lua:37,39> (7 instructions at 0000025f76c38500)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[38]	GETFIELD 	1 0 0	; "LoadingPercent"
+	2	[38]	LTI      	1 1 1
+	3	[38]	JMP      	1	; to 5
+	4	[38]	LFALSESKIP	1
+	5	[38]	LOADTRUE 	1
+	6	[38]	RETURN1  	1
+	7	[39]	RETURN0  	
+constants (1) for 0000025f76c38500:
+	0	S	"LoadingPercent"
+locals (1) for 0000025f76c38500:
+	0	self	1	8
+upvalues (0) for 0000025f76c38500:

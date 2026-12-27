@@ -1,0 +1,3296 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:0,0> (109 instructions at 000001c972496e10)
+0+ params, 3 slots, 1 upvalue, 1 local, 53 constants, 48 functions
+	1	[1]	VARARGPREP	0
+	2	[3]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[3]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[3]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[3]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[3]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[3]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[3]	CALL     	0 2 2	; 1 in 1 out
+	9	[92]	CLOSURE  	1 0	; 000001c9724987e0
+	10	[7]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[117]	CLOSURE  	1 1	; 000001c972499b50
+	12	[94]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[184]	CLOSURE  	1 2	; 000001c972496240
+	14	[119]	SETFIELD 	0 7 1	; "OnShow"
+	15	[239]	CLOSURE  	1 3	; 000001c972496400
+	16	[187]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[260]	CLOSURE  	1 4	; 000001c9724a0b30
+	18	[245]	SETFIELD 	0 9 1	; "SetAntiAddictionPopupInputLock"
+	19	[272]	CLOSURE  	1 5	; 000001c9724a0da0
+	20	[264]	SETFIELD 	0 10 1	; "IsAntiAddictionPopupOnScreen"
+	21	[279]	CLOSURE  	1 6	; 000001c9724a0f50
+	22	[275]	SETFIELD 	0 11 1	; "OnAntiAddiction"
+	23	[283]	CLOSURE  	1 7	; 000001c9724a0fe0
+	24	[281]	SETFIELD 	0 12 1	; "OnAntiAddictionPopUpResult"
+	25	[294]	CLOSURE  	1 8	; 000001c9724a1880
+	26	[286]	SETFIELD 	0 13 1	; "SetChildLuaObjects"
+	27	[303]	CLOSURE  	1 9	; 000001c9724a1c80
+	28	[299]	SETFIELD 	0 14 1	; "UpdateServerListCallback"
+	29	[326]	CLOSURE  	1 10	; 000001c9724a1fe0
+	30	[306]	SETFIELD 	0 15 1	; "OnAuthenticDone"
+	31	[339]	CLOSURE  	1 11	; 000001c9724a1d10
+	32	[329]	SETFIELD 	0 16 1	; "OnHeLoginOut"
+	33	[345]	CLOSURE  	1 12	; 000001c9724a2730
+	34	[342]	SETFIELD 	0 17 1	; "OnLoginRoleRet"
+	35	[356]	CLOSURE  	1 13	; 000001c9724a1ec0
+	36	[348]	SETFIELD 	0 18 1	; "OnAbortLogin"
+	37	[378]	CLOSURE  	1 14	; 000001c9724a1da0
+	38	[360]	SETFIELD 	0 19 1	; "OnDelEnterQueue"
+	39	[397]	CLOSURE  	1 15	; 000001c9724a1e30
+	40	[381]	SETFIELD 	0 20 1	; "OpenQueuingUMG"
+	41	[402]	CLOSURE  	1 16	; 000001c9724a27c0
+	42	[400]	SETFIELD 	0 21 1	; "ConfirmQueuing"
+	43	[412]	CLOSURE  	1 17	; 000001c9724a2460
+	44	[407]	SETFIELD 	0 22 1	; "StartQueuing"
+	45	[442]	CLOSURE  	1 18	; 000001c9724a2100
+	46	[415]	SETFIELD 	0 23 1	; "OnEndQueuing"
+	47	[448]	CLOSURE  	1 19	; 000001c9724a2070
+	48	[445]	SETFIELD 	0 24 1	; "CancelQueuing"
+	49	[462]	CLOSURE  	1 20	; 000001c9724a24f0
+	50	[452]	SETFIELD 	0 25 1	; "EnterGame"
+	51	[501]	CLOSURE  	1 21	; 000001c9724a28e0
+	52	[467]	SETFIELD 	0 26 1	; "BindEvent_Button_Start_OnClicked"
+	53	[517]	CLOSURE  	1 22	; 000001c9724a23d0
+	54	[507]	SETFIELD 	0 27 1	; "BindEvent_Button_LimitAge_OnClicked"
+	55	[521]	CLOSURE  	1 23	; 000001c9724a22b0
+	56	[519]	SETFIELD 	0 28 1	; "BindEvent_Btn_Filing_OnClicked"
+	57	[526]	CLOSURE  	1 24	; 000001c9724a2340
+	58	[524]	SETFIELD 	0 29 1	; "BindEvent_Btn_Notice_Btn_Item_OnClicked"
+	59	[531]	CLOSURE  	1 25	; 000001c9724a2610
+	60	[529]	SETFIELD 	0 30 1	; "BindEvent_Btn_Setting_Btn_Item_OnClicked"
+	61	[536]	LOADK    	1 31	; "BindEvent_Btn_ClearPSO_Btn_Item_OnClicked"
+	62	[558]	CLOSURE  	2 26	; 000001c9724a2580
+	63	[536]	SETTABLE 	0 1 2
+	64	[564]	CLOSURE  	1 27	; 000001c9724a26a0
+	65	[561]	SETFIELD 	0 32 1	; "OnConfirmClearPSO"
+	66	[568]	CLOSURE  	1 28	; 000001c9724a1ad0
+	67	[567]	SETFIELD 	0 33 1	; "OnCancelClearPSO"
+	68	[589]	CLOSURE  	1 29	; 000001c9724a1b60
+	69	[574]	SETFIELD 	0 34 1	; "BindEvent_Btn_Change_Btn_Item_OnClicked"
+	70	[609]	CLOSURE  	1 30	; 000001c9724a1bf0
+	71	[591]	SETFIELD 	0 35 1	; "RequestLogOutGame"
+	72	[618]	CLOSURE  	1 31	; 000001c9724a7b10
+	73	[612]	SETFIELD 	0 36 1	; "OpenLoginOutPopup"
+	74	[623]	CLOSURE  	1 32	; 000001c9724a7180
+	75	[621]	SETFIELD 	0 37 1	; "LogOutCurrentUser"
+	76	[677]	CLOSURE  	1 33	; 000001c9724a6eb0
+	77	[629]	SETFIELD 	0 38 1	; "RefreshPreDownloadButton"
+	78	[679]	LOADK    	1 39	; "BindEvent_Btn_DownLoad_ButtonClickedEvent"
+	79	[681]	CLOSURE  	2 34	; 000001c9724a8650
+	80	[679]	SETTABLE 	0 1 2
+	81	[708]	CLOSURE  	1 35	; 000001c9724a77b0
+	82	[683]	SETFIELD 	0 40 1	; "BindEvent_Btn_PreDownload_OnClicked"
+	83	[726]	CLOSURE  	1 36	; 000001c9724a7d50
+	84	[710]	SETFIELD 	0 41 1	; "OnConfirmPreDownload"
+	85	[730]	CLOSURE  	1 37	; 000001c9724a7840
+	86	[728]	SETFIELD 	0 42 1	; "OnCancelPreDownload"
+	87	[735]	CLOSURE  	1 38	; 000001c9724a7720
+	88	[732]	SETFIELD 	0 43 1	; "ShowPreDownloadCompleteToast"
+	89	[742]	LOADK    	1 44	; "BindEvent_Btn_ResRestore_Btn_Item_OnClicked"
+	90	[759]	CLOSURE  	2 39	; 000001c9724a7570
+	91	[742]	SETTABLE 	0 1 2
+	92	[770]	CLOSURE  	1 40	; 000001c9724a7de0
+	93	[762]	SETFIELD 	0 45 1	; "OnConfirmResRestore"
+	94	[774]	CLOSURE  	1 41	; 000001c9724a86e0
+	95	[773]	SETFIELD 	0 46 1	; "OnCancelResRestore"
+	96	[809]	CLOSURE  	1 42	; 000001c9724a7690
+	97	[781]	SETFIELD 	0 47 1	; "BindEvent_Btn_Exit_Btn_Item_OnClicked"
+	98	[814]	CLOSURE  	1 43	; 000001c9724a84a0
+	99	[812]	SETFIELD 	0 48 1	; "OnClickedQuitGame"
+	100	[818]	CLOSURE  	1 44	; 000001c9724a78d0
+	101	[817]	SETFIELD 	0 49 1	; "OnClickedCancelQuitGame"
+	102	[825]	CLOSURE  	1 45	; 000001c9724a8530
+	103	[823]	SETFIELD 	0 50 1	; "UpdataVersion"
+	104	[836]	CLOSURE  	1 46	; 000001c9724a7450
+	105	[830]	SETFIELD 	0 51 1	; "ShowLoading"
+	106	[845]	CLOSURE  	1 47	; 000001c9724a74e0
+	107	[843]	SETFIELD 	0 52 1	; "GetTextUseID"
+	108	[850]	RETURN   	0 2 1	; 1 out
+	109	[850]	RETURN   	1 1 1	; 0 out
+constants (53) for 000001c972496e10:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"SetAntiAddictionPopupInputLock"
+	10	S	"IsAntiAddictionPopupOnScreen"
+	11	S	"OnAntiAddiction"
+	12	S	"OnAntiAddictionPopUpResult"
+	13	S	"SetChildLuaObjects"
+	14	S	"UpdateServerListCallback"
+	15	S	"OnAuthenticDone"
+	16	S	"OnHeLoginOut"
+	17	S	"OnLoginRoleRet"
+	18	S	"OnAbortLogin"
+	19	S	"OnDelEnterQueue"
+	20	S	"OpenQueuingUMG"
+	21	S	"ConfirmQueuing"
+	22	S	"StartQueuing"
+	23	S	"OnEndQueuing"
+	24	S	"CancelQueuing"
+	25	S	"EnterGame"
+	26	S	"BindEvent_Button_Start_OnClicked"
+	27	S	"BindEvent_Button_LimitAge_OnClicked"
+	28	S	"BindEvent_Btn_Filing_OnClicked"
+	29	S	"BindEvent_Btn_Notice_Btn_Item_OnClicked"
+	30	S	"BindEvent_Btn_Setting_Btn_Item_OnClicked"
+	31	S	"BindEvent_Btn_ClearPSO_Btn_Item_OnClicked"
+	32	S	"OnConfirmClearPSO"
+	33	S	"OnCancelClearPSO"
+	34	S	"BindEvent_Btn_Change_Btn_Item_OnClicked"
+	35	S	"RequestLogOutGame"
+	36	S	"OpenLoginOutPopup"
+	37	S	"LogOutCurrentUser"
+	38	S	"RefreshPreDownloadButton"
+	39	S	"BindEvent_Btn_DownLoad_ButtonClickedEvent"
+	40	S	"BindEvent_Btn_PreDownload_OnClicked"
+	41	S	"OnConfirmPreDownload"
+	42	S	"OnCancelPreDownload"
+	43	S	"ShowPreDownloadCompleteToast"
+	44	S	"BindEvent_Btn_ResRestore_Btn_Item_OnClicked"
+	45	S	"OnConfirmResRestore"
+	46	S	"OnCancelResRestore"
+	47	S	"BindEvent_Btn_Exit_Btn_Item_OnClicked"
+	48	S	"OnClickedQuitGame"
+	49	S	"OnClickedCancelQuitGame"
+	50	S	"UpdataVersion"
+	51	S	"ShowLoading"
+	52	S	"GetTextUseID"
+locals (1) for 000001c972496e10:
+	0	c_UMG_UserLogin_Main	9	110
+upvalues (1) for 000001c972496e10:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:7,92> (257 instructions at 000001c9724987e0)
+1 param, 11 slots, 1 upvalue, 7 locals, 82 constants, 0 functions
+	1	[8]	NEWTABLE 	1 6 0	; 0
+	2	[8]	EXTRAARG 	0
+	3	[9]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[9]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[9]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[9]	GETFIELD 	2 2 5	; "uint8"
+	7	[9]	SETFIELD 	1 1 2	; "Button_Start_Visibility"
+	8	[10]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[10]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[10]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[10]	GETFIELD 	2 2 7	; "FText"
+	12	[10]	SETFIELD 	1 6 2	; "Btn_Notice_Txt_Item_Text"
+	13	[11]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[11]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[11]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	16	[11]	GETFIELD 	2 2 7	; "FText"
+	17	[11]	SETFIELD 	1 8 2	; "Btn_Setting_Txt_Item_Text"
+	18	[12]	GETTABUP 	2 0 2	; _ENV "_SP"
+	19	[12]	GETFIELD 	2 2 3	; "CommonDefine"
+	20	[12]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	21	[12]	GETFIELD 	2 2 7	; "FText"
+	22	[12]	SETFIELD 	1 9 2	; "Btn_Change_Txt_Item_Text"
+	23	[13]	GETTABUP 	2 0 2	; _ENV "_SP"
+	24	[13]	GETFIELD 	2 2 3	; "CommonDefine"
+	25	[13]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	26	[13]	GETFIELD 	2 2 7	; "FText"
+	27	[13]	SETFIELD 	1 10 2	; "Btn_ResRestore_Txt_Item_Text"
+	28	[14]	GETTABUP 	2 0 2	; _ENV "_SP"
+	29	[14]	GETFIELD 	2 2 3	; "CommonDefine"
+	30	[14]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	31	[14]	GETFIELD 	2 2 5	; "uint8"
+	32	[14]	SETFIELD 	1 11 2	; "Btn_ResRestore_Visibility"
+	33	[15]	GETTABUP 	2 0 2	; _ENV "_SP"
+	34	[15]	GETFIELD 	2 2 3	; "CommonDefine"
+	35	[15]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	36	[15]	GETFIELD 	2 2 7	; "FText"
+	37	[15]	SETFIELD 	1 12 2	; "Btn_Exit_Txt_Item_Text"
+	38	[16]	GETTABUP 	2 0 2	; _ENV "_SP"
+	39	[16]	GETFIELD 	2 2 3	; "CommonDefine"
+	40	[16]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	41	[16]	GETFIELD 	2 2 7	; "FText"
+	42	[16]	SETFIELD 	1 13 2	; "Txt_Version_Text"
+	43	[17]	GETTABUP 	2 0 2	; _ENV "_SP"
+	44	[17]	GETFIELD 	2 2 3	; "CommonDefine"
+	45	[17]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	46	[17]	GETFIELD 	2 2 5	; "uint8"
+	47	[17]	SETFIELD 	1 14 2	; "Overlay_ToolsOcclusion_Visibility"
+	48	[18]	GETTABUP 	2 0 2	; _ENV "_SP"
+	49	[18]	GETFIELD 	2 2 3	; "CommonDefine"
+	50	[18]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	51	[18]	GETFIELD 	2 2 5	; "uint8"
+	52	[18]	SETFIELD 	1 15 2	; "Btn_Notice_Visibility"
+	53	[19]	GETTABUP 	2 0 2	; _ENV "_SP"
+	54	[19]	GETFIELD 	2 2 3	; "CommonDefine"
+	55	[19]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	56	[19]	GETFIELD 	2 2 5	; "uint8"
+	57	[19]	SETFIELD 	1 16 2	; "Overlay_LimitAge_Visibility"
+	58	[20]	GETTABUP 	2 0 2	; _ENV "_SP"
+	59	[20]	GETFIELD 	2 2 3	; "CommonDefine"
+	60	[20]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	61	[20]	GETFIELD 	2 2 5	; "uint8"
+	62	[20]	SETFIELD 	1 17 2	; "Btn_ClearPSO_Visibility"
+	63	[21]	GETTABUP 	2 0 2	; _ENV "_SP"
+	64	[21]	GETFIELD 	2 2 3	; "CommonDefine"
+	65	[21]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	66	[21]	GETFIELD 	2 2 5	; "uint8"
+	67	[21]	SETFIELD 	1 18 2	; "Txt_Publish_Visibility"
+	68	[22]	GETTABUP 	2 0 2	; _ENV "_SP"
+	69	[22]	GETFIELD 	2 2 3	; "CommonDefine"
+	70	[22]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	71	[22]	GETFIELD 	2 2 5	; "uint8"
+	72	[22]	SETFIELD 	1 19 2	; "Panel_Filing_Visibility"
+	73	[23]	GETTABUP 	2 0 2	; _ENV "_SP"
+	74	[23]	GETFIELD 	2 2 3	; "CommonDefine"
+	75	[23]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	76	[23]	GETFIELD 	2 2 7	; "FText"
+	77	[23]	SETFIELD 	1 20 2	; "Txt_PreDownload_Text"
+	78	[24]	GETTABUP 	2 0 2	; _ENV "_SP"
+	79	[24]	GETFIELD 	2 2 3	; "CommonDefine"
+	80	[24]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	81	[24]	GETFIELD 	2 2 22	; "bool"
+	82	[24]	SETFIELD 	1 21 2	; "Btn_PreDownload_bIsEnabled"
+	83	[25]	GETTABUP 	2 0 2	; _ENV "_SP"
+	84	[25]	GETFIELD 	2 2 3	; "CommonDefine"
+	85	[25]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	86	[25]	GETFIELD 	2 2 5	; "uint8"
+	87	[25]	SETFIELD 	1 23 2	; "Btn_PreDownload_Visibility"
+	88	[26]	GETTABUP 	2 0 2	; _ENV "_SP"
+	89	[26]	GETFIELD 	2 2 3	; "CommonDefine"
+	90	[26]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	91	[26]	GETFIELD 	2 2 5	; "uint8"
+	92	[26]	SETFIELD 	1 24 2	; "Panel_PreDownload_Visibility"
+	93	[27]	GETTABUP 	2 0 2	; _ENV "_SP"
+	94	[27]	GETFIELD 	2 2 3	; "CommonDefine"
+	95	[27]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	96	[27]	GETFIELD 	2 2 5	; "uint8"
+	97	[27]	SETFIELD 	1 25 2	; "Panel_Finish_Visibility"
+	98	[28]	GETTABUP 	2 0 2	; _ENV "_SP"
+	99	[28]	GETFIELD 	2 2 3	; "CommonDefine"
+	100	[28]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	101	[28]	GETFIELD 	2 2 5	; "uint8"
+	102	[28]	SETFIELD 	1 26 2	; "Txt_PreDownload_Visibility"
+	103	[29]	GETTABUP 	2 0 2	; _ENV "_SP"
+	104	[29]	GETFIELD 	2 2 3	; "CommonDefine"
+	105	[29]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	106	[29]	GETFIELD 	2 2 5	; "uint8"
+	107	[29]	SETFIELD 	1 27 2	; "Panel_BG_VX_Visibility"
+	108	[30]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	109	[33]	GETFIELD 	1 0 28	; "WidgetBinding"
+	110	[33]	GETTABUP 	2 0 29	; _ENV "UE"
+	111	[33]	GETFIELD 	2 2 30	; "ESlateVisibility"
+	112	[33]	GETFIELD 	2 2 31	; "Visible"
+	113	[33]	SETFIELD 	1 1 2	; "Button_Start_Visibility"
+	114	[34]	GETFIELD 	1 0 28	; "WidgetBinding"
+	115	[34]	GETTABUP 	2 0 29	; _ENV "UE"
+	116	[34]	GETFIELD 	2 2 30	; "ESlateVisibility"
+	117	[34]	GETFIELD 	2 2 32	; "Collapsed"
+	118	[34]	SETFIELD 	1 15 2	; "Btn_Notice_Visibility"
+	119	[35]	GETFIELD 	1 0 28	; "WidgetBinding"
+	120	[35]	GETTABUP 	2 0 29	; _ENV "UE"
+	121	[35]	GETFIELD 	2 2 30	; "ESlateVisibility"
+	122	[35]	GETFIELD 	2 2 32	; "Collapsed"
+	123	[35]	SETFIELD 	1 11 2	; "Btn_ResRestore_Visibility"
+	124	[36]	GETFIELD 	1 0 28	; "WidgetBinding"
+	125	[36]	GETTABUP 	2 0 29	; _ENV "UE"
+	126	[36]	GETFIELD 	2 2 30	; "ESlateVisibility"
+	127	[36]	GETFIELD 	2 2 32	; "Collapsed"
+	128	[36]	SETFIELD 	1 14 2	; "Overlay_ToolsOcclusion_Visibility"
+	129	[37]	GETFIELD 	1 0 33	; "WidgetBP"
+	130	[37]	GETFIELD 	1 1 34	; "UMG_Common_RedDot"
+	131	[37]	SELF     	1 1 35k	; "SetVisibility"
+	132	[37]	GETTABUP 	3 0 29	; _ENV "UE"
+	133	[37]	GETFIELD 	3 3 30	; "ESlateVisibility"
+	134	[37]	GETFIELD 	3 3 32	; "Collapsed"
+	135	[37]	CALL     	1 3 1	; 2 in 0 out
+	136	[40]	GETFIELD 	1 0 28	; "WidgetBinding"
+	137	[40]	GETTABUP 	2 0 29	; _ENV "UE"
+	138	[40]	GETFIELD 	2 2 30	; "ESlateVisibility"
+	139	[40]	GETFIELD 	2 2 32	; "Collapsed"
+	140	[40]	SETFIELD 	1 17 2	; "Btn_ClearPSO_Visibility"
+	141	[43]	SETFIELD 	0 36 37k	; "ChildLuaObjects" nil
+	142	[44]	NEWTABLE 	1 0 0	; 0
+	143	[44]	EXTRAARG 	0
+	144	[44]	SETFIELD 	0 38 1	; "BindHandles"
+	145	[46]	SETFIELD 	0 39 40k	; "IsLoggedIn" false
+	146	[49]	SELF     	1 0 41k	; "SetWidgetLuaBindingLocalizedText"
+	147	[49]	LOADK    	3 6	; "Btn_Notice_Txt_Item_Text"
+	148	[49]	LOADK    	4 42	; 1010000030
+	149	[49]	CALL     	1 4 1	; 3 in 0 out
+	150	[50]	SELF     	1 0 41k	; "SetWidgetLuaBindingLocalizedText"
+	151	[50]	LOADK    	3 8	; "Btn_Setting_Txt_Item_Text"
+	152	[50]	LOADK    	4 43	; 1010000031
+	153	[50]	CALL     	1 4 1	; 3 in 0 out
+	154	[51]	SELF     	1 0 41k	; "SetWidgetLuaBindingLocalizedText"
+	155	[51]	LOADK    	3 10	; "Btn_ResRestore_Txt_Item_Text"
+	156	[51]	LOADK    	4 44	; 1010000090
+	157	[51]	CALL     	1 4 1	; 3 in 0 out
+	158	[52]	SELF     	1 0 41k	; "SetWidgetLuaBindingLocalizedText"
+	159	[52]	LOADK    	3 12	; "Btn_Exit_Txt_Item_Text"
+	160	[52]	LOADK    	4 45	; 1010000061
+	161	[52]	CALL     	1 4 1	; 3 in 0 out
+	162	[55]	GETTABUP 	1 0 2	; _ENV "_SP"
+	163	[55]	GETFIELD 	1 1 47	; "NetWork"
+	164	[55]	SELF     	1 1 48k	; "RegisterNetHandler"
+	165	[55]	GETTABUP 	3 0 2	; _ENV "_SP"
+	166	[55]	GETFIELD 	3 3 47	; "NetWork"
+	167	[55]	GETFIELD 	3 3 49	; "LoginType"
+	168	[55]	GETFIELD 	3 3 50	; "RoleLoginDone"
+	169	[55]	MOVE     	4 0
+	170	[55]	GETFIELD 	5 0 51	; "OnLoginRoleRet"
+	171	[55]	CALL     	1 5 2	; 4 in 1 out
+	172	[55]	SETFIELD 	0 46 1	; "loginBindId_LoginRole"
+	173	[57]	GETTABUP 	1 0 2	; _ENV "_SP"
+	174	[57]	GETFIELD 	1 1 52	; "ModuleManager"
+	175	[57]	GETFIELD 	1 1 53	; "CurrentModule"
+	176	[57]	GETFIELD 	1 1 54	; "SubModules"
+	177	[57]	GETFIELD 	1 1 55	; "LoginV1"
+	178	[57]	GETFIELD 	1 1 56	; "SubSystems"
+	179	[57]	GETFIELD 	1 1 57	; "SystemV1"
+	180	[58]	TEST     	1 0
+	181	[58]	JMP      	5	; to 187
+	182	[59]	SELF     	2 1 59k	; "RegisterDelAbortLogin"
+	183	[59]	MOVE     	4 0
+	184	[59]	GETFIELD 	5 0 60	; "OnAbortLogin"
+	185	[59]	CALL     	2 4 2	; 3 in 1 out
+	186	[59]	SETFIELD 	0 58 2	; "abortLoginId"
+	187	[62]	SELF     	2 0 61k	; "UpdataVersion"
+	188	[62]	CALL     	2 2 1	; 1 in 0 out
+	189	[65]	GETTABUP 	2 0 2	; _ENV "_SP"
+	190	[65]	GETFIELD 	2 2 62	; "VersionUpdateManager"
+	191	[65]	GETFIELD 	2 2 63	; "Authentic"
+	192	[66]	SELF     	3 2 64k	; "IsInAudit"
+	193	[66]	CALL     	3 2 2	; 1 in 1 out
+	194	[67]	EQK      	3 65 0	; true
+	195	[67]	JMP      	7	; to 203
+	196	[68]	GETFIELD 	4 0 33	; "WidgetBP"
+	197	[68]	GETFIELD 	4 4 66	; "Panel_Notice"
+	198	[68]	SELF     	4 4 35k	; "SetVisibility"
+	199	[68]	GETTABUP 	6 0 29	; _ENV "UE"
+	200	[68]	GETFIELD 	6 6 30	; "ESlateVisibility"
+	201	[68]	GETFIELD 	6 6 32	; "Collapsed"
+	202	[68]	CALL     	4 3 1	; 2 in 0 out
+	203	[71]	SELF     	4 0 67k	; "GetOtherSubModule"
+	204	[71]	LOADK    	6 68	; "RedDotUI"
+	205	[71]	CALL     	4 3 2	; 2 in 1 out
+	206	[72]	TEST     	4 0
+	207	[72]	JMP      	26	; to 234
+	208	[73]	SELF     	5 4 70k	; "RegisterRedDotWidget"
+	209	[73]	GETTABUP 	7 0 2	; _ENV "_SP"
+	210	[73]	GETFIELD 	7 7 71	; "DataManager"
+	211	[73]	GETFIELD 	7 7 72	; "DataEnumTypeConfig"
+	212	[73]	GETFIELD 	7 7 73	; "RedDotClientConfigType"
+	213	[73]	GETFIELD 	7 7 74	; "MainMenu_Announcement"
+	214	[73]	GETFIELD 	8 0 33	; "WidgetBP"
+	215	[73]	GETFIELD 	8 8 34	; "UMG_Common_RedDot"
+	216	[73]	CALL     	5 4 2	; 3 in 1 out
+	217	[73]	SETFIELD 	0 69 5	; "RedDotHandleID"
+	218	[74]	GETFIELD 	5 0 33	; "WidgetBP"
+	219	[74]	GETFIELD 	5 5 75	; "Btn_Setting"
+	220	[74]	GETFIELD 	5 5 34	; "UMG_Common_RedDot"
+	221	[74]	TEST     	5 0
+	222	[74]	JMP      	11	; to 234
+	223	[75]	SELF     	5 4 70k	; "RegisterRedDotWidget"
+	224	[75]	GETTABUP 	7 0 2	; _ENV "_SP"
+	225	[75]	GETFIELD 	7 7 71	; "DataManager"
+	226	[75]	GETFIELD 	7 7 72	; "DataEnumTypeConfig"
+	227	[75]	GETFIELD 	7 7 73	; "RedDotClientConfigType"
+	228	[75]	GETFIELD 	7 7 77	; "MainMenu_Setting"
+	229	[75]	GETFIELD 	8 0 33	; "WidgetBP"
+	230	[75]	GETFIELD 	8 8 75	; "Btn_Setting"
+	231	[75]	GETFIELD 	8 8 34	; "UMG_Common_RedDot"
+	232	[75]	CALL     	5 4 2	; 3 in 1 out
+	233	[75]	SETFIELD 	0 76 5	; "RedDotSettingID"
+	234	[81]	GETTABUP 	5 0 29	; _ENV "UE"
+	235	[81]	GETFIELD 	5 5 30	; "ESlateVisibility"
+	236	[81]	GETFIELD 	5 5 32	; "Collapsed"
+	237	[82]	GETTABUP 	6 0 29	; _ENV "UE"
+	238	[82]	GETFIELD 	6 6 30	; "ESlateVisibility"
+	239	[82]	GETFIELD 	6 6 32	; "Collapsed"
+	240	[83]	GETTABUP 	7 0 2	; _ENV "_SP"
+	241	[83]	GETFIELD 	7 7 78	; "CPPUtil"
+	242	[83]	GETFIELD 	7 7 79	; "IsCNRegion"
+	243	[83]	CALL     	7 1 2	; 0 in 1 out
+	244	[83]	TEST     	7 0
+	245	[83]	JMP      	3	; to 249
+	246	[84]	GETTABUP 	7 0 29	; _ENV "UE"
+	247	[84]	GETFIELD 	7 7 30	; "ESlateVisibility"
+	248	[84]	GETFIELD 	5 7 80	; "SelfHitTestInvisible"
+	249	[89]	SELF     	7 0 81k	; "SetWidgetLuaBindingValue"
+	250	[89]	LOADK    	9 18	; "Txt_Publish_Visibility"
+	251	[89]	MOVE     	10 5
+	252	[89]	CALL     	7 4 1	; 3 in 0 out
+	253	[90]	SELF     	7 0 81k	; "SetWidgetLuaBindingValue"
+	254	[90]	LOADK    	9 19	; "Panel_Filing_Visibility"
+	255	[90]	MOVE     	10 6
+	256	[90]	CALL     	7 4 1	; 3 in 0 out
+	257	[92]	RETURN0  	
+constants (82) for 000001c9724987e0:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"Button_Start_Visibility"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"uint8"
+	6	S	"Btn_Notice_Txt_Item_Text"
+	7	S	"FText"
+	8	S	"Btn_Setting_Txt_Item_Text"
+	9	S	"Btn_Change_Txt_Item_Text"
+	10	S	"Btn_ResRestore_Txt_Item_Text"
+	11	S	"Btn_ResRestore_Visibility"
+	12	S	"Btn_Exit_Txt_Item_Text"
+	13	S	"Txt_Version_Text"
+	14	S	"Overlay_ToolsOcclusion_Visibility"
+	15	S	"Btn_Notice_Visibility"
+	16	S	"Overlay_LimitAge_Visibility"
+	17	S	"Btn_ClearPSO_Visibility"
+	18	S	"Txt_Publish_Visibility"
+	19	S	"Panel_Filing_Visibility"
+	20	S	"Txt_PreDownload_Text"
+	21	S	"Btn_PreDownload_bIsEnabled"
+	22	S	"bool"
+	23	S	"Btn_PreDownload_Visibility"
+	24	S	"Panel_PreDownload_Visibility"
+	25	S	"Panel_Finish_Visibility"
+	26	S	"Txt_PreDownload_Visibility"
+	27	S	"Panel_BG_VX_Visibility"
+	28	S	"WidgetBinding"
+	29	S	"UE"
+	30	S	"ESlateVisibility"
+	31	S	"Visible"
+	32	S	"Collapsed"
+	33	S	"WidgetBP"
+	34	S	"UMG_Common_RedDot"
+	35	S	"SetVisibility"
+	36	S	"ChildLuaObjects"
+	37	N	nil
+	38	S	"BindHandles"
+	39	S	"IsLoggedIn"
+	40	B	false
+	41	S	"SetWidgetLuaBindingLocalizedText"
+	42	I	1010000030
+	43	I	1010000031
+	44	I	1010000090
+	45	I	1010000061
+	46	S	"loginBindId_LoginRole"
+	47	S	"NetWork"
+	48	S	"RegisterNetHandler"
+	49	S	"LoginType"
+	50	S	"RoleLoginDone"
+	51	S	"OnLoginRoleRet"
+	52	S	"ModuleManager"
+	53	S	"CurrentModule"
+	54	S	"SubModules"
+	55	S	"LoginV1"
+	56	S	"SubSystems"
+	57	S	"SystemV1"
+	58	S	"abortLoginId"
+	59	S	"RegisterDelAbortLogin"
+	60	S	"OnAbortLogin"
+	61	S	"UpdataVersion"
+	62	S	"VersionUpdateManager"
+	63	S	"Authentic"
+	64	S	"IsInAudit"
+	65	B	true
+	66	S	"Panel_Notice"
+	67	S	"GetOtherSubModule"
+	68	S	"RedDotUI"
+	69	S	"RedDotHandleID"
+	70	S	"RegisterRedDotWidget"
+	71	S	"DataManager"
+	72	S	"DataEnumTypeConfig"
+	73	S	"RedDotClientConfigType"
+	74	S	"MainMenu_Announcement"
+	75	S	"Btn_Setting"
+	76	S	"RedDotSettingID"
+	77	S	"MainMenu_Setting"
+	78	S	"CPPUtil"
+	79	S	"IsCNRegion"
+	80	S	"SelfHitTestInvisible"
+	81	S	"SetWidgetLuaBindingValue"
+locals (7) for 000001c9724987e0:
+	0	self	1	258
+	1	SysLoginV1	180	258
+	2	authentic	192	258
+	3	isAudit	194	258
+	4	RedDotUIModule	206	258
+	5	Publish_Visibility	237	258
+	6	Filing_Visibility	240	258
+upvalues (1) for 000001c9724987e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:94,117> (48 instructions at 000001c972499b50)
+1 param, 5 slots, 1 upvalue, 3 locals, 19 constants, 0 functions
+	1	[95]	GETFIELD 	1 0 0	; "loginBindId_LoginRole"
+	2	[95]	TEST     	1 0
+	3	[95]	JMP      	5	; to 9
+	4	[96]	GETTABUP 	1 0 1	; _ENV "_SP"
+	5	[96]	GETFIELD 	1 1 2	; "NetWork"
+	6	[96]	SELF     	1 1 3k	; "UnRegisterNetHandler"
+	7	[96]	GETFIELD 	3 0 0	; "loginBindId_LoginRole"
+	8	[96]	CALL     	1 3 1	; 2 in 0 out
+	9	[98]	SETFIELD 	0 0 4k	; "loginBindId_LoginRole" nil
+	10	[99]	GETFIELD 	1 0 5	; "abortLoginId"
+	11	[99]	TEST     	1 0
+	12	[99]	JMP      	13	; to 26
+	13	[100]	GETTABUP 	1 0 1	; _ENV "_SP"
+	14	[100]	GETFIELD 	1 1 6	; "ModuleManager"
+	15	[100]	GETFIELD 	1 1 7	; "CurrentModule"
+	16	[100]	GETFIELD 	1 1 8	; "SubModules"
+	17	[100]	GETFIELD 	1 1 9	; "LoginV1"
+	18	[100]	GETFIELD 	1 1 10	; "SubSystems"
+	19	[100]	GETFIELD 	1 1 11	; "SystemV1"
+	20	[101]	TEST     	1 0
+	21	[101]	JMP      	4	; to 26
+	22	[102]	SELF     	2 1 12k	; "UnregisterDelAbortLogin"
+	23	[102]	GETFIELD 	4 0 5	; "abortLoginId"
+	24	[102]	CALL     	2 3 1	; 2 in 0 out
+	25	[103]	SETFIELD 	0 5 4k	; "abortLoginId" nil
+	26	[107]	SELF     	1 0 13k	; "GetOtherSubModule"
+	27	[107]	LOADK    	3 14	; "RedDotUI"
+	28	[107]	CALL     	1 3 2	; 2 in 1 out
+	29	[108]	TEST     	1 0
+	30	[108]	JMP      	7	; to 38
+	31	[108]	GETFIELD 	2 0 15	; "RedDotHandleID"
+	32	[108]	TEST     	2 0
+	33	[108]	JMP      	4	; to 38
+	34	[109]	SELF     	2 1 17k	; "UnRegisterRedDotWidgetByRegisterID"
+	35	[109]	GETFIELD 	4 0 15	; "RedDotHandleID"
+	36	[109]	CALL     	2 3 2	; 2 in 1 out
+	37	[109]	SETFIELD 	0 16 2	; "RedDotHandle"
+	38	[111]	SETFIELD 	0 15 4k	; "RedDotHandleID" nil
+	39	[113]	TEST     	1 0
+	40	[113]	JMP      	6	; to 47
+	41	[113]	GETFIELD 	2 0 18	; "RedDotSettingID"
+	42	[113]	TEST     	2 0
+	43	[113]	JMP      	3	; to 47
+	44	[114]	SELF     	2 1 17k	; "UnRegisterRedDotWidgetByRegisterID"
+	45	[114]	GETFIELD 	4 0 18	; "RedDotSettingID"
+	46	[114]	CALL     	2 3 1	; 2 in 0 out
+	47	[116]	SETFIELD 	0 18 4k	; "RedDotSettingID" nil
+	48	[117]	RETURN0  	
+constants (19) for 000001c972499b50:
+	0	S	"loginBindId_LoginRole"
+	1	S	"_SP"
+	2	S	"NetWork"
+	3	S	"UnRegisterNetHandler"
+	4	N	nil
+	5	S	"abortLoginId"
+	6	S	"ModuleManager"
+	7	S	"CurrentModule"
+	8	S	"SubModules"
+	9	S	"LoginV1"
+	10	S	"SubSystems"
+	11	S	"SystemV1"
+	12	S	"UnregisterDelAbortLogin"
+	13	S	"GetOtherSubModule"
+	14	S	"RedDotUI"
+	15	S	"RedDotHandleID"
+	16	S	"RedDotHandle"
+	17	S	"UnRegisterRedDotWidgetByRegisterID"
+	18	S	"RedDotSettingID"
+locals (3) for 000001c972499b50:
+	0	self	1	49
+	1	SysLoginV1	20	26
+	2	RedDotUIModule	29	49
+upvalues (1) for 000001c972499b50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:119,184> (165 instructions at 000001c972496240)
+1 param, 8 slots, 1 upvalue, 7 locals, 66 constants, 0 functions
+	1	[120]	SETFIELD 	0 0 1k	; "InToolList" nil
+	2	[121]	SETFIELD 	0 2 3k	; "PreDownloadSwitching" false
+	3	[122]	SETFIELD 	0 4 3k	; "PreDownloadConfirmOpen" false
+	4	[123]	SELF     	1 0 5k	; "RefreshPreDownloadButton"
+	5	[123]	CALL     	1 2 1	; 1 in 0 out
+	6	[125]	GETTABUP 	1 0 6	; _ENV "_SP"
+	7	[125]	GETFIELD 	1 1 7	; "UIManager"
+	8	[125]	SELF     	1 1 8k	; "GetMainWidget"
+	9	[125]	CALL     	1 2 2	; 1 in 1 out
+	10	[126]	EQK      	1 1 1	; nil
+	11	[126]	JMP      	7	; to 19
+	12	[126]	GETFIELD 	2 1 9	; "UMG_WaitingLoading"
+	13	[126]	EQK      	2 1 1	; nil
+	14	[126]	JMP      	4	; to 19
+	15	[127]	GETFIELD 	2 1 9	; "UMG_WaitingLoading"
+	16	[127]	SELF     	2 2 10k	; "SetRenderOpacity"
+	17	[127]	LOADF    	4 0
+	18	[127]	CALL     	2 3 1	; 2 in 0 out
+	19	[131]	GETTABUP 	2 0 6	; _ENV "_SP"
+	20	[131]	GETFIELD 	2 2 11	; "VersionUpdateManager"
+	21	[131]	GETFIELD 	2 2 12	; "RegionUtil"
+	22	[131]	SELF     	2 2 13k	; "IsOverseaPkg"
+	23	[131]	CALL     	2 2 2	; 1 in 1 out
+	24	[131]	TEST     	2 0
+	25	[131]	JMP      	6	; to 32
+	26	[132]	GETFIELD 	2 0 14	; "WidgetBinding"
+	27	[132]	GETTABUP 	3 0 16	; _ENV "UE"
+	28	[132]	GETFIELD 	3 3 17	; "ESlateVisibility"
+	29	[132]	GETFIELD 	3 3 18	; "Collapsed"
+	30	[132]	SETFIELD 	2 15 3	; "Overlay_LimitAge_Visibility"
+	31	[132]	JMP      	5	; to 37
+	32	[134]	GETFIELD 	2 0 14	; "WidgetBinding"
+	33	[134]	GETTABUP 	3 0 16	; _ENV "UE"
+	34	[134]	GETFIELD 	3 3 17	; "ESlateVisibility"
+	35	[134]	GETFIELD 	3 3 19	; "SelfHitTestInvisible"
+	36	[134]	SETFIELD 	2 15 3	; "Overlay_LimitAge_Visibility"
+	37	[144]	GETTABUP 	2 0 6	; _ENV "_SP"
+	38	[144]	GETFIELD 	2 2 11	; "VersionUpdateManager"
+	39	[144]	GETFIELD 	2 2 20	; "Authentic"
+	40	[144]	GETFIELD 	2 2 21	; "IsLoggedIn"
+	41	[144]	TEST     	2 0
+	42	[144]	JMP      	3	; to 46
+	43	[145]	SELF     	2 0 22k	; "OnAuthenticDone"
+	44	[145]	CALL     	2 2 1	; 1 in 0 out
+	45	[145]	JMP      	2	; to 48
+	46	[147]	SELF     	2 0 23k	; "OnHeLoginOut"
+	47	[147]	CALL     	2 2 1	; 1 in 0 out
+	48	[149]	GETTABUP 	2 0 6	; _ENV "_SP"
+	49	[149]	GETFIELD 	2 2 11	; "VersionUpdateManager"
+	50	[149]	GETFIELD 	2 2 20	; "Authentic"
+	51	[149]	GETFIELD 	2 2 21	; "IsLoggedIn"
+	52	[149]	SETFIELD 	0 21 2	; "IsLoggedIn"
+	53	[150]	GETTABUP 	2 0 6	; _ENV "_SP"
+	54	[150]	GETFIELD 	2 2 24	; "GEnv"
+	55	[150]	GETFIELD 	2 2 25	; "AuthRequired"
+	56	[150]	TEST     	2 0
+	57	[150]	JMP      	31	; to 89
+	58	[151]	GETTABUP 	2 0 6	; _ENV "_SP"
+	59	[151]	GETFIELD 	2 2 11	; "VersionUpdateManager"
+	60	[151]	GETFIELD 	2 2 20	; "Authentic"
+	61	[151]	GETFIELD 	2 2 27	; "OnHeLogoutDelegate"
+	62	[151]	SELF     	2 2 28k	; "Register"
+	63	[151]	MOVE     	4 0
+	64	[151]	GETFIELD 	5 0 23	; "OnHeLoginOut"
+	65	[151]	CALL     	2 4 2	; 3 in 1 out
+	66	[151]	SETFIELD 	0 26 2	; "OnHeLoginOutHandle"
+	67	[152]	GETTABUP 	2 0 6	; _ENV "_SP"
+	68	[152]	GETFIELD 	2 2 11	; "VersionUpdateManager"
+	69	[152]	GETFIELD 	2 2 20	; "Authentic"
+	70	[152]	GETFIELD 	2 2 22	; "OnAuthenticDone"
+	71	[152]	SELF     	2 2 28k	; "Register"
+	72	[152]	MOVE     	4 0
+	73	[152]	GETFIELD 	5 0 22	; "OnAuthenticDone"
+	74	[152]	CALL     	2 4 2	; 3 in 1 out
+	75	[152]	SETFIELD 	0 29 2	; "OnAuthenticDoneHandle"
+	76	[154]	GETTABUP 	2 0 6	; _ENV "_SP"
+	77	[154]	GETFIELD 	2 2 30	; "ModuleManager"
+	78	[154]	GETFIELD 	2 2 31	; "CurrentModule"
+	79	[154]	GETFIELD 	2 2 32	; "SubModules"
+	80	[154]	GETFIELD 	2 2 33	; "LoginV1"
+	81	[154]	GETFIELD 	2 2 34	; "SubSystems"
+	82	[154]	GETFIELD 	2 2 35	; "SystemV1"
+	83	[155]	SELF     	3 2 37k	; "RegisterDelServerInfoReceived"
+	84	[155]	MOVE     	5 0
+	85	[155]	GETFIELD 	6 0 38	; "UpdateServerListCallback"
+	86	[155]	CALL     	3 4 2	; 3 in 1 out
+	87	[155]	SETFIELD 	0 36 3	; "serverInfoUpdateCbId"
+	88	[155]	JMP      	5	; to 94
+	89	[157]	GETFIELD 	2 0 14	; "WidgetBinding"
+	90	[157]	GETTABUP 	3 0 16	; _ENV "UE"
+	91	[157]	GETFIELD 	3 3 17	; "ESlateVisibility"
+	92	[157]	GETFIELD 	3 3 18	; "Collapsed"
+	93	[157]	SETFIELD 	2 39 3	; "Button_Start_Visibility"
+	94	[161]	GETTABUP 	2 0 6	; _ENV "_SP"
+	95	[161]	GETFIELD 	2 2 41	; "ThirdPartyCppEventCenter"
+	96	[161]	SELF     	2 2 42k	; "RegisterCppEvent"
+	97	[161]	GETTABUP 	4 0 16	; _ENV "UE"
+	98	[161]	GETFIELD 	4 4 43	; "EThirdPartyLuaEvent"
+	99	[161]	GETFIELD 	4 4 44	; "OnAntiAddiction"
+	100	[161]	MOVE     	5 0
+	101	[161]	GETFIELD 	6 0 44	; "OnAntiAddiction"
+	102	[161]	CALL     	2 5 2	; 4 in 1 out
+	103	[161]	SETFIELD 	0 40 2	; "OnAntiAddictionID"
+	104	[162]	GETTABUP 	2 0 6	; _ENV "_SP"
+	105	[162]	GETFIELD 	2 2 41	; "ThirdPartyCppEventCenter"
+	106	[162]	SELF     	2 2 42k	; "RegisterCppEvent"
+	107	[162]	GETTABUP 	4 0 16	; _ENV "UE"
+	108	[162]	GETFIELD 	4 4 43	; "EThirdPartyLuaEvent"
+	109	[162]	GETFIELD 	4 4 46	; "OnAntiAddictionPopUpResult"
+	110	[162]	MOVE     	5 0
+	111	[162]	GETFIELD 	6 0 46	; "OnAntiAddictionPopUpResult"
+	112	[162]	CALL     	2 5 2	; 4 in 1 out
+	113	[162]	SETFIELD 	0 45 2	; "OnAntiAddictionPopUpResultID"
+	114	[164]	SELF     	2 0 47k	; "IsAntiAddictionPopupOnScreen"
+	115	[164]	CALL     	2 2 2	; 1 in 1 out
+	116	[164]	TEST     	2 0
+	117	[164]	JMP      	3	; to 121
+	118	[165]	SELF     	2 0 48k	; "SetAntiAddictionPopupInputLock"
+	119	[165]	LOADTRUE 	4
+	120	[165]	CALL     	2 3 1	; 2 in 0 out
+	121	[169]	GETTABUP 	2 0 6	; _ENV "_SP"
+	122	[169]	GETFIELD 	2 2 30	; "ModuleManager"
+	123	[169]	GETFIELD 	2 2 31	; "CurrentModule"
+	124	[169]	GETFIELD 	2 2 32	; "SubModules"
+	125	[169]	GETFIELD 	2 2 33	; "LoginV1"
+	126	[169]	GETFIELD 	2 2 34	; "SubSystems"
+	127	[169]	GETFIELD 	2 2 49	; "QueueSystem"
+	128	[170]	GETFIELD 	3 0 50	; "BindHandles"
+	129	[170]	SELF     	4 2 52k	; "RegisterDelEnterQueue"
+	130	[170]	MOVE     	6 0
+	131	[170]	GETFIELD 	7 0 53	; "OnDelEnterQueue"
+	132	[170]	CALL     	4 4 2	; 3 in 1 out
+	133	[170]	SETFIELD 	3 51 4	; "DelEnterQueue"
+	134	[171]	GETFIELD 	3 0 50	; "BindHandles"
+	135	[171]	SELF     	4 2 55k	; "RegisterDelQuitQueueCompleted"
+	136	[171]	MOVE     	6 0
+	137	[171]	GETFIELD 	7 0 56	; "OnEndQueuing"
+	138	[171]	CALL     	4 4 2	; 3 in 1 out
+	139	[171]	SETFIELD 	3 54 4	; "DelQuitQueueCompleted"
+	140	[172]	GETFIELD 	3 0 50	; "BindHandles"
+	141	[172]	SELF     	4 2 58k	; "RegisterDelQueueFinished"
+	142	[172]	MOVE     	6 0
+	143	[172]	GETFIELD 	7 0 59	; "EnterGame"
+	144	[172]	CALL     	4 4 2	; 3 in 1 out
+	145	[172]	SETFIELD 	3 57 4	; "DelQueueFinished"
+	146	[175]	GETTABUP 	3 0 6	; _ENV "_SP"
+	147	[175]	GETFIELD 	3 3 11	; "VersionUpdateManager"
+	148	[176]	GETFIELD 	4 3 60	; "PreDownloadCompleteToastVersion"
+	149	[177]	SETFIELD 	3 60 1k	; "PreDownloadCompleteToastVersion" nil
+	150	[178]	TEST     	4 0
+	151	[178]	JMP      	13	; to 165
+	152	[178]	GETFIELD 	5 3 61	; "GetPreDownloadProgress"
+	153	[178]	TEST     	5 0
+	154	[178]	JMP      	10	; to 165
+	155	[179]	SELF     	5 3 61k	; "GetPreDownloadProgress"
+	156	[179]	CALL     	5 2 2	; 1 in 1 out
+	157	[180]	GETFIELD 	6 5 62	; "state"
+	158	[180]	EQK      	6 63 0	; "Ready"
+	159	[180]	JMP      	5	; to 165
+	160	[180]	GETFIELD 	6 5 64	; "targetVersion"
+	161	[180]	EQ       	6 4 0
+	162	[180]	JMP      	2	; to 165
+	163	[181]	SELF     	6 0 65k	; "ShowPreDownloadCompleteToast"
+	164	[181]	CALL     	6 2 1	; 1 in 0 out
+	165	[184]	RETURN0  	
+constants (66) for 000001c972496240:
+	0	S	"InToolList"
+	1	N	nil
+	2	S	"PreDownloadSwitching"
+	3	B	false
+	4	S	"PreDownloadConfirmOpen"
+	5	S	"RefreshPreDownloadButton"
+	6	S	"_SP"
+	7	S	"UIManager"
+	8	S	"GetMainWidget"
+	9	S	"UMG_WaitingLoading"
+	10	S	"SetRenderOpacity"
+	11	S	"VersionUpdateManager"
+	12	S	"RegionUtil"
+	13	S	"IsOverseaPkg"
+	14	S	"WidgetBinding"
+	15	S	"Overlay_LimitAge_Visibility"
+	16	S	"UE"
+	17	S	"ESlateVisibility"
+	18	S	"Collapsed"
+	19	S	"SelfHitTestInvisible"
+	20	S	"Authentic"
+	21	S	"IsLoggedIn"
+	22	S	"OnAuthenticDone"
+	23	S	"OnHeLoginOut"
+	24	S	"GEnv"
+	25	S	"AuthRequired"
+	26	S	"OnHeLoginOutHandle"
+	27	S	"OnHeLogoutDelegate"
+	28	S	"Register"
+	29	S	"OnAuthenticDoneHandle"
+	30	S	"ModuleManager"
+	31	S	"CurrentModule"
+	32	S	"SubModules"
+	33	S	"LoginV1"
+	34	S	"SubSystems"
+	35	S	"SystemV1"
+	36	S	"serverInfoUpdateCbId"
+	37	S	"RegisterDelServerInfoReceived"
+	38	S	"UpdateServerListCallback"
+	39	S	"Button_Start_Visibility"
+	40	S	"OnAntiAddictionID"
+	41	S	"ThirdPartyCppEventCenter"
+	42	S	"RegisterCppEvent"
+	43	S	"EThirdPartyLuaEvent"
+	44	S	"OnAntiAddiction"
+	45	S	"OnAntiAddictionPopUpResultID"
+	46	S	"OnAntiAddictionPopUpResult"
+	47	S	"IsAntiAddictionPopupOnScreen"
+	48	S	"SetAntiAddictionPopupInputLock"
+	49	S	"QueueSystem"
+	50	S	"BindHandles"
+	51	S	"DelEnterQueue"
+	52	S	"RegisterDelEnterQueue"
+	53	S	"OnDelEnterQueue"
+	54	S	"DelQuitQueueCompleted"
+	55	S	"RegisterDelQuitQueueCompleted"
+	56	S	"OnEndQueuing"
+	57	S	"DelQueueFinished"
+	58	S	"RegisterDelQueueFinished"
+	59	S	"EnterGame"
+	60	S	"PreDownloadCompleteToastVersion"
+	61	S	"GetPreDownloadProgress"
+	62	S	"state"
+	63	S	"Ready"
+	64	S	"targetVersion"
+	65	S	"ShowPreDownloadCompleteToast"
+locals (7) for 000001c972496240:
+	0	self	1	166
+	1	MainWidget	10	166
+	2	SysLoginV1	83	88
+	3	LoginQueueSystem	128	166
+	4	manager	148	166
+	5	completedVersion	149	166
+	6	progress	157	165
+upvalues (1) for 000001c972496240:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:187,239> (115 instructions at 000001c972496400)
+1 param, 7 slots, 1 upvalue, 4 locals, 37 constants, 0 functions
+	1	[190]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[190]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	3	[190]	GETFIELD 	1 1 2	; "Resource"
+	4	[190]	SELF     	1 1 3k	; "StopLoginBGM"
+	5	[190]	CALL     	1 2 1	; 1 in 0 out
+	6	[192]	GETFIELD 	1 0 4	; "OnHeLoginOutHandle"
+	7	[192]	TEST     	1 0
+	8	[192]	JMP      	7	; to 16
+	9	[193]	GETTABUP 	1 0 0	; _ENV "_SP"
+	10	[193]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	11	[193]	GETFIELD 	1 1 5	; "Authentic"
+	12	[193]	GETFIELD 	1 1 6	; "OnHeLogoutDelegate"
+	13	[193]	SELF     	1 1 7k	; "UnRegister"
+	14	[193]	GETFIELD 	3 0 4	; "OnHeLoginOutHandle"
+	15	[193]	CALL     	1 3 1	; 2 in 0 out
+	16	[195]	SETFIELD 	0 4 8k	; "OnHeLoginOutHandle" nil
+	17	[196]	GETFIELD 	1 0 9	; "OnAuthenticDoneHandle"
+	18	[196]	TEST     	1 0
+	19	[196]	JMP      	7	; to 27
+	20	[197]	GETTABUP 	1 0 0	; _ENV "_SP"
+	21	[197]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	22	[197]	GETFIELD 	1 1 5	; "Authentic"
+	23	[197]	GETFIELD 	1 1 10	; "OnAuthenticDone"
+	24	[197]	SELF     	1 1 7k	; "UnRegister"
+	25	[197]	GETFIELD 	3 0 9	; "OnAuthenticDoneHandle"
+	26	[197]	CALL     	1 3 1	; 2 in 0 out
+	27	[199]	SETFIELD 	0 9 8k	; "OnAuthenticDoneHandle" nil
+	28	[201]	GETFIELD 	1 0 11	; "OnAntiAddictionID"
+	29	[201]	TEST     	1 0
+	30	[201]	JMP      	5	; to 36
+	31	[202]	GETTABUP 	1 0 0	; _ENV "_SP"
+	32	[202]	GETFIELD 	1 1 12	; "ThirdPartyCppEventCenter"
+	33	[202]	SELF     	1 1 13k	; "UnRegisterCppEvent"
+	34	[202]	GETFIELD 	3 0 11	; "OnAntiAddictionID"
+	35	[202]	CALL     	1 3 1	; 2 in 0 out
+	36	[204]	SETFIELD 	0 11 8k	; "OnAntiAddictionID" nil
+	37	[205]	GETFIELD 	1 0 14	; "OnAntiAddictionPopUpResultID"
+	38	[205]	TEST     	1 0
+	39	[205]	JMP      	5	; to 45
+	40	[206]	GETTABUP 	1 0 0	; _ENV "_SP"
+	41	[206]	GETFIELD 	1 1 12	; "ThirdPartyCppEventCenter"
+	42	[206]	SELF     	1 1 13k	; "UnRegisterCppEvent"
+	43	[206]	GETFIELD 	3 0 14	; "OnAntiAddictionPopUpResultID"
+	44	[206]	CALL     	1 3 1	; 2 in 0 out
+	45	[208]	SETFIELD 	0 14 8k	; "OnAntiAddictionPopUpResultID" nil
+	46	[209]	SELF     	1 0 15k	; "SetAntiAddictionPopupInputLock"
+	47	[209]	LOADFALSE	3
+	48	[209]	CALL     	1 3 1	; 2 in 0 out
+	49	[212]	GETTABUP 	1 0 0	; _ENV "_SP"
+	50	[212]	GETFIELD 	1 1 16	; "ModuleManager"
+	51	[212]	GETFIELD 	1 1 17	; "CurrentModule"
+	52	[212]	GETFIELD 	1 1 18	; "SubModules"
+	53	[212]	GETFIELD 	1 1 19	; "LoginV1"
+	54	[212]	GETFIELD 	1 1 20	; "SubSystems"
+	55	[212]	GETFIELD 	1 1 21	; "QueueSystem"
+	56	[213]	GETFIELD 	2 0 22	; "BindHandles"
+	57	[213]	GETFIELD 	2 2 23	; "DelEnterQueue"
+	58	[213]	TEST     	2 0
+	59	[213]	JMP      	6	; to 66
+	60	[214]	SELF     	2 1 24k	; "UnregisterDelEnterQueue"
+	61	[214]	GETFIELD 	4 0 22	; "BindHandles"
+	62	[214]	GETFIELD 	4 4 23	; "DelEnterQueue"
+	63	[214]	CALL     	2 3 1	; 2 in 0 out
+	64	[215]	GETFIELD 	2 0 22	; "BindHandles"
+	65	[215]	SETFIELD 	2 23 8k	; "DelEnterQueue" nil
+	66	[217]	GETFIELD 	2 0 22	; "BindHandles"
+	67	[217]	GETFIELD 	2 2 25	; "DelQuitQueueCompleted"
+	68	[217]	TEST     	2 0
+	69	[217]	JMP      	6	; to 76
+	70	[218]	SELF     	2 1 26k	; "UnregisterDelQuitQueueCompleted"
+	71	[218]	GETFIELD 	4 0 22	; "BindHandles"
+	72	[218]	GETFIELD 	4 4 25	; "DelQuitQueueCompleted"
+	73	[218]	CALL     	2 3 1	; 2 in 0 out
+	74	[219]	GETFIELD 	2 0 22	; "BindHandles"
+	75	[219]	SETFIELD 	2 25 8k	; "DelQuitQueueCompleted" nil
+	76	[221]	GETFIELD 	2 0 22	; "BindHandles"
+	77	[221]	GETFIELD 	2 2 27	; "DelQueueFinished"
+	78	[221]	TEST     	2 0
+	79	[221]	JMP      	6	; to 86
+	80	[222]	SELF     	2 1 28k	; "UnregisterDelQueueFinished"
+	81	[222]	GETFIELD 	4 0 22	; "BindHandles"
+	82	[222]	GETFIELD 	4 4 27	; "DelQueueFinished"
+	83	[222]	CALL     	2 3 1	; 2 in 0 out
+	84	[223]	GETFIELD 	2 0 22	; "BindHandles"
+	85	[223]	SETFIELD 	2 27 8k	; "DelQueueFinished" nil
+	86	[226]	GETTABUP 	2 0 0	; _ENV "_SP"
+	87	[226]	GETFIELD 	2 2 16	; "ModuleManager"
+	88	[226]	GETFIELD 	2 2 17	; "CurrentModule"
+	89	[226]	GETFIELD 	2 2 18	; "SubModules"
+	90	[226]	GETFIELD 	2 2 19	; "LoginV1"
+	91	[226]	GETFIELD 	2 2 20	; "SubSystems"
+	92	[226]	GETFIELD 	2 2 29	; "SystemV1"
+	93	[227]	TEST     	2 0
+	94	[227]	JMP      	4	; to 99
+	95	[228]	SELF     	3 2 30k	; "UnregisterDelServerInfoReceived"
+	96	[228]	GETFIELD 	5 0 31	; "serverInfoUpdateCbId"
+	97	[228]	CALL     	3 3 1	; 2 in 0 out
+	98	[229]	SETFIELD 	0 31 8k	; "serverInfoUpdateCbId" nil
+	99	[232]	GETTABUP 	3 0 0	; _ENV "_SP"
+	100	[232]	GETFIELD 	3 3 32	; "UIManager"
+	101	[232]	SELF     	3 3 33k	; "GetMainWidget"
+	102	[232]	CALL     	3 2 2	; 1 in 1 out
+	103	[233]	EQK      	3 8 1	; nil
+	104	[233]	JMP      	7	; to 112
+	105	[233]	GETFIELD 	4 3 34	; "UMG_WaitingLoading"
+	106	[233]	EQK      	4 8 1	; nil
+	107	[233]	JMP      	4	; to 112
+	108	[234]	GETFIELD 	4 3 34	; "UMG_WaitingLoading"
+	109	[234]	SELF     	4 4 35k	; "SetRenderOpacity"
+	110	[234]	LOADI    	6 1
+	111	[234]	CALL     	4 3 1	; 2 in 0 out
+	112	[238]	SELF     	4 0 36k	; "ShowLoading"
+	113	[238]	LOADFALSE	6
+	114	[238]	CALL     	4 3 1	; 2 in 0 out
+	115	[239]	RETURN0  	
+constants (37) for 000001c972496400:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"Resource"
+	3	S	"StopLoginBGM"
+	4	S	"OnHeLoginOutHandle"
+	5	S	"Authentic"
+	6	S	"OnHeLogoutDelegate"
+	7	S	"UnRegister"
+	8	N	nil
+	9	S	"OnAuthenticDoneHandle"
+	10	S	"OnAuthenticDone"
+	11	S	"OnAntiAddictionID"
+	12	S	"ThirdPartyCppEventCenter"
+	13	S	"UnRegisterCppEvent"
+	14	S	"OnAntiAddictionPopUpResultID"
+	15	S	"SetAntiAddictionPopupInputLock"
+	16	S	"ModuleManager"
+	17	S	"CurrentModule"
+	18	S	"SubModules"
+	19	S	"LoginV1"
+	20	S	"SubSystems"
+	21	S	"QueueSystem"
+	22	S	"BindHandles"
+	23	S	"DelEnterQueue"
+	24	S	"UnregisterDelEnterQueue"
+	25	S	"DelQuitQueueCompleted"
+	26	S	"UnregisterDelQuitQueueCompleted"
+	27	S	"DelQueueFinished"
+	28	S	"UnregisterDelQueueFinished"
+	29	S	"SystemV1"
+	30	S	"UnregisterDelServerInfoReceived"
+	31	S	"serverInfoUpdateCbId"
+	32	S	"UIManager"
+	33	S	"GetMainWidget"
+	34	S	"UMG_WaitingLoading"
+	35	S	"SetRenderOpacity"
+	36	S	"ShowLoading"
+locals (4) for 000001c972496400:
+	0	self	1	116
+	1	LoginQueueSystem	56	116
+	2	SysLoginV1	93	116
+	3	MainWidget	103	116
+upvalues (1) for 000001c972496400:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:245,260> (49 instructions at 000001c9724a0b30)
+2 params, 8 slots, 1 upvalue, 3 locals, 16 constants, 0 functions
+	1	[247]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[247]	GETFIELD 	2 2 1	; "UIManager"
+	3	[247]	TEST     	2 0
+	4	[247]	JMP      	3	; to 8
+	5	[247]	GETTABUP 	2 0 0	; _ENV "_SP"
+	6	[247]	GETFIELD 	2 2 1	; "UIManager"
+	7	[247]	GETFIELD 	2 2 1	; "UIManager"
+	8	[248]	GETFIELD 	3 0 2	; "bAntiAddictionPopupInputLocked"
+	9	[248]	EQK      	3 3 1	; true
+	10	[248]	JMP      	1	; to 12
+	11	[248]	LFALSESKIP	3
+	12	[248]	LOADTRUE 	3
+	13	[248]	EQ       	3 1 1
+	14	[248]	JMP      	2	; to 17
+	15	[248]	EQK      	2 4 0	; nil
+	16	[248]	JMP      	1	; to 18
+	17	[249]	RETURN0  	
+	18	[251]	GETTABUP 	3 0 0	; _ENV "_SP"
+	19	[251]	GETFIELD 	3 3 5	; "Logger"
+	20	[251]	GETFIELD 	3 3 6	; "Log"
+	21	[251]	GETTABUP 	4 0 7	; _ENV "string"
+	22	[251]	GETFIELD 	4 4 8	; "format"
+	23	[251]	LOADK    	5 9	; "c_UMG_UserLogin_Main:SetAntiAddictionPopupInputLock: %s"
+	24	[251]	GETTABUP 	6 0 10	; _ENV "tostring"
+	25	[251]	MOVE     	7 1
+	26	[251]	CALL     	6 2 0	; 1 in all out
+	27	[251]	CALL     	4 0 0	; all in all out
+	28	[251]	CALL     	3 0 1	; all in 0 out
+	29	[252]	SETFIELD 	0 2 1	; "bAntiAddictionPopupInputLocked"
+	30	[253]	TEST     	1 0
+	31	[253]	JMP      	9	; to 41
+	32	[254]	GETTABUP 	3 0 0	; _ENV "_SP"
+	33	[254]	GETFIELD 	3 3 1	; "UIManager"
+	34	[254]	SELF     	3 3 11k	; "DeactiveUINavigation"
+	35	[254]	LOADK    	5 12	; "AntiAddictionPopup"
+	36	[254]	CALL     	3 3 1	; 2 in 0 out
+	37	[255]	SELF     	3 2 13k	; "DisableInput"
+	38	[255]	LOADK    	5 12	; "AntiAddictionPopup"
+	39	[255]	CALL     	3 3 1	; 2 in 0 out
+	40	[255]	JMP      	8	; to 49
+	41	[257]	GETTABUP 	3 0 0	; _ENV "_SP"
+	42	[257]	GETFIELD 	3 3 1	; "UIManager"
+	43	[257]	SELF     	3 3 14k	; "ActiveUINavigation"
+	44	[257]	LOADK    	5 12	; "AntiAddictionPopup"
+	45	[257]	CALL     	3 3 1	; 2 in 0 out
+	46	[258]	SELF     	3 2 15k	; "EnableInput"
+	47	[258]	LOADK    	5 12	; "AntiAddictionPopup"
+	48	[258]	CALL     	3 3 1	; 2 in 0 out
+	49	[260]	RETURN0  	
+constants (16) for 000001c9724a0b30:
+	0	S	"_SP"
+	1	S	"UIManager"
+	2	S	"bAntiAddictionPopupInputLocked"
+	3	B	true
+	4	N	nil
+	5	S	"Logger"
+	6	S	"Log"
+	7	S	"string"
+	8	S	"format"
+	9	S	"c_UMG_UserLogin_Main:SetAntiAddictionPopupInputLock: %s"
+	10	S	"tostring"
+	11	S	"DeactiveUINavigation"
+	12	S	"AntiAddictionPopup"
+	13	S	"DisableInput"
+	14	S	"ActiveUINavigation"
+	15	S	"EnableInput"
+locals (3) for 000001c9724a0b30:
+	0	self	1	50
+	1	bLock	1	50
+	2	CppUIManager	8	50
+upvalues (1) for 000001c9724a0b30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:264,272> (27 instructions at 000001c9724a0da0)
+1 param, 8 slots, 1 upvalue, 3 locals, 9 constants, 0 functions
+	1	[265]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[265]	GETFIELD 	1 1 1	; "UHeSDKRealnameAlertWidget"
+	3	[266]	EQK      	1 2 0	; nil
+	4	[266]	JMP      	2	; to 7
+	5	[267]	LOADFALSE	2
+	6	[267]	RETURN1  	2
+	7	[269]	GETTABUP 	2 0 0	; _ENV "UE"
+	8	[269]	GETFIELD 	2 2 3	; "TArray"
+	9	[269]	GETTABUP 	3 0 0	; _ENV "UE"
+	10	[269]	GETFIELD 	3 3 4	; "UUserWidget"
+	11	[269]	CALL     	2 2 2	; 1 in 1 out
+	12	[270]	GETTABUP 	3 0 0	; _ENV "UE"
+	13	[270]	GETFIELD 	3 3 5	; "UWidgetBlueprintLibrary"
+	14	[270]	GETFIELD 	3 3 6	; "GetAllWidgetsOfClass"
+	15	[270]	GETFIELD 	4 0 7	; "WidgetBP"
+	16	[270]	MOVE     	5 2
+	17	[270]	MOVE     	6 1
+	18	[270]	LOADTRUE 	7
+	19	[270]	CALL     	3 5 1	; 4 in 0 out
+	20	[271]	SELF     	3 2 8k	; "Num"
+	21	[271]	CALL     	3 2 2	; 1 in 1 out
+	22	[271]	GTI      	3 0 1
+	23	[271]	JMP      	1	; to 25
+	24	[271]	LFALSESKIP	3
+	25	[271]	LOADTRUE 	3
+	26	[271]	RETURN1  	3
+	27	[272]	RETURN0  	
+constants (9) for 000001c9724a0da0:
+	0	S	"UE"
+	1	S	"UHeSDKRealnameAlertWidget"
+	2	N	nil
+	3	S	"TArray"
+	4	S	"UUserWidget"
+	5	S	"UWidgetBlueprintLibrary"
+	6	S	"GetAllWidgetsOfClass"
+	7	S	"WidgetBP"
+	8	S	"Num"
+locals (3) for 000001c9724a0da0:
+	0	self	1	28
+	1	AlertClass	3	28
+	2	Widgets	12	28
+upvalues (1) for 000001c9724a0da0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:275,279> (10 instructions at 000001c9724a0f50)
+2 params, 5 slots, 0 upvalues, 2 locals, 1 constant, 0 functions
+	1	[276]	EQI      	1 1 1
+	2	[276]	JMP      	4	; to 7
+	3	[276]	EQI      	1 2 1
+	4	[276]	JMP      	2	; to 7
+	5	[276]	EQI      	1 3 0
+	6	[276]	JMP      	3	; to 10
+	7	[277]	SELF     	2 0 0k	; "SetAntiAddictionPopupInputLock"
+	8	[277]	LOADTRUE 	4
+	9	[277]	CALL     	2 3 1	; 2 in 0 out
+	10	[279]	RETURN0  	
+constants (1) for 000001c9724a0f50:
+	0	S	"SetAntiAddictionPopupInputLock"
+locals (2) for 000001c9724a0f50:
+	0	self	1	11
+	1	AntiType	1	11
+upvalues (0) for 000001c9724a0f50:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:281,283> (4 instructions at 000001c9724a0fe0)
+1 param, 4 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[282]	SELF     	1 0 0k	; "SetAntiAddictionPopupInputLock"
+	2	[282]	LOADFALSE	3
+	3	[282]	CALL     	1 3 1	; 2 in 0 out
+	4	[283]	RETURN0  	
+constants (1) for 000001c9724a0fe0:
+	0	S	"SetAntiAddictionPopupInputLock"
+locals (1) for 000001c9724a0fe0:
+	0	self	1	5
+upvalues (0) for 000001c9724a0fe0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:286,294> (22 instructions at 000001c9724a1880)
+2 params, 7 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[287]	SETFIELD 	0 0 1	; "ChildLuaObjects"
+	2	[289]	GETTABUP 	2 0 1	; _ENV "_SP"
+	3	[289]	GETFIELD 	2 2 2	; "GEnv"
+	4	[289]	GETFIELD 	2 2 3	; "AuthRequired"
+	5	[289]	TEST     	2 0
+	6	[289]	JMP      	8	; to 15
+	7	[290]	GETTABUP 	2 0 1	; _ENV "_SP"
+	8	[290]	GETFIELD 	2 2 4	; "UIManager"
+	9	[290]	SELF     	2 2 5k	; "SetNavigationContextId"
+	10	[290]	GETFIELD 	4 0 6	; "WidgetBP"
+	11	[290]	LOADI    	5 2
+	12	[290]	LOADTRUE 	6
+	13	[290]	CALL     	2 5 1	; 4 in 0 out
+	14	[290]	JMP      	7	; to 22
+	15	[292]	GETTABUP 	2 0 1	; _ENV "_SP"
+	16	[292]	GETFIELD 	2 2 4	; "UIManager"
+	17	[292]	SELF     	2 2 5k	; "SetNavigationContextId"
+	18	[292]	GETFIELD 	4 0 6	; "WidgetBP"
+	19	[292]	LOADI    	5 1
+	20	[292]	LOADTRUE 	6
+	21	[292]	CALL     	2 5 1	; 4 in 0 out
+	22	[294]	RETURN0  	
+constants (7) for 000001c9724a1880:
+	0	S	"ChildLuaObjects"
+	1	S	"_SP"
+	2	S	"GEnv"
+	3	S	"AuthRequired"
+	4	S	"UIManager"
+	5	S	"SetNavigationContextId"
+	6	S	"WidgetBP"
+locals (2) for 000001c9724a1880:
+	0	self	1	23
+	1	InChildLuaObjects	1	23
+upvalues (1) for 000001c9724a1880:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:299,303> (6 instructions at 000001c9724a1c80)
+3 params, 6 slots, 0 upvalues, 3 locals, 1 constant, 0 functions
+	1	[300]	TEST     	2 1
+	2	[300]	JMP      	3	; to 6
+	3	[301]	SELF     	3 0 0k	; "ShowLoading"
+	4	[301]	LOADFALSE	5
+	5	[301]	CALL     	3 3 1	; 2 in 0 out
+	6	[303]	RETURN0  	
+constants (1) for 000001c9724a1c80:
+	0	S	"ShowLoading"
+locals (3) for 000001c9724a1c80:
+	0	self	1	7
+	1	serverInfo	1	7
+	2	bSuccess	1	7
+upvalues (0) for 000001c9724a1c80:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:306,326> (58 instructions at 000001c9724a1fe0)
+1 param, 6 slots, 1 upvalue, 2 locals, 28 constants, 0 functions
+	1	[307]	SETFIELD 	0 0 1k	; "IsLoggedIn" true
+	2	[308]	SELF     	1 0 2k	; "SetWidgetLuaBindingLocalizedText"
+	3	[308]	LOADK    	3 3	; "Btn_Change_Txt_Item_Text"
+	4	[308]	LOADK    	4 4	; 1010000022
+	5	[308]	CALL     	1 4 1	; 3 in 0 out
+	6	[309]	GETTABUP 	1 0 5	; _ENV "_SP"
+	7	[309]	GETFIELD 	1 1 6	; "GEnv"
+	8	[309]	GETFIELD 	1 1 7	; "AuthRequired"
+	9	[309]	TEST     	1 0
+	10	[309]	JMP      	9	; to 20
+	11	[310]	GETFIELD 	1 0 8	; "InToolList"
+	12	[310]	TEST     	1 1
+	13	[310]	JMP      	6	; to 20
+	14	[311]	GETTABUP 	1 0 5	; _ENV "_SP"
+	15	[311]	GETFIELD 	1 1 9	; "UIManager"
+	16	[311]	SELF     	1 1 10k	; "SetNextNavigationTo"
+	17	[311]	GETFIELD 	3 0 11	; "WidgetBP"
+	18	[311]	GETFIELD 	3 3 12	; "Button_Start"
+	19	[311]	CALL     	1 3 1	; 2 in 0 out
+	20	[318]	GETTABUP 	1 0 5	; _ENV "_SP"
+	21	[318]	GETFIELD 	1 1 13	; "CPPUtil"
+	22	[318]	GETFIELD 	1 1 14	; "IsHotUpdate"
+	23	[318]	CALL     	1 1 2	; 0 in 1 out
+	24	[318]	TEST     	1 0
+	25	[318]	JMP      	5	; to 31
+	26	[318]	GETTABUP 	1 0 5	; _ENV "_SP"
+	27	[318]	GETFIELD 	1 1 15	; "VersionUpdateManager"
+	28	[318]	GETFIELD 	1 1 16	; "AuditNoDownload"
+	29	[319]	TEST     	1 0
+	30	[319]	JMP      	5	; to 36
+	31	[319]	GETTABUP 	1 0 17	; _ENV "UE"
+	32	[319]	GETFIELD 	1 1 18	; "ESlateVisibility"
+	33	[319]	GETFIELD 	1 1 19	; "Collapsed"
+	34	[319]	TEST     	1 1
+	35	[319]	JMP      	3	; to 39
+	36	[319]	GETTABUP 	1 0 17	; _ENV "UE"
+	37	[319]	GETFIELD 	1 1 18	; "ESlateVisibility"
+	38	[319]	GETFIELD 	1 1 20	; "Visible"
+	39	[320]	SELF     	2 0 21k	; "SetWidgetLuaBindingValue"
+	40	[320]	LOADK    	4 22	; "Btn_ResRestore_Visibility"
+	41	[320]	MOVE     	5 1
+	42	[320]	CALL     	2 4 1	; 3 in 0 out
+	43	[322]	SELF     	2 0 21k	; "SetWidgetLuaBindingValue"
+	44	[322]	LOADK    	4 23	; "Btn_Notice_Visibility"
+	45	[322]	GETTABUP 	5 0 17	; _ENV "UE"
+	46	[322]	GETFIELD 	5 5 18	; "ESlateVisibility"
+	47	[322]	GETFIELD 	5 5 20	; "Visible"
+	48	[322]	CALL     	2 4 1	; 3 in 0 out
+	49	[323]	GETFIELD 	2 0 11	; "WidgetBP"
+	50	[323]	GETFIELD 	2 2 24	; "UMG_Common_RedDot"
+	51	[323]	SELF     	2 2 25k	; "SetVisibility"
+	52	[323]	GETTABUP 	4 0 17	; _ENV "UE"
+	53	[323]	GETFIELD 	4 4 18	; "ESlateVisibility"
+	54	[323]	GETFIELD 	4 4 26	; "SelfHitTestInvisible"
+	55	[323]	CALL     	2 3 1	; 2 in 0 out
+	56	[325]	SELF     	2 0 27k	; "RefreshPreDownloadButton"
+	57	[325]	CALL     	2 2 1	; 1 in 0 out
+	58	[326]	RETURN0  	
+constants (28) for 000001c9724a1fe0:
+	0	S	"IsLoggedIn"
+	1	B	true
+	2	S	"SetWidgetLuaBindingLocalizedText"
+	3	S	"Btn_Change_Txt_Item_Text"
+	4	I	1010000022
+	5	S	"_SP"
+	6	S	"GEnv"
+	7	S	"AuthRequired"
+	8	S	"InToolList"
+	9	S	"UIManager"
+	10	S	"SetNextNavigationTo"
+	11	S	"WidgetBP"
+	12	S	"Button_Start"
+	13	S	"CPPUtil"
+	14	S	"IsHotUpdate"
+	15	S	"VersionUpdateManager"
+	16	S	"AuditNoDownload"
+	17	S	"UE"
+	18	S	"ESlateVisibility"
+	19	S	"Collapsed"
+	20	S	"Visible"
+	21	S	"SetWidgetLuaBindingValue"
+	22	S	"Btn_ResRestore_Visibility"
+	23	S	"Btn_Notice_Visibility"
+	24	S	"UMG_Common_RedDot"
+	25	S	"SetVisibility"
+	26	S	"SelfHitTestInvisible"
+	27	S	"RefreshPreDownloadButton"
+locals (2) for 000001c9724a1fe0:
+	0	self	1	59
+	1	resRestoreVisibility	39	59
+upvalues (1) for 000001c9724a1fe0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:329,339> (36 instructions at 000001c9724a1d10)
+1 param, 5 slots, 1 upvalue, 1 local, 20 constants, 0 functions
+	1	[330]	SETFIELD 	0 0 1k	; "IsLoggedIn" false
+	2	[331]	SELF     	1 0 2k	; "SetWidgetLuaBindingLocalizedText"
+	3	[331]	LOADK    	3 3	; "Btn_Change_Txt_Item_Text"
+	4	[331]	LOADK    	4 4	; 1010000023
+	5	[331]	CALL     	1 4 1	; 3 in 0 out
+	6	[332]	SELF     	1 0 5k	; "SetWidgetLuaBindingValue"
+	7	[332]	LOADK    	3 6	; "Btn_ResRestore_Visibility"
+	8	[332]	GETTABUP 	4 0 7	; _ENV "UE"
+	9	[332]	GETFIELD 	4 4 8	; "ESlateVisibility"
+	10	[332]	GETFIELD 	4 4 9	; "Collapsed"
+	11	[332]	CALL     	1 4 1	; 3 in 0 out
+	12	[333]	SELF     	1 0 5k	; "SetWidgetLuaBindingValue"
+	13	[333]	LOADK    	3 10	; "Btn_Notice_Visibility"
+	14	[333]	GETTABUP 	4 0 7	; _ENV "UE"
+	15	[333]	GETFIELD 	4 4 8	; "ESlateVisibility"
+	16	[333]	GETFIELD 	4 4 9	; "Collapsed"
+	17	[333]	CALL     	1 4 1	; 3 in 0 out
+	18	[334]	GETFIELD 	1 0 11	; "WidgetBP"
+	19	[334]	GETFIELD 	1 1 12	; "UMG_Common_RedDot"
+	20	[334]	SELF     	1 1 13k	; "SetVisibility"
+	21	[334]	GETTABUP 	3 0 7	; _ENV "UE"
+	22	[334]	GETFIELD 	3 3 8	; "ESlateVisibility"
+	23	[334]	GETFIELD 	3 3 9	; "Collapsed"
+	24	[334]	CALL     	1 3 1	; 2 in 0 out
+	25	[335]	GETFIELD 	1 0 14	; "InToolList"
+	26	[335]	TEST     	1 1
+	27	[335]	JMP      	6	; to 34
+	28	[336]	GETTABUP 	1 0 15	; _ENV "_SP"
+	29	[336]	GETFIELD 	1 1 16	; "UIManager"
+	30	[336]	SELF     	1 1 17k	; "SetNextNavigationTo"
+	31	[336]	GETFIELD 	3 0 11	; "WidgetBP"
+	32	[336]	GETFIELD 	3 3 18	; "Button_Air"
+	33	[336]	CALL     	1 3 1	; 2 in 0 out
+	34	[338]	SELF     	1 0 19k	; "RefreshPreDownloadButton"
+	35	[338]	CALL     	1 2 1	; 1 in 0 out
+	36	[339]	RETURN0  	
+constants (20) for 000001c9724a1d10:
+	0	S	"IsLoggedIn"
+	1	B	false
+	2	S	"SetWidgetLuaBindingLocalizedText"
+	3	S	"Btn_Change_Txt_Item_Text"
+	4	I	1010000023
+	5	S	"SetWidgetLuaBindingValue"
+	6	S	"Btn_ResRestore_Visibility"
+	7	S	"UE"
+	8	S	"ESlateVisibility"
+	9	S	"Collapsed"
+	10	S	"Btn_Notice_Visibility"
+	11	S	"WidgetBP"
+	12	S	"UMG_Common_RedDot"
+	13	S	"SetVisibility"
+	14	S	"InToolList"
+	15	S	"_SP"
+	16	S	"UIManager"
+	17	S	"SetNextNavigationTo"
+	18	S	"Button_Air"
+	19	S	"RefreshPreDownloadButton"
+locals (1) for 000001c9724a1d10:
+	0	self	1	37
+upvalues (1) for 000001c9724a1d10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:342,345> (4 instructions at 000001c9724a2730)
+2 params, 5 slots, 0 upvalues, 2 locals, 1 constant, 0 functions
+	1	[344]	SELF     	2 0 0k	; "ShowLoading"
+	2	[344]	LOADFALSE	4
+	3	[344]	CALL     	2 3 1	; 2 in 0 out
+	4	[345]	RETURN0  	
+constants (1) for 000001c9724a2730:
+	0	S	"ShowLoading"
+locals (2) for 000001c9724a2730:
+	0	self	1	5
+	1	MsgInfo	1	5
+upvalues (0) for 000001c9724a2730:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:348,356> (31 instructions at 000001c9724a1ec0)
+2 params, 6 slots, 1 upvalue, 2 locals, 11 constants, 0 functions
+	1	[349]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[349]	GETFIELD 	2 2 1	; "Logger"
+	3	[349]	GETFIELD 	2 2 2	; "Log"
+	4	[349]	LOADK    	3 3	; "[LoginProcedure] c_UMG_UserLogin_Main:OnAbortLogin Login flow finished with abort, errorCode = "
+	5	[349]	GETTABUP 	4 0 4	; _ENV "tostring"
+	6	[349]	MOVE     	5 1
+	7	[349]	CALL     	4 2 2	; 1 in 1 out
+	8	[349]	CONCAT   	3 2
+	9	[349]	CALL     	2 2 1	; 1 in 0 out
+	10	[351]	SELF     	2 0 5k	; "OnEndQueuing"
+	11	[351]	CALL     	2 2 1	; 1 in 0 out
+	12	[352]	GETFIELD 	2 0 6	; "ChildLuaObjects"
+	13	[352]	TEST     	2 0
+	14	[352]	JMP      	13	; to 28
+	15	[352]	GETFIELD 	2 0 6	; "ChildLuaObjects"
+	16	[352]	GETFIELD 	2 2 7	; "EndLoginQueue"
+	17	[352]	TEST     	2 0
+	18	[352]	JMP      	9	; to 28
+	19	[352]	GETTABUP 	2 0 8	; _ENV "type"
+	20	[352]	GETFIELD 	3 0 6	; "ChildLuaObjects"
+	21	[352]	GETFIELD 	3 3 7	; "EndLoginQueue"
+	22	[352]	CALL     	2 2 2	; 1 in 1 out
+	23	[352]	EQK      	2 9 0	; "function"
+	24	[352]	JMP      	3	; to 28
+	25	[353]	GETFIELD 	2 0 6	; "ChildLuaObjects"
+	26	[353]	SELF     	2 2 7k	; "EndLoginQueue"
+	27	[353]	CALL     	2 2 1	; 1 in 0 out
+	28	[355]	SELF     	2 0 10k	; "ShowLoading"
+	29	[355]	LOADFALSE	4
+	30	[355]	CALL     	2 3 1	; 2 in 0 out
+	31	[356]	RETURN0  	
+constants (11) for 000001c9724a1ec0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] c_UMG_UserLogin_Main:OnAbortLogin Login flow finished with abort, errorCode = "
+	4	S	"tostring"
+	5	S	"OnEndQueuing"
+	6	S	"ChildLuaObjects"
+	7	S	"EndLoginQueue"
+	8	S	"type"
+	9	S	"function"
+	10	S	"ShowLoading"
+locals (2) for 000001c9724a1ec0:
+	0	self	1	32
+	1	errorCode	1	32
+upvalues (1) for 000001c9724a1ec0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:360,378> (71 instructions at 000001c9724a1da0)
+5 params, 12 slots, 1 upvalue, 5 locals, 25 constants, 0 functions
+	1	[361]	GETTABUP 	5 0 0	; _ENV "_SP"
+	2	[361]	GETFIELD 	5 5 1	; "Logger"
+	3	[361]	GETFIELD 	5 5 2	; "Log"
+	4	[361]	GETTABUP 	6 0 3	; _ENV "string"
+	5	[361]	GETFIELD 	6 6 4	; "format"
+	6	[361]	LOADK    	7 5	; "[LoginProcedure] c_UMG_UserLogin_Main:OnDelEnterQueue RemainQueue=%s RemainTime=%s bSucceed=%s"
+	7	[362]	GETTABUP 	8 0 6	; _ENV "tostring"
+	8	[362]	MOVE     	9 1
+	9	[362]	CALL     	8 2 2	; 1 in 1 out
+	10	[362]	GETTABUP 	9 0 6	; _ENV "tostring"
+	11	[362]	MOVE     	10 2
+	12	[362]	CALL     	9 2 2	; 1 in 1 out
+	13	[362]	GETTABUP 	10 0 6	; _ENV "tostring"
+	14	[362]	MOVE     	11 3
+	15	[362]	CALL     	10 2 0	; 1 in all out
+	16	[361]	CALL     	6 0 0	; all in all out
+	17	[361]	CALL     	5 0 1	; all in 0 out
+	18	[363]	SELF     	5 0 7k	; "ShowLoading"
+	19	[363]	LOADFALSE	7
+	20	[363]	CALL     	5 3 1	; 2 in 0 out
+	21	[364]	TEST     	3 1
+	22	[364]	JMP      	3	; to 26
+	23	[365]	SELF     	5 0 8k	; "OnEndQueuing"
+	24	[365]	CALL     	5 2 1	; 1 in 0 out
+	25	[365]	JMP      	43	; to 69
+	26	[368]	GETFIELD 	5 0 9	; "WidgetBinding"
+	27	[368]	GETTABUP 	6 0 11	; _ENV "UE"
+	28	[368]	GETFIELD 	6 6 12	; "ESlateVisibility"
+	29	[368]	GETFIELD 	6 6 13	; "Visible"
+	30	[368]	SETFIELD 	5 10 6	; "Button_Start_Visibility"
+	31	[369]	GETFIELD 	5 0 14	; "WidgetBP"
+	32	[369]	GETFIELD 	5 5 15	; "Button_Start"
+	33	[369]	TEST     	5 0
+	34	[369]	JMP      	27	; to 62
+	35	[370]	GETFIELD 	5 0 14	; "WidgetBP"
+	36	[370]	GETFIELD 	5 5 15	; "Button_Start"
+	37	[370]	SELF     	5 5 16k	; "SetVisibility"
+	38	[370]	GETTABUP 	7 0 11	; _ENV "UE"
+	39	[370]	GETFIELD 	7 7 12	; "ESlateVisibility"
+	40	[370]	GETFIELD 	7 7 13	; "Visible"
+	41	[370]	CALL     	5 3 1	; 2 in 0 out
+	42	[371]	GETTABUP 	5 0 0	; _ENV "_SP"
+	43	[371]	GETFIELD 	5 5 1	; "Logger"
+	44	[371]	GETFIELD 	5 5 2	; "Log"
+	45	[371]	LOADK    	6 17	; "[LoginProcedure] OnDelEnterQueue: Button_Start set Visible, actual="
+	46	[371]	GETTABUP 	7 0 6	; _ENV "tostring"
+	47	[371]	GETFIELD 	8 0 14	; "WidgetBP"
+	48	[371]	GETFIELD 	8 8 15	; "Button_Start"
+	49	[371]	SELF     	8 8 18k	; "GetVisibility"
+	50	[371]	CALL     	8 2 0	; 1 in all out
+	51	[371]	CALL     	7 0 2	; all in 1 out
+	52	[371]	LOADK    	8 19	; " IsVisible="
+	53	[371]	GETTABUP 	9 0 6	; _ENV "tostring"
+	54	[371]	GETFIELD 	10 0 14	; "WidgetBP"
+	55	[371]	GETFIELD 	10 10 15	; "Button_Start"
+	56	[371]	SELF     	10 10 20k	; "IsVisible"
+	57	[371]	CALL     	10 2 0	; 1 in all out
+	58	[371]	CALL     	9 0 2	; all in 1 out
+	59	[371]	CONCAT   	6 4
+	60	[371]	CALL     	5 2 1	; 1 in 0 out
+	61	[371]	JMP      	5	; to 67
+	62	[373]	GETTABUP 	5 0 0	; _ENV "_SP"
+	63	[373]	GETFIELD 	5 5 1	; "Logger"
+	64	[373]	GETFIELD 	5 5 21	; "LogError"
+	65	[373]	LOADK    	6 22	; "[LoginProcedure] OnDelEnterQueue: Button_Start widget is nil!"
+	66	[373]	CALL     	5 2 1	; 1 in 0 out
+	67	[375]	SELF     	5 0 23k	; "OpenQueuingUMG"
+	68	[375]	CALL     	5 2 1	; 1 in 0 out
+	69	[377]	SELF     	5 0 24k	; "RefreshPreDownloadButton"
+	70	[377]	CALL     	5 2 1	; 1 in 0 out
+	71	[378]	RETURN0  	
+constants (25) for 000001c9724a1da0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"string"
+	4	S	"format"
+	5	S	"[LoginProcedure] c_UMG_UserLogin_Main:OnDelEnterQueue RemainQueue=%s RemainTime=%s bSucceed=%s"
+	6	S	"tostring"
+	7	S	"ShowLoading"
+	8	S	"OnEndQueuing"
+	9	S	"WidgetBinding"
+	10	S	"Button_Start_Visibility"
+	11	S	"UE"
+	12	S	"ESlateVisibility"
+	13	S	"Visible"
+	14	S	"WidgetBP"
+	15	S	"Button_Start"
+	16	S	"SetVisibility"
+	17	S	"[LoginProcedure] OnDelEnterQueue: Button_Start set Visible, actual="
+	18	S	"GetVisibility"
+	19	S	" IsVisible="
+	20	S	"IsVisible"
+	21	S	"LogError"
+	22	S	"[LoginProcedure] OnDelEnterQueue: Button_Start widget is nil!"
+	23	S	"OpenQueuingUMG"
+	24	S	"RefreshPreDownloadButton"
+locals (5) for 000001c9724a1da0:
+	0	self	1	72
+	1	RemainQueue	1	72
+	2	RemainTime	1	72
+	3	bSucceed	1	72
+	4	ErrStr	1	72
+upvalues (1) for 000001c9724a1da0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:381,397> (41 instructions at 000001c9724a1e30)
+1 param, 6 slots, 1 upvalue, 3 locals, 27 constants, 0 functions
+	1	[382]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[382]	GETFIELD 	1 1 1	; "Logger"
+	3	[382]	GETFIELD 	1 1 2	; "Log"
+	4	[382]	LOADK    	2 3	; "[LoginProcedure] c_UMG_UserLogin_Main:OpenQueuingUMG"
+	5	[382]	CALL     	1 2 1	; 1 in 0 out
+	6	[383]	GETTABUP 	1 0 0	; _ENV "_SP"
+	7	[383]	GETFIELD 	1 1 4	; "ModuleManager"
+	8	[383]	GETFIELD 	1 1 5	; "CurrentModule"
+	9	[383]	GETFIELD 	1 1 6	; "SubModules"
+	10	[383]	GETFIELD 	1 1 7	; "UserLogin"
+	11	[383]	GETFIELD 	1 1 8	; "SubSystems"
+	12	[383]	GETFIELD 	1 1 9	; "UserLoginLoad"
+	13	[384]	TEST     	1 1
+	14	[384]	JMP      	6	; to 21
+	15	[385]	GETTABUP 	2 0 0	; _ENV "_SP"
+	16	[385]	GETFIELD 	2 2 1	; "Logger"
+	17	[385]	GETFIELD 	2 2 10	; "LogError"
+	18	[385]	LOADK    	3 11	; "[LoginProcedure] OpenQueuingUMG: UserLoginLoad is nil"
+	19	[385]	CALL     	2 2 1	; 1 in 0 out
+	20	[386]	RETURN0  	
+	21	[388]	NEWTABLE 	2 0 0	; 0
+	22	[388]	EXTRAARG 	0
+	23	[389]	GETFIELD 	3 0 13	; "GetTextUseID"
+	24	[389]	LOADK    	4 14	; 1010000083
+	25	[389]	CALL     	3 2 2	; 1 in 1 out
+	26	[389]	SETFIELD 	2 12 3	; "Title"
+	27	[390]	GETFIELD 	3 0 13	; "GetTextUseID"
+	28	[390]	LOADK    	4 16	; 1010000096
+	29	[390]	CALL     	3 2 2	; 1 in 1 out
+	30	[390]	SETFIELD 	2 15 3	; "Content"
+	31	[391]	SETFIELD 	2 17 18k	; "CancelContentID" 1010000105
+	32	[392]	SETFIELD 	2 19 20k	; "ConfirmContentID" 1010000106
+	33	[393]	SETFIELD 	2 21 0	; "CallbackObject"
+	34	[394]	GETFIELD 	3 0 23	; "CancelQueuing"
+	35	[394]	SETFIELD 	2 22 3	; "CancelCallBack"
+	36	[395]	GETFIELD 	3 0 25	; "ConfirmQueuing"
+	37	[395]	SETFIELD 	2 24 3	; "ConfirmCallBack"
+	38	[396]	SELF     	3 1 26k	; "OnOpenDialog"
+	39	[396]	MOVE     	5 2
+	40	[396]	CALL     	3 3 1	; 2 in 0 out
+	41	[397]	RETURN0  	
+constants (27) for 000001c9724a1e30:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] c_UMG_UserLogin_Main:OpenQueuingUMG"
+	4	S	"ModuleManager"
+	5	S	"CurrentModule"
+	6	S	"SubModules"
+	7	S	"UserLogin"
+	8	S	"SubSystems"
+	9	S	"UserLoginLoad"
+	10	S	"LogError"
+	11	S	"[LoginProcedure] OpenQueuingUMG: UserLoginLoad is nil"
+	12	S	"Title"
+	13	S	"GetTextUseID"
+	14	I	1010000083
+	15	S	"Content"
+	16	I	1010000096
+	17	S	"CancelContentID"
+	18	I	1010000105
+	19	S	"ConfirmContentID"
+	20	I	1010000106
+	21	S	"CallbackObject"
+	22	S	"CancelCallBack"
+	23	S	"CancelQueuing"
+	24	S	"ConfirmCallBack"
+	25	S	"ConfirmQueuing"
+	26	S	"OnOpenDialog"
+locals (3) for 000001c9724a1e30:
+	0	self	1	42
+	1	UserLoginLoad	13	42
+	2	args	23	42
+upvalues (1) for 000001c9724a1e30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:400,402> (8 instructions at 000001c9724a27c0)
+1 param, 6 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[401]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[401]	GETFIELD 	1 1 1	; "UIManager"
+	3	[401]	SELF     	1 1 2k	; "SetNavigationContextId"
+	4	[401]	GETFIELD 	3 0 3	; "WidgetBP"
+	5	[401]	LOADI    	4 2
+	6	[401]	LOADTRUE 	5
+	7	[401]	CALL     	1 5 1	; 4 in 0 out
+	8	[402]	RETURN0  	
+constants (4) for 000001c9724a27c0:
+	0	S	"_SP"
+	1	S	"UIManager"
+	2	S	"SetNavigationContextId"
+	3	S	"WidgetBP"
+locals (1) for 000001c9724a27c0:
+	0	self	1	9
+upvalues (1) for 000001c9724a27c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:407,412> (19 instructions at 000001c9724a2460)
+1 param, 4 slots, 1 upvalue, 1 local, 12 constants, 0 functions
+	1	[408]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[408]	GETFIELD 	1 1 1	; "Logger"
+	3	[408]	GETFIELD 	1 1 2	; "Log"
+	4	[408]	LOADK    	2 3	; "[LoginProcedure] c_UMG_UserLogin_Main:StartQueuing Login flow started"
+	5	[408]	CALL     	1 2 1	; 1 in 0 out
+	6	[409]	SELF     	1 0 4k	; "ShowLoading"
+	7	[409]	LOADTRUE 	3
+	8	[409]	CALL     	1 3 1	; 2 in 0 out
+	9	[411]	GETTABUP 	1 0 0	; _ENV "_SP"
+	10	[411]	GETFIELD 	1 1 5	; "ModuleManager"
+	11	[411]	GETFIELD 	1 1 6	; "CurrentModule"
+	12	[411]	GETFIELD 	1 1 7	; "SubModules"
+	13	[411]	GETFIELD 	1 1 8	; "LoginV1"
+	14	[411]	GETFIELD 	1 1 9	; "SubSystems"
+	15	[411]	GETFIELD 	1 1 10	; "SystemV1"
+	16	[411]	SELF     	1 1 11k	; "ConnectToSelectedServer"
+	17	[411]	LOADTRUE 	3
+	18	[411]	CALL     	1 3 1	; 2 in 0 out
+	19	[412]	RETURN0  	
+constants (12) for 000001c9724a2460:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] c_UMG_UserLogin_Main:StartQueuing Login flow started"
+	4	S	"ShowLoading"
+	5	S	"ModuleManager"
+	6	S	"CurrentModule"
+	7	S	"SubModules"
+	8	S	"LoginV1"
+	9	S	"SubSystems"
+	10	S	"SystemV1"
+	11	S	"ConnectToSelectedServer"
+locals (1) for 000001c9724a2460:
+	0	self	1	20
+upvalues (1) for 000001c9724a2460:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:415,442> (82 instructions at 000001c9724a2100)
+1 param, 7 slots, 1 upvalue, 2 locals, 27 constants, 0 functions
+	1	[416]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[416]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[416]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[416]	GETFIELD 	1 1 3	; "SubModules"
+	5	[416]	GETFIELD 	1 1 4	; "UserLogin"
+	6	[416]	GETFIELD 	1 1 5	; "SubSystems"
+	7	[416]	GETFIELD 	1 1 6	; "UserLoginLoad"
+	8	[416]	SELF     	1 1 7k	; "QueueEndsCloseUI"
+	9	[416]	CALL     	1 2 1	; 1 in 0 out
+	10	[421]	GETTABUP 	1 0 0	; _ENV "_SP"
+	11	[421]	GETFIELD 	1 1 8	; "CPPUtil"
+	12	[421]	GETFIELD 	1 1 9	; "IsHotUpdate"
+	13	[421]	CALL     	1 1 2	; 0 in 1 out
+	14	[421]	TEST     	1 0
+	15	[421]	JMP      	5	; to 21
+	16	[421]	GETTABUP 	1 0 0	; _ENV "_SP"
+	17	[421]	GETFIELD 	1 1 10	; "VersionUpdateManager"
+	18	[421]	GETFIELD 	1 1 11	; "AuditNoDownload"
+	19	[422]	TEST     	1 0
+	20	[422]	JMP      	5	; to 26
+	21	[422]	GETTABUP 	1 0 12	; _ENV "UE"
+	22	[422]	GETFIELD 	1 1 13	; "ESlateVisibility"
+	23	[422]	GETFIELD 	1 1 14	; "Collapsed"
+	24	[422]	TEST     	1 1
+	25	[422]	JMP      	3	; to 29
+	26	[422]	GETTABUP 	1 0 12	; _ENV "UE"
+	27	[422]	GETFIELD 	1 1 13	; "ESlateVisibility"
+	28	[422]	GETFIELD 	1 1 15	; "Visible"
+	29	[423]	SELF     	2 0 16k	; "SetWidgetLuaBindingValue"
+	30	[423]	LOADK    	4 17	; "Btn_ResRestore_Visibility"
+	31	[423]	MOVE     	5 1
+	32	[423]	CALL     	2 4 1	; 3 in 0 out
+	33	[426]	GETTABUP 	2 0 0	; _ENV "_SP"
+	34	[426]	GETFIELD 	2 2 18	; "GEnv"
+	35	[426]	GETFIELD 	2 2 19	; "AuthRequired"
+	36	[426]	TEST     	2 0
+	37	[426]	JMP      	8	; to 46
+	38	[427]	GETTABUP 	2 0 0	; _ENV "_SP"
+	39	[427]	GETFIELD 	2 2 20	; "UIManager"
+	40	[427]	SELF     	2 2 21k	; "SetNavigationContextId"
+	41	[427]	GETFIELD 	4 0 22	; "WidgetBP"
+	42	[427]	LOADI    	5 2
+	43	[427]	LOADTRUE 	6
+	44	[427]	CALL     	2 5 1	; 4 in 0 out
+	45	[427]	JMP      	7	; to 53
+	46	[429]	GETTABUP 	2 0 0	; _ENV "_SP"
+	47	[429]	GETFIELD 	2 2 20	; "UIManager"
+	48	[429]	SELF     	2 2 21k	; "SetNavigationContextId"
+	49	[429]	GETFIELD 	4 0 22	; "WidgetBP"
+	50	[429]	LOADI    	5 1
+	51	[429]	LOADTRUE 	6
+	52	[429]	CALL     	2 5 1	; 4 in 0 out
+	53	[433]	GETFIELD 	2 0 22	; "WidgetBP"
+	54	[433]	GETFIELD 	2 2 23	; "Button_Start"
+	55	[433]	TEST     	2 0
+	56	[433]	JMP      	20	; to 77
+	57	[434]	GETTABUP 	2 0 0	; _ENV "_SP"
+	58	[434]	GETFIELD 	2 2 18	; "GEnv"
+	59	[434]	GETFIELD 	2 2 19	; "AuthRequired"
+	60	[434]	TEST     	2 0
+	61	[434]	JMP      	8	; to 70
+	62	[435]	GETFIELD 	2 0 22	; "WidgetBP"
+	63	[435]	GETFIELD 	2 2 23	; "Button_Start"
+	64	[435]	SELF     	2 2 24k	; "SetVisibility"
+	65	[435]	GETTABUP 	4 0 12	; _ENV "UE"
+	66	[435]	GETFIELD 	4 4 13	; "ESlateVisibility"
+	67	[435]	GETFIELD 	4 4 15	; "Visible"
+	68	[435]	CALL     	2 3 1	; 2 in 0 out
+	69	[435]	JMP      	7	; to 77
+	70	[437]	GETFIELD 	2 0 22	; "WidgetBP"
+	71	[437]	GETFIELD 	2 2 23	; "Button_Start"
+	72	[437]	SELF     	2 2 24k	; "SetVisibility"
+	73	[437]	GETTABUP 	4 0 12	; _ENV "UE"
+	74	[437]	GETFIELD 	4 4 13	; "ESlateVisibility"
+	75	[437]	GETFIELD 	4 4 14	; "Collapsed"
+	76	[437]	CALL     	2 3 1	; 2 in 0 out
+	77	[440]	SELF     	2 0 25k	; "ShowLoading"
+	78	[440]	LOADFALSE	4
+	79	[440]	CALL     	2 3 1	; 2 in 0 out
+	80	[441]	SELF     	2 0 26k	; "RefreshPreDownloadButton"
+	81	[441]	CALL     	2 2 1	; 1 in 0 out
+	82	[442]	RETURN0  	
+constants (27) for 000001c9724a2100:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"UserLogin"
+	5	S	"SubSystems"
+	6	S	"UserLoginLoad"
+	7	S	"QueueEndsCloseUI"
+	8	S	"CPPUtil"
+	9	S	"IsHotUpdate"
+	10	S	"VersionUpdateManager"
+	11	S	"AuditNoDownload"
+	12	S	"UE"
+	13	S	"ESlateVisibility"
+	14	S	"Collapsed"
+	15	S	"Visible"
+	16	S	"SetWidgetLuaBindingValue"
+	17	S	"Btn_ResRestore_Visibility"
+	18	S	"GEnv"
+	19	S	"AuthRequired"
+	20	S	"UIManager"
+	21	S	"SetNavigationContextId"
+	22	S	"WidgetBP"
+	23	S	"Button_Start"
+	24	S	"SetVisibility"
+	25	S	"ShowLoading"
+	26	S	"RefreshPreDownloadButton"
+locals (2) for 000001c9724a2100:
+	0	self	1	83
+	1	resRestoreVisibility	29	83
+upvalues (1) for 000001c9724a2100:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:445,448> (10 instructions at 000001c9724a2070)
+1 param, 4 slots, 1 upvalue, 2 locals, 8 constants, 0 functions
+	1	[446]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[446]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[446]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[446]	GETFIELD 	1 1 3	; "SubModules"
+	5	[446]	GETFIELD 	1 1 4	; "LoginV1"
+	6	[446]	GETFIELD 	1 1 5	; "SubSystems"
+	7	[446]	GETFIELD 	1 1 6	; "QueueSystem"
+	8	[447]	SELF     	2 1 7k	; "QuitQueueReq"
+	9	[447]	CALL     	2 2 1	; 1 in 0 out
+	10	[448]	RETURN0  	
+constants (8) for 000001c9724a2070:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"LoginV1"
+	5	S	"SubSystems"
+	6	S	"QueueSystem"
+	7	S	"QuitQueueReq"
+locals (2) for 000001c9724a2070:
+	0	self	1	11
+	1	LoginQueueSystem	8	11
+upvalues (1) for 000001c9724a2070:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:452,462> (34 instructions at 000001c9724a24f0)
+1 param, 4 slots, 1 upvalue, 1 local, 16 constants, 0 functions
+	1	[453]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[453]	GETFIELD 	1 1 1	; "Logger"
+	3	[453]	GETFIELD 	1 1 2	; "Log"
+	4	[453]	LOADK    	2 3	; "[LoginProcedure] c_UMG_UserLogin_Main:EnterGame - queue done, version checked"
+	5	[453]	CALL     	1 2 1	; 1 in 0 out
+	6	[454]	GETTABUP 	1 0 0	; _ENV "_SP"
+	7	[454]	GETFIELD 	1 1 4	; "ModuleManager"
+	8	[454]	GETFIELD 	1 1 5	; "CurrentModule"
+	9	[454]	GETFIELD 	1 1 6	; "SubModules"
+	10	[454]	GETFIELD 	1 1 7	; "UserLogin"
+	11	[454]	GETFIELD 	1 1 8	; "SubSystems"
+	12	[454]	GETFIELD 	1 1 9	; "UserLoginLoad"
+	13	[454]	SELF     	1 1 10k	; "QueueEndsCloseUI"
+	14	[454]	CALL     	1 2 1	; 1 in 0 out
+	15	[455]	GETTABUP 	1 0 0	; _ENV "_SP"
+	16	[455]	GETFIELD 	1 1 11	; "VersionUpdateManager"
+	17	[455]	GETFIELD 	1 1 12	; "Authentic"
+	18	[455]	SELF     	1 1 13k	; "CanEnterGame"
+	19	[455]	CALL     	1 2 2	; 1 in 1 out
+	20	[455]	TEST     	1 0
+	21	[455]	JMP      	4	; to 26
+	22	[456]	SELF     	1 0 14k	; "ShowLoading"
+	23	[456]	LOADTRUE 	3
+	24	[456]	CALL     	1 3 1	; 2 in 0 out
+	25	[456]	JMP      	8	; to 34
+	26	[459]	GETTABUP 	1 0 0	; _ENV "_SP"
+	27	[459]	GETFIELD 	1 1 1	; "Logger"
+	28	[459]	GETFIELD 	1 1 2	; "Log"
+	29	[459]	LOADK    	2 15	; "[LoginProcedure] EnterGame: blocked by anti-addiction, stop loading and stay on login screen"
+	30	[459]	CALL     	1 2 1	; 1 in 0 out
+	31	[460]	SELF     	1 0 14k	; "ShowLoading"
+	32	[460]	LOADFALSE	3
+	33	[460]	CALL     	1 3 1	; 2 in 0 out
+	34	[462]	RETURN0  	
+constants (16) for 000001c9724a24f0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] c_UMG_UserLogin_Main:EnterGame - queue done, version checked"
+	4	S	"ModuleManager"
+	5	S	"CurrentModule"
+	6	S	"SubModules"
+	7	S	"UserLogin"
+	8	S	"SubSystems"
+	9	S	"UserLoginLoad"
+	10	S	"QueueEndsCloseUI"
+	11	S	"VersionUpdateManager"
+	12	S	"Authentic"
+	13	S	"CanEnterGame"
+	14	S	"ShowLoading"
+	15	S	"[LoginProcedure] EnterGame: blocked by anti-addiction, stop loading and stay on login screen"
+locals (1) for 000001c9724a24f0:
+	0	self	1	35
+upvalues (1) for 000001c9724a24f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:467,501> (111 instructions at 000001c9724a28e0)
+1 param, 9 slots, 1 upvalue, 2 locals, 34 constants, 0 functions
+	1	[468]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[468]	GETFIELD 	1 1 1	; "Logger"
+	3	[468]	GETFIELD 	1 1 2	; "Log"
+	4	[468]	LOADK    	2 3	; "[LoginProcedure] Button_Start_OnClicked fired! IsLoggedIn="
+	5	[468]	GETTABUP 	3 0 4	; _ENV "tostring"
+	6	[468]	GETFIELD 	4 0 5	; "IsLoggedIn"
+	7	[468]	CALL     	3 2 2	; 1 in 1 out
+	8	[468]	LOADK    	4 6	; " AuthRequired="
+	9	[468]	GETTABUP 	5 0 4	; _ENV "tostring"
+	10	[468]	GETTABUP 	6 0 0	; _ENV "_SP"
+	11	[468]	GETFIELD 	6 6 7	; "GEnv"
+	12	[468]	GETFIELD 	6 6 8	; "AuthRequired"
+	13	[468]	CALL     	5 2 2	; 1 in 1 out
+	14	[468]	CONCAT   	2 4
+	15	[468]	CALL     	1 2 1	; 1 in 0 out
+	16	[469]	GETTABUP 	1 0 0	; _ENV "_SP"
+	17	[469]	GETFIELD 	1 1 9	; "ModuleManager"
+	18	[469]	GETFIELD 	1 1 10	; "CurrentModule"
+	19	[469]	GETFIELD 	1 1 11	; "SubModules"
+	20	[469]	GETFIELD 	1 1 12	; "LoginV1"
+	21	[469]	GETFIELD 	1 1 13	; "SubSystems"
+	22	[469]	GETFIELD 	1 1 14	; "QueueSystem"
+	23	[470]	GETTABUP 	2 0 0	; _ENV "_SP"
+	24	[470]	GETFIELD 	2 2 1	; "Logger"
+	25	[470]	GETFIELD 	2 2 2	; "Log"
+	26	[470]	LOADK    	3 15	; "[LoginProcedure] Button_Start_OnClicked: IsInQueue="
+	27	[470]	GETTABUP 	4 0 4	; _ENV "tostring"
+	28	[470]	SELF     	5 1 16k	; "IsInQueue"
+	29	[470]	CALL     	5 2 0	; 1 in all out
+	30	[470]	CALL     	4 0 2	; all in 1 out
+	31	[470]	LOADK    	5 17	; " QueueState="
+	32	[470]	GETTABUP 	6 0 4	; _ENV "tostring"
+	33	[470]	SELF     	7 1 18k	; "GetCurState"
+	34	[470]	CALL     	7 2 0	; 1 in all out
+	35	[470]	CALL     	6 0 2	; all in 1 out
+	36	[470]	CONCAT   	3 4
+	37	[470]	CALL     	2 2 1	; 1 in 0 out
+	38	[472]	GETTABUP 	2 0 0	; _ENV "_SP"
+	39	[472]	GETFIELD 	2 2 19	; "VersionUpdateManager"
+	40	[472]	GETFIELD 	2 2 20	; "Authentic"
+	41	[472]	SELF     	2 2 21k	; "CanEnterGame"
+	42	[472]	CALL     	2 2 2	; 1 in 1 out
+	43	[472]	TEST     	2 1
+	44	[472]	JMP      	6	; to 51
+	45	[473]	GETTABUP 	2 0 0	; _ENV "_SP"
+	46	[473]	GETFIELD 	2 2 1	; "Logger"
+	47	[473]	GETFIELD 	2 2 2	; "Log"
+	48	[473]	LOADK    	3 22	; "[LoginProcedure] Button_Start: blocked by anti-addiction, ignore click"
+	49	[473]	CALL     	2 2 1	; 1 in 0 out
+	50	[474]	RETURN0  	
+	51	[477]	SELF     	2 1 16k	; "IsInQueue"
+	52	[477]	CALL     	2 2 2	; 1 in 1 out
+	53	[477]	TEST     	2 0
+	54	[477]	JMP      	8	; to 63
+	55	[478]	GETTABUP 	2 0 0	; _ENV "_SP"
+	56	[478]	GETFIELD 	2 2 1	; "Logger"
+	57	[478]	GETFIELD 	2 2 2	; "Log"
+	58	[478]	LOADK    	3 23	; "[LoginProcedure] Button_Start: in queue -> OpenQueuingUMG"
+	59	[478]	CALL     	2 2 1	; 1 in 0 out
+	60	[479]	SELF     	2 0 24k	; "OpenQueuingUMG"
+	61	[479]	CALL     	2 2 1	; 1 in 0 out
+	62	[480]	RETURN0  	
+	63	[483]	SELF     	2 1 25k	; "IsLoginFlowActive"
+	64	[483]	CALL     	2 2 2	; 1 in 1 out
+	65	[483]	TEST     	2 0
+	66	[483]	JMP      	12	; to 79
+	67	[484]	GETTABUP 	2 0 0	; _ENV "_SP"
+	68	[484]	GETFIELD 	2 2 1	; "Logger"
+	69	[484]	GETFIELD 	2 2 2	; "Log"
+	70	[484]	LOADK    	3 26	; "[LoginProcedure] Button_Start: login flow busy (state="
+	71	[484]	GETTABUP 	4 0 4	; _ENV "tostring"
+	72	[484]	SELF     	5 1 18k	; "GetCurState"
+	73	[484]	CALL     	5 2 0	; 1 in all out
+	74	[484]	CALL     	4 0 2	; all in 1 out
+	75	[484]	LOADK    	5 27	; "), ignore duplicate click"
+	76	[484]	CONCAT   	3 3
+	77	[484]	CALL     	2 2 1	; 1 in 0 out
+	78	[485]	RETURN0  	
+	79	[488]	GETFIELD 	2 0 5	; "IsLoggedIn"
+	80	[488]	TEST     	2 0
+	81	[488]	JMP      	8	; to 90
+	82	[489]	GETTABUP 	2 0 0	; _ENV "_SP"
+	83	[489]	GETFIELD 	2 2 1	; "Logger"
+	84	[489]	GETFIELD 	2 2 2	; "Log"
+	85	[489]	LOADK    	3 28	; "[LoginProcedure] Button_Start: logged in, not in queue -> StartQueuing"
+	86	[489]	CALL     	2 2 1	; 1 in 0 out
+	87	[490]	SELF     	2 0 29k	; "StartQueuing"
+	88	[490]	CALL     	2 2 1	; 1 in 0 out
+	89	[490]	JMP      	21	; to 111
+	90	[492]	GETTABUP 	2 0 0	; _ENV "_SP"
+	91	[492]	GETFIELD 	2 2 7	; "GEnv"
+	92	[492]	GETFIELD 	2 2 8	; "AuthRequired"
+	93	[492]	TEST     	2 0
+	94	[492]	JMP      	11	; to 106
+	95	[493]	GETTABUP 	2 0 0	; _ENV "_SP"
+	96	[493]	GETFIELD 	2 2 1	; "Logger"
+	97	[493]	GETFIELD 	2 2 2	; "Log"
+	98	[493]	LOADK    	3 30	; "[LoginProcedure] Button_Start: auth not logged in -> HeLogin"
+	99	[493]	CALL     	2 2 1	; 1 in 0 out
+	100	[495]	GETTABUP 	2 0 0	; _ENV "_SP"
+	101	[495]	GETFIELD 	2 2 19	; "VersionUpdateManager"
+	102	[495]	GETFIELD 	2 2 20	; "Authentic"
+	103	[495]	SELF     	2 2 31k	; "HeLogin"
+	104	[495]	CALL     	2 2 1	; 1 in 0 out
+	105	[495]	JMP      	5	; to 111
+	106	[498]	GETTABUP 	2 0 0	; _ENV "_SP"
+	107	[498]	GETFIELD 	2 2 1	; "Logger"
+	108	[498]	GETFIELD 	2 2 32	; "LogWarn"
+	109	[498]	LOADK    	3 33	; "[LoginProcedure] Button_Start: unauth & not logged in -> nothing to do (button should be Collapsed)"
+	110	[498]	CALL     	2 2 1	; 1 in 0 out
+	111	[501]	RETURN0  	
+constants (34) for 000001c9724a28e0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] Button_Start_OnClicked fired! IsLoggedIn="
+	4	S	"tostring"
+	5	S	"IsLoggedIn"
+	6	S	" AuthRequired="
+	7	S	"GEnv"
+	8	S	"AuthRequired"
+	9	S	"ModuleManager"
+	10	S	"CurrentModule"
+	11	S	"SubModules"
+	12	S	"LoginV1"
+	13	S	"SubSystems"
+	14	S	"QueueSystem"
+	15	S	"[LoginProcedure] Button_Start_OnClicked: IsInQueue="
+	16	S	"IsInQueue"
+	17	S	" QueueState="
+	18	S	"GetCurState"
+	19	S	"VersionUpdateManager"
+	20	S	"Authentic"
+	21	S	"CanEnterGame"
+	22	S	"[LoginProcedure] Button_Start: blocked by anti-addiction, ignore click"
+	23	S	"[LoginProcedure] Button_Start: in queue -> OpenQueuingUMG"
+	24	S	"OpenQueuingUMG"
+	25	S	"IsLoginFlowActive"
+	26	S	"[LoginProcedure] Button_Start: login flow busy (state="
+	27	S	"), ignore duplicate click"
+	28	S	"[LoginProcedure] Button_Start: logged in, not in queue -> StartQueuing"
+	29	S	"StartQueuing"
+	30	S	"[LoginProcedure] Button_Start: auth not logged in -> HeLogin"
+	31	S	"HeLogin"
+	32	S	"LogWarn"
+	33	S	"[LoginProcedure] Button_Start: unauth & not logged in -> nothing to do (button should be Collapsed)"
+locals (2) for 000001c9724a28e0:
+	0	self	1	112
+	1	LoginQueueSystem	23	112
+upvalues (1) for 000001c9724a28e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:507,517> (20 instructions at 000001c9724a23d0)
+1 param, 6 slots, 1 upvalue, 3 locals, 9 constants, 0 functions
+	1	[508]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[508]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[508]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[508]	GETFIELD 	1 1 3	; "SubModules"
+	5	[508]	GETFIELD 	1 1 4	; "LoginV1"
+	6	[509]	TEST     	1 0
+	7	[509]	JMP      	2	; to 10
+	8	[510]	SELF     	2 1 5k	; "OpenLimitAge"
+	9	[510]	CALL     	2 2 1	; 1 in 0 out
+	10	[513]	GETTABUP 	2 0 0	; _ENV "_SP"
+	11	[513]	GETFIELD 	2 2 1	; "ModuleManager"
+	12	[513]	GETFIELD 	2 2 2	; "CurrentModule"
+	13	[513]	GETFIELD 	2 2 3	; "SubModules"
+	14	[513]	GETFIELD 	2 2 6	; "VersionUpdate"
+	15	[514]	TEST     	2 0
+	16	[514]	JMP      	3	; to 20
+	17	[515]	SELF     	3 2 7k	; "OpenAgreementPopup"
+	18	[515]	LOADK    	5 8	; "LimitAge"
+	19	[515]	CALL     	3 3 1	; 2 in 0 out
+	20	[517]	RETURN0  	
+constants (9) for 000001c9724a23d0:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"LoginV1"
+	5	S	"OpenLimitAge"
+	6	S	"VersionUpdate"
+	7	S	"OpenAgreementPopup"
+	8	S	"LimitAge"
+locals (3) for 000001c9724a23d0:
+	0	self	1	21
+	1	LoginModule	6	21
+	2	VersionUpdateModule	15	21
+upvalues (1) for 000001c9724a23d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:519,521> (6 instructions at 000001c9724a22b0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[520]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[520]	GETFIELD 	1 1 1	; "USPUIFunctionLibrary"
+	3	[520]	GETFIELD 	1 1 2	; "LaunchURLByHeSDK"
+	4	[520]	LOADK    	2 3	; "https://beian.miit.gov.cn/"
+	5	[520]	CALL     	1 2 1	; 1 in 0 out
+	6	[521]	RETURN0  	
+constants (4) for 000001c9724a22b0:
+	0	S	"UE"
+	1	S	"USPUIFunctionLibrary"
+	2	S	"LaunchURLByHeSDK"
+	3	S	"https://beian.miit.gov.cn/"
+locals (1) for 000001c9724a22b0:
+	0	self	1	7
+upvalues (1) for 000001c9724a22b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:524,526> (8 instructions at 000001c9724a2340)
+1 param, 3 slots, 1 upvalue, 1 local, 6 constants, 0 functions
+	1	[525]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[525]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[525]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[525]	GETFIELD 	1 1 3	; "SubModules"
+	5	[525]	GETFIELD 	1 1 4	; "Announcement"
+	6	[525]	SELF     	1 1 5k	; "OpenAnnouncePanel"
+	7	[525]	CALL     	1 2 1	; 1 in 0 out
+	8	[526]	RETURN0  	
+constants (6) for 000001c9724a2340:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"Announcement"
+	5	S	"OpenAnnouncePanel"
+locals (1) for 000001c9724a2340:
+	0	self	1	9
+upvalues (1) for 000001c9724a2340:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:529,531> (8 instructions at 000001c9724a2610)
+1 param, 3 slots, 1 upvalue, 1 local, 6 constants, 0 functions
+	1	[530]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[530]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[530]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[530]	GETFIELD 	1 1 3	; "SubModules"
+	5	[530]	GETFIELD 	1 1 4	; "GameSettingUI"
+	6	[530]	SELF     	1 1 5k	; "OnOpenUI"
+	7	[530]	CALL     	1 2 1	; 1 in 0 out
+	8	[531]	RETURN0  	
+constants (6) for 000001c9724a2610:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"GameSettingUI"
+	5	S	"OnOpenUI"
+locals (1) for 000001c9724a2610:
+	0	self	1	9
+upvalues (1) for 000001c9724a2610:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:536,558> (40 instructions at 000001c9724a2580)
+1 param, 7 slots, 1 upvalue, 4 locals, 27 constants, 0 functions
+	1	[538]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[538]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[538]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[538]	GETFIELD 	1 1 3	; "SubModules"
+	5	[538]	GETFIELD 	1 1 4	; "Popup"
+	6	[539]	TESTSET  	2 1 0
+	7	[539]	JMP      	3	; to 11
+	8	[539]	SELF     	2 1 5k	; "GetSubModuleSystem"
+	9	[539]	LOADK    	4 6	; "PopupSystem"
+	10	[539]	CALL     	2 3 2	; 2 in 1 out
+	11	[540]	TEST     	2 1
+	12	[540]	JMP      	6	; to 19
+	13	[541]	GETTABUP 	3 0 0	; _ENV "_SP"
+	14	[541]	GETFIELD 	3 3 7	; "Logger"
+	15	[541]	GETFIELD 	3 3 8	; "LogError"
+	16	[541]	LOADK    	4 9	; "c_UMG_UserLogin_Main:PopupSystem is nil, skip clearing PSO"
+	17	[541]	CALL     	3 2 1	; 1 in 0 out
+	18	[542]	RETURN0  	
+	19	[545]	NEWTABLE 	3 0 0	; 0
+	20	[545]	EXTRAARG 	0
+	21	[547]	GETFIELD 	4 0 11	; "GetTextUseID"
+	22	[547]	LOADK    	5 12	; 1010300371
+	23	[547]	CALL     	4 2 2	; 1 in 1 out
+	24	[547]	SETFIELD 	3 10 4	; "title"
+	25	[549]	GETFIELD 	4 0 11	; "GetTextUseID"
+	26	[549]	LOADK    	5 14	; 1010300372
+	27	[549]	CALL     	4 2 2	; 1 in 1 out
+	28	[549]	SETFIELD 	3 13 4	; "content"
+	29	[550]	SETFIELD 	3 15 0	; "luaObject"
+	30	[551]	GETFIELD 	4 0 17	; "OnConfirmClearPSO"
+	31	[551]	SETFIELD 	3 16 4	; "confirmCallBack"
+	32	[553]	GETFIELD 	4 0 19	; "OnCancelClearPSO"
+	33	[553]	SETFIELD 	3 18 4	; "cancelCallBack"
+	34	[554]	SETFIELD 	3 20 21k	; "ConfirmDescId" 1010300233
+	35	[555]	SETFIELD 	3 22 23k	; "CancelDescId" 1010300232
+	36	[556]	SETFIELD 	3 24 25k	; "isNotShowClose" true
+	37	[557]	SELF     	4 2 26k	; "OnOpenDialog"
+	38	[557]	MOVE     	6 3
+	39	[557]	CALL     	4 3 1	; 2 in 0 out
+	40	[558]	RETURN0  	
+constants (27) for 000001c9724a2580:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"Popup"
+	5	S	"GetSubModuleSystem"
+	6	S	"PopupSystem"
+	7	S	"Logger"
+	8	S	"LogError"
+	9	S	"c_UMG_UserLogin_Main:PopupSystem is nil, skip clearing PSO"
+	10	S	"title"
+	11	S	"GetTextUseID"
+	12	I	1010300371
+	13	S	"content"
+	14	I	1010300372
+	15	S	"luaObject"
+	16	S	"confirmCallBack"
+	17	S	"OnConfirmClearPSO"
+	18	S	"cancelCallBack"
+	19	S	"OnCancelClearPSO"
+	20	S	"ConfirmDescId"
+	21	I	1010300233
+	22	S	"CancelDescId"
+	23	I	1010300232
+	24	S	"isNotShowClose"
+	25	B	true
+	26	S	"OnOpenDialog"
+locals (4) for 000001c9724a2580:
+	0	self	1	41
+	1	Popup	6	41
+	2	PopupSystem	11	41
+	3	args	21	41
+upvalues (1) for 000001c9724a2580:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:561,564> (12 instructions at 000001c9724a26a0)
+1 param, 3 slots, 1 upvalue, 1 local, 8 constants, 0 functions
+	1	[562]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[562]	GETFIELD 	1 1 1	; "Logger"
+	3	[562]	GETFIELD 	1 1 2	; "Log"
+	4	[562]	LOADK    	2 3	; "c_UMG_UserLogin_Main:ClearPSO confirmed, clearing PSO markers"
+	5	[562]	CALL     	1 2 1	; 1 in 0 out
+	6	[563]	GETTABUP 	1 0 4	; _ENV "UE"
+	7	[563]	GETFIELD 	1 1 5	; "UPSOCompileExt"
+	8	[563]	GETFIELD 	1 1 6	; "Get"
+	9	[563]	CALL     	1 1 2	; 0 in 1 out
+	10	[563]	SELF     	1 1 7k	; "ClearPSOMarkers"
+	11	[563]	CALL     	1 2 1	; 1 in 0 out
+	12	[564]	RETURN0  	
+constants (8) for 000001c9724a26a0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"c_UMG_UserLogin_Main:ClearPSO confirmed, clearing PSO markers"
+	4	S	"UE"
+	5	S	"UPSOCompileExt"
+	6	S	"Get"
+	7	S	"ClearPSOMarkers"
+locals (1) for 000001c9724a26a0:
+	0	self	1	13
+upvalues (1) for 000001c9724a26a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:567,568> (1 instruction at 000001c9724a1ad0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[568]	RETURN0  	
+constants (0) for 000001c9724a1ad0:
+locals (1) for 000001c9724a1ad0:
+	0	self	1	2
+upvalues (0) for 000001c9724a1ad0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:574,589> (26 instructions at 000001c9724a1b60)
+1 param, 3 slots, 1 upvalue, 1 local, 10 constants, 0 functions
+	1	[575]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[575]	GETFIELD 	1 1 1	; "GEnv"
+	3	[575]	GETFIELD 	1 1 2	; "AuthRequired"
+	4	[575]	TEST     	1 0
+	5	[575]	JMP      	12	; to 18
+	6	[576]	GETFIELD 	1 0 3	; "IsLoggedIn"
+	7	[576]	TEST     	1 0
+	8	[576]	JMP      	3	; to 12
+	9	[577]	SELF     	1 0 4k	; "RequestLogOutGame"
+	10	[577]	CALL     	1 2 1	; 1 in 0 out
+	11	[577]	JMP      	14	; to 26
+	12	[580]	GETTABUP 	1 0 0	; _ENV "_SP"
+	13	[580]	GETFIELD 	1 1 5	; "VersionUpdateManager"
+	14	[580]	GETFIELD 	1 1 6	; "Authentic"
+	15	[580]	SELF     	1 1 7k	; "HeLogin"
+	16	[580]	CALL     	1 2 1	; 1 in 0 out
+	17	[581]	JMP      	8	; to 26
+	18	[583]	GETFIELD 	1 0 3	; "IsLoggedIn"
+	19	[583]	TEST     	1 0
+	20	[583]	JMP      	3	; to 24
+	21	[584]	SELF     	1 0 8k	; "OnHeLoginOut"
+	22	[584]	CALL     	1 2 1	; 1 in 0 out
+	23	[584]	JMP      	2	; to 26
+	24	[586]	SELF     	1 0 9k	; "OnAuthenticDone"
+	25	[586]	CALL     	1 2 1	; 1 in 0 out
+	26	[589]	RETURN0  	
+constants (10) for 000001c9724a1b60:
+	0	S	"_SP"
+	1	S	"GEnv"
+	2	S	"AuthRequired"
+	3	S	"IsLoggedIn"
+	4	S	"RequestLogOutGame"
+	5	S	"VersionUpdateManager"
+	6	S	"Authentic"
+	7	S	"HeLogin"
+	8	S	"OnHeLoginOut"
+	9	S	"OnAuthenticDone"
+locals (1) for 000001c9724a1b60:
+	0	self	1	27
+upvalues (1) for 000001c9724a1b60:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:591,609> (48 instructions at 000001c9724a1bf0)
+1 param, 6 slots, 1 upvalue, 3 locals, 26 constants, 0 functions
+	1	[592]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[592]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[592]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[592]	GETFIELD 	1 1 3	; "SubModules"
+	5	[592]	GETFIELD 	1 1 4	; "LoginV1"
+	6	[592]	GETFIELD 	1 1 5	; "SubSystems"
+	7	[592]	GETFIELD 	1 1 6	; "QueueSystem"
+	8	[593]	SELF     	2 1 7k	; "IsInQueue"
+	9	[593]	CALL     	2 2 2	; 1 in 1 out
+	10	[593]	TEST     	2 0
+	11	[593]	JMP      	26	; to 38
+	12	[594]	NEWTABLE 	2 0 0	; 0
+	13	[594]	EXTRAARG 	0
+	14	[595]	GETFIELD 	3 0 9	; "GetTextUseID"
+	15	[595]	LOADK    	4 10	; 1010000083
+	16	[595]	CALL     	3 2 2	; 1 in 1 out
+	17	[595]	SETFIELD 	2 8 3	; "Title"
+	18	[596]	GETFIELD 	3 0 9	; "GetTextUseID"
+	19	[596]	LOADK    	4 12	; 1010000107
+	20	[596]	CALL     	3 2 2	; 1 in 1 out
+	21	[596]	SETFIELD 	2 11 3	; "Content"
+	22	[597]	SETFIELD 	2 13 0	; "CallbackObject"
+	23	[598]	SETFIELD 	2 14 15k	; "ConfirmContentID" 1010000147
+	24	[599]	SETFIELD 	2 16 17k	; "CancelContentID" 1010000148
+	25	[600]	GETFIELD 	3 0 19	; "OpenLoginOutPopup"
+	26	[600]	SETFIELD 	2 18 3	; "ConfirmCallBack"
+	27	[601]	GETTABUP 	3 0 0	; _ENV "_SP"
+	28	[601]	GETFIELD 	3 3 1	; "ModuleManager"
+	29	[601]	GETFIELD 	3 3 2	; "CurrentModule"
+	30	[601]	GETFIELD 	3 3 3	; "SubModules"
+	31	[601]	GETFIELD 	3 3 20	; "UserLogin"
+	32	[601]	GETFIELD 	3 3 5	; "SubSystems"
+	33	[601]	GETFIELD 	3 3 21	; "UserLoginLoad"
+	34	[601]	SELF     	3 3 22k	; "OnOpenDialog"
+	35	[601]	MOVE     	5 2
+	36	[601]	CALL     	3 3 1	; 2 in 0 out
+	37	[601]	JMP      	10	; to 48
+	38	[603]	GETTABUP 	2 0 0	; _ENV "_SP"
+	39	[603]	GETFIELD 	2 2 23	; "GEnv"
+	40	[603]	GETFIELD 	2 2 24	; "AuthRequired"
+	41	[603]	TEST     	2 0
+	42	[603]	JMP      	3	; to 46
+	43	[604]	SELF     	2 0 19k	; "OpenLoginOutPopup"
+	44	[604]	CALL     	2 2 1	; 1 in 0 out
+	45	[604]	JMP      	2	; to 48
+	46	[606]	SELF     	2 0 25k	; "LogOutCurrentUser"
+	47	[606]	CALL     	2 2 1	; 1 in 0 out
+	48	[609]	RETURN0  	
+constants (26) for 000001c9724a1bf0:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"LoginV1"
+	5	S	"SubSystems"
+	6	S	"QueueSystem"
+	7	S	"IsInQueue"
+	8	S	"Title"
+	9	S	"GetTextUseID"
+	10	I	1010000083
+	11	S	"Content"
+	12	I	1010000107
+	13	S	"CallbackObject"
+	14	S	"ConfirmContentID"
+	15	I	1010000147
+	16	S	"CancelContentID"
+	17	I	1010000148
+	18	S	"ConfirmCallBack"
+	19	S	"OpenLoginOutPopup"
+	20	S	"UserLogin"
+	21	S	"UserLoginLoad"
+	22	S	"OnOpenDialog"
+	23	S	"GEnv"
+	24	S	"AuthRequired"
+	25	S	"LogOutCurrentUser"
+locals (3) for 000001c9724a1bf0:
+	0	self	1	49
+	1	LoginQueueSystem	8	49
+	2	args	14	37
+upvalues (1) for 000001c9724a1bf0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:612,618> (23 instructions at 000001c9724a7b10)
+1 param, 3 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[613]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[613]	GETFIELD 	1 1 1	; "GEnv"
+	3	[613]	GETFIELD 	1 1 2	; "AuthRequired"
+	4	[613]	TEST     	1 0
+	5	[613]	JMP      	17	; to 23
+	6	[613]	GETFIELD 	1 0 3	; "IsLoggedIn"
+	7	[613]	TEST     	1 0
+	8	[613]	JMP      	14	; to 23
+	9	[614]	GETTABUP 	1 0 0	; _ENV "_SP"
+	10	[614]	GETFIELD 	1 1 4	; "ModuleManager"
+	11	[614]	GETFIELD 	1 1 5	; "CurrentModule"
+	12	[614]	GETFIELD 	1 1 6	; "SubModules"
+	13	[614]	GETFIELD 	1 1 7	; "LoginV1"
+	14	[614]	TEST     	1 0
+	15	[614]	JMP      	7	; to 23
+	16	[615]	GETTABUP 	1 0 0	; _ENV "_SP"
+	17	[615]	GETFIELD 	1 1 4	; "ModuleManager"
+	18	[615]	GETFIELD 	1 1 5	; "CurrentModule"
+	19	[615]	GETFIELD 	1 1 6	; "SubModules"
+	20	[615]	GETFIELD 	1 1 7	; "LoginV1"
+	21	[615]	SELF     	1 1 8k	; "OpenLoginOutPopup"
+	22	[615]	CALL     	1 2 1	; 1 in 0 out
+	23	[618]	RETURN0  	
+constants (9) for 000001c9724a7b10:
+	0	S	"_SP"
+	1	S	"GEnv"
+	2	S	"AuthRequired"
+	3	S	"IsLoggedIn"
+	4	S	"ModuleManager"
+	5	S	"CurrentModule"
+	6	S	"SubModules"
+	7	S	"LoginV1"
+	8	S	"OpenLoginOutPopup"
+locals (1) for 000001c9724a7b10:
+	0	self	1	24
+upvalues (1) for 000001c9724a7b10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:621,623> (7 instructions at 000001c9724a7180)
+1 param, 4 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[622]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[622]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	3	[622]	GETFIELD 	1 1 2	; "Authentic"
+	4	[622]	SELF     	1 1 3k	; "HeLogout"
+	5	[622]	LOADFALSE	3
+	6	[622]	CALL     	1 3 1	; 2 in 0 out
+	7	[623]	RETURN0  	
+constants (4) for 000001c9724a7180:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"Authentic"
+	3	S	"HeLogout"
+locals (1) for 000001c9724a7180:
+	0	self	1	8
+upvalues (1) for 000001c9724a7180:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:629,677> (196 instructions at 000001c9724a6eb0)
+1 param, 18 slots, 1 upvalue, 12 locals, 56 constants, 0 functions
+	1	[630]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[630]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	3	[631]	GETFIELD 	2 0 2	; "ParentSubModule"
+	4	[631]	GETFIELD 	2 2 3	; "SubModuleConfig"
+	5	[631]	GETFIELD 	2 2 4	; "LocIDs"
+	6	[632]	SETFIELD 	0 5 6k	; "PreDownloadCanStart" false
+	7	[633]	GETFIELD 	3 1 7	; "GetPreDownloadProgress"
+	8	[633]	EQK      	3 8 0	; nil
+	9	[633]	JMP      	17	; to 27
+	10	[634]	SELF     	3 0 9k	; "SetWidgetLuaBindingValue"
+	11	[634]	LOADK    	5 10	; "Btn_PreDownload_Visibility"
+	12	[634]	GETTABUP 	6 0 11	; _ENV "UE"
+	13	[634]	GETFIELD 	6 6 12	; "ESlateVisibility"
+	14	[634]	GETFIELD 	6 6 13	; "Collapsed"
+	15	[634]	CALL     	3 4 1	; 3 in 0 out
+	16	[635]	SELF     	3 0 9k	; "SetWidgetLuaBindingValue"
+	17	[635]	LOADK    	5 14	; "Btn_PreDownload_bIsEnabled"
+	18	[635]	LOADFALSE	6
+	19	[635]	CALL     	3 4 1	; 3 in 0 out
+	20	[636]	GETTABUP 	3 0 0	; _ENV "_SP"
+	21	[636]	GETFIELD 	3 3 15	; "Logger"
+	22	[636]	GETFIELD 	3 3 16	; "LogError"
+	23	[636]	LOADK    	4 17	; "[PreDownload] progress API is not loaded"
+	24	[636]	CALL     	3 2 1	; 1 in 0 out
+	25	[637]	LOADNIL  	3 0	; 1 out
+	26	[637]	RETURN1  	3
+	27	[640]	SELF     	3 1 7k	; "GetPreDownloadProgress"
+	28	[640]	CALL     	3 2 2	; 1 in 1 out
+	29	[642]	GETFIELD 	4 3 18	; "planReady"
+	30	[642]	EQK      	4 19 1	; true
+	31	[642]	JMP      	1	; to 33
+	32	[642]	LFALSESKIP	4
+	33	[642]	LOADTRUE 	4
+	34	[643]	SELF     	5 0 9k	; "SetWidgetLuaBindingValue"
+	35	[643]	LOADK    	7 20	; "Panel_PreDownload_Visibility"
+	36	[644]	TEST     	4 0
+	37	[644]	JMP      	5	; to 43
+	38	[644]	GETTABUP 	8 0 11	; _ENV "UE"
+	39	[644]	GETFIELD 	8 8 12	; "ESlateVisibility"
+	40	[644]	GETFIELD 	8 8 21	; "SelfHitTestInvisible"
+	41	[644]	TEST     	8 1
+	42	[644]	JMP      	3	; to 46
+	43	[644]	GETTABUP 	8 0 11	; _ENV "UE"
+	44	[644]	GETFIELD 	8 8 12	; "ESlateVisibility"
+	45	[644]	GETFIELD 	8 8 13	; "Collapsed"
+	46	[643]	CALL     	5 4 1	; 3 in 0 out
+	47	[645]	TEST     	4 1
+	48	[645]	JMP      	1	; to 50
+	49	[646]	RETURN1  	3
+	50	[649]	GETFIELD 	5 3 22	; "hasPreDownload"
+	51	[649]	EQK      	5 19 0	; true
+	52	[649]	JMP      	6	; to 59
+	53	[649]	GETFIELD 	5 3 18	; "planReady"
+	54	[649]	EQK      	5 19 0	; true
+	55	[649]	JMP      	3	; to 59
+	56	[649]	GETFIELD 	5 1 23	; "IsAuditVersion"
+	57	[649]	NOT      	5 5
+	58	[649]	JMP      	2	; to 61
+	59	[649]	LFALSESKIP	5
+	60	[649]	LOADTRUE 	5
+	61	[650]	SELF     	6 0 9k	; "SetWidgetLuaBindingValue"
+	62	[650]	LOADK    	8 10	; "Btn_PreDownload_Visibility"
+	63	[651]	TEST     	5 0
+	64	[651]	JMP      	5	; to 70
+	65	[651]	GETTABUP 	9 0 11	; _ENV "UE"
+	66	[651]	GETFIELD 	9 9 12	; "ESlateVisibility"
+	67	[651]	GETFIELD 	9 9 24	; "Visible"
+	68	[651]	TEST     	9 1
+	69	[651]	JMP      	3	; to 73
+	70	[651]	GETTABUP 	9 0 11	; _ENV "UE"
+	71	[651]	GETFIELD 	9 9 12	; "ESlateVisibility"
+	72	[651]	GETFIELD 	9 9 13	; "Collapsed"
+	73	[650]	CALL     	6 4 1	; 3 in 0 out
+	74	[653]	GETTABUP 	6 0 0	; _ENV "_SP"
+	75	[653]	GETFIELD 	6 6 25	; "ModuleManager"
+	76	[653]	GETFIELD 	6 6 26	; "CurrentModule"
+	77	[653]	GETFIELD 	6 6 27	; "SubModules"
+	78	[653]	GETFIELD 	6 6 28	; "LoginV1"
+	79	[654]	TESTSET  	7 6 0
+	80	[654]	JMP      	2	; to 83
+	81	[654]	GETFIELD 	7 6 29	; "SubSystems"
+	82	[654]	GETFIELD 	7 7 30	; "QueueSystem"
+	83	[655]	TESTSET  	8 7 0
+	84	[655]	JMP      	2	; to 87
+	85	[655]	SELF     	8 7 31k	; "IsLoginFlowActive"
+	86	[655]	CALL     	8 2 2	; 1 in 1 out
+	87	[656]	GETFIELD 	9 1 32	; "Authentic"
+	88	[656]	GETFIELD 	9 9 33	; "IsAntiAddictionBlocked"
+	89	[656]	EQK      	9 19 1	; true
+	90	[656]	JMP      	1	; to 92
+	91	[656]	LFALSESKIP	9
+	92	[656]	LOADTRUE 	9
+	93	[657]	GETFIELD 	10 3 34	; "state"
+	94	[659]	TESTSET  	11 5 0
+	95	[659]	JMP      	20	; to 116
+	96	[659]	EQK      	10 35 1	; "Idle"
+	97	[659]	JMP      	6	; to 104
+	98	[659]	EQK      	10 36 1	; "Ready"
+	99	[659]	JMP      	4	; to 104
+	100	[659]	EQK      	10 37 1	; "Failed"
+	101	[659]	JMP      	2	; to 104
+	102	[659]	EQK      	10 38 0	; "Canceled"
+	103	[659]	JMP      	10	; to 114
+	104	[660]	TEST     	8 1
+	105	[660]	JMP      	8	; to 114
+	106	[660]	TEST     	9 1
+	107	[660]	JMP      	6	; to 114
+	108	[660]	GETFIELD 	11 0 39	; "PreDownloadSwitching"
+	109	[660]	TEST     	11 1
+	110	[660]	JMP      	3	; to 114
+	111	[660]	GETFIELD 	11 1 40	; "bJumpToVersionUpdate"
+	112	[660]	NOT      	11 11
+	113	[660]	JMP      	2	; to 116
+	114	[660]	LFALSESKIP	11
+	115	[660]	LOADTRUE 	11
+	116	[660]	SETFIELD 	0 5 11	; "PreDownloadCanStart"
+	117	[663]	SELF     	11 0 9k	; "SetWidgetLuaBindingValue"
+	118	[663]	LOADK    	13 41	; "Panel_Finish_Visibility"
+	119	[663]	EQK      	10 36 0	; "Ready"
+	120	[663]	JMP      	5	; to 126
+	121	[663]	GETTABUP 	14 0 11	; _ENV "UE"
+	122	[663]	GETFIELD 	14 14 12	; "ESlateVisibility"
+	123	[663]	GETFIELD 	14 14 21	; "SelfHitTestInvisible"
+	124	[663]	TEST     	14 1
+	125	[663]	JMP      	3	; to 129
+	126	[663]	GETTABUP 	14 0 11	; _ENV "UE"
+	127	[663]	GETFIELD 	14 14 12	; "ESlateVisibility"
+	128	[663]	GETFIELD 	14 14 13	; "Collapsed"
+	129	[663]	CALL     	11 4 1	; 3 in 0 out
+	130	[664]	SELF     	11 0 9k	; "SetWidgetLuaBindingValue"
+	131	[664]	LOADK    	13 42	; "Txt_PreDownload_Visibility"
+	132	[664]	EQK      	10 36 0	; "Ready"
+	133	[664]	JMP      	5	; to 139
+	134	[664]	GETTABUP 	14 0 11	; _ENV "UE"
+	135	[664]	GETFIELD 	14 14 12	; "ESlateVisibility"
+	136	[664]	GETFIELD 	14 14 13	; "Collapsed"
+	137	[664]	TEST     	14 1
+	138	[664]	JMP      	3	; to 142
+	139	[664]	GETTABUP 	14 0 11	; _ENV "UE"
+	140	[664]	GETFIELD 	14 14 12	; "ESlateVisibility"
+	141	[664]	GETFIELD 	14 14 21	; "SelfHitTestInvisible"
+	142	[664]	CALL     	11 4 1	; 3 in 0 out
+	143	[665]	SELF     	11 0 9k	; "SetWidgetLuaBindingValue"
+	144	[665]	LOADK    	13 43	; "Panel_BG_VX_Visibility"
+	145	[665]	EQK      	10 36 0	; "Ready"
+	146	[665]	JMP      	5	; to 152
+	147	[665]	GETTABUP 	14 0 11	; _ENV "UE"
+	148	[665]	GETFIELD 	14 14 12	; "ESlateVisibility"
+	149	[665]	GETFIELD 	14 14 13	; "Collapsed"
+	150	[665]	TEST     	14 1
+	151	[665]	JMP      	3	; to 155
+	152	[665]	GETTABUP 	14 0 11	; _ENV "UE"
+	153	[665]	GETFIELD 	14 14 12	; "ESlateVisibility"
+	154	[665]	GETFIELD 	14 14 21	; "SelfHitTestInvisible"
+	155	[665]	CALL     	11 4 1	; 3 in 0 out
+	156	[667]	EQK      	10 36 0	; "Ready"
+	157	[667]	JMP      	5	; to 163
+	158	[668]	SELF     	11 0 44k	; "SetWidgetLuaBindingLocalizedText"
+	159	[668]	LOADK    	13 45	; "Txt_PreDownload_Text"
+	160	[668]	GETFIELD 	14 2 46	; "PreDownloadFinished"
+	161	[668]	CALL     	11 4 1	; 3 in 0 out
+	162	[668]	JMP      	28	; to 191
+	163	[669]	GETFIELD 	11 3 47	; "downloadedBytes"
+	164	[669]	GTI      	11 0 0
+	165	[669]	JMP      	21	; to 187
+	166	[670]	GETTABUP 	11 0 48	; _ENV "math"
+	167	[670]	GETFIELD 	11 11 49	; "floor"
+	168	[670]	GETTABUP 	12 0 48	; _ENV "math"
+	169	[670]	GETFIELD 	12 12 50	; "max"
+	170	[670]	LOADI    	13 0
+	171	[670]	GETTABUP 	14 0 48	; _ENV "math"
+	172	[670]	GETFIELD 	14 14 51	; "min"
+	173	[670]	LOADI    	15 1
+	174	[670]	GETFIELD 	16 3 52	; "downloadProgress"
+	175	[670]	CALL     	14 3 0	; 2 in all out
+	176	[670]	CALL     	12 0 2	; all in 1 out
+	177	[670]	MULK     	12 12 53	; 100
+	178	[670]	MMBINK   	12 53 8 0	; __mul 100
+	179	[670]	CALL     	11 2 2	; 1 in 1 out
+	180	[671]	SELF     	12 0 44k	; "SetWidgetLuaBindingLocalizedText"
+	181	[671]	LOADK    	14 45	; "Txt_PreDownload_Text"
+	182	[671]	GETFIELD 	15 2 54	; "PreDownloadProgress"
+	183	[671]	LOADNIL  	16 0	; 1 out
+	184	[671]	MOVE     	17 11
+	185	[671]	CALL     	12 6 1	; 5 in 0 out
+	186	[671]	JMP      	4	; to 191
+	187	[673]	SELF     	11 0 44k	; "SetWidgetLuaBindingLocalizedText"
+	188	[673]	LOADK    	13 45	; "Txt_PreDownload_Text"
+	189	[673]	GETFIELD 	14 2 55	; "PreDownload"
+	190	[673]	CALL     	11 4 1	; 3 in 0 out
+	191	[675]	SELF     	11 0 9k	; "SetWidgetLuaBindingValue"
+	192	[675]	LOADK    	13 14	; "Btn_PreDownload_bIsEnabled"
+	193	[675]	GETFIELD 	14 0 5	; "PreDownloadCanStart"
+	194	[675]	CALL     	11 4 1	; 3 in 0 out
+	195	[676]	RETURN1  	3
+	196	[677]	RETURN0  	
+constants (56) for 000001c9724a6eb0:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"ParentSubModule"
+	3	S	"SubModuleConfig"
+	4	S	"LocIDs"
+	5	S	"PreDownloadCanStart"
+	6	B	false
+	7	S	"GetPreDownloadProgress"
+	8	N	nil
+	9	S	"SetWidgetLuaBindingValue"
+	10	S	"Btn_PreDownload_Visibility"
+	11	S	"UE"
+	12	S	"ESlateVisibility"
+	13	S	"Collapsed"
+	14	S	"Btn_PreDownload_bIsEnabled"
+	15	S	"Logger"
+	16	S	"LogError"
+	17	S	"[PreDownload] progress API is not loaded"
+	18	S	"planReady"
+	19	B	true
+	20	S	"Panel_PreDownload_Visibility"
+	21	S	"SelfHitTestInvisible"
+	22	S	"hasPreDownload"
+	23	S	"IsAuditVersion"
+	24	S	"Visible"
+	25	S	"ModuleManager"
+	26	S	"CurrentModule"
+	27	S	"SubModules"
+	28	S	"LoginV1"
+	29	S	"SubSystems"
+	30	S	"QueueSystem"
+	31	S	"IsLoginFlowActive"
+	32	S	"Authentic"
+	33	S	"IsAntiAddictionBlocked"
+	34	S	"state"
+	35	S	"Idle"
+	36	S	"Ready"
+	37	S	"Failed"
+	38	S	"Canceled"
+	39	S	"PreDownloadSwitching"
+	40	S	"bJumpToVersionUpdate"
+	41	S	"Panel_Finish_Visibility"
+	42	S	"Txt_PreDownload_Visibility"
+	43	S	"Panel_BG_VX_Visibility"
+	44	S	"SetWidgetLuaBindingLocalizedText"
+	45	S	"Txt_PreDownload_Text"
+	46	S	"PreDownloadFinished"
+	47	S	"downloadedBytes"
+	48	S	"math"
+	49	S	"floor"
+	50	S	"max"
+	51	S	"min"
+	52	S	"downloadProgress"
+	53	I	100
+	54	S	"PreDownloadProgress"
+	55	S	"PreDownload"
+locals (12) for 000001c9724a6eb0:
+	0	self	1	197
+	1	manager	3	197
+	2	locIDs	6	197
+	3	progress	29	197
+	4	IsShowPreDownload	34	197
+	5	available	61	197
+	6	loginModule	79	197
+	7	queue	83	197
+	8	busy	87	197
+	9	blocked	93	197
+	10	state	94	197
+	11	percent	180	186
+upvalues (1) for 000001c9724a6eb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:679,681> (3 instructions at 000001c9724a8650)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[680]	SELF     	1 0 0k	; "BindEvent_Btn_PreDownload_OnClicked"
+	2	[680]	CALL     	1 2 1	; 1 in 0 out
+	3	[681]	RETURN0  	
+constants (1) for 000001c9724a8650:
+	0	S	"BindEvent_Btn_PreDownload_OnClicked"
+locals (1) for 000001c9724a8650:
+	0	self	1	4
+upvalues (0) for 000001c9724a8650:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:683,708> (80 instructions at 000001c9724a77b0)
+1 param, 11 slots, 1 upvalue, 5 locals, 49 constants, 0 functions
+	1	[684]	SELF     	1 0 0k	; "RefreshPreDownloadButton"
+	2	[684]	CALL     	1 2 2	; 1 in 1 out
+	3	[685]	GETFIELD 	2 0 1	; "PreDownloadCanStart"
+	4	[685]	TEST     	2 0
+	5	[685]	JMP      	3	; to 9
+	6	[685]	GETFIELD 	2 0 2	; "PreDownloadConfirmOpen"
+	7	[685]	TEST     	2 0
+	8	[685]	JMP      	1	; to 10
+	9	[685]	RETURN0  	
+	10	[686]	GETFIELD 	2 1 3	; "state"
+	11	[686]	EQK      	2 4 0	; "Ready"
+	12	[686]	JMP      	3	; to 16
+	13	[687]	SELF     	2 0 5k	; "ShowPreDownloadCompleteToast"
+	14	[687]	CALL     	2 2 1	; 1 in 0 out
+	15	[688]	RETURN0  	
+	16	[691]	GETFIELD 	2 0 6	; "ParentSubModule"
+	17	[691]	GETFIELD 	2 2 7	; "SubModuleConfig"
+	18	[691]	GETFIELD 	2 2 8	; "LocIDs"
+	19	[692]	GETTABUP 	3 0 9	; _ENV "math"
+	20	[692]	GETFIELD 	3 3 10	; "max"
+	21	[692]	LOADI    	4 0
+	22	[692]	GETFIELD 	5 1 11	; "totalBytes"
+	23	[692]	GETFIELD 	6 1 12	; "downloadedBytes"
+	24	[692]	SUB      	5 5 6
+	25	[692]	MMBIN    	5 6 7	; __sub
+	26	[692]	CALL     	3 3 2	; 2 in 1 out
+	27	[694]	GETTABUP 	4 0 13	; _ENV "string"
+	28	[694]	GETFIELD 	4 4 14	; "format"
+	29	[694]	LOADK    	5 15	; "%.2f"
+	30	[694]	DIVK     	6 3 16	; 1000
+	31	[694]	MMBINK   	3 16 11 0	; __div 1000
+	32	[694]	DIVK     	6 6 17	; 1024
+	33	[694]	MMBINK   	6 17 11 0	; __div 1024
+	34	[694]	DIVK     	6 6 17	; 1024
+	35	[694]	MMBINK   	6 17 11 0	; __div 1024
+	36	[694]	CALL     	4 3 2	; 2 in 1 out
+	37	[694]	LOADK    	5 18	; "GB"
+	38	[694]	CONCAT   	4 2
+	39	[695]	SETFIELD 	0 2 19k	; "PreDownloadConfirmOpen" true
+	40	[696]	GETTABUP 	5 0 20	; _ENV "_SP"
+	41	[696]	GETFIELD 	5 5 21	; "ModuleManager"
+	42	[696]	GETFIELD 	5 5 22	; "CurrentModule"
+	43	[696]	GETFIELD 	5 5 23	; "SubModules"
+	44	[696]	GETFIELD 	5 5 24	; "Popup"
+	45	[696]	GETFIELD 	5 5 25	; "SubSystems"
+	46	[696]	GETFIELD 	5 5 26	; "PopupSystem"
+	47	[696]	SELF     	5 5 27k	; "OnOpenDialog"
+	48	[696]	NEWTABLE 	7 5 0	; 0
+	49	[696]	EXTRAARG 	0
+	50	[697]	SETFIELD 	7 28 29k	; "subPopupType" "UMG_Popup_Description_Download"
+	51	[698]	GETFIELD 	8 0 31	; "GetTextUseID"
+	52	[698]	GETFIELD 	9 2 32	; "PreDownload"
+	53	[698]	CALL     	8 2 2	; 1 in 1 out
+	54	[698]	SETFIELD 	7 30 8	; "title"
+	55	[699]	GETFIELD 	8 0 31	; "GetTextUseID"
+	56	[699]	GETFIELD 	9 2 34	; "PreDownloadConfirmContent"
+	57	[699]	CALL     	8 2 2	; 1 in 1 out
+	58	[699]	SETFIELD 	7 33 8	; "content"
+	59	[700]	GETTABUP 	8 0 20	; _ENV "_SP"
+	60	[700]	GETFIELD 	8 8 36	; "LocalizeUtil"
+	61	[700]	GETFIELD 	8 8 37	; "FormatText"
+	62	[700]	GETFIELD 	9 0 31	; "GetTextUseID"
+	63	[700]	GETFIELD 	10 2 38	; "PreDownloadSize"
+	64	[700]	CALL     	9 2 2	; 1 in 1 out
+	65	[700]	MOVE     	10 4
+	66	[700]	CALL     	8 3 2	; 2 in 1 out
+	67	[700]	SETFIELD 	7 35 8	; "downloadTips"
+	68	[701]	GETFIELD 	8 2 40	; "Confirm"
+	69	[701]	SETFIELD 	7 39 8	; "ConfirmDescId"
+	70	[702]	GETFIELD 	8 2 42	; "Cancel"
+	71	[702]	SETFIELD 	7 41 8	; "CancelDescId"
+	72	[703]	SETFIELD 	7 43 0	; "luaObject"
+	73	[704]	GETFIELD 	8 0 45	; "OnConfirmPreDownload"
+	74	[704]	SETFIELD 	7 44 8	; "confirmCallBack"
+	75	[705]	GETFIELD 	8 0 47	; "OnCancelPreDownload"
+	76	[705]	SETFIELD 	7 46 8	; "cancelCallBack"
+	77	[706]	GETFIELD 	8 0 47	; "OnCancelPreDownload"
+	78	[706]	SETFIELD 	7 48 8	; "closeCallBack"
+	79	[696]	CALL     	5 3 1	; 2 in 0 out
+	80	[708]	RETURN0  	
+constants (49) for 000001c9724a77b0:
+	0	S	"RefreshPreDownloadButton"
+	1	S	"PreDownloadCanStart"
+	2	S	"PreDownloadConfirmOpen"
+	3	S	"state"
+	4	S	"Ready"
+	5	S	"ShowPreDownloadCompleteToast"
+	6	S	"ParentSubModule"
+	7	S	"SubModuleConfig"
+	8	S	"LocIDs"
+	9	S	"math"
+	10	S	"max"
+	11	S	"totalBytes"
+	12	S	"downloadedBytes"
+	13	S	"string"
+	14	S	"format"
+	15	S	"%.2f"
+	16	I	1000
+	17	I	1024
+	18	S	"GB"
+	19	B	true
+	20	S	"_SP"
+	21	S	"ModuleManager"
+	22	S	"CurrentModule"
+	23	S	"SubModules"
+	24	S	"Popup"
+	25	S	"SubSystems"
+	26	S	"PopupSystem"
+	27	S	"OnOpenDialog"
+	28	S	"subPopupType"
+	29	S	"UMG_Popup_Description_Download"
+	30	S	"title"
+	31	S	"GetTextUseID"
+	32	S	"PreDownload"
+	33	S	"content"
+	34	S	"PreDownloadConfirmContent"
+	35	S	"downloadTips"
+	36	S	"LocalizeUtil"
+	37	S	"FormatText"
+	38	S	"PreDownloadSize"
+	39	S	"ConfirmDescId"
+	40	S	"Confirm"
+	41	S	"CancelDescId"
+	42	S	"Cancel"
+	43	S	"luaObject"
+	44	S	"confirmCallBack"
+	45	S	"OnConfirmPreDownload"
+	46	S	"cancelCallBack"
+	47	S	"OnCancelPreDownload"
+	48	S	"closeCallBack"
+locals (5) for 000001c9724a77b0:
+	0	self	1	81
+	1	progress	3	81
+	2	locIDs	19	81
+	3	remaining	27	81
+	4	size	39	81
+upvalues (1) for 000001c9724a77b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:710,726> (37 instructions at 000001c9724a7d50)
+1 param, 6 slots, 1 upvalue, 2 locals, 19 constants, 0 functions
+	1	[711]	SETFIELD 	0 0 1k	; "PreDownloadConfirmOpen" false
+	2	[713]	SELF     	1 0 2k	; "RefreshPreDownloadButton"
+	3	[713]	CALL     	1 2 2	; 1 in 1 out
+	4	[714]	GETFIELD 	2 0 3	; "PreDownloadCanStart"
+	5	[714]	TEST     	2 1
+	6	[714]	JMP      	1	; to 8
+	7	[714]	RETURN0  	
+	8	[715]	TEST     	1 0
+	9	[715]	JMP      	6	; to 16
+	10	[715]	GETFIELD 	2 1 4	; "state"
+	11	[715]	EQK      	2 5 0	; "Ready"
+	12	[715]	JMP      	3	; to 16
+	13	[716]	SELF     	2 0 6k	; "ShowPreDownloadCompleteToast"
+	14	[716]	CALL     	2 2 1	; 1 in 0 out
+	15	[717]	RETURN0  	
+	16	[719]	GETTABUP 	2 0 7	; _ENV "_SP"
+	17	[719]	GETFIELD 	2 2 8	; "VersionUpdateManager"
+	18	[719]	SELF     	2 2 9k	; "JumpToVersionUpdate"
+	19	[719]	NEWTABLE 	4 1 0	; 0
+	20	[719]	EXTRAARG 	0
+	21	[719]	SETFIELD 	4 10 11k	; "type" "PreDownload"
+	22	[719]	CALL     	2 3 2	; 2 in 1 out
+	23	[719]	TEST     	2 0
+	24	[719]	JMP      	7	; to 32
+	25	[720]	SETFIELD 	0 12 13k	; "PreDownloadSwitching" true
+	26	[721]	SELF     	2 0 14k	; "SetWidgetLuaBindingValue"
+	27	[721]	LOADK    	4 15	; "Btn_PreDownload_bIsEnabled"
+	28	[721]	LOADFALSE	5
+	29	[721]	CALL     	2 4 1	; 3 in 0 out
+	30	[722]	SETFIELD 	0 3 1k	; "PreDownloadCanStart" false
+	31	[722]	JMP      	5	; to 37
+	32	[724]	GETTABUP 	2 0 7	; _ENV "_SP"
+	33	[724]	GETFIELD 	2 2 16	; "Logger"
+	34	[724]	GETFIELD 	2 2 17	; "LogWarn"
+	35	[724]	LOADK    	3 18	; "[PreDownload] entry rejected or already switching"
+	36	[724]	CALL     	2 2 1	; 1 in 0 out
+	37	[726]	RETURN0  	
+constants (19) for 000001c9724a7d50:
+	0	S	"PreDownloadConfirmOpen"
+	1	B	false
+	2	S	"RefreshPreDownloadButton"
+	3	S	"PreDownloadCanStart"
+	4	S	"state"
+	5	S	"Ready"
+	6	S	"ShowPreDownloadCompleteToast"
+	7	S	"_SP"
+	8	S	"VersionUpdateManager"
+	9	S	"JumpToVersionUpdate"
+	10	S	"type"
+	11	S	"PreDownload"
+	12	S	"PreDownloadSwitching"
+	13	B	true
+	14	S	"SetWidgetLuaBindingValue"
+	15	S	"Btn_PreDownload_bIsEnabled"
+	16	S	"Logger"
+	17	S	"LogWarn"
+	18	S	"[PreDownload] entry rejected or already switching"
+locals (2) for 000001c9724a7d50:
+	0	self	1	38
+	1	progress	4	38
+upvalues (1) for 000001c9724a7d50:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:728,730> (2 instructions at 000001c9724a7840)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[729]	SETFIELD 	0 0 1k	; "PreDownloadConfirmOpen" false
+	2	[730]	RETURN0  	
+constants (2) for 000001c9724a7840:
+	0	S	"PreDownloadConfirmOpen"
+	1	B	false
+locals (1) for 000001c9724a7840:
+	0	self	1	3
+upvalues (0) for 000001c9724a7840:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:732,735> (14 instructions at 000001c9724a7720)
+1 param, 5 slots, 1 upvalue, 2 locals, 12 constants, 0 functions
+	1	[733]	GETFIELD 	1 0 0	; "ParentSubModule"
+	2	[733]	GETFIELD 	1 1 1	; "SubModuleConfig"
+	3	[733]	GETFIELD 	1 1 2	; "LocIDs"
+	4	[734]	GETTABUP 	2 0 3	; _ENV "_SP"
+	5	[734]	GETFIELD 	2 2 4	; "ModuleManager"
+	6	[734]	GETFIELD 	2 2 5	; "CurrentModule"
+	7	[734]	GETFIELD 	2 2 6	; "SubModules"
+	8	[734]	GETFIELD 	2 2 7	; "Popup"
+	9	[734]	GETFIELD 	2 2 8	; "SubSystems"
+	10	[734]	GETFIELD 	2 2 9	; "PopupSystem"
+	11	[734]	SELF     	2 2 10k	; "ShowToastWidgetByID"
+	12	[734]	GETFIELD 	4 1 11	; "PreDownloadCompleteToast"
+	13	[734]	CALL     	2 3 1	; 2 in 0 out
+	14	[735]	RETURN0  	
+constants (12) for 000001c9724a7720:
+	0	S	"ParentSubModule"
+	1	S	"SubModuleConfig"
+	2	S	"LocIDs"
+	3	S	"_SP"
+	4	S	"ModuleManager"
+	5	S	"CurrentModule"
+	6	S	"SubModules"
+	7	S	"Popup"
+	8	S	"SubSystems"
+	9	S	"PopupSystem"
+	10	S	"ShowToastWidgetByID"
+	11	S	"PreDownloadCompleteToast"
+locals (2) for 000001c9724a7720:
+	0	self	1	15
+	1	locIDs	4	15
+upvalues (1) for 000001c9724a7720:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:742,759> (27 instructions at 000001c9724a7570)
+1 param, 5 slots, 1 upvalue, 2 locals, 20 constants, 0 functions
+	1	[748]	NEWTABLE 	1 0 0	; 0
+	2	[748]	EXTRAARG 	0
+	3	[750]	GETFIELD 	2 0 1	; "GetTextUseID"
+	4	[750]	LOADK    	3 2	; 1010000083
+	5	[750]	CALL     	2 2 2	; 1 in 1 out
+	6	[750]	SETFIELD 	1 0 2	; "title"
+	7	[752]	GETFIELD 	2 0 1	; "GetTextUseID"
+	8	[752]	LOADK    	3 4	; 1010000091
+	9	[752]	CALL     	2 2 2	; 1 in 1 out
+	10	[752]	SETFIELD 	1 3 2	; "content"
+	11	[753]	SETFIELD 	1 5 0	; "luaObject"
+	12	[754]	GETFIELD 	2 0 7	; "OnConfirmResRestore"
+	13	[754]	SETFIELD 	1 6 2	; "confirmCallBack"
+	14	[755]	GETFIELD 	2 0 9	; "OnCancelResRestore"
+	15	[755]	SETFIELD 	1 8 2	; "cancelCallBack"
+	16	[756]	SETFIELD 	1 10 11k	; "isNotShowClose" true
+	17	[757]	GETTABUP 	2 0 12	; _ENV "_SP"
+	18	[757]	GETFIELD 	2 2 13	; "ModuleManager"
+	19	[757]	GETFIELD 	2 2 14	; "CurrentModule"
+	20	[757]	GETFIELD 	2 2 15	; "SubModules"
+	21	[757]	GETFIELD 	2 2 16	; "Popup"
+	22	[757]	GETFIELD 	2 2 17	; "SubSystems"
+	23	[757]	GETFIELD 	2 2 18	; "PopupSystem"
+	24	[757]	SELF     	2 2 19k	; "OnOpenDialog"
+	25	[757]	MOVE     	4 1
+	26	[757]	CALL     	2 3 1	; 2 in 0 out
+	27	[759]	RETURN0  	
+constants (20) for 000001c9724a7570:
+	0	S	"title"
+	1	S	"GetTextUseID"
+	2	I	1010000083
+	3	S	"content"
+	4	I	1010000091
+	5	S	"luaObject"
+	6	S	"confirmCallBack"
+	7	S	"OnConfirmResRestore"
+	8	S	"cancelCallBack"
+	9	S	"OnCancelResRestore"
+	10	S	"isNotShowClose"
+	11	B	true
+	12	S	"_SP"
+	13	S	"ModuleManager"
+	14	S	"CurrentModule"
+	15	S	"SubModules"
+	16	S	"Popup"
+	17	S	"SubSystems"
+	18	S	"PopupSystem"
+	19	S	"OnOpenDialog"
+locals (2) for 000001c9724a7570:
+	0	self	1	28
+	1	args	3	28
+upvalues (1) for 000001c9724a7570:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:762,770> (22 instructions at 000001c9724a7de0)
+1 param, 6 slots, 1 upvalue, 3 locals, 13 constants, 0 functions
+	1	[763]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[763]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[763]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[763]	GETFIELD 	1 1 3	; "SubModules"
+	5	[763]	GETFIELD 	1 1 4	; "LoginV1"
+	6	[763]	GETFIELD 	1 1 5	; "SubSystems"
+	7	[763]	GETFIELD 	1 1 6	; "QueueSystem"
+	8	[764]	SELF     	2 1 7k	; "IsInQueue"
+	9	[764]	CALL     	2 2 2	; 1 in 1 out
+	10	[764]	TEST     	2 0
+	11	[764]	JMP      	2	; to 14
+	12	[765]	SELF     	2 1 8k	; "QuitQueueReq"
+	13	[765]	CALL     	2 2 1	; 1 in 0 out
+	14	[767]	NEWTABLE 	2 0 0	; 0
+	15	[767]	EXTRAARG 	0
+	16	[768]	SETFIELD 	2 9 10k	; "type" "ResRestore"
+	17	[769]	GETTABUP 	3 0 0	; _ENV "_SP"
+	18	[769]	GETFIELD 	3 3 11	; "VersionUpdateManager"
+	19	[769]	SELF     	3 3 12k	; "JumpToVersionUpdate"
+	20	[769]	MOVE     	5 2
+	21	[769]	CALL     	3 3 1	; 2 in 0 out
+	22	[770]	RETURN0  	
+constants (13) for 000001c9724a7de0:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"LoginV1"
+	5	S	"SubSystems"
+	6	S	"QueueSystem"
+	7	S	"IsInQueue"
+	8	S	"QuitQueueReq"
+	9	S	"type"
+	10	S	"ResRestore"
+	11	S	"VersionUpdateManager"
+	12	S	"JumpToVersionUpdate"
+locals (3) for 000001c9724a7de0:
+	0	self	1	23
+	1	LoginQueueSystem	8	23
+	2	args	16	23
+upvalues (1) for 000001c9724a7de0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:773,774> (1 instruction at 000001c9724a86e0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[774]	RETURN0  	
+constants (0) for 000001c9724a86e0:
+locals (1) for 000001c9724a86e0:
+	0	self	1	2
+upvalues (0) for 000001c9724a86e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:781,809> (65 instructions at 000001c9724a7690)
+1 param, 7 slots, 1 upvalue, 5 locals, 32 constants, 0 functions
+	1	[787]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[787]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[787]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[787]	GETFIELD 	1 1 3	; "SubModules"
+	5	[787]	GETFIELD 	1 1 4	; "LoginV1"
+	6	[787]	GETFIELD 	1 1 5	; "SubSystems"
+	7	[787]	GETFIELD 	1 1 6	; "QueueSystem"
+	8	[788]	SELF     	2 1 7k	; "IsInQueue"
+	9	[788]	CALL     	2 2 2	; 1 in 1 out
+	10	[788]	TEST     	2 0
+	11	[788]	JMP      	26	; to 38
+	12	[789]	NEWTABLE 	2 0 0	; 0
+	13	[789]	EXTRAARG 	0
+	14	[790]	GETFIELD 	3 0 9	; "GetTextUseID"
+	15	[790]	LOADK    	4 10	; 1010000016
+	16	[790]	CALL     	3 2 2	; 1 in 1 out
+	17	[790]	SETFIELD 	2 8 3	; "Title"
+	18	[791]	GETFIELD 	3 0 9	; "GetTextUseID"
+	19	[791]	LOADK    	4 12	; 1010000108
+	20	[791]	CALL     	3 2 2	; 1 in 1 out
+	21	[791]	SETFIELD 	2 11 3	; "Content"
+	22	[792]	SETFIELD 	2 13 14k	; "CancelContentID" 1010000148
+	23	[793]	SETFIELD 	2 15 16k	; "ConfirmContentID" 1010000147
+	24	[794]	SETFIELD 	2 17 0	; "CallbackObject"
+	25	[795]	GETFIELD 	3 0 19	; "OnClickedQuitGame"
+	26	[795]	SETFIELD 	2 18 3	; "ConfirmCallBack"
+	27	[796]	GETTABUP 	3 0 0	; _ENV "_SP"
+	28	[796]	GETFIELD 	3 3 1	; "ModuleManager"
+	29	[796]	GETFIELD 	3 3 2	; "CurrentModule"
+	30	[796]	GETFIELD 	3 3 3	; "SubModules"
+	31	[796]	GETFIELD 	3 3 20	; "UserLogin"
+	32	[796]	GETFIELD 	3 3 5	; "SubSystems"
+	33	[796]	GETFIELD 	3 3 21	; "UserLoginLoad"
+	34	[796]	SELF     	3 3 22k	; "OnOpenDialog"
+	35	[796]	MOVE     	5 2
+	36	[796]	CALL     	3 3 1	; 2 in 0 out
+	37	[796]	JMP      	27	; to 65
+	38	[798]	NEWTABLE 	2 0 0	; 0
+	39	[798]	EXTRAARG 	0
+	40	[799]	GETFIELD 	3 0 9	; "GetTextUseID"
+	41	[799]	LOADK    	4 10	; 1010000016
+	42	[799]	CALL     	3 2 2	; 1 in 1 out
+	43	[799]	SETFIELD 	2 23 3	; "title"
+	44	[800]	GETFIELD 	3 0 9	; "GetTextUseID"
+	45	[800]	LOADK    	4 24	; 1010000019
+	46	[800]	CALL     	3 2 2	; 1 in 1 out
+	47	[801]	SETFIELD 	2 25 3	; "content"
+	48	[802]	SETFIELD 	2 13 16k	; "CancelContentID" 1010000147
+	49	[803]	SETFIELD 	2 15 14k	; "ConfirmContentID" 1010000148
+	50	[804]	SETFIELD 	2 26 0	; "luaObject"
+	51	[805]	GETFIELD 	4 0 19	; "OnClickedQuitGame"
+	52	[805]	SETFIELD 	2 27 4	; "confirmCallBack"
+	53	[806]	GETFIELD 	4 0 29	; "OnClickedCancelQuitGame"
+	54	[806]	SETFIELD 	2 28 4	; "cancelCallBack"
+	55	[807]	GETTABUP 	4 0 0	; _ENV "_SP"
+	56	[807]	GETFIELD 	4 4 1	; "ModuleManager"
+	57	[807]	GETFIELD 	4 4 2	; "CurrentModule"
+	58	[807]	GETFIELD 	4 4 3	; "SubModules"
+	59	[807]	GETFIELD 	4 4 30	; "Popup"
+	60	[807]	GETFIELD 	4 4 5	; "SubSystems"
+	61	[807]	GETFIELD 	4 4 31	; "PopupSystem"
+	62	[807]	SELF     	4 4 22k	; "OnOpenDialog"
+	63	[807]	MOVE     	6 2
+	64	[807]	CALL     	4 3 1	; 2 in 0 out
+	65	[809]	RETURN0  	
+constants (32) for 000001c9724a7690:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"LoginV1"
+	5	S	"SubSystems"
+	6	S	"QueueSystem"
+	7	S	"IsInQueue"
+	8	S	"Title"
+	9	S	"GetTextUseID"
+	10	I	1010000016
+	11	S	"Content"
+	12	I	1010000108
+	13	S	"CancelContentID"
+	14	I	1010000148
+	15	S	"ConfirmContentID"
+	16	I	1010000147
+	17	S	"CallbackObject"
+	18	S	"ConfirmCallBack"
+	19	S	"OnClickedQuitGame"
+	20	S	"UserLogin"
+	21	S	"UserLoginLoad"
+	22	S	"OnOpenDialog"
+	23	S	"title"
+	24	I	1010000019
+	25	S	"content"
+	26	S	"luaObject"
+	27	S	"confirmCallBack"
+	28	S	"cancelCallBack"
+	29	S	"OnClickedCancelQuitGame"
+	30	S	"Popup"
+	31	S	"PopupSystem"
+locals (5) for 000001c9724a7690:
+	0	self	1	66
+	1	LoginQueueSystem	8	66
+	2	args	14	37
+	3	args	40	65
+	4	tips	47	65
+upvalues (1) for 000001c9724a7690:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:812,814> (5 instructions at 000001c9724a84a0)
+1 param, 2 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[813]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[813]	GETFIELD 	1 1 1	; "SPUtil"
+	3	[813]	GETFIELD 	1 1 2	; "ExitGame"
+	4	[813]	CALL     	1 1 1	; 0 in 0 out
+	5	[814]	RETURN0  	
+constants (3) for 000001c9724a84a0:
+	0	S	"_SP"
+	1	S	"SPUtil"
+	2	S	"ExitGame"
+locals (1) for 000001c9724a84a0:
+	0	self	1	6
+upvalues (1) for 000001c9724a84a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:817,818> (1 instruction at 000001c9724a78d0)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[818]	RETURN0  	
+constants (0) for 000001c9724a78d0:
+locals (1) for 000001c9724a78d0:
+	0	self	1	2
+upvalues (0) for 000001c9724a78d0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:823,825> (12 instructions at 000001c9724a8530)
+1 param, 8 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[824]	SELF     	1 0 0k	; "SetWidgetLuaBindingLocalizedText"
+	2	[824]	LOADK    	3 1	; "Txt_Version_Text"
+	3	[824]	LOADK    	4 2	; 1010000032
+	4	[824]	LOADNIL  	5 0	; 1 out
+	5	[824]	GETTABUP 	6 0 3	; _ENV "tostring"
+	6	[824]	GETTABUP 	7 0 4	; _ENV "_SP"
+	7	[824]	GETFIELD 	7 7 5	; "CPPUtil"
+	8	[824]	GETFIELD 	7 7 6	; "GetLastestVersion"
+	9	[824]	CALL     	7 1 0	; 0 in all out
+	10	[824]	CALL     	6 0 0	; all in all out
+	11	[824]	CALL     	1 0 1	; all in 0 out
+	12	[825]	RETURN0  	
+constants (7) for 000001c9724a8530:
+	0	S	"SetWidgetLuaBindingLocalizedText"
+	1	S	"Txt_Version_Text"
+	2	I	1010000032
+	3	S	"tostring"
+	4	S	"_SP"
+	5	S	"CPPUtil"
+	6	S	"GetLastestVersion"
+locals (1) for 000001c9724a8530:
+	0	self	1	13
+upvalues (1) for 000001c9724a8530:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:830,836> (18 instructions at 000001c9724a7450)
+2 params, 4 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[831]	TEST     	1 0
+	2	[831]	JMP      	8	; to 11
+	3	[832]	GETTABUP 	2 0 0	; _ENV "_SP"
+	4	[832]	GETFIELD 	2 2 1	; "ModuleManager"
+	5	[832]	GETFIELD 	2 2 2	; "CurrentModule"
+	6	[832]	GETFIELD 	2 2 3	; "SubModules"
+	7	[832]	GETFIELD 	2 2 4	; "LoadingIndicator"
+	8	[832]	SELF     	2 2 5k	; "ShowLoading"
+	9	[832]	CALL     	2 2 1	; 1 in 0 out
+	10	[832]	JMP      	7	; to 18
+	11	[834]	GETTABUP 	2 0 0	; _ENV "_SP"
+	12	[834]	GETFIELD 	2 2 1	; "ModuleManager"
+	13	[834]	GETFIELD 	2 2 2	; "CurrentModule"
+	14	[834]	GETFIELD 	2 2 3	; "SubModules"
+	15	[834]	GETFIELD 	2 2 4	; "LoadingIndicator"
+	16	[834]	SELF     	2 2 6k	; "HideLoading"
+	17	[834]	CALL     	2 2 1	; 1 in 0 out
+	18	[836]	RETURN0  	
+constants (7) for 000001c9724a7450:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"LoadingIndicator"
+	5	S	"ShowLoading"
+	6	S	"HideLoading"
+locals (2) for 000001c9724a7450:
+	0	self	1	19
+	1	bShow	1	19
+upvalues (1) for 000001c9724a7450:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LV1_UserLogin\Controller\c_UMG_UserLogin_Main.lua:843,845> (7 instructions at 000001c9724a74e0)
+1 param, 4 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[844]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[844]	GETFIELD 	1 1 1	; "MultiLanguageManager"
+	3	[844]	SELF     	1 1 2k	; "GetLanguageTransData"
+	4	[844]	MOVE     	3 0
+	5	[844]	TAILCALL 	1 3 0	; 2 in
+	6	[844]	RETURN   	1 0 0	; all out
+	7	[845]	RETURN0  	
+constants (3) for 000001c9724a74e0:
+	0	S	"_SP"
+	1	S	"MultiLanguageManager"
+	2	S	"GetLanguageTransData"
+locals (1) for 000001c9724a74e0:
+	0	TextID	1	8
+upvalues (1) for 000001c9724a74e0:
+	0	_ENV	0	0

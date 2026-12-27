@@ -1,0 +1,2556 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:0,0> (124 instructions at 000001870e9e6d70)
+0+ params, 9 slots, 1 upvalue, 8 locals, 55 constants, 49 functions
+	1	[1]	VARARGPREP	0
+	2	[10]	NEWTABLE 	0 0 0	; 0
+	3	[10]	EXTRAARG 	0
+	4	[11]	GETTABUP 	1 0 1	; _ENV "require"
+	5	[11]	LOADK    	2 2	; "Global/GlobalSystem/NetWorkManager/ConnectInfo/TypeConfig"
+	6	[11]	CALL     	1 2 2	; 1 in 1 out
+	7	[11]	SETFIELD 	0 0 1	; "TypeConfig"
+	8	[12]	GETTABUP 	1 0 1	; _ENV "require"
+	9	[12]	LOADK    	2 4	; "Global/GlobalSystem/NetWorkManager/ConnectInfo/ConnectConfig"
+	10	[12]	CALL     	1 2 2	; 1 in 1 out
+	11	[12]	SETFIELD 	0 3 1	; "Config"
+	12	[21]	CLOSURE  	1 0	; 000001870e9e9050
+	13	[22]	MOVE     	2 1
+	14	[22]	GETFIELD 	3 0 3	; "Config"
+	15	[22]	GETFIELD 	3 3 5	; "ConnectType"
+	16	[22]	CALL     	2 2 2	; 1 in 1 out
+	17	[23]	MOVE     	3 1
+	18	[23]	GETFIELD 	4 0 3	; "Config"
+	19	[23]	GETFIELD 	4 4 6	; "ConnectEventType"
+	20	[23]	CALL     	3 2 2	; 1 in 1 out
+	21	[24]	MOVE     	4 1
+	22	[24]	GETFIELD 	5 0 3	; "Config"
+	23	[24]	GETFIELD 	5 5 7	; "UDPCMDid"
+	24	[24]	CALL     	4 2 2	; 1 in 1 out
+	25	[27]	NEWTABLE 	5 0 0	; 0
+	26	[27]	EXTRAARG 	0
+	27	[28]	LOADNIL  	6 0	; 1 out
+	28	[39]	CLOSURE  	7 1	; 000001870e9e9170
+	29	[58]	CLOSURE  	8 2	; 000001870e9e9b10
+	30	[41]	SETFIELD 	0 8 8	; "OnUnInitialize"
+	31	[62]	CLOSURE  	8 3	; 000001870e9e6060
+	32	[60]	SETFIELD 	0 9 8	; "OnPostInitialize"
+	33	[92]	CLOSURE  	8 4	; 000001870e9e60f0
+	34	[64]	SETFIELD 	0 10 8	; "DefaultInit"
+	35	[106]	CLOSURE  	8 5	; 000001870e9e6250
+	36	[94]	SETFIELD 	0 11 8	; "InitAndConnect"
+	37	[111]	CLOSURE  	8 6	; 000001870e9ef110
+	38	[108]	SETFIELD 	0 12 8	; "GetServerInfo"
+	39	[115]	CLOSURE  	8 7	; 000001870e9eeae0
+	40	[113]	SETFIELD 	0 13 8	; "GetServerTimeMs"
+	41	[122]	CLOSURE  	8 8	; 000001870e9ee540
+	42	[117]	SETFIELD 	0 14 8	; "GetServerLatencyMs"
+	43	[131]	CLOSURE  	8 9	; 000001870e9eeff0
+	44	[126]	SETFIELD 	0 15 8	; "OnConnect"
+	45	[136]	CLOSURE  	8 10	; 000001870e9ee930
+	46	[134]	SETFIELD 	0 16 8	; "ChgUDPConncect"
+	47	[146]	CLOSURE  	8 11	; 000001870e9ee780
+	48	[139]	SETFIELD 	0 17 8	; "TryReconnect"
+	49	[152]	CLOSURE  	8 12	; 000001870e9ee8a0
+	50	[149]	SETFIELD 	0 18 8	; "OnEventProcess"
+	51	[157]	CLOSURE  	8 13	; 000001870e9ef080
+	52	[155]	SETFIELD 	0 19 8	; "OnMsgProcess"
+	53	[163]	CLOSURE  	8 14	; 000001870e9ee9c0
+	54	[161]	SETFIELD 	0 20 8	; "SetConnectionState"
+	55	[168]	CLOSURE  	8 15	; 000001870e9ee660
+	56	[166]	SETFIELD 	0 21 8	; "GetConnectionState"
+	57	[173]	CLOSURE  	8 16	; 000001870e9ef2c0
+	58	[171]	SETFIELD 	0 22 8	; "IsConnected"
+	59	[211]	CLOSURE  	8 17	; 000001870e9ee420
+	60	[175]	SETFIELD 	0 23 8	; "OnTick"
+	61	[221]	CLOSURE  	8 18	; 000001870e9ee4b0
+	62	[213]	SETFIELD 	0 24 8	; "ReconnectFailed"
+	63	[228]	CLOSURE  	8 19	; 000001870e9eea50
+	64	[226]	SETFIELD 	0 25 8	; "OnSendMsgTest"
+	65	[238]	CLOSURE  	8 20	; 000001870e9ef230
+	66	[231]	SETFIELD 	0 26 8	; "IsConnect_CPP"
+	67	[251]	CLOSURE  	8 21	; 000001870e9eee40
+	68	[241]	SETFIELD 	0 27 8	; "OnSendDummyMsg"
+	69	[303]	CLOSURE  	8 22	; 000001870e9ef1a0
+	70	[254]	SETFIELD 	0 28 8	; "SetLockSend"
+	71	[312]	CLOSURE  	8 23	; 000001870e9eeed0
+	72	[306]	SETFIELD 	0 29 8	; "SetLockSendInput"
+	73	[323]	CLOSURE  	8 24	; 000001870e9ee6f0
+	74	[315]	SETFIELD 	0 30 8	; "IsLock"
+	75	[331]	CLOSURE  	8 25	; 000001870e9eeb70
+	76	[326]	SETFIELD 	0 31 8	; "GetMsgSendType"
+	77	[338]	CLOSURE  	8 26	; 000001870e9eec00
+	78	[334]	SETFIELD 	0 32 8	; "SetLogState"
+	79	[412]	CLOSURE  	8 27	; 000001870e9eec90
+	80	[342]	SETFIELD 	0 33 8	; "OnSendMsg"
+	81	[419]	CLOSURE  	8 28	; 000001870e9eed20
+	82	[415]	SETFIELD 	0 34 8	; "OnConnectSuc"
+	83	[427]	CLOSURE  	8 29	; 000001870e9eedb0
+	84	[422]	SETFIELD 	0 35 8	; "HasEstablishPendingHandler"
+	85	[453]	CLOSURE  	8 30	; 000001870e9f24c0
+	86	[431]	SETFIELD 	0 36 8	; "Establish"
+	87	[482]	CLOSURE  	8 31	; 000001870e9f2700
+	88	[457]	SETFIELD 	0 37 8	; "CompleteEstablishPending"
+	89	[488]	CLOSURE  	8 32	; 000001870e9f3e10
+	90	[484]	SETFIELD 	0 38 8	; "OnReconnectSuc"
+	91	[506]	CLOSURE  	8 33	; 000001870e9f2820
+	92	[491]	SETFIELD 	0 39 8	; "OnDisConnect"
+	93	[519]	CLOSURE  	8 34	; 000001870e9f33f0
+	94	[509]	SETFIELD 	0 40 8	; "DisConnectServer"
+	95	[552]	CLOSURE  	8 35	; 000001870e9f2940
+	96	[522]	SETFIELD 	0 41 8	; "OnRecvEvent"
+	97	[594]	CLOSURE  	8 36	; 000001870e9f3c60
+	98	[555]	SETFIELD 	0 42 8	; "OnRecvMsg"
+	99	[602]	CLOSURE  	8 37	; 000001870e9f2c10
+	100	[597]	SETFIELD 	0 43 8	; "LogPackageInfo"
+	101	[607]	CLOSURE  	8 38	; 000001870e9f2430
+	102	[604]	SETFIELD 	0 44 8	; "PushRecvMsg"
+	103	[645]	CLOSURE  	8 39	; 000001870e9f3090
+	104	[610]	SETFIELD 	0 45 8	; "OnBroadCastMsg"
+	105	[650]	CLOSURE  	8 40	; 000001870e9f3ab0
+	106	[648]	SETFIELD 	0 46 8	; "GetConnectType"
+	107	[655]	CLOSURE  	8 41	; 000001870e9f2f70
+	108	[653]	SETFIELD 	0 47 8	; "GetConnectEventType"
+	109	[659]	CLOSURE  	8 42	; 000001870e9f3d80
+	110	[657]	SETFIELD 	0 48 8	; "GetChannelUserName"
+	111	[719]	CLOSURE  	8 43	; 000001870e9f3870
+	112	[662]	SETFIELD 	0 49 8	; "OnBroadCastEvent"
+	113	[757]	CLOSURE  	8 44	; 000001870e9f3b40
+	114	[721]	SETFIELD 	0 50 8	; "ShowNetSateError"
+	115	[763]	CLOSURE  	8 45	; 000001870e9f2ca0
+	116	[759]	SETFIELD 	0 51 8	; "OnConnectInnerError"
+	117	[768]	CLOSURE  	8 46	; 000001870e9f3120
+	118	[766]	SETFIELD 	0 52 8	; "AddNonLogMsg"
+	119	[772]	CLOSURE  	8 47	; 000001870e9f3480
+	120	[770]	SETFIELD 	0 53 8	; "ResetNonLogMsg"
+	121	[777]	CLOSURE  	8 48	; 000001870e9f3ea0
+	122	[775]	SETFIELD 	0 54 8	; "IsNonLogMsg"
+	123	[779]	RETURN   	0 2 1	; 1 out
+	124	[779]	RETURN   	8 1 1	; 0 out
+constants (55) for 000001870e9e6d70:
+	0	S	"TypeConfig"
+	1	S	"require"
+	2	S	"Global/GlobalSystem/NetWorkManager/ConnectInfo/TypeConfig"
+	3	S	"Config"
+	4	S	"Global/GlobalSystem/NetWorkManager/ConnectInfo/ConnectConfig"
+	5	S	"ConnectType"
+	6	S	"ConnectEventType"
+	7	S	"UDPCMDid"
+	8	S	"OnUnInitialize"
+	9	S	"OnPostInitialize"
+	10	S	"DefaultInit"
+	11	S	"InitAndConnect"
+	12	S	"GetServerInfo"
+	13	S	"GetServerTimeMs"
+	14	S	"GetServerLatencyMs"
+	15	S	"OnConnect"
+	16	S	"ChgUDPConncect"
+	17	S	"TryReconnect"
+	18	S	"OnEventProcess"
+	19	S	"OnMsgProcess"
+	20	S	"SetConnectionState"
+	21	S	"GetConnectionState"
+	22	S	"IsConnected"
+	23	S	"OnTick"
+	24	S	"ReconnectFailed"
+	25	S	"OnSendMsgTest"
+	26	S	"IsConnect_CPP"
+	27	S	"OnSendDummyMsg"
+	28	S	"SetLockSend"
+	29	S	"SetLockSendInput"
+	30	S	"IsLock"
+	31	S	"GetMsgSendType"
+	32	S	"SetLogState"
+	33	S	"OnSendMsg"
+	34	S	"OnConnectSuc"
+	35	S	"HasEstablishPendingHandler"
+	36	S	"Establish"
+	37	S	"CompleteEstablishPending"
+	38	S	"OnReconnectSuc"
+	39	S	"OnDisConnect"
+	40	S	"DisConnectServer"
+	41	S	"OnRecvEvent"
+	42	S	"OnRecvMsg"
+	43	S	"LogPackageInfo"
+	44	S	"PushRecvMsg"
+	45	S	"OnBroadCastMsg"
+	46	S	"GetConnectType"
+	47	S	"GetConnectEventType"
+	48	S	"GetChannelUserName"
+	49	S	"OnBroadCastEvent"
+	50	S	"ShowNetSateError"
+	51	S	"OnConnectInnerError"
+	52	S	"AddNonLogMsg"
+	53	S	"ResetNonLogMsg"
+	54	S	"IsNonLogMsg"
+locals (8) for 000001870e9e6d70:
+	0	ConnectInfo	4	125
+	1	BuildReverseMap	13	125
+	2	ConnectTypeNameMap	17	125
+	3	ConnectEventTypeNameMap	21	125
+	4	UDPCmdSet	25	125
+	5	CmdInfoMap	27	125
+	6	CmdInfoSource	28	125
+	7	GetMsgInfoByCmd	29	125
+upvalues (1) for 000001870e9e6d70:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:15,21> (12 instructions at 000001870e9e9050)
+1 param, 9 slots, 1 upvalue, 8 locals, 1 constant, 0 functions
+	1	[16]	NEWTABLE 	1 0 0	; 0
+	2	[16]	EXTRAARG 	0
+	3	[17]	GETTABUP 	2 0 0	; _ENV "pairs"
+	4	[17]	MOVE     	3 0
+	5	[17]	CALL     	2 2 5	; 1 in 4 out
+	6	[17]	TFORPREP 	2 1	; to 8
+	7	[18]	SETTABLE 	1 7 6
+	8	[17]	TFORCALL 	2 2
+	9	[17]	TFORLOOP 	2 3	; to 7
+	10	[19]	CLOSE    	2
+	11	[20]	RETURN   	1 2 0	; 1 out
+	12	[21]	RETURN   	2 1 0	; 0 out
+constants (1) for 000001870e9e9050:
+	0	S	"pairs"
+locals (8) for 000001870e9e9050:
+	0	tbl	1	13
+	1	map	3	13
+	2	(for state)	6	10
+	3	(for state)	6	10
+	4	(for state)	6	10
+	5	(for state)	6	10
+	6	k	7	8
+	7	v	7	8
+upvalues (1) for 000001870e9e9050:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:29,39> (24 instructions at 000001870e9e9170)
+1 param, 10 slots, 3 upvalues, 8 locals, 5 constants, 0 functions
+	1	[30]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[30]	GETFIELD 	1 1 1	; "MsgInfo"
+	3	[30]	GETFIELD 	1 1 2	; "MsgType"
+	4	[31]	GETUPVAL 	2 1	; CmdInfoSource
+	5	[31]	EQ       	2 1 1
+	6	[31]	JMP      	14	; to 21
+	7	[32]	SETUPVAL 	1 1	; CmdInfoSource
+	8	[33]	NEWTABLE 	2 0 0	; 0
+	9	[33]	EXTRAARG 	0
+	10	[33]	SETUPVAL 	2 2	; CmdInfoMap
+	11	[34]	GETTABUP 	2 0 3	; _ENV "pairs"
+	12	[34]	MOVE     	3 1
+	13	[34]	CALL     	2 2 5	; 1 in 4 out
+	14	[34]	TFORPREP 	2 3	; to 18
+	15	[35]	GETFIELD 	9 7 4	; "cmd"
+	16	[35]	GETUPVAL 	8 2	; CmdInfoMap
+	17	[35]	SETTABLE 	8 9 7
+	18	[34]	TFORCALL 	2 2
+	19	[34]	TFORLOOP 	2 5	; to 15
+	20	[36]	CLOSE    	2
+	21	[38]	GETUPVAL 	2 2	; CmdInfoMap
+	22	[38]	GETTABLE 	2 2 0
+	23	[38]	RETURN   	2 2 0	; 1 out
+	24	[39]	RETURN   	2 1 0	; 0 out
+constants (5) for 000001870e9e9170:
+	0	S	"_SP"
+	1	S	"MsgInfo"
+	2	S	"MsgType"
+	3	S	"pairs"
+	4	S	"cmd"
+locals (8) for 000001870e9e9170:
+	0	cmd	1	25
+	1	source	4	25
+	2	(for state)	14	20
+	3	(for state)	14	20
+	4	(for state)	14	20
+	5	(for state)	14	20
+	6	_	15	18
+	7	v	15	18
+upvalues (3) for 000001870e9e9170:
+	0	_ENV	0	0
+	1	CmdInfoSource	1	6
+	2	CmdInfoMap	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:41,58> (18 instructions at 000001870e9e9b10)
+1 param, 3 slots, 1 upvalue, 1 local, 16 constants, 0 functions
+	1	[42]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[42]	GETFIELD 	1 1 1	; "Logger"
+	3	[42]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[42]	LOADK    	2 3	; "ConnectInfo:OnUnInitialize"
+	5	[42]	CALL     	1 2 1	; 1 in 0 out
+	6	[43]	SETFIELD 	0 4 5k	; "ConnectState" nil
+	7	[44]	SETFIELD 	0 6 5k	; "connectName" nil
+	8	[45]	SETFIELD 	0 7 5k	; "protoQueue" nil
+	9	[46]	SETFIELD 	0 8 5k	; "nonLogMsgSet" nil
+	10	[47]	SETFIELD 	0 9 5k	; "RecvEventList" nil
+	11	[50]	SETFIELD 	0 10 5k	; "CurrentEstablishPendingInfo" nil
+	12	[51]	SETFIELD 	0 11 5k	; "DispatchingEstablishPending" nil
+	13	[52]	SETFIELD 	0 12 5k	; "EstablishPendingReady" nil
+	14	[54]	SETFIELD 	0 13 5k	; "MaxBroadCastCount" nil
+	15	[55]	SETFIELD 	0 14 5k	; "ReconnectTime" nil
+	16	[57]	SELF     	1 0 15k	; "DisConnectServer"
+	17	[57]	CALL     	1 2 1	; 1 in 0 out
+	18	[58]	RETURN0  	
+constants (16) for 000001870e9e9b10:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"ConnectInfo:OnUnInitialize"
+	4	S	"ConnectState"
+	5	N	nil
+	6	S	"connectName"
+	7	S	"protoQueue"
+	8	S	"nonLogMsgSet"
+	9	S	"RecvEventList"
+	10	S	"CurrentEstablishPendingInfo"
+	11	S	"DispatchingEstablishPending"
+	12	S	"EstablishPendingReady"
+	13	S	"MaxBroadCastCount"
+	14	S	"ReconnectTime"
+	15	S	"DisConnectServer"
+locals (1) for 000001870e9e9b10:
+	0	self	1	19
+upvalues (1) for 000001870e9e9b10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:60,62> (1 instruction at 000001870e9e6060)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[62]	RETURN0  	
+constants (0) for 000001870e9e6060:
+locals (1) for 000001870e9e6060:
+	0	self	1	2
+upvalues (0) for 000001870e9e6060:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:64,92> (47 instructions at 000001870e9e60f0)
+2 params, 5 slots, 2 upvalues, 2 locals, 34 constants, 0 functions
+	1	[65]	SETFIELD 	0 0 1	; "NetMgr"
+	2	[67]	NEWTABLE 	2 0 0	; 0
+	3	[67]	EXTRAARG 	0
+	4	[67]	SETFIELD 	0 1 2	; "RecvMsgList"
+	5	[68]	SETFIELD 	0 2 3k	; "RecvMsgHead" 1
+	6	[69]	SETFIELD 	0 4 5k	; "RecvMsgTail" 0
+	7	[70]	NEWTABLE 	2 0 0	; 0
+	8	[70]	EXTRAARG 	0
+	9	[70]	SETFIELD 	0 6 2	; "nonLogMsgSet"
+	10	[71]	NEWTABLE 	2 0 0	; 0
+	11	[71]	EXTRAARG 	0
+	12	[71]	SETFIELD 	0 7 2	; "RecvEventList"
+	13	[74]	SETFIELD 	0 8 9k	; "CurrentEstablishPendingInfo" nil
+	14	[75]	SETFIELD 	0 10 11k	; "DispatchingEstablishPending" false
+	15	[76]	SETFIELD 	0 12 11k	; "EstablishPendingReady" false
+	16	[78]	SETFIELD 	0 13 11k	; "ConnectState" false
+	17	[79]	SETFIELD 	0 14 11k	; "ReConnecting" false
+	18	[80]	SELF     	2 0 15k	; "SetConnectionState"
+	19	[80]	GETFIELD 	4 0 16	; "TypeConfig"
+	20	[80]	GETFIELD 	4 4 17	; "ConnectionState"
+	21	[80]	GETFIELD 	4 4 18	; "Disconnected"
+	22	[80]	CALL     	2 3 1	; 2 in 0 out
+	23	[81]	SETFIELD 	0 19 5k	; "ReconnectTime" 0
+	24	[83]	SELF     	2 0 20k	; "AddNonLogMsg"
+	25	[83]	LOADI    	4 20002
+	26	[83]	CALL     	2 3 1	; 2 in 0 out
+	27	[85]	SETFIELD 	0 21 11k	; "LockSend" false
+	28	[86]	SELF     	2 0 22k	; "SetLockSendInput"
+	29	[86]	LOADFALSE	4
+	30	[86]	CALL     	2 3 1	; 2 in 0 out
+	31	[87]	SETFIELD 	0 23 9k	; "lockCmdID" nil
+	32	[88]	SETFIELD 	0 24 5k	; "ReconnectingDuration" 0
+	33	[89]	GETTABUP 	2 0 26	; ConnectInfo "Config"
+	34	[89]	GETFIELD 	2 2 25	; "MaxBroadCastCount"
+	35	[89]	SETFIELD 	0 25 2	; "MaxBroadCastCount"
+	36	[90]	GETTABUP 	2 1 28	; _ENV "UE"
+	37	[90]	GETFIELD 	2 2 29	; "FNetExtension"
+	38	[90]	GETFIELD 	2 2 30	; "GetNetCommon_CPP"
+	39	[90]	GETTABUP 	3 1 31	; _ENV "_SP"
+	40	[90]	GETFIELD 	3 3 32	; "GetWorld"
+	41	[90]	CALL     	3 1 0	; 0 in all out
+	42	[90]	CALL     	2 0 2	; all in 1 out
+	43	[90]	SETFIELD 	0 27 2	; "NetConnector"
+	44	[91]	GETFIELD 	2 0 27	; "NetConnector"
+	45	[91]	SELF     	2 2 33k	; "Empty_CPP"
+	46	[91]	CALL     	2 2 1	; 1 in 0 out
+	47	[92]	RETURN0  	
+constants (34) for 000001870e9e60f0:
+	0	S	"NetMgr"
+	1	S	"RecvMsgList"
+	2	S	"RecvMsgHead"
+	3	I	1
+	4	S	"RecvMsgTail"
+	5	I	0
+	6	S	"nonLogMsgSet"
+	7	S	"RecvEventList"
+	8	S	"CurrentEstablishPendingInfo"
+	9	N	nil
+	10	S	"DispatchingEstablishPending"
+	11	B	false
+	12	S	"EstablishPendingReady"
+	13	S	"ConnectState"
+	14	S	"ReConnecting"
+	15	S	"SetConnectionState"
+	16	S	"TypeConfig"
+	17	S	"ConnectionState"
+	18	S	"Disconnected"
+	19	S	"ReconnectTime"
+	20	S	"AddNonLogMsg"
+	21	S	"LockSend"
+	22	S	"SetLockSendInput"
+	23	S	"lockCmdID"
+	24	S	"ReconnectingDuration"
+	25	S	"MaxBroadCastCount"
+	26	S	"Config"
+	27	S	"NetConnector"
+	28	S	"UE"
+	29	S	"FNetExtension"
+	30	S	"GetNetCommon_CPP"
+	31	S	"_SP"
+	32	S	"GetWorld"
+	33	S	"Empty_CPP"
+locals (2) for 000001870e9e60f0:
+	0	self	1	48
+	1	Manager	1	48
+upvalues (2) for 000001870e9e60f0:
+	0	ConnectInfo	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:94,106> (33 instructions at 000001870e9e6250)
+4 params, 19 slots, 1 upvalue, 5 locals, 25 constants, 0 functions
+	1	[95]	SETFIELD 	0 0 1k	; "DisconnectInfo" nil
+	2	[96]	SETFIELD 	0 2 1	; "connectName"
+	3	[97]	SELF     	4 0 3k	; "SetConnectionState"
+	4	[97]	GETFIELD 	6 0 4	; "TypeConfig"
+	5	[97]	GETFIELD 	6 6 5	; "ConnectionState"
+	6	[97]	GETFIELD 	6 6 6	; "Connecting"
+	7	[97]	CALL     	4 3 1	; 2 in 0 out
+	8	[98]	GETTABUP 	4 0 7	; ConnectInfo "Config"
+	9	[102]	GETFIELD 	5 0 8	; "NetConnector"
+	10	[102]	SELF     	5 5 9k	; "Init_CPP"
+	11	[102]	GETFIELD 	7 4 10	; "Timeout"
+	12	[102]	GETFIELD 	8 4 11	; "EncryptType"
+	13	[102]	GETFIELD 	9 4 12	; "LoopInterval"
+	14	[102]	GETFIELD 	10 4 13	; "ClearBuffWhenReconnect"
+	15	[102]	GETFIELD 	11 4 14	; "MaxMsgPkgSize"
+	16	[102]	GETFIELD 	12 4 15	; "MaxSendBuffLen"
+	17	[103]	GETFIELD 	13 4 16	; "MaxRecvBuffLen"
+	18	[103]	GETFIELD 	14 4 17	; "HeartBeatOverSecond"
+	19	[103]	GETFIELD 	15 4 18	; "DisconnectOverSecond"
+	20	[103]	GETFIELD 	16 4 19	; "Wait1OverSecond"
+	21	[103]	GETFIELD 	17 4 20	; "ReconnectOverSecond"
+	22	[103]	GETFIELD 	18 4 21	; "ReconnectFailMaxCnt"
+	23	[102]	CALL     	5 14 1	; 13 in 0 out
+	24	[105]	GETFIELD 	5 0 8	; "NetConnector"
+	25	[105]	SELF     	5 5 22k	; "Connect_CPP"
+	26	[105]	GETFIELD 	7 0 7	; "Config"
+	27	[105]	GETFIELD 	7 7 23	; "ConnectType"
+	28	[105]	GETFIELD 	7 7 24	; "ECONNECT_TYPE_TCP"
+	29	[105]	MOVE     	8 2
+	30	[105]	MOVE     	9 3
+	31	[105]	LOADI    	10 0
+	32	[105]	CALL     	5 6 1	; 5 in 0 out
+	33	[106]	RETURN0  	
+constants (25) for 000001870e9e6250:
+	0	S	"DisconnectInfo"
+	1	N	nil
+	2	S	"connectName"
+	3	S	"SetConnectionState"
+	4	S	"TypeConfig"
+	5	S	"ConnectionState"
+	6	S	"Connecting"
+	7	S	"Config"
+	8	S	"NetConnector"
+	9	S	"Init_CPP"
+	10	S	"Timeout"
+	11	S	"EncryptType"
+	12	S	"LoopInterval"
+	13	S	"ClearBuffWhenReconnect"
+	14	S	"MaxMsgPkgSize"
+	15	S	"MaxSendBuffLen"
+	16	S	"MaxRecvBuffLen"
+	17	S	"HeartBeatOverSecond"
+	18	S	"DisconnectOverSecond"
+	19	S	"Wait1OverSecond"
+	20	S	"ReconnectOverSecond"
+	21	S	"ReconnectFailMaxCnt"
+	22	S	"Connect_CPP"
+	23	S	"ConnectType"
+	24	S	"ECONNECT_TYPE_TCP"
+locals (5) for 000001870e9e6250:
+	0	self	1	34
+	1	ConnectName	1	34
+	2	ip	1	34
+	3	port	1	34
+	4	Config	9	34
+upvalues (1) for 000001870e9e6250:
+	0	ConnectInfo	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:108,111> (11 instructions at 000001870e9ef110)
+1 param, 3 slots, 1 upvalue, 1 local, 6 constants, 0 functions
+	1	[109]	GETTABUP 	1 0 1	; _ENV "UE"
+	2	[109]	GETFIELD 	1 1 2	; "FNetExtension"
+	3	[109]	GETFIELD 	1 1 3	; "GetServerInfo_CPP"
+	4	[109]	GETTABUP 	2 0 4	; _ENV "_SP"
+	5	[109]	GETFIELD 	2 2 5	; "GetWorld"
+	6	[109]	CALL     	2 1 0	; 0 in all out
+	7	[109]	CALL     	1 0 2	; all in 1 out
+	8	[109]	SETFIELD 	0 0 1	; "serverinfo"
+	9	[110]	GETFIELD 	1 0 0	; "serverinfo"
+	10	[110]	RETURN1  	1
+	11	[111]	RETURN0  	
+constants (6) for 000001870e9ef110:
+	0	S	"serverinfo"
+	1	S	"UE"
+	2	S	"FNetExtension"
+	3	S	"GetServerInfo_CPP"
+	4	S	"_SP"
+	5	S	"GetWorld"
+locals (1) for 000001870e9ef110:
+	0	self	1	12
+upvalues (1) for 000001870e9ef110:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:113,115> (5 instructions at 000001870e9eeae0)
+1 param, 3 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[114]	GETFIELD 	1 0 0	; "NetConnector"
+	2	[114]	SELF     	1 1 1k	; "GetServerTimeMS_CPP"
+	3	[114]	TAILCALL 	1 2 0	; 1 in
+	4	[114]	RETURN   	1 0 0	; all out
+	5	[115]	RETURN0  	
+constants (2) for 000001870e9eeae0:
+	0	S	"NetConnector"
+	1	S	"GetServerTimeMS_CPP"
+locals (1) for 000001870e9eeae0:
+	0	self	1	6
+upvalues (0) for 000001870e9eeae0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:117,122> (13 instructions at 000001870e9ee540)
+1 param, 3 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[118]	GETFIELD 	1 0 0	; "ConnectState"
+	2	[118]	TEST     	1 0
+	3	[118]	JMP      	3	; to 7
+	4	[118]	GETFIELD 	1 0 1	; "ReConnecting"
+	5	[118]	TEST     	1 0
+	6	[118]	JMP      	2	; to 9
+	7	[119]	LOADI    	1 999
+	8	[119]	RETURN1  	1
+	9	[121]	GETFIELD 	1 0 2	; "NetConnector"
+	10	[121]	SELF     	1 1 3k	; "GetServerLatencyMS_CPP"
+	11	[121]	TAILCALL 	1 2 0	; 1 in
+	12	[121]	RETURN   	1 0 0	; all out
+	13	[122]	RETURN0  	
+constants (4) for 000001870e9ee540:
+	0	S	"ConnectState"
+	1	S	"ReConnecting"
+	2	S	"NetConnector"
+	3	S	"GetServerLatencyMS_CPP"
+locals (1) for 000001870e9ee540:
+	0	self	1	14
+upvalues (0) for 000001870e9ee540:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:126,131> (1 instruction at 000001870e9eeff0)
+5 params, 5 slots, 0 upvalues, 5 locals, 0 constants, 0 functions
+	1	[131]	RETURN0  	
+constants (0) for 000001870e9eeff0:
+locals (5) for 000001870e9eeff0:
+	0	self	1	2
+	1	OpenId	1	2
+	2	Auth	1	2
+	3	Token	1	2
+	4	Chacnnel	1	2
+upvalues (0) for 000001870e9eeff0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:134,136> (10 instructions at 000001870e9ee930)
+3 params, 9 slots, 0 upvalues, 3 locals, 7 constants, 0 functions
+	1	[135]	GETFIELD 	3 0 0	; "NetConnector"
+	2	[135]	SELF     	3 3 1k	; "Connect_CPP"
+	3	[135]	GETFIELD 	5 0 2	; "Config"
+	4	[135]	GETFIELD 	5 5 3	; "ConnectType"
+	5	[135]	GETFIELD 	5 5 4	; "ECONNECT_TYPE_UDP"
+	6	[135]	GETFIELD 	6 1 5	; "ip"
+	7	[135]	GETFIELD 	7 1 6	; "port"
+	8	[135]	MOVE     	8 2
+	9	[135]	CALL     	3 6 1	; 5 in 0 out
+	10	[136]	RETURN0  	
+constants (7) for 000001870e9ee930:
+	0	S	"NetConnector"
+	1	S	"Connect_CPP"
+	2	S	"Config"
+	3	S	"ConnectType"
+	4	S	"ECONNECT_TYPE_UDP"
+	5	S	"ip"
+	6	S	"port"
+locals (3) for 000001870e9ee930:
+	0	self	1	11
+	1	ConnectInfo	1	11
+	2	role_id	1	11
+upvalues (0) for 000001870e9ee930:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:139,146> (14 instructions at 000001870e9ee780)
+1 param, 4 slots, 0 upvalues, 1 local, 9 constants, 0 functions
+	1	[141]	GETFIELD 	1 0 0	; "ReConnecting"
+	2	[141]	EQK      	1 1 0	; false
+	3	[141]	JMP      	10	; to 14
+	4	[142]	SETFIELD 	0 0 2k	; "ReConnecting" true
+	5	[143]	SELF     	1 0 3k	; "SetConnectionState"
+	6	[143]	GETFIELD 	3 0 4	; "TypeConfig"
+	7	[143]	GETFIELD 	3 3 5	; "ConnectionState"
+	8	[143]	GETFIELD 	3 3 6	; "Reconnecting"
+	9	[143]	CALL     	1 3 1	; 2 in 0 out
+	10	[144]	GETFIELD 	1 0 7	; "NetMgr"
+	11	[144]	SELF     	1 1 8k	; "ChgLockState"
+	12	[144]	LOADTRUE 	3
+	13	[144]	CALL     	1 3 1	; 2 in 0 out
+	14	[146]	RETURN0  	
+constants (9) for 000001870e9ee780:
+	0	S	"ReConnecting"
+	1	B	false
+	2	B	true
+	3	S	"SetConnectionState"
+	4	S	"TypeConfig"
+	5	S	"ConnectionState"
+	6	S	"Reconnecting"
+	7	S	"NetMgr"
+	8	S	"ChgLockState"
+locals (1) for 000001870e9ee780:
+	0	self	1	15
+upvalues (0) for 000001870e9ee780:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:149,152> (7 instructions at 000001870e9ee8a0)
+3 params, 7 slots, 1 upvalue, 3 locals, 3 constants, 0 functions
+	1	[151]	GETTABUP 	3 0 0	; _ENV "_SP"
+	2	[151]	GETFIELD 	3 3 1	; "NetWork"
+	3	[151]	SELF     	3 3 2k	; "BroadCastNetMsg"
+	4	[151]	MOVE     	5 1
+	5	[151]	MOVE     	6 2
+	6	[151]	CALL     	3 4 1	; 3 in 0 out
+	7	[152]	RETURN0  	
+constants (3) for 000001870e9ee8a0:
+	0	S	"_SP"
+	1	S	"NetWork"
+	2	S	"BroadCastNetMsg"
+locals (3) for 000001870e9ee8a0:
+	0	self	1	8
+	1	EventId	1	8
+	2	EventInfo	1	8
+upvalues (1) for 000001870e9ee8a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:155,157> (7 instructions at 000001870e9ef080)
+2 params, 6 slots, 1 upvalue, 2 locals, 3 constants, 0 functions
+	1	[156]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[156]	GETFIELD 	2 2 1	; "NetWork"
+	3	[156]	SELF     	2 2 2k	; "BroadCastNetMsg"
+	4	[156]	MOVE     	4 0
+	5	[156]	MOVE     	5 1
+	6	[156]	CALL     	2 4 1	; 3 in 0 out
+	7	[157]	RETURN0  	
+constants (3) for 000001870e9ef080:
+	0	S	"_SP"
+	1	S	"NetWork"
+	2	S	"BroadCastNetMsg"
+locals (2) for 000001870e9ef080:
+	0	EventId	1	8
+	1	MsgInfo	1	8
+upvalues (1) for 000001870e9ef080:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:161,163> (2 instructions at 000001870e9ee9c0)
+2 params, 2 slots, 0 upvalues, 2 locals, 1 constant, 0 functions
+	1	[162]	SETFIELD 	0 0 1	; "connectionState"
+	2	[163]	RETURN0  	
+constants (1) for 000001870e9ee9c0:
+	0	S	"connectionState"
+locals (2) for 000001870e9ee9c0:
+	0	self	1	3
+	1	state	1	3
+upvalues (0) for 000001870e9ee9c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:166,168> (3 instructions at 000001870e9ee660)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[167]	GETFIELD 	1 0 0	; "connectionState"
+	2	[167]	RETURN1  	1
+	3	[168]	RETURN0  	
+constants (1) for 000001870e9ee660:
+	0	S	"connectionState"
+locals (1) for 000001870e9ee660:
+	0	self	1	4
+upvalues (0) for 000001870e9ee660:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:171,173> (3 instructions at 000001870e9ef2c0)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[172]	GETFIELD 	1 0 0	; "ConnectSuc"
+	2	[172]	RETURN1  	1
+	3	[173]	RETURN0  	
+constants (1) for 000001870e9ef2c0:
+	0	S	"ConnectSuc"
+locals (1) for 000001870e9ef2c0:
+	0	self	1	4
+upvalues (0) for 000001870e9ef2c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:175,211> (16 instructions at 000001870e9ee420)
+2 params, 4 slots, 0 upvalues, 2 locals, 7 constants, 0 functions
+	1	[176]	GETFIELD 	2 0 0	; "NetConnector"
+	2	[176]	EQK      	2 1 0	; nil
+	3	[176]	JMP      	1	; to 5
+	4	[177]	RETURN0  	
+	5	[182]	GETFIELD 	2 0 0	; "NetConnector"
+	6	[182]	SELF     	2 2 2k	; "Tick_CPP"
+	7	[182]	CALL     	2 2 1	; 1 in 0 out
+	8	[187]	SELF     	2 0 3k	; "OnRecvEvent"
+	9	[187]	CALL     	2 2 1	; 1 in 0 out
+	10	[192]	SELF     	2 0 4k	; "OnRecvMsg"
+	11	[192]	CALL     	2 2 1	; 1 in 0 out
+	12	[197]	SELF     	2 0 5k	; "OnBroadCastEvent"
+	13	[197]	CALL     	2 2 1	; 1 in 0 out
+	14	[202]	SELF     	2 0 6k	; "OnBroadCastMsg"
+	15	[202]	CALL     	2 2 1	; 1 in 0 out
+	16	[211]	RETURN0  	
+constants (7) for 000001870e9ee420:
+	0	S	"NetConnector"
+	1	N	nil
+	2	S	"Tick_CPP"
+	3	S	"OnRecvEvent"
+	4	S	"OnRecvMsg"
+	5	S	"OnBroadCastEvent"
+	6	S	"OnBroadCastMsg"
+locals (2) for 000001870e9ee420:
+	0	self	1	17
+	1	DeltaTime	1	17
+upvalues (0) for 000001870e9ee420:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:213,221> (26 instructions at 000001870e9ee4b0)
+1 param, 5 slots, 1 upvalue, 1 local, 18 constants, 0 functions
+	1	[214]	SETFIELD 	0 0 1k	; "ReconnectingDuration" 0
+	2	[215]	SETFIELD 	0 2 3k	; "ReConnecting" false
+	3	[216]	SELF     	1 0 4k	; "SetConnectionState"
+	4	[216]	GETFIELD 	3 0 5	; "TypeConfig"
+	5	[216]	GETFIELD 	3 3 6	; "ConnectionState"
+	6	[216]	GETFIELD 	3 3 7	; "Disconnected"
+	7	[216]	CALL     	1 3 1	; 2 in 0 out
+	8	[217]	SELF     	1 0 8k	; "SetLockSendInput"
+	9	[217]	LOADFALSE	3
+	10	[217]	CALL     	1 3 1	; 2 in 0 out
+	11	[218]	SELF     	1 0 9k	; "OnEventProcess"
+	12	[218]	GETFIELD 	3 0 5	; "TypeConfig"
+	13	[218]	GETFIELD 	3 3 10	; "ConnectEvent"
+	14	[218]	GETFIELD 	3 3 11	; "ReconnectAck"
+	15	[218]	LOADNIL  	4 0	; 1 out
+	16	[218]	CALL     	1 4 1	; 3 in 0 out
+	17	[219]	GETTABUP 	1 0 12	; _ENV "_SP"
+	18	[219]	GETFIELD 	1 1 13	; "Logger"
+	19	[219]	GETFIELD 	1 1 14	; "LogError"
+	20	[219]	LOADK    	2 15	; "ConnectInfo:ReconnectFailed - reconnect failed, disconnect"
+	21	[219]	CALL     	1 2 1	; 1 in 0 out
+	22	[220]	GETTABUP 	1 0 12	; _ENV "_SP"
+	23	[220]	GETFIELD 	1 1 16	; "NetWork"
+	24	[220]	SELF     	1 1 17k	; "DisConnect"
+	25	[220]	CALL     	1 2 1	; 1 in 0 out
+	26	[221]	RETURN0  	
+constants (18) for 000001870e9ee4b0:
+	0	S	"ReconnectingDuration"
+	1	I	0
+	2	S	"ReConnecting"
+	3	B	false
+	4	S	"SetConnectionState"
+	5	S	"TypeConfig"
+	6	S	"ConnectionState"
+	7	S	"Disconnected"
+	8	S	"SetLockSendInput"
+	9	S	"OnEventProcess"
+	10	S	"ConnectEvent"
+	11	S	"ReconnectAck"
+	12	S	"_SP"
+	13	S	"Logger"
+	14	S	"LogError"
+	15	S	"ConnectInfo:ReconnectFailed - reconnect failed, disconnect"
+	16	S	"NetWork"
+	17	S	"DisConnect"
+locals (1) for 000001870e9ee4b0:
+	0	self	1	27
+upvalues (1) for 000001870e9ee4b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:226,228> (8 instructions at 000001870e9eea50)
+4 params, 10 slots, 0 upvalues, 4 locals, 2 constants, 0 functions
+	1	[227]	GETFIELD 	4 0 0	; "NetConnector"
+	2	[227]	SELF     	4 4 1k	; "Send_CPP"
+	3	[227]	MOVE     	6 1
+	4	[227]	MOVE     	7 2
+	5	[227]	LOADNIL  	8 0	; 1 out
+	6	[227]	MOVE     	9 3
+	7	[227]	CALL     	4 6 1	; 5 in 0 out
+	8	[228]	RETURN0  	
+constants (2) for 000001870e9eea50:
+	0	S	"NetConnector"
+	1	S	"Send_CPP"
+locals (4) for 000001870e9eea50:
+	0	self	1	9
+	1	msg	1	9
+	2	length	1	9
+	3	MsgSendType	1	9
+upvalues (0) for 000001870e9eea50:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:231,238> (17 instructions at 000001870e9ef230)
+2 params, 5 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[232]	GETFIELD 	2 0 0	; "NetConnector"
+	2	[232]	EQK      	2 1 1	; nil
+	3	[232]	JMP      	6	; to 10
+	4	[233]	GETFIELD 	2 0 0	; "NetConnector"
+	5	[233]	SELF     	2 2 2k	; "IsConnect_CPP"
+	6	[233]	MOVE     	4 1
+	7	[233]	TAILCALL 	2 3 0	; 2 in
+	8	[233]	RETURN   	2 0 0	; all out
+	9	[233]	JMP      	7	; to 17
+	10	[235]	GETTABUP 	2 0 3	; _ENV "_SP"
+	11	[235]	GETFIELD 	2 2 4	; "Logger"
+	12	[235]	GETFIELD 	2 2 5	; "LogError"
+	13	[235]	LOADK    	3 6	; "ConnectInfo:IsConnect_CPP,self.NetConnector == nil"
+	14	[235]	CALL     	2 2 1	; 1 in 0 out
+	15	[236]	LOADFALSE	2
+	16	[236]	RETURN1  	2
+	17	[238]	RETURN0  	
+constants (7) for 000001870e9ef230:
+	0	S	"NetConnector"
+	1	N	nil
+	2	S	"IsConnect_CPP"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"LogError"
+	6	S	"ConnectInfo:IsConnect_CPP,self.NetConnector == nil"
+locals (2) for 000001870e9ef230:
+	0	self	1	18
+	1	MsgSendType	1	18
+upvalues (1) for 000001870e9ef230:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:241,251> (32 instructions at 000001870e9eee40)
+3 params, 9 slots, 2 upvalues, 5 locals, 13 constants, 0 functions
+	1	[242]	GETUPVAL 	3 0	; GetMsgInfoByCmd
+	2	[242]	MOVE     	4 1
+	3	[242]	CALL     	3 2 2	; 1 in 1 out
+	4	[244]	TEST     	3 0
+	5	[244]	JMP      	26	; to 32
+	6	[245]	GETTABUP 	4 1 0	; _ENV "assert"
+	7	[245]	GETTABUP 	5 1 1	; _ENV "_SP"
+	8	[245]	GETFIELD 	5 5 2	; "pb"
+	9	[245]	GETFIELD 	5 5 3	; "encode"
+	10	[245]	GETFIELD 	6 3 4	; "message"
+	11	[245]	MOVE     	7 2
+	12	[245]	CALL     	5 3 0	; 2 in all out
+	13	[245]	CALL     	4 0 2	; all in 1 out
+	14	[246]	SELF     	5 0 5k	; "PushRecvMsg"
+	15	[246]	GETFIELD 	7 3 6	; "cmd"
+	16	[246]	MOVE     	8 4
+	17	[246]	CALL     	5 4 1	; 3 in 0 out
+	18	[247]	GETTABUP 	5 1 1	; _ENV "_SP"
+	19	[247]	GETFIELD 	5 5 7	; "NetWork"
+	20	[247]	GETFIELD 	5 5 8	; "LogPackageInfo"
+	21	[247]	TEST     	5 0
+	22	[247]	JMP      	9	; to 32
+	23	[248]	SELF     	5 0 8k	; "LogPackageInfo"
+	24	[248]	NEWTABLE 	7 3 0	; 0
+	25	[248]	EXTRAARG 	0
+	26	[248]	SETFIELD 	7 9 10k	; "version" 1
+	27	[248]	GETFIELD 	8 3 6	; "cmd"
+	28	[248]	SETFIELD 	7 6 8	; "cmd"
+	29	[248]	SETFIELD 	7 11 10k	; "game_id" 1
+	30	[248]	LOADK    	8 12	; "\229\143\145\229\140\133 \229\140\133\229\164\180"
+	31	[248]	CALL     	5 4 1	; 3 in 0 out
+	32	[251]	RETURN0  	
+constants (13) for 000001870e9eee40:
+	0	S	"assert"
+	1	S	"_SP"
+	2	S	"pb"
+	3	S	"encode"
+	4	S	"message"
+	5	S	"PushRecvMsg"
+	6	S	"cmd"
+	7	S	"NetWork"
+	8	S	"LogPackageInfo"
+	9	S	"version"
+	10	I	1
+	11	S	"game_id"
+	12	S	"\229\143\145\229\140\133 \229\140\133\229\164\180"
+locals (5) for 000001870e9eee40:
+	0	self	1	33
+	1	id	1	33
+	2	msgBody	1	33
+	3	msgType	4	33
+	4	bodyBytes	14	32
+upvalues (2) for 000001870e9eee40:
+	0	GetMsgInfoByCmd	1	7
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:254,303> (127 instructions at 000001870e9ef1a0)
+3 params, 11 slots, 1 upvalue, 3 locals, 21 constants, 0 functions
+	1	[256]	TEST     	1 1
+	2	[256]	JMP      	4	; to 7
+	3	[256]	GETFIELD 	3 0 0	; "lockCmdID"
+	4	[256]	EQK      	3 1 0	; nil
+	5	[256]	JMP      	1	; to 7
+	6	[257]	RETURN0  	
+	7	[259]	GETTABUP 	3 0 2	; _ENV "_SP"
+	8	[259]	GETFIELD 	3 3 3	; "Logger"
+	9	[259]	GETFIELD 	3 3 4	; "LogWithGFrameNumber"
+	10	[259]	LOADK    	4 5	; "ConnectInfo:SetLockSend, LockSend : %s, CmdID : %s self : %s"
+	11	[259]	GETTABUP 	5 0 6	; _ENV "tostring"
+	12	[259]	MOVE     	6 1
+	13	[259]	CALL     	5 2 2	; 1 in 1 out
+	14	[259]	GETTABUP 	6 0 6	; _ENV "tostring"
+	15	[259]	MOVE     	7 2
+	16	[259]	CALL     	6 2 2	; 1 in 1 out
+	17	[259]	GETTABUP 	7 0 6	; _ENV "tostring"
+	18	[259]	MOVE     	8 0
+	19	[259]	CALL     	7 2 0	; 1 in all out
+	20	[259]	CALL     	3 0 1	; all in 0 out
+	21	[261]	TEST     	1 1
+	22	[261]	JMP      	52	; to 75
+	23	[263]	GETFIELD 	3 0 0	; "lockCmdID"
+	24	[263]	EQK      	3 1 1	; nil
+	25	[263]	JMP      	28	; to 54
+	26	[263]	GETFIELD 	3 0 0	; "lockCmdID"
+	27	[263]	ADDI     	4 2 -1
+	28	[263]	MMBINI   	2 1 7 0	; __sub
+	29	[263]	EQ       	3 4 0
+	30	[263]	JMP      	23	; to 54
+	31	[264]	GETTABUP 	3 0 2	; _ENV "_SP"
+	32	[264]	GETFIELD 	3 3 3	; "Logger"
+	33	[264]	GETFIELD 	3 3 7	; "Log"
+	34	[264]	LOADK    	4 8	; "set self.lockSend to "
+	35	[264]	GETTABUP 	5 0 6	; _ENV "tostring"
+	36	[264]	LOADFALSE	6
+	37	[264]	CALL     	5 2 2	; 1 in 1 out
+	38	[264]	LOADK    	6 9	; " and lockcmdid is "
+	39	[264]	GETTABUP 	7 0 6	; _ENV "tostring"
+	40	[264]	MOVE     	8 2
+	41	[264]	CALL     	7 2 2	; 1 in 1 out
+	42	[264]	CONCAT   	4 4
+	43	[264]	CALL     	3 2 1	; 1 in 0 out
+	44	[266]	SETFIELD 	0 10 11k	; "LockSend" false
+	45	[267]	SELF     	3 0 12k	; "SetLockSendInput"
+	46	[267]	LOADFALSE	5
+	47	[267]	CALL     	3 3 1	; 2 in 0 out
+	48	[268]	SETFIELD 	0 0 1k	; "lockCmdID" nil
+	49	[270]	GETFIELD 	3 0 13	; "NetMgr"
+	50	[270]	SELF     	3 3 14k	; "ChgLockState"
+	51	[270]	GETFIELD 	5 0 10	; "LockSend"
+	52	[270]	CALL     	3 3 1	; 2 in 0 out
+	53	[270]	JMP      	73	; to 127
+	54	[271]	GETFIELD 	3 0 0	; "lockCmdID"
+	55	[271]	EQK      	3 1 1	; nil
+	56	[271]	JMP      	70	; to 127
+	57	[273]	GETTABUP 	3 0 2	; _ENV "_SP"
+	58	[273]	GETFIELD 	3 3 3	; "Logger"
+	59	[273]	GETFIELD 	3 3 4	; "LogWithGFrameNumber"
+	60	[273]	LOADK    	4 8	; "set self.lockSend to "
+	61	[273]	GETTABUP 	5 0 6	; _ENV "tostring"
+	62	[273]	LOADFALSE	6
+	63	[273]	CALL     	5 2 2	; 1 in 1 out
+	64	[273]	LOADK    	6 9	; " and lockcmdid is "
+	65	[273]	GETTABUP 	7 0 6	; _ENV "tostring"
+	66	[273]	MOVE     	8 2
+	67	[273]	CALL     	7 2 2	; 1 in 1 out
+	68	[273]	LOADK    	8 15	; " but current lockcmdid is "
+	69	[273]	GETTABUP 	9 0 6	; _ENV "tostring"
+	70	[273]	GETFIELD 	10 0 0	; "lockCmdID"
+	71	[273]	CALL     	9 2 2	; 1 in 1 out
+	72	[273]	CONCAT   	4 6
+	73	[273]	CALL     	3 2 1	; 1 in 0 out
+	74	[274]	JMP      	52	; to 127
+	75	[278]	GETFIELD 	3 0 0	; "lockCmdID"
+	76	[278]	EQK      	3 1 1	; nil
+	77	[278]	JMP      	10	; to 88
+	78	[279]	GETTABUP 	3 0 2	; _ENV "_SP"
+	79	[279]	GETFIELD 	3 3 3	; "Logger"
+	80	[279]	GETFIELD 	3 3 16	; "LogError"
+	81	[279]	LOADK    	4 17	; "lockSend state is true , and have new lockSend. msg id is "
+	82	[279]	GETTABUP 	5 0 6	; _ENV "tostring"
+	83	[279]	MOVE     	6 2
+	84	[279]	CALL     	5 2 2	; 1 in 1 out
+	85	[279]	CONCAT   	4 2
+	86	[279]	CALL     	3 2 1	; 1 in 0 out
+	87	[280]	RETURN0  	
+	88	[284]	GETFIELD 	3 0 10	; "LockSend"
+	89	[284]	TEST     	3 0
+	90	[284]	JMP      	6	; to 97
+	91	[285]	GETTABUP 	3 0 2	; _ENV "_SP"
+	92	[285]	GETFIELD 	3 3 3	; "Logger"
+	93	[285]	GETFIELD 	3 3 16	; "LogError"
+	94	[285]	LOADK    	4 18	; "lockSend state is true , and have new lockSend."
+	95	[285]	CALL     	3 2 1	; 1 in 0 out
+	96	[286]	RETURN0  	
+	97	[290]	EQK      	2 1 0	; nil
+	98	[290]	JMP      	6	; to 105
+	99	[291]	GETTABUP 	3 0 2	; _ENV "_SP"
+	100	[291]	GETFIELD 	3 3 3	; "Logger"
+	101	[291]	GETFIELD 	3 3 16	; "LogError"
+	102	[291]	LOADK    	4 19	; "set lockSend state to true , but cmd id is nil"
+	103	[291]	CALL     	3 2 1	; 1 in 0 out
+	104	[292]	RETURN0  	
+	105	[295]	SETFIELD 	0 10 20k	; "LockSend" true
+	106	[296]	SELF     	3 0 12k	; "SetLockSendInput"
+	107	[296]	LOADTRUE 	5
+	108	[296]	CALL     	3 3 1	; 2 in 0 out
+	109	[297]	SETFIELD 	0 0 2	; "lockCmdID"
+	110	[299]	GETTABUP 	3 0 2	; _ENV "_SP"
+	111	[299]	GETFIELD 	3 3 3	; "Logger"
+	112	[299]	GETFIELD 	3 3 7	; "Log"
+	113	[299]	LOADK    	4 8	; "set self.lockSend to "
+	114	[299]	GETTABUP 	5 0 6	; _ENV "tostring"
+	115	[299]	LOADTRUE 	6
+	116	[299]	CALL     	5 2 2	; 1 in 1 out
+	117	[299]	LOADK    	6 9	; " and lockcmdid is "
+	118	[299]	GETTABUP 	7 0 6	; _ENV "tostring"
+	119	[299]	GETFIELD 	8 0 0	; "lockCmdID"
+	120	[299]	CALL     	7 2 2	; 1 in 1 out
+	121	[299]	CONCAT   	4 4
+	122	[299]	CALL     	3 2 1	; 1 in 0 out
+	123	[301]	GETFIELD 	3 0 13	; "NetMgr"
+	124	[301]	SELF     	3 3 14k	; "ChgLockState"
+	125	[301]	GETFIELD 	5 0 10	; "LockSend"
+	126	[301]	CALL     	3 3 1	; 2 in 0 out
+	127	[303]	RETURN0  	
+constants (21) for 000001870e9ef1a0:
+	0	S	"lockCmdID"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWithGFrameNumber"
+	5	S	"ConnectInfo:SetLockSend, LockSend : %s, CmdID : %s self : %s"
+	6	S	"tostring"
+	7	S	"Log"
+	8	S	"set self.lockSend to "
+	9	S	" and lockcmdid is "
+	10	S	"LockSend"
+	11	B	false
+	12	S	"SetLockSendInput"
+	13	S	"NetMgr"
+	14	S	"ChgLockState"
+	15	S	" but current lockcmdid is "
+	16	S	"LogError"
+	17	S	"lockSend state is true , and have new lockSend. msg id is "
+	18	S	"lockSend state is true , and have new lockSend."
+	19	S	"set lockSend state to true , but cmd id is nil"
+	20	B	true
+locals (3) for 000001870e9ef1a0:
+	0	self	1	128
+	1	LockSend	1	128
+	2	CmdID	1	128
+upvalues (1) for 000001870e9ef1a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:306,312> (14 instructions at 000001870e9eeed0)
+2 params, 5 slots, 1 upvalue, 2 locals, 5 constants, 0 functions
+	1	[307]	TEST     	1 0
+	2	[307]	JMP      	6	; to 9
+	3	[308]	GETTABUP 	2 0 0	; _ENV "_SP"
+	4	[308]	GETFIELD 	2 2 1	; "UIManager"
+	5	[308]	SELF     	2 2 2k	; "DisableInput"
+	6	[308]	LOADK    	4 3	; "NetWork:LockSend"
+	7	[308]	CALL     	2 3 1	; 2 in 0 out
+	8	[308]	JMP      	5	; to 14
+	9	[310]	GETTABUP 	2 0 0	; _ENV "_SP"
+	10	[310]	GETFIELD 	2 2 1	; "UIManager"
+	11	[310]	SELF     	2 2 4k	; "EnableInput"
+	12	[310]	LOADK    	4 3	; "NetWork:LockSend"
+	13	[310]	CALL     	2 3 1	; 2 in 0 out
+	14	[312]	RETURN0  	
+constants (5) for 000001870e9eeed0:
+	0	S	"_SP"
+	1	S	"UIManager"
+	2	S	"DisableInput"
+	3	S	"NetWork:LockSend"
+	4	S	"EnableInput"
+locals (2) for 000001870e9eeed0:
+	0	self	1	15
+	1	bLock	1	15
+upvalues (1) for 000001870e9eeed0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:315,323> (8 instructions at 000001870e9ee6f0)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[316]	GETFIELD 	1 0 0	; "LockSend"
+	2	[316]	EQK      	1 1 0	; nil
+	3	[316]	JMP      	2	; to 6
+	4	[317]	LOADFALSE	1
+	5	[317]	RETURN1  	1
+	6	[322]	GETFIELD 	1 0 0	; "LockSend"
+	7	[322]	RETURN1  	1
+	8	[323]	RETURN0  	
+constants (2) for 000001870e9ee6f0:
+	0	S	"LockSend"
+	1	N	nil
+locals (1) for 000001870e9ee6f0:
+	0	self	1	9
+upvalues (0) for 000001870e9ee6f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:326,331> (13 instructions at 000001870e9eeb70)
+2 params, 3 slots, 1 upvalue, 2 locals, 4 constants, 0 functions
+	1	[327]	GETUPVAL 	2 0	; UDPCmdSet
+	2	[327]	GETTABLE 	2 2 1
+	3	[327]	TEST     	2 0
+	4	[327]	JMP      	4	; to 9
+	5	[328]	GETFIELD 	2 0 0	; "Config"
+	6	[328]	GETFIELD 	2 2 1	; "ConnectType"
+	7	[328]	GETFIELD 	2 2 2	; "ECONNECT_TYPE_UDP"
+	8	[328]	RETURN1  	2
+	9	[330]	GETFIELD 	2 0 0	; "Config"
+	10	[330]	GETFIELD 	2 2 1	; "ConnectType"
+	11	[330]	GETFIELD 	2 2 3	; "ECONNECT_TYPE_TCP"
+	12	[330]	RETURN1  	2
+	13	[331]	RETURN0  	
+constants (4) for 000001870e9eeb70:
+	0	S	"Config"
+	1	S	"ConnectType"
+	2	S	"ECONNECT_TYPE_UDP"
+	3	S	"ECONNECT_TYPE_TCP"
+locals (2) for 000001870e9eeb70:
+	0	self	1	14
+	1	CmdId	1	14
+upvalues (1) for 000001870e9eeb70:
+	0	UDPCmdSet	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:334,338> (8 instructions at 000001870e9eec00)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[335]	GETFIELD 	2 0 0	; "NetConnector"
+	2	[335]	TEST     	2 0
+	3	[335]	JMP      	4	; to 8
+	4	[336]	GETFIELD 	2 0 0	; "NetConnector"
+	5	[336]	SELF     	2 2 1k	; "SetLogState"
+	6	[336]	MOVE     	4 1
+	7	[336]	CALL     	2 3 1	; 2 in 0 out
+	8	[338]	RETURN0  	
+constants (2) for 000001870e9eec00:
+	0	S	"NetConnector"
+	1	S	"SetLogState"
+locals (2) for 000001870e9eec00:
+	0	self	1	9
+	1	Enable	1	9
+upvalues (0) for 000001870e9eec00:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:342,412> (143 instructions at 000001870e9eec90)
+4 params, 14 slots, 1 upvalue, 9 locals, 37 constants, 0 functions
+	1	[343]	SELF     	4 0 0k	; "GetMsgSendType"
+	2	[343]	GETFIELD 	6 1 1	; "cmd"
+	3	[343]	CALL     	4 3 2	; 2 in 1 out
+	4	[345]	SELF     	5 0 2k	; "IsConnect_CPP"
+	5	[345]	MOVE     	7 4
+	6	[345]	CALL     	5 3 2	; 2 in 1 out
+	7	[345]	TEST     	5 0
+	8	[345]	JMP      	124	; to 133
+	9	[346]	GETFIELD 	5 0 3	; "NetConnector"
+	10	[346]	EQK      	5 4 0	; nil
+	11	[346]	JMP      	11	; to 23
+	12	[347]	GETTABUP 	5 0 5	; _ENV "_SP"
+	13	[347]	GETFIELD 	5 5 6	; "Logger"
+	14	[347]	GETFIELD 	5 5 7	; "Log"
+	15	[347]	LOADK    	6 8	; "connect for msgType : "
+	16	[347]	GETTABUP 	7 0 9	; _ENV "tostring"
+	17	[347]	MOVE     	8 4
+	18	[347]	CALL     	7 2 2	; 1 in 1 out
+	19	[347]	LOADK    	8 10	; "SendMsg Error, NetConnector is nil"
+	20	[347]	CONCAT   	6 3
+	21	[347]	CALL     	5 2 1	; 1 in 0 out
+	22	[348]	RETURN0  	
+	23	[354]	GETFIELD 	5 0 11	; "CurrentEstablishPendingInfo"
+	24	[354]	EQK      	5 4 0	; nil
+	25	[354]	JMP      	1	; to 27
+	26	[354]	LFALSESKIP	5
+	27	[354]	LOADTRUE 	5
+	28	[355]	GETFIELD 	6 0 12	; "ConnectState"
+	29	[355]	TEST     	6 1
+	30	[355]	JMP      	2	; to 33
+	31	[355]	TEST     	5 0
+	32	[355]	JMP      	3	; to 36
+	33	[355]	GETFIELD 	6 0 13	; "ReConnecting"
+	34	[355]	TEST     	6 0
+	35	[355]	JMP      	11	; to 47
+	36	[356]	GETTABUP 	6 0 5	; _ENV "_SP"
+	37	[356]	GETFIELD 	6 6 6	; "Logger"
+	38	[356]	GETFIELD 	6 6 7	; "Log"
+	39	[356]	LOADK    	7 14	; "Reconnecting or "
+	40	[356]	GETTABUP 	8 0 9	; _ENV "tostring"
+	41	[356]	MOVE     	9 4
+	42	[356]	CALL     	8 2 2	; 1 in 1 out
+	43	[356]	LOADK    	9 15	; " is not connected"
+	44	[356]	CONCAT   	7 3
+	45	[356]	CALL     	6 2 1	; 1 in 0 out
+	46	[357]	RETURN0  	
+	47	[361]	GETTABUP 	6 0 16	; _ENV "assert"
+	48	[361]	GETTABUP 	7 0 5	; _ENV "_SP"
+	49	[361]	GETFIELD 	7 7 17	; "pb"
+	50	[361]	GETFIELD 	7 7 18	; "encode"
+	51	[361]	GETFIELD 	8 1 19	; "message"
+	52	[361]	MOVE     	9 2
+	53	[361]	CALL     	7 3 0	; 2 in all out
+	54	[361]	CALL     	6 0 2	; all in 1 out
+	55	[364]	NEWTABLE 	7 2 0	; 0
+	56	[364]	EXTRAARG 	0
+	57	[365]	SETFIELD 	7 20 6	; "body"
+	58	[366]	NEWTABLE 	8 3 0	; 0
+	59	[366]	EXTRAARG 	0
+	60	[367]	SETFIELD 	8 22 23k	; "version" 1
+	61	[368]	GETFIELD 	9 1 1	; "cmd"
+	62	[368]	SETFIELD 	8 1 9	; "cmd"
+	63	[369]	SETFIELD 	8 24 23k	; "game_id" 1
+	64	[370]	SETFIELD 	7 21 8	; "head"
+	65	[375]	GETTABUP 	8 0 16	; _ENV "assert"
+	66	[375]	GETTABUP 	9 0 5	; _ENV "_SP"
+	67	[375]	GETFIELD 	9 9 17	; "pb"
+	68	[375]	GETFIELD 	9 9 18	; "encode"
+	69	[375]	LOADK    	10 25	; "msg.CSMsgPkg"
+	70	[375]	MOVE     	11 7
+	71	[375]	CALL     	9 3 0	; 2 in all out
+	72	[375]	CALL     	8 0 2	; all in 1 out
+	73	[378]	GETTABUP 	9 0 5	; _ENV "_SP"
+	74	[378]	GETFIELD 	9 9 26	; "NetWork"
+	75	[378]	GETFIELD 	9 9 27	; "LogPackageInfo"
+	76	[378]	TEST     	9 0
+	77	[378]	JMP      	9	; to 87
+	78	[378]	SELF     	9 0 28k	; "IsNonLogMsg"
+	79	[378]	GETFIELD 	11 1 1	; "cmd"
+	80	[378]	CALL     	9 3 2	; 2 in 1 out
+	81	[378]	TEST     	9 1
+	82	[378]	JMP      	4	; to 87
+	83	[379]	SELF     	9 0 27k	; "LogPackageInfo"
+	84	[379]	GETFIELD 	11 7 21	; "head"
+	85	[379]	LOADK    	12 29	; "\229\143\145\229\140\133 \229\140\133\229\164\180"
+	86	[379]	CALL     	9 4 1	; 3 in 0 out
+	87	[391]	LEN      	9 8
+	88	[391]	GETFIELD 	10 0 3	; "NetConnector"
+	89	[391]	SELF     	10 10 30k	; "GetMsgMaxAllowSize_CPP"
+	90	[391]	CALL     	10 2 2	; 1 in 1 out
+	91	[391]	LT       	9 10 0
+	92	[391]	JMP      	34	; to 127
+	93	[393]	GETFIELD 	9 0 3	; "NetConnector"
+	94	[393]	SELF     	9 9 31k	; "Send_CPP"
+	95	[393]	MOVE     	11 8
+	96	[393]	LEN      	12 8
+	97	[393]	MOVE     	13 4
+	98	[393]	CALL     	9 5 1	; 4 in 0 out
+	99	[395]	GETFIELD 	9 1 1	; "cmd"
+	100	[395]	SETFIELD 	0 32 9	; "LastSendMsgId"
+	101	[398]	TEST     	3 0
+	102	[398]	JMP      	4	; to 107
+	103	[399]	SELF     	9 0 33k	; "SetLockSend"
+	104	[399]	LOADTRUE 	11
+	105	[399]	GETFIELD 	12 1 1	; "cmd"
+	106	[399]	CALL     	9 4 1	; 3 in 0 out
+	107	[402]	GETTABUP 	9 0 5	; _ENV "_SP"
+	108	[402]	GETFIELD 	9 9 26	; "NetWork"
+	109	[402]	GETFIELD 	9 9 27	; "LogPackageInfo"
+	110	[402]	TEST     	9 0
+	111	[402]	JMP      	31	; to 143
+	112	[402]	GETTABUP 	9 0 5	; _ENV "_SP"
+	113	[402]	GETFIELD 	9 9 26	; "NetWork"
+	114	[402]	GETFIELD 	9 9 34	; "LogPackageBodyInfo"
+	115	[402]	TEST     	9 0
+	116	[402]	JMP      	26	; to 143
+	117	[402]	SELF     	9 0 28k	; "IsNonLogMsg"
+	118	[402]	GETFIELD 	11 1 1	; "cmd"
+	119	[402]	CALL     	9 3 2	; 2 in 1 out
+	120	[402]	TEST     	9 1
+	121	[402]	JMP      	21	; to 143
+	122	[403]	SELF     	9 0 27k	; "LogPackageInfo"
+	123	[403]	MOVE     	11 2
+	124	[403]	LOADK    	12 35	; "\229\143\145\229\140\133 \229\140\133\228\189\147"
+	125	[403]	CALL     	9 4 1	; 3 in 0 out
+	126	[404]	JMP      	16	; to 143
+	127	[406]	GETTABUP 	9 0 5	; _ENV "_SP"
+	128	[406]	GETFIELD 	9 9 6	; "Logger"
+	129	[406]	GETFIELD 	9 9 7	; "Log"
+	130	[406]	LOADK    	10 36	; "Send message length is larger then max allow size"
+	131	[406]	CALL     	9 2 1	; 1 in 0 out
+	132	[407]	JMP      	10	; to 143
+	133	[409]	GETTABUP 	5 0 5	; _ENV "_SP"
+	134	[409]	GETFIELD 	5 5 6	; "Logger"
+	135	[409]	GETFIELD 	5 5 7	; "Log"
+	136	[409]	LOADK    	6 8	; "connect for msgType : "
+	137	[409]	GETTABUP 	7 0 9	; _ENV "tostring"
+	138	[409]	MOVE     	8 4
+	139	[409]	CALL     	7 2 2	; 1 in 1 out
+	140	[409]	LOADK    	8 15	; " is not connected"
+	141	[409]	CONCAT   	6 3
+	142	[409]	CALL     	5 2 1	; 1 in 0 out
+	143	[412]	RETURN0  	
+constants (37) for 000001870e9eec90:
+	0	S	"GetMsgSendType"
+	1	S	"cmd"
+	2	S	"IsConnect_CPP"
+	3	S	"NetConnector"
+	4	N	nil
+	5	S	"_SP"
+	6	S	"Logger"
+	7	S	"Log"
+	8	S	"connect for msgType : "
+	9	S	"tostring"
+	10	S	"SendMsg Error, NetConnector is nil"
+	11	S	"CurrentEstablishPendingInfo"
+	12	S	"ConnectState"
+	13	S	"ReConnecting"
+	14	S	"Reconnecting or "
+	15	S	" is not connected"
+	16	S	"assert"
+	17	S	"pb"
+	18	S	"encode"
+	19	S	"message"
+	20	S	"body"
+	21	S	"head"
+	22	S	"version"
+	23	I	1
+	24	S	"game_id"
+	25	S	"msg.CSMsgPkg"
+	26	S	"NetWork"
+	27	S	"LogPackageInfo"
+	28	S	"IsNonLogMsg"
+	29	S	"\229\143\145\229\140\133 \229\140\133\229\164\180"
+	30	S	"GetMsgMaxAllowSize_CPP"
+	31	S	"Send_CPP"
+	32	S	"LastSendMsgId"
+	33	S	"SetLockSend"
+	34	S	"LogPackageBodyInfo"
+	35	S	"\229\143\145\229\140\133 \229\140\133\228\189\147"
+	36	S	"Send message length is larger then max allow size"
+locals (9) for 000001870e9eec90:
+	0	self	1	144
+	1	MsgInfo	1	144
+	2	msgBody	1	144
+	3	lockSend	1	144
+	4	MsgType	4	144
+	5	bAllowPendingSend	28	132
+	6	bodyBytes	55	132
+	7	SendMsg	65	132
+	8	bytes	73	132
+upvalues (1) for 000001870e9eec90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:415,419> (12 instructions at 000001870e9eed20)
+2 params, 6 slots, 0 upvalues, 2 locals, 6 constants, 0 functions
+	1	[416]	SELF     	2 0 0k	; "SetConnectionState"
+	2	[416]	GETFIELD 	4 0 1	; "TypeConfig"
+	3	[416]	GETFIELD 	4 4 2	; "ConnectionState"
+	4	[416]	GETFIELD 	4 4 3	; "Connected"
+	5	[416]	CALL     	2 3 1	; 2 in 0 out
+	6	[418]	SELF     	2 0 4k	; "OnEventProcess"
+	7	[418]	GETFIELD 	4 0 1	; "TypeConfig"
+	8	[418]	GETFIELD 	4 4 5	; "ConnectEvent"
+	9	[418]	GETFIELD 	4 4 3	; "Connected"
+	10	[418]	MOVE     	5 1
+	11	[418]	CALL     	2 4 1	; 3 in 0 out
+	12	[419]	RETURN0  	
+constants (6) for 000001870e9eed20:
+	0	S	"SetConnectionState"
+	1	S	"TypeConfig"
+	2	S	"ConnectionState"
+	3	S	"Connected"
+	4	S	"OnEventProcess"
+	5	S	"ConnectEvent"
+locals (2) for 000001870e9eed20:
+	0	self	1	13
+	1	info	1	13
+upvalues (0) for 000001870e9eed20:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:422,427> (25 instructions at 000001870e9eedb0)
+1 param, 6 slots, 1 upvalue, 4 locals, 8 constants, 0 functions
+	1	[423]	GETFIELD 	1 0 0	; "NetMgr"
+	2	[423]	TEST     	1 0
+	3	[423]	JMP      	2	; to 6
+	4	[423]	GETFIELD 	1 0 0	; "NetMgr"
+	5	[423]	GETFIELD 	1 1 1	; "EventDispatcher"
+	6	[424]	TESTSET  	2 1 0
+	7	[424]	JMP      	1	; to 9
+	8	[424]	GETFIELD 	2 1 2	; "EventListenerTable"
+	9	[425]	TESTSET  	3 2 0
+	10	[425]	JMP      	4	; to 15
+	11	[425]	GETFIELD 	3 0 3	; "TypeConfig"
+	12	[425]	GETFIELD 	3 3 4	; "ConnectEvent"
+	13	[425]	GETFIELD 	3 3 5	; "EstablishPending"
+	14	[425]	GETTABLE 	3 2 3
+	15	[426]	EQK      	3 6 1	; nil
+	16	[426]	JMP      	5	; to 22
+	17	[426]	GETTABUP 	4 0 7	; _ENV "next"
+	18	[426]	MOVE     	5 3
+	19	[426]	CALL     	4 2 2	; 1 in 1 out
+	20	[426]	EQK      	4 6 0	; nil
+	21	[426]	JMP      	1	; to 23
+	22	[426]	LFALSESKIP	4
+	23	[426]	LOADTRUE 	4
+	24	[426]	RETURN1  	4
+	25	[427]	RETURN0  	
+constants (8) for 000001870e9eedb0:
+	0	S	"NetMgr"
+	1	S	"EventDispatcher"
+	2	S	"EventListenerTable"
+	3	S	"TypeConfig"
+	4	S	"ConnectEvent"
+	5	S	"EstablishPending"
+	6	N	nil
+	7	S	"next"
+locals (4) for 000001870e9eedb0:
+	0	self	1	26
+	1	eventDispatcher	6	26
+	2	eventListenerTable	9	26
+	3	establishPendingTable	15	26
+upvalues (1) for 000001870e9eedb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:431,453> (37 instructions at 000001870e9f24c0)
+2 params, 6 slots, 1 upvalue, 2 locals, 18 constants, 0 functions
+	1	[432]	GETFIELD 	2 0 0	; "CurrentEstablishPendingInfo"
+	2	[432]	EQK      	2 1 1	; nil
+	3	[432]	JMP      	6	; to 10
+	4	[433]	GETTABUP 	2 0 2	; _ENV "_SP"
+	5	[433]	GETFIELD 	2 2 3	; "Logger"
+	6	[433]	GETFIELD 	2 2 4	; "LogWarn"
+	7	[433]	LOADK    	3 5	; "ConnectInfo:Establish ignored because current pending establish is not completed"
+	8	[433]	CALL     	2 2 1	; 1 in 0 out
+	9	[434]	RETURN0  	
+	10	[437]	SETFIELD 	0 0 1	; "CurrentEstablishPendingInfo"
+	11	[438]	SELF     	2 0 6k	; "SetConnectionState"
+	12	[438]	GETFIELD 	4 0 7	; "TypeConfig"
+	13	[438]	GETFIELD 	4 4 8	; "ConnectionState"
+	14	[438]	GETFIELD 	4 4 9	; "EstablishPending"
+	15	[438]	CALL     	2 3 1	; 2 in 0 out
+	16	[439]	SELF     	2 0 10k	; "HasEstablishPendingHandler"
+	17	[439]	CALL     	2 2 2	; 1 in 1 out
+	18	[439]	TEST     	2 0
+	19	[439]	JMP      	15	; to 35
+	20	[440]	SETFIELD 	0 11 12k	; "DispatchingEstablishPending" true
+	21	[441]	SETFIELD 	0 13 14k	; "EstablishPendingReady" false
+	22	[442]	SELF     	2 0 15k	; "OnEventProcess"
+	23	[442]	GETFIELD 	4 0 7	; "TypeConfig"
+	24	[442]	GETFIELD 	4 4 16	; "ConnectEvent"
+	25	[442]	GETFIELD 	4 4 9	; "EstablishPending"
+	26	[442]	MOVE     	5 1
+	27	[442]	CALL     	2 4 1	; 3 in 0 out
+	28	[443]	SETFIELD 	0 11 14k	; "DispatchingEstablishPending" false
+	29	[444]	GETFIELD 	2 0 13	; "EstablishPendingReady"
+	30	[444]	TEST     	2 0
+	31	[444]	JMP      	2	; to 34
+	32	[445]	SELF     	2 0 17k	; "CompleteEstablishPending"
+	33	[445]	CALL     	2 2 1	; 1 in 0 out
+	34	[447]	RETURN0  	
+	35	[452]	SELF     	2 0 17k	; "CompleteEstablishPending"
+	36	[452]	CALL     	2 2 1	; 1 in 0 out
+	37	[453]	RETURN0  	
+constants (18) for 000001870e9f24c0:
+	0	S	"CurrentEstablishPendingInfo"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"ConnectInfo:Establish ignored because current pending establish is not completed"
+	6	S	"SetConnectionState"
+	7	S	"TypeConfig"
+	8	S	"ConnectionState"
+	9	S	"EstablishPending"
+	10	S	"HasEstablishPendingHandler"
+	11	S	"DispatchingEstablishPending"
+	12	B	true
+	13	S	"EstablishPendingReady"
+	14	B	false
+	15	S	"OnEventProcess"
+	16	S	"ConnectEvent"
+	17	S	"CompleteEstablishPending"
+locals (2) for 000001870e9f24c0:
+	0	self	1	38
+	1	info	1	38
+upvalues (1) for 000001870e9f24c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:457,482> (39 instructions at 000001870e9f2700)
+1 param, 6 slots, 1 upvalue, 2 locals, 23 constants, 0 functions
+	1	[458]	GETFIELD 	1 0 0	; "CurrentEstablishPendingInfo"
+	2	[460]	EQK      	1 1 0	; nil
+	3	[460]	JMP      	7	; to 11
+	4	[461]	GETTABUP 	2 0 2	; _ENV "_SP"
+	5	[461]	GETFIELD 	2 2 3	; "Logger"
+	6	[461]	GETFIELD 	2 2 4	; "LogWarn"
+	7	[461]	LOADK    	3 5	; "ConnectInfo:CompleteEstablishPending current pending info is nil"
+	8	[461]	CALL     	2 2 1	; 1 in 0 out
+	9	[462]	LOADFALSE	2
+	10	[462]	RETURN1  	2
+	11	[465]	GETFIELD 	2 0 6	; "DispatchingEstablishPending"
+	12	[465]	TEST     	2 0
+	13	[465]	JMP      	3	; to 17
+	14	[466]	SETFIELD 	0 7 8k	; "EstablishPendingReady" true
+	15	[467]	LOADTRUE 	2
+	16	[467]	RETURN1  	2
+	17	[470]	SETFIELD 	0 0 1k	; "CurrentEstablishPendingInfo" nil
+	18	[471]	SETFIELD 	0 7 9k	; "EstablishPendingReady" false
+	19	[472]	SETFIELD 	0 10 8k	; "ConnectState" true
+	20	[474]	SETFIELD 	0 11 9k	; "ReConnecting" false
+	21	[475]	SETFIELD 	0 12 13k	; "ReconnectingDuration" 0
+	22	[476]	SELF     	2 0 14k	; "SetConnectionState"
+	23	[476]	GETFIELD 	4 0 15	; "TypeConfig"
+	24	[476]	GETFIELD 	4 4 16	; "ConnectionState"
+	25	[476]	GETFIELD 	4 4 17	; "Established"
+	26	[476]	CALL     	2 3 1	; 2 in 0 out
+	27	[479]	GETFIELD 	2 0 18	; "NetMgr"
+	28	[479]	SELF     	2 2 19k	; "ChgLockState"
+	29	[479]	LOADFALSE	4
+	30	[479]	CALL     	2 3 1	; 2 in 0 out
+	31	[480]	SELF     	2 0 20k	; "OnEventProcess"
+	32	[480]	GETFIELD 	4 0 15	; "TypeConfig"
+	33	[480]	GETFIELD 	4 4 21	; "ConnectEvent"
+	34	[480]	GETFIELD 	4 4 22	; "OnEstablish"
+	35	[480]	MOVE     	5 1
+	36	[480]	CALL     	2 4 1	; 3 in 0 out
+	37	[481]	LOADTRUE 	2
+	38	[481]	RETURN1  	2
+	39	[482]	RETURN0  	
+constants (23) for 000001870e9f2700:
+	0	S	"CurrentEstablishPendingInfo"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"ConnectInfo:CompleteEstablishPending current pending info is nil"
+	6	S	"DispatchingEstablishPending"
+	7	S	"EstablishPendingReady"
+	8	B	true
+	9	B	false
+	10	S	"ConnectState"
+	11	S	"ReConnecting"
+	12	S	"ReconnectingDuration"
+	13	I	0
+	14	S	"SetConnectionState"
+	15	S	"TypeConfig"
+	16	S	"ConnectionState"
+	17	S	"Established"
+	18	S	"NetMgr"
+	19	S	"ChgLockState"
+	20	S	"OnEventProcess"
+	21	S	"ConnectEvent"
+	22	S	"OnEstablish"
+locals (2) for 000001870e9f2700:
+	0	self	1	40
+	1	info	2	40
+upvalues (1) for 000001870e9f2700:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:484,488> (6 instructions at 000001870e9f3e10)
+2 params, 5 slots, 0 upvalues, 2 locals, 5 constants, 0 functions
+	1	[485]	SETFIELD 	0 0 1k	; "ReConnecting" false
+	2	[486]	SETFIELD 	0 2 3k	; "ReconnectingDuration" 0
+	3	[487]	SELF     	2 0 4k	; "Establish"
+	4	[487]	MOVE     	4 1
+	5	[487]	CALL     	2 3 1	; 2 in 0 out
+	6	[488]	RETURN0  	
+constants (5) for 000001870e9f3e10:
+	0	S	"ReConnecting"
+	1	B	false
+	2	S	"ReconnectingDuration"
+	3	I	0
+	4	S	"Establish"
+locals (2) for 000001870e9f3e10:
+	0	self	1	7
+	1	info	1	7
+upvalues (0) for 000001870e9f3e10:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:491,506> (52 instructions at 000001870e9f2820)
+2 params, 7 slots, 1 upvalue, 3 locals, 25 constants, 0 functions
+	1	[493]	SELF     	2 0 0k	; "SetConnectionState"
+	2	[493]	GETFIELD 	4 0 1	; "ReConnecting"
+	3	[493]	TEST     	4 0
+	4	[493]	JMP      	5	; to 10
+	5	[493]	GETFIELD 	4 0 2	; "TypeConfig"
+	6	[493]	GETFIELD 	4 4 3	; "ConnectionState"
+	7	[493]	GETFIELD 	4 4 4	; "Reconnecting"
+	8	[493]	TEST     	4 1
+	9	[493]	JMP      	3	; to 13
+	10	[493]	GETFIELD 	4 0 2	; "TypeConfig"
+	11	[493]	GETFIELD 	4 4 3	; "ConnectionState"
+	12	[493]	GETFIELD 	4 4 5	; "Disconnected"
+	13	[493]	CALL     	2 3 1	; 2 in 0 out
+	14	[494]	SELF     	2 0 6k	; "SetLockSendInput"
+	15	[494]	LOADFALSE	4
+	16	[494]	CALL     	2 3 1	; 2 in 0 out
+	17	[495]	GETFIELD 	2 0 7	; "CurrentEstablishPendingInfo"
+	18	[495]	EQK      	2 8 0	; nil
+	19	[495]	JMP      	1	; to 21
+	20	[495]	LFALSESKIP	2
+	21	[495]	LOADTRUE 	2
+	22	[496]	GETFIELD 	3 0 9	; "ConnectState"
+	23	[496]	EQK      	3 10 1	; true
+	24	[496]	JMP      	8	; to 33
+	25	[496]	TEST     	2 1
+	26	[496]	JMP      	6	; to 33
+	27	[496]	GETTABUP 	3 0 11	; _ENV "_SP"
+	28	[496]	GETFIELD 	3 3 12	; "VersionUpdateManager"
+	29	[496]	SELF     	3 3 13k	; "IsInLoginProcedure"
+	30	[496]	CALL     	3 2 2	; 1 in 1 out
+	31	[496]	TEST     	3 0
+	32	[496]	JMP      	19	; to 52
+	33	[497]	GETTABUP 	3 0 11	; _ENV "_SP"
+	34	[497]	GETFIELD 	3 3 14	; "Logger"
+	35	[497]	GETFIELD 	3 3 15	; "LogWarn"
+	36	[497]	LOADK    	4 16	; "ConnectInfo:DisConnect , conType is :"
+	37	[497]	GETTABUP 	5 0 17	; _ENV "tostring"
+	38	[497]	GETFIELD 	6 1 18	; "ConnectType"
+	39	[497]	CALL     	5 2 2	; 1 in 1 out
+	40	[497]	CONCAT   	4 2
+	41	[497]	CALL     	3 2 1	; 1 in 0 out
+	42	[498]	SETFIELD 	0 9 19k	; "ConnectState" false
+	43	[500]	SETFIELD 	0 7 8k	; "CurrentEstablishPendingInfo" nil
+	44	[501]	SETFIELD 	0 20 19k	; "DispatchingEstablishPending" false
+	45	[502]	SETFIELD 	0 21 19k	; "EstablishPendingReady" false
+	46	[504]	SELF     	3 0 22k	; "OnEventProcess"
+	47	[504]	GETFIELD 	5 0 2	; "TypeConfig"
+	48	[504]	GETFIELD 	5 5 23	; "ConnectEvent"
+	49	[504]	GETFIELD 	5 5 24	; "DisConnected"
+	50	[504]	MOVE     	6 1
+	51	[504]	CALL     	3 4 1	; 3 in 0 out
+	52	[506]	RETURN0  	
+constants (25) for 000001870e9f2820:
+	0	S	"SetConnectionState"
+	1	S	"ReConnecting"
+	2	S	"TypeConfig"
+	3	S	"ConnectionState"
+	4	S	"Reconnecting"
+	5	S	"Disconnected"
+	6	S	"SetLockSendInput"
+	7	S	"CurrentEstablishPendingInfo"
+	8	N	nil
+	9	S	"ConnectState"
+	10	B	true
+	11	S	"_SP"
+	12	S	"VersionUpdateManager"
+	13	S	"IsInLoginProcedure"
+	14	S	"Logger"
+	15	S	"LogWarn"
+	16	S	"ConnectInfo:DisConnect , conType is :"
+	17	S	"tostring"
+	18	S	"ConnectType"
+	19	B	false
+	20	S	"DispatchingEstablishPending"
+	21	S	"EstablishPendingReady"
+	22	S	"OnEventProcess"
+	23	S	"ConnectEvent"
+	24	S	"DisConnected"
+locals (3) for 000001870e9f2820:
+	0	self	1	53
+	1	info	1	53
+	2	hasPendingEstablish	22	53
+upvalues (1) for 000001870e9f2820:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:509,519> (19 instructions at 000001870e9f33f0)
+1 param, 4 slots, 0 upvalues, 1 local, 16 constants, 0 functions
+	1	[510]	SETFIELD 	0 0 1k	; "DisconnectInfo" nil
+	2	[511]	SELF     	1 0 2k	; "SetConnectionState"
+	3	[511]	GETFIELD 	3 0 3	; "TypeConfig"
+	4	[511]	GETFIELD 	3 3 4	; "ConnectionState"
+	5	[511]	GETFIELD 	3 3 5	; "Disconnected"
+	6	[511]	CALL     	1 3 1	; 2 in 0 out
+	7	[512]	SELF     	1 0 6k	; "SetLockSendInput"
+	8	[512]	LOADFALSE	3
+	9	[512]	CALL     	1 3 1	; 2 in 0 out
+	10	[514]	SETFIELD 	0 7 1k	; "CurrentEstablishPendingInfo" nil
+	11	[515]	SETFIELD 	0 8 9k	; "DispatchingEstablishPending" false
+	12	[516]	SETFIELD 	0 10 9k	; "EstablishPendingReady" false
+	13	[518]	GETFIELD 	1 0 11	; "NetConnector"
+	14	[518]	SELF     	1 1 12k	; "DisconnectServer_CPP"
+	15	[518]	GETFIELD 	3 0 13	; "Config"
+	16	[518]	GETFIELD 	3 3 14	; "ConnectType"
+	17	[518]	GETFIELD 	3 3 15	; "ECONNECT_TYPE_ALL"
+	18	[518]	CALL     	1 3 1	; 2 in 0 out
+	19	[519]	RETURN0  	
+constants (16) for 000001870e9f33f0:
+	0	S	"DisconnectInfo"
+	1	N	nil
+	2	S	"SetConnectionState"
+	3	S	"TypeConfig"
+	4	S	"ConnectionState"
+	5	S	"Disconnected"
+	6	S	"SetLockSendInput"
+	7	S	"CurrentEstablishPendingInfo"
+	8	S	"DispatchingEstablishPending"
+	9	B	false
+	10	S	"EstablishPendingReady"
+	11	S	"NetConnector"
+	12	S	"DisconnectServer_CPP"
+	13	S	"Config"
+	14	S	"ConnectType"
+	15	S	"ECONNECT_TYPE_ALL"
+locals (1) for 000001870e9f33f0:
+	0	self	1	20
+upvalues (0) for 000001870e9f33f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:522,552> (57 instructions at 000001870e9f2940)
+1 param, 8 slots, 1 upvalue, 4 locals, 26 constants, 0 functions
+	1	[523]	GETFIELD 	1 0 0	; "NetConnector"
+	2	[523]	EQK      	1 1 0	; nil
+	3	[523]	JMP      	1	; to 5
+	4	[524]	RETURN0  	
+	5	[527]	GETFIELD 	1 0 0	; "NetConnector"
+	6	[527]	SELF     	1 1 2k	; "EventIsEmpty_CPP"
+	7	[527]	CALL     	1 2 2	; 1 in 1 out
+	8	[529]	TEST     	1 0
+	9	[529]	JMP      	1	; to 11
+	10	[530]	RETURN0  	
+	11	[533]	EQK      	1 3 0	; false
+	12	[533]	JMP      	44	; to 57
+	13	[534]	GETFIELD 	2 0 0	; "NetConnector"
+	14	[534]	SELF     	2 2 4k	; "RecvEvent_CPP"
+	15	[534]	CALL     	2 2 2	; 1 in 1 out
+	16	[535]	EQK      	2 1 1	; nil
+	17	[535]	JMP      	29	; to 47
+	18	[536]	NEWTABLE 	3 0 0	; 0
+	19	[536]	EXTRAARG 	0
+	20	[537]	GETFIELD 	4 2 5	; "ConnId"
+	21	[537]	SETFIELD 	3 5 4	; "ConnId"
+	22	[538]	GETFIELD 	4 2 6	; "GameId"
+	23	[538]	SETFIELD 	3 6 4	; "GameId"
+	24	[539]	SELF     	4 0 8k	; "GetConnectType"
+	25	[539]	GETFIELD 	6 2 9	; "SilverConType"
+	26	[539]	CALL     	4 3 2	; 2 in 1 out
+	27	[539]	SETFIELD 	3 7 4	; "ConnectType"
+	28	[540]	GETFIELD 	4 2 10	; "Code"
+	29	[540]	SETFIELD 	3 10 4	; "Code"
+	30	[541]	GETFIELD 	4 2 11	; "Reason"
+	31	[541]	SETFIELD 	3 11 4	; "Reason"
+	32	[542]	SELF     	4 0 13k	; "GetConnectEventType"
+	33	[542]	GETFIELD 	6 2 14	; "EventType"
+	34	[542]	CALL     	4 3 2	; 2 in 1 out
+	35	[542]	SETFIELD 	3 12 4	; "NetEventType"
+	36	[544]	SELF     	4 0 16k	; "GetChannelUserName"
+	37	[544]	GETFIELD 	6 2 17	; "Email"
+	38	[544]	GETFIELD 	7 2 18	; "Phone"
+	39	[544]	CALL     	4 4 2	; 3 in 1 out
+	40	[544]	SETFIELD 	3 15 4	; "ChannelUserName"
+	41	[545]	GETTABUP 	4 0 19	; _ENV "table"
+	42	[545]	GETFIELD 	4 4 20	; "insert"
+	43	[545]	GETFIELD 	5 0 21	; "RecvEventList"
+	44	[545]	MOVE     	6 3
+	45	[545]	CALL     	4 3 1	; 2 in 0 out
+	46	[545]	JMP      	5	; to 52
+	47	[547]	GETTABUP 	3 0 22	; _ENV "_SP"
+	48	[547]	GETFIELD 	3 3 23	; "Logger"
+	49	[547]	GETFIELD 	3 3 24	; "Log"
+	50	[547]	LOADK    	4 25	; "OnRecvEvent get nil"
+	51	[547]	CALL     	3 2 1	; 1 in 0 out
+	52	[550]	GETFIELD 	3 0 0	; "NetConnector"
+	53	[550]	SELF     	3 3 2k	; "EventIsEmpty_CPP"
+	54	[550]	CALL     	3 2 2	; 1 in 1 out
+	55	[550]	MOVE     	1 3
+	56	[550]	JMP      	-46	; to 11
+	57	[552]	RETURN0  	
+constants (26) for 000001870e9f2940:
+	0	S	"NetConnector"
+	1	N	nil
+	2	S	"EventIsEmpty_CPP"
+	3	B	false
+	4	S	"RecvEvent_CPP"
+	5	S	"ConnId"
+	6	S	"GameId"
+	7	S	"ConnectType"
+	8	S	"GetConnectType"
+	9	S	"SilverConType"
+	10	S	"Code"
+	11	S	"Reason"
+	12	S	"NetEventType"
+	13	S	"GetConnectEventType"
+	14	S	"EventType"
+	15	S	"ChannelUserName"
+	16	S	"GetChannelUserName"
+	17	S	"Email"
+	18	S	"Phone"
+	19	S	"table"
+	20	S	"insert"
+	21	S	"RecvEventList"
+	22	S	"_SP"
+	23	S	"Logger"
+	24	S	"Log"
+	25	S	"OnRecvEvent get nil"
+locals (4) for 000001870e9f2940:
+	0	self	1	58
+	1	UnNeedRecv	8	58
+	2	NetConnCallBackParam	16	56
+	3	ConnectEvent	20	46
+upvalues (1) for 000001870e9f2940:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:555,594> (67 instructions at 000001870e9f3c60)
+1 param, 9 slots, 1 upvalue, 5 locals, 25 constants, 0 functions
+	1	[556]	GETFIELD 	1 0 0	; "NetConnector"
+	2	[556]	EQK      	1 1 1	; nil
+	3	[556]	JMP      	3	; to 7
+	4	[556]	GETFIELD 	1 0 2	; "ReConnecting"
+	5	[556]	TEST     	1 0
+	6	[556]	JMP      	1	; to 8
+	7	[557]	RETURN0  	
+	8	[560]	GETFIELD 	1 0 0	; "NetConnector"
+	9	[560]	SELF     	1 1 3k	; "MsgIsEmpty_CPP"
+	10	[560]	CALL     	1 2 2	; 1 in 1 out
+	11	[562]	TEST     	1 0
+	12	[562]	JMP      	1	; to 14
+	13	[563]	RETURN0  	
+	14	[566]	EQK      	1 4 0	; false
+	15	[566]	JMP      	51	; to 67
+	16	[567]	GETFIELD 	2 0 0	; "NetConnector"
+	17	[567]	SELF     	2 2 5k	; "RecvMsg_CPP"
+	18	[567]	CALL     	2 2 2	; 1 in 1 out
+	19	[569]	GETTABUP 	3 0 6	; _ENV "assert"
+	20	[569]	GETTABUP 	4 0 7	; _ENV "_SP"
+	21	[569]	GETFIELD 	4 4 8	; "pb"
+	22	[569]	GETFIELD 	4 4 9	; "decode"
+	23	[569]	LOADK    	5 10	; "msg.CSMsgPkg"
+	24	[569]	MOVE     	6 2
+	25	[569]	CALL     	4 3 0	; 2 in all out
+	26	[569]	CALL     	3 0 2	; all in 1 out
+	27	[571]	EQK      	3 1 1	; nil
+	28	[571]	JMP      	2	; to 31
+	29	[571]	EQK      	3 11 0	; ""
+	30	[571]	JMP      	6	; to 37
+	31	[572]	GETTABUP 	4 0 7	; _ENV "_SP"
+	32	[572]	GETFIELD 	4 4 12	; "Logger"
+	33	[572]	GETFIELD 	4 4 13	; "LogWarn"
+	34	[572]	LOADK    	5 14	; "ConnectInfo:OnRecvMsg, bytes is nil or empty"
+	35	[572]	CALL     	4 2 1	; 1 in 0 out
+	36	[573]	RETURN0  	
+	37	[576]	GETFIELD 	4 3 15	; "head"
+	38	[576]	GETFIELD 	4 4 16	; "cmd"
+	39	[580]	SETFIELD 	0 17 4	; "LastRecvMsgId"
+	40	[582]	GETTABUP 	5 0 7	; _ENV "_SP"
+	41	[582]	GETFIELD 	5 5 18	; "NetWork"
+	42	[582]	GETFIELD 	5 5 19	; "LogPackageInfo"
+	43	[582]	TEST     	5 0
+	44	[582]	JMP      	9	; to 54
+	45	[582]	SELF     	5 0 20k	; "IsNonLogMsg"
+	46	[582]	MOVE     	7 4
+	47	[582]	CALL     	5 3 2	; 2 in 1 out
+	48	[582]	TEST     	5 1
+	49	[582]	JMP      	4	; to 54
+	50	[583]	SELF     	5 0 19k	; "LogPackageInfo"
+	51	[583]	MOVE     	7 3
+	52	[583]	LOADK    	8 21	; "\230\148\182\229\140\133 \229\140\133\229\164\180"
+	53	[583]	CALL     	5 4 1	; 3 in 0 out
+	54	[587]	SELF     	5 0 22k	; "PushRecvMsg"
+	55	[587]	MOVE     	7 4
+	56	[587]	GETFIELD 	8 3 23	; "body"
+	57	[587]	CALL     	5 4 1	; 3 in 0 out
+	58	[590]	SELF     	5 0 24k	; "SetLockSend"
+	59	[590]	LOADFALSE	7
+	60	[590]	MOVE     	8 4
+	61	[590]	CALL     	5 4 1	; 3 in 0 out
+	62	[592]	GETFIELD 	5 0 0	; "NetConnector"
+	63	[592]	SELF     	5 5 3k	; "MsgIsEmpty_CPP"
+	64	[592]	CALL     	5 2 2	; 1 in 1 out
+	65	[592]	MOVE     	1 5
+	66	[592]	JMP      	-53	; to 14
+	67	[594]	RETURN0  	
+constants (25) for 000001870e9f3c60:
+	0	S	"NetConnector"
+	1	N	nil
+	2	S	"ReConnecting"
+	3	S	"MsgIsEmpty_CPP"
+	4	B	false
+	5	S	"RecvMsg_CPP"
+	6	S	"assert"
+	7	S	"_SP"
+	8	S	"pb"
+	9	S	"decode"
+	10	S	"msg.CSMsgPkg"
+	11	S	""
+	12	S	"Logger"
+	13	S	"LogWarn"
+	14	S	"ConnectInfo:OnRecvMsg, bytes is nil or empty"
+	15	S	"head"
+	16	S	"cmd"
+	17	S	"LastRecvMsgId"
+	18	S	"NetWork"
+	19	S	"LogPackageInfo"
+	20	S	"IsNonLogMsg"
+	21	S	"\230\148\182\229\140\133 \229\140\133\229\164\180"
+	22	S	"PushRecvMsg"
+	23	S	"body"
+	24	S	"SetLockSend"
+locals (5) for 000001870e9f3c60:
+	0	self	1	68
+	1	UnNeedRecv	11	68
+	2	Msg	19	66
+	3	bytes	27	66
+	4	cmd	39	66
+upvalues (1) for 000001870e9f3c60:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:597,602> (13 instructions at 000001870e9f2c10)
+3 params, 8 slots, 1 upvalue, 3 locals, 6 constants, 0 functions
+	1	[600]	GETTABUP 	3 0 0	; _ENV "_SP"
+	2	[600]	GETFIELD 	3 3 1	; "Logger"
+	3	[600]	GETFIELD 	3 3 2	; "Log"
+	4	[600]	MOVE     	4 2
+	5	[600]	LOADK    	5 3	; "{"
+	6	[600]	GETTABUP 	6 0 0	; _ENV "_SP"
+	7	[600]	GETFIELD 	6 6 4	; "TableToString"
+	8	[600]	MOVE     	7 1
+	9	[600]	CALL     	6 2 2	; 1 in 1 out
+	10	[600]	LOADK    	7 5	; "}"
+	11	[600]	CONCAT   	5 3
+	12	[600]	CALL     	3 3 1	; 2 in 0 out
+	13	[602]	RETURN0  	
+constants (6) for 000001870e9f2c10:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"{"
+	4	S	"TableToString"
+	5	S	"}"
+locals (3) for 000001870e9f2c10:
+	0	self	1	14
+	1	PackageInfo	1	14
+	2	OtherInfo	1	14
+upvalues (1) for 000001870e9f2c10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:604,607> (12 instructions at 000001870e9f2430)
+3 params, 6 slots, 0 upvalues, 3 locals, 4 constants, 0 functions
+	1	[605]	GETFIELD 	3 0 0	; "RecvMsgTail"
+	2	[605]	ADDI     	3 3 1
+	3	[605]	MMBINI   	3 1 6 0	; __add
+	4	[605]	SETFIELD 	0 0 3	; "RecvMsgTail"
+	5	[606]	GETFIELD 	3 0 1	; "RecvMsgList"
+	6	[606]	GETFIELD 	4 0 0	; "RecvMsgTail"
+	7	[606]	NEWTABLE 	5 2 0	; 0
+	8	[606]	EXTRAARG 	0
+	9	[606]	SETFIELD 	5 2 1	; "id"
+	10	[606]	SETFIELD 	5 3 2	; "msg"
+	11	[606]	SETTABLE 	3 4 5
+	12	[607]	RETURN0  	
+constants (4) for 000001870e9f2430:
+	0	S	"RecvMsgTail"
+	1	S	"RecvMsgList"
+	2	S	"id"
+	3	S	"msg"
+locals (3) for 000001870e9f2430:
+	0	self	1	13
+	1	id	1	13
+	2	msg	1	13
+upvalues (0) for 000001870e9f2430:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:610,645> (83 instructions at 000001870e9f3090)
+1 param, 14 slots, 2 upvalues, 7 locals, 26 constants, 0 functions
+	1	[611]	LOADI    	1 0
+	2	[613]	GETFIELD 	2 0 0	; "RecvMsgHead"
+	3	[613]	GETFIELD 	3 0 1	; "RecvMsgTail"
+	4	[613]	LE       	2 3 0
+	5	[613]	JMP      	75	; to 81
+	6	[615]	GETFIELD 	2 0 2	; "MaxBroadCastCount"
+	7	[615]	LE       	2 1 0
+	8	[615]	JMP      	1	; to 10
+	9	[616]	RETURN0  	
+	10	[620]	GETFIELD 	2 0 3	; "RecvMsgList"
+	11	[620]	GETFIELD 	3 0 0	; "RecvMsgHead"
+	12	[620]	GETTABLE 	2 2 3
+	13	[621]	GETFIELD 	3 0 3	; "RecvMsgList"
+	14	[621]	GETFIELD 	4 0 0	; "RecvMsgHead"
+	15	[621]	SETTABLE 	3 4 4k	; nil
+	16	[622]	GETFIELD 	3 0 0	; "RecvMsgHead"
+	17	[622]	ADDI     	3 3 1
+	18	[622]	MMBINI   	3 1 6 0	; __add
+	19	[622]	SETFIELD 	0 0 3	; "RecvMsgHead"
+	20	[623]	ADDI     	1 1 1
+	21	[623]	MMBINI   	1 1 6 0	; __add
+	22	[625]	GETUPVAL 	3 0	; GetMsgInfoByCmd
+	23	[625]	GETFIELD 	4 2 5	; "id"
+	24	[625]	CALL     	3 2 2	; 1 in 1 out
+	25	[626]	TESTSET  	4 3 0
+	26	[626]	JMP      	1	; to 28
+	27	[626]	GETFIELD 	4 3 6	; "message"
+	28	[629]	GETTABUP 	5 1 7	; _ENV "xpcall"
+	29	[629]	GETTABUP 	6 1 8	; _ENV "_SP"
+	30	[629]	GETFIELD 	6 6 9	; "pb"
+	31	[629]	GETFIELD 	6 6 10	; "decode"
+	32	[629]	GETTABUP 	7 1 11	; _ENV "debug"
+	33	[629]	GETFIELD 	7 7 12	; "traceback"
+	34	[629]	MOVE     	8 4
+	35	[629]	GETFIELD 	9 2 13	; "msg"
+	36	[629]	CALL     	5 5 3	; 4 in 2 out
+	37	[630]	TEST     	5 0
+	38	[630]	JMP      	2	; to 41
+	39	[630]	TEST     	6 1
+	40	[630]	JMP      	12	; to 53
+	41	[631]	GETTABUP 	7 1 14	; _ENV "assert"
+	42	[631]	LOADFALSE	8
+	43	[631]	LOADK    	9 15	; "ConnectInfo:OnBroadCastMsg, decode msg failed, MsgData is nil , \239\188\140\229\140\133ID :"
+	44	[631]	GETTABUP 	10 1 16	; _ENV "tostring"
+	45	[631]	GETFIELD 	11 2 5	; "id"
+	46	[631]	CALL     	10 2 2	; 1 in 1 out
+	47	[631]	LOADK    	11 17	; ", error: "
+	48	[631]	GETTABUP 	12 1 16	; _ENV "tostring"
+	49	[631]	MOVE     	13 6
+	50	[631]	CALL     	12 2 2	; 1 in 1 out
+	51	[631]	CONCAT   	9 4
+	52	[631]	CALL     	7 3 1	; 2 in 0 out
+	53	[634]	GETTABUP 	7 1 8	; _ENV "_SP"
+	54	[634]	GETFIELD 	7 7 18	; "NetWork"
+	55	[634]	GETFIELD 	7 7 19	; "LogPackageInfo"
+	56	[634]	TEST     	7 0
+	57	[634]	JMP      	18	; to 76
+	58	[634]	GETTABUP 	7 1 8	; _ENV "_SP"
+	59	[634]	GETFIELD 	7 7 18	; "NetWork"
+	60	[634]	GETFIELD 	7 7 20	; "LogPackageBodyInfo"
+	61	[634]	TEST     	7 0
+	62	[634]	JMP      	13	; to 76
+	63	[634]	SELF     	7 0 21k	; "IsNonLogMsg"
+	64	[634]	GETFIELD 	9 2 5	; "id"
+	65	[634]	CALL     	7 3 2	; 2 in 1 out
+	66	[634]	TEST     	7 1
+	67	[634]	JMP      	8	; to 76
+	68	[635]	SELF     	7 0 19k	; "LogPackageInfo"
+	69	[635]	MOVE     	9 6
+	70	[635]	LOADK    	10 22	; "\230\148\182\229\140\133\232\167\163\230\158\144\239\188\140\229\140\133ID :"
+	71	[635]	GETTABUP 	11 1 16	; _ENV "tostring"
+	72	[635]	GETFIELD 	12 2 5	; "id"
+	73	[635]	CALL     	11 2 2	; 1 in 1 out
+	74	[635]	CONCAT   	10 2
+	75	[635]	CALL     	7 4 1	; 3 in 0 out
+	76	[639]	GETFIELD 	7 0 23	; "OnMsgProcess"
+	77	[639]	GETFIELD 	8 2 5	; "id"
+	78	[639]	MOVE     	9 6
+	79	[639]	CALL     	7 3 1	; 2 in 0 out
+	80	[639]	JMP      	-79	; to 2
+	81	[643]	SETFIELD 	0 0 24k	; "RecvMsgHead" 1
+	82	[644]	SETFIELD 	0 1 25k	; "RecvMsgTail" 0
+	83	[645]	RETURN0  	
+constants (26) for 000001870e9f3090:
+	0	S	"RecvMsgHead"
+	1	S	"RecvMsgTail"
+	2	S	"MaxBroadCastCount"
+	3	S	"RecvMsgList"
+	4	N	nil
+	5	S	"id"
+	6	S	"message"
+	7	S	"xpcall"
+	8	S	"_SP"
+	9	S	"pb"
+	10	S	"decode"
+	11	S	"debug"
+	12	S	"traceback"
+	13	S	"msg"
+	14	S	"assert"
+	15	S	"ConnectInfo:OnBroadCastMsg, decode msg failed, MsgData is nil , \239\188\140\229\140\133ID :"
+	16	S	"tostring"
+	17	S	", error: "
+	18	S	"NetWork"
+	19	S	"LogPackageInfo"
+	20	S	"LogPackageBodyInfo"
+	21	S	"IsNonLogMsg"
+	22	S	"\230\148\182\229\140\133\232\167\163\230\158\144\239\188\140\229\140\133ID :"
+	23	S	"OnMsgProcess"
+	24	I	1
+	25	I	0
+locals (7) for 000001870e9f3090:
+	0	self	1	84
+	1	ProcesCount	2	84
+	2	v	13	80
+	3	info	25	80
+	4	message	28	80
+	5	DecodeOk	37	80
+	6	MsgData	37	80
+upvalues (2) for 000001870e9f3090:
+	0	GetMsgInfoByCmd	1	7
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:648,650> (4 instructions at 000001870e9f3ab0)
+2 params, 3 slots, 1 upvalue, 2 locals, 0 constants, 0 functions
+	1	[649]	GETUPVAL 	2 0	; ConnectTypeNameMap
+	2	[649]	GETTABLE 	2 2 1
+	3	[649]	RETURN1  	2
+	4	[650]	RETURN0  	
+constants (0) for 000001870e9f3ab0:
+locals (2) for 000001870e9f3ab0:
+	0	self	1	5
+	1	index	1	5
+upvalues (1) for 000001870e9f3ab0:
+	0	ConnectTypeNameMap	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:653,655> (4 instructions at 000001870e9f2f70)
+2 params, 3 slots, 1 upvalue, 2 locals, 0 constants, 0 functions
+	1	[654]	GETUPVAL 	2 0	; ConnectEventTypeNameMap
+	2	[654]	GETTABLE 	2 2 1
+	3	[654]	RETURN1  	2
+	4	[655]	RETURN0  	
+constants (0) for 000001870e9f2f70:
+locals (2) for 000001870e9f2f70:
+	0	self	1	5
+	1	index	1	5
+upvalues (1) for 000001870e9f2f70:
+	0	ConnectEventTypeNameMap	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:657,659> (11 instructions at 000001870e9f3d80)
+3 params, 4 slots, 0 upvalues, 3 locals, 1 constant, 0 functions
+	1	[658]	EQK      	1 0 1	; ""
+	2	[658]	JMP      	2	; to 5
+	3	[658]	TESTSET  	3 1 1
+	4	[658]	JMP      	5	; to 10
+	5	[658]	EQK      	2 0 1	; ""
+	6	[658]	JMP      	2	; to 9
+	7	[658]	TESTSET  	3 2 1
+	8	[658]	JMP      	1	; to 10
+	9	[658]	LOADNIL  	3 0	; 1 out
+	10	[658]	RETURN1  	3
+	11	[659]	RETURN0  	
+constants (1) for 000001870e9f3d80:
+	0	S	""
+locals (3) for 000001870e9f3d80:
+	0	self	1	12
+	1	Email	1	12
+	2	Phone	1	12
+upvalues (0) for 000001870e9f3d80:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:662,719> (154 instructions at 000001870e9f3870)
+1 param, 10 slots, 1 upvalue, 7 locals, 38 constants, 0 functions
+	1	[664]	GETTABUP 	1 0 0	; _ENV "ipairs"
+	2	[664]	GETFIELD 	2 0 1	; "RecvEventList"
+	3	[664]	CALL     	1 2 5	; 1 in 4 out
+	4	[664]	TFORPREP 	1 139	; to 144
+	5	[666]	GETFIELD 	7 6 2	; "NetEventType"
+	6	[666]	EQK      	7 3 0	; "SocketConnected"
+	7	[666]	JMP      	4	; to 12
+	8	[667]	SELF     	7 0 4k	; "OnConnectSuc"
+	9	[667]	MOVE     	9 6
+	10	[667]	CALL     	7 3 1	; 2 in 0 out
+	11	[667]	JMP      	132	; to 144
+	12	[668]	GETFIELD 	7 6 2	; "NetEventType"
+	13	[668]	EQK      	7 5 0	; "SessionEstablished"
+	14	[668]	JMP      	5	; to 20
+	15	[669]	SETFIELD 	0 6 7k	; "DisconnectInfo" nil
+	16	[670]	SELF     	7 0 8k	; "Establish"
+	17	[670]	MOVE     	9 6
+	18	[670]	CALL     	7 3 1	; 2 in 0 out
+	19	[670]	JMP      	124	; to 144
+	20	[671]	GETFIELD 	7 6 2	; "NetEventType"
+	21	[671]	EQK      	7 9 0	; "LinkDown"
+	22	[671]	JMP      	8	; to 31
+	23	[673]	GETFIELD 	7 0 6	; "DisconnectInfo"
+	24	[673]	EQK      	7 7 0	; nil
+	25	[673]	JMP      	1	; to 27
+	26	[674]	SETFIELD 	0 6 6	; "DisconnectInfo"
+	27	[676]	SELF     	7 0 10k	; "OnDisConnect"
+	28	[676]	MOVE     	9 6
+	29	[676]	CALL     	7 3 1	; 2 in 0 out
+	30	[676]	JMP      	113	; to 144
+	31	[678]	GETFIELD 	7 6 2	; "NetEventType"
+	32	[678]	EQK      	7 11 0	; "DirRequestFailed"
+	33	[678]	JMP      	19	; to 53
+	34	[679]	GETTABUP 	7 0 12	; _ENV "_SP"
+	35	[679]	GETFIELD 	7 7 13	; "Logger"
+	36	[679]	GETFIELD 	7 7 14	; "Log"
+	37	[679]	LOADK    	8 15	; "GetServerInfoError, Code = "
+	38	[679]	GETFIELD 	9 6 16	; "Code"
+	39	[679]	CONCAT   	8 2
+	40	[679]	CALL     	7 2 1	; 1 in 0 out
+	41	[680]	GETTABUP 	7 0 12	; _ENV "_SP"
+	42	[680]	GETFIELD 	7 7 17	; "NetWork"
+	43	[680]	GETFIELD 	7 7 18	; "SetDirCfgCallBack"
+	44	[680]	TEST     	7 0
+	45	[680]	JMP      	98	; to 144
+	46	[681]	GETTABUP 	7 0 12	; _ENV "_SP"
+	47	[681]	GETFIELD 	7 7 17	; "NetWork"
+	48	[681]	GETFIELD 	7 7 18	; "SetDirCfgCallBack"
+	49	[681]	SELF     	7 7 19k	; "Broadcast"
+	50	[681]	GETFIELD 	9 6 16	; "Code"
+	51	[681]	CALL     	7 3 1	; 2 in 0 out
+	52	[682]	JMP      	91	; to 144
+	53	[683]	GETFIELD 	7 6 2	; "NetEventType"
+	54	[683]	EQK      	7 20 0	; "DirSuccessWithAuthInfo"
+	55	[683]	JMP      	16	; to 72
+	56	[684]	GETTABUP 	7 0 12	; _ENV "_SP"
+	57	[684]	GETFIELD 	7 7 13	; "Logger"
+	58	[684]	GETFIELD 	7 7 14	; "Log"
+	59	[684]	LOADK    	8 20	; "DirSuccessWithAuthInfo"
+	60	[684]	CALL     	7 2 1	; 1 in 0 out
+	61	[685]	GETTABUP 	7 0 12	; _ENV "_SP"
+	62	[685]	GETFIELD 	7 7 17	; "NetWork"
+	63	[685]	GETFIELD 	7 7 18	; "SetDirCfgCallBack"
+	64	[685]	TEST     	7 0
+	65	[685]	JMP      	78	; to 144
+	66	[686]	GETTABUP 	7 0 12	; _ENV "_SP"
+	67	[686]	GETFIELD 	7 7 17	; "NetWork"
+	68	[686]	GETFIELD 	7 7 18	; "SetDirCfgCallBack"
+	69	[686]	SELF     	7 7 19k	; "Broadcast"
+	70	[686]	CALL     	7 2 1	; 1 in 0 out
+	71	[687]	JMP      	72	; to 144
+	72	[688]	GETFIELD 	7 6 2	; "NetEventType"
+	73	[688]	EQK      	7 21 0	; "DirSuccessNoAuthInfo"
+	74	[688]	JMP      	16	; to 91
+	75	[689]	GETTABUP 	7 0 12	; _ENV "_SP"
+	76	[689]	GETFIELD 	7 7 13	; "Logger"
+	77	[689]	GETFIELD 	7 7 14	; "Log"
+	78	[689]	LOADK    	8 21	; "DirSuccessNoAuthInfo"
+	79	[689]	CALL     	7 2 1	; 1 in 0 out
+	80	[690]	GETTABUP 	7 0 12	; _ENV "_SP"
+	81	[690]	GETFIELD 	7 7 17	; "NetWork"
+	82	[690]	GETFIELD 	7 7 18	; "SetDirCfgCallBack"
+	83	[690]	TEST     	7 0
+	84	[690]	JMP      	59	; to 144
+	85	[691]	GETTABUP 	7 0 12	; _ENV "_SP"
+	86	[691]	GETFIELD 	7 7 17	; "NetWork"
+	87	[691]	GETFIELD 	7 7 18	; "SetDirCfgCallBack"
+	88	[691]	SELF     	7 7 19k	; "Broadcast"
+	89	[691]	CALL     	7 2 1	; 1 in 0 out
+	90	[692]	JMP      	53	; to 144
+	91	[693]	GETFIELD 	7 6 2	; "NetEventType"
+	92	[693]	EQK      	7 22 0	; "Reconnecting"
+	93	[693]	JMP      	10	; to 104
+	94	[694]	GETTABUP 	7 0 12	; _ENV "_SP"
+	95	[694]	GETFIELD 	7 7 17	; "NetWork"
+	96	[694]	SELF     	7 7 23k	; "Reconnect"
+	97	[694]	GETFIELD 	9 0 6	; "DisconnectInfo"
+	98	[694]	CALL     	7 3 1	; 2 in 0 out
+	99	[695]	GETFIELD 	7 0 24	; "ReconnectTime"
+	100	[695]	ADDI     	7 7 1
+	101	[695]	MMBINI   	7 1 6 0	; __add
+	102	[695]	SETFIELD 	0 24 7	; "ReconnectTime"
+	103	[695]	JMP      	40	; to 144
+	104	[696]	GETFIELD 	7 6 2	; "NetEventType"
+	105	[696]	EQK      	7 25 0	; "SessionDead"
+	106	[696]	JMP      	15	; to 122
+	107	[697]	GETTABUP 	7 0 12	; _ENV "_SP"
+	108	[697]	GETFIELD 	7 7 13	; "Logger"
+	109	[697]	GETFIELD 	7 7 26	; "LogWarn"
+	110	[697]	LOADK    	8 27	; "ConnectInfo:OnConnectInnerError ,  _SP.NetWork:ReconnectAck"
+	111	[697]	CALL     	7 2 1	; 1 in 0 out
+	112	[698]	SELF     	7 0 28k	; "SetLockSendInput"
+	113	[698]	LOADFALSE	9
+	114	[698]	CALL     	7 3 1	; 2 in 0 out
+	115	[699]	GETTABUP 	7 0 12	; _ENV "_SP"
+	116	[699]	GETFIELD 	7 7 17	; "NetWork"
+	117	[699]	SELF     	7 7 29k	; "ReconnectAck"
+	118	[699]	MOVE     	9 6
+	119	[699]	CALL     	7 3 1	; 2 in 0 out
+	120	[700]	SETFIELD 	0 24 30k	; "ReconnectTime" 0
+	121	[700]	JMP      	22	; to 144
+	122	[702]	GETFIELD 	7 6 2	; "NetEventType"
+	123	[702]	EQK      	7 31 0	; "SessionResumed"
+	124	[702]	JMP      	19	; to 144
+	125	[703]	GETTABUP 	7 0 12	; _ENV "_SP"
+	126	[703]	GETFIELD 	7 7 13	; "Logger"
+	127	[703]	GETFIELD 	7 7 14	; "Log"
+	128	[703]	LOADK    	8 32	; "ConnectInfo:OnConnectInnerSuc ,  _SP.NetWork:SessionResumed"
+	129	[703]	CALL     	7 2 1	; 1 in 0 out
+	130	[704]	SETFIELD 	0 33 34k	; "LockSend" false
+	131	[705]	SELF     	7 0 28k	; "SetLockSendInput"
+	132	[705]	LOADFALSE	9
+	133	[705]	CALL     	7 3 1	; 2 in 0 out
+	134	[706]	SETFIELD 	0 35 7k	; "lockCmdID" nil
+	135	[708]	SELF     	7 0 36k	; "OnReconnectSuc"
+	136	[708]	MOVE     	9 6
+	137	[708]	CALL     	7 3 1	; 2 in 0 out
+	138	[709]	GETTABUP 	7 0 12	; _ENV "_SP"
+	139	[709]	GETFIELD 	7 7 17	; "NetWork"
+	140	[709]	SELF     	7 7 37k	; "ReconnectSuc"
+	141	[709]	CALL     	7 2 1	; 1 in 0 out
+	142	[710]	SETFIELD 	0 6 7k	; "DisconnectInfo" nil
+	143	[711]	SETFIELD 	0 24 30k	; "ReconnectTime" 0
+	144	[664]	TFORCALL 	1 2
+	145	[664]	TFORLOOP 	1 141	; to 5
+	146	[714]	CLOSE    	1
+	147	[716]	GETFIELD 	1 0 1	; "RecvEventList"
+	148	[716]	LEN      	1 1
+	149	[716]	GTI      	1 0 0
+	150	[716]	JMP      	3	; to 154
+	151	[717]	NEWTABLE 	1 0 0	; 0
+	152	[717]	EXTRAARG 	0
+	153	[717]	SETFIELD 	0 1 1	; "RecvEventList"
+	154	[719]	RETURN   	1 1 0	; 0 out
+constants (38) for 000001870e9f3870:
+	0	S	"ipairs"
+	1	S	"RecvEventList"
+	2	S	"NetEventType"
+	3	S	"SocketConnected"
+	4	S	"OnConnectSuc"
+	5	S	"SessionEstablished"
+	6	S	"DisconnectInfo"
+	7	N	nil
+	8	S	"Establish"
+	9	S	"LinkDown"
+	10	S	"OnDisConnect"
+	11	S	"DirRequestFailed"
+	12	S	"_SP"
+	13	S	"Logger"
+	14	S	"Log"
+	15	S	"GetServerInfoError, Code = "
+	16	S	"Code"
+	17	S	"NetWork"
+	18	S	"SetDirCfgCallBack"
+	19	S	"Broadcast"
+	20	S	"DirSuccessWithAuthInfo"
+	21	S	"DirSuccessNoAuthInfo"
+	22	S	"Reconnecting"
+	23	S	"Reconnect"
+	24	S	"ReconnectTime"
+	25	S	"SessionDead"
+	26	S	"LogWarn"
+	27	S	"ConnectInfo:OnConnectInnerError ,  _SP.NetWork:ReconnectAck"
+	28	S	"SetLockSendInput"
+	29	S	"ReconnectAck"
+	30	I	0
+	31	S	"SessionResumed"
+	32	S	"ConnectInfo:OnConnectInnerSuc ,  _SP.NetWork:SessionResumed"
+	33	S	"LockSend"
+	34	B	false
+	35	S	"lockCmdID"
+	36	S	"OnReconnectSuc"
+	37	S	"ReconnectSuc"
+locals (7) for 000001870e9f3870:
+	0	self	1	155
+	1	(for state)	4	146
+	2	(for state)	4	146
+	3	(for state)	4	146
+	4	(for state)	4	146
+	5	k	5	144
+	6	v	5	144
+upvalues (1) for 000001870e9f3870:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:721,757> (136 instructions at 000001870e9f3b40)
+2 params, 12 slots, 1 upvalue, 8 locals, 36 constants, 0 functions
+	1	[722]	LOADK    	2 0	; " Net State Error, Error Type is :"
+	2	[722]	GETTABUP 	3 0 1	; _ENV "tostring"
+	3	[722]	GETFIELD 	4 1 2	; "NetEventType"
+	4	[722]	CALL     	3 2 2	; 1 in 1 out
+	5	[722]	LOADK    	4 3	; " ConnId is :"
+	6	[722]	GETTABUP 	5 0 1	; _ENV "tostring"
+	7	[722]	GETFIELD 	6 1 4	; "ConnId"
+	8	[722]	CALL     	5 2 2	; 1 in 1 out
+	9	[722]	LOADK    	6 5	; ", GameId is :"
+	10	[722]	GETTABUP 	7 0 1	; _ENV "tostring"
+	11	[722]	GETFIELD 	8 1 6	; "GameId"
+	12	[722]	CALL     	7 2 2	; 1 in 1 out
+	13	[722]	CONCAT   	2 6
+	14	[723]	MOVE     	3 2
+	15	[723]	LOADK    	4 7	; "\n ConnectType is :"
+	16	[723]	GETTABUP 	5 0 1	; _ENV "tostring"
+	17	[723]	GETFIELD 	6 1 8	; "ConnectType"
+	18	[723]	CALL     	5 2 2	; 1 in 1 out
+	19	[723]	CONCAT   	3 3
+	20	[723]	MOVE     	2 3
+	21	[724]	GETTABUP 	3 0 9	; _ENV "_SP"
+	22	[724]	GETFIELD 	3 3 10	; "NetWork"
+	23	[724]	GETFIELD 	3 3 11	; "roleBaseInfo"
+	24	[726]	EQK      	3 12 1	; nil
+	25	[726]	JMP      	11	; to 37
+	26	[727]	MOVE     	4 2
+	27	[727]	LOADK    	5 13	; "\n Role_id is "
+	28	[727]	GETTABUP 	6 0 1	; _ENV "tostring"
+	29	[727]	GETFIELD 	7 3 14	; "role_id"
+	30	[727]	CALL     	6 2 2	; 1 in 1 out
+	31	[727]	LOADK    	7 15	; " role_name is :"
+	32	[727]	GETTABUP 	8 0 1	; _ENV "tostring"
+	33	[727]	GETFIELD 	9 3 16	; "role_name"
+	34	[727]	CALL     	8 2 2	; 1 in 1 out
+	35	[727]	CONCAT   	4 5
+	36	[727]	MOVE     	2 4
+	37	[730]	GETFIELD 	4 0 17	; "LastRecvMsgId"
+	38	[730]	EQK      	4 12 1	; nil
+	39	[730]	JMP      	8	; to 48
+	40	[731]	MOVE     	4 2
+	41	[731]	LOADK    	5 18	; "\n LastRecvMsgId is "
+	42	[731]	GETTABUP 	6 0 1	; _ENV "tostring"
+	43	[731]	GETFIELD 	7 0 17	; "LastRecvMsgId"
+	44	[731]	CALL     	6 2 2	; 1 in 1 out
+	45	[731]	CONCAT   	4 3
+	46	[731]	MOVE     	2 4
+	47	[731]	JMP      	4	; to 52
+	48	[733]	MOVE     	4 2
+	49	[733]	LOADK    	5 19	; "\n LastRecvMsgId is nil"
+	50	[733]	CONCAT   	4 2
+	51	[733]	MOVE     	2 4
+	52	[736]	GETFIELD 	4 0 20	; "LastSendMsgId"
+	53	[736]	EQK      	4 12 1	; nil
+	54	[736]	JMP      	8	; to 63
+	55	[737]	MOVE     	4 2
+	56	[737]	LOADK    	5 21	; "\n LastSendMsgId is "
+	57	[737]	GETTABUP 	6 0 1	; _ENV "tostring"
+	58	[737]	GETFIELD 	7 0 20	; "LastSendMsgId"
+	59	[737]	CALL     	6 2 2	; 1 in 1 out
+	60	[737]	CONCAT   	4 3
+	61	[737]	MOVE     	2 4
+	62	[737]	JMP      	4	; to 67
+	63	[739]	MOVE     	4 2
+	64	[739]	LOADK    	5 22	; "\n LastSendMsgId is nil"
+	65	[739]	CONCAT   	4 2
+	66	[739]	MOVE     	2 4
+	67	[742]	GETFIELD 	4 0 23	; "NetConnector"
+	68	[742]	EQK      	4 12 1	; nil
+	69	[742]	JMP      	60	; to 130
+	70	[743]	GETFIELD 	4 0 23	; "NetConnector"
+	71	[743]	SELF     	4 4 24k	; "GetPortInfo_CPP"
+	72	[743]	LOADTRUE 	6
+	73	[743]	GETFIELD 	7 0 25	; "Config"
+	74	[743]	GETFIELD 	7 7 8	; "ConnectType"
+	75	[743]	GETFIELD 	7 7 26	; "ECONNECT_TYPE_TCP"
+	76	[743]	CALL     	4 4 2	; 3 in 1 out
+	77	[744]	GETFIELD 	5 0 23	; "NetConnector"
+	78	[744]	SELF     	5 5 24k	; "GetPortInfo_CPP"
+	79	[744]	LOADFALSE	7
+	80	[744]	GETFIELD 	8 0 25	; "Config"
+	81	[744]	GETFIELD 	8 8 8	; "ConnectType"
+	82	[744]	GETFIELD 	8 8 26	; "ECONNECT_TYPE_TCP"
+	83	[744]	CALL     	5 4 2	; 3 in 1 out
+	84	[745]	GETFIELD 	6 0 23	; "NetConnector"
+	85	[745]	SELF     	6 6 24k	; "GetPortInfo_CPP"
+	86	[745]	LOADTRUE 	8
+	87	[745]	GETFIELD 	9 0 25	; "Config"
+	88	[745]	GETFIELD 	9 9 8	; "ConnectType"
+	89	[745]	GETFIELD 	9 9 27	; "ECONNECT_TYPE_UDP"
+	90	[745]	CALL     	6 4 2	; 3 in 1 out
+	91	[746]	GETFIELD 	7 0 23	; "NetConnector"
+	92	[746]	SELF     	7 7 24k	; "GetPortInfo_CPP"
+	93	[746]	LOADFALSE	9
+	94	[746]	GETFIELD 	10 0 25	; "Config"
+	95	[746]	GETFIELD 	10 10 8	; "ConnectType"
+	96	[746]	GETFIELD 	10 10 27	; "ECONNECT_TYPE_UDP"
+	97	[746]	CALL     	7 4 2	; 3 in 1 out
+	98	[748]	MOVE     	8 2
+	99	[748]	LOADK    	9 28	; "\n LocationTCPPort is "
+	100	[748]	GETTABUP 	10 0 1	; _ENV "tostring"
+	101	[748]	MOVE     	11 4
+	102	[748]	CALL     	10 2 2	; 1 in 1 out
+	103	[748]	CONCAT   	8 3
+	104	[748]	MOVE     	2 8
+	105	[749]	MOVE     	8 2
+	106	[749]	LOADK    	9 29	; "\n LocationTCPRemotePort is "
+	107	[749]	GETTABUP 	10 0 1	; _ENV "tostring"
+	108	[749]	MOVE     	11 5
+	109	[749]	CALL     	10 2 2	; 1 in 1 out
+	110	[749]	CONCAT   	8 3
+	111	[749]	MOVE     	2 8
+	112	[750]	MOVE     	8 2
+	113	[750]	LOADK    	9 30	; "\n LocationUDPPort is "
+	114	[750]	GETTABUP 	10 0 1	; _ENV "tostring"
+	115	[750]	MOVE     	11 6
+	116	[750]	CALL     	10 2 2	; 1 in 1 out
+	117	[750]	CONCAT   	8 3
+	118	[750]	MOVE     	2 8
+	119	[751]	MOVE     	8 2
+	120	[751]	LOADK    	9 31	; "\n LocationUDPRemotePort is "
+	121	[751]	GETTABUP 	10 0 1	; _ENV "tostring"
+	122	[751]	MOVE     	11 7
+	123	[751]	CALL     	10 2 2	; 1 in 1 out
+	124	[751]	CONCAT   	8 3
+	125	[751]	MOVE     	2 8
+	126	[752]	MOVE     	8 2
+	127	[752]	LOADK    	9 32	; "\n \233\186\187\231\131\166\229\129\156\230\173\162\232\191\144\232\161\140\229\185\182\233\135\141\229\144\175\230\184\184\230\136\143\239\188\140\230\132\159\232\176\162\227\128\130 "
+	128	[752]	CONCAT   	8 2
+	129	[752]	MOVE     	2 8
+	130	[756]	GETTABUP 	4 0 9	; _ENV "_SP"
+	131	[756]	GETFIELD 	4 4 33	; "UIManager"
+	132	[756]	SELF     	4 4 34k	; "ShowErrorPanel"
+	133	[756]	MOVE     	6 2
+	134	[756]	LOADK    	7 35	; ""
+	135	[756]	CALL     	4 4 1	; 3 in 0 out
+	136	[757]	RETURN0  	
+constants (36) for 000001870e9f3b40:
+	0	S	" Net State Error, Error Type is :"
+	1	S	"tostring"
+	2	S	"NetEventType"
+	3	S	" ConnId is :"
+	4	S	"ConnId"
+	5	S	", GameId is :"
+	6	S	"GameId"
+	7	S	"\n ConnectType is :"
+	8	S	"ConnectType"
+	9	S	"_SP"
+	10	S	"NetWork"
+	11	S	"roleBaseInfo"
+	12	N	nil
+	13	S	"\n Role_id is "
+	14	S	"role_id"
+	15	S	" role_name is :"
+	16	S	"role_name"
+	17	S	"LastRecvMsgId"
+	18	S	"\n LastRecvMsgId is "
+	19	S	"\n LastRecvMsgId is nil"
+	20	S	"LastSendMsgId"
+	21	S	"\n LastSendMsgId is "
+	22	S	"\n LastSendMsgId is nil"
+	23	S	"NetConnector"
+	24	S	"GetPortInfo_CPP"
+	25	S	"Config"
+	26	S	"ECONNECT_TYPE_TCP"
+	27	S	"ECONNECT_TYPE_UDP"
+	28	S	"\n LocationTCPPort is "
+	29	S	"\n LocationTCPRemotePort is "
+	30	S	"\n LocationUDPPort is "
+	31	S	"\n LocationUDPRemotePort is "
+	32	S	"\n \233\186\187\231\131\166\229\129\156\230\173\162\232\191\144\232\161\140\229\185\182\233\135\141\229\144\175\230\184\184\230\136\143\239\188\140\230\132\159\232\176\162\227\128\130 "
+	33	S	"UIManager"
+	34	S	"ShowErrorPanel"
+	35	S	""
+locals (8) for 000001870e9f3b40:
+	0	self	1	137
+	1	ErrorInfo	1	137
+	2	errorStr	14	137
+	3	playerInfo	24	137
+	4	LocationTCPPort	77	130
+	5	LocationTCPRemotePort	84	130
+	6	LocationUDPPort	91	130
+	7	LocationUDPRemotePort	98	130
+upvalues (1) for 000001870e9f3b40:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:759,763> (7 instructions at 000001870e9f2ca0)
+1 param, 3 slots, 1 upvalue, 1 local, 6 constants, 0 functions
+	1	[760]	SETFIELD 	0 0 1k	; "ConnectSuc" false
+	2	[762]	GETTABUP 	1 0 2	; _ENV "_SP"
+	3	[762]	GETFIELD 	1 1 3	; "Logger"
+	4	[762]	GETFIELD 	1 1 4	; "LogError"
+	5	[762]	LOADK    	2 5	; "ConnectInfo:OnConnectInnerError , server's net plugin have inner error"
+	6	[762]	CALL     	1 2 1	; 1 in 0 out
+	7	[763]	RETURN0  	
+constants (6) for 000001870e9f2ca0:
+	0	S	"ConnectSuc"
+	1	B	false
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogError"
+	5	S	"ConnectInfo:OnConnectInnerError , server's net plugin have inner error"
+locals (1) for 000001870e9f2ca0:
+	0	self	1	8
+upvalues (1) for 000001870e9f2ca0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:766,768> (3 instructions at 000001870e9f3120)
+2 params, 3 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[767]	GETFIELD 	2 0 0	; "nonLogMsgSet"
+	2	[767]	SETTABLE 	2 1 1k	; true
+	3	[768]	RETURN0  	
+constants (2) for 000001870e9f3120:
+	0	S	"nonLogMsgSet"
+	1	B	true
+locals (2) for 000001870e9f3120:
+	0	self	1	4
+	1	MsgId	1	4
+upvalues (0) for 000001870e9f3120:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:770,772> (4 instructions at 000001870e9f3480)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[771]	NEWTABLE 	1 0 0	; 0
+	2	[771]	EXTRAARG 	0
+	3	[771]	SETFIELD 	0 0 1	; "nonLogMsgSet"
+	4	[772]	RETURN0  	
+constants (1) for 000001870e9f3480:
+	0	S	"nonLogMsgSet"
+locals (1) for 000001870e9f3480:
+	0	self	1	5
+upvalues (0) for 000001870e9f3480:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\NetWorkManager\ConnectInfo\ConnectInfo.lua:775,777> (11 instructions at 000001870e9f3ea0)
+2 params, 3 slots, 0 upvalues, 2 locals, 3 constants, 0 functions
+	1	[776]	GETFIELD 	2 0 0	; "nonLogMsgSet"
+	2	[776]	EQK      	2 1 1	; nil
+	3	[776]	JMP      	4	; to 8
+	4	[776]	GETFIELD 	2 0 0	; "nonLogMsgSet"
+	5	[776]	GETTABLE 	2 2 1
+	6	[776]	EQK      	2 2 1	; true
+	7	[776]	JMP      	1	; to 9
+	8	[776]	LFALSESKIP	2
+	9	[776]	LOADTRUE 	2
+	10	[776]	RETURN1  	2
+	11	[777]	RETURN0  	
+constants (3) for 000001870e9f3ea0:
+	0	S	"nonLogMsgSet"
+	1	N	nil
+	2	B	true
+locals (2) for 000001870e9f3ea0:
+	0	self	1	12
+	1	MsgId	1	12
+upvalues (0) for 000001870e9f3ea0:

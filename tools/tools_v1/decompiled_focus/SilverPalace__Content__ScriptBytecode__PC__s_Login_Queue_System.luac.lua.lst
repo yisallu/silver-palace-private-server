@@ -1,0 +1,1635 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:0,0> (92 instructions at 0000028cae1f62d0)
+0+ params, 4 slots, 1 upvalue, 3 locals, 46 constants, 38 functions
+	1	[1]	VARARGPREP	0
+	2	[6]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[6]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[6]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[6]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[6]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[6]	GETFIELD 	1 1 4	; "SubModuleSystemBase"
+	8	[6]	CALL     	0 2 2	; 1 in 1 out
+	9	[8]	GETTABUP 	1 0 5	; _ENV "require"
+	10	[8]	LOADK    	2 6	; "Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/QueueDefines"
+	11	[8]	CALL     	1 2 2	; 1 in 1 out
+	12	[9]	GETTABUP 	2 0 5	; _ENV "require"
+	13	[9]	LOADK    	3 7	; "Global/GlobalSystem/NetWorkManager/ConnectInfo/TypeConfig"
+	14	[9]	CALL     	2 2 2	; 1 in 1 out
+	15	[36]	CLOSURE  	3 0	; 0000028cae1f7c70
+	16	[12]	SETFIELD 	0 8 3	; "OnConstruct"
+	17	[103]	CLOSURE  	3 1	; 0000028cae1f87e0
+	18	[38]	SETFIELD 	0 9 3	; "OnUnInitialize"
+	19	[144]	CLOSURE  	3 2	; 0000028cae1f94e0
+	20	[105]	SETFIELD 	0 10 3	; "OnInitialize"
+	21	[150]	CLOSURE  	3 3	; 0000028cae1fd7c0
+	22	[146]	SETFIELD 	0 11 3	; "OnCoreTick"
+	23	[163]	CLOSURE  	3 4	; 0000028cae1fd850
+	24	[157]	SETFIELD 	0 12 3	; "TryUpdateState"
+	25	[172]	CLOSURE  	3 5	; 0000028cae1fe0f0
+	26	[167]	SETFIELD 	0 13 3	; "RestartNtfHeartbeatTimer"
+	27	[179]	CLOSURE  	3 6	; 0000028cae1fe220
+	28	[174]	SETFIELD 	0 14 3	; "StopNtfHeartbeatTimer"
+	29	[185]	CLOSURE  	3 7	; 0000028cae1fe2b0
+	30	[181]	SETFIELD 	0 15 3	; "OnNtfHeartbeatTimeout"
+	31	[197]	CLOSURE  	3 8	; 0000028cae1fe7b0
+	32	[191]	SETFIELD 	0 16 3	; "OnDisConnectedDuringQueue"
+	33	[207]	CLOSURE  	3 9	; 0000028cae1fe600
+	34	[200]	SETFIELD 	0 17 3	; "OnReconnectingDuringQueue"
+	35	[218]	CLOSURE  	3 10	; 0000028cae1fef90
+	36	[212]	SETFIELD 	0 18 3	; "OnReestablishedDuringQueue"
+	37	[228]	CLOSURE  	3 11	; 0000028cae1fecc0
+	38	[221]	SETFIELD 	0 19 3	; "OnReconnectAckDuringQueue"
+	39	[239]	CLOSURE  	3 12	; 0000028cae1fe840
+	40	[237]	SETFIELD 	0 20 3	; "GetFlowAbortSystem"
+	41	[244]	CLOSURE  	3 13	; 0000028cae1fe4e0
+	42	[242]	SETFIELD 	0 21 3	; "GetEnterGameSystem"
+	43	[263]	CLOSURE  	3 14	; 0000028cae1fe960
+	44	[247]	SETFIELD 	0 22 3	; "GetServerInfo"
+	45	[284]	CLOSURE  	3 15	; 0000028cae1fe9f0
+	46	[272]	SETFIELD 	0 23 3	; "QuitQueueReq"
+	47	[333]	CLOSURE  	3 16	; 0000028cae1feba0
+	48	[288]	SETFIELD 	0 24 3	; "OnGetLoginQueueNtf"
+	49	[350]	CLOSURE  	3 17	; 0000028cae1fe720
+	50	[343]	SETFIELD 	0 25 3	; "OnAccountLoginReceived"
+	51	[356]	CLOSURE  	3 18	; 0000028cae1ff260
+	52	[354]	SETFIELD 	0 26 3	; "RegisterDelQueueFinished"
+	53	[360]	CLOSURE  	3 19	; 0000028cae1fe570
+	54	[358]	SETFIELD 	0 27 3	; "UnregisterDelQueueFinished"
+	55	[365]	CLOSURE  	3 20	; 0000028cae1ff1d0
+	56	[363]	SETFIELD 	0 28 3	; "TerminateConnectionAndReset"
+	57	[382]	CLOSURE  	3 21	; 0000028cae1fe8d0
+	58	[380]	SETFIELD 	0 29 3	; "IsInQueue"
+	59	[389]	CLOSURE  	3 22	; 0000028cae1fef00
+	60	[387]	SETFIELD 	0 30 3	; "IsLoginFlowActive"
+	61	[394]	CLOSURE  	3 23	; 0000028cae1feb10
+	62	[392]	SETFIELD 	0 31 3	; "GetCurState"
+	63	[399]	CLOSURE  	3 24	; 0000028cae1fec30
+	64	[397]	SETFIELD 	0 32 3	; "RegisterDelEnterQueue"
+	65	[403]	CLOSURE  	3 25	; 0000028cae1fed50
+	66	[401]	SETFIELD 	0 33 3	; "UnregisterDelEnterQueue"
+	67	[408]	CLOSURE  	3 26	; 0000028cae1ff0b0
+	68	[406]	SETFIELD 	0 34 3	; "RegisterDelUpdateQueueInfo"
+	69	[412]	CLOSURE  	3 27	; 0000028cae1ff140
+	70	[410]	SETFIELD 	0 35 3	; "UnregisterDelUpdateQueueInfo"
+	71	[417]	CLOSURE  	3 28	; 0000028cae1fede0
+	72	[415]	SETFIELD 	0 36 3	; "RegisterDelQuitQueueCompleted"
+	73	[421]	CLOSURE  	3 29	; 0000028cae1ff2f0
+	74	[419]	SETFIELD 	0 37 3	; "UnregisterDelQuitQueueCompleted"
+	75	[431]	CLOSURE  	3 30	; 0000028cae1fee70
+	76	[426]	SETFIELD 	0 38 3	; "GetCurQueuePos"
+	77	[436]	CLOSURE  	3 31	; 0000028cae1ff380
+	78	[434]	SETFIELD 	0 39 3	; "GetRemainQueue"
+	79	[444]	CLOSURE  	3 32	; 0000028cae201f90
+	80	[439]	SETFIELD 	0 40 3	; "GetRemainTime"
+	81	[463]	CLOSURE  	3 33	; 0000028cae202d10
+	82	[454]	SETFIELD 	0 41 3	; "OnLoginFlowReset"
+	83	[483]	CLOSURE  	3 34	; 0000028cae201cc0
+	84	[470]	SETFIELD 	0 42 3	; "OnVersionChecked"
+	85	[495]	CLOSURE  	3 35	; 0000028cae203970
+	86	[486]	SETFIELD 	0 43 3	; "OnHeLoginOut"
+	87	[511]	CLOSURE  	3 36	; 0000028cae203340
+	88	[498]	SETFIELD 	0 44 3	; "OnUpdateServerList"
+	89	[518]	CLOSURE  	3 37	; 0000028cae201d50
+	90	[514]	SETFIELD 	0 45 3	; "OnAbortLogin"
+	91	[522]	RETURN   	0 2 1	; 1 out
+	92	[522]	RETURN   	3 1 1	; 0 out
+constants (46) for 0000028cae1f62d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleSystemBase"
+	5	S	"require"
+	6	S	"Module/MainModule_LoginV1/SM_LoginV1_LoginV1/ModuleSystem/QueueDefines"
+	7	S	"Global/GlobalSystem/NetWorkManager/ConnectInfo/TypeConfig"
+	8	S	"OnConstruct"
+	9	S	"OnUnInitialize"
+	10	S	"OnInitialize"
+	11	S	"OnCoreTick"
+	12	S	"TryUpdateState"
+	13	S	"RestartNtfHeartbeatTimer"
+	14	S	"StopNtfHeartbeatTimer"
+	15	S	"OnNtfHeartbeatTimeout"
+	16	S	"OnDisConnectedDuringQueue"
+	17	S	"OnReconnectingDuringQueue"
+	18	S	"OnReestablishedDuringQueue"
+	19	S	"OnReconnectAckDuringQueue"
+	20	S	"GetFlowAbortSystem"
+	21	S	"GetEnterGameSystem"
+	22	S	"GetServerInfo"
+	23	S	"QuitQueueReq"
+	24	S	"OnGetLoginQueueNtf"
+	25	S	"OnAccountLoginReceived"
+	26	S	"RegisterDelQueueFinished"
+	27	S	"UnregisterDelQueueFinished"
+	28	S	"TerminateConnectionAndReset"
+	29	S	"IsInQueue"
+	30	S	"IsLoginFlowActive"
+	31	S	"GetCurState"
+	32	S	"RegisterDelEnterQueue"
+	33	S	"UnregisterDelEnterQueue"
+	34	S	"RegisterDelUpdateQueueInfo"
+	35	S	"UnregisterDelUpdateQueueInfo"
+	36	S	"RegisterDelQuitQueueCompleted"
+	37	S	"UnregisterDelQuitQueueCompleted"
+	38	S	"GetCurQueuePos"
+	39	S	"GetRemainQueue"
+	40	S	"GetRemainTime"
+	41	S	"OnLoginFlowReset"
+	42	S	"OnVersionChecked"
+	43	S	"OnHeLoginOut"
+	44	S	"OnUpdateServerList"
+	45	S	"OnAbortLogin"
+locals (3) for 0000028cae1f62d0:
+	0	s_Login_Queue_System	9	93
+	1	QueueDefines	12	93
+	2	TypeConfig	15	93
+upvalues (1) for 0000028cae1f62d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:12,36> (53 instructions at 0000028cae1f7c70)
+2 params, 7 slots, 2 upvalues, 2 locals, 30 constants, 0 functions
+	1	[13]	GETTABUP 	2 0 1	; _ENV "_SP"
+	2	[13]	GETFIELD 	2 2 2	; "NetWork"
+	3	[13]	SELF     	2 2 3k	; "RegisterNetHandler"
+	4	[14]	GETTABUP 	4 0 1	; _ENV "_SP"
+	5	[14]	GETFIELD 	4 4 4	; "MsgInfo"
+	6	[14]	GETFIELD 	4 4 5	; "MsgType"
+	7	[14]	GETFIELD 	4 4 6	; "SC_LOGIN_QUEUE_NTF"
+	8	[14]	GETFIELD 	4 4 7	; "cmd"
+	9	[14]	MOVE     	5 0
+	10	[14]	GETFIELD 	6 0 8	; "OnGetLoginQueueNtf"
+	11	[13]	CALL     	2 5 2	; 4 in 1 out
+	12	[14]	SETFIELD 	0 0 2	; "LoginQueueNtfID"
+	13	[16]	GETTABUP 	2 0 1	; _ENV "_SP"
+	14	[16]	GETFIELD 	2 2 2	; "NetWork"
+	15	[16]	SELF     	2 2 3k	; "RegisterNetHandler"
+	16	[17]	GETTABUP 	4 1 10	; TypeConfig "ConnectEvent"
+	17	[17]	GETFIELD 	4 4 11	; "DisConnected"
+	18	[17]	MOVE     	5 0
+	19	[17]	GETFIELD 	6 0 12	; "OnDisConnectedDuringQueue"
+	20	[16]	CALL     	2 5 2	; 4 in 1 out
+	21	[17]	SETFIELD 	0 9 2	; "DisConnectedID"
+	22	[19]	GETTABUP 	2 0 1	; _ENV "_SP"
+	23	[19]	GETFIELD 	2 2 2	; "NetWork"
+	24	[19]	SELF     	2 2 3k	; "RegisterNetHandler"
+	25	[20]	GETTABUP 	4 1 10	; TypeConfig "ConnectEvent"
+	26	[20]	GETFIELD 	4 4 14	; "Reconnecting"
+	27	[20]	MOVE     	5 0
+	28	[20]	GETFIELD 	6 0 15	; "OnReconnectingDuringQueue"
+	29	[19]	CALL     	2 5 2	; 4 in 1 out
+	30	[20]	SETFIELD 	0 13 2	; "ReconnectingID"
+	31	[21]	GETTABUP 	2 0 1	; _ENV "_SP"
+	32	[21]	GETFIELD 	2 2 2	; "NetWork"
+	33	[21]	SELF     	2 2 3k	; "RegisterNetHandler"
+	34	[22]	GETTABUP 	4 1 10	; TypeConfig "ConnectEvent"
+	35	[22]	GETFIELD 	4 4 17	; "OnEstablish"
+	36	[22]	MOVE     	5 0
+	37	[22]	GETFIELD 	6 0 18	; "OnReestablishedDuringQueue"
+	38	[21]	CALL     	2 5 2	; 4 in 1 out
+	39	[22]	SETFIELD 	0 16 2	; "OnEstablishID"
+	40	[23]	GETTABUP 	2 0 1	; _ENV "_SP"
+	41	[23]	GETFIELD 	2 2 2	; "NetWork"
+	42	[23]	SELF     	2 2 3k	; "RegisterNetHandler"
+	43	[24]	GETTABUP 	4 1 10	; TypeConfig "ConnectEvent"
+	44	[24]	GETFIELD 	4 4 20	; "ReconnectAck"
+	45	[24]	MOVE     	5 0
+	46	[24]	GETFIELD 	6 0 21	; "OnReconnectAckDuringQueue"
+	47	[23]	CALL     	2 5 2	; 4 in 1 out
+	48	[24]	SETFIELD 	0 19 2	; "ReconnectAckID"
+	49	[27]	SETFIELD 	0 22 23k	; "NtfHeartbeat_Timer" nil
+	50	[29]	SETFIELD 	0 24 25k	; "bWaitingReconnect" false
+	51	[33]	SETFIELD 	0 26 27k	; "CurrentQueueIndex" -1
+	52	[35]	SETFIELD 	0 28 29k	; "RemainTime" 0
+	53	[36]	RETURN0  	
+constants (30) for 0000028cae1f7c70:
+	0	S	"LoginQueueNtfID"
+	1	S	"_SP"
+	2	S	"NetWork"
+	3	S	"RegisterNetHandler"
+	4	S	"MsgInfo"
+	5	S	"MsgType"
+	6	S	"SC_LOGIN_QUEUE_NTF"
+	7	S	"cmd"
+	8	S	"OnGetLoginQueueNtf"
+	9	S	"DisConnectedID"
+	10	S	"ConnectEvent"
+	11	S	"DisConnected"
+	12	S	"OnDisConnectedDuringQueue"
+	13	S	"ReconnectingID"
+	14	S	"Reconnecting"
+	15	S	"OnReconnectingDuringQueue"
+	16	S	"OnEstablishID"
+	17	S	"OnEstablish"
+	18	S	"OnReestablishedDuringQueue"
+	19	S	"ReconnectAckID"
+	20	S	"ReconnectAck"
+	21	S	"OnReconnectAckDuringQueue"
+	22	S	"NtfHeartbeat_Timer"
+	23	N	nil
+	24	S	"bWaitingReconnect"
+	25	B	false
+	26	S	"CurrentQueueIndex"
+	27	I	-1
+	28	S	"RemainTime"
+	29	I	0
+locals (2) for 0000028cae1f7c70:
+	0	self	1	54
+	1	WaitingList	1	54
+upvalues (2) for 0000028cae1f7c70:
+	0	_ENV	0	0
+	1	TypeConfig	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:38,103> (108 instructions at 0000028cae1f87e0)
+1 param, 5 slots, 1 upvalue, 2 locals, 33 constants, 0 functions
+	1	[40]	GETFIELD 	1 0 0	; "LoginQueueNtfID"
+	2	[40]	EQK      	1 1 1	; nil
+	3	[40]	JMP      	6	; to 10
+	4	[41]	GETTABUP 	1 0 2	; _ENV "_SP"
+	5	[41]	GETFIELD 	1 1 3	; "NetWork"
+	6	[41]	SELF     	1 1 4k	; "UnRegisterNetHandler"
+	7	[41]	GETFIELD 	3 0 0	; "LoginQueueNtfID"
+	8	[41]	CALL     	1 3 1	; 2 in 0 out
+	9	[42]	SETFIELD 	0 0 1k	; "LoginQueueNtfID" nil
+	10	[46]	GETFIELD 	1 0 5	; "DisConnectedID"
+	11	[46]	EQK      	1 1 1	; nil
+	12	[46]	JMP      	6	; to 19
+	13	[47]	GETTABUP 	1 0 2	; _ENV "_SP"
+	14	[47]	GETFIELD 	1 1 3	; "NetWork"
+	15	[47]	SELF     	1 1 4k	; "UnRegisterNetHandler"
+	16	[47]	GETFIELD 	3 0 5	; "DisConnectedID"
+	17	[47]	CALL     	1 3 1	; 2 in 0 out
+	18	[48]	SETFIELD 	0 5 1k	; "DisConnectedID" nil
+	19	[52]	GETFIELD 	1 0 6	; "ReconnectingID"
+	20	[52]	EQK      	1 1 1	; nil
+	21	[52]	JMP      	6	; to 28
+	22	[53]	GETTABUP 	1 0 2	; _ENV "_SP"
+	23	[53]	GETFIELD 	1 1 3	; "NetWork"
+	24	[53]	SELF     	1 1 4k	; "UnRegisterNetHandler"
+	25	[53]	GETFIELD 	3 0 6	; "ReconnectingID"
+	26	[53]	CALL     	1 3 1	; 2 in 0 out
+	27	[54]	SETFIELD 	0 6 1k	; "ReconnectingID" nil
+	28	[56]	GETFIELD 	1 0 7	; "OnEstablishID"
+	29	[56]	EQK      	1 1 1	; nil
+	30	[56]	JMP      	6	; to 37
+	31	[57]	GETTABUP 	1 0 2	; _ENV "_SP"
+	32	[57]	GETFIELD 	1 1 3	; "NetWork"
+	33	[57]	SELF     	1 1 4k	; "UnRegisterNetHandler"
+	34	[57]	GETFIELD 	3 0 7	; "OnEstablishID"
+	35	[57]	CALL     	1 3 1	; 2 in 0 out
+	36	[58]	SETFIELD 	0 7 1k	; "OnEstablishID" nil
+	37	[60]	GETFIELD 	1 0 8	; "ReconnectAckID"
+	38	[60]	EQK      	1 1 1	; nil
+	39	[60]	JMP      	6	; to 46
+	40	[61]	GETTABUP 	1 0 2	; _ENV "_SP"
+	41	[61]	GETFIELD 	1 1 3	; "NetWork"
+	42	[61]	SELF     	1 1 4k	; "UnRegisterNetHandler"
+	43	[61]	GETFIELD 	3 0 8	; "ReconnectAckID"
+	44	[61]	CALL     	1 3 1	; 2 in 0 out
+	45	[62]	SETFIELD 	0 8 1k	; "ReconnectAckID" nil
+	46	[65]	SELF     	1 0 9k	; "StopNtfHeartbeatTimer"
+	47	[65]	CALL     	1 2 1	; 1 in 0 out
+	48	[68]	GETFIELD 	1 0 10	; "VersionCheckedID"
+	49	[68]	EQK      	1 1 1	; nil
+	50	[68]	JMP      	7	; to 58
+	51	[69]	GETTABUP 	1 0 2	; _ENV "_SP"
+	52	[69]	GETFIELD 	1 1 11	; "VersionUpdateManager"
+	53	[69]	GETFIELD 	1 1 12	; "VersionQuery"
+	54	[69]	SELF     	1 1 13k	; "UnregisterDelVersionChecked"
+	55	[69]	GETFIELD 	3 0 10	; "VersionCheckedID"
+	56	[69]	CALL     	1 3 1	; 2 in 0 out
+	57	[70]	SETFIELD 	0 10 1k	; "VersionCheckedID" nil
+	58	[74]	GETFIELD 	1 0 14	; "ResetHandlerID"
+	59	[74]	EQK      	1 1 1	; nil
+	60	[74]	JMP      	6	; to 67
+	61	[75]	SELF     	1 0 15k	; "GetFlowAbortSystem"
+	62	[75]	CALL     	1 2 2	; 1 in 1 out
+	63	[75]	SELF     	1 1 16k	; "UnregisterResetHandler"
+	64	[75]	GETFIELD 	3 0 14	; "ResetHandlerID"
+	65	[75]	CALL     	1 3 1	; 2 in 0 out
+	66	[76]	SETFIELD 	0 14 1k	; "ResetHandlerID" nil
+	67	[80]	GETTABUP 	1 0 2	; _ENV "_SP"
+	68	[80]	GETFIELD 	1 1 17	; "GEnv"
+	69	[80]	GETFIELD 	1 1 18	; "AuthRequired"
+	70	[80]	TEST     	1 0
+	71	[80]	JMP      	11	; to 83
+	72	[81]	GETFIELD 	1 0 19	; "OnHeLoginOutHandle"
+	73	[81]	TEST     	1 0
+	74	[81]	JMP      	7	; to 82
+	75	[82]	GETTABUP 	1 0 2	; _ENV "_SP"
+	76	[82]	GETFIELD 	1 1 11	; "VersionUpdateManager"
+	77	[82]	GETFIELD 	1 1 20	; "Authentic"
+	78	[82]	GETFIELD 	1 1 21	; "OnHeLogoutDelegate"
+	79	[82]	SELF     	1 1 22k	; "UnRegister"
+	80	[82]	GETFIELD 	3 0 19	; "OnHeLoginOutHandle"
+	81	[82]	CALL     	1 3 1	; 2 in 0 out
+	82	[84]	SETFIELD 	0 19 1k	; "OnHeLoginOutHandle" nil
+	83	[87]	GETTABUP 	1 0 2	; _ENV "_SP"
+	84	[87]	GETFIELD 	1 1 23	; "ModuleManager"
+	85	[87]	GETFIELD 	1 1 24	; "CurrentModule"
+	86	[87]	GETFIELD 	1 1 25	; "SubModules"
+	87	[87]	GETFIELD 	1 1 26	; "LoginV1"
+	88	[87]	GETFIELD 	1 1 27	; "SubSystems"
+	89	[87]	GETFIELD 	1 1 28	; "SystemV1"
+	90	[89]	GETFIELD 	2 0 29	; "serverInfoUpdateCbId"
+	91	[89]	TEST     	2 0
+	92	[89]	JMP      	6	; to 99
+	93	[90]	TEST     	1 0
+	94	[90]	JMP      	4	; to 99
+	95	[91]	SELF     	2 1 30k	; "UnregisterDelServerInfoReceived"
+	96	[91]	GETFIELD 	4 0 29	; "serverInfoUpdateCbId"
+	97	[91]	CALL     	2 3 1	; 2 in 0 out
+	98	[92]	SETFIELD 	0 29 1k	; "serverInfoUpdateCbId" nil
+	99	[97]	GETFIELD 	2 0 31	; "abortLoginId"
+	100	[97]	TEST     	2 0
+	101	[97]	JMP      	6	; to 108
+	102	[98]	TEST     	1 0
+	103	[98]	JMP      	4	; to 108
+	104	[99]	SELF     	2 1 32k	; "UnregisterDelAbortLogin"
+	105	[99]	GETFIELD 	4 0 31	; "abortLoginId"
+	106	[99]	CALL     	2 3 1	; 2 in 0 out
+	107	[100]	SETFIELD 	0 31 1k	; "abortLoginId" nil
+	108	[103]	RETURN0  	
+constants (33) for 0000028cae1f87e0:
+	0	S	"LoginQueueNtfID"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"NetWork"
+	4	S	"UnRegisterNetHandler"
+	5	S	"DisConnectedID"
+	6	S	"ReconnectingID"
+	7	S	"OnEstablishID"
+	8	S	"ReconnectAckID"
+	9	S	"StopNtfHeartbeatTimer"
+	10	S	"VersionCheckedID"
+	11	S	"VersionUpdateManager"
+	12	S	"VersionQuery"
+	13	S	"UnregisterDelVersionChecked"
+	14	S	"ResetHandlerID"
+	15	S	"GetFlowAbortSystem"
+	16	S	"UnregisterResetHandler"
+	17	S	"GEnv"
+	18	S	"AuthRequired"
+	19	S	"OnHeLoginOutHandle"
+	20	S	"Authentic"
+	21	S	"OnHeLogoutDelegate"
+	22	S	"UnRegister"
+	23	S	"ModuleManager"
+	24	S	"CurrentModule"
+	25	S	"SubModules"
+	26	S	"LoginV1"
+	27	S	"SubSystems"
+	28	S	"SystemV1"
+	29	S	"serverInfoUpdateCbId"
+	30	S	"UnregisterDelServerInfoReceived"
+	31	S	"abortLoginId"
+	32	S	"UnregisterDelAbortLogin"
+locals (2) for 0000028cae1f87e0:
+	0	self	1	109
+	1	SysLoginV1	90	109
+upvalues (1) for 0000028cae1f87e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:105,144> (77 instructions at 0000028cae1f94e0)
+2 params, 7 slots, 2 upvalues, 3 locals, 40 constants, 0 functions
+	1	[106]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[106]	GETFIELD 	2 2 1	; "Logger"
+	3	[106]	GETFIELD 	2 2 2	; "Log"
+	4	[106]	LOADK    	3 3	; "[LoginProcedure] s_Login_Queue_System:OnInitialize"
+	5	[106]	CALL     	2 2 1	; 1 in 0 out
+	6	[108]	GETTABUP 	2 1 4	; QueueDefines "State"
+	7	[108]	GETFIELD 	2 2 5	; "Default"
+	8	[108]	SETFIELD 	0 4 2	; "State"
+	9	[113]	GETTABUP 	2 0 0	; _ENV "_SP"
+	10	[113]	GETFIELD 	2 2 6	; "VersionUpdateManager"
+	11	[113]	GETFIELD 	2 2 7	; "VersionQuery"
+	12	[113]	SELF     	2 2 8k	; "Reset"
+	13	[113]	CALL     	2 2 1	; 1 in 0 out
+	14	[118]	GETTABUP 	2 0 0	; _ENV "_SP"
+	15	[118]	GETFIELD 	2 2 10	; "DeclarationUtil"
+	16	[118]	GETFIELD 	2 2 11	; "LuaMultiCastDelegate"
+	17	[118]	CALL     	2 1 2	; 0 in 1 out
+	18	[118]	SETFIELD 	0 9 2	; "DelEnterQueue"
+	19	[121]	GETTABUP 	2 0 0	; _ENV "_SP"
+	20	[121]	GETFIELD 	2 2 10	; "DeclarationUtil"
+	21	[121]	GETFIELD 	2 2 11	; "LuaMultiCastDelegate"
+	22	[121]	CALL     	2 1 2	; 0 in 1 out
+	23	[121]	SETFIELD 	0 12 2	; "DelUpdateQueueInfo"
+	24	[124]	GETTABUP 	2 0 0	; _ENV "_SP"
+	25	[124]	GETFIELD 	2 2 10	; "DeclarationUtil"
+	26	[124]	GETFIELD 	2 2 11	; "LuaMultiCastDelegate"
+	27	[124]	CALL     	2 1 2	; 0 in 1 out
+	28	[124]	SETFIELD 	0 13 2	; "DelQuitQueueCompleted"
+	29	[127]	GETTABUP 	2 0 0	; _ENV "_SP"
+	30	[127]	GETFIELD 	2 2 14	; "GEnv"
+	31	[127]	GETFIELD 	2 2 15	; "AuthRequired"
+	32	[127]	TEST     	2 0
+	33	[127]	JMP      	9	; to 43
+	34	[128]	GETTABUP 	2 0 0	; _ENV "_SP"
+	35	[128]	GETFIELD 	2 2 6	; "VersionUpdateManager"
+	36	[128]	GETFIELD 	2 2 17	; "Authentic"
+	37	[128]	GETFIELD 	2 2 18	; "OnHeLogoutDelegate"
+	38	[128]	SELF     	2 2 19k	; "Register"
+	39	[128]	MOVE     	4 0
+	40	[128]	GETFIELD 	5 0 20	; "OnHeLoginOut"
+	41	[128]	CALL     	2 4 2	; 3 in 1 out
+	42	[128]	SETFIELD 	0 16 2	; "OnHeLoginOutHandle"
+	43	[131]	GETTABUP 	2 0 0	; _ENV "_SP"
+	44	[131]	GETFIELD 	2 2 21	; "ModuleManager"
+	45	[131]	GETFIELD 	2 2 22	; "CurrentModule"
+	46	[131]	GETFIELD 	2 2 23	; "SubModules"
+	47	[131]	GETFIELD 	2 2 24	; "LoginV1"
+	48	[131]	GETFIELD 	2 2 25	; "SubSystems"
+	49	[131]	GETFIELD 	2 2 26	; "SystemV1"
+	50	[132]	TEST     	2 0
+	51	[132]	JMP      	10	; to 62
+	52	[134]	SELF     	3 2 28k	; "RegisterDelServerInfoReceived"
+	53	[134]	MOVE     	5 0
+	54	[134]	GETFIELD 	6 0 29	; "OnUpdateServerList"
+	55	[134]	CALL     	3 4 2	; 3 in 1 out
+	56	[134]	SETFIELD 	0 27 3	; "serverInfoUpdateCbId"
+	57	[136]	SELF     	3 2 31k	; "RegisterDelAbortLogin"
+	58	[136]	MOVE     	5 0
+	59	[136]	GETFIELD 	6 0 32	; "OnAbortLogin"
+	60	[136]	CALL     	3 4 2	; 3 in 1 out
+	61	[136]	SETFIELD 	0 30 3	; "abortLoginId"
+	62	[140]	GETTABUP 	3 0 0	; _ENV "_SP"
+	63	[140]	GETFIELD 	3 3 6	; "VersionUpdateManager"
+	64	[140]	GETFIELD 	3 3 7	; "VersionQuery"
+	65	[140]	SELF     	3 3 34k	; "RegisterDelVersionChecked"
+	66	[140]	MOVE     	5 0
+	67	[140]	GETFIELD 	6 0 35	; "OnVersionChecked"
+	68	[140]	CALL     	3 4 2	; 3 in 1 out
+	69	[140]	SETFIELD 	0 33 3	; "VersionCheckedID"
+	70	[143]	SELF     	3 0 37k	; "GetFlowAbortSystem"
+	71	[143]	CALL     	3 2 2	; 1 in 1 out
+	72	[143]	SELF     	3 3 38k	; "RegisterResetHandler"
+	73	[143]	MOVE     	5 0
+	74	[143]	GETFIELD 	6 0 39	; "OnLoginFlowReset"
+	75	[143]	CALL     	3 4 2	; 3 in 1 out
+	76	[143]	SETFIELD 	0 36 3	; "ResetHandlerID"
+	77	[144]	RETURN0  	
+constants (40) for 0000028cae1f94e0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] s_Login_Queue_System:OnInitialize"
+	4	S	"State"
+	5	S	"Default"
+	6	S	"VersionUpdateManager"
+	7	S	"VersionQuery"
+	8	S	"Reset"
+	9	S	"DelEnterQueue"
+	10	S	"DeclarationUtil"
+	11	S	"LuaMultiCastDelegate"
+	12	S	"DelUpdateQueueInfo"
+	13	S	"DelQuitQueueCompleted"
+	14	S	"GEnv"
+	15	S	"AuthRequired"
+	16	S	"OnHeLoginOutHandle"
+	17	S	"Authentic"
+	18	S	"OnHeLogoutDelegate"
+	19	S	"Register"
+	20	S	"OnHeLoginOut"
+	21	S	"ModuleManager"
+	22	S	"CurrentModule"
+	23	S	"SubModules"
+	24	S	"LoginV1"
+	25	S	"SubSystems"
+	26	S	"SystemV1"
+	27	S	"serverInfoUpdateCbId"
+	28	S	"RegisterDelServerInfoReceived"
+	29	S	"OnUpdateServerList"
+	30	S	"abortLoginId"
+	31	S	"RegisterDelAbortLogin"
+	32	S	"OnAbortLogin"
+	33	S	"VersionCheckedID"
+	34	S	"RegisterDelVersionChecked"
+	35	S	"OnVersionChecked"
+	36	S	"ResetHandlerID"
+	37	S	"GetFlowAbortSystem"
+	38	S	"RegisterResetHandler"
+	39	S	"OnLoginFlowReset"
+locals (3) for 0000028cae1f94e0:
+	0	self	1	78
+	1	WaitingList	1	78
+	2	SysLoginV1	50	78
+upvalues (2) for 0000028cae1f94e0:
+	0	_ENV	0	0
+	1	QueueDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:146,150> (8 instructions at 0000028cae1fd7c0)
+2 params, 5 slots, 0 upvalues, 2 locals, 3 constants, 0 functions
+	1	[147]	GETFIELD 	2 0 0	; "NtfHeartbeat_Timer"
+	2	[147]	EQK      	2 1 1	; nil
+	3	[147]	JMP      	4	; to 8
+	4	[148]	GETFIELD 	2 0 0	; "NtfHeartbeat_Timer"
+	5	[148]	SELF     	2 2 2k	; "TickEvent"
+	6	[148]	MOVE     	4 1
+	7	[148]	CALL     	2 3 1	; 2 in 0 out
+	8	[150]	RETURN0  	
+constants (3) for 0000028cae1fd7c0:
+	0	S	"NtfHeartbeat_Timer"
+	1	N	nil
+	2	S	"TickEvent"
+locals (2) for 0000028cae1fd7c0:
+	0	self	1	9
+	1	DeltaTime	1	9
+upvalues (0) for 0000028cae1fd7c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:157,163> (8 instructions at 0000028cae1fd850)
+2 params, 4 slots, 1 upvalue, 2 locals, 2 constants, 0 functions
+	1	[159]	GETFIELD 	2 0 0	; "State"
+	2	[159]	GETTABUP 	3 0 0	; QueueDefines "State"
+	3	[159]	GETFIELD 	3 3 1	; "QueueFinished"
+	4	[159]	EQ       	2 3 0
+	5	[159]	JMP      	1	; to 7
+	6	[160]	RETURN0  	
+	7	[162]	SETFIELD 	0 0 1	; "State"
+	8	[163]	RETURN0  	
+constants (2) for 0000028cae1fd850:
+	0	S	"State"
+	1	S	"QueueFinished"
+locals (2) for 0000028cae1fd850:
+	0	self	1	9
+	1	newState	1	9
+upvalues (1) for 0000028cae1fd850:
+	0	QueueDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:167,172> (18 instructions at 0000028cae1fe0f0)
+1 param, 5 slots, 2 upvalues, 1 local, 9 constants, 0 functions
+	1	[168]	SELF     	1 0 0k	; "StopNtfHeartbeatTimer"
+	2	[168]	CALL     	1 2 1	; 1 in 0 out
+	3	[169]	GETTABUP 	1 0 2	; _ENV "_SP"
+	4	[169]	GETFIELD 	1 1 3	; "DeclarationUtil"
+	5	[169]	GETFIELD 	1 1 4	; "LuaTimerEvent"
+	6	[169]	CALL     	1 1 2	; 0 in 1 out
+	7	[169]	SETFIELD 	0 1 1	; "NtfHeartbeat_Timer"
+	8	[170]	GETFIELD 	1 0 1	; "NtfHeartbeat_Timer"
+	9	[170]	SELF     	1 1 5k	; "Bind"
+	10	[170]	MOVE     	3 0
+	11	[170]	GETFIELD 	4 0 6	; "OnNtfHeartbeatTimeout"
+	12	[170]	CALL     	1 4 1	; 3 in 0 out
+	13	[171]	GETFIELD 	1 0 1	; "NtfHeartbeat_Timer"
+	14	[171]	SELF     	1 1 7k	; "Start"
+	15	[171]	LOADFALSE	3
+	16	[171]	GETTABUP 	4 1 8	; QueueDefines "NtfHeartbeatTimeoutSec"
+	17	[171]	CALL     	1 4 1	; 3 in 0 out
+	18	[172]	RETURN0  	
+constants (9) for 0000028cae1fe0f0:
+	0	S	"StopNtfHeartbeatTimer"
+	1	S	"NtfHeartbeat_Timer"
+	2	S	"_SP"
+	3	S	"DeclarationUtil"
+	4	S	"LuaTimerEvent"
+	5	S	"Bind"
+	6	S	"OnNtfHeartbeatTimeout"
+	7	S	"Start"
+	8	S	"NtfHeartbeatTimeoutSec"
+locals (1) for 0000028cae1fe0f0:
+	0	self	1	19
+upvalues (2) for 0000028cae1fe0f0:
+	0	_ENV	0	0
+	1	QueueDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:174,179> (8 instructions at 0000028cae1fe220)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[175]	GETFIELD 	1 0 0	; "NtfHeartbeat_Timer"
+	2	[175]	EQK      	1 1 1	; nil
+	3	[175]	JMP      	4	; to 8
+	4	[176]	GETFIELD 	1 0 0	; "NtfHeartbeat_Timer"
+	5	[176]	SELF     	1 1 2k	; "UnBind"
+	6	[176]	CALL     	1 2 1	; 1 in 0 out
+	7	[177]	SETFIELD 	0 0 1k	; "NtfHeartbeat_Timer" nil
+	8	[179]	RETURN0  	
+constants (3) for 0000028cae1fe220:
+	0	S	"NtfHeartbeat_Timer"
+	1	N	nil
+	2	S	"UnBind"
+locals (1) for 0000028cae1fe220:
+	0	self	1	9
+upvalues (0) for 0000028cae1fe220:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:181,185> (17 instructions at 0000028cae1fe2b0)
+1 param, 6 slots, 2 upvalues, 1 local, 11 constants, 0 functions
+	1	[182]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[182]	GETFIELD 	1 1 1	; "Logger"
+	3	[182]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[182]	GETTABUP 	2 0 3	; _ENV "string"
+	5	[182]	GETFIELD 	2 2 4	; "format"
+	6	[182]	LOADK    	3 5	; "[LoginProcedure] s_Login_Queue_System:OnNtfHeartbeatTimeout - no NTF for %ss, treating as disconnect"
+	7	[183]	GETTABUP 	4 0 6	; _ENV "tostring"
+	8	[183]	GETTABUP 	5 1 7	; QueueDefines "NtfHeartbeatTimeoutSec"
+	9	[183]	CALL     	4 2 0	; 1 in all out
+	10	[182]	CALL     	2 0 0	; all in all out
+	11	[182]	CALL     	1 0 1	; all in 0 out
+	12	[184]	SELF     	1 0 8k	; "GetFlowAbortSystem"
+	13	[184]	CALL     	1 2 2	; 1 in 1 out
+	14	[184]	SELF     	1 1 9k	; "Terminate"
+	15	[184]	LOADK    	3 10	; 1010000120
+	16	[184]	CALL     	1 3 1	; 2 in 0 out
+	17	[185]	RETURN0  	
+constants (11) for 0000028cae1fe2b0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"string"
+	4	S	"format"
+	5	S	"[LoginProcedure] s_Login_Queue_System:OnNtfHeartbeatTimeout - no NTF for %ss, treating as disconnect"
+	6	S	"tostring"
+	7	S	"NtfHeartbeatTimeoutSec"
+	8	S	"GetFlowAbortSystem"
+	9	S	"Terminate"
+	10	I	1010000120
+locals (1) for 0000028cae1fe2b0:
+	0	self	1	18
+upvalues (2) for 0000028cae1fe2b0:
+	0	_ENV	0	0
+	1	QueueDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:191,197> (22 instructions at 0000028cae1fe7b0)
+2 params, 6 slots, 2 upvalues, 2 locals, 10 constants, 0 functions
+	1	[192]	GETFIELD 	2 0 0	; "State"
+	2	[192]	GETTABUP 	3 0 0	; QueueDefines "State"
+	3	[192]	GETFIELD 	3 3 1	; "Default"
+	4	[192]	EQ       	2 3 0
+	5	[192]	JMP      	1	; to 7
+	6	[193]	RETURN0  	
+	7	[195]	GETTABUP 	2 1 2	; _ENV "_SP"
+	8	[195]	GETFIELD 	2 2 3	; "Logger"
+	9	[195]	GETFIELD 	2 2 4	; "LogWarn"
+	10	[195]	LOADK    	3 5	; "[LoginProcedure] s_Login_Queue_System:OnDisConnectedDuringQueue state="
+	11	[195]	GETTABUP 	4 1 6	; _ENV "tostring"
+	12	[195]	GETFIELD 	5 0 0	; "State"
+	13	[195]	CALL     	4 2 2	; 1 in 1 out
+	14	[195]	CONCAT   	3 2
+	15	[195]	CALL     	2 2 1	; 1 in 0 out
+	16	[196]	SELF     	2 0 7k	; "GetFlowAbortSystem"
+	17	[196]	CALL     	2 2 2	; 1 in 1 out
+	18	[196]	SELF     	2 2 8k	; "Terminate"
+	19	[196]	LOADK    	4 9	; 1010000120
+	20	[196]	MOVE     	5 1
+	21	[196]	CALL     	2 4 1	; 3 in 0 out
+	22	[197]	RETURN0  	
+constants (10) for 0000028cae1fe7b0:
+	0	S	"State"
+	1	S	"Default"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[LoginProcedure] s_Login_Queue_System:OnDisConnectedDuringQueue state="
+	6	S	"tostring"
+	7	S	"GetFlowAbortSystem"
+	8	S	"Terminate"
+	9	I	1010000120
+locals (2) for 0000028cae1fe7b0:
+	0	self	1	23
+	1	info	1	23
+upvalues (2) for 0000028cae1fe7b0:
+	0	QueueDefines	1	1
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:200,207> (19 instructions at 0000028cae1fe600)
+2 params, 6 slots, 2 upvalues, 2 locals, 10 constants, 0 functions
+	1	[201]	GETFIELD 	2 0 0	; "State"
+	2	[201]	GETTABUP 	3 0 0	; QueueDefines "State"
+	3	[201]	GETFIELD 	3 3 1	; "Default"
+	4	[201]	EQ       	2 3 0
+	5	[201]	JMP      	1	; to 7
+	6	[202]	RETURN0  	
+	7	[204]	GETTABUP 	2 1 2	; _ENV "_SP"
+	8	[204]	GETFIELD 	2 2 3	; "Logger"
+	9	[204]	GETFIELD 	2 2 4	; "LogWarn"
+	10	[204]	LOADK    	3 5	; "[LoginProcedure] s_Login_Queue_System:OnReconnectingDuringQueue state="
+	11	[204]	GETTABUP 	4 1 6	; _ENV "tostring"
+	12	[204]	GETFIELD 	5 0 0	; "State"
+	13	[204]	CALL     	4 2 2	; 1 in 1 out
+	14	[204]	CONCAT   	3 2
+	15	[204]	CALL     	2 2 1	; 1 in 0 out
+	16	[205]	SETFIELD 	0 7 8k	; "bWaitingReconnect" true
+	17	[206]	SELF     	2 0 9k	; "StopNtfHeartbeatTimer"
+	18	[206]	CALL     	2 2 1	; 1 in 0 out
+	19	[207]	RETURN0  	
+constants (10) for 0000028cae1fe600:
+	0	S	"State"
+	1	S	"Default"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[LoginProcedure] s_Login_Queue_System:OnReconnectingDuringQueue state="
+	6	S	"tostring"
+	7	S	"bWaitingReconnect"
+	8	B	true
+	9	S	"StopNtfHeartbeatTimer"
+locals (2) for 0000028cae1fe600:
+	0	self	1	20
+	1	info	1	20
+upvalues (2) for 0000028cae1fe600:
+	0	QueueDefines	1	1
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:212,218> (11 instructions at 0000028cae1fef90)
+2 params, 4 slots, 1 upvalue, 2 locals, 6 constants, 0 functions
+	1	[213]	GETFIELD 	2 0 0	; "bWaitingReconnect"
+	2	[213]	TEST     	2 1
+	3	[213]	JMP      	1	; to 5
+	4	[214]	RETURN0  	
+	5	[216]	GETTABUP 	2 0 1	; _ENV "_SP"
+	6	[216]	GETFIELD 	2 2 2	; "Logger"
+	7	[216]	GETFIELD 	2 2 3	; "Log"
+	8	[216]	LOADK    	3 4	; "[LoginProcedure] s_Login_Queue_System:OnReestablishedDuringQueue reconnect succeeded"
+	9	[216]	CALL     	2 2 1	; 1 in 0 out
+	10	[217]	SETFIELD 	0 0 5k	; "bWaitingReconnect" false
+	11	[218]	RETURN0  	
+constants (6) for 0000028cae1fef90:
+	0	S	"bWaitingReconnect"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"[LoginProcedure] s_Login_Queue_System:OnReestablishedDuringQueue reconnect succeeded"
+	5	B	false
+locals (2) for 0000028cae1fef90:
+	0	self	1	12
+	1	info	1	12
+upvalues (1) for 0000028cae1fef90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:221,228> (23 instructions at 0000028cae1fecc0)
+2 params, 6 slots, 2 upvalues, 2 locals, 12 constants, 0 functions
+	1	[222]	GETFIELD 	2 0 0	; "State"
+	2	[222]	GETTABUP 	3 0 0	; QueueDefines "State"
+	3	[222]	GETFIELD 	3 3 1	; "Default"
+	4	[222]	EQ       	2 3 0
+	5	[222]	JMP      	1	; to 7
+	6	[223]	RETURN0  	
+	7	[225]	GETTABUP 	2 1 2	; _ENV "_SP"
+	8	[225]	GETFIELD 	2 2 3	; "Logger"
+	9	[225]	GETFIELD 	2 2 4	; "LogWarn"
+	10	[225]	LOADK    	3 5	; "[LoginProcedure] s_Login_Queue_System:OnReconnectAckDuringQueue reconnect exhausted, state="
+	11	[225]	GETTABUP 	4 1 6	; _ENV "tostring"
+	12	[225]	GETFIELD 	5 0 0	; "State"
+	13	[225]	CALL     	4 2 2	; 1 in 1 out
+	14	[225]	CONCAT   	3 2
+	15	[225]	CALL     	2 2 1	; 1 in 0 out
+	16	[226]	SETFIELD 	0 7 8k	; "bWaitingReconnect" false
+	17	[227]	SELF     	2 0 9k	; "GetFlowAbortSystem"
+	18	[227]	CALL     	2 2 2	; 1 in 1 out
+	19	[227]	SELF     	2 2 10k	; "Terminate"
+	20	[227]	LOADK    	4 11	; 1010000120
+	21	[227]	MOVE     	5 1
+	22	[227]	CALL     	2 4 1	; 3 in 0 out
+	23	[228]	RETURN0  	
+constants (12) for 0000028cae1fecc0:
+	0	S	"State"
+	1	S	"Default"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[LoginProcedure] s_Login_Queue_System:OnReconnectAckDuringQueue reconnect exhausted, state="
+	6	S	"tostring"
+	7	S	"bWaitingReconnect"
+	8	B	false
+	9	S	"GetFlowAbortSystem"
+	10	S	"Terminate"
+	11	I	1010000120
+locals (2) for 0000028cae1fecc0:
+	0	self	1	24
+	1	info	1	24
+upvalues (2) for 0000028cae1fecc0:
+	0	QueueDefines	1	1
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:237,239> (5 instructions at 0000028cae1fe840)
+1 param, 4 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[238]	SELF     	1 0 0k	; "GetSubModuleOtherSystem"
+	2	[238]	LOADK    	3 1	; "FlowAbortSystem"
+	3	[238]	TAILCALL 	1 3 0	; 2 in
+	4	[238]	RETURN   	1 0 0	; all out
+	5	[239]	RETURN0  	
+constants (2) for 0000028cae1fe840:
+	0	S	"GetSubModuleOtherSystem"
+	1	S	"FlowAbortSystem"
+locals (1) for 0000028cae1fe840:
+	0	self	1	6
+upvalues (0) for 0000028cae1fe840:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:242,244> (5 instructions at 0000028cae1fe4e0)
+1 param, 4 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[243]	SELF     	1 0 0k	; "GetSubModuleOtherSystem"
+	2	[243]	LOADK    	3 1	; "EnterGameSystem"
+	3	[243]	TAILCALL 	1 3 0	; 2 in
+	4	[243]	RETURN   	1 0 0	; all out
+	5	[244]	RETURN0  	
+constants (2) for 0000028cae1fe4e0:
+	0	S	"GetSubModuleOtherSystem"
+	1	S	"EnterGameSystem"
+locals (1) for 0000028cae1fe4e0:
+	0	self	1	6
+upvalues (0) for 0000028cae1fe4e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:247,263> (11 instructions at 0000028cae1fe960)
+1 param, 4 slots, 1 upvalue, 3 locals, 8 constants, 0 functions
+	1	[248]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[248]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[248]	GETFIELD 	1 1 2	; "CurrentModule"
+	4	[248]	GETFIELD 	1 1 3	; "SubModules"
+	5	[248]	GETFIELD 	1 1 4	; "LoginV1"
+	6	[248]	GETFIELD 	1 1 5	; "SubSystems"
+	7	[248]	GETFIELD 	1 1 6	; "SystemV1"
+	8	[249]	SELF     	2 1 7k	; "GetSelectServerInfo"
+	9	[249]	CALL     	2 2 2	; 1 in 1 out
+	10	[262]	RETURN1  	2
+	11	[263]	RETURN0  	
+constants (8) for 0000028cae1fe960:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	S	"SubModules"
+	4	S	"LoginV1"
+	5	S	"SubSystems"
+	6	S	"SystemV1"
+	7	S	"GetSelectServerInfo"
+locals (3) for 0000028cae1fe960:
+	0	self	1	12
+	1	systemV1	8	12
+	2	serverInfo	10	12
+upvalues (1) for 0000028cae1fe960:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:272,284> (32 instructions at 0000028cae1fe9f0)
+1 param, 7 slots, 1 upvalue, 3 locals, 20 constants, 0 functions
+	1	[273]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[273]	GETFIELD 	1 1 1	; "Logger"
+	3	[273]	GETFIELD 	1 1 2	; "Log"
+	4	[273]	LOADK    	2 3	; "[LoginProcedure] s_Login_Queue_System:QuitQueueReq - disconnecting TCP"
+	5	[273]	CALL     	1 2 1	; 1 in 0 out
+	6	[276]	GETTABUP 	1 0 0	; _ENV "_SP"
+	7	[276]	GETFIELD 	1 1 4	; "ModuleManager"
+	8	[276]	GETFIELD 	1 1 5	; "CurrentModule"
+	9	[276]	GETFIELD 	1 1 6	; "SubModules"
+	10	[276]	GETFIELD 	1 1 7	; "LoginV1"
+	11	[276]	GETFIELD 	1 1 8	; "SubSystems"
+	12	[276]	GETFIELD 	1 1 9	; "SystemV1"
+	13	[277]	TEST     	1 0
+	14	[277]	JMP      	2	; to 17
+	15	[278]	SELF     	2 1 10k	; "ResetConnectionForRelogin"
+	16	[278]	CALL     	2 2 1	; 1 in 0 out
+	17	[280]	GETTABUP 	2 0 0	; _ENV "_SP"
+	18	[280]	GETFIELD 	2 2 11	; "NetWork"
+	19	[280]	SELF     	2 2 12k	; "DisConnect"
+	20	[280]	CALL     	2 2 1	; 1 in 0 out
+	21	[281]	SELF     	2 0 13k	; "GetFlowAbortSystem"
+	22	[281]	CALL     	2 2 2	; 1 in 1 out
+	23	[282]	SELF     	3 2 14k	; "ResetParticipants"
+	24	[282]	GETFIELD 	5 2 15	; "ResetReason"
+	25	[282]	GETFIELD 	5 5 16	; "Quit"
+	26	[282]	CALL     	3 3 1	; 2 in 0 out
+	27	[283]	GETFIELD 	3 0 17	; "DelQuitQueueCompleted"
+	28	[283]	SELF     	3 3 18k	; "Broadcast"
+	29	[283]	LOADTRUE 	5
+	30	[283]	LOADK    	6 19	; ""
+	31	[283]	CALL     	3 4 1	; 3 in 0 out
+	32	[284]	RETURN0  	
+constants (20) for 0000028cae1fe9f0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] s_Login_Queue_System:QuitQueueReq - disconnecting TCP"
+	4	S	"ModuleManager"
+	5	S	"CurrentModule"
+	6	S	"SubModules"
+	7	S	"LoginV1"
+	8	S	"SubSystems"
+	9	S	"SystemV1"
+	10	S	"ResetConnectionForRelogin"
+	11	S	"NetWork"
+	12	S	"DisConnect"
+	13	S	"GetFlowAbortSystem"
+	14	S	"ResetParticipants"
+	15	S	"ResetReason"
+	16	S	"Quit"
+	17	S	"DelQuitQueueCompleted"
+	18	S	"Broadcast"
+	19	S	""
+locals (3) for 0000028cae1fe9f0:
+	0	self	1	33
+	1	SystemV1	13	33
+	2	FlowAbortSystem	23	33
+upvalues (1) for 0000028cae1fe9f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:288,333> (143 instructions at 0000028cae1feba0)
+2 params, 13 slots, 2 upvalues, 6 locals, 43 constants, 0 functions
+	1	[289]	GETFIELD 	2 1 0	; "status"
+	2	[290]	GETFIELD 	3 1 1	; "position"
+	3	[290]	TEST     	3 1
+	4	[290]	JMP      	1	; to 6
+	5	[290]	LOADI    	3 0
+	6	[291]	GETFIELD 	4 1 2	; "est_wait"
+	7	[291]	TEST     	4 1
+	8	[291]	JMP      	1	; to 10
+	9	[291]	LOADI    	4 -1
+	10	[293]	GETTABUP 	5 0 3	; _ENV "_SP"
+	11	[293]	GETFIELD 	5 5 4	; "Logger"
+	12	[293]	GETFIELD 	5 5 5	; "Log"
+	13	[293]	GETTABUP 	6 0 6	; _ENV "string"
+	14	[293]	GETFIELD 	6 6 7	; "format"
+	15	[293]	LOADK    	7 8	; "[LoginProcedure] OnGetLoginQueueNtf: status=%s position=%s est_wait=%s curState=%s"
+	16	[294]	GETTABUP 	8 0 9	; _ENV "tostring"
+	17	[294]	MOVE     	9 2
+	18	[294]	CALL     	8 2 2	; 1 in 1 out
+	19	[294]	GETTABUP 	9 0 9	; _ENV "tostring"
+	20	[294]	MOVE     	10 3
+	21	[294]	CALL     	9 2 2	; 1 in 1 out
+	22	[294]	GETTABUP 	10 0 9	; _ENV "tostring"
+	23	[294]	MOVE     	11 4
+	24	[294]	CALL     	10 2 2	; 1 in 1 out
+	25	[294]	GETTABUP 	11 0 9	; _ENV "tostring"
+	26	[294]	GETFIELD 	12 0 10	; "State"
+	27	[294]	CALL     	11 2 0	; 1 in all out
+	28	[293]	CALL     	6 0 0	; all in all out
+	29	[293]	CALL     	5 0 1	; all in 0 out
+	30	[296]	EQI      	2 1 0
+	31	[296]	JMP      	80	; to 112
+	32	[297]	SETFIELD 	0 11 3	; "CurrentQueueIndex"
+	33	[298]	SETFIELD 	0 12 4	; "RemainTime"
+	34	[300]	SELF     	5 0 13k	; "RestartNtfHeartbeatTimer"
+	35	[300]	CALL     	5 2 1	; 1 in 0 out
+	36	[303]	GETTABUP 	5 0 3	; _ENV "_SP"
+	37	[303]	GETFIELD 	5 5 14	; "ModuleManager"
+	38	[303]	GETFIELD 	5 5 15	; "CurrentModule"
+	39	[303]	GETFIELD 	5 5 16	; "SubModules"
+	40	[303]	GETFIELD 	5 5 17	; "LoginV1"
+	41	[303]	GETFIELD 	5 5 18	; "SubSystems"
+	42	[303]	GETFIELD 	5 5 19	; "SystemV1"
+	43	[304]	TEST     	5 0
+	44	[304]	JMP      	2	; to 47
+	45	[305]	SELF     	6 5 20k	; "UnBindCheckLoginTimeOut_Timer"
+	46	[305]	CALL     	6 2 1	; 1 in 0 out
+	47	[308]	GETFIELD 	6 0 10	; "State"
+	48	[308]	GETTABUP 	7 1 10	; QueueDefines "State"
+	49	[308]	GETFIELD 	7 7 21	; "Default"
+	50	[308]	EQ       	6 7 0
+	51	[308]	JMP      	32	; to 84
+	52	[309]	GETTABUP 	6 0 3	; _ENV "_SP"
+	53	[309]	GETFIELD 	6 6 4	; "Logger"
+	54	[309]	GETFIELD 	6 6 5	; "Log"
+	55	[309]	LOADK    	7 22	; "[LoginProcedure] OnGetLoginQueueNtf: QUEUED first push, entering InQueue"
+	56	[309]	CALL     	6 2 1	; 1 in 0 out
+	57	[310]	SELF     	6 0 23k	; "TryUpdateState"
+	58	[310]	GETTABUP 	8 1 10	; QueueDefines "State"
+	59	[310]	GETFIELD 	8 8 24	; "InQueue"
+	60	[310]	CALL     	6 3 1	; 2 in 0 out
+	61	[311]	GETFIELD 	6 0 25	; "DelEnterQueue"
+	62	[311]	SELF     	6 6 26k	; "Broadcast"
+	63	[311]	MOVE     	8 3
+	64	[311]	MOVE     	9 4
+	65	[311]	LOADTRUE 	10
+	66	[311]	LOADK    	11 27	; ""
+	67	[311]	CALL     	6 6 1	; 5 in 0 out
+	68	[312]	GETTABUP 	6 0 3	; _ENV "_SP"
+	69	[312]	GETFIELD 	6 6 28	; "TrackSystem"
+	70	[312]	SELF     	6 6 29k	; "ActiveAppLifecycleTrack"
+	71	[312]	NEWTABLE 	8 2 0	; 0
+	72	[312]	EXTRAARG 	0
+	73	[313]	SETFIELD 	8 30 31k	; "result" 0
+	74	[314]	SETFIELD 	8 32 27k	; "message" ""
+	75	[315]	LOADI    	9 175
+	76	[312]	CALL     	6 4 1	; 3 in 0 out
+	77	[317]	GETTABUP 	6 0 3	; _ENV "_SP"
+	78	[317]	GETFIELD 	6 6 33	; "VersionUpdateManager"
+	79	[317]	GETFIELD 	6 6 34	; "VersionQuery"
+	80	[317]	SELF     	6 6 35k	; "Query"
+	81	[317]	LOADFALSE	8
+	82	[317]	CALL     	6 3 1	; 2 in 0 out
+	83	[317]	JMP      	59	; to 143
+	84	[318]	GETFIELD 	6 0 10	; "State"
+	85	[318]	GETTABUP 	7 1 10	; QueueDefines "State"
+	86	[318]	GETFIELD 	7 7 24	; "InQueue"
+	87	[318]	EQ       	6 7 0
+	88	[318]	JMP      	54	; to 143
+	89	[319]	GETTABUP 	6 0 3	; _ENV "_SP"
+	90	[319]	GETFIELD 	6 6 4	; "Logger"
+	91	[319]	GETFIELD 	6 6 5	; "Log"
+	92	[319]	LOADK    	7 36	; "[LoginProcedure] OnGetLoginQueueNtf: QUEUED update, position="
+	93	[319]	GETTABUP 	8 0 9	; _ENV "tostring"
+	94	[319]	MOVE     	9 3
+	95	[319]	CALL     	8 2 2	; 1 in 1 out
+	96	[319]	CONCAT   	7 2
+	97	[319]	CALL     	6 2 1	; 1 in 0 out
+	98	[320]	GETFIELD 	6 0 37	; "DelUpdateQueueInfo"
+	99	[320]	SELF     	6 6 26k	; "Broadcast"
+	100	[320]	MOVE     	8 3
+	101	[320]	MOVE     	9 4
+	102	[320]	LOADTRUE 	10
+	103	[320]	LOADK    	11 27	; ""
+	104	[320]	CALL     	6 6 1	; 5 in 0 out
+	105	[322]	GETTABUP 	6 0 3	; _ENV "_SP"
+	106	[322]	GETFIELD 	6 6 33	; "VersionUpdateManager"
+	107	[322]	GETFIELD 	6 6 34	; "VersionQuery"
+	108	[322]	SELF     	6 6 35k	; "Query"
+	109	[322]	LOADFALSE	8
+	110	[322]	CALL     	6 3 1	; 2 in 0 out
+	111	[323]	JMP      	31	; to 143
+	112	[324]	EQI      	2 0 0
+	113	[324]	JMP      	6	; to 120
+	114	[325]	GETTABUP 	5 0 3	; _ENV "_SP"
+	115	[325]	GETFIELD 	5 5 4	; "Logger"
+	116	[325]	GETFIELD 	5 5 38	; "LogWarn"
+	117	[325]	LOADK    	6 39	; "[LoginProcedure] s_Login_Queue_System:OnGetLoginQueueNtf received ENTER status, unexpected, ignoring"
+	118	[325]	CALL     	5 2 1	; 1 in 0 out
+	119	[325]	JMP      	23	; to 143
+	120	[327]	GETTABUP 	5 0 3	; _ENV "_SP"
+	121	[327]	GETFIELD 	5 5 4	; "Logger"
+	122	[327]	GETFIELD 	5 5 38	; "LogWarn"
+	123	[327]	LOADK    	6 40	; "[LoginProcedure] s_Login_Queue_System:OnGetLoginQueueNtf unknown status: "
+	124	[327]	GETTABUP 	7 0 9	; _ENV "tostring"
+	125	[327]	MOVE     	8 2
+	126	[327]	CALL     	7 2 2	; 1 in 1 out
+	127	[327]	CONCAT   	6 2
+	128	[327]	CALL     	5 2 1	; 1 in 0 out
+	129	[328]	GETTABUP 	5 0 3	; _ENV "_SP"
+	130	[328]	GETFIELD 	5 5 28	; "TrackSystem"
+	131	[328]	SELF     	5 5 29k	; "ActiveAppLifecycleTrack"
+	132	[328]	NEWTABLE 	7 2 0	; 0
+	133	[328]	EXTRAARG 	0
+	134	[329]	SETFIELD 	7 30 41k	; "result" 1
+	135	[330]	LOADK    	8 42	; "unknown_queue_status_"
+	136	[330]	GETTABUP 	9 0 9	; _ENV "tostring"
+	137	[330]	MOVE     	10 2
+	138	[330]	CALL     	9 2 2	; 1 in 1 out
+	139	[330]	CONCAT   	8 2
+	140	[330]	SETFIELD 	7 32 8	; "message"
+	141	[331]	LOADI    	8 175
+	142	[328]	CALL     	5 4 1	; 3 in 0 out
+	143	[333]	RETURN0  	
+constants (43) for 0000028cae1feba0:
+	0	S	"status"
+	1	S	"position"
+	2	S	"est_wait"
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"Log"
+	6	S	"string"
+	7	S	"format"
+	8	S	"[LoginProcedure] OnGetLoginQueueNtf: status=%s position=%s est_wait=%s curState=%s"
+	9	S	"tostring"
+	10	S	"State"
+	11	S	"CurrentQueueIndex"
+	12	S	"RemainTime"
+	13	S	"RestartNtfHeartbeatTimer"
+	14	S	"ModuleManager"
+	15	S	"CurrentModule"
+	16	S	"SubModules"
+	17	S	"LoginV1"
+	18	S	"SubSystems"
+	19	S	"SystemV1"
+	20	S	"UnBindCheckLoginTimeOut_Timer"
+	21	S	"Default"
+	22	S	"[LoginProcedure] OnGetLoginQueueNtf: QUEUED first push, entering InQueue"
+	23	S	"TryUpdateState"
+	24	S	"InQueue"
+	25	S	"DelEnterQueue"
+	26	S	"Broadcast"
+	27	S	""
+	28	S	"TrackSystem"
+	29	S	"ActiveAppLifecycleTrack"
+	30	S	"result"
+	31	I	0
+	32	S	"message"
+	33	S	"VersionUpdateManager"
+	34	S	"VersionQuery"
+	35	S	"Query"
+	36	S	"[LoginProcedure] OnGetLoginQueueNtf: QUEUED update, position="
+	37	S	"DelUpdateQueueInfo"
+	38	S	"LogWarn"
+	39	S	"[LoginProcedure] s_Login_Queue_System:OnGetLoginQueueNtf received ENTER status, unexpected, ignoring"
+	40	S	"[LoginProcedure] s_Login_Queue_System:OnGetLoginQueueNtf unknown status: "
+	41	I	1
+	42	S	"unknown_queue_status_"
+locals (6) for 0000028cae1feba0:
+	0	self	1	144
+	1	MessageBody	1	144
+	2	status	2	144
+	3	position	6	144
+	4	estWait	10	144
+	5	SystemV1	43	111
+upvalues (2) for 0000028cae1feba0:
+	0	_ENV	0	0
+	1	QueueDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:343,350> (12 instructions at 0000028cae1fe720)
+2 params, 5 slots, 1 upvalue, 2 locals, 6 constants, 0 functions
+	1	[344]	SELF     	2 0 0k	; "TryUpdateState"
+	2	[344]	GETTABUP 	4 0 1	; QueueDefines "State"
+	3	[344]	GETFIELD 	4 4 2	; "QueueFinished"
+	4	[344]	CALL     	2 3 1	; 2 in 0 out
+	5	[348]	SELF     	2 0 3k	; "StopNtfHeartbeatTimer"
+	6	[348]	CALL     	2 2 1	; 1 in 0 out
+	7	[349]	SELF     	2 0 4k	; "GetEnterGameSystem"
+	8	[349]	CALL     	2 2 2	; 1 in 1 out
+	9	[349]	SELF     	2 2 5k	; "OnAccountLoginReceived"
+	10	[349]	MOVE     	4 1
+	11	[349]	CALL     	2 3 1	; 2 in 0 out
+	12	[350]	RETURN0  	
+constants (6) for 0000028cae1fe720:
+	0	S	"TryUpdateState"
+	1	S	"State"
+	2	S	"QueueFinished"
+	3	S	"StopNtfHeartbeatTimer"
+	4	S	"GetEnterGameSystem"
+	5	S	"OnAccountLoginReceived"
+locals (2) for 0000028cae1fe720:
+	0	self	1	13
+	1	playerInfo	1	13
+upvalues (1) for 0000028cae1fe720:
+	0	QueueDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:354,356> (10 instructions at 0000028cae1ff260)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[354]	VARARGPREP	3
+	2	[355]	SELF     	3 0 0k	; "GetEnterGameSystem"
+	3	[355]	CALL     	3 2 2	; 1 in 1 out
+	4	[355]	SELF     	3 3 1k	; "RegisterDelEnterGameReady"
+	5	[355]	MOVE     	5 1
+	6	[355]	MOVE     	6 2
+	7	[355]	VARARG   	7 0	; all out
+	8	[355]	TAILCALL 	3 0 4	; -1 in
+	9	[355]	RETURN   	3 0 4	; all out
+	10	[356]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000028cae1ff260:
+	0	S	"GetEnterGameSystem"
+	1	S	"RegisterDelEnterGameReady"
+locals (3) for 0000028cae1ff260:
+	0	self	1	11
+	1	luaObj	1	11
+	2	callback	1	11
+upvalues (0) for 0000028cae1ff260:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:358,360> (6 instructions at 0000028cae1fe570)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[359]	SELF     	2 0 0k	; "GetEnterGameSystem"
+	2	[359]	CALL     	2 2 2	; 1 in 1 out
+	3	[359]	SELF     	2 2 1k	; "UnregisterDelEnterGameReady"
+	4	[359]	MOVE     	4 1
+	5	[359]	CALL     	2 3 1	; 2 in 0 out
+	6	[360]	RETURN0  	
+constants (2) for 0000028cae1fe570:
+	0	S	"GetEnterGameSystem"
+	1	S	"UnregisterDelEnterGameReady"
+locals (2) for 0000028cae1fe570:
+	0	self	1	7
+	1	bindId	1	7
+upvalues (0) for 0000028cae1fe570:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:363,365> (6 instructions at 0000028cae1ff1d0)
+1 param, 4 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[364]	SELF     	1 0 0k	; "GetFlowAbortSystem"
+	2	[364]	CALL     	1 2 2	; 1 in 1 out
+	3	[364]	SELF     	1 1 1k	; "Terminate"
+	4	[364]	LOADNIL  	3 0	; 1 out
+	5	[364]	CALL     	1 3 1	; 2 in 0 out
+	6	[365]	RETURN0  	
+constants (2) for 0000028cae1ff1d0:
+	0	S	"GetFlowAbortSystem"
+	1	S	"Terminate"
+locals (1) for 0000028cae1ff1d0:
+	0	self	1	7
+upvalues (0) for 0000028cae1ff1d0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:380,382> (9 instructions at 0000028cae1fe8d0)
+1 param, 3 slots, 1 upvalue, 1 local, 2 constants, 0 functions
+	1	[381]	GETFIELD 	1 0 0	; "State"
+	2	[381]	GETTABUP 	2 0 0	; QueueDefines "State"
+	3	[381]	GETFIELD 	2 2 1	; "InQueue"
+	4	[381]	EQ       	1 2 1
+	5	[381]	JMP      	1	; to 7
+	6	[381]	LFALSESKIP	1
+	7	[381]	LOADTRUE 	1
+	8	[381]	RETURN1  	1
+	9	[382]	RETURN0  	
+constants (2) for 0000028cae1fe8d0:
+	0	S	"State"
+	1	S	"InQueue"
+locals (1) for 0000028cae1fe8d0:
+	0	self	1	10
+upvalues (1) for 0000028cae1fe8d0:
+	0	QueueDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:387,389> (9 instructions at 0000028cae1fef00)
+1 param, 3 slots, 1 upvalue, 1 local, 2 constants, 0 functions
+	1	[388]	GETFIELD 	1 0 0	; "State"
+	2	[388]	GETTABUP 	2 0 0	; QueueDefines "State"
+	3	[388]	GETFIELD 	2 2 1	; "Default"
+	4	[388]	EQ       	1 2 0
+	5	[388]	JMP      	1	; to 7
+	6	[388]	LFALSESKIP	1
+	7	[388]	LOADTRUE 	1
+	8	[388]	RETURN1  	1
+	9	[389]	RETURN0  	
+constants (2) for 0000028cae1fef00:
+	0	S	"State"
+	1	S	"Default"
+locals (1) for 0000028cae1fef00:
+	0	self	1	10
+upvalues (1) for 0000028cae1fef00:
+	0	QueueDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:392,394> (3 instructions at 0000028cae1feb10)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[393]	GETFIELD 	1 0 0	; "State"
+	2	[393]	RETURN1  	1
+	3	[394]	RETURN0  	
+constants (1) for 0000028cae1feb10:
+	0	S	"State"
+locals (1) for 0000028cae1feb10:
+	0	self	1	4
+upvalues (0) for 0000028cae1feb10:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:397,399> (9 instructions at 0000028cae1fec30)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[397]	VARARGPREP	3
+	2	[398]	GETFIELD 	3 0 0	; "DelEnterQueue"
+	3	[398]	SELF     	3 3 1k	; "Register"
+	4	[398]	MOVE     	5 1
+	5	[398]	MOVE     	6 2
+	6	[398]	VARARG   	7 0	; all out
+	7	[398]	TAILCALL 	3 0 4	; -1 in
+	8	[398]	RETURN   	3 0 4	; all out
+	9	[399]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000028cae1fec30:
+	0	S	"DelEnterQueue"
+	1	S	"Register"
+locals (3) for 0000028cae1fec30:
+	0	self	1	10
+	1	luaObj	1	10
+	2	callback	1	10
+upvalues (0) for 0000028cae1fec30:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:401,403> (5 instructions at 0000028cae1fed50)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[402]	GETFIELD 	2 0 0	; "DelEnterQueue"
+	2	[402]	SELF     	2 2 1k	; "UnRegister"
+	3	[402]	MOVE     	4 1
+	4	[402]	CALL     	2 3 1	; 2 in 0 out
+	5	[403]	RETURN0  	
+constants (2) for 0000028cae1fed50:
+	0	S	"DelEnterQueue"
+	1	S	"UnRegister"
+locals (2) for 0000028cae1fed50:
+	0	self	1	6
+	1	bindId	1	6
+upvalues (0) for 0000028cae1fed50:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:406,408> (9 instructions at 0000028cae1ff0b0)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[406]	VARARGPREP	3
+	2	[407]	GETFIELD 	3 0 0	; "DelUpdateQueueInfo"
+	3	[407]	SELF     	3 3 1k	; "Register"
+	4	[407]	MOVE     	5 1
+	5	[407]	MOVE     	6 2
+	6	[407]	VARARG   	7 0	; all out
+	7	[407]	TAILCALL 	3 0 4	; -1 in
+	8	[407]	RETURN   	3 0 4	; all out
+	9	[408]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000028cae1ff0b0:
+	0	S	"DelUpdateQueueInfo"
+	1	S	"Register"
+locals (3) for 0000028cae1ff0b0:
+	0	self	1	10
+	1	luaObj	1	10
+	2	callback	1	10
+upvalues (0) for 0000028cae1ff0b0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:410,412> (5 instructions at 0000028cae1ff140)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[411]	GETFIELD 	2 0 0	; "DelUpdateQueueInfo"
+	2	[411]	SELF     	2 2 1k	; "UnRegister"
+	3	[411]	MOVE     	4 1
+	4	[411]	CALL     	2 3 1	; 2 in 0 out
+	5	[412]	RETURN0  	
+constants (2) for 0000028cae1ff140:
+	0	S	"DelUpdateQueueInfo"
+	1	S	"UnRegister"
+locals (2) for 0000028cae1ff140:
+	0	self	1	6
+	1	bindId	1	6
+upvalues (0) for 0000028cae1ff140:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:415,417> (9 instructions at 0000028cae1fede0)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[415]	VARARGPREP	3
+	2	[416]	GETFIELD 	3 0 0	; "DelQuitQueueCompleted"
+	3	[416]	SELF     	3 3 1k	; "Register"
+	4	[416]	MOVE     	5 1
+	5	[416]	MOVE     	6 2
+	6	[416]	VARARG   	7 0	; all out
+	7	[416]	TAILCALL 	3 0 4	; -1 in
+	8	[416]	RETURN   	3 0 4	; all out
+	9	[417]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000028cae1fede0:
+	0	S	"DelQuitQueueCompleted"
+	1	S	"Register"
+locals (3) for 0000028cae1fede0:
+	0	self	1	10
+	1	luaObj	1	10
+	2	callback	1	10
+upvalues (0) for 0000028cae1fede0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:419,421> (5 instructions at 0000028cae1ff2f0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[420]	GETFIELD 	2 0 0	; "DelQuitQueueCompleted"
+	2	[420]	SELF     	2 2 1k	; "UnRegister"
+	3	[420]	MOVE     	4 1
+	4	[420]	CALL     	2 3 1	; 2 in 0 out
+	5	[421]	RETURN0  	
+constants (2) for 0000028cae1ff2f0:
+	0	S	"DelQuitQueueCompleted"
+	1	S	"UnRegister"
+locals (2) for 0000028cae1ff2f0:
+	0	self	1	6
+	1	bindId	1	6
+upvalues (0) for 0000028cae1ff2f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:426,431> (8 instructions at 0000028cae1fee70)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[427]	GETFIELD 	1 0 0	; "CurrentQueueIndex"
+	2	[427]	GTI      	1 0 0
+	3	[427]	JMP      	2	; to 6
+	4	[428]	GETFIELD 	1 0 0	; "CurrentQueueIndex"
+	5	[428]	RETURN1  	1
+	6	[430]	LOADI    	1 0
+	7	[430]	RETURN1  	1
+	8	[431]	RETURN0  	
+constants (1) for 0000028cae1fee70:
+	0	S	"CurrentQueueIndex"
+locals (1) for 0000028cae1fee70:
+	0	self	1	9
+upvalues (0) for 0000028cae1fee70:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:434,436> (4 instructions at 0000028cae1ff380)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[435]	SELF     	1 0 0k	; "GetCurQueuePos"
+	2	[435]	TAILCALL 	1 2 0	; 1 in
+	3	[435]	RETURN   	1 0 0	; all out
+	4	[436]	RETURN0  	
+constants (1) for 0000028cae1ff380:
+	0	S	"GetCurQueuePos"
+locals (1) for 0000028cae1ff380:
+	0	self	1	5
+upvalues (0) for 0000028cae1ff380:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:439,444> (8 instructions at 0000028cae201f90)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[440]	GETFIELD 	1 0 0	; "RemainTime"
+	2	[440]	GTI      	1 0 0
+	3	[440]	JMP      	2	; to 6
+	4	[441]	GETFIELD 	1 0 0	; "RemainTime"
+	5	[441]	RETURN1  	1
+	6	[443]	LOADI    	1 0
+	7	[443]	RETURN1  	1
+	8	[444]	RETURN0  	
+constants (1) for 0000028cae201f90:
+	0	S	"RemainTime"
+locals (1) for 0000028cae201f90:
+	0	self	1	9
+upvalues (0) for 0000028cae201f90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:454,463> (36 instructions at 0000028cae202d10)
+2 params, 8 slots, 2 upvalues, 2 locals, 17 constants, 0 functions
+	1	[455]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[455]	GETFIELD 	2 2 1	; "Logger"
+	3	[455]	GETFIELD 	2 2 2	; "Log"
+	4	[455]	LOADK    	3 3	; "[LoginProcedure] s_Login_Queue_System:OnLoginFlowReset reason="
+	5	[455]	GETTABUP 	4 0 4	; _ENV "tostring"
+	6	[455]	MOVE     	5 1
+	7	[455]	CALL     	4 2 2	; 1 in 1 out
+	8	[455]	CONCAT   	3 2
+	9	[455]	CALL     	2 2 1	; 1 in 0 out
+	10	[456]	SELF     	2 0 5k	; "GetFlowAbortSystem"
+	11	[456]	CALL     	2 2 2	; 1 in 1 out
+	12	[456]	GETFIELD 	2 2 6	; "ResetReason"
+	13	[456]	GETFIELD 	2 2 7	; "Abort"
+	14	[456]	EQ       	1 2 0
+	15	[456]	JMP      	14	; to 30
+	16	[457]	GETFIELD 	2 0 8	; "DelEnterQueue"
+	17	[457]	SELF     	2 2 9k	; "Broadcast"
+	18	[457]	LOADI    	4 0
+	19	[457]	LOADI    	5 0
+	20	[457]	LOADFALSE	6
+	21	[457]	LOADK    	7 10	; ""
+	22	[457]	CALL     	2 6 1	; 5 in 0 out
+	23	[458]	GETFIELD 	2 0 11	; "DelUpdateQueueInfo"
+	24	[458]	SELF     	2 2 9k	; "Broadcast"
+	25	[458]	LOADI    	4 0
+	26	[458]	LOADI    	5 0
+	27	[458]	LOADFALSE	6
+	28	[458]	LOADK    	7 10	; ""
+	29	[458]	CALL     	2 6 1	; 5 in 0 out
+	30	[460]	SETFIELD 	0 12 13k	; "bWaitingReconnect" false
+	31	[461]	GETTABUP 	2 1 14	; QueueDefines "State"
+	32	[461]	GETFIELD 	2 2 15	; "Default"
+	33	[461]	SETFIELD 	0 14 2	; "State"
+	34	[462]	SELF     	2 0 16k	; "StopNtfHeartbeatTimer"
+	35	[462]	CALL     	2 2 1	; 1 in 0 out
+	36	[463]	RETURN0  	
+constants (17) for 0000028cae202d10:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] s_Login_Queue_System:OnLoginFlowReset reason="
+	4	S	"tostring"
+	5	S	"GetFlowAbortSystem"
+	6	S	"ResetReason"
+	7	S	"Abort"
+	8	S	"DelEnterQueue"
+	9	S	"Broadcast"
+	10	S	""
+	11	S	"DelUpdateQueueInfo"
+	12	S	"bWaitingReconnect"
+	13	B	false
+	14	S	"State"
+	15	S	"Default"
+	16	S	"StopNtfHeartbeatTimer"
+locals (2) for 0000028cae202d10:
+	0	self	1	37
+	1	reason	1	37
+upvalues (2) for 0000028cae202d10:
+	0	_ENV	0	0
+	1	QueueDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:470,483> (32 instructions at 0000028cae201cc0)
+3 params, 7 slots, 1 upvalue, 3 locals, 11 constants, 0 functions
+	1	[472]	SELF     	3 0 0k	; "IsInQueue"
+	2	[472]	CALL     	3 2 2	; 1 in 1 out
+	3	[472]	TEST     	3 1
+	4	[472]	JMP      	10	; to 15
+	5	[473]	GETTABUP 	3 0 1	; _ENV "_SP"
+	6	[473]	GETFIELD 	3 3 2	; "Logger"
+	7	[473]	GETFIELD 	3 3 3	; "Log"
+	8	[473]	LOADK    	4 4	; "[LoginProcedure] s_Login_Queue_System:OnVersionChecked ignored, state="
+	9	[473]	GETTABUP 	5 0 5	; _ENV "tostring"
+	10	[473]	GETFIELD 	6 0 6	; "State"
+	11	[473]	CALL     	5 2 2	; 1 in 1 out
+	12	[473]	CONCAT   	4 2
+	13	[473]	CALL     	3 2 1	; 1 in 0 out
+	14	[474]	RETURN0  	
+	15	[477]	TEST     	1 0
+	16	[477]	JMP      	1	; to 18
+	17	[478]	RETURN0  	
+	18	[481]	GETTABUP 	3 0 1	; _ENV "_SP"
+	19	[481]	GETFIELD 	3 3 2	; "Logger"
+	20	[481]	GETFIELD 	3 3 7	; "LogError"
+	21	[481]	LOADK    	4 8	; "[LoginProcedure] s_Login_Queue_System:OnVersionChecked failed, textId="
+	22	[481]	GETTABUP 	5 0 5	; _ENV "tostring"
+	23	[481]	MOVE     	6 2
+	24	[481]	CALL     	5 2 2	; 1 in 1 out
+	25	[481]	CONCAT   	4 2
+	26	[481]	CALL     	3 2 1	; 1 in 0 out
+	27	[482]	SELF     	3 0 9k	; "GetFlowAbortSystem"
+	28	[482]	CALL     	3 2 2	; 1 in 1 out
+	29	[482]	SELF     	3 3 10k	; "Terminate"
+	30	[482]	MOVE     	5 2
+	31	[482]	CALL     	3 3 1	; 2 in 0 out
+	32	[483]	RETURN0  	
+constants (11) for 0000028cae201cc0:
+	0	S	"IsInQueue"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"[LoginProcedure] s_Login_Queue_System:OnVersionChecked ignored, state="
+	5	S	"tostring"
+	6	S	"State"
+	7	S	"LogError"
+	8	S	"[LoginProcedure] s_Login_Queue_System:OnVersionChecked failed, textId="
+	9	S	"GetFlowAbortSystem"
+	10	S	"Terminate"
+locals (3) for 0000028cae201cc0:
+	0	self	1	33
+	1	bPassed	1	33
+	2	textId	1	33
+upvalues (1) for 0000028cae201cc0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:486,495> (17 instructions at 0000028cae203970)
+1 param, 4 slots, 2 upvalues, 1 local, 8 constants, 0 functions
+	1	[487]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[487]	GETFIELD 	1 1 1	; "Logger"
+	3	[487]	GETFIELD 	1 1 2	; "Log"
+	4	[487]	LOADK    	2 3	; "[LoginProcedure] s_Login_Queue_System:OnHeLoginOut"
+	5	[487]	CALL     	1 2 1	; 1 in 0 out
+	6	[488]	GETFIELD 	1 0 4	; "State"
+	7	[488]	GETTABUP 	2 1 4	; QueueDefines "State"
+	8	[488]	GETFIELD 	2 2 5	; "Default"
+	9	[488]	EQ       	1 2 0
+	10	[488]	JMP      	1	; to 12
+	11	[490]	RETURN0  	
+	12	[494]	SELF     	1 0 6k	; "GetFlowAbortSystem"
+	13	[494]	CALL     	1 2 2	; 1 in 1 out
+	14	[494]	SELF     	1 1 7k	; "Terminate"
+	15	[494]	LOADNIL  	3 0	; 1 out
+	16	[494]	CALL     	1 3 1	; 2 in 0 out
+	17	[495]	RETURN0  	
+constants (8) for 0000028cae203970:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] s_Login_Queue_System:OnHeLoginOut"
+	4	S	"State"
+	5	S	"Default"
+	6	S	"GetFlowAbortSystem"
+	7	S	"Terminate"
+locals (1) for 0000028cae203970:
+	0	self	1	18
+upvalues (2) for 0000028cae203970:
+	0	_ENV	0	0
+	1	QueueDefines	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:498,511> (37 instructions at 0000028cae203340)
+3 params, 7 slots, 1 upvalue, 4 locals, 11 constants, 0 functions
+	1	[499]	GETTABUP 	3 0 0	; _ENV "_SP"
+	2	[499]	GETFIELD 	3 3 1	; "Logger"
+	3	[499]	GETFIELD 	3 3 2	; "Log"
+	4	[499]	LOADK    	4 3	; "[LoginProcedure] s_Login_Queue_System:UpdateServerListCallback bSuccess: "
+	5	[499]	GETTABUP 	5 0 4	; _ENV "tostring"
+	6	[499]	MOVE     	6 2
+	7	[499]	CALL     	5 2 2	; 1 in 1 out
+	8	[499]	CONCAT   	4 2
+	9	[499]	CALL     	3 2 1	; 1 in 0 out
+	10	[500]	SELF     	3 0 5k	; "GetFlowAbortSystem"
+	11	[500]	CALL     	3 2 2	; 1 in 1 out
+	12	[502]	TEST     	1 0
+	13	[502]	JMP      	3	; to 17
+	14	[502]	LEN      	4 1
+	15	[502]	GTI      	4 0 1
+	16	[502]	JMP      	9	; to 26
+	17	[503]	GETTABUP 	4 0 0	; _ENV "_SP"
+	18	[503]	GETFIELD 	4 4 1	; "Logger"
+	19	[503]	GETFIELD 	4 4 2	; "Log"
+	20	[503]	LOADK    	5 6	; "[LoginProcedure] s_Login_Queue_System:UpdateServerListCallback got invalid server info list, reset state"
+	21	[503]	CALL     	4 2 1	; 1 in 0 out
+	22	[504]	SELF     	4 3 7k	; "ResetParticipants"
+	23	[504]	GETFIELD 	6 3 8	; "ResetReason"
+	24	[504]	GETFIELD 	6 6 9	; "Quit"
+	25	[504]	CALL     	4 3 1	; 2 in 0 out
+	26	[507]	TEST     	2 1
+	27	[507]	JMP      	9	; to 37
+	28	[508]	GETTABUP 	4 0 0	; _ENV "_SP"
+	29	[508]	GETFIELD 	4 4 1	; "Logger"
+	30	[508]	GETFIELD 	4 4 2	; "Log"
+	31	[508]	LOADK    	5 10	; "[LoginProcedure] s_Login_Queue_System:UpdateServerListCallback failed to retrieve server info list, reset state"
+	32	[508]	CALL     	4 2 1	; 1 in 0 out
+	33	[509]	SELF     	4 3 7k	; "ResetParticipants"
+	34	[509]	GETFIELD 	6 3 8	; "ResetReason"
+	35	[509]	GETFIELD 	6 6 9	; "Quit"
+	36	[509]	CALL     	4 3 1	; 2 in 0 out
+	37	[511]	RETURN0  	
+constants (11) for 0000028cae203340:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] s_Login_Queue_System:UpdateServerListCallback bSuccess: "
+	4	S	"tostring"
+	5	S	"GetFlowAbortSystem"
+	6	S	"[LoginProcedure] s_Login_Queue_System:UpdateServerListCallback got invalid server info list, reset state"
+	7	S	"ResetParticipants"
+	8	S	"ResetReason"
+	9	S	"Quit"
+	10	S	"[LoginProcedure] s_Login_Queue_System:UpdateServerListCallback failed to retrieve server info list, reset state"
+locals (4) for 0000028cae203340:
+	0	self	1	38
+	1	serverInfo	1	38
+	2	bSuccess	1	38
+	3	FlowAbortSystem	12	38
+upvalues (1) for 0000028cae203340:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\s_Login_Queue_System.lua:514,518> (12 instructions at 0000028cae201d50)
+2 params, 6 slots, 1 upvalue, 3 locals, 8 constants, 0 functions
+	1	[515]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[515]	GETFIELD 	2 2 1	; "Logger"
+	3	[515]	GETFIELD 	2 2 2	; "Log"
+	4	[515]	LOADK    	3 3	; "[LoginProcedure] s_Login_Queue_System:OnAbortLogin"
+	5	[515]	CALL     	2 2 1	; 1 in 0 out
+	6	[516]	SELF     	2 0 4k	; "GetFlowAbortSystem"
+	7	[516]	CALL     	2 2 2	; 1 in 1 out
+	8	[517]	SELF     	3 2 5k	; "ResetParticipants"
+	9	[517]	GETFIELD 	5 2 6	; "ResetReason"
+	10	[517]	GETFIELD 	5 5 7	; "Quit"
+	11	[517]	CALL     	3 3 1	; 2 in 0 out
+	12	[518]	RETURN0  	
+constants (8) for 0000028cae201d50:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[LoginProcedure] s_Login_Queue_System:OnAbortLogin"
+	4	S	"GetFlowAbortSystem"
+	5	S	"ResetParticipants"
+	6	S	"ResetReason"
+	7	S	"Quit"
+locals (3) for 0000028cae201d50:
+	0	self	1	13
+	1	errorCode	1	13
+	2	FlowAbortSystem	8	13
+upvalues (1) for 0000028cae201d50:
+	0	_ENV	0	0

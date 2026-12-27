@@ -1,0 +1,11 @@
+.{
+    .name = .roze_loader,
+    .version = "0.1.0",
+    .fingerprint = 0x5c369c84cd9a2b71,
+    .minimum_zig_version = "0.17.0-dev.1946+d813faaf0",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}

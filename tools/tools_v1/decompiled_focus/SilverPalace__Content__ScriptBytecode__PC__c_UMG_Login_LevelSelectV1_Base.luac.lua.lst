@@ -1,0 +1,304 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:0,0> (40 instructions at 000001b689f062d0)
+0+ params, 3 slots, 1 upvalue, 1 local, 18 constants, 13 functions
+	1	[1]	VARARGPREP	0
+	2	[11]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[11]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[11]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[11]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[11]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[11]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[11]	CALL     	0 2 2	; 1 in 1 out
+	9	[31]	CLOSURE  	1 0	; 000001b689f07800
+	10	[23]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[50]	CLOSURE  	1 1	; 000001b689f07970
+	12	[48]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[54]	CLOSURE  	1 2	; 000001b689f07a80
+	14	[52]	SETFIELD 	0 7 1	; "OnShow"
+	15	[58]	CLOSURE  	1 3	; 000001b689f07bb0
+	16	[56]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[64]	CLOSURE  	1 4	; 000001b689f084f0
+	18	[62]	SETFIELD 	0 9 1	; "BindEvent_Button_BattleTest_OnClicked"
+	19	[69]	CLOSURE  	1 5	; 000001b689f08640
+	20	[67]	SETFIELD 	0 10 1	; "BindEvent_Button_BossTest_OnClicked"
+	21	[74]	CLOSURE  	1 6	; 000001b689f08780
+	22	[72]	SETFIELD 	0 11 1	; "BindEvent_Button_CharacterTest_OnClicked"
+	23	[79]	CLOSURE  	1 7	; 000001b689f088d0
+	24	[77]	SETFIELD 	0 12 1	; "BindEvent_Button_CERoamingMode_OnClicked"
+	25	[84]	CLOSURE  	1 8	; 000001b689f08a20
+	26	[82]	SETFIELD 	0 13 1	; "BindEvent_Button_RenderTest_OnClicked"
+	27	[87]	LOADK    	1 14	; "BindEvent_Button_SilverPalaceRoamingMode_OnClicked"
+	28	[89]	CLOSURE  	2 9	; 000001b689f0ddb0
+	29	[87]	SETTABLE 	0 1 2
+	30	[92]	LOADK    	1 15	; "BindEvent_Button_EmptyRoamingMode_OnClicked"
+	31	[94]	CLOSURE  	2 10	; 000001b689f0d4b0
+	32	[92]	SETTABLE 	0 1 2
+	33	[97]	LOADK    	1 16	; "BindEvent_Button_MaterialInstance_OnClicked"
+	34	[99]	CLOSURE  	2 11	; 000001b689f0dc90
+	35	[97]	SETTABLE 	0 1 2
+	36	[102]	LOADK    	1 17	; "BindEvent_Button_DungeonTest_ButtonClickedEvent"
+	37	[104]	CLOSURE  	2 12	; 000001b689f0de40
+	38	[102]	SETTABLE 	0 1 2
+	39	[106]	RETURN   	0 2 1	; 1 out
+	40	[106]	RETURN   	1 1 1	; 0 out
+constants (18) for 000001b689f062d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"BindEvent_Button_BattleTest_OnClicked"
+	10	S	"BindEvent_Button_BossTest_OnClicked"
+	11	S	"BindEvent_Button_CharacterTest_OnClicked"
+	12	S	"BindEvent_Button_CERoamingMode_OnClicked"
+	13	S	"BindEvent_Button_RenderTest_OnClicked"
+	14	S	"BindEvent_Button_SilverPalaceRoamingMode_OnClicked"
+	15	S	"BindEvent_Button_EmptyRoamingMode_OnClicked"
+	16	S	"BindEvent_Button_MaterialInstance_OnClicked"
+	17	S	"BindEvent_Button_DungeonTest_ButtonClickedEvent"
+locals (1) for 000001b689f062d0:
+	0	c_UMG_Login_LevelSelectV1_Base	9	41
+upvalues (1) for 000001b689f062d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:23,31> (9 instructions at 000001b689f07800)
+1 param, 3 slots, 1 upvalue, 1 local, 5 constants, 0 functions
+	1	[26]	NEWTABLE 	1 0 0	; 0
+	2	[26]	EXTRAARG 	0
+	3	[28]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	4	[30]	GETTABUP 	1 0 1	; _ENV "_SP"
+	5	[30]	GETFIELD 	1 1 2	; "Logger"
+	6	[30]	GETFIELD 	1 1 3	; "LogWarn"
+	7	[30]	LOADK    	2 4	; "c_UMG_Login_LevelSelectV1_Base:OnInitialize Please override this function on Controller"
+	8	[30]	CALL     	1 2 1	; 1 in 0 out
+	9	[31]	RETURN0  	
+constants (5) for 000001b689f07800:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"LogWarn"
+	4	S	"c_UMG_Login_LevelSelectV1_Base:OnInitialize Please override this function on Controller"
+locals (1) for 000001b689f07800:
+	0	self	1	10
+upvalues (1) for 000001b689f07800:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:48,50> (6 instructions at 000001b689f07970)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[49]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[49]	GETFIELD 	1 1 1	; "Logger"
+	3	[49]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[49]	LOADK    	2 3	; "c_UMG_Login_LevelSelectV1_Base:OnUnInitialize Please override this function on Controller"
+	5	[49]	CALL     	1 2 1	; 1 in 0 out
+	6	[50]	RETURN0  	
+constants (4) for 000001b689f07970:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LevelSelectV1_Base:OnUnInitialize Please override this function on Controller"
+locals (1) for 000001b689f07970:
+	0	self	1	7
+upvalues (1) for 000001b689f07970:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:52,54> (6 instructions at 000001b689f07a80)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[53]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[53]	GETFIELD 	1 1 1	; "Logger"
+	3	[53]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[53]	LOADK    	2 3	; "c_UMG_Login_LevelSelectV1_Base:OnShow Please override this function on Controller"
+	5	[53]	CALL     	1 2 1	; 1 in 0 out
+	6	[54]	RETURN0  	
+constants (4) for 000001b689f07a80:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LevelSelectV1_Base:OnShow Please override this function on Controller"
+locals (1) for 000001b689f07a80:
+	0	self	1	7
+upvalues (1) for 000001b689f07a80:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:56,58> (6 instructions at 000001b689f07bb0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[57]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[57]	GETFIELD 	1 1 1	; "Logger"
+	3	[57]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[57]	LOADK    	2 3	; "c_UMG_Login_LevelSelectV1_Base:OnHidden Please override this function on Controller"
+	5	[57]	CALL     	1 2 1	; 1 in 0 out
+	6	[58]	RETURN0  	
+constants (4) for 000001b689f07bb0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LevelSelectV1_Base:OnHidden Please override this function on Controller"
+locals (1) for 000001b689f07bb0:
+	0	self	1	7
+upvalues (1) for 000001b689f07bb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:62,64> (6 instructions at 000001b689f084f0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[63]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[63]	GETFIELD 	1 1 1	; "Logger"
+	3	[63]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[63]	LOADK    	2 3	; "c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_BattleTest_OnClicked Please override this function on Controller"
+	5	[63]	CALL     	1 2 1	; 1 in 0 out
+	6	[64]	RETURN0  	
+constants (4) for 000001b689f084f0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_BattleTest_OnClicked Please override this function on Controller"
+locals (1) for 000001b689f084f0:
+	0	self	1	7
+upvalues (1) for 000001b689f084f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:67,69> (6 instructions at 000001b689f08640)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[68]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[68]	GETFIELD 	1 1 1	; "Logger"
+	3	[68]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[68]	LOADK    	2 3	; "c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_BossTest_OnClicked Please override this function on Controller"
+	5	[68]	CALL     	1 2 1	; 1 in 0 out
+	6	[69]	RETURN0  	
+constants (4) for 000001b689f08640:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_BossTest_OnClicked Please override this function on Controller"
+locals (1) for 000001b689f08640:
+	0	self	1	7
+upvalues (1) for 000001b689f08640:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:72,74> (6 instructions at 000001b689f08780)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[73]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[73]	GETFIELD 	1 1 1	; "Logger"
+	3	[73]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[73]	LOADK    	2 3	; "c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_CharacterTest_OnClicked Please override this function on Controller"
+	5	[73]	CALL     	1 2 1	; 1 in 0 out
+	6	[74]	RETURN0  	
+constants (4) for 000001b689f08780:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_CharacterTest_OnClicked Please override this function on Controller"
+locals (1) for 000001b689f08780:
+	0	self	1	7
+upvalues (1) for 000001b689f08780:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:77,79> (6 instructions at 000001b689f088d0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[78]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[78]	GETFIELD 	1 1 1	; "Logger"
+	3	[78]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[78]	LOADK    	2 3	; "c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_CERoamingMode_OnClicked Please override this function on Controller"
+	5	[78]	CALL     	1 2 1	; 1 in 0 out
+	6	[79]	RETURN0  	
+constants (4) for 000001b689f088d0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_CERoamingMode_OnClicked Please override this function on Controller"
+locals (1) for 000001b689f088d0:
+	0	self	1	7
+upvalues (1) for 000001b689f088d0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:82,84> (6 instructions at 000001b689f08a20)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[83]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[83]	GETFIELD 	1 1 1	; "Logger"
+	3	[83]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[83]	LOADK    	2 3	; "c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_RenderTest_OnClicked Please override this function on Controller"
+	5	[83]	CALL     	1 2 1	; 1 in 0 out
+	6	[84]	RETURN0  	
+constants (4) for 000001b689f08a20:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_RenderTest_OnClicked Please override this function on Controller"
+locals (1) for 000001b689f08a20:
+	0	self	1	7
+upvalues (1) for 000001b689f08a20:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:87,89> (6 instructions at 000001b689f0ddb0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[88]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[88]	GETFIELD 	1 1 1	; "Logger"
+	3	[88]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[88]	LOADK    	2 3	; "c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_SilverPalaceRoamingMode_OnClicked Please override this function on Controller"
+	5	[88]	CALL     	1 2 1	; 1 in 0 out
+	6	[89]	RETURN0  	
+constants (4) for 000001b689f0ddb0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_SilverPalaceRoamingMode_OnClicked Please override this function on Controller"
+locals (1) for 000001b689f0ddb0:
+	0	self	1	7
+upvalues (1) for 000001b689f0ddb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:92,94> (6 instructions at 000001b689f0d4b0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[93]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[93]	GETFIELD 	1 1 1	; "Logger"
+	3	[93]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[93]	LOADK    	2 3	; "c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_EmptyRoamingMode_OnClicked Please override this function on Controller"
+	5	[93]	CALL     	1 2 1	; 1 in 0 out
+	6	[94]	RETURN0  	
+constants (4) for 000001b689f0d4b0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_EmptyRoamingMode_OnClicked Please override this function on Controller"
+locals (1) for 000001b689f0d4b0:
+	0	self	1	7
+upvalues (1) for 000001b689f0d4b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:97,99> (6 instructions at 000001b689f0dc90)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[98]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[98]	GETFIELD 	1 1 1	; "Logger"
+	3	[98]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[98]	LOADK    	2 3	; "c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_MaterialInstance_OnClicked Please override this function on Controller"
+	5	[98]	CALL     	1 2 1	; 1 in 0 out
+	6	[99]	RETURN0  	
+constants (4) for 000001b689f0dc90:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_MaterialInstance_OnClicked Please override this function on Controller"
+locals (1) for 000001b689f0dc90:
+	0	self	1	7
+upvalues (1) for 000001b689f0dc90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_LevelSelectV1_Base.lua:102,104> (6 instructions at 000001b689f0de40)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[103]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[103]	GETFIELD 	1 1 1	; "Logger"
+	3	[103]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[103]	LOADK    	2 3	; "c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_DungeonTest_ButtonClickedEvent Please override this function on Controller"
+	5	[103]	CALL     	1 2 1	; 1 in 0 out
+	6	[104]	RETURN0  	
+constants (4) for 000001b689f0de40:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_LevelSelectV1_Base:BindEvent_Button_DungeonTest_ButtonClickedEvent Please override this function on Controller"
+locals (1) for 000001b689f0de40:
+	0	self	1	7
+upvalues (1) for 000001b689f0de40:
+	0	_ENV	0	0

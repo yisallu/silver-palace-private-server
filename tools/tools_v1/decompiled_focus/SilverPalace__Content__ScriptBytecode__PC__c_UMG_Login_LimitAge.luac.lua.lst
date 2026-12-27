@@ -1,0 +1,163 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LimitAge.lua:0,0> (23 instructions at 0000029959c562d0)
+0+ params, 3 slots, 1 upvalue, 1 local, 11 constants, 6 functions
+	1	[1]	VARARGPREP	0
+	2	[4]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[4]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[4]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[4]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[4]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[4]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[4]	CALL     	0 2 2	; 1 in 1 out
+	9	[15]	CLOSURE  	1 0	; 0000029959c57780
+	10	[6]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[19]	CLOSURE  	1 1	; 0000029959c57970
+	12	[17]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[27]	CLOSURE  	1 2	; 0000029959c57a00
+	14	[21]	SETFIELD 	0 7 1	; "OnShow"
+	15	[31]	CLOSURE  	1 3	; 0000029959c57b00
+	16	[29]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[35]	CLOSURE  	1 4	; 0000029959c57b90
+	18	[33]	SETFIELD 	0 9 1	; "OnClickConfirm"
+	19	[37]	LOADK    	1 10	; "BindEvent_Btn_AnnouncementConfirm_ButtonClickedEvent"
+	20	[39]	CLOSURE  	2 5	; 0000029959c57c20
+	21	[37]	SETTABLE 	0 1 2
+	22	[41]	RETURN   	0 2 1	; 1 out
+	23	[41]	RETURN   	1 1 1	; 0 out
+constants (11) for 0000029959c562d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"OnClickConfirm"
+	10	S	"BindEvent_Btn_AnnouncementConfirm_ButtonClickedEvent"
+locals (1) for 0000029959c562d0:
+	0	c_UMG_Login_LimitAge	9	24
+upvalues (1) for 0000029959c562d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LimitAge.lua:6,15> (31 instructions at 0000029959c57780)
+1 param, 5 slots, 1 upvalue, 1 local, 12 constants, 0 functions
+	1	[7]	NEWTABLE 	1 3 0	; 0
+	2	[7]	EXTRAARG 	0
+	3	[8]	GETTABUP 	2 0 2	; _ENV "_SP"
+	4	[8]	GETFIELD 	2 2 3	; "CommonDefine"
+	5	[8]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	6	[8]	GETFIELD 	2 2 5	; "FText"
+	7	[8]	SETFIELD 	1 1 2	; "LimitAgeTitle"
+	8	[9]	GETTABUP 	2 0 2	; _ENV "_SP"
+	9	[9]	GETFIELD 	2 2 3	; "CommonDefine"
+	10	[9]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	11	[9]	GETFIELD 	2 2 5	; "FText"
+	12	[9]	SETFIELD 	1 6 2	; "LimitAgeContent"
+	13	[10]	GETTABUP 	2 0 2	; _ENV "_SP"
+	14	[10]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[10]	GETFIELD 	2 2 4	; "WidgetLuaBindingType"
+	16	[10]	GETFIELD 	2 2 5	; "FText"
+	17	[10]	SETFIELD 	1 7 2	; "LimitAgeButtonConfirm"
+	18	[11]	SETFIELD 	0 0 1	; "GeneratedVMBindInfo_ReadOnly"
+	19	[12]	SELF     	1 0 8k	; "SetWidgetLuaBindingLocalizedText"
+	20	[12]	LOADK    	3 1	; "LimitAgeTitle"
+	21	[12]	LOADK    	4 9	; 1010000074
+	22	[12]	CALL     	1 4 1	; 3 in 0 out
+	23	[13]	SELF     	1 0 8k	; "SetWidgetLuaBindingLocalizedText"
+	24	[13]	LOADK    	3 6	; "LimitAgeContent"
+	25	[13]	LOADK    	4 10	; 1010000075
+	26	[13]	CALL     	1 4 1	; 3 in 0 out
+	27	[14]	SELF     	1 0 8k	; "SetWidgetLuaBindingLocalizedText"
+	28	[14]	LOADK    	3 7	; "LimitAgeButtonConfirm"
+	29	[14]	LOADK    	4 11	; 1000100044
+	30	[14]	CALL     	1 4 1	; 3 in 0 out
+	31	[15]	RETURN0  	
+constants (12) for 0000029959c57780:
+	0	S	"GeneratedVMBindInfo_ReadOnly"
+	1	S	"LimitAgeTitle"
+	2	S	"_SP"
+	3	S	"CommonDefine"
+	4	S	"WidgetLuaBindingType"
+	5	S	"FText"
+	6	S	"LimitAgeContent"
+	7	S	"LimitAgeButtonConfirm"
+	8	S	"SetWidgetLuaBindingLocalizedText"
+	9	I	1010000074
+	10	I	1010000075
+	11	I	1000100044
+locals (1) for 0000029959c57780:
+	0	self	1	32
+upvalues (1) for 0000029959c57780:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LimitAge.lua:17,19> (1 instruction at 0000029959c57970)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[19]	RETURN0  	
+constants (0) for 0000029959c57970:
+locals (1) for 0000029959c57970:
+	0	self	1	2
+upvalues (0) for 0000029959c57970:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LimitAge.lua:21,27> (13 instructions at 0000029959c57a00)
+1 param, 5 slots, 1 upvalue, 2 locals, 6 constants, 0 functions
+	1	[23]	GETFIELD 	1 0 0	; "WidgetBP"
+	2	[23]	TEST     	1 0
+	3	[23]	JMP      	2	; to 6
+	4	[23]	GETFIELD 	1 0 0	; "WidgetBP"
+	5	[23]	GETFIELD 	1 1 1	; "Btn_refuse"
+	6	[24]	TEST     	1 0
+	7	[24]	JMP      	5	; to 13
+	8	[25]	SELF     	2 1 2k	; "SetVisibility"
+	9	[25]	GETTABUP 	4 0 3	; _ENV "UE"
+	10	[25]	GETFIELD 	4 4 4	; "ESlateVisibility"
+	11	[25]	GETFIELD 	4 4 5	; "Collapsed"
+	12	[25]	CALL     	2 3 1	; 2 in 0 out
+	13	[27]	RETURN0  	
+constants (6) for 0000029959c57a00:
+	0	S	"WidgetBP"
+	1	S	"Btn_refuse"
+	2	S	"SetVisibility"
+	3	S	"UE"
+	4	S	"ESlateVisibility"
+	5	S	"Collapsed"
+locals (2) for 0000029959c57a00:
+	0	self	1	14
+	1	BtnRefuse	6	14
+upvalues (1) for 0000029959c57a00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LimitAge.lua:29,31> (1 instruction at 0000029959c57b00)
+1 param, 2 slots, 0 upvalues, 1 local, 0 constants, 0 functions
+	1	[31]	RETURN0  	
+constants (0) for 0000029959c57b00:
+locals (1) for 0000029959c57b00:
+	0	self	1	2
+upvalues (0) for 0000029959c57b00:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LimitAge.lua:33,35> (5 instructions at 0000029959c57b90)
+1 param, 4 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[34]	GETFIELD 	1 0 0	; "ViewModel"
+	2	[34]	SELF     	1 1 1k	; "CloseWidget"
+	3	[34]	GETFIELD 	3 0 2	; "WidgetName"
+	4	[34]	CALL     	1 3 1	; 2 in 0 out
+	5	[35]	RETURN0  	
+constants (3) for 0000029959c57b90:
+	0	S	"ViewModel"
+	1	S	"CloseWidget"
+	2	S	"WidgetName"
+locals (1) for 0000029959c57b90:
+	0	self	1	6
+upvalues (0) for 0000029959c57b90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\Controller\c_UMG_Login_LimitAge.lua:37,39> (3 instructions at 0000029959c57c20)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[38]	SELF     	1 0 0k	; "OnClickConfirm"
+	2	[38]	CALL     	1 2 1	; 1 in 0 out
+	3	[39]	RETURN0  	
+constants (1) for 0000029959c57c20:
+	0	S	"OnClickConfirm"
+locals (1) for 0000029959c57c20:
+	0	self	1	4
+upvalues (0) for 0000029959c57c20:

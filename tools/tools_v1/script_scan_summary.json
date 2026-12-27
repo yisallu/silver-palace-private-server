@@ -1,0 +1,125 @@
+{
+  "ext_counts": {
+    ".luac": 7300
+  },
+  "pb_files": [],
+  "hits": {
+    "pak_keys": {
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\EnterGameDefines.luac": [
+        "PakKey"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\EnterGameStep_PakKey.luac": [
+        "RegisterPakKey",
+        "IsRemotePakKeyEnabled",
+        "ReadPakEncryptionGuidDigits",
+        "pak_key",
+        "pakKey",
+        "PakKey"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\g_DataManager.luac": [
+        "OnAllPakMounted"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\g_MultiLanguageManager.luac": [
+        "OnAllPakMounted"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\g_MusicManager.luac": [
+        "OnAllPakMounted"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\g_UIAudioManager.luac": [
+        "OnAllPakMounted"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\g_VersionUpdateManager.luac": [
+        "SetAllowedMountPaks",
+        "OnAllPakMounted",
+        "OnPakMountBlocked"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\MainModule_LoginV1.luac": [
+        "OnAllPakMounted",
+        "OnPakMountBlocked"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\s_Login_EnterGame_System.luac": [
+        "PakKey"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\s_VU_VU_VersionUpdate.luac": [
+        "TryMountStagePaks"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\UMG_Common_LoadingWidget.luac": [
+        "OnAllPakMounted"
+      ]
+    },
+    "hesdk_dir": {
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\CPPUtil.luac": [
+        "query_client_url"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\c_UMG_FollowReward_Main.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\c_UMG_Mail_Main_Panel.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\c_UMG_PSNBind_Login.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\c_UMG_PSNBind_PrivacyPolicy.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\c_UMG_Setting_Main.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\c_UMG_Setting_Main_StartUp.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\c_UMG_UserLogin_Main.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\g_GMSystem.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\g_HESDKExt.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\g_MultiLanguageManager.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\g_VersionUpdateManager.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\HotUpdateUtils.luac": [
+        "queryversionres"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\NpWebApi.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\ServerDirScheduler.luac": [
+        "server_info"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\ServerSelectionFlow.luac": [
+        "server_info"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\SM_VU_VersionUpdate.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\StartUpLevelDev.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\s_CSM_FR_FollowReward.luac": [
+        "HeSDK"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\s_Login_Login_SystemV1.luac": [
+        "server_info"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\s_VU_VU_VersionUpdate.luac": [
+        "HeSDK"
+      ]
+    },
+    "net_login": {
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\ConnectInfo.luac": [
+        "CSMsgPkg"
+      ],
+      "SilverPalace\\Content\\ScriptBytecode\\PC\\ProtoMsgId.luac": [
+        "CS_ACCOUNT_LOGIN",
+        "SC_ACCOUNT_LOGIN"
+      ]
+    }
+  }
+}

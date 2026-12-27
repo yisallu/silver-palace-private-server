@@ -1,0 +1,193 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_ServerSelectV1_Base.lua:0,0> (26 instructions at 000001d2fd7f62d0)
+0+ params, 2 slots, 1 upvalue, 1 local, 13 constants, 8 functions
+	1	[1]	VARARGPREP	0
+	2	[4]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[4]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[4]	GETTABUP 	1 0 0	; _ENV "_SP"
+	5	[4]	GETFIELD 	1 1 2	; "CommonDefine"
+	6	[4]	GETFIELD 	1 1 3	; "LuaFilePath"
+	7	[4]	GETFIELD 	1 1 4	; "SubModuleControllerBase"
+	8	[4]	CALL     	0 2 2	; 1 in 1 out
+	9	[18]	CLOSURE  	1 0	; 000001d2fd7f7700
+	10	[16]	SETFIELD 	0 5 1	; "OnInitialize"
+	11	[22]	CLOSURE  	1 1	; 000001d2fd7f7790
+	12	[20]	SETFIELD 	0 6 1	; "OnUnInitialize"
+	13	[26]	CLOSURE  	1 2	; 000001d2fd7f78c0
+	14	[24]	SETFIELD 	0 7 1	; "OnShow"
+	15	[30]	CLOSURE  	1 3	; 000001d2fd7f79f0
+	16	[28]	SETFIELD 	0 8 1	; "OnHidden"
+	17	[35]	CLOSURE  	1 4	; 000001d2fd7f8330
+	18	[33]	SETFIELD 	0 9 1	; "Button_Close_OnClicked"
+	19	[39]	CLOSURE  	1 5	; 000001d2fd7f8470
+	20	[37]	SETFIELD 	0 10 1	; "Button_Cancel_OnClicked"
+	21	[43]	CLOSURE  	1 6	; 000001d2fd7f85b0
+	22	[41]	SETFIELD 	0 11 1	; "Button_Confirm_OnClicked"
+	23	[47]	CLOSURE  	1 7	; 000001d2fd7fcd10
+	24	[45]	SETFIELD 	0 12 1	; "EditableText_ServerSearch_OnTextChanged"
+	25	[50]	RETURN   	0 2 1	; 1 out
+	26	[50]	RETURN   	1 1 1	; 0 out
+constants (13) for 000001d2fd7f62d0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"CommonDefine"
+	3	S	"LuaFilePath"
+	4	S	"SubModuleControllerBase"
+	5	S	"OnInitialize"
+	6	S	"OnUnInitialize"
+	7	S	"OnShow"
+	8	S	"OnHidden"
+	9	S	"Button_Close_OnClicked"
+	10	S	"Button_Cancel_OnClicked"
+	11	S	"Button_Confirm_OnClicked"
+	12	S	"EditableText_ServerSearch_OnTextChanged"
+locals (1) for 000001d2fd7f62d0:
+	0	c_UMG_Login_ServerSelectV1_Base	9	27
+upvalues (1) for 000001d2fd7f62d0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_ServerSelectV1_Base.lua:16,18> (6 instructions at 000001d2fd7f7700)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[17]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[17]	GETFIELD 	1 1 1	; "Logger"
+	3	[17]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[17]	LOADK    	2 3	; "c_UMG_Login_ServerSelectV1_Base:OnInitialize Please override this function on Controller"
+	5	[17]	CALL     	1 2 1	; 1 in 0 out
+	6	[18]	RETURN0  	
+constants (4) for 000001d2fd7f7700:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_ServerSelectV1_Base:OnInitialize Please override this function on Controller"
+locals (1) for 000001d2fd7f7700:
+	0	self	1	7
+upvalues (1) for 000001d2fd7f7700:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_ServerSelectV1_Base.lua:20,22> (6 instructions at 000001d2fd7f7790)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[21]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[21]	GETFIELD 	1 1 1	; "Logger"
+	3	[21]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[21]	LOADK    	2 3	; "c_UMG_Login_ServerSelectV1_Base:OnUnInitialize Please override this function on Controller"
+	5	[21]	CALL     	1 2 1	; 1 in 0 out
+	6	[22]	RETURN0  	
+constants (4) for 000001d2fd7f7790:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_ServerSelectV1_Base:OnUnInitialize Please override this function on Controller"
+locals (1) for 000001d2fd7f7790:
+	0	self	1	7
+upvalues (1) for 000001d2fd7f7790:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_ServerSelectV1_Base.lua:24,26> (6 instructions at 000001d2fd7f78c0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[25]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[25]	GETFIELD 	1 1 1	; "Logger"
+	3	[25]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[25]	LOADK    	2 3	; "c_UMG_Login_ServerSelectV1_Base:OnShow Please override this function on Controller"
+	5	[25]	CALL     	1 2 1	; 1 in 0 out
+	6	[26]	RETURN0  	
+constants (4) for 000001d2fd7f78c0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_ServerSelectV1_Base:OnShow Please override this function on Controller"
+locals (1) for 000001d2fd7f78c0:
+	0	self	1	7
+upvalues (1) for 000001d2fd7f78c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_ServerSelectV1_Base.lua:28,30> (6 instructions at 000001d2fd7f79f0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[29]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[29]	GETFIELD 	1 1 1	; "Logger"
+	3	[29]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[29]	LOADK    	2 3	; "c_UMG_Login_ServerSelectV1_Base:OnHidden Please override this function on Controller"
+	5	[29]	CALL     	1 2 1	; 1 in 0 out
+	6	[30]	RETURN0  	
+constants (4) for 000001d2fd7f79f0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_ServerSelectV1_Base:OnHidden Please override this function on Controller"
+locals (1) for 000001d2fd7f79f0:
+	0	self	1	7
+upvalues (1) for 000001d2fd7f79f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_ServerSelectV1_Base.lua:33,35> (6 instructions at 000001d2fd7f8330)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[34]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[34]	GETFIELD 	1 1 1	; "Logger"
+	3	[34]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[34]	LOADK    	2 3	; "c_UMG_Login_ServerSelectV1_Base:Button_Close_OnClicked Please override this function on Controller"
+	5	[34]	CALL     	1 2 1	; 1 in 0 out
+	6	[35]	RETURN0  	
+constants (4) for 000001d2fd7f8330:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_ServerSelectV1_Base:Button_Close_OnClicked Please override this function on Controller"
+locals (1) for 000001d2fd7f8330:
+	0	self	1	7
+upvalues (1) for 000001d2fd7f8330:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_ServerSelectV1_Base.lua:37,39> (6 instructions at 000001d2fd7f8470)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[38]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[38]	GETFIELD 	1 1 1	; "Logger"
+	3	[38]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[38]	LOADK    	2 3	; "c_UMG_Login_ServerSelectV1_Base:Button_Cancel_OnClicked Please override this function on Controller"
+	5	[38]	CALL     	1 2 1	; 1 in 0 out
+	6	[39]	RETURN0  	
+constants (4) for 000001d2fd7f8470:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_ServerSelectV1_Base:Button_Cancel_OnClicked Please override this function on Controller"
+locals (1) for 000001d2fd7f8470:
+	0	self	1	7
+upvalues (1) for 000001d2fd7f8470:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_ServerSelectV1_Base.lua:41,43> (6 instructions at 000001d2fd7f85b0)
+1 param, 3 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[42]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[42]	GETFIELD 	1 1 1	; "Logger"
+	3	[42]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[42]	LOADK    	2 3	; "c_UMG_Login_ServerSelectV1_Base:Button_Confirm_OnClicked Please override this function on Controller"
+	5	[42]	CALL     	1 2 1	; 1 in 0 out
+	6	[43]	RETURN0  	
+constants (4) for 000001d2fd7f85b0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_ServerSelectV1_Base:Button_Confirm_OnClicked Please override this function on Controller"
+locals (1) for 000001d2fd7f85b0:
+	0	self	1	7
+upvalues (1) for 000001d2fd7f85b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ControllerBase\c_UMG_Login_ServerSelectV1_Base.lua:45,47> (6 instructions at 000001d2fd7fcd10)
+3 params, 5 slots, 1 upvalue, 3 locals, 4 constants, 0 functions
+	1	[46]	GETTABUP 	3 0 0	; _ENV "_SP"
+	2	[46]	GETFIELD 	3 3 1	; "Logger"
+	3	[46]	GETFIELD 	3 3 2	; "LogWarn"
+	4	[46]	LOADK    	4 3	; "c_UMG_Login_ServerSelectV1_Base:EditableText_ServerSearch_OnTextChanged Please override this function on Controller"
+	5	[46]	CALL     	3 2 1	; 1 in 0 out
+	6	[47]	RETURN0  	
+constants (4) for 000001d2fd7fcd10:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"c_UMG_Login_ServerSelectV1_Base:EditableText_ServerSearch_OnTextChanged Please override this function on Controller"
+locals (3) for 000001d2fd7fcd10:
+	0	self	1	7
+	1	newText	1	7
+	2	commitMethod	1	7
+upvalues (1) for 000001d2fd7fcd10:
+	0	_ENV	0	0

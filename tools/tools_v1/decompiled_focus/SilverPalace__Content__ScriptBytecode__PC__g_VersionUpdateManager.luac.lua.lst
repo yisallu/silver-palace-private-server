@@ -1,0 +1,2812 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:0,0> (141 instructions at 000001ae74b66e10)
+0+ params, 8 slots, 1 upvalue, 7 locals, 72 constants, 47 functions
+	1	[1]	VARARGPREP	0
+	2	[1]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[1]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[1]	LOADK    	1 2	; "Global/GlobalSystem/GlobalSystemBase"
+	5	[1]	CALL     	0 2 2	; 1 in 1 out
+	6	[2]	GETTABUP 	1 0 4	; _ENV "require"
+	7	[2]	LOADK    	2 5	; "Global/GlobalSystem/VersionSystem/Authentic"
+	8	[2]	CALL     	1 2 2	; 1 in 1 out
+	9	[2]	SETFIELD 	0 3 1	; "Authentic"
+	10	[3]	GETTABUP 	1 0 4	; _ENV "require"
+	11	[3]	LOADK    	2 7	; "Global/GlobalSystem/VersionSystem/MultiLanguage"
+	12	[3]	CALL     	1 2 2	; 1 in 1 out
+	13	[3]	SETFIELD 	0 6 1	; "MultiLanguage"
+	14	[4]	GETTABUP 	1 0 4	; _ENV "require"
+	15	[4]	LOADK    	2 9	; "Global/GlobalSystem/VersionSystem/Resource"
+	16	[4]	CALL     	1 2 2	; 1 in 1 out
+	17	[4]	SETFIELD 	0 8 1	; "Resource"
+	18	[5]	GETTABUP 	1 0 4	; _ENV "require"
+	19	[5]	LOADK    	2 11	; "Global/GlobalSystem/VersionSystem/RegionUtil"
+	20	[5]	CALL     	1 2 2	; 1 in 1 out
+	21	[5]	SETFIELD 	0 10 1	; "RegionUtil"
+	22	[6]	GETTABUP 	1 0 4	; _ENV "require"
+	23	[6]	LOADK    	2 13	; "Global/GlobalSystem/VersionSystem/VersionQuery"
+	24	[6]	CALL     	1 2 2	; 1 in 1 out
+	25	[6]	SETFIELD 	0 12 1	; "VersionQuery"
+	26	[7]	GETTABUP 	1 0 4	; _ENV "require"
+	27	[7]	LOADK    	2 15	; "Global/GlobalSystem/VersionSystem/RegionLatencyProbe"
+	28	[7]	CALL     	1 2 2	; 1 in 1 out
+	29	[7]	SETFIELD 	0 14 1	; "RegionLatencyProbe"
+	30	[8]	GETTABUP 	1 0 4	; _ENV "require"
+	31	[8]	LOADK    	2 17	; "Global/GlobalSystem/VersionSystem/BasePackageLinkProbe"
+	32	[8]	CALL     	1 2 2	; 1 in 1 out
+	33	[8]	SETFIELD 	0 16 1	; "BasePackageLinkProbe"
+	34	[9]	GETTABUP 	1 0 4	; _ENV "require"
+	35	[9]	LOADK    	2 19	; "StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateUtils"
+	36	[9]	CALL     	1 2 2	; 1 in 1 out
+	37	[9]	SETFIELD 	0 18 1	; "HotUpdateUtils"
+	38	[10]	GETTABUP 	1 0 4	; _ENV "require"
+	39	[10]	LOADK    	2 20	; "Global/GlobalSystem/VersionSystem/ServerSelectionData"
+	40	[10]	CALL     	1 2 2	; 1 in 1 out
+	41	[12]	LOADK    	2 21	; ""
+	42	[13]	LOADK    	3 21	; ""
+	43	[14]	LOADK    	4 22	; "https://apps.apple.com/app/id6758292180"
+	44	[15]	LOADK    	5 23	; "https://apps.apple.com/us/app/silver-palace/id6758292278"
+	45	[17]	LOADK    	6 24	; "https://testflight.apple.com/join/"
+	46	[128]	CLOSURE  	7 0	; 000001ae74b69270
+	47	[20]	SETFIELD 	0 25 7	; "OnInitialize"
+	48	[166]	CLOSURE  	7 1	; 000001ae74b69af0
+	49	[130]	SETFIELD 	0 26 7	; "OnUnInitialize"
+	50	[178]	CLOSURE  	7 2	; 000001ae74b69c90
+	51	[170]	SETFIELD 	0 27 7	; "OnCoreTick"
+	52	[184]	CLOSURE  	7 3	; 000001ae74b66290
+	53	[182]	SETFIELD 	0 28 7	; "RegisterOnVersionUpdateFinished"
+	54	[188]	CLOSURE  	7 4	; 000001ae74b66320
+	55	[186]	SETFIELD 	0 29 7	; "UnregisterOnVersionUpdateFinished"
+	56	[192]	CLOSURE  	7 5	; 000001ae74b663b0
+	57	[190]	SETFIELD 	0 30 7	; "RegisterOnAllPakMounted"
+	58	[196]	CLOSURE  	7 6	; 000001ae74b66440
+	59	[194]	SETFIELD 	0 31 7	; "UnregisterOnAllPakMounted"
+	60	[200]	CLOSURE  	7 7	; 000001ae74b6e810
+	61	[198]	SETFIELD 	0 32 7	; "RegisterOnPakMountBlocked"
+	62	[204]	CLOSURE  	7 8	; 000001ae74b6e8a0
+	63	[202]	SETFIELD 	0 33 7	; "UnregisterOnPakMountBlocked"
+	64	[231]	CLOSURE  	7 9	; 000001ae74b6f700
+	65	[207]	SETFIELD 	0 34 7	; "OnAllPakMountedFromCpp"
+	66	[240]	CLOSURE  	7 10	; 000001ae74b6f3a0
+	67	[233]	SETFIELD 	0 35 7	; "OnPakMountBlockedFromCpp"
+	68	[244]	CLOSURE  	7 11	; 000001ae74b6ec50
+	69	[242]	SETFIELD 	0 36 7	; "IsWorldPakMountDone"
+	70	[249]	CLOSURE  	7 12	; 000001ae74b6ee90
+	71	[247]	SETFIELD 	0 37 7	; "IsWorldPakMountBlocked"
+	72	[254]	CLOSURE  	7 13	; 000001ae74b6ece0
+	73	[252]	SETFIELD 	0 38 7	; "GetWorldPakMountBlockReason"
+	74	[260]	CLOSURE  	7 14	; 000001ae74b6ef20
+	75	[256]	SETFIELD 	0 39 7	; "ResetWorldPakMountState"
+	76	[273]	CLOSURE  	7 15	; 000001ae74b6f670
+	77	[270]	SETFIELD 	0 40 7	; "GetPakFreeSpace"
+	78	[277]	CLOSURE  	7 16	; 000001ae74b6f5e0
+	79	[275]	SETFIELD 	0 41 7	; "GetAudioPakFreeSpace"
+	80	[295]	CLOSURE  	7 17	; 000001ae74b6f790
+	81	[280]	SETFIELD 	0 42 7	; "JumpToVersionUpdate"
+	82	[329]	CLOSURE  	7 18	; 000001ae74b6efb0
+	83	[297]	SETFIELD 	0 43 7	; "JumpToVersionUpdateInner"
+	84	[344]	CLOSURE  	7 19	; 000001ae74b6f160
+	85	[336]	SETFIELD 	0 44 7	; "ResetPaksInfo"
+	86	[353]	CLOSURE  	7 20	; 000001ae74b6ed70
+	87	[347]	SETFIELD 	0 45 7	; "GetPreDownloadProgress"
+	88	[360]	CLOSURE  	7 21	; 000001ae74b6f040
+	89	[355]	SETFIELD 	0 46 7	; "SetPreDownloadProgress"
+	90	[372]	CLOSURE  	7 22	; 000001ae74b6f820
+	91	[363]	SETFIELD 	0 47 7	; "SetPakValidity"
+	92	[385]	CLOSURE  	7 23	; 000001ae74b6e980
+	93	[375]	SETFIELD 	0 48 7	; "GetRetainedResourceMaps"
+	94	[406]	CLOSURE  	7 24	; 000001ae74b6eaa0
+	95	[387]	SETFIELD 	0 49 7	; "PublishFormalMountPaks"
+	96	[413]	CLOSURE  	7 25	; 000001ae74b6ea10
+	97	[408]	SETFIELD 	0 50 7	; "ClearPreDownload"
+	98	[420]	CLOSURE  	7 26	; 000001ae74b6f1f0
+	99	[418]	SETFIELD 	0 51 7	; "IsAudioPakDownloaded"
+	100	[427]	CLOSURE  	7 27	; 000001ae74b6f4c0
+	101	[425]	SETFIELD 	0 52 7	; "GetAudioPakDownloadSize"
+	102	[431]	CLOSURE  	7 28	; 000001ae74b6f280
+	103	[429]	SETFIELD 	0 53 7	; "CollectAudioPakStates"
+	104	[435]	CLOSURE  	7 29	; 000001ae74b6f550
+	105	[433]	SETFIELD 	0 54 7	; "GetAudioPakInfos"
+	106	[439]	CLOSURE  	7 30	; 000001ae74b6eb30
+	107	[437]	SETFIELD 	0 55 7	; "UninstallAudioPak"
+	108	[458]	CLOSURE  	7 31	; 000001ae74b6ee00
+	109	[452]	SETFIELD 	0 56 7	; "UpdateAuthenticInfo"
+	110	[472]	CLOSURE  	7 32	; 000001ae74b76980
+	111	[460]	SETFIELD 	0 57 7	; "ClearAuthenticInfo"
+	112	[476]	CLOSURE  	7 33	; 000001ae74b750c0
+	113	[474]	SETFIELD 	0 58 7	; "SetUserId"
+	114	[480]	CLOSURE  	7 34	; 000001ae74b75a50
+	115	[478]	SETFIELD 	0 59 7	; "GetUserId"
+	116	[510]	CLOSURE  	7 35	; 000001ae74b76a10
+	117	[485]	SETFIELD 	0 60 7	; "GetLoginChannel"
+	118	[514]	CLOSURE  	7 36	; 000001ae74b756f0
+	119	[512]	SETFIELD 	0 61 7	; "SetOnHeLogin"
+	120	[518]	CLOSURE  	7 37	; 000001ae74b75780
+	121	[516]	SETFIELD 	0 62 7	; "IsOnHeLogin"
+	122	[532]	CLOSURE  	7 38	; 000001ae74b75ae0
+	123	[525]	SETFIELD 	0 63 7	; "GetServerSelectionData"
+	124	[540]	CLOSURE  	7 39	; 000001ae74b75b70
+	125	[537]	SETFIELD 	0 64 7	; "IsInLoginProcedure"
+	126	[552]	CLOSURE  	7 40	; 000001ae74b75390
+	127	[544]	SETFIELD 	0 65 7	; "GetVersionUpdateChannel"
+	128	[583]	CLOSURE  	7 41	; 000001ae74b76470
+	129	[561]	SETFIELD 	0 66 7	; "BuildAndroidBasePackageUrl"
+	130	[603]	CLOSURE  	7 42	; 000001ae74b75e40
+	131	[588]	SETFIELD 	0 67 7	; "PickBasePackageKind"
+	132	[631]	CLOSURE  	7 43	; 000001ae74b767d0
+	133	[612]	SETFIELD 	0 68 7	; "BuildBasePackageUrl"
+	134	[677]	CLOSURE  	7 44	; 000001ae74b76620
+	135	[641]	SETFIELD 	0 69 7	; "AppendTfLaunchParams"
+	136	[726]	CLOSURE  	7 45	; 000001ae74b768f0
+	137	[682]	SETFIELD 	0 70 7	; "TryLaunchAndroidBasePackageDownload"
+	138	[773]	CLOSURE  	7 46	; 000001ae74b76aa0
+	139	[730]	SETFIELD 	0 71 7	; "VersionUpdateJump"
+	140	[775]	RETURN   	0 2 1	; 1 out
+	141	[775]	RETURN   	7 1 1	; 0 out
+constants (72) for 000001ae74b66e10:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"Global/GlobalSystem/GlobalSystemBase"
+	3	S	"Authentic"
+	4	S	"require"
+	5	S	"Global/GlobalSystem/VersionSystem/Authentic"
+	6	S	"MultiLanguage"
+	7	S	"Global/GlobalSystem/VersionSystem/MultiLanguage"
+	8	S	"Resource"
+	9	S	"Global/GlobalSystem/VersionSystem/Resource"
+	10	S	"RegionUtil"
+	11	S	"Global/GlobalSystem/VersionSystem/RegionUtil"
+	12	S	"VersionQuery"
+	13	S	"Global/GlobalSystem/VersionSystem/VersionQuery"
+	14	S	"RegionLatencyProbe"
+	15	S	"Global/GlobalSystem/VersionSystem/RegionLatencyProbe"
+	16	S	"BasePackageLinkProbe"
+	17	S	"Global/GlobalSystem/VersionSystem/BasePackageLinkProbe"
+	18	S	"HotUpdateUtils"
+	19	S	"StartUpDev/MainModule_VersionUpdate/SM_VU_VersionUpdate/ModuleSystem/HotUpdateUtils"
+	20	S	"Global/GlobalSystem/VersionSystem/ServerSelectionData"
+	21	S	""
+	22	S	"https://apps.apple.com/app/id6758292180"
+	23	S	"https://apps.apple.com/us/app/silver-palace/id6758292278"
+	24	S	"https://testflight.apple.com/join/"
+	25	S	"OnInitialize"
+	26	S	"OnUnInitialize"
+	27	S	"OnCoreTick"
+	28	S	"RegisterOnVersionUpdateFinished"
+	29	S	"UnregisterOnVersionUpdateFinished"
+	30	S	"RegisterOnAllPakMounted"
+	31	S	"UnregisterOnAllPakMounted"
+	32	S	"RegisterOnPakMountBlocked"
+	33	S	"UnregisterOnPakMountBlocked"
+	34	S	"OnAllPakMountedFromCpp"
+	35	S	"OnPakMountBlockedFromCpp"
+	36	S	"IsWorldPakMountDone"
+	37	S	"IsWorldPakMountBlocked"
+	38	S	"GetWorldPakMountBlockReason"
+	39	S	"ResetWorldPakMountState"
+	40	S	"GetPakFreeSpace"
+	41	S	"GetAudioPakFreeSpace"
+	42	S	"JumpToVersionUpdate"
+	43	S	"JumpToVersionUpdateInner"
+	44	S	"ResetPaksInfo"
+	45	S	"GetPreDownloadProgress"
+	46	S	"SetPreDownloadProgress"
+	47	S	"SetPakValidity"
+	48	S	"GetRetainedResourceMaps"
+	49	S	"PublishFormalMountPaks"
+	50	S	"ClearPreDownload"
+	51	S	"IsAudioPakDownloaded"
+	52	S	"GetAudioPakDownloadSize"
+	53	S	"CollectAudioPakStates"
+	54	S	"GetAudioPakInfos"
+	55	S	"UninstallAudioPak"
+	56	S	"UpdateAuthenticInfo"
+	57	S	"ClearAuthenticInfo"
+	58	S	"SetUserId"
+	59	S	"GetUserId"
+	60	S	"GetLoginChannel"
+	61	S	"SetOnHeLogin"
+	62	S	"IsOnHeLogin"
+	63	S	"GetServerSelectionData"
+	64	S	"IsInLoginProcedure"
+	65	S	"GetVersionUpdateChannel"
+	66	S	"BuildAndroidBasePackageUrl"
+	67	S	"PickBasePackageKind"
+	68	S	"BuildBasePackageUrl"
+	69	S	"AppendTfLaunchParams"
+	70	S	"TryLaunchAndroidBasePackageDownload"
+	71	S	"VersionUpdateJump"
+locals (7) for 000001ae74b66e10:
+	0	VersionUpdateManager	6	142
+	1	ServerSelectionData	41	142
+	2	WebsiteCN	42	142
+	3	WebsiteOverseas	43	142
+	4	AppStoreCN	44	142
+	5	AppStoreOverseas	45	142
+	6	AppStoreTestFlight	46	142
+upvalues (1) for 000001ae74b66e10:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:20,128> (144 instructions at 000001ae74b69270)
+1 param, 6 slots, 2 upvalues, 2 locals, 79 constants, 0 functions
+	1	[21]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[21]	GETFIELD 	1 1 1	; "Logger"
+	3	[21]	GETFIELD 	1 1 2	; "Log"
+	4	[21]	LOADK    	2 3	; "[StartupUpdate] update succeeded"
+	5	[21]	CALL     	1 2 1	; 1 in 0 out
+	6	[22]	GETTABUP 	1 0 0	; _ENV "_SP"
+	7	[22]	SETFIELD 	1 4 0	; "VersionUpdateManager"
+	8	[23]	SETFIELD 	0 5 6k	; "UpdateMode" "Formal"
+	9	[24]	SETFIELD 	0 7 8k	; "PreDownloadContext" nil
+	10	[25]	NEWTABLE 	1 4 0	; 0
+	11	[25]	EXTRAARG 	0
+	12	[25]	SETFIELD 	1 10 11k	; "state" "Unknown"
+	13	[25]	SETFIELD 	1 12 13k	; "planReady" false
+	14	[26]	SETFIELD 	1 14 15k	; "downloadedBytes" 0
+	15	[26]	SETFIELD 	1 16 15k	; "totalBytes" 0
+	16	[26]	SETFIELD 	1 17 15k	; "downloadProgress" 0
+	17	[27]	SETFIELD 	1 18 15k	; "verifyProgress" 0
+	18	[27]	SETFIELD 	1 19 15k	; "speedBytesPerSec" 0
+	19	[27]	SETFIELD 	0 9 1	; "PreDownloadProgress"
+	20	[30]	GETTABUP 	1 0 0	; _ENV "_SP"
+	21	[30]	GETFIELD 	1 1 21	; "CPPUtil"
+	22	[30]	GETFIELD 	1 1 20	; "IsHotUpdate"
+	23	[30]	CALL     	1 1 2	; 0 in 1 out
+	24	[30]	TEST     	1 0
+	25	[30]	JMP      	3	; to 29
+	26	[30]	GETTABUP 	1 0 0	; _ENV "_SP"
+	27	[30]	GETFIELD 	1 1 22	; "IsEditor"
+	28	[30]	NOT      	1 1
+	29	[30]	SETFIELD 	0 20 1	; "IsHotUpdate"
+	30	[32]	SETFIELD 	0 23 8k	; "ClientUrlMap" nil
+	31	[33]	SETFIELD 	0 24 8k	; "IsAuditVersion" nil
+	32	[34]	SETFIELD 	0 25 13k	; "AuditNoDownload" false
+	33	[36]	GETTABUP 	1 1 27	; ServerSelectionData "New"
+	34	[36]	CALL     	1 1 2	; 0 in 1 out
+	35	[36]	SETFIELD 	0 26 1	; "ServerSelectionData"
+	36	[38]	SETFIELD 	0 28 13k	; "ServerSelectionUrlMap" false
+	37	[42]	GETTABUP 	1 0 0	; _ENV "_SP"
+	38	[42]	GETFIELD 	1 1 30	; "DeclarationUtil"
+	39	[42]	GETFIELD 	1 1 31	; "LuaMultiCastDelegate"
+	40	[42]	CALL     	1 1 2	; 0 in 1 out
+	41	[42]	SETFIELD 	0 29 1	; "OnVersionUpdateFinished"
+	42	[46]	GETTABUP 	1 0 0	; _ENV "_SP"
+	43	[46]	GETFIELD 	1 1 30	; "DeclarationUtil"
+	44	[46]	GETFIELD 	1 1 31	; "LuaMultiCastDelegate"
+	45	[46]	CALL     	1 1 2	; 0 in 1 out
+	46	[46]	SETFIELD 	0 32 1	; "OnAllPakMounted"
+	47	[47]	GETTABUP 	1 0 0	; _ENV "_SP"
+	48	[47]	GETFIELD 	1 1 34	; "ThirdPartyCppEventCenter"
+	49	[47]	SELF     	1 1 35k	; "RegisterCppEvent"
+	50	[48]	GETTABUP 	3 0 36	; _ENV "UE"
+	51	[48]	GETFIELD 	3 3 37	; "EThirdPartyLuaEvent"
+	52	[48]	GETFIELD 	3 3 32	; "OnAllPakMounted"
+	53	[48]	MOVE     	4 0
+	54	[48]	GETFIELD 	5 0 38	; "OnAllPakMountedFromCpp"
+	55	[47]	CALL     	1 5 2	; 4 in 1 out
+	56	[48]	SETFIELD 	0 33 1	; "OnAllPakMountedEventID"
+	57	[50]	GETTABUP 	1 0 0	; _ENV "_SP"
+	58	[50]	GETFIELD 	1 1 30	; "DeclarationUtil"
+	59	[50]	GETFIELD 	1 1 31	; "LuaMultiCastDelegate"
+	60	[50]	CALL     	1 1 2	; 0 in 1 out
+	61	[50]	SETFIELD 	0 39 1	; "OnPakMountBlocked"
+	62	[51]	GETTABUP 	1 0 0	; _ENV "_SP"
+	63	[51]	GETFIELD 	1 1 34	; "ThirdPartyCppEventCenter"
+	64	[51]	SELF     	1 1 35k	; "RegisterCppEvent"
+	65	[52]	GETTABUP 	3 0 36	; _ENV "UE"
+	66	[52]	GETFIELD 	3 3 37	; "EThirdPartyLuaEvent"
+	67	[52]	GETFIELD 	3 3 39	; "OnPakMountBlocked"
+	68	[52]	MOVE     	4 0
+	69	[52]	GETFIELD 	5 0 41	; "OnPakMountBlockedFromCpp"
+	70	[51]	CALL     	1 5 2	; 4 in 1 out
+	71	[52]	SETFIELD 	0 40 1	; "OnPakMountBlockedEventID"
+	72	[54]	SETFIELD 	0 42 13k	; "bWorldPakMountDone" false
+	73	[56]	SETFIELD 	0 43 13k	; "bWorldPakMountBlocked" false
+	74	[58]	SETFIELD 	0 44 15k	; "WorldPakMountBlockReason" 0
+	75	[61]	GETTABUP 	1 0 0	; _ENV "_SP"
+	76	[61]	GETFIELD 	1 1 21	; "CPPUtil"
+	77	[61]	GETFIELD 	1 1 46	; "GetConfigVersion"
+	78	[61]	CALL     	1 1 2	; 0 in 1 out
+	79	[61]	SETFIELD 	0 45 1	; "Version"
+	80	[65]	GETTABUP 	1 0 0	; _ENV "_SP"
+	81	[65]	GETFIELD 	1 1 47	; "LocalCacheManager"
+	82	[65]	TEST     	1 0
+	83	[65]	JMP      	16	; to 100
+	84	[66]	GETTABUP 	1 0 0	; _ENV "_SP"
+	85	[66]	GETFIELD 	1 1 47	; "LocalCacheManager"
+	86	[66]	SELF     	1 1 48k	; "GetLCCommonSetting"
+	87	[66]	LOADI    	3 1
+	88	[66]	GETTABUP 	4 0 0	; _ENV "_SP"
+	89	[66]	GETFIELD 	4 4 47	; "LocalCacheManager"
+	90	[66]	GETFIELD 	4 4 49	; "SystemType"
+	91	[66]	GETFIELD 	4 4 50	; "Login"
+	92	[66]	LOADK    	5 51	; "IsSkipSplash"
+	93	[66]	CALL     	1 5 2	; 4 in 1 out
+	94	[67]	EQK      	1 52 1	; "true"
+	95	[67]	JMP      	1	; to 97
+	96	[67]	LFALSESKIP	2
+	97	[67]	LOADTRUE 	2
+	98	[67]	SETFIELD 	0 51 2	; "IsSkipSplash"
+	99	[67]	JMP      	1	; to 101
+	100	[69]	SETFIELD 	0 51 13k	; "IsSkipSplash" false
+	101	[99]	SETFIELD 	0 53 54k	; "IsFormal" true
+	102	[102]	NEWTABLE 	1 5 0	; 0
+	103	[102]	EXTRAARG 	0
+	104	[103]	SETFIELD 	1 56 57k	; "AppID" "silver"
+	105	[104]	SETFIELD 	1 58 59k	; "ChannelName" ""
+	106	[105]	SETFIELD 	1 60 59k	; "ChannelToken" ""
+	107	[106]	SETFIELD 	1 61 59k	; "HeiToken" ""
+	108	[107]	SETFIELD 	1 62 59k	; "ChannelUid" ""
+	109	[108]	SETFIELD 	1 63 59k	; "UserId" ""
+	110	[109]	SETFIELD 	1 45 59k	; "Version" ""
+	111	[110]	SETFIELD 	1 64 13k	; "bOnHeLogin" false
+	112	[111]	SETFIELD 	1 65 13k	; "bInAntiAddiction" false
+	113	[112]	SETFIELD 	0 55 1	; "AuthenticInfo"
+	114	[114]	SELF     	1 0 66k	; "ResetPaksInfo"
+	115	[114]	CALL     	1 2 1	; 1 in 0 out
+	116	[116]	GETFIELD 	1 0 67	; "Authentic"
+	117	[116]	SELF     	1 1 68k	; "OnInitialize"
+	118	[116]	CALL     	1 2 1	; 1 in 0 out
+	119	[117]	GETFIELD 	1 0 69	; "MultiLanguage"
+	120	[117]	SELF     	1 1 68k	; "OnInitialize"
+	121	[117]	CALL     	1 2 1	; 1 in 0 out
+	122	[118]	GETFIELD 	1 0 70	; "Resource"
+	123	[118]	SELF     	1 1 68k	; "OnInitialize"
+	124	[118]	CALL     	1 2 1	; 1 in 0 out
+	125	[119]	GETFIELD 	1 0 71	; "RegionUtil"
+	126	[119]	SELF     	1 1 68k	; "OnInitialize"
+	127	[119]	CALL     	1 2 1	; 1 in 0 out
+	128	[122]	GETFIELD 	1 0 72	; "VersionQuery"
+	129	[122]	SELF     	1 1 68k	; "OnInitialize"
+	130	[122]	CALL     	1 2 1	; 1 in 0 out
+	131	[123]	GETFIELD 	1 0 73	; "RegionLatencyProbe"
+	132	[123]	SELF     	1 1 68k	; "OnInitialize"
+	133	[123]	CALL     	1 2 1	; 1 in 0 out
+	134	[125]	GETFIELD 	1 0 74	; "BasePackageLinkProbe"
+	135	[125]	SELF     	1 1 68k	; "OnInitialize"
+	136	[125]	CALL     	1 2 1	; 1 in 0 out
+	137	[127]	GETTABUP 	1 0 0	; _ENV "_SP"
+	138	[127]	GETFIELD 	1 1 76	; "LuaCoreTicker"
+	139	[127]	SELF     	1 1 77k	; "RegisterLuaCoreTick_Global"
+	140	[127]	MOVE     	3 0
+	141	[127]	GETFIELD 	4 0 78	; "OnCoreTick"
+	142	[127]	CALL     	1 4 2	; 3 in 1 out
+	143	[127]	SETFIELD 	0 75 1	; "CoreTickHandle"
+	144	[128]	RETURN0  	
+constants (79) for 000001ae74b69270:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[StartupUpdate] update succeeded"
+	4	S	"VersionUpdateManager"
+	5	S	"UpdateMode"
+	6	S	"Formal"
+	7	S	"PreDownloadContext"
+	8	N	nil
+	9	S	"PreDownloadProgress"
+	10	S	"state"
+	11	S	"Unknown"
+	12	S	"planReady"
+	13	B	false
+	14	S	"downloadedBytes"
+	15	I	0
+	16	S	"totalBytes"
+	17	S	"downloadProgress"
+	18	S	"verifyProgress"
+	19	S	"speedBytesPerSec"
+	20	S	"IsHotUpdate"
+	21	S	"CPPUtil"
+	22	S	"IsEditor"
+	23	S	"ClientUrlMap"
+	24	S	"IsAuditVersion"
+	25	S	"AuditNoDownload"
+	26	S	"ServerSelectionData"
+	27	S	"New"
+	28	S	"ServerSelectionUrlMap"
+	29	S	"OnVersionUpdateFinished"
+	30	S	"DeclarationUtil"
+	31	S	"LuaMultiCastDelegate"
+	32	S	"OnAllPakMounted"
+	33	S	"OnAllPakMountedEventID"
+	34	S	"ThirdPartyCppEventCenter"
+	35	S	"RegisterCppEvent"
+	36	S	"UE"
+	37	S	"EThirdPartyLuaEvent"
+	38	S	"OnAllPakMountedFromCpp"
+	39	S	"OnPakMountBlocked"
+	40	S	"OnPakMountBlockedEventID"
+	41	S	"OnPakMountBlockedFromCpp"
+	42	S	"bWorldPakMountDone"
+	43	S	"bWorldPakMountBlocked"
+	44	S	"WorldPakMountBlockReason"
+	45	S	"Version"
+	46	S	"GetConfigVersion"
+	47	S	"LocalCacheManager"
+	48	S	"GetLCCommonSetting"
+	49	S	"SystemType"
+	50	S	"Login"
+	51	S	"IsSkipSplash"
+	52	S	"true"
+	53	S	"IsFormal"
+	54	B	true
+	55	S	"AuthenticInfo"
+	56	S	"AppID"
+	57	S	"silver"
+	58	S	"ChannelName"
+	59	S	""
+	60	S	"ChannelToken"
+	61	S	"HeiToken"
+	62	S	"ChannelUid"
+	63	S	"UserId"
+	64	S	"bOnHeLogin"
+	65	S	"bInAntiAddiction"
+	66	S	"ResetPaksInfo"
+	67	S	"Authentic"
+	68	S	"OnInitialize"
+	69	S	"MultiLanguage"
+	70	S	"Resource"
+	71	S	"RegionUtil"
+	72	S	"VersionQuery"
+	73	S	"RegionLatencyProbe"
+	74	S	"BasePackageLinkProbe"
+	75	S	"CoreTickHandle"
+	76	S	"LuaCoreTicker"
+	77	S	"RegisterLuaCoreTick_Global"
+	78	S	"OnCoreTick"
+locals (2) for 000001ae74b69270:
+	0	self	1	145
+	1	settingStr	94	99
+upvalues (2) for 000001ae74b69270:
+	0	_ENV	0	0
+	1	ServerSelectionData	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:130,166> (63 instructions at 000001ae74b69af0)
+1 param, 4 slots, 1 upvalue, 1 local, 24 constants, 0 functions
+	1	[131]	GETFIELD 	1 0 0	; "Authentic"
+	2	[131]	SELF     	1 1 1k	; "OnUnInitialize"
+	3	[131]	CALL     	1 2 1	; 1 in 0 out
+	4	[132]	GETFIELD 	1 0 2	; "MultiLanguage"
+	5	[132]	SELF     	1 1 1k	; "OnUnInitialize"
+	6	[132]	CALL     	1 2 1	; 1 in 0 out
+	7	[133]	GETFIELD 	1 0 3	; "Resource"
+	8	[133]	SELF     	1 1 1k	; "OnUnInitialize"
+	9	[133]	CALL     	1 2 1	; 1 in 0 out
+	10	[134]	GETFIELD 	1 0 4	; "RegionUtil"
+	11	[134]	SELF     	1 1 1k	; "OnUnInitialize"
+	12	[134]	CALL     	1 2 1	; 1 in 0 out
+	13	[135]	GETFIELD 	1 0 5	; "VersionQuery"
+	14	[135]	SELF     	1 1 1k	; "OnUnInitialize"
+	15	[135]	CALL     	1 2 1	; 1 in 0 out
+	16	[136]	GETFIELD 	1 0 6	; "RegionLatencyProbe"
+	17	[136]	SELF     	1 1 1k	; "OnUnInitialize"
+	18	[136]	CALL     	1 2 1	; 1 in 0 out
+	19	[138]	GETFIELD 	1 0 7	; "CoreTickHandle"
+	20	[138]	TEST     	1 0
+	21	[138]	JMP      	6	; to 28
+	22	[139]	GETTABUP 	1 0 8	; _ENV "_SP"
+	23	[139]	GETFIELD 	1 1 9	; "LuaCoreTicker"
+	24	[139]	SELF     	1 1 10k	; "UnRegisterLuaCoreTick_Global"
+	25	[139]	GETFIELD 	3 0 7	; "CoreTickHandle"
+	26	[139]	CALL     	1 3 1	; 2 in 0 out
+	27	[140]	SETFIELD 	0 7 11k	; "CoreTickHandle" nil
+	28	[143]	GETFIELD 	1 0 12	; "OnAllPakMountedEventID"
+	29	[143]	TEST     	1 0
+	30	[143]	JMP      	6	; to 37
+	31	[144]	GETTABUP 	1 0 8	; _ENV "_SP"
+	32	[144]	GETFIELD 	1 1 13	; "ThirdPartyCppEventCenter"
+	33	[144]	SELF     	1 1 14k	; "UnRegisterCppEvent"
+	34	[144]	GETFIELD 	3 0 12	; "OnAllPakMountedEventID"
+	35	[144]	CALL     	1 3 1	; 2 in 0 out
+	36	[145]	SETFIELD 	0 12 11k	; "OnAllPakMountedEventID" nil
+	37	[148]	GETFIELD 	1 0 15	; "OnPakMountBlockedEventID"
+	38	[148]	TEST     	1 0
+	39	[148]	JMP      	6	; to 46
+	40	[149]	GETTABUP 	1 0 8	; _ENV "_SP"
+	41	[149]	GETFIELD 	1 1 13	; "ThirdPartyCppEventCenter"
+	42	[149]	SELF     	1 1 14k	; "UnRegisterCppEvent"
+	43	[149]	GETFIELD 	3 0 15	; "OnPakMountBlockedEventID"
+	44	[149]	CALL     	1 3 1	; 2 in 0 out
+	45	[150]	SETFIELD 	0 15 11k	; "OnPakMountBlockedEventID" nil
+	46	[153]	GETFIELD 	1 0 16	; "OnAllPakMounted"
+	47	[153]	TEST     	1 0
+	48	[153]	JMP      	4	; to 53
+	49	[154]	GETFIELD 	1 0 16	; "OnAllPakMounted"
+	50	[154]	SELF     	1 1 17k	; "RemoveAll"
+	51	[154]	CALL     	1 2 1	; 1 in 0 out
+	52	[155]	SETFIELD 	0 16 11k	; "OnAllPakMounted" nil
+	53	[158]	GETFIELD 	1 0 18	; "OnPakMountBlocked"
+	54	[158]	TEST     	1 0
+	55	[158]	JMP      	4	; to 60
+	56	[159]	GETFIELD 	1 0 18	; "OnPakMountBlocked"
+	57	[159]	SELF     	1 1 17k	; "RemoveAll"
+	58	[159]	CALL     	1 2 1	; 1 in 0 out
+	59	[160]	SETFIELD 	0 18 11k	; "OnPakMountBlocked" nil
+	60	[163]	SETFIELD 	0 19 20k	; "bWorldPakMountDone" false
+	61	[164]	SETFIELD 	0 21 20k	; "bWorldPakMountBlocked" false
+	62	[165]	SETFIELD 	0 22 23k	; "WorldPakMountBlockReason" 0
+	63	[166]	RETURN0  	
+constants (24) for 000001ae74b69af0:
+	0	S	"Authentic"
+	1	S	"OnUnInitialize"
+	2	S	"MultiLanguage"
+	3	S	"Resource"
+	4	S	"RegionUtil"
+	5	S	"VersionQuery"
+	6	S	"RegionLatencyProbe"
+	7	S	"CoreTickHandle"
+	8	S	"_SP"
+	9	S	"LuaCoreTicker"
+	10	S	"UnRegisterLuaCoreTick_Global"
+	11	N	nil
+	12	S	"OnAllPakMountedEventID"
+	13	S	"ThirdPartyCppEventCenter"
+	14	S	"UnRegisterCppEvent"
+	15	S	"OnPakMountBlockedEventID"
+	16	S	"OnAllPakMounted"
+	17	S	"RemoveAll"
+	18	S	"OnPakMountBlocked"
+	19	S	"bWorldPakMountDone"
+	20	B	false
+	21	S	"bWorldPakMountBlocked"
+	22	S	"WorldPakMountBlockReason"
+	23	I	0
+locals (1) for 000001ae74b69af0:
+	0	self	1	64
+upvalues (1) for 000001ae74b69af0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:170,178> (9 instructions at 000001ae74b69c90)
+2 params, 5 slots, 0 upvalues, 2 locals, 5 constants, 0 functions
+	1	[173]	GETFIELD 	2 0 0	; "bJumpToVersionUpdate"
+	2	[173]	TEST     	2 0
+	3	[173]	JMP      	5	; to 9
+	4	[174]	SETFIELD 	0 0 1k	; "bJumpToVersionUpdate" false
+	5	[175]	SELF     	2 0 2k	; "JumpToVersionUpdateInner"
+	6	[175]	GETFIELD 	4 0 3	; "argsJumpToVersionUpdate"
+	7	[175]	CALL     	2 3 1	; 2 in 0 out
+	8	[176]	SETFIELD 	0 3 4k	; "argsJumpToVersionUpdate" nil
+	9	[178]	RETURN0  	
+constants (5) for 000001ae74b69c90:
+	0	S	"bJumpToVersionUpdate"
+	1	B	false
+	2	S	"JumpToVersionUpdateInner"
+	3	S	"argsJumpToVersionUpdate"
+	4	N	nil
+locals (2) for 000001ae74b69c90:
+	0	self	1	10
+	1	DeltaTime	1	10
+upvalues (0) for 000001ae74b69c90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:182,184> (9 instructions at 000001ae74b66290)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[182]	VARARGPREP	3
+	2	[183]	GETFIELD 	3 0 0	; "OnVersionUpdateFinished"
+	3	[183]	SELF     	3 3 1k	; "Register"
+	4	[183]	MOVE     	5 1
+	5	[183]	MOVE     	6 2
+	6	[183]	VARARG   	7 0	; all out
+	7	[183]	TAILCALL 	3 0 4	; -1 in
+	8	[183]	RETURN   	3 0 4	; all out
+	9	[184]	RETURN   	3 1 4	; 0 out
+constants (2) for 000001ae74b66290:
+	0	S	"OnVersionUpdateFinished"
+	1	S	"Register"
+locals (3) for 000001ae74b66290:
+	0	self	1	10
+	1	obj	1	10
+	2	func	1	10
+upvalues (0) for 000001ae74b66290:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:186,188> (5 instructions at 000001ae74b66320)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[187]	GETFIELD 	2 0 0	; "OnVersionUpdateFinished"
+	2	[187]	SELF     	2 2 1k	; "UnRegister"
+	3	[187]	MOVE     	4 1
+	4	[187]	CALL     	2 3 1	; 2 in 0 out
+	5	[188]	RETURN0  	
+constants (2) for 000001ae74b66320:
+	0	S	"OnVersionUpdateFinished"
+	1	S	"UnRegister"
+locals (2) for 000001ae74b66320:
+	0	self	1	6
+	1	bindId	1	6
+upvalues (0) for 000001ae74b66320:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:190,192> (9 instructions at 000001ae74b663b0)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[190]	VARARGPREP	3
+	2	[191]	GETFIELD 	3 0 0	; "OnAllPakMounted"
+	3	[191]	SELF     	3 3 1k	; "Register"
+	4	[191]	MOVE     	5 1
+	5	[191]	MOVE     	6 2
+	6	[191]	VARARG   	7 0	; all out
+	7	[191]	TAILCALL 	3 0 4	; -1 in
+	8	[191]	RETURN   	3 0 4	; all out
+	9	[192]	RETURN   	3 1 4	; 0 out
+constants (2) for 000001ae74b663b0:
+	0	S	"OnAllPakMounted"
+	1	S	"Register"
+locals (3) for 000001ae74b663b0:
+	0	self	1	10
+	1	obj	1	10
+	2	func	1	10
+upvalues (0) for 000001ae74b663b0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:194,196> (5 instructions at 000001ae74b66440)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[195]	GETFIELD 	2 0 0	; "OnAllPakMounted"
+	2	[195]	SELF     	2 2 1k	; "UnRegister"
+	3	[195]	MOVE     	4 1
+	4	[195]	CALL     	2 3 1	; 2 in 0 out
+	5	[196]	RETURN0  	
+constants (2) for 000001ae74b66440:
+	0	S	"OnAllPakMounted"
+	1	S	"UnRegister"
+locals (2) for 000001ae74b66440:
+	0	self	1	6
+	1	bindId	1	6
+upvalues (0) for 000001ae74b66440:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:198,200> (9 instructions at 000001ae74b6e810)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[198]	VARARGPREP	3
+	2	[199]	GETFIELD 	3 0 0	; "OnPakMountBlocked"
+	3	[199]	SELF     	3 3 1k	; "Register"
+	4	[199]	MOVE     	5 1
+	5	[199]	MOVE     	6 2
+	6	[199]	VARARG   	7 0	; all out
+	7	[199]	TAILCALL 	3 0 4	; -1 in
+	8	[199]	RETURN   	3 0 4	; all out
+	9	[200]	RETURN   	3 1 4	; 0 out
+constants (2) for 000001ae74b6e810:
+	0	S	"OnPakMountBlocked"
+	1	S	"Register"
+locals (3) for 000001ae74b6e810:
+	0	self	1	10
+	1	obj	1	10
+	2	func	1	10
+upvalues (0) for 000001ae74b6e810:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:202,204> (5 instructions at 000001ae74b6e8a0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[203]	GETFIELD 	2 0 0	; "OnPakMountBlocked"
+	2	[203]	SELF     	2 2 1k	; "UnRegister"
+	3	[203]	MOVE     	4 1
+	4	[203]	CALL     	2 3 1	; 2 in 0 out
+	5	[204]	RETURN0  	
+constants (2) for 000001ae74b6e8a0:
+	0	S	"OnPakMountBlocked"
+	1	S	"UnRegister"
+locals (2) for 000001ae74b6e8a0:
+	0	self	1	6
+	1	bindId	1	6
+upvalues (0) for 000001ae74b6e8a0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:207,231> (54 instructions at 000001ae74b6f700)
+1 param, 13 slots, 1 upvalue, 9 locals, 24 constants, 0 functions
+	1	[208]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[208]	GETFIELD 	1 1 1	; "Logger"
+	3	[208]	GETFIELD 	1 1 2	; "Log"
+	4	[208]	LOADK    	2 3	; "[VersionUpdateManager] OnAllPakMountedFromCpp: all world paks mounted, broadcasting"
+	5	[208]	CALL     	1 2 1	; 1 in 0 out
+	6	[213]	GETTABUP 	1 0 4	; _ENV "UE"
+	7	[213]	GETFIELD 	1 1 5	; "UVersionUpdateExt"
+	8	[213]	GETFIELD 	1 1 6	; "Get"
+	9	[213]	CALL     	1 1 2	; 0 in 1 out
+	10	[214]	LOADI    	2 0
+	11	[215]	GETTABUP 	3 0 7	; _ENV "pairs"
+	12	[215]	GETFIELD 	4 0 8	; "PaksInfo"
+	13	[215]	CALL     	3 2 5	; 1 in 4 out
+	14	[215]	TFORPREP 	3 20	; to 35
+	15	[216]	GETFIELD 	9 8 9	; "shouldDownload"
+	16	[216]	TEST     	9 0
+	17	[216]	JMP      	17	; to 35
+	18	[216]	GETFIELD 	9 8 10	; "isValid"
+	19	[216]	TEST     	9 1
+	20	[216]	JMP      	14	; to 35
+	21	[217]	GETFIELD 	9 8 11	; "localPath"
+	22	[217]	TEST     	9 0
+	23	[217]	JMP      	11	; to 35
+	24	[217]	SELF     	9 1 12k	; "GetFileSize"
+	25	[217]	GETFIELD 	11 8 11	; "localPath"
+	26	[217]	CALL     	9 3 2	; 2 in 1 out
+	27	[217]	GTI      	9 0 0
+	28	[217]	JMP      	6	; to 35
+	29	[218]	SELF     	9 0 13k	; "SetPakValidity"
+	30	[218]	MOVE     	11 8
+	31	[218]	LOADTRUE 	12
+	32	[218]	CALL     	9 4 1	; 3 in 0 out
+	33	[219]	ADDI     	2 2 1
+	34	[219]	MMBINI   	2 1 6 0	; __add
+	35	[215]	TFORCALL 	3 2
+	36	[215]	TFORLOOP 	3 22	; to 15
+	37	[222]	CLOSE    	3
+	38	[223]	GTI      	2 0 0
+	39	[223]	JMP      	8	; to 48
+	40	[224]	GETTABUP 	3 0 0	; _ENV "_SP"
+	41	[224]	GETFIELD 	3 3 1	; "Logger"
+	42	[224]	GETFIELD 	3 3 2	; "Log"
+	43	[224]	LOADK    	4 14	; "[VersionUpdateManager] OnAllPakMountedFromCpp: updated isValid for "
+	44	[224]	MOVE     	5 2
+	45	[224]	LOADK    	6 15	; " paks"
+	46	[224]	CONCAT   	4 3
+	47	[224]	CALL     	3 2 1	; 1 in 0 out
+	48	[227]	SETFIELD 	0 16 17k	; "bWorldPakMountDone" true
+	49	[228]	SETFIELD 	0 18 19k	; "bWorldPakMountBlocked" false
+	50	[229]	SETFIELD 	0 20 21k	; "WorldPakMountBlockReason" 0
+	51	[230]	GETFIELD 	3 0 22	; "OnAllPakMounted"
+	52	[230]	SELF     	3 3 23k	; "Broadcast"
+	53	[230]	CALL     	3 2 1	; 1 in 0 out
+	54	[231]	RETURN   	3 1 0	; 0 out
+constants (24) for 000001ae74b6f700:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[VersionUpdateManager] OnAllPakMountedFromCpp: all world paks mounted, broadcasting"
+	4	S	"UE"
+	5	S	"UVersionUpdateExt"
+	6	S	"Get"
+	7	S	"pairs"
+	8	S	"PaksInfo"
+	9	S	"shouldDownload"
+	10	S	"isValid"
+	11	S	"localPath"
+	12	S	"GetFileSize"
+	13	S	"SetPakValidity"
+	14	S	"[VersionUpdateManager] OnAllPakMountedFromCpp: updated isValid for "
+	15	S	" paks"
+	16	S	"bWorldPakMountDone"
+	17	B	true
+	18	S	"bWorldPakMountBlocked"
+	19	B	false
+	20	S	"WorldPakMountBlockReason"
+	21	I	0
+	22	S	"OnAllPakMounted"
+	23	S	"Broadcast"
+locals (9) for 000001ae74b6f700:
+	0	self	1	55
+	1	ext	10	55
+	2	updatedCount	11	55
+	3	(for state)	14	37
+	4	(for state)	14	37
+	5	(for state)	14	37
+	6	(for state)	14	37
+	7	_	15	35
+	8	pakInfo	15	35
+upvalues (1) for 000001ae74b6f700:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:233,240> (20 instructions at 000001ae74b6f3a0)
+2 params, 6 slots, 1 upvalue, 2 locals, 12 constants, 0 functions
+	1	[234]	SETFIELD 	0 0 1k	; "bWorldPakMountDone" false
+	2	[235]	SETFIELD 	0 2 3k	; "bWorldPakMountBlocked" true
+	3	[236]	TESTSET  	2 1 1
+	4	[236]	JMP      	1	; to 6
+	5	[236]	LOADI    	2 0
+	6	[236]	SETFIELD 	0 4 2	; "WorldPakMountBlockReason"
+	7	[237]	GETTABUP 	2 0 5	; _ENV "_SP"
+	8	[237]	GETFIELD 	2 2 6	; "Logger"
+	9	[237]	GETFIELD 	2 2 7	; "LogError"
+	10	[237]	LOADK    	3 8	; "[LoginProcedure] VersionUpdateManager:OnPakMountBlockedFromCpp reason="
+	11	[238]	GETTABUP 	4 0 9	; _ENV "tostring"
+	12	[238]	GETFIELD 	5 0 4	; "WorldPakMountBlockReason"
+	13	[238]	CALL     	4 2 2	; 1 in 1 out
+	14	[237]	CONCAT   	3 2
+	15	[237]	CALL     	2 2 1	; 1 in 0 out
+	16	[239]	GETFIELD 	2 0 10	; "OnPakMountBlocked"
+	17	[239]	SELF     	2 2 11k	; "Broadcast"
+	18	[239]	GETFIELD 	4 0 4	; "WorldPakMountBlockReason"
+	19	[239]	CALL     	2 3 1	; 2 in 0 out
+	20	[240]	RETURN0  	
+constants (12) for 000001ae74b6f3a0:
+	0	S	"bWorldPakMountDone"
+	1	B	false
+	2	S	"bWorldPakMountBlocked"
+	3	B	true
+	4	S	"WorldPakMountBlockReason"
+	5	S	"_SP"
+	6	S	"Logger"
+	7	S	"LogError"
+	8	S	"[LoginProcedure] VersionUpdateManager:OnPakMountBlockedFromCpp reason="
+	9	S	"tostring"
+	10	S	"OnPakMountBlocked"
+	11	S	"Broadcast"
+locals (2) for 000001ae74b6f3a0:
+	0	self	1	21
+	1	Reason	1	21
+upvalues (1) for 000001ae74b6f3a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:242,244> (7 instructions at 000001ae74b6ec50)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[243]	GETFIELD 	1 0 0	; "bWorldPakMountDone"
+	2	[243]	EQK      	1 1 1	; true
+	3	[243]	JMP      	1	; to 5
+	4	[243]	LFALSESKIP	1
+	5	[243]	LOADTRUE 	1
+	6	[243]	RETURN1  	1
+	7	[244]	RETURN0  	
+constants (2) for 000001ae74b6ec50:
+	0	S	"bWorldPakMountDone"
+	1	B	true
+locals (1) for 000001ae74b6ec50:
+	0	self	1	8
+upvalues (0) for 000001ae74b6ec50:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:247,249> (7 instructions at 000001ae74b6ee90)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[248]	GETFIELD 	1 0 0	; "bWorldPakMountBlocked"
+	2	[248]	EQK      	1 1 1	; true
+	3	[248]	JMP      	1	; to 5
+	4	[248]	LFALSESKIP	1
+	5	[248]	LOADTRUE 	1
+	6	[248]	RETURN1  	1
+	7	[249]	RETURN0  	
+constants (2) for 000001ae74b6ee90:
+	0	S	"bWorldPakMountBlocked"
+	1	B	true
+locals (1) for 000001ae74b6ee90:
+	0	self	1	8
+upvalues (0) for 000001ae74b6ee90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:252,254> (6 instructions at 000001ae74b6ece0)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[253]	GETFIELD 	1 0 0	; "WorldPakMountBlockReason"
+	2	[253]	TEST     	1 1
+	3	[253]	JMP      	1	; to 5
+	4	[253]	LOADI    	1 0
+	5	[253]	RETURN1  	1
+	6	[254]	RETURN0  	
+constants (1) for 000001ae74b6ece0:
+	0	S	"WorldPakMountBlockReason"
+locals (1) for 000001ae74b6ece0:
+	0	self	1	7
+upvalues (0) for 000001ae74b6ece0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:256,260> (4 instructions at 000001ae74b6ef20)
+1 param, 2 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[257]	SETFIELD 	0 0 1k	; "bWorldPakMountDone" false
+	2	[258]	SETFIELD 	0 2 1k	; "bWorldPakMountBlocked" false
+	3	[259]	SETFIELD 	0 3 4k	; "WorldPakMountBlockReason" 0
+	4	[260]	RETURN0  	
+constants (5) for 000001ae74b6ef20:
+	0	S	"bWorldPakMountDone"
+	1	B	false
+	2	S	"bWorldPakMountBlocked"
+	3	S	"WorldPakMountBlockReason"
+	4	I	0
+locals (1) for 000001ae74b6ef20:
+	0	self	1	5
+upvalues (0) for 000001ae74b6ef20:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:270,273> (15 instructions at 000001ae74b6f670)
+1 param, 5 slots, 1 upvalue, 2 locals, 5 constants, 0 functions
+	1	[271]	GETTABUP 	1 0 0	; _ENV "UE"
+	2	[271]	GETFIELD 	1 1 1	; "UVersionUpdateExt"
+	3	[271]	GETFIELD 	1 1 2	; "Get"
+	4	[271]	CALL     	1 1 2	; 0 in 1 out
+	5	[271]	SELF     	1 1 3k	; "GetPersistentDownloadDir"
+	6	[271]	CALL     	1 2 2	; 1 in 1 out
+	7	[272]	GETTABUP 	2 0 0	; _ENV "UE"
+	8	[272]	GETFIELD 	2 2 1	; "UVersionUpdateExt"
+	9	[272]	GETFIELD 	2 2 2	; "Get"
+	10	[272]	CALL     	2 1 2	; 0 in 1 out
+	11	[272]	SELF     	2 2 4k	; "GetFreeSpace"
+	12	[272]	MOVE     	4 1
+	13	[272]	TAILCALL 	2 3 0	; 2 in
+	14	[272]	RETURN   	2 0 0	; all out
+	15	[273]	RETURN0  	
+constants (5) for 000001ae74b6f670:
+	0	S	"UE"
+	1	S	"UVersionUpdateExt"
+	2	S	"Get"
+	3	S	"GetPersistentDownloadDir"
+	4	S	"GetFreeSpace"
+locals (2) for 000001ae74b6f670:
+	0	self	1	16
+	1	downloadPath	7	16
+upvalues (1) for 000001ae74b6f670:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:275,277> (4 instructions at 000001ae74b6f5e0)
+1 param, 3 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[276]	SELF     	1 0 0k	; "GetPakFreeSpace"
+	2	[276]	TAILCALL 	1 2 0	; 1 in
+	3	[276]	RETURN   	1 0 0	; all out
+	4	[277]	RETURN0  	
+constants (1) for 000001ae74b6f5e0:
+	0	S	"GetPakFreeSpace"
+locals (1) for 000001ae74b6f5e0:
+	0	self	1	5
+upvalues (0) for 000001ae74b6f5e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:280,295> (42 instructions at 000001ae74b6f790)
+2 params, 5 slots, 1 upvalue, 3 locals, 18 constants, 0 functions
+	1	[281]	TESTSET  	2 1 0
+	2	[281]	JMP      	1	; to 4
+	3	[281]	GETFIELD 	2 1 0	; "type"
+	4	[282]	EQK      	2 1 0	; "PreDownload"
+	5	[282]	JMP      	19	; to 25
+	6	[283]	GETFIELD 	3 0 2	; "bJumpToVersionUpdate"
+	7	[283]	TEST     	3 1
+	8	[283]	JMP      	12	; to 21
+	9	[283]	GETFIELD 	3 0 3	; "PreDownloadContext"
+	10	[283]	EQK      	3 4 1	; nil
+	11	[283]	JMP      	9	; to 21
+	12	[284]	GETTABUP 	3 0 5	; _ENV "_SP"
+	13	[284]	GETFIELD 	3 3 6	; "ModuleManager"
+	14	[284]	GETFIELD 	3 3 7	; "CurrentModuleType"
+	15	[284]	GETTABUP 	4 0 5	; _ENV "_SP"
+	16	[284]	GETFIELD 	4 4 8	; "CommonDefine"
+	17	[284]	GETFIELD 	4 4 9	; "ModuleType"
+	18	[284]	GETFIELD 	4 4 10	; "LoginV1"
+	19	[284]	EQ       	3 4 1
+	20	[284]	JMP      	2	; to 23
+	21	[285]	LOADFALSE	3
+	22	[285]	RETURN1  	3
+	23	[287]	SETFIELD 	0 11 1k	; "UpdateMode" "PreDownload"
+	24	[287]	JMP      	7	; to 32
+	25	[289]	EQK      	2 12 0	; "ResRestore"
+	26	[289]	JMP      	3	; to 30
+	27	[289]	LOADK    	3 13	; "Repair"
+	28	[289]	TEST     	3 1
+	29	[289]	JMP      	1	; to 31
+	30	[289]	LOADK    	3 14	; "Formal"
+	31	[289]	SETFIELD 	0 11 3	; "UpdateMode"
+	32	[291]	GETFIELD 	3 0 11	; "UpdateMode"
+	33	[291]	EQK      	3 13 0	; "Repair"
+	34	[291]	JMP      	1	; to 36
+	35	[291]	LFALSESKIP	3
+	36	[291]	LOADTRUE 	3
+	37	[291]	SETFIELD 	0 15 3	; "IsFormal"
+	38	[292]	SETFIELD 	0 2 16k	; "bJumpToVersionUpdate" true
+	39	[293]	SETFIELD 	0 17 1	; "argsJumpToVersionUpdate"
+	40	[294]	LOADTRUE 	3
+	41	[294]	RETURN1  	3
+	42	[295]	RETURN0  	
+constants (18) for 000001ae74b6f790:
+	0	S	"type"
+	1	S	"PreDownload"
+	2	S	"bJumpToVersionUpdate"
+	3	S	"PreDownloadContext"
+	4	N	nil
+	5	S	"_SP"
+	6	S	"ModuleManager"
+	7	S	"CurrentModuleType"
+	8	S	"CommonDefine"
+	9	S	"ModuleType"
+	10	S	"LoginV1"
+	11	S	"UpdateMode"
+	12	S	"ResRestore"
+	13	S	"Repair"
+	14	S	"Formal"
+	15	S	"IsFormal"
+	16	B	true
+	17	S	"argsJumpToVersionUpdate"
+locals (3) for 000001ae74b6f790:
+	0	self	1	43
+	1	args	1	43
+	2	mode	4	43
+upvalues (1) for 000001ae74b6f790:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:297,329> (86 instructions at 000001ae74b6efb0)
+2 params, 5 slots, 1 upvalue, 3 locals, 27 constants, 0 functions
+	1	[300]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[300]	GETFIELD 	2 2 1	; "ModuleManager"
+	3	[300]	GETFIELD 	2 2 2	; "CurrentModule"
+	4	[300]	EQK      	2 3 1	; nil
+	5	[300]	JMP      	32	; to 38
+	6	[301]	GETTABUP 	2 0 0	; _ENV "_SP"
+	7	[301]	GETFIELD 	2 2 1	; "ModuleManager"
+	8	[301]	GETFIELD 	2 2 4	; "CurrentModuleType"
+	9	[301]	GETTABUP 	3 0 0	; _ENV "_SP"
+	10	[301]	GETFIELD 	3 3 5	; "CommonDefine"
+	11	[301]	GETFIELD 	3 3 6	; "ModuleType"
+	12	[301]	GETFIELD 	3 3 7	; "LoginV1"
+	13	[301]	EQ       	2 3 1
+	14	[301]	JMP      	23	; to 38
+	15	[302]	GETTABUP 	2 0 0	; _ENV "_SP"
+	16	[302]	GETFIELD 	2 2 1	; "ModuleManager"
+	17	[302]	GETFIELD 	2 2 4	; "CurrentModuleType"
+	18	[302]	GETTABUP 	3 0 0	; _ENV "_SP"
+	19	[302]	GETFIELD 	3 3 5	; "CommonDefine"
+	20	[302]	GETFIELD 	3 3 6	; "ModuleType"
+	21	[302]	GETFIELD 	3 3 8	; "VersionUpdate"
+	22	[302]	EQ       	2 3 1
+	23	[302]	JMP      	14	; to 38
+	24	[303]	GETTABUP 	2 0 0	; _ENV "_SP"
+	25	[303]	GETFIELD 	2 2 9	; "IsEditor"
+	26	[303]	TEST     	2 0
+	27	[303]	JMP      	5	; to 33
+	28	[304]	GETTABUP 	2 0 0	; _ENV "_SP"
+	29	[304]	GETFIELD 	2 2 10	; "Logger"
+	30	[304]	GETFIELD 	2 2 11	; "Log"
+	31	[304]	LOADK    	3 12	; "VersionUpdateManager:Jump2VersionUpdate: In World, SwitchToStartUpLevel"
+	32	[304]	CALL     	2 2 1	; 1 in 0 out
+	33	[306]	GETTABUP 	2 0 0	; _ENV "_SP"
+	34	[306]	GETFIELD 	2 2 13	; "SceneManager"
+	35	[306]	SELF     	2 2 14k	; "BackToStartUp"
+	36	[306]	CALL     	2 2 1	; 1 in 0 out
+	37	[306]	JMP      	48	; to 86
+	38	[309]	SETFIELD 	0 15 16k	; "IsSkipSplash" true
+	39	[312]	GETTABUP 	2 0 0	; _ENV "_SP"
+	40	[312]	GETFIELD 	2 2 9	; "IsEditor"
+	41	[312]	TEST     	2 0
+	42	[312]	JMP      	5	; to 48
+	43	[313]	GETTABUP 	2 0 0	; _ENV "_SP"
+	44	[313]	GETFIELD 	2 2 10	; "Logger"
+	45	[313]	GETFIELD 	2 2 11	; "Log"
+	46	[313]	LOADK    	3 17	; "VersionUpdateManager:Jump2VersionUpdate: not In World SwitchTo VersionUpdate Module"
+	47	[313]	CALL     	2 2 1	; 1 in 0 out
+	48	[316]	EQK      	1 3 1	; nil
+	49	[316]	JMP      	9	; to 59
+	50	[316]	GETFIELD 	2 1 18	; "type"
+	51	[316]	EQK      	2 3 1	; nil
+	52	[316]	JMP      	6	; to 59
+	53	[316]	GETFIELD 	2 1 18	; "type"
+	54	[316]	EQK      	2 19 0	; "ResRestore"
+	55	[316]	JMP      	3	; to 59
+	56	[317]	GETTABUP 	2 0 0	; _ENV "_SP"
+	57	[317]	GETFIELD 	2 2 20	; "VersionUpdateManager"
+	58	[317]	SETFIELD 	2 21 22k	; "IsFormal" false
+	59	[319]	GETTABUP 	2 0 0	; _ENV "_SP"
+	60	[319]	GETFIELD 	2 2 1	; "ModuleManager"
+	61	[319]	SELF     	2 2 23k	; "SwitchMainModule"
+	62	[319]	GETTABUP 	4 0 0	; _ENV "_SP"
+	63	[319]	GETFIELD 	4 4 5	; "CommonDefine"
+	64	[319]	GETFIELD 	4 4 6	; "ModuleType"
+	65	[319]	GETFIELD 	4 4 8	; "VersionUpdate"
+	66	[319]	CALL     	2 3 1	; 2 in 0 out
+	67	[321]	EQK      	1 3 1	; nil
+	68	[321]	JMP      	17	; to 86
+	69	[321]	GETFIELD 	2 1 18	; "type"
+	70	[321]	EQK      	2 3 1	; nil
+	71	[321]	JMP      	14	; to 86
+	72	[321]	GETFIELD 	2 1 18	; "type"
+	73	[321]	EQK      	2 19 0	; "ResRestore"
+	74	[321]	JMP      	11	; to 86
+	75	[322]	GETTABUP 	2 0 0	; _ENV "_SP"
+	76	[322]	GETFIELD 	2 2 1	; "ModuleManager"
+	77	[322]	GETFIELD 	2 2 2	; "CurrentModule"
+	78	[322]	GETFIELD 	2 2 24	; "SubModules"
+	79	[322]	GETFIELD 	2 2 8	; "VersionUpdate"
+	80	[322]	GETFIELD 	2 2 25	; "SubSystems"
+	81	[322]	GETFIELD 	2 2 8	; "VersionUpdate"
+	82	[323]	TEST     	2 0
+	83	[323]	JMP      	2	; to 86
+	84	[324]	SELF     	3 2 26k	; "OnClickedResRestore"
+	85	[324]	CALL     	3 2 1	; 1 in 0 out
+	86	[329]	RETURN0  	
+constants (27) for 000001ae74b6efb0:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModule"
+	3	N	nil
+	4	S	"CurrentModuleType"
+	5	S	"CommonDefine"
+	6	S	"ModuleType"
+	7	S	"LoginV1"
+	8	S	"VersionUpdate"
+	9	S	"IsEditor"
+	10	S	"Logger"
+	11	S	"Log"
+	12	S	"VersionUpdateManager:Jump2VersionUpdate: In World, SwitchToStartUpLevel"
+	13	S	"SceneManager"
+	14	S	"BackToStartUp"
+	15	S	"IsSkipSplash"
+	16	B	true
+	17	S	"VersionUpdateManager:Jump2VersionUpdate: not In World SwitchTo VersionUpdate Module"
+	18	S	"type"
+	19	S	"ResRestore"
+	20	S	"VersionUpdateManager"
+	21	S	"IsFormal"
+	22	B	false
+	23	S	"SwitchMainModule"
+	24	S	"SubModules"
+	25	S	"SubSystems"
+	26	S	"OnClickedResRestore"
+locals (3) for 000001ae74b6efb0:
+	0	self	1	87
+	1	args	1	87
+	2	versionSystem	82	86
+upvalues (1) for 000001ae74b6efb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:336,344> (28 instructions at 000001ae74b6f160)
+1 param, 5 slots, 1 upvalue, 1 local, 13 constants, 0 functions
+	1	[337]	NEWTABLE 	1 0 0	; 0
+	2	[337]	EXTRAARG 	0
+	3	[337]	SETFIELD 	0 0 1	; "PaksInfo"
+	4	[338]	NEWTABLE 	1 0 0	; 0
+	5	[338]	EXTRAARG 	0
+	6	[338]	SETFIELD 	0 1 1	; "ZipsInfo"
+	7	[339]	GETTABUP 	1 0 2	; _ENV "UE"
+	8	[339]	GETFIELD 	1 1 3	; "UPakMountExt"
+	9	[339]	GETFIELD 	1 1 4	; "Get"
+	10	[339]	CALL     	1 1 2	; 0 in 1 out
+	11	[339]	SELF     	1 1 5k	; "SetAllowedMountPaks"
+	12	[339]	GETTABUP 	3 0 2	; _ENV "UE"
+	13	[339]	GETFIELD 	3 3 6	; "TArray"
+	14	[339]	LOADK    	4 7	; ""
+	15	[339]	CALL     	3 2 0	; 1 in all out
+	16	[339]	CALL     	1 0 1	; all in 0 out
+	17	[341]	GETTABUP 	1 0 8	; _ENV "_SP"
+	18	[341]	GETFIELD 	1 1 9	; "VersionUpdateManager"
+	19	[341]	GETFIELD 	1 1 10	; "MultiLanguage"
+	20	[341]	SELF     	1 1 11k	; "ResetPaksInfo"
+	21	[341]	CALL     	1 2 1	; 1 in 0 out
+	22	[343]	GETTABUP 	1 0 2	; _ENV "UE"
+	23	[343]	GETFIELD 	1 1 3	; "UPakMountExt"
+	24	[343]	GETFIELD 	1 1 4	; "Get"
+	25	[343]	CALL     	1 1 2	; 0 in 1 out
+	26	[343]	SELF     	1 1 12k	; "ResetSoUpdateState"
+	27	[343]	CALL     	1 2 1	; 1 in 0 out
+	28	[344]	RETURN0  	
+constants (13) for 000001ae74b6f160:
+	0	S	"PaksInfo"
+	1	S	"ZipsInfo"
+	2	S	"UE"
+	3	S	"UPakMountExt"
+	4	S	"Get"
+	5	S	"SetAllowedMountPaks"
+	6	S	"TArray"
+	7	S	""
+	8	S	"_SP"
+	9	S	"VersionUpdateManager"
+	10	S	"MultiLanguage"
+	11	S	"ResetPaksInfo"
+	12	S	"ResetSoUpdateState"
+locals (1) for 000001ae74b6f160:
+	0	self	1	29
+upvalues (1) for 000001ae74b6f160:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:347,353> (16 instructions at 000001ae74b6ed70)
+1 param, 9 slots, 1 upvalue, 8 locals, 2 constants, 0 functions
+	1	[348]	NEWTABLE 	1 0 0	; 0
+	2	[348]	EXTRAARG 	0
+	3	[349]	GETTABUP 	2 0 0	; _ENV "pairs"
+	4	[349]	GETFIELD 	3 0 1	; "PreDownloadProgress"
+	5	[349]	TEST     	3 1
+	6	[349]	JMP      	2	; to 9
+	7	[349]	NEWTABLE 	3 0 0	; 0
+	8	[349]	EXTRAARG 	0
+	9	[349]	CALL     	2 2 5	; 1 in 4 out
+	10	[349]	TFORPREP 	2 1	; to 12
+	11	[350]	SETTABLE 	1 6 7
+	12	[349]	TFORCALL 	2 2
+	13	[349]	TFORLOOP 	2 3	; to 11
+	14	[351]	CLOSE    	2
+	15	[352]	RETURN   	1 2 0	; 1 out
+	16	[353]	RETURN   	2 1 0	; 0 out
+constants (2) for 000001ae74b6ed70:
+	0	S	"pairs"
+	1	S	"PreDownloadProgress"
+locals (8) for 000001ae74b6ed70:
+	0	self	1	17
+	1	result	3	17
+	2	(for state)	10	14
+	3	(for state)	10	14
+	4	(for state)	10	14
+	5	(for state)	10	14
+	6	key	11	12
+	7	value	11	12
+upvalues (1) for 000001ae74b6ed70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:355,360> (13 instructions at 000001ae74b6f040)
+2 params, 9 slots, 1 upvalue, 8 locals, 2 constants, 0 functions
+	1	[356]	NEWTABLE 	2 0 0	; 0
+	2	[356]	EXTRAARG 	0
+	3	[356]	SETFIELD 	0 0 2	; "PreDownloadProgress"
+	4	[357]	GETTABUP 	2 0 1	; _ENV "pairs"
+	5	[357]	MOVE     	3 1
+	6	[357]	CALL     	2 2 5	; 1 in 4 out
+	7	[357]	TFORPREP 	2 2	; to 10
+	8	[358]	GETFIELD 	8 0 0	; "PreDownloadProgress"
+	9	[358]	SETTABLE 	8 6 7
+	10	[357]	TFORCALL 	2 2
+	11	[357]	TFORLOOP 	2 4	; to 8
+	12	[359]	CLOSE    	2
+	13	[360]	RETURN   	2 1 0	; 0 out
+constants (2) for 000001ae74b6f040:
+	0	S	"PreDownloadProgress"
+	1	S	"pairs"
+locals (8) for 000001ae74b6f040:
+	0	self	1	14
+	1	snapshot	1	14
+	2	(for state)	7	12
+	3	(for state)	7	12
+	4	(for state)	7	12
+	5	(for state)	7	12
+	6	key	8	10
+	7	value	8	10
+upvalues (1) for 000001ae74b6f040:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:363,372> (43 instructions at 000001ae74b6f820)
+3 params, 13 slots, 1 upvalue, 10 locals, 9 constants, 0 functions
+	1	[364]	SETFIELD 	1 0 2	; "isValid"
+	2	[365]	GETFIELD 	3 0 1	; "PreDownloadContext"
+	3	[366]	GETTABUP 	4 0 2	; _ENV "pairs"
+	4	[366]	NEWTABLE 	5 0 2	; 2
+	5	[366]	EXTRAARG 	0
+	6	[366]	GETFIELD 	6 0 3	; "PaksInfo"
+	7	[366]	GETFIELD 	7 1 4	; "localPath"
+	8	[366]	GETTABLE 	6 6 7
+	9	[366]	TESTSET  	7 3 0
+	10	[366]	JMP      	3	; to 14
+	11	[366]	GETFIELD 	7 3 3	; "PaksInfo"
+	12	[366]	GETFIELD 	8 1 4	; "localPath"
+	13	[366]	GETTABLE 	7 7 8
+	14	[366]	SETLIST  	5 2 0
+	15	[366]	CALL     	4 2 5	; 1 in 4 out
+	16	[366]	TFORPREP 	4 23	; to 40
+	17	[367]	GETFIELD 	10 9 5	; "fullMD5"
+	18	[367]	TEST     	10 0
+	19	[367]	JMP      	20	; to 40
+	20	[367]	GETFIELD 	10 1 5	; "fullMD5"
+	21	[367]	TEST     	10 0
+	22	[367]	JMP      	17	; to 40
+	23	[367]	GETFIELD 	10 9 5	; "fullMD5"
+	24	[367]	SELF     	10 10 6k	; "lower"
+	25	[367]	CALL     	10 2 2	; 1 in 1 out
+	26	[367]	GETFIELD 	11 1 5	; "fullMD5"
+	27	[367]	SELF     	11 11 6k	; "lower"
+	28	[367]	CALL     	11 2 2	; 1 in 1 out
+	29	[367]	EQ       	10 11 0
+	30	[367]	JMP      	9	; to 40
+	31	[368]	GETTABUP 	10 0 7	; _ENV "tonumber"
+	32	[368]	GETFIELD 	11 9 8	; "size"
+	33	[368]	CALL     	10 2 2	; 1 in 1 out
+	34	[368]	GETTABUP 	11 0 7	; _ENV "tonumber"
+	35	[368]	GETFIELD 	12 1 8	; "size"
+	36	[368]	CALL     	11 2 2	; 1 in 1 out
+	37	[368]	EQ       	10 11 0
+	38	[368]	JMP      	1	; to 40
+	39	[369]	SETFIELD 	9 0 2	; "isValid"
+	40	[366]	TFORCALL 	4 2
+	41	[366]	TFORLOOP 	4 25	; to 17
+	42	[371]	CLOSE    	4
+	43	[372]	RETURN   	4 1 0	; 0 out
+constants (9) for 000001ae74b6f820:
+	0	S	"isValid"
+	1	S	"PreDownloadContext"
+	2	S	"pairs"
+	3	S	"PaksInfo"
+	4	S	"localPath"
+	5	S	"fullMD5"
+	6	S	"lower"
+	7	S	"tonumber"
+	8	S	"size"
+locals (10) for 000001ae74b6f820:
+	0	self	1	44
+	1	pakInfo	1	44
+	2	valid	1	44
+	3	pre	3	44
+	4	(for state)	16	42
+	5	(for state)	16	42
+	6	(for state)	16	42
+	7	(for state)	16	42
+	8	_	17	40
+	9	info	17	40
+upvalues (1) for 000001ae74b6f820:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:375,385> (57 instructions at 000001ae74b6e980)
+1 param, 11 slots, 1 upvalue, 28 locals, 5 constants, 0 functions
+	1	[376]	NEWTABLE 	1 0 0	; 0
+	2	[376]	EXTRAARG 	0
+	3	[376]	NEWTABLE 	2 0 0	; 0
+	4	[376]	EXTRAARG 	0
+	5	[377]	GETTABUP 	3 0 0	; _ENV "pairs"
+	6	[377]	GETFIELD 	4 0 1	; "PaksInfo"
+	7	[377]	TEST     	4 1
+	8	[377]	JMP      	2	; to 11
+	9	[377]	NEWTABLE 	4 0 0	; 0
+	10	[377]	EXTRAARG 	0
+	11	[377]	CALL     	3 2 5	; 1 in 4 out
+	12	[377]	TFORPREP 	3 1	; to 14
+	13	[377]	SETTABLE 	1 7 8
+	14	[377]	TFORCALL 	3 2
+	15	[377]	TFORLOOP 	3 3	; to 13
+	16	[377]	CLOSE    	3
+	17	[378]	GETTABUP 	3 0 0	; _ENV "pairs"
+	18	[378]	GETFIELD 	4 0 2	; "ZipsInfo"
+	19	[378]	TEST     	4 1
+	20	[378]	JMP      	2	; to 23
+	21	[378]	NEWTABLE 	4 0 0	; 0
+	22	[378]	EXTRAARG 	0
+	23	[378]	CALL     	3 2 5	; 1 in 4 out
+	24	[378]	TFORPREP 	3 1	; to 26
+	25	[378]	SETTABLE 	2 7 8
+	26	[378]	TFORCALL 	3 2
+	27	[378]	TFORLOOP 	3 3	; to 25
+	28	[378]	CLOSE    	3
+	29	[379]	GETFIELD 	3 0 3	; "PreDownloadContext"
+	30	[380]	TEST     	3 0
+	31	[380]	JMP      	22	; to 54
+	32	[381]	GETTABUP 	4 0 0	; _ENV "pairs"
+	33	[381]	GETFIELD 	5 3 1	; "PaksInfo"
+	34	[381]	CALL     	4 2 5	; 1 in 4 out
+	35	[381]	TFORPREP 	4 4	; to 40
+	36	[381]	GETTABLE 	10 1 8
+	37	[381]	EQK      	10 4 0	; nil
+	38	[381]	JMP      	1	; to 40
+	39	[381]	SETTABLE 	1 8 9
+	40	[381]	TFORCALL 	4 2
+	41	[381]	TFORLOOP 	4 6	; to 36
+	42	[381]	CLOSE    	4
+	43	[382]	GETTABUP 	4 0 0	; _ENV "pairs"
+	44	[382]	GETFIELD 	5 3 2	; "ZipsInfo"
+	45	[382]	CALL     	4 2 5	; 1 in 4 out
+	46	[382]	TFORPREP 	4 4	; to 51
+	47	[382]	GETTABLE 	10 2 8
+	48	[382]	EQK      	10 4 0	; nil
+	49	[382]	JMP      	1	; to 51
+	50	[382]	SETTABLE 	2 8 9
+	51	[382]	TFORCALL 	4 2
+	52	[382]	TFORLOOP 	4 6	; to 47
+	53	[382]	CLOSE    	4
+	54	[384]	MOVE     	4 1
+	55	[384]	MOVE     	5 2
+	56	[384]	RETURN   	4 3 0	; 2 out
+	57	[385]	RETURN   	4 1 0	; 0 out
+constants (5) for 000001ae74b6e980:
+	0	S	"pairs"
+	1	S	"PaksInfo"
+	2	S	"ZipsInfo"
+	3	S	"PreDownloadContext"
+	4	N	nil
+locals (28) for 000001ae74b6e980:
+	0	self	1	58
+	1	paks	5	58
+	2	zips	5	58
+	3	(for state)	12	16
+	4	(for state)	12	16
+	5	(for state)	12	16
+	6	(for state)	12	16
+	7	path	13	14
+	8	info	13	14
+	9	(for state)	24	28
+	10	(for state)	24	28
+	11	(for state)	24	28
+	12	(for state)	24	28
+	13	path	25	26
+	14	info	25	26
+	15	pre	30	58
+	16	(for state)	35	42
+	17	(for state)	35	42
+	18	(for state)	35	42
+	19	(for state)	35	42
+	20	path	36	40
+	21	info	36	40
+	22	(for state)	46	53
+	23	(for state)	46	53
+	24	(for state)	46	53
+	25	(for state)	46	53
+	26	path	47	51
+	27	info	47	51
+upvalues (1) for 000001ae74b6e980:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:387,406> (89 instructions at 000001ae74b6eaa0)
+2 params, 14 slots, 1 upvalue, 17 locals, 24 constants, 0 functions
+	1	[388]	GETTABUP 	2 0 0	; _ENV "UE"
+	2	[388]	GETFIELD 	2 2 1	; "TArray"
+	3	[388]	LOADK    	3 2	; ""
+	4	[388]	CALL     	2 2 2	; 1 in 1 out
+	5	[389]	GETTABUP 	3 0 3	; _ENV "pairs"
+	6	[389]	GETFIELD 	4 0 4	; "PaksInfo"
+	7	[389]	TEST     	4 1
+	8	[389]	JMP      	2	; to 11
+	9	[389]	NEWTABLE 	4 0 0	; 0
+	10	[389]	EXTRAARG 	0
+	11	[389]	CALL     	3 2 5	; 1 in 4 out
+	12	[389]	TFORPREP 	3 14	; to 27
+	13	[390]	GETFIELD 	9 8 5	; "filename"
+	14	[390]	TEST     	9 0
+	15	[390]	JMP      	11	; to 27
+	16	[390]	GETFIELD 	9 8 5	; "filename"
+	17	[390]	SELF     	9 9 6k	; "sub"
+	18	[390]	LOADI    	11 -4
+	19	[390]	CALL     	9 3 2	; 2 in 1 out
+	20	[390]	SELF     	9 9 7k	; "lower"
+	21	[390]	CALL     	9 2 2	; 1 in 1 out
+	22	[390]	EQK      	9 8 0	; ".pak"
+	23	[390]	JMP      	3	; to 27
+	24	[391]	SELF     	9 2 9k	; "Add"
+	25	[391]	MOVE     	11 7
+	26	[391]	CALL     	9 3 1	; 2 in 0 out
+	27	[389]	TFORCALL 	3 2
+	28	[389]	TFORLOOP 	3 16	; to 13
+	29	[393]	CLOSE    	3
+	30	[394]	GETTABUP 	3 0 0	; _ENV "UE"
+	31	[394]	GETFIELD 	3 3 10	; "UPakMountExt"
+	32	[394]	GETFIELD 	3 3 11	; "Get"
+	33	[394]	CALL     	3 1 2	; 0 in 1 out
+	34	[394]	SELF     	3 3 12k	; "SetAllowedMountPaks"
+	35	[394]	MOVE     	5 2
+	36	[394]	CALL     	3 3 1	; 2 in 0 out
+	37	[395]	GETFIELD 	3 0 13	; "PreDownloadContext"
+	38	[396]	LOADI    	4 0
+	39	[397]	GETTABUP 	5 0 3	; _ENV "pairs"
+	40	[397]	TEST     	3 0
+	41	[397]	JMP      	3	; to 45
+	42	[397]	GETFIELD 	6 3 4	; "PaksInfo"
+	43	[397]	TEST     	6 1
+	44	[397]	JMP      	2	; to 47
+	45	[397]	NEWTABLE 	6 0 0	; 0
+	46	[397]	EXTRAARG 	0
+	47	[397]	CALL     	5 2 5	; 1 in 4 out
+	48	[397]	TFORPREP 	5 17	; to 66
+	49	[398]	GETFIELD 	11 10 5	; "filename"
+	50	[398]	TEST     	11 0
+	51	[398]	JMP      	14	; to 66
+	52	[398]	GETFIELD 	11 10 5	; "filename"
+	53	[398]	SELF     	11 11 6k	; "sub"
+	54	[398]	LOADI    	13 -4
+	55	[398]	CALL     	11 3 2	; 2 in 1 out
+	56	[398]	SELF     	11 11 7k	; "lower"
+	57	[398]	CALL     	11 2 2	; 1 in 1 out
+	58	[398]	EQK      	11 8 0	; ".pak"
+	59	[398]	JMP      	6	; to 66
+	60	[398]	GETFIELD 	11 0 4	; "PaksInfo"
+	61	[398]	GETTABLE 	11 11 9
+	62	[398]	TEST     	11 1
+	63	[398]	JMP      	2	; to 66
+	64	[399]	ADDI     	4 4 1
+	65	[399]	MMBINI   	4 1 6 0	; __add
+	66	[397]	TFORCALL 	5 2
+	67	[397]	TFORLOOP 	5 19	; to 49
+	68	[401]	CLOSE    	5
+	69	[403]	GETTABUP 	5 0 14	; _ENV "_SP"
+	70	[403]	GETFIELD 	5 5 15	; "Logger"
+	71	[403]	GETFIELD 	5 5 16	; "Log"
+	72	[403]	GETTABUP 	6 0 17	; _ENV "string"
+	73	[403]	GETFIELD 	6 6 18	; "format"
+	74	[404]	LOADK    	7 19	; "[PakMountFilter] formalVersion=%s formalManifestPaks=%d preDownloadVersion=%s excludedPreDownloadPaks=%d"
+	75	[405]	GETTABUP 	8 0 20	; _ENV "tostring"
+	76	[405]	MOVE     	9 1
+	77	[405]	CALL     	8 2 2	; 1 in 1 out
+	78	[405]	SELF     	9 2 21k	; "Length"
+	79	[405]	CALL     	9 2 2	; 1 in 1 out
+	80	[405]	TEST     	3 0
+	81	[405]	JMP      	3	; to 85
+	82	[405]	GETFIELD 	10 3 22	; "version"
+	83	[405]	TEST     	10 1
+	84	[405]	JMP      	1	; to 86
+	85	[405]	LOADK    	10 23	; "none"
+	86	[405]	MOVE     	11 4
+	87	[403]	CALL     	6 6 0	; 5 in all out
+	88	[403]	CALL     	5 0 1	; all in 0 out
+	89	[406]	RETURN   	5 1 0	; 0 out
+constants (24) for 000001ae74b6eaa0:
+	0	S	"UE"
+	1	S	"TArray"
+	2	S	""
+	3	S	"pairs"
+	4	S	"PaksInfo"
+	5	S	"filename"
+	6	S	"sub"
+	7	S	"lower"
+	8	S	".pak"
+	9	S	"Add"
+	10	S	"UPakMountExt"
+	11	S	"Get"
+	12	S	"SetAllowedMountPaks"
+	13	S	"PreDownloadContext"
+	14	S	"_SP"
+	15	S	"Logger"
+	16	S	"Log"
+	17	S	"string"
+	18	S	"format"
+	19	S	"[PakMountFilter] formalVersion=%s formalManifestPaks=%d preDownloadVersion=%s excludedPreDownloadPaks=%d"
+	20	S	"tostring"
+	21	S	"Length"
+	22	S	"version"
+	23	S	"none"
+locals (17) for 000001ae74b6eaa0:
+	0	self	1	90
+	1	formalVersion	1	90
+	2	paths	5	90
+	3	(for state)	12	29
+	4	(for state)	12	29
+	5	(for state)	12	29
+	6	(for state)	12	29
+	7	path	13	27
+	8	info	13	27
+	9	pre	38	90
+	10	excludedCount	39	90
+	11	(for state)	48	68
+	12	(for state)	48	68
+	13	(for state)	48	68
+	14	(for state)	48	68
+	15	path	49	66
+	16	info	49	66
+upvalues (1) for 000001ae74b6eaa0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:408,413> (14 instructions at 000001ae74b6ea10)
+1 param, 4 slots, 0 upvalues, 1 local, 14 constants, 0 functions
+	1	[409]	SETFIELD 	0 0 1k	; "PreDownloadContext" nil
+	2	[410]	SELF     	1 0 2k	; "SetPreDownloadProgress"
+	3	[410]	NEWTABLE 	3 4 0	; 0
+	4	[410]	EXTRAARG 	0
+	5	[410]	SETFIELD 	3 3 4k	; "state" "Unavailable"
+	6	[410]	SETFIELD 	3 5 6k	; "hasPreDownload" false
+	7	[411]	SETFIELD 	3 7 6k	; "planReady" false
+	8	[411]	SETFIELD 	3 8 9k	; "downloadedBytes" 0
+	9	[411]	SETFIELD 	3 10 9k	; "totalBytes" 0
+	10	[411]	SETFIELD 	3 11 9k	; "downloadProgress" 0
+	11	[412]	SETFIELD 	3 12 9k	; "verifyProgress" 0
+	12	[412]	SETFIELD 	3 13 9k	; "speedBytesPerSec" 0
+	13	[410]	CALL     	1 3 1	; 2 in 0 out
+	14	[413]	RETURN0  	
+constants (14) for 000001ae74b6ea10:
+	0	S	"PreDownloadContext"
+	1	N	nil
+	2	S	"SetPreDownloadProgress"
+	3	S	"state"
+	4	S	"Unavailable"
+	5	S	"hasPreDownload"
+	6	B	false
+	7	S	"planReady"
+	8	S	"downloadedBytes"
+	9	I	0
+	10	S	"totalBytes"
+	11	S	"downloadProgress"
+	12	S	"verifyProgress"
+	13	S	"speedBytesPerSec"
+locals (1) for 000001ae74b6ea10:
+	0	self	1	15
+upvalues (0) for 000001ae74b6ea10:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:418,420> (6 instructions at 000001ae74b6f1f0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[419]	GETFIELD 	2 0 0	; "MultiLanguage"
+	2	[419]	SELF     	2 2 1k	; "IsAudioPakDownloaded"
+	3	[419]	MOVE     	4 1
+	4	[419]	TAILCALL 	2 3 0	; 2 in
+	5	[419]	RETURN   	2 0 0	; all out
+	6	[420]	RETURN0  	
+constants (2) for 000001ae74b6f1f0:
+	0	S	"MultiLanguage"
+	1	S	"IsAudioPakDownloaded"
+locals (2) for 000001ae74b6f1f0:
+	0	self	1	7
+	1	languageType	1	7
+upvalues (0) for 000001ae74b6f1f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:425,427> (6 instructions at 000001ae74b6f4c0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[426]	GETFIELD 	2 0 0	; "MultiLanguage"
+	2	[426]	SELF     	2 2 1k	; "GetAudioPakDownloadSize"
+	3	[426]	MOVE     	4 1
+	4	[426]	TAILCALL 	2 3 0	; 2 in
+	5	[426]	RETURN   	2 0 0	; all out
+	6	[427]	RETURN0  	
+constants (2) for 000001ae74b6f4c0:
+	0	S	"MultiLanguage"
+	1	S	"GetAudioPakDownloadSize"
+locals (2) for 000001ae74b6f4c0:
+	0	self	1	7
+	1	languageType	1	7
+upvalues (0) for 000001ae74b6f4c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:429,431> (5 instructions at 000001ae74b6f280)
+1 param, 3 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[430]	GETFIELD 	1 0 0	; "MultiLanguage"
+	2	[430]	SELF     	1 1 1k	; "CollectAudioPakStates"
+	3	[430]	TAILCALL 	1 2 0	; 1 in
+	4	[430]	RETURN   	1 0 0	; all out
+	5	[431]	RETURN0  	
+constants (2) for 000001ae74b6f280:
+	0	S	"MultiLanguage"
+	1	S	"CollectAudioPakStates"
+locals (1) for 000001ae74b6f280:
+	0	self	1	6
+upvalues (0) for 000001ae74b6f280:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:433,435> (6 instructions at 000001ae74b6f550)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[434]	GETFIELD 	2 0 0	; "MultiLanguage"
+	2	[434]	SELF     	2 2 1k	; "GetAudioPakInfos"
+	3	[434]	MOVE     	4 1
+	4	[434]	TAILCALL 	2 3 0	; 2 in
+	5	[434]	RETURN   	2 0 0	; all out
+	6	[435]	RETURN0  	
+constants (2) for 000001ae74b6f550:
+	0	S	"MultiLanguage"
+	1	S	"GetAudioPakInfos"
+locals (2) for 000001ae74b6f550:
+	0	self	1	7
+	1	languageType	1	7
+upvalues (0) for 000001ae74b6f550:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:437,439> (6 instructions at 000001ae74b6eb30)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[438]	GETFIELD 	2 0 0	; "MultiLanguage"
+	2	[438]	SELF     	2 2 1k	; "UninstallAudioPaks"
+	3	[438]	MOVE     	4 1
+	4	[438]	TAILCALL 	2 3 0	; 2 in
+	5	[438]	RETURN   	2 0 0	; all out
+	6	[439]	RETURN0  	
+constants (2) for 000001ae74b6eb30:
+	0	S	"MultiLanguage"
+	1	S	"UninstallAudioPaks"
+locals (2) for 000001ae74b6eb30:
+	0	self	1	7
+	1	languageType	1	7
+upvalues (0) for 000001ae74b6eb30:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:452,458> (31 instructions at 000001ae74b6ee00)
+6 params, 8 slots, 0 upvalues, 6 locals, 6 constants, 0 functions
+	1	[453]	GETFIELD 	6 0 0	; "AuthenticInfo"
+	2	[453]	TESTSET  	7 1 1
+	3	[453]	JMP      	2	; to 6
+	4	[453]	GETFIELD 	7 0 0	; "AuthenticInfo"
+	5	[453]	GETFIELD 	7 7 1	; "ChannelName"
+	6	[453]	SETFIELD 	6 1 7	; "ChannelName"
+	7	[454]	GETFIELD 	6 0 0	; "AuthenticInfo"
+	8	[454]	TESTSET  	7 2 1
+	9	[454]	JMP      	2	; to 12
+	10	[454]	GETFIELD 	7 0 0	; "AuthenticInfo"
+	11	[454]	GETFIELD 	7 7 2	; "ChannelToken"
+	12	[454]	SETFIELD 	6 2 7	; "ChannelToken"
+	13	[455]	GETFIELD 	6 0 0	; "AuthenticInfo"
+	14	[455]	TESTSET  	7 3 1
+	15	[455]	JMP      	2	; to 18
+	16	[455]	GETFIELD 	7 0 0	; "AuthenticInfo"
+	17	[455]	GETFIELD 	7 7 3	; "HeiToken"
+	18	[455]	SETFIELD 	6 3 7	; "HeiToken"
+	19	[456]	GETFIELD 	6 0 0	; "AuthenticInfo"
+	20	[456]	TESTSET  	7 4 1
+	21	[456]	JMP      	2	; to 24
+	22	[456]	GETFIELD 	7 0 0	; "AuthenticInfo"
+	23	[456]	GETFIELD 	7 7 4	; "ChannelUid"
+	24	[456]	SETFIELD 	6 4 7	; "ChannelUid"
+	25	[457]	GETFIELD 	6 0 0	; "AuthenticInfo"
+	26	[457]	TESTSET  	7 5 1
+	27	[457]	JMP      	2	; to 30
+	28	[457]	GETFIELD 	7 0 0	; "AuthenticInfo"
+	29	[457]	GETFIELD 	7 7 5	; "Version"
+	30	[457]	SETFIELD 	6 5 7	; "Version"
+	31	[458]	RETURN0  	
+constants (6) for 000001ae74b6ee00:
+	0	S	"AuthenticInfo"
+	1	S	"ChannelName"
+	2	S	"ChannelToken"
+	3	S	"HeiToken"
+	4	S	"ChannelUid"
+	5	S	"Version"
+locals (6) for 000001ae74b6ee00:
+	0	self	1	32
+	1	inChannelName	1	32
+	2	inChannelToken	1	32
+	3	inHeiToken	1	32
+	4	inChannelUid	1	32
+	5	inVersion	1	32
+upvalues (0) for 000001ae74b6ee00:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:460,472> (24 instructions at 000001ae74b76980)
+1 param, 3 slots, 0 upvalues, 1 local, 17 constants, 0 functions
+	1	[461]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	2	[461]	SETFIELD 	1 1 2k	; "ChannelName" ""
+	3	[462]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	4	[462]	SETFIELD 	1 3 2k	; "ChannelToken" ""
+	5	[463]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	6	[463]	SETFIELD 	1 4 2k	; "HeiToken" ""
+	7	[464]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	8	[464]	SETFIELD 	1 5 2k	; "ChannelUid" ""
+	9	[465]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	10	[465]	SETFIELD 	1 6 2k	; "UserId" ""
+	11	[466]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	12	[466]	SETFIELD 	1 7 2k	; "Version" ""
+	13	[467]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	14	[467]	SETFIELD 	1 8 9k	; "bOnHeLogin" false
+	15	[468]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	16	[468]	SETFIELD 	1 10 9k	; "bInAntiAddiction" false
+	17	[469]	GETFIELD 	1 0 11	; "ServerSelectionData"
+	18	[469]	SELF     	1 1 12k	; "ResetAccount"
+	19	[469]	CALL     	1 2 1	; 1 in 0 out
+	20	[470]	GETFIELD 	1 0 13	; "RegionUtil"
+	21	[470]	SETFIELD 	1 14 15k	; "sdkUserId" nil
+	22	[471]	GETFIELD 	1 0 13	; "RegionUtil"
+	23	[471]	SETFIELD 	1 16 15k	; "userRegion" nil
+	24	[472]	RETURN0  	
+constants (17) for 000001ae74b76980:
+	0	S	"AuthenticInfo"
+	1	S	"ChannelName"
+	2	S	""
+	3	S	"ChannelToken"
+	4	S	"HeiToken"
+	5	S	"ChannelUid"
+	6	S	"UserId"
+	7	S	"Version"
+	8	S	"bOnHeLogin"
+	9	B	false
+	10	S	"bInAntiAddiction"
+	11	S	"ServerSelectionData"
+	12	S	"ResetAccount"
+	13	S	"RegionUtil"
+	14	S	"sdkUserId"
+	15	N	nil
+	16	S	"userRegion"
+locals (1) for 000001ae74b76980:
+	0	self	1	25
+upvalues (0) for 000001ae74b76980:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:474,476> (3 instructions at 000001ae74b750c0)
+2 params, 3 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[475]	GETFIELD 	2 0 0	; "AuthenticInfo"
+	2	[475]	SETFIELD 	2 1 1	; "UserId"
+	3	[476]	RETURN0  	
+constants (2) for 000001ae74b750c0:
+	0	S	"AuthenticInfo"
+	1	S	"UserId"
+locals (2) for 000001ae74b750c0:
+	0	self	1	4
+	1	inUserId	1	4
+upvalues (0) for 000001ae74b750c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:478,480> (4 instructions at 000001ae74b75a50)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[479]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	2	[479]	GETFIELD 	1 1 1	; "UserId"
+	3	[479]	RETURN1  	1
+	4	[480]	RETURN0  	
+constants (2) for 000001ae74b75a50:
+	0	S	"AuthenticInfo"
+	1	S	"UserId"
+locals (1) for 000001ae74b75a50:
+	0	self	1	5
+upvalues (0) for 000001ae74b75a50:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:485,510> (55 instructions at 000001ae74b76a10)
+1 param, 7 slots, 1 upvalue, 3 locals, 18 constants, 0 functions
+	1	[486]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	2	[486]	TEST     	1 0
+	3	[486]	JMP      	4	; to 8
+	4	[486]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	5	[486]	GETFIELD 	1 1 1	; "bOnHeLogin"
+	6	[486]	TEST     	1 1
+	7	[486]	JMP      	2	; to 10
+	8	[487]	LOADK    	1 2	; ""
+	9	[487]	RETURN1  	1
+	10	[490]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	11	[490]	GETFIELD 	1 1 3	; "ChannelName"
+	12	[490]	TEST     	1 1
+	13	[490]	JMP      	1	; to 15
+	14	[490]	LOADK    	1 2	; ""
+	15	[491]	EQK      	1 2 0	; ""
+	16	[491]	JMP      	7	; to 24
+	17	[492]	GETTABUP 	2 0 4	; _ENV "_SP"
+	18	[492]	GETFIELD 	2 2 5	; "Logger"
+	19	[492]	GETFIELD 	2 2 6	; "LogError"
+	20	[492]	LOADK    	3 7	; "VersionUpdateManager:GetLoginChannel channel is empty after login"
+	21	[492]	CALL     	2 2 1	; 1 in 0 out
+	22	[493]	LOADK    	2 2	; ""
+	23	[493]	RETURN1  	2
+	24	[496]	EQK      	1 8 1	; "mobile"
+	25	[496]	JMP      	2	; to 28
+	26	[496]	EQK      	1 9 0	; "email"
+	27	[496]	JMP      	26	; to 54
+	28	[497]	GETTABUP 	2 0 4	; _ENV "_SP"
+	29	[497]	GETFIELD 	2 2 10	; "CPPUtil"
+	30	[497]	GETFIELD 	2 2 11	; "TargetType"
+	31	[497]	CALL     	2 1 2	; 0 in 1 out
+	32	[498]	EQK      	2 12 0	; "Editor"
+	33	[498]	JMP      	2	; to 36
+	34	[499]	LOADK    	3 13	; "Win64"
+	35	[499]	RETURN1  	3
+	36	[501]	EQK      	2 13 1	; "Win64"
+	37	[501]	JMP      	4	; to 42
+	38	[501]	EQK      	2 14 1	; "IOS"
+	39	[501]	JMP      	2	; to 42
+	40	[501]	EQK      	2 15 0	; "Android"
+	41	[501]	JMP      	1	; to 43
+	42	[502]	RETURN1  	2
+	43	[505]	GETTABUP 	3 0 4	; _ENV "_SP"
+	44	[505]	GETFIELD 	3 3 5	; "Logger"
+	45	[505]	GETFIELD 	3 3 6	; "LogError"
+	46	[505]	LOADK    	4 16	; "VersionUpdateManager:GetLoginChannel official channel is unsupported on platform: "
+	47	[505]	GETTABUP 	5 0 17	; _ENV "tostring"
+	48	[505]	MOVE     	6 2
+	49	[505]	CALL     	5 2 2	; 1 in 1 out
+	50	[505]	CONCAT   	4 2
+	51	[505]	CALL     	3 2 1	; 1 in 0 out
+	52	[506]	LOADK    	3 2	; ""
+	53	[506]	RETURN1  	3
+	54	[509]	RETURN1  	1
+	55	[510]	RETURN0  	
+constants (18) for 000001ae74b76a10:
+	0	S	"AuthenticInfo"
+	1	S	"bOnHeLogin"
+	2	S	""
+	3	S	"ChannelName"
+	4	S	"_SP"
+	5	S	"Logger"
+	6	S	"LogError"
+	7	S	"VersionUpdateManager:GetLoginChannel channel is empty after login"
+	8	S	"mobile"
+	9	S	"email"
+	10	S	"CPPUtil"
+	11	S	"TargetType"
+	12	S	"Editor"
+	13	S	"Win64"
+	14	S	"IOS"
+	15	S	"Android"
+	16	S	"VersionUpdateManager:GetLoginChannel official channel is unsupported on platform: "
+	17	S	"tostring"
+locals (3) for 000001ae74b76a10:
+	0	self	1	56
+	1	channelName	15	56
+	2	platform	32	54
+upvalues (1) for 000001ae74b76a10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:512,514> (3 instructions at 000001ae74b756f0)
+2 params, 3 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[513]	GETFIELD 	2 0 0	; "AuthenticInfo"
+	2	[513]	SETFIELD 	2 1 1	; "bOnHeLogin"
+	3	[514]	RETURN0  	
+constants (2) for 000001ae74b756f0:
+	0	S	"AuthenticInfo"
+	1	S	"bOnHeLogin"
+locals (2) for 000001ae74b756f0:
+	0	self	1	4
+	1	inbOnHeLogin	1	4
+upvalues (0) for 000001ae74b756f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:516,518> (4 instructions at 000001ae74b75780)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[517]	GETFIELD 	1 0 0	; "AuthenticInfo"
+	2	[517]	GETFIELD 	1 1 1	; "bOnHeLogin"
+	3	[517]	RETURN1  	1
+	4	[518]	RETURN0  	
+constants (2) for 000001ae74b75780:
+	0	S	"AuthenticInfo"
+	1	S	"bOnHeLogin"
+locals (1) for 000001ae74b75780:
+	0	self	1	5
+upvalues (0) for 000001ae74b75780:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:525,532> (18 instructions at 000001ae74b75ae0)
+1 param, 7 slots, 1 upvalue, 2 locals, 7 constants, 0 functions
+	1	[526]	GETFIELD 	1 0 0	; "ClientUrlMap"
+	2	[527]	GETTABUP 	2 0 1	; _ENV "rawequal"
+	3	[527]	MOVE     	3 1
+	4	[527]	GETFIELD 	4 0 2	; "ServerSelectionUrlMap"
+	5	[527]	CALL     	2 3 2	; 2 in 1 out
+	6	[527]	TEST     	2 1
+	7	[527]	JMP      	8	; to 16
+	8	[528]	SETFIELD 	0 2 1	; "ServerSelectionUrlMap"
+	9	[529]	GETFIELD 	2 0 3	; "ServerSelectionData"
+	10	[529]	SELF     	2 2 4k	; "UpdateCatalog"
+	11	[529]	MOVE     	4 1
+	12	[529]	GETFIELD 	5 0 5	; "RegionUtil"
+	13	[529]	SELF     	5 5 6k	; "GetAvailableRegions"
+	14	[529]	CALL     	5 2 0	; 1 in all out
+	15	[529]	CALL     	2 0 1	; all in 0 out
+	16	[531]	GETFIELD 	2 0 3	; "ServerSelectionData"
+	17	[531]	RETURN1  	2
+	18	[532]	RETURN0  	
+constants (7) for 000001ae74b75ae0:
+	0	S	"ClientUrlMap"
+	1	S	"rawequal"
+	2	S	"ServerSelectionUrlMap"
+	3	S	"ServerSelectionData"
+	4	S	"UpdateCatalog"
+	5	S	"RegionUtil"
+	6	S	"GetAvailableRegions"
+locals (2) for 000001ae74b75ae0:
+	0	self	1	19
+	1	urlMap	2	19
+upvalues (1) for 000001ae74b75ae0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:537,540> (22 instructions at 000001ae74b75b70)
+1 param, 3 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[538]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[538]	GETFIELD 	1 1 1	; "ModuleManager"
+	3	[538]	GETFIELD 	1 1 2	; "CurrentModuleType"
+	4	[538]	GETTABUP 	2 0 0	; _ENV "_SP"
+	5	[538]	GETFIELD 	2 2 3	; "CommonDefine"
+	6	[538]	GETFIELD 	2 2 4	; "ModuleType"
+	7	[538]	GETFIELD 	2 2 5	; "LoginV1"
+	8	[538]	EQ       	1 2 1
+	9	[538]	JMP      	10	; to 20
+	10	[539]	GETTABUP 	1 0 0	; _ENV "_SP"
+	11	[539]	GETFIELD 	1 1 1	; "ModuleManager"
+	12	[539]	GETFIELD 	1 1 2	; "CurrentModuleType"
+	13	[539]	GETTABUP 	2 0 0	; _ENV "_SP"
+	14	[539]	GETFIELD 	2 2 3	; "CommonDefine"
+	15	[539]	GETFIELD 	2 2 4	; "ModuleType"
+	16	[539]	GETFIELD 	2 2 6	; "VersionUpdate"
+	17	[539]	EQ       	1 2 1
+	18	[539]	JMP      	1	; to 20
+	19	[539]	LFALSESKIP	1
+	20	[539]	LOADTRUE 	1
+	21	[539]	RETURN1  	1
+	22	[540]	RETURN0  	
+constants (7) for 000001ae74b75b70:
+	0	S	"_SP"
+	1	S	"ModuleManager"
+	2	S	"CurrentModuleType"
+	3	S	"CommonDefine"
+	4	S	"ModuleType"
+	5	S	"LoginV1"
+	6	S	"VersionUpdate"
+locals (1) for 000001ae74b75b70:
+	0	self	1	23
+upvalues (1) for 000001ae74b75b70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:544,552> (64 instructions at 000001ae74b75390)
+1 param, 8 slots, 1 upvalue, 2 locals, 17 constants, 0 functions
+	1	[545]	GETTABUP 	1 0 0	; _ENV "string"
+	2	[545]	GETFIELD 	1 1 1	; "lower"
+	3	[545]	GETTABUP 	2 0 2	; _ENV "tostring"
+	4	[545]	GETTABUP 	3 0 3	; _ENV "UE"
+	5	[545]	GETFIELD 	3 3 4	; "FTrackLibrary"
+	6	[545]	GETFIELD 	3 3 5	; "GetDcPlatform"
+	7	[545]	CALL     	3 1 2	; 0 in 1 out
+	8	[545]	TEST     	3 1
+	9	[545]	JMP      	1	; to 11
+	10	[545]	LOADK    	3 6	; ""
+	11	[545]	CALL     	2 2 0	; 1 in all out
+	12	[545]	CALL     	1 0 2	; all in 1 out
+	13	[546]	NEWTABLE 	2 3 0	; 0
+	14	[546]	EXTRAARG 	0
+	15	[547]	GETTABUP 	3 0 0	; _ENV "string"
+	16	[547]	GETFIELD 	3 3 8	; "find"
+	17	[547]	MOVE     	4 1
+	18	[547]	LOADK    	5 9	; "bilibili"
+	19	[547]	LOADI    	6 1
+	20	[547]	LOADTRUE 	7
+	21	[547]	CALL     	3 5 2	; 4 in 1 out
+	22	[547]	EQK      	3 10 0	; nil
+	23	[547]	JMP      	1	; to 25
+	24	[547]	LFALSESKIP	3
+	25	[547]	LOADTRUE 	3
+	26	[547]	SETFIELD 	2 7 3	; "IsBilibili"
+	27	[548]	GETTABUP 	3 0 0	; _ENV "string"
+	28	[548]	GETFIELD 	3 3 8	; "find"
+	29	[548]	MOVE     	4 1
+	30	[548]	LOADK    	5 12	; "taptap"
+	31	[548]	LOADI    	6 1
+	32	[548]	LOADTRUE 	7
+	33	[548]	CALL     	3 5 2	; 4 in 1 out
+	34	[548]	EQK      	3 10 0	; nil
+	35	[548]	JMP      	1	; to 37
+	36	[548]	LFALSESKIP	3
+	37	[548]	LOADTRUE 	3
+	38	[548]	SETFIELD 	2 11 3	; "IsTapTap"
+	39	[549]	GETTABUP 	3 0 0	; _ENV "string"
+	40	[549]	GETFIELD 	3 3 8	; "find"
+	41	[549]	MOVE     	4 1
+	42	[549]	LOADK    	5 14	; "epic"
+	43	[549]	LOADI    	6 1
+	44	[549]	LOADTRUE 	7
+	45	[549]	CALL     	3 5 2	; 4 in 1 out
+	46	[549]	EQK      	3 10 0	; nil
+	47	[549]	JMP      	1	; to 49
+	48	[549]	LFALSESKIP	3
+	49	[549]	LOADTRUE 	3
+	50	[549]	SETFIELD 	2 13 3	; "IsEpic"
+	51	[550]	GETTABUP 	3 0 0	; _ENV "string"
+	52	[550]	GETFIELD 	3 3 8	; "find"
+	53	[550]	MOVE     	4 1
+	54	[550]	LOADK    	5 16	; "google"
+	55	[550]	LOADI    	6 1
+	56	[550]	LOADTRUE 	7
+	57	[550]	CALL     	3 5 2	; 4 in 1 out
+	58	[550]	EQK      	3 10 0	; nil
+	59	[550]	JMP      	1	; to 61
+	60	[550]	LFALSESKIP	3
+	61	[550]	LOADTRUE 	3
+	62	[550]	SETFIELD 	2 15 3	; "IsGoogle"
+	63	[551]	RETURN1  	2
+	64	[552]	RETURN0  	
+constants (17) for 000001ae74b75390:
+	0	S	"string"
+	1	S	"lower"
+	2	S	"tostring"
+	3	S	"UE"
+	4	S	"FTrackLibrary"
+	5	S	"GetDcPlatform"
+	6	S	""
+	7	S	"IsBilibili"
+	8	S	"find"
+	9	S	"bilibili"
+	10	N	nil
+	11	S	"IsTapTap"
+	12	S	"taptap"
+	13	S	"IsEpic"
+	14	S	"epic"
+	15	S	"IsGoogle"
+	16	S	"google"
+locals (2) for 000001ae74b75390:
+	0	self	1	65
+	1	buildChannel	13	65
+upvalues (1) for 000001ae74b75390:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:561,583> (58 instructions at 000001ae74b76470)
+3 params, 13 slots, 2 upvalues, 6 locals, 19 constants, 0 functions
+	1	[562]	GETTABUP 	3 0 0	; _ENV "type"
+	2	[562]	MOVE     	4 0
+	3	[562]	CALL     	3 2 2	; 1 in 1 out
+	4	[562]	EQK      	3 1 0	; "string"
+	5	[562]	JMP      	2	; to 8
+	6	[562]	EQK      	0 2 0	; ""
+	7	[562]	JMP      	3	; to 11
+	8	[563]	LOADNIL  	3 0	; 1 out
+	9	[563]	LOADK    	4 3	; "empty target version"
+	10	[563]	RETURN   	3 3 0	; 2 out
+	11	[565]	GETTABUP 	3 0 0	; _ENV "type"
+	12	[565]	MOVE     	4 1
+	13	[565]	CALL     	3 2 2	; 1 in 1 out
+	14	[565]	EQK      	3 1 0	; "string"
+	15	[565]	JMP      	2	; to 18
+	16	[565]	EQK      	1 2 0	; ""
+	17	[565]	JMP      	3	; to 21
+	18	[566]	LOADNIL  	3 0	; 1 out
+	19	[566]	LOADK    	4 4	; "empty dc platform"
+	20	[566]	RETURN   	3 3 0	; 2 out
+	21	[569]	SELF     	3 0 5k	; "match"
+	22	[569]	LOADK    	5 6	; "^(%d+%.%d+%.%d+)%.%d+$"
+	23	[569]	CALL     	3 3 2	; 2 in 1 out
+	24	[570]	EQK      	3 7 0	; nil
+	25	[570]	JMP      	3	; to 29
+	26	[571]	LOADNIL  	4 0	; 1 out
+	27	[571]	LOADK    	5 8	; "invalid target version"
+	28	[571]	RETURN   	4 3 0	; 2 out
+	29	[573]	MOVE     	4 3
+	30	[573]	LOADK    	5 9	; ".0"
+	31	[573]	CONCAT   	4 2
+	32	[575]	LOADK    	5 10	; "https://apksp.leyuansu.com/apk/"
+	33	[576]	GETTABUP 	6 1 11	; VersionUpdateManager "BasePackageLinkProbe"
+	34	[576]	GETFIELD 	6 6 12	; "UsingOfficialAOSDownloadLink"
+	35	[576]	CALL     	6 1 2	; 0 in 1 out
+	36	[576]	TEST     	6 0
+	37	[576]	JMP      	1	; to 39
+	38	[577]	LOADK    	5 13	; "https://apksilvercdn.leyuansu.com/apkv2/"
+	39	[579]	MOVE     	6 5
+	40	[579]	GETTABUP 	7 0 1	; _ENV "string"
+	41	[579]	GETFIELD 	7 7 14	; "format"
+	42	[579]	LOADK    	8 15	; "silverpalace-%s-%s-%s.apk"
+	43	[580]	TEST     	2 0
+	44	[580]	JMP      	3	; to 48
+	45	[580]	LOADK    	9 16	; "cn"
+	46	[580]	TEST     	9 1
+	47	[580]	JMP      	1	; to 49
+	48	[580]	LOADK    	9 17	; "global"
+	49	[581]	MOVE     	10 4
+	50	[582]	GETTABUP 	11 0 1	; _ENV "string"
+	51	[582]	GETFIELD 	11 11 18	; "lower"
+	52	[582]	MOVE     	12 1
+	53	[582]	CALL     	11 2 0	; 1 in all out
+	54	[579]	CALL     	7 0 2	; all in 1 out
+	55	[579]	CONCAT   	6 2
+	56	[582]	LOADNIL  	7 0	; 1 out
+	57	[582]	RETURN   	6 3 0	; 2 out
+	58	[583]	RETURN0  	
+constants (19) for 000001ae74b76470:
+	0	S	"type"
+	1	S	"string"
+	2	S	""
+	3	S	"empty target version"
+	4	S	"empty dc platform"
+	5	S	"match"
+	6	S	"^(%d+%.%d+%.%d+)%.%d+$"
+	7	N	nil
+	8	S	"invalid target version"
+	9	S	".0"
+	10	S	"https://apksp.leyuansu.com/apk/"
+	11	S	"BasePackageLinkProbe"
+	12	S	"UsingOfficialAOSDownloadLink"
+	13	S	"https://apksilvercdn.leyuansu.com/apkv2/"
+	14	S	"format"
+	15	S	"silverpalace-%s-%s-%s.apk"
+	16	S	"cn"
+	17	S	"global"
+	18	S	"lower"
+locals (6) for 000001ae74b76470:
+	0	targetVersion	1	59
+	1	dcPlatform	1	59
+	2	isCNRegion	1	59
+	3	versionPrefix	24	59
+	4	versionForUrl	32	59
+	5	baseUrl	33	59
+upvalues (2) for 000001ae74b76470:
+	0	_ENV	0	0
+	1	VersionUpdateManager	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:588,603> (29 instructions at 000001ae74b75e40)
+1 param, 4 slots, 0 upvalues, 3 locals, 6 constants, 0 functions
+	1	[589]	TESTSET  	1 0 0
+	2	[589]	JMP      	1	; to 4
+	3	[589]	GETFIELD 	1 0 0	; "main"
+	4	[590]	EQK      	1 1 1	; nil
+	5	[590]	JMP      	3	; to 9
+	6	[590]	GETFIELD 	2 1 2	; "state"
+	7	[590]	EQK      	2 3 1	; "Arrived"
+	8	[590]	JMP      	2	; to 11
+	9	[592]	LOADK    	2 0	; "main"
+	10	[592]	RETURN1  	2
+	11	[594]	GETFIELD 	2 1 4	; "ok"
+	12	[594]	TEST     	2 0
+	13	[594]	JMP      	2	; to 16
+	14	[595]	LOADK    	2 0	; "main"
+	15	[595]	RETURN1  	2
+	16	[597]	GETFIELD 	2 0 5	; "backup"
+	17	[598]	EQK      	2 1 1	; nil
+	18	[598]	JMP      	8	; to 27
+	19	[598]	GETFIELD 	3 2 2	; "state"
+	20	[598]	EQK      	3 3 0	; "Arrived"
+	21	[598]	JMP      	5	; to 27
+	22	[598]	GETFIELD 	3 2 4	; "ok"
+	23	[598]	TEST     	3 0
+	24	[598]	JMP      	2	; to 27
+	25	[599]	LOADK    	3 5	; "backup"
+	26	[599]	RETURN1  	3
+	27	[602]	LOADK    	3 0	; "main"
+	28	[602]	RETURN1  	3
+	29	[603]	RETURN0  	
+constants (6) for 000001ae74b75e40:
+	0	S	"main"
+	1	N	nil
+	2	S	"state"
+	3	S	"Arrived"
+	4	S	"ok"
+	5	S	"backup"
+locals (3) for 000001ae74b75e40:
+	0	links	1	30
+	1	main	4	30
+	2	backup	17	30
+upvalues (0) for 000001ae74b75e40:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:612,631> (32 instructions at 000001ae74b767d0)
+4 params, 10 slots, 2 upvalues, 8 locals, 10 constants, 0 functions
+	1	[614]	GETTABUP 	4 0 0	; VersionUpdateManager "BuildAndroidBasePackageUrl"
+	2	[615]	MOVE     	5 1
+	3	[615]	MOVE     	6 2
+	4	[615]	MOVE     	7 3
+	5	[614]	CALL     	4 4 3	; 3 in 2 out
+	6	[616]	EQK      	4 1 0	; nil
+	7	[616]	JMP      	3	; to 11
+	8	[617]	LOADNIL  	6 0	; 1 out
+	9	[617]	MOVE     	7 5
+	10	[617]	RETURN   	6 3 0	; 2 out
+	11	[621]	GETTABUP 	6 1 2	; _ENV "string"
+	12	[621]	GETFIELD 	6 6 3	; "match"
+	13	[621]	MOVE     	7 4
+	14	[621]	LOADK    	8 4	; "([^/]+)$"
+	15	[621]	CALL     	6 3 2	; 2 in 1 out
+	16	[622]	EQK      	6 1 0	; nil
+	17	[622]	JMP      	3	; to 21
+	18	[623]	LOADNIL  	7 0	; 1 out
+	19	[623]	LOADK    	8 5	; "invalid base package file name"
+	20	[623]	RETURN   	7 3 0	; 2 out
+	21	[626]	GETTABUP 	7 0 6	; VersionUpdateManager "BasePackageLinkProbe"
+	22	[626]	GETFIELD 	7 7 7	; "MainBaseUrl"
+	23	[627]	EQK      	0 8 0	; "backup"
+	24	[627]	JMP      	2	; to 27
+	25	[628]	GETTABUP 	8 0 6	; VersionUpdateManager "BasePackageLinkProbe"
+	26	[628]	GETFIELD 	7 8 9	; "BackupBaseUrl"
+	27	[630]	MOVE     	8 7
+	28	[630]	MOVE     	9 6
+	29	[630]	CONCAT   	8 2
+	30	[630]	LOADNIL  	9 0	; 1 out
+	31	[630]	RETURN   	8 3 0	; 2 out
+	32	[631]	RETURN0  	
+constants (10) for 000001ae74b767d0:
+	0	S	"BuildAndroidBasePackageUrl"
+	1	N	nil
+	2	S	"string"
+	3	S	"match"
+	4	S	"([^/]+)$"
+	5	S	"invalid base package file name"
+	6	S	"BasePackageLinkProbe"
+	7	S	"MainBaseUrl"
+	8	S	"backup"
+	9	S	"BackupBaseUrl"
+locals (8) for 000001ae74b767d0:
+	0	kind	1	33
+	1	targetVersion	1	33
+	2	dcPlatform	1	33
+	3	isCNRegion	1	33
+	4	validated	6	33
+	5	reason	6	33
+	6	fileName	16	33
+	7	baseUrl	23	33
+upvalues (2) for 000001ae74b767d0:
+	0	VersionUpdateManager	1	0
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:641,677> (108 instructions at 000001ae74b76620)
+2 params, 13 slots, 2 upvalues, 7 locals, 33 constants, 0 functions
+	1	[642]	GETTABUP 	2 0 0	; _ENV "string"
+	2	[642]	GETFIELD 	2 2 1	; "lower"
+	3	[642]	GETTABUP 	3 0 2	; _ENV "tostring"
+	4	[642]	TESTSET  	4 1 1
+	5	[642]	JMP      	1	; to 7
+	6	[642]	LOADK    	4 3	; ""
+	7	[642]	CALL     	3 2 0	; 1 in all out
+	8	[642]	CALL     	2 0 2	; all in 1 out
+	9	[642]	EQK      	2 4 1	; "tf"
+	10	[642]	JMP      	1	; to 12
+	11	[643]	RETURN1  	0
+	12	[646]	GETTABUP 	2 1 5	; VersionUpdateManager "BasePackageLinkProbe"
+	13	[646]	GETFIELD 	2 2 6	; "UsingOfficialAOSDownloadLink"
+	14	[646]	CALL     	2 1 2	; 0 in 1 out
+	15	[646]	TEST     	2 1
+	16	[646]	JMP      	1	; to 18
+	17	[647]	RETURN1  	0
+	18	[650]	GETTABUP 	2 0 7	; _ENV "UE"
+	19	[650]	GETFIELD 	2 2 8	; "USPFunctionLibrary"
+	20	[650]	TEST     	2 0
+	21	[650]	JMP      	3	; to 25
+	22	[650]	GETTABUP 	2 0 7	; _ENV "UE"
+	23	[650]	GETFIELD 	2 2 8	; "USPFunctionLibrary"
+	24	[650]	GETFIELD 	2 2 9	; "EncodeToUrlSafeBase64"
+	25	[651]	GETTABUP 	3 0 10	; _ENV "type"
+	26	[651]	MOVE     	4 2
+	27	[651]	CALL     	3 2 2	; 1 in 1 out
+	28	[651]	EQK      	3 11 1	; "function"
+	29	[651]	JMP      	3	; to 33
+	30	[652]	LOADNIL  	3 0	; 1 out
+	31	[652]	LOADK    	4 12	; "EncodeToUrlSafeBase64 unavailable"
+	32	[652]	RETURN   	3 3 0	; 2 out
+	33	[656]	GETTABUP 	3 0 13	; _ENV "_SP"
+	34	[656]	GETFIELD 	3 3 14	; "TrackSystem"
+	35	[656]	TEST     	3 0
+	36	[656]	JMP      	4	; to 41
+	37	[656]	GETTABUP 	3 0 13	; _ENV "_SP"
+	38	[656]	GETFIELD 	3 3 14	; "TrackSystem"
+	39	[656]	SELF     	3 3 15k	; "GetDecodedCommonInfo"
+	40	[656]	CALL     	3 2 2	; 1 in 1 out
+	41	[657]	GETTABUP 	4 0 10	; _ENV "type"
+	42	[657]	MOVE     	5 3
+	43	[657]	CALL     	4 2 2	; 1 in 1 out
+	44	[657]	EQK      	4 16 1	; "table"
+	45	[657]	JMP      	3	; to 49
+	46	[658]	LOADNIL  	4 0	; 1 out
+	47	[658]	LOADK    	5 17	; "dc common info unavailable"
+	48	[658]	RETURN   	4 3 0	; 2 out
+	49	[663]	LOADK    	4 18	; "("
+	50	[663]	GETFIELD 	5 3 19	; "channel_id"
+	51	[663]	TEST     	5 1
+	52	[663]	JMP      	1	; to 54
+	53	[663]	LOADK    	5 3	; ""
+	54	[664]	LOADK    	6 20	; "|"
+	55	[664]	GETFIELD 	7 3 21	; "user_platform"
+	56	[664]	TEST     	7 1
+	57	[664]	JMP      	1	; to 59
+	58	[664]	LOADK    	7 3	; ""
+	59	[665]	LOADK    	8 20	; "|"
+	60	[665]	GETFIELD 	9 3 22	; "sub_platform"
+	61	[665]	TEST     	9 1
+	62	[665]	JMP      	1	; to 64
+	63	[666]	LOADK    	9 3	; ""
+	64	[666]	LOADK    	10 23	; ")"
+	65	[666]	CONCAT   	4 7
+	66	[668]	MOVE     	5 2
+	67	[668]	MOVE     	6 4
+	68	[668]	CALL     	5 2 2	; 1 in 1 out
+	69	[669]	GETTABUP 	6 0 10	; _ENV "type"
+	70	[669]	MOVE     	7 5
+	71	[669]	CALL     	6 2 2	; 1 in 1 out
+	72	[669]	EQK      	6 0 0	; "string"
+	73	[669]	JMP      	2	; to 76
+	74	[669]	EQK      	5 3 0	; ""
+	75	[669]	JMP      	3	; to 79
+	76	[670]	LOADNIL  	6 0	; 1 out
+	77	[670]	LOADK    	7 24	; "empty base64"
+	78	[670]	RETURN   	6 3 0	; 2 out
+	79	[673]	GETTABUP 	6 0 0	; _ENV "string"
+	80	[673]	GETFIELD 	6 6 25	; "find"
+	81	[673]	MOVE     	7 0
+	82	[673]	LOADK    	8 26	; "?"
+	83	[673]	LOADI    	9 1
+	84	[673]	LOADTRUE 	10
+	85	[673]	CALL     	6 5 2	; 4 in 1 out
+	86	[673]	TEST     	6 0
+	87	[673]	JMP      	3	; to 91
+	88	[673]	LOADK    	6 27	; "&"
+	89	[673]	TEST     	6 1
+	90	[673]	JMP      	1	; to 92
+	91	[673]	LOADK    	6 26	; "?"
+	92	[674]	GETTABUP 	7 0 13	; _ENV "_SP"
+	93	[674]	GETFIELD 	7 7 28	; "Logger"
+	94	[674]	GETFIELD 	7 7 29	; "LogFormat"
+	95	[674]	LOADK    	8 30	; "[VersionUpdate] tf link params: raw=%s, base64=%s"
+	96	[674]	MOVE     	9 4
+	97	[674]	MOVE     	10 5
+	98	[674]	CALL     	7 4 1	; 3 in 0 out
+	99	[675]	GETTABUP 	7 0 0	; _ENV "string"
+	100	[675]	GETFIELD 	7 7 31	; "format"
+	101	[675]	LOADK    	8 32	; "%s%splatform=tf&source=%s&comment=%s"
+	102	[676]	MOVE     	9 0
+	103	[676]	MOVE     	10 6
+	104	[676]	MOVE     	11 5
+	105	[676]	MOVE     	12 5
+	106	[675]	TAILCALL 	7 6 0	; 5 in
+	107	[676]	RETURN   	7 0 0	; all out
+	108	[677]	RETURN0  	
+constants (33) for 000001ae74b76620:
+	0	S	"string"
+	1	S	"lower"
+	2	S	"tostring"
+	3	S	""
+	4	S	"tf"
+	5	S	"BasePackageLinkProbe"
+	6	S	"UsingOfficialAOSDownloadLink"
+	7	S	"UE"
+	8	S	"USPFunctionLibrary"
+	9	S	"EncodeToUrlSafeBase64"
+	10	S	"type"
+	11	S	"function"
+	12	S	"EncodeToUrlSafeBase64 unavailable"
+	13	S	"_SP"
+	14	S	"TrackSystem"
+	15	S	"GetDecodedCommonInfo"
+	16	S	"table"
+	17	S	"dc common info unavailable"
+	18	S	"("
+	19	S	"channel_id"
+	20	S	"|"
+	21	S	"user_platform"
+	22	S	"sub_platform"
+	23	S	")"
+	24	S	"empty base64"
+	25	S	"find"
+	26	S	"?"
+	27	S	"&"
+	28	S	"Logger"
+	29	S	"LogFormat"
+	30	S	"[VersionUpdate] tf link params: raw=%s, base64=%s"
+	31	S	"format"
+	32	S	"%s%splatform=tf&source=%s&comment=%s"
+locals (7) for 000001ae74b76620:
+	0	url	1	109
+	1	dcPlatform	1	109
+	2	encode	25	109
+	3	commonInfo	41	109
+	4	raw	66	109
+	5	base64	69	109
+	6	separator	92	109
+upvalues (2) for 000001ae74b76620:
+	0	_ENV	0	0
+	1	VersionUpdateManager	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:682,726> (181 instructions at 000001ae74b768f0)
+2 params, 18 slots, 2 upvalues, 13 locals, 46 constants, 0 functions
+	1	[683]	GETTABUP 	2 0 0	; _ENV "string"
+	2	[683]	GETFIELD 	2 2 1	; "lower"
+	3	[683]	GETTABUP 	3 0 2	; _ENV "_SP"
+	4	[683]	GETFIELD 	3 3 3	; "GEnv"
+	5	[683]	GETFIELD 	3 3 4	; "Platform"
+	6	[683]	TEST     	3 1
+	7	[683]	JMP      	1	; to 9
+	8	[683]	LOADK    	3 5	; ""
+	9	[683]	CALL     	2 2 2	; 1 in 1 out
+	10	[683]	EQK      	2 6 1	; "android"
+	11	[683]	JMP      	14	; to 26
+	12	[684]	GETTABUP 	2 0 2	; _ENV "_SP"
+	13	[684]	GETFIELD 	2 2 7	; "Logger"
+	14	[684]	GETFIELD 	2 2 8	; "Log"
+	15	[684]	LOADK    	3 9	; "[VersionUpdate] android base download skipped, platform="
+	16	[684]	GETTABUP 	4 0 2	; _ENV "_SP"
+	17	[684]	GETFIELD 	4 4 3	; "GEnv"
+	18	[684]	GETFIELD 	4 4 4	; "Platform"
+	19	[684]	TEST     	4 1
+	20	[684]	JMP      	1	; to 22
+	21	[684]	LOADK    	4 5	; ""
+	22	[684]	CONCAT   	3 2
+	23	[684]	CALL     	2 2 1	; 1 in 0 out
+	24	[685]	LOADTRUE 	2
+	25	[685]	RETURN1  	2
+	26	[688]	GETTABUP 	2 0 2	; _ENV "_SP"
+	27	[688]	GETFIELD 	2 2 10	; "ModuleManager"
+	28	[688]	TEST     	2 0
+	29	[688]	JMP      	9	; to 39
+	30	[688]	GETTABUP 	2 0 2	; _ENV "_SP"
+	31	[688]	GETFIELD 	2 2 10	; "ModuleManager"
+	32	[688]	GETFIELD 	2 2 11	; "CurrentModule"
+	33	[689]	TEST     	2 0
+	34	[689]	JMP      	4	; to 39
+	35	[689]	GETTABUP 	2 0 2	; _ENV "_SP"
+	36	[689]	GETFIELD 	2 2 10	; "ModuleManager"
+	37	[689]	GETFIELD 	2 2 11	; "CurrentModule"
+	38	[689]	GETFIELD 	2 2 12	; "SubModules"
+	39	[690]	TESTSET  	3 2 0
+	40	[690]	JMP      	1	; to 42
+	41	[690]	GETFIELD 	3 2 13	; "VersionUpdate"
+	42	[691]	TESTSET  	4 3 0
+	43	[691]	JMP      	5	; to 49
+	44	[691]	GETFIELD 	4 3 14	; "SubSystems"
+	45	[691]	TEST     	4 0
+	46	[691]	JMP      	2	; to 49
+	47	[691]	GETFIELD 	4 3 14	; "SubSystems"
+	48	[691]	GETFIELD 	4 4 13	; "VersionUpdate"
+	49	[692]	TESTSET  	5 4 0
+	50	[692]	JMP      	2	; to 53
+	51	[692]	SELF     	5 4 15k	; "GetTargetVersion"
+	52	[692]	CALL     	5 2 2	; 1 in 1 out
+	53	[693]	GETTABUP 	6 0 2	; _ENV "_SP"
+	54	[693]	GETFIELD 	6 6 16	; "TrackSystem"
+	55	[693]	TEST     	6 0
+	56	[693]	JMP      	4	; to 61
+	57	[693]	GETTABUP 	6 0 2	; _ENV "_SP"
+	58	[693]	GETFIELD 	6 6 16	; "TrackSystem"
+	59	[693]	SELF     	6 6 17k	; "GetDcPlatform"
+	60	[693]	CALL     	6 2 2	; 1 in 1 out
+	61	[694]	GETTABUP 	7 0 2	; _ENV "_SP"
+	62	[694]	GETFIELD 	7 7 18	; "CPPUtil"
+	63	[694]	GETFIELD 	7 7 19	; "IsCNRegion"
+	64	[694]	CALL     	7 1 2	; 0 in 1 out
+	65	[695]	GETTABUP 	8 0 2	; _ENV "_SP"
+	66	[695]	GETFIELD 	8 8 7	; "Logger"
+	67	[695]	GETFIELD 	8 8 20	; "LogFormat"
+	68	[695]	LOADK    	9 21	; "[VersionUpdate] android base download: version=%s, channel=%s, isCNRegion=%s"
+	69	[696]	GETTABUP 	10 0 22	; _ENV "tostring"
+	70	[696]	MOVE     	11 5
+	71	[696]	CALL     	10 2 2	; 1 in 1 out
+	72	[696]	GETTABUP 	11 0 22	; _ENV "tostring"
+	73	[696]	MOVE     	12 6
+	74	[696]	CALL     	11 2 2	; 1 in 1 out
+	75	[696]	GETTABUP 	12 0 22	; _ENV "tostring"
+	76	[696]	MOVE     	13 7
+	77	[696]	CALL     	12 2 0	; 1 in all out
+	78	[695]	CALL     	8 0 1	; all in 0 out
+	79	[697]	LOADNIL  	8 1	; 2 out
+	80	[698]	GETTABUP 	10 1 23	; VersionUpdateManager "BasePackageLinkProbe"
+	81	[699]	GETFIELD 	11 10 24	; "HasBackup"
+	82	[699]	CALL     	11 1 2	; 0 in 1 out
+	83	[699]	TEST     	11 0
+	84	[699]	JMP      	37	; to 122
+	85	[701]	TESTSET  	11 1 1
+	86	[701]	JMP      	3	; to 90
+	87	[701]	TESTSET  	11 4 0
+	88	[701]	JMP      	1	; to 90
+	89	[701]	GETFIELD 	11 4 25	; "BasePkgLink"
+	90	[702]	GETTABUP 	12 1 26	; VersionUpdateManager "PickBasePackageKind"
+	91	[702]	MOVE     	13 11
+	92	[702]	CALL     	12 2 2	; 1 in 1 out
+	93	[703]	EQK      	12 27 0	; "main"
+	94	[703]	JMP      	18	; to 113
+	95	[703]	TEST     	11 0
+	96	[703]	JMP      	16	; to 113
+	97	[703]	GETFIELD 	13 11 27	; "main"
+	98	[703]	TEST     	13 0
+	99	[703]	JMP      	13	; to 113
+	100	[703]	GETFIELD 	13 11 27	; "main"
+	101	[703]	GETFIELD 	13 13 28	; "state"
+	102	[703]	EQK      	13 29 0	; "Arrived"
+	103	[703]	JMP      	9	; to 113
+	104	[704]	GETFIELD 	13 11 27	; "main"
+	105	[704]	GETFIELD 	13 13 30	; "ok"
+	106	[704]	TEST     	13 1
+	107	[704]	JMP      	5	; to 113
+	108	[705]	GETTABUP 	13 0 2	; _ENV "_SP"
+	109	[705]	GETFIELD 	13 13 7	; "Logger"
+	110	[705]	GETFIELD 	13 13 31	; "LogWarn"
+	111	[705]	LOADK    	14 32	; "[VersionUpdate] main and backup link both unreachable, fallback to main"
+	112	[705]	CALL     	13 2 1	; 1 in 0 out
+	113	[707]	GETTABUP 	13 1 33	; VersionUpdateManager "BuildBasePackageUrl"
+	114	[708]	MOVE     	14 12
+	115	[708]	MOVE     	15 5
+	116	[708]	MOVE     	16 6
+	117	[708]	MOVE     	17 7
+	118	[707]	CALL     	13 5 3	; 4 in 2 out
+	119	[708]	MOVE     	9 14
+	120	[708]	MOVE     	8 13
+	121	[708]	JMP      	7	; to 129
+	122	[710]	GETTABUP 	11 1 34	; VersionUpdateManager "BuildAndroidBasePackageUrl"
+	123	[711]	MOVE     	12 5
+	124	[711]	MOVE     	13 6
+	125	[711]	MOVE     	14 7
+	126	[710]	CALL     	11 4 3	; 3 in 2 out
+	127	[711]	MOVE     	9 12
+	128	[711]	MOVE     	8 11
+	129	[713]	EQK      	8 35 0	; nil
+	130	[713]	JMP      	14	; to 145
+	131	[714]	GETTABUP 	11 0 2	; _ENV "_SP"
+	132	[714]	GETFIELD 	11 11 7	; "Logger"
+	133	[714]	GETFIELD 	11 11 31	; "LogWarn"
+	134	[714]	LOADK    	12 36	; "[VersionUpdate] android base download build failed: "
+	135	[714]	GETTABUP 	13 0 22	; _ENV "tostring"
+	136	[714]	MOVE     	14 9
+	137	[714]	CALL     	13 2 2	; 1 in 1 out
+	138	[714]	CONCAT   	12 2
+	139	[714]	CALL     	11 2 1	; 1 in 0 out
+	140	[715]	LOADFALSE	11
+	141	[715]	MOVE     	12 9
+	142	[715]	GETFIELD 	13 4 37	; "ErrorCodes"
+	143	[715]	GETFIELD 	13 13 38	; "BaseDownloadUrlFailed"
+	144	[715]	RETURN   	11 4 0	; 3 out
+	145	[718]	GETTABUP 	11 1 39	; VersionUpdateManager "AppendTfLaunchParams"
+	146	[718]	MOVE     	12 8
+	147	[718]	MOVE     	13 6
+	148	[718]	CALL     	11 3 3	; 2 in 2 out
+	149	[718]	MOVE     	9 12
+	150	[718]	MOVE     	8 11
+	151	[719]	EQK      	8 35 0	; nil
+	152	[719]	JMP      	14	; to 167
+	153	[720]	GETTABUP 	11 0 2	; _ENV "_SP"
+	154	[720]	GETFIELD 	11 11 7	; "Logger"
+	155	[720]	GETFIELD 	11 11 31	; "LogWarn"
+	156	[720]	LOADK    	12 40	; "[VersionUpdate] android base download params failed: "
+	157	[720]	GETTABUP 	13 0 22	; _ENV "tostring"
+	158	[720]	MOVE     	14 9
+	159	[720]	CALL     	13 2 2	; 1 in 1 out
+	160	[720]	CONCAT   	12 2
+	161	[720]	CALL     	11 2 1	; 1 in 0 out
+	162	[721]	LOADFALSE	11
+	163	[721]	MOVE     	12 9
+	164	[721]	GETFIELD 	13 4 37	; "ErrorCodes"
+	165	[721]	GETFIELD 	13 13 41	; "BaseDownloadParamsFailed"
+	166	[721]	RETURN   	11 4 0	; 3 out
+	167	[723]	GETTABUP 	11 0 2	; _ENV "_SP"
+	168	[723]	GETFIELD 	11 11 7	; "Logger"
+	169	[723]	GETFIELD 	11 11 8	; "Log"
+	170	[723]	LOADK    	12 42	; "[VersionUpdate] android base download url: "
+	171	[723]	MOVE     	13 8
+	172	[723]	CONCAT   	12 2
+	173	[723]	CALL     	11 2 1	; 1 in 0 out
+	174	[724]	GETTABUP 	11 0 43	; _ENV "UE"
+	175	[724]	GETFIELD 	11 11 44	; "USPUIFunctionLibrary"
+	176	[724]	GETFIELD 	11 11 45	; "LaunchURLByHeSDK"
+	177	[724]	MOVE     	12 8
+	178	[724]	CALL     	11 2 1	; 1 in 0 out
+	179	[725]	LOADTRUE 	11
+	180	[725]	RETURN1  	11
+	181	[726]	RETURN0  	
+constants (46) for 000001ae74b768f0:
+	0	S	"string"
+	1	S	"lower"
+	2	S	"_SP"
+	3	S	"GEnv"
+	4	S	"Platform"
+	5	S	""
+	6	S	"android"
+	7	S	"Logger"
+	8	S	"Log"
+	9	S	"[VersionUpdate] android base download skipped, platform="
+	10	S	"ModuleManager"
+	11	S	"CurrentModule"
+	12	S	"SubModules"
+	13	S	"VersionUpdate"
+	14	S	"SubSystems"
+	15	S	"GetTargetVersion"
+	16	S	"TrackSystem"
+	17	S	"GetDcPlatform"
+	18	S	"CPPUtil"
+	19	S	"IsCNRegion"
+	20	S	"LogFormat"
+	21	S	"[VersionUpdate] android base download: version=%s, channel=%s, isCNRegion=%s"
+	22	S	"tostring"
+	23	S	"BasePackageLinkProbe"
+	24	S	"HasBackup"
+	25	S	"BasePkgLink"
+	26	S	"PickBasePackageKind"
+	27	S	"main"
+	28	S	"state"
+	29	S	"Arrived"
+	30	S	"ok"
+	31	S	"LogWarn"
+	32	S	"[VersionUpdate] main and backup link both unreachable, fallback to main"
+	33	S	"BuildBasePackageUrl"
+	34	S	"BuildAndroidBasePackageUrl"
+	35	N	nil
+	36	S	"[VersionUpdate] android base download build failed: "
+	37	S	"ErrorCodes"
+	38	S	"BaseDownloadUrlFailed"
+	39	S	"AppendTfLaunchParams"
+	40	S	"[VersionUpdate] android base download params failed: "
+	41	S	"BaseDownloadParamsFailed"
+	42	S	"[VersionUpdate] android base download url: "
+	43	S	"UE"
+	44	S	"USPUIFunctionLibrary"
+	45	S	"LaunchURLByHeSDK"
+locals (13) for 000001ae74b768f0:
+	0	self	1	182
+	1	links	1	182
+	2	subModules	39	182
+	3	vuModule	42	182
+	4	vuSystem	49	182
+	5	targetVersion	53	182
+	6	dcPlatform	61	182
+	7	isCNRegion	65	182
+	8	url	80	182
+	9	reason	80	182
+	10	probe	81	182
+	11	picked	90	121
+	12	kind	93	121
+upvalues (2) for 000001ae74b768f0:
+	0	_ENV	0	0
+	1	VersionUpdateManager	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:730,773> (122 instructions at 000001ae74b76aa0)
+1 param, 12 slots, 4 upvalues, 4 locals, 31 constants, 2 functions
+	1	[731]	GETTABUP 	1 0 0	; _ENV "string"
+	2	[731]	GETFIELD 	1 1 1	; "lower"
+	3	[731]	GETTABUP 	2 0 2	; _ENV "tostring"
+	4	[731]	GETTABUP 	3 0 3	; _ENV "_SP"
+	5	[731]	GETFIELD 	3 3 4	; "GEnv"
+	6	[731]	GETFIELD 	3 3 5	; "Platform"
+	7	[731]	TEST     	3 1
+	8	[731]	JMP      	1	; to 10
+	9	[731]	LOADK    	3 6	; ""
+	10	[731]	CALL     	2 2 0	; 1 in all out
+	11	[731]	CALL     	1 0 2	; all in 1 out
+	12	[732]	SELF     	2 0 7k	; "GetVersionUpdateChannel"
+	13	[732]	CALL     	2 2 2	; 1 in 1 out
+	14	[733]	GETTABUP 	3 0 3	; _ENV "_SP"
+	15	[733]	GETFIELD 	3 3 8	; "Logger"
+	16	[733]	GETFIELD 	3 3 9	; "LogFormat"
+	17	[733]	LOADK    	4 10	; "[VersionUpdate] VersionUpdateJump: platform=%s, dcPlatform=%s, bilibili=%s, taptap=%s, epic=%s, google=%s"
+	18	[734]	GETTABUP 	5 0 2	; _ENV "tostring"
+	19	[734]	GETTABUP 	6 0 3	; _ENV "_SP"
+	20	[734]	GETFIELD 	6 6 4	; "GEnv"
+	21	[734]	GETFIELD 	6 6 5	; "Platform"
+	22	[734]	CALL     	5 2 2	; 1 in 1 out
+	23	[734]	GETTABUP 	6 0 2	; _ENV "tostring"
+	24	[734]	GETTABUP 	7 0 11	; _ENV "UE"
+	25	[734]	GETFIELD 	7 7 12	; "FTrackLibrary"
+	26	[734]	GETFIELD 	7 7 13	; "GetDcPlatform"
+	27	[734]	CALL     	7 1 0	; 0 in all out
+	28	[734]	CALL     	6 0 2	; all in 1 out
+	29	[735]	GETTABUP 	7 0 2	; _ENV "tostring"
+	30	[735]	GETFIELD 	8 2 14	; "IsBilibili"
+	31	[735]	CALL     	7 2 2	; 1 in 1 out
+	32	[735]	GETTABUP 	8 0 2	; _ENV "tostring"
+	33	[735]	GETFIELD 	9 2 15	; "IsTapTap"
+	34	[735]	CALL     	8 2 2	; 1 in 1 out
+	35	[736]	GETTABUP 	9 0 2	; _ENV "tostring"
+	36	[736]	GETFIELD 	10 2 16	; "IsEpic"
+	37	[736]	CALL     	9 2 2	; 1 in 1 out
+	38	[736]	GETTABUP 	10 0 2	; _ENV "tostring"
+	39	[736]	GETFIELD 	11 2 17	; "IsGoogle"
+	40	[736]	CALL     	10 2 0	; 1 in all out
+	41	[733]	CALL     	3 0 1	; all in 0 out
+	42	[738]	EQK      	1 18 1	; "win64"
+	43	[738]	JMP      	4	; to 48
+	44	[738]	EQK      	1 19 1	; "windows"
+	45	[738]	JMP      	2	; to 48
+	46	[738]	EQK      	1 20 0	; "editor"
+	47	[738]	JMP      	16	; to 64
+	48	[739]	GETFIELD 	3 2 14	; "IsBilibili"
+	49	[739]	TEST     	3 0
+	50	[739]	JMP      	5	; to 56
+	51	[740]	GETTABUP 	3 0 11	; _ENV "UE"
+	52	[740]	GETFIELD 	3 3 21	; "UKismetSystemLibrary"
+	53	[740]	GETFIELD 	3 3 22	; "RestartApplication"
+	54	[740]	CALL     	3 1 1	; 0 in 0 out
+	55	[740]	JMP      	64	; to 120
+	56	[741]	GETFIELD 	3 2 15	; "IsTapTap"
+	57	[741]	TEST     	3 1
+	58	[741]	JMP      	61	; to 120
+	59	[741]	GETFIELD 	3 2 16	; "IsEpic"
+	60	[741]	TEST     	3 0
+	61	[741]	JMP      	58	; to 120
+	62	[741]	JMP      	57	; to 120
+	63	[745]	JMP      	56	; to 120
+	64	[746]	EQK      	1 23 0	; "android"
+	65	[746]	JMP      	27	; to 93
+	66	[747]	GETFIELD 	3 2 14	; "IsBilibili"
+	67	[747]	TEST     	3 0
+	68	[747]	JMP      	5	; to 74
+	69	[749]	GETTABUP 	3 0 11	; _ENV "UE"
+	70	[749]	GETFIELD 	3 3 21	; "UKismetSystemLibrary"
+	71	[749]	GETFIELD 	3 3 22	; "RestartApplication"
+	72	[749]	CALL     	3 1 1	; 0 in 0 out
+	73	[749]	JMP      	46	; to 120
+	74	[750]	GETFIELD 	3 2 15	; "IsTapTap"
+	75	[750]	TEST     	3 1
+	76	[750]	JMP      	3	; to 80
+	77	[750]	GETFIELD 	3 2 17	; "IsGoogle"
+	78	[750]	TEST     	3 0
+	79	[750]	JMP      	9	; to 89
+	80	[752]	GETTABUP 	3 0 11	; _ENV "UE"
+	81	[752]	GETFIELD 	3 3 24	; "USPGameLuaFunctionLibrary"
+	82	[752]	GETFIELD 	3 3 25	; "GameUpdateByHeSDK"
+	83	[752]	LOADTRUE 	4
+	84	[752]	LOADK    	5 6	; ""
+	85	[752]	LOADFALSE	6
+	86	[752]	CLOSURE  	7 0	; 000001ae74b76080
+	87	[752]	CALL     	3 5 1	; 4 in 0 out
+	88	[752]	JMP      	31	; to 120
+	89	[755]	SELF     	3 0 26k	; "TryLaunchAndroidBasePackageDownload"
+	90	[755]	TAILCALL 	3 2 0	; 1 in
+	91	[755]	RETURN   	3 0 0	; all out
+	92	[756]	JMP      	27	; to 120
+	93	[757]	EQK      	1 27 0	; "ios"
+	94	[757]	JMP      	25	; to 120
+	95	[758]	LOADNIL  	3 0	; 1 out
+	96	[759]	GETTABUP 	4 0 3	; _ENV "_SP"
+	97	[759]	GETFIELD 	4 4 28	; "CPPUtil"
+	98	[759]	GETFIELD 	4 4 29	; "IsEarlyAccess"
+	99	[759]	CALL     	4 1 2	; 0 in 1 out
+	100	[759]	TEST     	4 0
+	101	[759]	JMP      	2	; to 104
+	102	[761]	GETUPVAL 	3 1	; AppStoreTestFlight
+	103	[761]	JMP      	8	; to 112
+	104	[763]	GETUPVAL 	3 2	; AppStoreOverseas
+	105	[764]	GETTABUP 	4 0 3	; _ENV "_SP"
+	106	[764]	GETFIELD 	4 4 28	; "CPPUtil"
+	107	[764]	GETFIELD 	4 4 30	; "IsCNRegion"
+	108	[764]	CALL     	4 1 2	; 0 in 1 out
+	109	[764]	TEST     	4 0
+	110	[764]	JMP      	1	; to 112
+	111	[765]	GETUPVAL 	3 3	; AppStoreCN
+	112	[769]	GETTABUP 	4 0 11	; _ENV "UE"
+	113	[769]	GETFIELD 	4 4 24	; "USPGameLuaFunctionLibrary"
+	114	[769]	GETFIELD 	4 4 25	; "GameUpdateByHeSDK"
+	115	[769]	LOADTRUE 	5
+	116	[769]	MOVE     	6 3
+	117	[769]	LOADFALSE	7
+	118	[769]	CLOSURE  	8 1	; 000001ae74b75c00
+	119	[769]	CALL     	4 5 1	; 4 in 0 out
+	120	[772]	LOADTRUE 	3
+	121	[772]	RETURN1  	3
+	122	[773]	RETURN0  	
+constants (31) for 000001ae74b76aa0:
+	0	S	"string"
+	1	S	"lower"
+	2	S	"tostring"
+	3	S	"_SP"
+	4	S	"GEnv"
+	5	S	"Platform"
+	6	S	""
+	7	S	"GetVersionUpdateChannel"
+	8	S	"Logger"
+	9	S	"LogFormat"
+	10	S	"[VersionUpdate] VersionUpdateJump: platform=%s, dcPlatform=%s, bilibili=%s, taptap=%s, epic=%s, google=%s"
+	11	S	"UE"
+	12	S	"FTrackLibrary"
+	13	S	"GetDcPlatform"
+	14	S	"IsBilibili"
+	15	S	"IsTapTap"
+	16	S	"IsEpic"
+	17	S	"IsGoogle"
+	18	S	"win64"
+	19	S	"windows"
+	20	S	"editor"
+	21	S	"UKismetSystemLibrary"
+	22	S	"RestartApplication"
+	23	S	"android"
+	24	S	"USPGameLuaFunctionLibrary"
+	25	S	"GameUpdateByHeSDK"
+	26	S	"TryLaunchAndroidBasePackageDownload"
+	27	S	"ios"
+	28	S	"CPPUtil"
+	29	S	"IsEarlyAccess"
+	30	S	"IsCNRegion"
+locals (4) for 000001ae74b76aa0:
+	0	self	1	123
+	1	platform	12	123
+	2	channel	14	123
+	3	appStore	96	120
+upvalues (4) for 000001ae74b76aa0:
+	0	_ENV	0	0
+	1	AppStoreTestFlight	1	6
+	2	AppStoreOverseas	1	5
+	3	AppStoreCN	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:752,752> (1 instruction at 000001ae74b76080)
+0 params, 2 slots, 0 upvalues, 0 locals, 0 constants, 0 functions
+	1	[752]	RETURN0  	
+constants (0) for 000001ae74b76080:
+locals (0) for 000001ae74b76080:
+upvalues (0) for 000001ae74b76080:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\g_VersionUpdateManager.lua:769,769> (1 instruction at 000001ae74b75c00)
+0 params, 2 slots, 0 upvalues, 0 locals, 0 constants, 0 functions
+	1	[769]	RETURN0  	
+constants (0) for 000001ae74b75c00:
+locals (0) for 000001ae74b75c00:
+upvalues (0) for 000001ae74b75c00:

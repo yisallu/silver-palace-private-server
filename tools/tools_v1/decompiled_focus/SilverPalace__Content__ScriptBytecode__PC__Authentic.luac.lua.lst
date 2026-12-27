@@ -1,0 +1,2165 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:0,0> (89 instructions at 0000024506846d60)
+0+ params, 4 slots, 1 upvalue, 3 locals, 41 constants, 42 functions
+	1	[1]	VARARGPREP	0
+	2	[3]	NEWTABLE 	0 0 0	; 0
+	3	[3]	EXTRAARG 	0
+	4	[6]	LOADFALSE	1
+	5	[33]	CLOSURE  	2 0	; 00000245068485c0
+	6	[8]	SETFIELD 	0 0 2	; "OnInitialize"
+	7	[54]	CLOSURE  	2 1	; 00000245068499e0
+	8	[35]	SETFIELD 	0 1 2	; "OnUnInitialize"
+	9	[61]	CLOSURE  	2 2	; 0000024506849be0
+	10	[59]	SETFIELD 	0 2 2	; "IsInAudit"
+	11	[79]	CLOSURE  	2 3	; 000002450684bfd0
+	12	[67]	SETFIELD 	0 3 2	; "IsGuestLogin"
+	13	[86]	CLOSURE  	2 4	; 000002450684c920
+	14	[81]	SETFIELD 	0 4 2	; "InitChannelName"
+	15	[97]	CLOSURE  	2 5	; 0000024506846050
+	16	[88]	SETFIELD 	0 5 2	; "SetChannelName"
+	17	[101]	CLOSURE  	2 6	; 0000024506846220
+	18	[138]	CLOSURE  	3 7	; 0000024506846330
+	19	[103]	SETFIELD 	0 6 3	; "OpenPSNBindLogin"
+	20	[194]	CLOSURE  	3 8	; 00000245068463c0
+	21	[141]	SETFIELD 	0 7 3	; "HeLogin"
+	22	[203]	CLOSURE  	3 9	; 000002450684f360
+	23	[197]	SETFIELD 	0 8 3	; "HeLogout"
+	24	[255]	CLOSURE  	3 10	; 000002450684f3f0
+	25	[206]	SETFIELD 	0 9 3	; "OnHeLogin"
+	26	[269]	CLOSURE  	3 11	; 000002450684f5a0
+	27	[258]	SETFIELD 	0 10 3	; "OnHeLogin_Failed"
+	28	[330]	CLOSURE  	3 12	; 000002450684f090
+	29	[272]	SETFIELD 	0 11 3	; "OnHeLogin_Successed"
+	30	[337]	CLOSURE  	3 13	; 000002450684f240
+	31	[333]	SETFIELD 	0 12 3	; "OnHeLogin_Canceled"
+	32	[350]	CLOSURE  	3 14	; 000002450684f120
+	33	[340]	SETFIELD 	0 13 3	; "OnHeLogin_WhiteBlocked"
+	34	[363]	CLOSURE  	3 15	; 000002450684f480
+	35	[353]	SETFIELD 	0 14 3	; "OnHeLogin_DeviceBlocked"
+	36	[375]	CLOSURE  	3 16	; 000002450684f1b0
+	37	[366]	SETFIELD 	0 15 3	; "OnHeLogin_AreaInvalid"
+	38	[392]	CLOSURE  	3 17	; 000002450684f510
+	39	[378]	SETFIELD 	0 16 3	; "OnHeLogout"
+	40	[456]	CLOSURE  	3 18	; 000002450684f7e0
+	41	[397]	SETFIELD 	0 17 3	; "OnVerified"
+	42	[461]	CLOSURE  	3 19	; 000002450684f2d0
+	43	[459]	SETFIELD 	0 18 3	; "CanEnterGame"
+	44	[478]	CLOSURE  	3 20	; 000002450684f870
+	45	[464]	SETFIELD 	0 19 3	; "OnAntiAddiction"
+	46	[492]	CLOSURE  	3 21	; 000002450684edc0
+	47	[484]	SETFIELD 	0 20 3	; "OnAntiAddictionPopUpResult"
+	48	[505]	CLOSURE  	3 22	; 000002450684f900
+	49	[494]	SETFIELD 	0 21 3	; "OnHeLogin_NetworkError"
+	50	[514]	CLOSURE  	3 23	; 000002450684eaf0
+	51	[507]	SETFIELD 	0 22 3	; "SetPSNBindOpen"
+	52	[523]	CLOSURE  	3 24	; 000002450684eb80
+	53	[516]	SETFIELD 	0 23 3	; "IsPSNBindOpen"
+	54	[532]	CLOSURE  	3 25	; 000002450684ec10
+	55	[525]	SETFIELD 	0 24 3	; "OnHeLogin_NeedBind"
+	56	[537]	CLOSURE  	3 26	; 000002450684ed30
+	57	[534]	SETFIELD 	0 25 3	; "OnHeLogin_NeedPrivacyAuth"
+	58	[556]	CLOSURE  	3 27	; 000002450684eca0
+	59	[540]	SETFIELD 	0 26 3	; "OnAuthPopUpResult"
+	60	[566]	CLOSURE  	3 28	; 000002450684eee0
+	61	[558]	SETFIELD 	0 27 3	; "RegisterPSNBindDelegate"
+	62	[576]	CLOSURE  	3 29	; 000002450684ef70
+	63	[568]	SETFIELD 	0 28 3	; "UnRegisterPSNBindDelegate"
+	64	[586]	CLOSURE  	3 30	; 000002450684f000
+	65	[578]	SETFIELD 	0 29 3	; "RegisterPSNBindClosedDelegate"
+	66	[596]	CLOSURE  	3 31	; 00000245068554d0
+	67	[588]	SETFIELD 	0 30 3	; "UnRegisterPSNBindClosedDelegate"
+	68	[606]	CLOSURE  	3 32	; 0000024506853f70
+	69	[598]	SETFIELD 	0 31 3	; "RegisterPSNQuickLoginResultDelegate"
+	70	[616]	CLOSURE  	3 33	; 00000245068545a0
+	71	[608]	SETFIELD 	0 32 3	; "UnRegisterPSNQuickLoginResultDelegate"
+	72	[622]	CLOSURE  	3 34	; 00000245068553b0
+	73	[618]	SETFIELD 	0 33 3	; "RegisterHeLoginDelegate"
+	74	[626]	CLOSURE  	3 35	; 0000024506854000
+	75	[624]	SETFIELD 	0 34 3	; "UnRegisterHeLoginDelegate"
+	76	[632]	CLOSURE  	3 36	; 0000024506854480
+	77	[628]	SETFIELD 	0 35 3	; "RegisterHeLogoutDelegate"
+	78	[636]	CLOSURE  	3 37	; 0000024506854630
+	79	[634]	SETFIELD 	0 36 3	; "UnRegisterHeLogoutDelegate"
+	80	[642]	CLOSURE  	3 38	; 00000245068546c0
+	81	[638]	SETFIELD 	0 37 3	; "RegisterOpenDialogDelegate"
+	82	[646]	CLOSURE  	3 39	; 0000024506854a20
+	83	[644]	SETFIELD 	0 38 3	; "UnRegisterOpenDialogDelegate"
+	84	[652]	CLOSURE  	3 40	; 0000024506854990
+	85	[648]	SETFIELD 	0 39 3	; "RegisterAuthenticDoneDelegate"
+	86	[656]	CLOSURE  	3 41	; 0000024506854cf0
+	87	[654]	SETFIELD 	0 40 3	; "UnRegisterAuthenticDoneDelegate"
+	88	[657]	RETURN   	0 2 1	; 1 out
+	89	[657]	RETURN   	3 1 1	; 0 out
+constants (41) for 0000024506846d60:
+	0	S	"OnInitialize"
+	1	S	"OnUnInitialize"
+	2	S	"IsInAudit"
+	3	S	"IsGuestLogin"
+	4	S	"InitChannelName"
+	5	S	"SetChannelName"
+	6	S	"OpenPSNBindLogin"
+	7	S	"HeLogin"
+	8	S	"HeLogout"
+	9	S	"OnHeLogin"
+	10	S	"OnHeLogin_Failed"
+	11	S	"OnHeLogin_Successed"
+	12	S	"OnHeLogin_Canceled"
+	13	S	"OnHeLogin_WhiteBlocked"
+	14	S	"OnHeLogin_DeviceBlocked"
+	15	S	"OnHeLogin_AreaInvalid"
+	16	S	"OnHeLogout"
+	17	S	"OnVerified"
+	18	S	"CanEnterGame"
+	19	S	"OnAntiAddiction"
+	20	S	"OnAntiAddictionPopUpResult"
+	21	S	"OnHeLogin_NetworkError"
+	22	S	"SetPSNBindOpen"
+	23	S	"IsPSNBindOpen"
+	24	S	"OnHeLogin_NeedBind"
+	25	S	"OnHeLogin_NeedPrivacyAuth"
+	26	S	"OnAuthPopUpResult"
+	27	S	"RegisterPSNBindDelegate"
+	28	S	"UnRegisterPSNBindDelegate"
+	29	S	"RegisterPSNBindClosedDelegate"
+	30	S	"UnRegisterPSNBindClosedDelegate"
+	31	S	"RegisterPSNQuickLoginResultDelegate"
+	32	S	"UnRegisterPSNQuickLoginResultDelegate"
+	33	S	"RegisterHeLoginDelegate"
+	34	S	"UnRegisterHeLoginDelegate"
+	35	S	"RegisterHeLogoutDelegate"
+	36	S	"UnRegisterHeLogoutDelegate"
+	37	S	"RegisterOpenDialogDelegate"
+	38	S	"UnRegisterOpenDialogDelegate"
+	39	S	"RegisterAuthenticDoneDelegate"
+	40	S	"UnRegisterAuthenticDoneDelegate"
+locals (3) for 0000024506846d60:
+	0	Authentic	4	90
+	1	isLogining	5	90
+	2	LogPS5OnlyCall	18	90
+upvalues (1) for 0000024506846d60:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:8,33> (76 instructions at 00000245068485c0)
+1 param, 6 slots, 1 upvalue, 1 local, 29 constants, 0 functions
+	1	[9]	GETTABUP 	1 0 1	; _ENV "_SP"
+	2	[9]	GETFIELD 	1 1 2	; "ThirdPartyCppEventCenter"
+	3	[9]	SELF     	1 1 3k	; "RegisterCppEvent"
+	4	[9]	GETTABUP 	3 0 4	; _ENV "UE"
+	5	[9]	GETFIELD 	3 3 5	; "EThirdPartyLuaEvent"
+	6	[9]	GETFIELD 	3 3 6	; "OnHeLogin"
+	7	[9]	MOVE     	4 0
+	8	[9]	GETFIELD 	5 0 6	; "OnHeLogin"
+	9	[9]	CALL     	1 5 2	; 4 in 1 out
+	10	[9]	SETFIELD 	0 0 1	; "OnHeLoginEventID"
+	11	[10]	GETTABUP 	1 0 1	; _ENV "_SP"
+	12	[10]	GETFIELD 	1 1 2	; "ThirdPartyCppEventCenter"
+	13	[10]	SELF     	1 1 3k	; "RegisterCppEvent"
+	14	[10]	GETTABUP 	3 0 4	; _ENV "UE"
+	15	[10]	GETFIELD 	3 3 5	; "EThirdPartyLuaEvent"
+	16	[10]	GETFIELD 	3 3 8	; "OnHeLogout"
+	17	[10]	MOVE     	4 0
+	18	[10]	GETFIELD 	5 0 8	; "OnHeLogout"
+	19	[10]	CALL     	1 5 2	; 4 in 1 out
+	20	[10]	SETFIELD 	0 7 1	; "OnHeLogoutEventID"
+	21	[11]	GETTABUP 	1 0 1	; _ENV "_SP"
+	22	[11]	GETFIELD 	1 1 2	; "ThirdPartyCppEventCenter"
+	23	[11]	SELF     	1 1 3k	; "RegisterCppEvent"
+	24	[11]	GETTABUP 	3 0 4	; _ENV "UE"
+	25	[11]	GETFIELD 	3 3 5	; "EThirdPartyLuaEvent"
+	26	[11]	GETFIELD 	3 3 10	; "OnAntiAddiction"
+	27	[11]	MOVE     	4 0
+	28	[11]	GETFIELD 	5 0 10	; "OnAntiAddiction"
+	29	[11]	CALL     	1 5 2	; 4 in 1 out
+	30	[11]	SETFIELD 	0 9 1	; "OnAntiAddictionID"
+	31	[12]	GETTABUP 	1 0 1	; _ENV "_SP"
+	32	[12]	GETFIELD 	1 1 2	; "ThirdPartyCppEventCenter"
+	33	[12]	SELF     	1 1 3k	; "RegisterCppEvent"
+	34	[12]	GETTABUP 	3 0 4	; _ENV "UE"
+	35	[12]	GETFIELD 	3 3 5	; "EThirdPartyLuaEvent"
+	36	[12]	GETFIELD 	3 3 12	; "OnAntiAddictionPopUpResult"
+	37	[12]	MOVE     	4 0
+	38	[12]	GETFIELD 	5 0 12	; "OnAntiAddictionPopUpResult"
+	39	[12]	CALL     	1 5 2	; 4 in 1 out
+	40	[12]	SETFIELD 	0 11 1	; "OnAntiAddictionPopUpResultID"
+	41	[15]	GETTABUP 	1 0 1	; _ENV "_SP"
+	42	[15]	GETFIELD 	1 1 2	; "ThirdPartyCppEventCenter"
+	43	[15]	SELF     	1 1 3k	; "RegisterCppEvent"
+	44	[15]	GETTABUP 	3 0 4	; _ENV "UE"
+	45	[15]	GETFIELD 	3 3 5	; "EThirdPartyLuaEvent"
+	46	[15]	GETFIELD 	3 3 14	; "OnAuthPopUpResult"
+	47	[15]	MOVE     	4 0
+	48	[15]	GETFIELD 	5 0 14	; "OnAuthPopUpResult"
+	49	[15]	CALL     	1 5 2	; 4 in 1 out
+	50	[15]	SETFIELD 	0 13 1	; "OnAuthPopUpResultEventID"
+	51	[17]	GETTABUP 	1 0 1	; _ENV "_SP"
+	52	[17]	GETFIELD 	1 1 16	; "DeclarationUtil"
+	53	[17]	GETFIELD 	1 1 17	; "LuaMultiCastDelegate"
+	54	[17]	CALL     	1 1 2	; 0 in 1 out
+	55	[17]	SETFIELD 	0 15 1	; "OnHeLoginDelegate"
+	56	[18]	GETTABUP 	1 0 1	; _ENV "_SP"
+	57	[18]	GETFIELD 	1 1 16	; "DeclarationUtil"
+	58	[18]	GETFIELD 	1 1 17	; "LuaMultiCastDelegate"
+	59	[18]	CALL     	1 1 2	; 0 in 1 out
+	60	[18]	SETFIELD 	0 18 1	; "OnHeLogoutDelegate"
+	61	[19]	GETTABUP 	1 0 1	; _ENV "_SP"
+	62	[19]	GETFIELD 	1 1 16	; "DeclarationUtil"
+	63	[19]	GETFIELD 	1 1 17	; "LuaMultiCastDelegate"
+	64	[19]	CALL     	1 1 2	; 0 in 1 out
+	65	[19]	SETFIELD 	0 19 1	; "OnOpenDialogDelegate"
+	66	[20]	GETTABUP 	1 0 1	; _ENV "_SP"
+	67	[20]	GETFIELD 	1 1 16	; "DeclarationUtil"
+	68	[20]	GETFIELD 	1 1 17	; "LuaMultiCastDelegate"
+	69	[20]	CALL     	1 1 2	; 0 in 1 out
+	70	[20]	SETFIELD 	0 20 1	; "OnAuthenticDone"
+	71	[27]	SETFIELD 	0 21 22k	; "ChannelName" ""
+	72	[28]	SETFIELD 	0 23 24k	; "IsLoggedIn" false
+	73	[29]	SETFIELD 	0 25 22k	; "CachedUserName" ""
+	74	[30]	SETFIELD 	0 26 27k	; "RealNameResult" nil
+	75	[32]	SETFIELD 	0 28 24k	; "IsAntiAddictionBlocked" false
+	76	[33]	RETURN0  	
+constants (29) for 00000245068485c0:
+	0	S	"OnHeLoginEventID"
+	1	S	"_SP"
+	2	S	"ThirdPartyCppEventCenter"
+	3	S	"RegisterCppEvent"
+	4	S	"UE"
+	5	S	"EThirdPartyLuaEvent"
+	6	S	"OnHeLogin"
+	7	S	"OnHeLogoutEventID"
+	8	S	"OnHeLogout"
+	9	S	"OnAntiAddictionID"
+	10	S	"OnAntiAddiction"
+	11	S	"OnAntiAddictionPopUpResultID"
+	12	S	"OnAntiAddictionPopUpResult"
+	13	S	"OnAuthPopUpResultEventID"
+	14	S	"OnAuthPopUpResult"
+	15	S	"OnHeLoginDelegate"
+	16	S	"DeclarationUtil"
+	17	S	"LuaMultiCastDelegate"
+	18	S	"OnHeLogoutDelegate"
+	19	S	"OnOpenDialogDelegate"
+	20	S	"OnAuthenticDone"
+	21	S	"ChannelName"
+	22	S	""
+	23	S	"IsLoggedIn"
+	24	B	false
+	25	S	"CachedUserName"
+	26	S	"RealNameResult"
+	27	N	nil
+	28	S	"IsAntiAddictionBlocked"
+locals (1) for 00000245068485c0:
+	0	self	1	77
+upvalues (1) for 00000245068485c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:35,54> (46 instructions at 00000245068499e0)
+1 param, 4 slots, 1 upvalue, 1 local, 10 constants, 0 functions
+	1	[36]	GETFIELD 	1 0 0	; "OnAuthPopUpResultEventID"
+	2	[36]	TEST     	1 0
+	3	[36]	JMP      	6	; to 10
+	4	[37]	GETTABUP 	1 0 1	; _ENV "_SP"
+	5	[37]	GETFIELD 	1 1 2	; "ThirdPartyCppEventCenter"
+	6	[37]	SELF     	1 1 3k	; "UnRegisterCppEvent"
+	7	[37]	GETFIELD 	3 0 0	; "OnAuthPopUpResultEventID"
+	8	[37]	CALL     	1 3 1	; 2 in 0 out
+	9	[38]	SETFIELD 	0 0 4k	; "OnAuthPopUpResultEventID" nil
+	10	[40]	GETTABUP 	1 0 1	; _ENV "_SP"
+	11	[40]	GETFIELD 	1 1 2	; "ThirdPartyCppEventCenter"
+	12	[40]	SELF     	1 1 3k	; "UnRegisterCppEvent"
+	13	[40]	GETFIELD 	3 0 5	; "OnHeLoginEventID"
+	14	[40]	CALL     	1 3 1	; 2 in 0 out
+	15	[41]	SETFIELD 	0 5 4k	; "OnHeLoginEventID" nil
+	16	[42]	GETTABUP 	1 0 1	; _ENV "_SP"
+	17	[42]	GETFIELD 	1 1 2	; "ThirdPartyCppEventCenter"
+	18	[42]	SELF     	1 1 3k	; "UnRegisterCppEvent"
+	19	[42]	GETFIELD 	3 0 6	; "OnHeLogoutEventID"
+	20	[42]	CALL     	1 3 1	; 2 in 0 out
+	21	[43]	SETFIELD 	0 6 4k	; "OnHeLogoutEventID" nil
+	22	[44]	GETFIELD 	1 0 7	; "OnVerifiedID"
+	23	[44]	TEST     	1 0
+	24	[44]	JMP      	6	; to 31
+	25	[45]	GETTABUP 	1 0 1	; _ENV "_SP"
+	26	[45]	GETFIELD 	1 1 2	; "ThirdPartyCppEventCenter"
+	27	[45]	SELF     	1 1 3k	; "UnRegisterCppEvent"
+	28	[45]	GETFIELD 	3 0 7	; "OnVerifiedID"
+	29	[45]	CALL     	1 3 1	; 2 in 0 out
+	30	[46]	SETFIELD 	0 7 4k	; "OnVerifiedID" nil
+	31	[48]	GETTABUP 	1 0 1	; _ENV "_SP"
+	32	[48]	GETFIELD 	1 1 2	; "ThirdPartyCppEventCenter"
+	33	[48]	SELF     	1 1 3k	; "UnRegisterCppEvent"
+	34	[48]	GETFIELD 	3 0 8	; "OnAntiAddictionID"
+	35	[48]	CALL     	1 3 1	; 2 in 0 out
+	36	[49]	SETFIELD 	0 8 4k	; "OnAntiAddictionID" nil
+	37	[50]	GETFIELD 	1 0 9	; "OnAntiAddictionPopUpResultID"
+	38	[50]	TEST     	1 0
+	39	[50]	JMP      	6	; to 46
+	40	[51]	GETTABUP 	1 0 1	; _ENV "_SP"
+	41	[51]	GETFIELD 	1 1 2	; "ThirdPartyCppEventCenter"
+	42	[51]	SELF     	1 1 3k	; "UnRegisterCppEvent"
+	43	[51]	GETFIELD 	3 0 9	; "OnAntiAddictionPopUpResultID"
+	44	[51]	CALL     	1 3 1	; 2 in 0 out
+	45	[52]	SETFIELD 	0 9 4k	; "OnAntiAddictionPopUpResultID" nil
+	46	[54]	RETURN0  	
+constants (10) for 00000245068499e0:
+	0	S	"OnAuthPopUpResultEventID"
+	1	S	"_SP"
+	2	S	"ThirdPartyCppEventCenter"
+	3	S	"UnRegisterCppEvent"
+	4	N	nil
+	5	S	"OnHeLoginEventID"
+	6	S	"OnHeLogoutEventID"
+	7	S	"OnVerifiedID"
+	8	S	"OnAntiAddictionID"
+	9	S	"OnAntiAddictionPopUpResultID"
+locals (1) for 00000245068499e0:
+	0	self	1	47
+upvalues (1) for 00000245068499e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:59,61> (5 instructions at 0000024506849be0)
+1 param, 2 slots, 1 upvalue, 1 local, 3 constants, 0 functions
+	1	[60]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[60]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	3	[60]	GETFIELD 	1 1 2	; "IsAuditVersion"
+	4	[60]	RETURN1  	1
+	5	[61]	RETURN0  	
+constants (3) for 0000024506849be0:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"IsAuditVersion"
+locals (1) for 0000024506849be0:
+	0	self	1	6
+upvalues (1) for 0000024506849be0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:67,79> (29 instructions at 000002450684bfd0)
+1 param, 5 slots, 1 upvalue, 3 locals, 10 constants, 0 functions
+	1	[68]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[68]	GETFIELD 	1 1 1	; "VersionUpdateManager"
+	3	[69]	SELF     	2 1 2k	; "IsOnHeLogin"
+	4	[69]	CALL     	2 2 2	; 1 in 1 out
+	5	[69]	TEST     	2 1
+	6	[69]	JMP      	2	; to 9
+	7	[70]	LOADNIL  	2 0	; 1 out
+	8	[70]	RETURN1  	2
+	9	[73]	GETFIELD 	2 1 3	; "AuthenticInfo"
+	10	[73]	GETFIELD 	2 2 4	; "ChannelName"
+	11	[74]	GETTABUP 	3 0 5	; _ENV "type"
+	12	[74]	MOVE     	4 2
+	13	[74]	CALL     	3 2 2	; 1 in 1 out
+	14	[74]	EQK      	3 6 0	; "string"
+	15	[74]	JMP      	2	; to 18
+	16	[74]	EQK      	2 7 0	; ""
+	17	[74]	JMP      	2	; to 20
+	18	[75]	LOADNIL  	3 0	; 1 out
+	19	[75]	RETURN1  	3
+	20	[78]	GETTABUP 	3 0 6	; _ENV "string"
+	21	[78]	GETFIELD 	3 3 8	; "lower"
+	22	[78]	MOVE     	4 2
+	23	[78]	CALL     	3 2 2	; 1 in 1 out
+	24	[78]	EQK      	3 9 1	; "guest"
+	25	[78]	JMP      	1	; to 27
+	26	[78]	LFALSESKIP	3
+	27	[78]	LOADTRUE 	3
+	28	[78]	RETURN1  	3
+	29	[79]	RETURN0  	
+constants (10) for 000002450684bfd0:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"IsOnHeLogin"
+	3	S	"AuthenticInfo"
+	4	S	"ChannelName"
+	5	S	"type"
+	6	S	"string"
+	7	S	""
+	8	S	"lower"
+	9	S	"guest"
+locals (3) for 000002450684bfd0:
+	0	self	1	30
+	1	manager	3	30
+	2	channelName	11	30
+upvalues (1) for 000002450684bfd0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:81,86> (20 instructions at 000002450684c920)
+1 param, 9 slots, 1 upvalue, 3 locals, 10 constants, 0 functions
+	1	[82]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[82]	GETFIELD 	1 1 1	; "CPPUtil"
+	3	[82]	GETFIELD 	1 1 2	; "GetLoginChannelName"
+	4	[82]	CALL     	1 1 3	; 0 in 2 out
+	5	[83]	SETFIELD 	0 3 1	; "ChannelName"
+	6	[84]	GETTABUP 	3 0 0	; _ENV "_SP"
+	7	[84]	GETFIELD 	3 3 4	; "Logger"
+	8	[84]	GETFIELD 	3 3 5	; "Log"
+	9	[84]	GETTABUP 	4 0 6	; _ENV "string"
+	10	[84]	GETFIELD 	4 4 7	; "format"
+	11	[84]	LOADK    	5 8	; "Authentic:InitChannelName, BuildChannel = %s, ChannelName = %s"
+	12	[85]	GETTABUP 	6 0 9	; _ENV "tostring"
+	13	[85]	MOVE     	7 2
+	14	[85]	CALL     	6 2 2	; 1 in 1 out
+	15	[85]	GETTABUP 	7 0 9	; _ENV "tostring"
+	16	[85]	GETFIELD 	8 0 3	; "ChannelName"
+	17	[85]	CALL     	7 2 0	; 1 in all out
+	18	[84]	CALL     	4 0 0	; all in all out
+	19	[84]	CALL     	3 0 1	; all in 0 out
+	20	[86]	RETURN0  	
+constants (10) for 000002450684c920:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"GetLoginChannelName"
+	3	S	"ChannelName"
+	4	S	"Logger"
+	5	S	"Log"
+	6	S	"string"
+	7	S	"format"
+	8	S	"Authentic:InitChannelName, BuildChannel = %s, ChannelName = %s"
+	9	S	"tostring"
+locals (3) for 000002450684c920:
+	0	self	1	21
+	1	channelName	5	21
+	2	buildChannel	5	21
+upvalues (1) for 000002450684c920:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:88,97> (29 instructions at 0000024506846050)
+2 params, 8 slots, 1 upvalue, 2 locals, 11 constants, 0 functions
+	1	[89]	EQK      	1 0 1	; nil
+	2	[89]	JMP      	2	; to 5
+	3	[89]	EQK      	1 1 0	; ""
+	4	[89]	JMP      	1	; to 6
+	5	[90]	RETURN0  	
+	6	[92]	SETFIELD 	0 2 1	; "ChannelName"
+	7	[93]	GETTABUP 	2 0 3	; _ENV "_SP"
+	8	[93]	GETFIELD 	2 2 4	; "LocalCacheManager"
+	9	[93]	TEST     	2 0
+	10	[93]	JMP      	18	; to 29
+	11	[94]	GETTABUP 	2 0 3	; _ENV "_SP"
+	12	[94]	GETFIELD 	2 2 4	; "LocalCacheManager"
+	13	[94]	SELF     	2 2 5k	; "SaveCommonSetting"
+	14	[94]	LOADI    	4 1
+	15	[94]	GETTABUP 	5 0 3	; _ENV "_SP"
+	16	[94]	GETFIELD 	5 5 4	; "LocalCacheManager"
+	17	[94]	GETFIELD 	5 5 6	; "SystemType"
+	18	[94]	GETFIELD 	5 5 7	; "Login"
+	19	[94]	LOADK    	6 2	; "ChannelName"
+	20	[94]	GETFIELD 	7 0 2	; "ChannelName"
+	21	[94]	CALL     	2 6 1	; 5 in 0 out
+	22	[95]	GETTABUP 	2 0 3	; _ENV "_SP"
+	23	[95]	GETFIELD 	2 2 8	; "Logger"
+	24	[95]	GETFIELD 	2 2 9	; "Log"
+	25	[95]	LOADK    	3 10	; "Authentic:SetChannelName, ChannelName = "
+	26	[95]	GETFIELD 	4 0 2	; "ChannelName"
+	27	[95]	CONCAT   	3 2
+	28	[95]	CALL     	2 2 1	; 1 in 0 out
+	29	[97]	RETURN0  	
+constants (11) for 0000024506846050:
+	0	N	nil
+	1	S	""
+	2	S	"ChannelName"
+	3	S	"_SP"
+	4	S	"LocalCacheManager"
+	5	S	"SaveCommonSetting"
+	6	S	"SystemType"
+	7	S	"Login"
+	8	S	"Logger"
+	9	S	"Log"
+	10	S	"Authentic:SetChannelName, ChannelName = "
+locals (2) for 0000024506846050:
+	0	self	1	30
+	1	inChannelName	1	30
+upvalues (1) for 0000024506846050:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:99,101> (12 instructions at 0000024506846220)
+1 param, 6 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[100]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[100]	GETFIELD 	1 1 1	; "Logger"
+	3	[100]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[100]	GETTABUP 	2 0 3	; _ENV "string"
+	5	[100]	GETFIELD 	2 2 4	; "format"
+	6	[100]	LOADK    	3 5	; "[Authentic] %s is PS5 only, ignored on current platform"
+	7	[100]	GETTABUP 	4 0 6	; _ENV "tostring"
+	8	[100]	MOVE     	5 0
+	9	[100]	CALL     	4 2 0	; 1 in all out
+	10	[100]	CALL     	2 0 0	; all in all out
+	11	[100]	CALL     	1 0 1	; all in 0 out
+	12	[101]	RETURN0  	
+constants (7) for 0000024506846220:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"string"
+	4	S	"format"
+	5	S	"[Authentic] %s is PS5 only, ignored on current platform"
+	6	S	"tostring"
+locals (1) for 0000024506846220:
+	0	funcName	1	13
+upvalues (1) for 0000024506846220:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:103,138> (6 instructions at 0000024506846330)
+3 params, 5 slots, 1 upvalue, 3 locals, 1 constant, 0 functions
+	1	[135]	GETUPVAL 	3 0	; LogPS5OnlyCall
+	2	[135]	LOADK    	4 0	; "OpenPSNBindLogin"
+	3	[135]	CALL     	3 2 1	; 1 in 0 out
+	4	[137]	LOADFALSE	3
+	5	[137]	RETURN1  	3
+	6	[138]	RETURN0  	
+constants (1) for 0000024506846330:
+	0	S	"OpenPSNBindLogin"
+locals (3) for 0000024506846330:
+	0	self	1	7
+	1	info	1	7
+	2	reason	1	7
+upvalues (1) for 0000024506846330:
+	0	LogPS5OnlyCall	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:141,194> (143 instructions at 00000245068463c0)
+2 params, 12 slots, 2 upvalues, 8 locals, 42 constants, 0 functions
+	1	[142]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[142]	GETFIELD 	2 2 1	; "Logger"
+	3	[142]	GETFIELD 	2 2 2	; "Log"
+	4	[142]	LOADK    	3 3	; "Authentic:HeLogin"
+	5	[142]	CALL     	2 2 1	; 1 in 0 out
+	6	[143]	GETUPVAL 	2 1	; isLogining
+	7	[143]	TEST     	2 0
+	8	[143]	JMP      	7	; to 16
+	9	[144]	GETTABUP 	2 0 0	; _ENV "_SP"
+	10	[144]	GETFIELD 	2 2 1	; "Logger"
+	11	[144]	GETFIELD 	2 2 2	; "Log"
+	12	[144]	LOADK    	3 4	; "Authentic:HeLogin is logining"
+	13	[144]	CALL     	2 2 1	; 1 in 0 out
+	14	[145]	LOADFALSE	2
+	15	[145]	RETURN1  	2
+	16	[149]	SETFIELD 	0 5 6k	; "IsAntiAddictionBlocked" false
+	17	[150]	SETFIELD 	0 7 8k	; "RealNameResult" nil
+	18	[152]	GETTABUP 	2 0 9	; _ENV "type"
+	19	[152]	MOVE     	3 1
+	20	[152]	CALL     	2 2 2	; 1 in 1 out
+	21	[152]	EQK      	2 10 0	; "string"
+	22	[152]	JMP      	2	; to 25
+	23	[152]	TESTSET  	2 1 1
+	24	[152]	JMP      	1	; to 26
+	25	[152]	LOADNIL  	2 0	; 1 out
+	26	[153]	EQK      	2 8 1	; nil
+	27	[153]	JMP      	2	; to 30
+	28	[153]	EQK      	2 11 0	; ""
+	29	[153]	JMP      	9	; to 39
+	30	[154]	GETFIELD 	3 0 12	; "ChannelName"
+	31	[154]	EQK      	3 8 1	; nil
+	32	[154]	JMP      	3	; to 36
+	33	[154]	GETFIELD 	3 0 12	; "ChannelName"
+	34	[154]	EQK      	3 11 0	; ""
+	35	[154]	JMP      	2	; to 38
+	36	[155]	SELF     	3 0 13k	; "InitChannelName"
+	37	[155]	CALL     	3 2 1	; 1 in 0 out
+	38	[157]	GETFIELD 	2 0 12	; "ChannelName"
+	39	[159]	GETTABUP 	3 0 0	; _ENV "_SP"
+	40	[159]	GETFIELD 	3 3 1	; "Logger"
+	41	[159]	GETFIELD 	3 3 2	; "Log"
+	42	[159]	LOADK    	4 14	; "Authentic:HeLogin, ChannelName = "
+	43	[159]	MOVE     	5 2
+	44	[159]	CONCAT   	4 2
+	45	[159]	CALL     	3 2 1	; 1 in 0 out
+	46	[162]	GETTABUP 	3 0 0	; _ENV "_SP"
+	47	[162]	GETFIELD 	3 3 1	; "Logger"
+	48	[162]	GETFIELD 	3 3 2	; "Log"
+	49	[162]	LOADK    	4 15	; "[Authentic] PC macro branch on non-Win64 runtime, use SDK HeLogin"
+	50	[162]	CALL     	3 2 1	; 1 in 0 out
+	51	[165]	GETTABUP 	3 0 0	; _ENV "_SP"
+	52	[165]	GETFIELD 	3 3 16	; "TrackSystem"
+	53	[165]	SELF     	3 3 17k	; "ActiveAppLifecycleTrack"
+	54	[165]	NEWTABLE 	5 0 0	; 0
+	55	[165]	EXTRAARG 	0
+	56	[165]	LOADI    	6 8
+	57	[165]	CALL     	3 4 1	; 3 in 0 out
+	58	[168]	GETTABUP 	3 0 0	; _ENV "_SP"
+	59	[168]	GETFIELD 	3 3 18	; "CPPUtil"
+	60	[168]	GETFIELD 	3 3 19	; "IsCNRegion"
+	61	[168]	CALL     	3 1 2	; 0 in 1 out
+	62	[168]	NOT      	3 3
+	63	[169]	SELF     	4 0 20k	; "IsInAudit"
+	64	[169]	CALL     	4 2 2	; 1 in 1 out
+	65	[170]	TEST     	3 0
+	66	[170]	JMP      	5	; to 72
+	67	[170]	EQK      	4 21 0	; true
+	68	[170]	JMP      	3	; to 72
+	69	[170]	LOADK    	5 11	; ""
+	70	[170]	TEST     	5 1
+	71	[170]	JMP      	1	; to 73
+	72	[170]	LOADK    	5 22	; "guest"
+	73	[171]	EQK      	4 8 0	; nil
+	74	[171]	JMP      	5	; to 80
+	75	[172]	GETTABUP 	6 0 0	; _ENV "_SP"
+	76	[172]	GETFIELD 	6 6 1	; "Logger"
+	77	[172]	GETFIELD 	6 6 23	; "LogWarn"
+	78	[172]	LOADK    	7 24	; "[Authentic] HeLogin audit state unknown, request disabling guest entry"
+	79	[172]	CALL     	6 2 1	; 1 in 0 out
+	80	[174]	GETTABUP 	6 0 0	; _ENV "_SP"
+	81	[174]	GETFIELD 	6 6 1	; "Logger"
+	82	[174]	GETFIELD 	6 6 2	; "Log"
+	83	[174]	GETTABUP 	7 0 10	; _ENV "string"
+	84	[174]	GETFIELD 	7 7 25	; "format"
+	85	[174]	LOADK    	8 26	; "[Authentic] HeLogin guest entry policy: oversea=%s, audit=%s, disabledChannels=%s"
+	86	[175]	GETTABUP 	9 0 27	; _ENV "tostring"
+	87	[175]	MOVE     	10 3
+	88	[175]	CALL     	9 2 2	; 1 in 1 out
+	89	[175]	GETTABUP 	10 0 27	; _ENV "tostring"
+	90	[175]	MOVE     	11 4
+	91	[175]	CALL     	10 2 2	; 1 in 1 out
+	92	[175]	MOVE     	11 5
+	93	[174]	CALL     	7 5 0	; 4 in all out
+	94	[174]	CALL     	6 0 1	; all in 0 out
+	95	[178]	GETTABUP 	6 0 28	; _ENV "UE"
+	96	[178]	GETFIELD 	6 6 29	; "USPForensicWatermarkSubsystem"
+	97	[179]	EQK      	4 21 0	; true
+	98	[179]	JMP      	8	; to 107
+	99	[179]	TEST     	6 0
+	100	[179]	JMP      	6	; to 107
+	101	[179]	GETFIELD 	7 6 30	; "SetInvisibleWatermarkEnabled"
+	102	[179]	TEST     	7 0
+	103	[179]	JMP      	3	; to 107
+	104	[180]	GETFIELD 	7 6 30	; "SetInvisibleWatermarkEnabled"
+	105	[180]	LOADTRUE 	8
+	106	[180]	CALL     	7 2 1	; 1 in 0 out
+	107	[183]	GETTABUP 	7 0 28	; _ENV "UE"
+	108	[183]	GETFIELD 	7 7 31	; "ULoginExtension"
+	109	[183]	GETFIELD 	7 7 32	; "SetDisabledChannels"
+	110	[183]	MOVE     	8 5
+	111	[183]	CALL     	7 2 1	; 1 in 0 out
+	112	[184]	GETTABUP 	7 0 28	; _ENV "UE"
+	113	[184]	GETFIELD 	7 7 31	; "ULoginExtension"
+	114	[184]	GETFIELD 	7 7 33	; "Login"
+	115	[184]	MOVE     	8 2
+	116	[184]	CALL     	7 2 1	; 1 in 0 out
+	117	[185]	LOADTRUE 	7
+	118	[185]	SETUPVAL 	7 1	; isLogining
+	119	[187]	GETTABUP 	7 0 0	; _ENV "_SP"
+	120	[187]	GETFIELD 	7 7 1	; "Logger"
+	121	[187]	GETFIELD 	7 7 2	; "Log"
+	122	[187]	LOADK    	8 34	; "Authentic:HeLogin disable input"
+	123	[187]	CALL     	7 2 1	; 1 in 0 out
+	124	[189]	GETTABUP 	7 0 28	; _ENV "UE"
+	125	[189]	GETFIELD 	7 7 35	; "USPGameSystemManager"
+	126	[189]	GETFIELD 	7 7 36	; "Get"
+	127	[189]	GETTABUP 	8 0 0	; _ENV "_SP"
+	128	[189]	GETFIELD 	8 8 37	; "OwningGameInstance"
+	129	[189]	CALL     	7 2 2	; 1 in 1 out
+	130	[189]	SELF     	7 7 38k	; "GetGameSystem"
+	131	[189]	GETTABUP 	9 0 28	; _ENV "UE"
+	132	[189]	GETFIELD 	9 9 39	; "USPRoleManagerSystem"
+	133	[189]	GETFIELD 	9 9 40	; "StaticClass"
+	134	[189]	CALL     	9 1 0	; 0 in all out
+	135	[189]	CALL     	7 0 2	; all in 1 out
+	136	[190]	TEST     	7 0
+	137	[190]	JMP      	3	; to 141
+	138	[191]	SELF     	8 7 41k	; "DisableAllInputAction"
+	139	[191]	LOADTRUE 	10
+	140	[191]	CALL     	8 3 1	; 2 in 0 out
+	141	[193]	LOADTRUE 	8
+	142	[193]	RETURN1  	8
+	143	[194]	RETURN0  	
+constants (42) for 00000245068463c0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"Authentic:HeLogin"
+	4	S	"Authentic:HeLogin is logining"
+	5	S	"IsAntiAddictionBlocked"
+	6	B	false
+	7	S	"RealNameResult"
+	8	N	nil
+	9	S	"type"
+	10	S	"string"
+	11	S	""
+	12	S	"ChannelName"
+	13	S	"InitChannelName"
+	14	S	"Authentic:HeLogin, ChannelName = "
+	15	S	"[Authentic] PC macro branch on non-Win64 runtime, use SDK HeLogin"
+	16	S	"TrackSystem"
+	17	S	"ActiveAppLifecycleTrack"
+	18	S	"CPPUtil"
+	19	S	"IsCNRegion"
+	20	S	"IsInAudit"
+	21	B	true
+	22	S	"guest"
+	23	S	"LogWarn"
+	24	S	"[Authentic] HeLogin audit state unknown, request disabling guest entry"
+	25	S	"format"
+	26	S	"[Authentic] HeLogin guest entry policy: oversea=%s, audit=%s, disabledChannels=%s"
+	27	S	"tostring"
+	28	S	"UE"
+	29	S	"USPForensicWatermarkSubsystem"
+	30	S	"SetInvisibleWatermarkEnabled"
+	31	S	"ULoginExtension"
+	32	S	"SetDisabledChannels"
+	33	S	"Login"
+	34	S	"Authentic:HeLogin disable input"
+	35	S	"USPGameSystemManager"
+	36	S	"Get"
+	37	S	"OwningGameInstance"
+	38	S	"GetGameSystem"
+	39	S	"USPRoleManagerSystem"
+	40	S	"StaticClass"
+	41	S	"DisableAllInputAction"
+locals (8) for 00000245068463c0:
+	0	self	1	144
+	1	inChannelName	1	144
+	2	channelName	26	144
+	3	isOverseaPkg	63	144
+	4	isInAudit	65	144
+	5	disabledChannels	73	144
+	6	ForensicWatermark	97	144
+	7	RoleManager	136	144
+upvalues (2) for 00000245068463c0:
+	0	_ENV	0	0
+	1	isLogining	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:197,203> (21 instructions at 000002450684f360)
+2 params, 7 slots, 1 upvalue, 2 locals, 12 constants, 0 functions
+	1	[198]	EQK      	1 0 0	; nil
+	2	[198]	JMP      	1	; to 4
+	3	[199]	LOADFALSE	1
+	4	[201]	GETTABUP 	2 0 1	; _ENV "_SP"
+	5	[201]	GETFIELD 	2 2 2	; "Logger"
+	6	[201]	GETFIELD 	2 2 3	; "Log"
+	7	[201]	GETTABUP 	3 0 4	; _ENV "string"
+	8	[201]	GETFIELD 	3 3 5	; "format"
+	9	[201]	LOADK    	4 6	; "Authentic:HeLogout, bClearHistory = %s"
+	10	[201]	GETTABUP 	5 0 7	; _ENV "tostring"
+	11	[201]	MOVE     	6 1
+	12	[201]	CALL     	5 2 0	; 1 in all out
+	13	[201]	CALL     	3 0 0	; all in all out
+	14	[201]	CALL     	2 0 1	; all in 0 out
+	15	[202]	GETTABUP 	2 0 8	; _ENV "UE"
+	16	[202]	GETFIELD 	2 2 9	; "ULoginExtension"
+	17	[202]	GETFIELD 	2 2 10	; "Logout"
+	18	[202]	GETFIELD 	3 0 11	; "ChannelName"
+	19	[202]	MOVE     	4 1
+	20	[202]	CALL     	2 3 1	; 2 in 0 out
+	21	[203]	RETURN0  	
+constants (12) for 000002450684f360:
+	0	N	nil
+	1	S	"_SP"
+	2	S	"Logger"
+	3	S	"Log"
+	4	S	"string"
+	5	S	"format"
+	6	S	"Authentic:HeLogout, bClearHistory = %s"
+	7	S	"tostring"
+	8	S	"UE"
+	9	S	"ULoginExtension"
+	10	S	"Logout"
+	11	S	"ChannelName"
+locals (2) for 000002450684f360:
+	0	self	1	22
+	1	bClearHistory	1	22
+upvalues (1) for 000002450684f360:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:206,255> (120 instructions at 000002450684f3f0)
+3 params, 9 slots, 2 upvalues, 4 locals, 33 constants, 0 functions
+	1	[208]	GETTABUP 	3 0 0	; _ENV "_SP"
+	2	[208]	GETFIELD 	3 3 1	; "Logger"
+	3	[208]	GETFIELD 	3 3 2	; "Log"
+	4	[208]	LOADK    	4 3	; "Authentic:OnHeLogin enable input"
+	5	[208]	CALL     	3 2 1	; 1 in 0 out
+	6	[209]	GETTABUP 	3 0 4	; _ENV "UE"
+	7	[209]	GETFIELD 	3 3 5	; "USPGameSystemManager"
+	8	[209]	GETFIELD 	3 3 6	; "Get"
+	9	[209]	GETTABUP 	4 0 0	; _ENV "_SP"
+	10	[209]	GETFIELD 	4 4 7	; "OwningGameInstance"
+	11	[209]	CALL     	3 2 2	; 1 in 1 out
+	12	[209]	SELF     	3 3 8k	; "GetGameSystem"
+	13	[209]	GETTABUP 	5 0 4	; _ENV "UE"
+	14	[209]	GETFIELD 	5 5 9	; "USPRoleManagerSystem"
+	15	[209]	GETFIELD 	5 5 10	; "StaticClass"
+	16	[209]	CALL     	5 1 0	; 0 in all out
+	17	[209]	CALL     	3 0 2	; all in 1 out
+	18	[210]	TEST     	3 0
+	19	[210]	JMP      	3	; to 23
+	20	[211]	SELF     	4 3 11k	; "DisableAllInputAction"
+	21	[211]	LOADFALSE	6
+	22	[211]	CALL     	4 3 1	; 2 in 0 out
+	23	[214]	LOADFALSE	4
+	24	[214]	SETUPVAL 	4 1	; isLogining
+	25	[217]	EQI      	1 1 0
+	26	[217]	JMP      	13	; to 40
+	27	[218]	GETTABUP 	4 0 0	; _ENV "_SP"
+	28	[218]	GETFIELD 	4 4 12	; "TrackSystem"
+	29	[218]	SELF     	4 4 13k	; "ActiveAppLifecycleTrack"
+	30	[218]	NEWTABLE 	6 2 0	; 0
+	31	[218]	EXTRAARG 	0
+	32	[218]	SETFIELD 	6 14 15k	; "result" 0
+	33	[218]	GETTABUP 	7 0 17	; _ENV "tostring"
+	34	[218]	MOVE     	8 1
+	35	[218]	CALL     	7 2 2	; 1 in 1 out
+	36	[218]	SETFIELD 	6 16 7	; "message"
+	37	[218]	LOADI    	7 45
+	38	[218]	CALL     	4 4 1	; 3 in 0 out
+	39	[218]	JMP      	12	; to 52
+	40	[220]	GETTABUP 	4 0 0	; _ENV "_SP"
+	41	[220]	GETFIELD 	4 4 12	; "TrackSystem"
+	42	[220]	SELF     	4 4 13k	; "ActiveAppLifecycleTrack"
+	43	[220]	NEWTABLE 	6 2 0	; 0
+	44	[220]	EXTRAARG 	0
+	45	[220]	SETFIELD 	6 14 18k	; "result" 1
+	46	[220]	GETTABUP 	7 0 17	; _ENV "tostring"
+	47	[220]	MOVE     	8 1
+	48	[220]	CALL     	7 2 2	; 1 in 1 out
+	49	[220]	SETFIELD 	6 16 7	; "message"
+	50	[220]	LOADI    	7 45
+	51	[220]	CALL     	4 4 1	; 3 in 0 out
+	52	[223]	EQI      	1 0 0
+	53	[223]	JMP      	8	; to 62
+	54	[224]	GETTABUP 	4 0 0	; _ENV "_SP"
+	55	[224]	GETFIELD 	4 4 1	; "Logger"
+	56	[224]	GETFIELD 	4 4 2	; "Log"
+	57	[224]	LOADK    	5 19	; "Authentic:OnHeLogin Failed"
+	58	[224]	CALL     	4 2 1	; 1 in 0 out
+	59	[225]	SELF     	4 0 20k	; "OnHeLogin_Failed"
+	60	[225]	CALL     	4 2 1	; 1 in 0 out
+	61	[225]	JMP      	58	; to 120
+	62	[226]	EQI      	1 1 0
+	63	[226]	JMP      	9	; to 73
+	64	[227]	GETTABUP 	4 0 0	; _ENV "_SP"
+	65	[227]	GETFIELD 	4 4 1	; "Logger"
+	66	[227]	GETFIELD 	4 4 2	; "Log"
+	67	[227]	LOADK    	5 21	; "Authentic:OnHeLogin Successed"
+	68	[227]	CALL     	4 2 1	; 1 in 0 out
+	69	[228]	SELF     	4 0 22k	; "OnHeLogin_Successed"
+	70	[228]	MOVE     	6 2
+	71	[228]	CALL     	4 3 1	; 2 in 0 out
+	72	[228]	JMP      	47	; to 120
+	73	[229]	EQI      	1 2 0
+	74	[229]	JMP      	8	; to 83
+	75	[230]	GETTABUP 	4 0 0	; _ENV "_SP"
+	76	[230]	GETFIELD 	4 4 1	; "Logger"
+	77	[230]	GETFIELD 	4 4 2	; "Log"
+	78	[230]	LOADK    	5 23	; "Authentic:OnHeLogin Canceled"
+	79	[230]	CALL     	4 2 1	; 1 in 0 out
+	80	[231]	SELF     	4 0 24k	; "OnHeLogin_Canceled"
+	81	[231]	CALL     	4 2 1	; 1 in 0 out
+	82	[231]	JMP      	37	; to 120
+	83	[232]	EQI      	1 3 0
+	84	[232]	JMP      	8	; to 93
+	85	[233]	GETTABUP 	4 0 0	; _ENV "_SP"
+	86	[233]	GETFIELD 	4 4 1	; "Logger"
+	87	[233]	GETFIELD 	4 4 2	; "Log"
+	88	[233]	LOADK    	5 25	; "Authentic:OnHeLogin WhiteBlocked"
+	89	[233]	CALL     	4 2 1	; 1 in 0 out
+	90	[234]	SELF     	4 0 26k	; "OnHeLogin_WhiteBlocked"
+	91	[234]	CALL     	4 2 1	; 1 in 0 out
+	92	[234]	JMP      	27	; to 120
+	93	[235]	EQI      	1 4 0
+	94	[235]	JMP      	8	; to 103
+	95	[236]	GETTABUP 	4 0 0	; _ENV "_SP"
+	96	[236]	GETFIELD 	4 4 1	; "Logger"
+	97	[236]	GETFIELD 	4 4 2	; "Log"
+	98	[236]	LOADK    	5 27	; "Authentic:OnHeLogin DeviceBlocked"
+	99	[236]	CALL     	4 2 1	; 1 in 0 out
+	100	[237]	SELF     	4 0 28k	; "OnHeLogin_DeviceBlocked"
+	101	[237]	CALL     	4 2 1	; 1 in 0 out
+	102	[237]	JMP      	17	; to 120
+	103	[238]	EQI      	1 6 0
+	104	[238]	JMP      	3	; to 108
+	105	[239]	SELF     	4 0 29k	; "OnHeLogin_NetworkError"
+	106	[239]	CALL     	4 2 1	; 1 in 0 out
+	107	[239]	JMP      	12	; to 120
+	108	[244]	EQI      	1 10 0
+	109	[244]	JMP      	3	; to 113
+	110	[245]	SELF     	4 0 30k	; "OnHeLogin_NeedPrivacyAuth"
+	111	[245]	CALL     	4 2 1	; 1 in 0 out
+	112	[245]	JMP      	7	; to 120
+	113	[247]	GETTABUP 	4 0 0	; _ENV "_SP"
+	114	[247]	GETFIELD 	4 4 1	; "Logger"
+	115	[247]	GETFIELD 	4 4 31	; "LogError"
+	116	[247]	LOADK    	5 32	; "Authentic:OnHeLogin invalid State "
+	117	[247]	MOVE     	6 1
+	118	[247]	CONCAT   	5 2
+	119	[247]	CALL     	4 2 1	; 1 in 0 out
+	120	[255]	RETURN0  	
+constants (33) for 000002450684f3f0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"Authentic:OnHeLogin enable input"
+	4	S	"UE"
+	5	S	"USPGameSystemManager"
+	6	S	"Get"
+	7	S	"OwningGameInstance"
+	8	S	"GetGameSystem"
+	9	S	"USPRoleManagerSystem"
+	10	S	"StaticClass"
+	11	S	"DisableAllInputAction"
+	12	S	"TrackSystem"
+	13	S	"ActiveAppLifecycleTrack"
+	14	S	"result"
+	15	I	0
+	16	S	"message"
+	17	S	"tostring"
+	18	I	1
+	19	S	"Authentic:OnHeLogin Failed"
+	20	S	"OnHeLogin_Failed"
+	21	S	"Authentic:OnHeLogin Successed"
+	22	S	"OnHeLogin_Successed"
+	23	S	"Authentic:OnHeLogin Canceled"
+	24	S	"OnHeLogin_Canceled"
+	25	S	"Authentic:OnHeLogin WhiteBlocked"
+	26	S	"OnHeLogin_WhiteBlocked"
+	27	S	"Authentic:OnHeLogin DeviceBlocked"
+	28	S	"OnHeLogin_DeviceBlocked"
+	29	S	"OnHeLogin_NetworkError"
+	30	S	"OnHeLogin_NeedPrivacyAuth"
+	31	S	"LogError"
+	32	S	"Authentic:OnHeLogin invalid State "
+locals (4) for 000002450684f3f0:
+	0	self	1	121
+	1	State	1	121
+	2	HeLoginInfo	1	121
+	3	RoleManager	18	121
+upvalues (2) for 000002450684f3f0:
+	0	_ENV	0	0
+	1	isLogining	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:258,269> (33 instructions at 000002450684f5a0)
+1 param, 6 slots, 1 upvalue, 2 locals, 20 constants, 0 functions
+	1	[259]	NEWTABLE 	1 0 0	; 0
+	2	[259]	EXTRAARG 	0
+	3	[261]	GETTABUP 	2 0 0	; _ENV "_SP"
+	4	[261]	GETFIELD 	2 2 1	; "TrackSystem"
+	5	[261]	SELF     	2 2 2k	; "ActiveAppLifecycleTrack"
+	6	[261]	NEWTABLE 	4 2 0	; 0
+	7	[261]	EXTRAARG 	0
+	8	[261]	SETFIELD 	4 3 4k	; "result" 1
+	9	[261]	SETFIELD 	4 5 6k	; "message" "login_failed"
+	10	[261]	LOADI    	5 10
+	11	[261]	CALL     	2 4 1	; 3 in 0 out
+	12	[262]	GETTABUP 	2 0 0	; _ENV "_SP"
+	13	[262]	GETFIELD 	2 2 8	; "MultiLanguageManager"
+	14	[262]	SELF     	2 2 9k	; "GetLanguageTransData"
+	15	[262]	LOADI    	4 1040
+	16	[262]	CALL     	2 3 2	; 2 in 1 out
+	17	[262]	SETFIELD 	1 7 2	; "title"
+	18	[263]	SETFIELD 	1 10 11k	; "isNotShowClose" true
+	19	[264]	GETTABUP 	2 0 0	; _ENV "_SP"
+	20	[264]	GETFIELD 	2 2 8	; "MultiLanguageManager"
+	21	[264]	SELF     	2 2 9k	; "GetLanguageTransData"
+	22	[264]	LOADI    	4 1038
+	23	[264]	CALL     	2 3 2	; 2 in 1 out
+	24	[264]	SETFIELD 	1 12 2	; "content"
+	25	[265]	SETFIELD 	1 13 0	; "luaObject"
+	26	[266]	GETFIELD 	2 0 15	; "HeLogin"
+	27	[266]	SETFIELD 	1 14 2	; "confirmCallBack"
+	28	[267]	SETFIELD 	1 16 17k	; "ConfirmDescId" 1041
+	29	[268]	GETFIELD 	2 0 18	; "OnOpenDialogDelegate"
+	30	[268]	SELF     	2 2 19k	; "Broadcast"
+	31	[268]	MOVE     	4 1
+	32	[268]	CALL     	2 3 1	; 2 in 0 out
+	33	[269]	RETURN0  	
+constants (20) for 000002450684f5a0:
+	0	S	"_SP"
+	1	S	"TrackSystem"
+	2	S	"ActiveAppLifecycleTrack"
+	3	S	"result"
+	4	I	1
+	5	S	"message"
+	6	S	"login_failed"
+	7	S	"title"
+	8	S	"MultiLanguageManager"
+	9	S	"GetLanguageTransData"
+	10	S	"isNotShowClose"
+	11	B	true
+	12	S	"content"
+	13	S	"luaObject"
+	14	S	"confirmCallBack"
+	15	S	"HeLogin"
+	16	S	"ConfirmDescId"
+	17	I	1041
+	18	S	"OnOpenDialogDelegate"
+	19	S	"Broadcast"
+locals (2) for 000002450684f5a0:
+	0	self	1	34
+	1	args	3	34
+upvalues (1) for 000002450684f5a0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:272,330> (143 instructions at 000002450684f090)
+2 params, 11 slots, 2 upvalues, 5 locals, 53 constants, 0 functions
+	1	[274]	GETFIELD 	2 1 0	; "UserInfo"
+	2	[274]	GETFIELD 	2 2 1	; "SdkUid"
+	3	[275]	GETTABUP 	3 0 2	; _ENV "_SP"
+	4	[275]	GETFIELD 	3 3 3	; "Logger"
+	5	[275]	GETFIELD 	3 3 4	; "Log"
+	6	[275]	GETTABUP 	4 0 5	; _ENV "string"
+	7	[275]	GETFIELD 	4 4 6	; "format"
+	8	[275]	LOADK    	5 7	; "Authentic:OnHeLogin_Successed ChannelUid=%s SdkUid=%s"
+	9	[275]	GETTABUP 	6 0 8	; _ENV "tostring"
+	10	[275]	GETFIELD 	7 1 9	; "ChannelUid"
+	11	[275]	CALL     	6 2 2	; 1 in 1 out
+	12	[275]	GETTABUP 	7 0 8	; _ENV "tostring"
+	13	[275]	GETFIELD 	8 1 0	; "UserInfo"
+	14	[275]	GETFIELD 	8 8 1	; "SdkUid"
+	15	[275]	CALL     	7 2 0	; 1 in all out
+	16	[275]	CALL     	4 0 0	; all in all out
+	17	[275]	CALL     	3 0 1	; all in 0 out
+	18	[277]	GETTABUP 	3 0 2	; _ENV "_SP"
+	19	[277]	GETFIELD 	3 3 10	; "VersionUpdateManager"
+	20	[277]	GETFIELD 	3 3 11	; "RegionUtil"
+	21	[279]	SELF     	4 3 12k	; "SetUserRegion"
+	22	[279]	SELF     	6 3 13k	; "GetRawUserInfoRegion"
+	23	[279]	CALL     	6 2 2	; 1 in 1 out
+	24	[279]	MOVE     	7 2
+	25	[279]	CALL     	4 4 1	; 3 in 0 out
+	26	[282]	GETFIELD 	4 1 0	; "UserInfo"
+	27	[282]	GETFIELD 	4 4 15	; "ChannelUserName"
+	28	[282]	SETFIELD 	0 14 4	; "CachedUserName"
+	29	[283]	GETTABUP 	4 0 2	; _ENV "_SP"
+	30	[283]	GETFIELD 	4 4 10	; "VersionUpdateManager"
+	31	[283]	SELF     	4 4 16k	; "UpdateAuthenticInfo"
+	32	[283]	GETFIELD 	6 1 17	; "ChannelName"
+	33	[283]	GETFIELD 	7 1 0	; "UserInfo"
+	34	[283]	GETFIELD 	7 7 18	; "ChannelToken"
+	35	[283]	GETFIELD 	8 1 0	; "UserInfo"
+	36	[283]	GETFIELD 	8 8 19	; "HeiToken"
+	37	[283]	GETFIELD 	9 1 9	; "ChannelUid"
+	38	[283]	GETFIELD 	10 1 0	; "UserInfo"
+	39	[283]	GETFIELD 	10 10 20	; "Version"
+	40	[283]	CALL     	4 7 1	; 6 in 0 out
+	41	[284]	GETTABUP 	4 0 2	; _ENV "_SP"
+	42	[284]	GETFIELD 	4 4 10	; "VersionUpdateManager"
+	43	[284]	SELF     	4 4 21k	; "SetUserId"
+	44	[284]	MOVE     	6 2
+	45	[284]	CALL     	4 3 1	; 2 in 0 out
+	46	[286]	GETTABUP 	4 0 2	; _ENV "_SP"
+	47	[286]	GETFIELD 	4 4 10	; "VersionUpdateManager"
+	48	[286]	SELF     	4 4 22k	; "GetServerSelectionData"
+	49	[286]	CALL     	4 2 2	; 1 in 1 out
+	50	[287]	SELF     	5 4 23k	; "SetAccount"
+	51	[287]	MOVE     	7 2
+	52	[287]	GETFIELD 	8 1 0	; "UserInfo"
+	53	[287]	GETFIELD 	8 8 24	; "ServerId"
+	54	[287]	GETFIELD 	9 1 0	; "UserInfo"
+	55	[287]	GETFIELD 	9 9 25	; "WhiteServerList"
+	56	[287]	CALL     	5 5 1	; 4 in 0 out
+	57	[290]	GETTABUP 	5 0 2	; _ENV "_SP"
+	58	[290]	GETFIELD 	5 5 3	; "Logger"
+	59	[290]	GETFIELD 	5 5 4	; "Log"
+	60	[290]	GETTABUP 	6 0 5	; _ENV "string"
+	61	[290]	GETFIELD 	6 6 6	; "format"
+	62	[290]	LOADK    	7 26	; "[ServerSelection] SdkLoginInfo serverId=%s whiteServerList=%s"
+	63	[291]	GETTABUP 	8 0 8	; _ENV "tostring"
+	64	[291]	GETFIELD 	9 1 0	; "UserInfo"
+	65	[291]	GETFIELD 	9 9 24	; "ServerId"
+	66	[291]	CALL     	8 2 2	; 1 in 1 out
+	67	[291]	GETTABUP 	9 0 8	; _ENV "tostring"
+	68	[291]	GETFIELD 	10 1 0	; "UserInfo"
+	69	[291]	GETFIELD 	10 10 25	; "WhiteServerList"
+	70	[291]	CALL     	9 2 0	; 1 in all out
+	71	[290]	CALL     	6 0 0	; all in all out
+	72	[290]	CALL     	5 0 1	; all in 0 out
+	73	[292]	SELF     	5 4 27k	; "SetSdkRoles"
+	74	[292]	GETFIELD 	7 1 0	; "UserInfo"
+	75	[292]	GETFIELD 	7 7 28	; "RoleInfoList"
+	76	[292]	CALL     	5 3 1	; 2 in 0 out
+	77	[293]	GETTABUP 	5 0 2	; _ENV "_SP"
+	78	[293]	GETFIELD 	5 5 10	; "VersionUpdateManager"
+	79	[293]	SELF     	5 5 29k	; "SetOnHeLogin"
+	80	[293]	LOADTRUE 	7
+	81	[293]	CALL     	5 3 1	; 2 in 0 out
+	82	[295]	GETTABUP 	5 0 2	; _ENV "_SP"
+	83	[295]	GETFIELD 	5 5 30	; "LocalCacheManager"
+	84	[295]	SELF     	5 5 31k	; "SetUser"
+	85	[295]	MOVE     	7 2
+	86	[295]	CALL     	5 3 1	; 2 in 0 out
+	87	[298]	GETTABUP 	5 0 2	; _ENV "_SP"
+	88	[298]	GETFIELD 	5 5 32	; "NetWork"
+	89	[298]	SELF     	5 5 33k	; "SetUserID"
+	90	[298]	MOVE     	7 2
+	91	[298]	CALL     	5 3 1	; 2 in 0 out
+	92	[299]	GETTABUP 	5 0 2	; _ENV "_SP"
+	93	[299]	GETFIELD 	5 5 34	; "TrackSystem"
+	94	[299]	SELF     	5 5 35k	; "UpdateUserInfo"
+	95	[299]	CALL     	5 2 1	; 1 in 0 out
+	96	[300]	GETTABUP 	5 0 2	; _ENV "_SP"
+	97	[300]	GETFIELD 	5 5 34	; "TrackSystem"
+	98	[300]	SELF     	5 5 36k	; "ActiveAppLifecycleTrack"
+	99	[300]	NEWTABLE 	7 2 0	; 0
+	100	[300]	EXTRAARG 	0
+	101	[300]	SETFIELD 	7 37 38k	; "result" 0
+	102	[300]	SETFIELD 	7 39 40k	; "message" ""
+	103	[300]	LOADI    	8 10
+	104	[300]	CALL     	5 4 1	; 3 in 0 out
+	105	[303]	GETTABUP 	5 0 2	; _ENV "_SP"
+	106	[303]	GETFIELD 	5 5 42	; "ThirdPartyCppEventCenter"
+	107	[303]	SELF     	5 5 43k	; "RegisterCppEvent"
+	108	[303]	GETTABUP 	7 0 44	; _ENV "UE"
+	109	[303]	GETFIELD 	7 7 45	; "EThirdPartyLuaEvent"
+	110	[303]	GETFIELD 	7 7 46	; "OnVerified"
+	111	[303]	MOVE     	8 0
+	112	[303]	GETFIELD 	9 0 46	; "OnVerified"
+	113	[303]	CALL     	5 5 2	; 4 in 1 out
+	114	[303]	SETFIELD 	0 41 5	; "OnVerifiedID"
+	115	[310]	LOADTRUE 	5
+	116	[310]	SETUPVAL 	5 1	; isLogining
+	117	[313]	GETTABUP 	5 0 2	; _ENV "_SP"
+	118	[313]	GETFIELD 	5 5 34	; "TrackSystem"
+	119	[313]	SELF     	5 5 36k	; "ActiveAppLifecycleTrack"
+	120	[313]	NEWTABLE 	7 0 0	; 0
+	121	[313]	EXTRAARG 	0
+	122	[313]	LOADI    	8 15
+	123	[313]	CALL     	5 4 1	; 3 in 0 out
+	124	[316]	GETTABUP 	5 0 44	; _ENV "UE"
+	125	[316]	GETFIELD 	5 5 47	; "ULoginExtension"
+	126	[316]	GETFIELD 	5 5 48	; "RegistAntiAddictCallback"
+	127	[316]	CALL     	5 1 1	; 0 in 0 out
+	128	[319]	GETTABUP 	5 0 2	; _ENV "_SP"
+	129	[319]	GETFIELD 	5 5 3	; "Logger"
+	130	[319]	GETFIELD 	5 5 4	; "Log"
+	131	[319]	LOADK    	6 49	; "ULoginExtension.GetVerifiedInfo"
+	132	[319]	CALL     	5 2 1	; 1 in 0 out
+	133	[320]	GETTABUP 	5 0 44	; _ENV "UE"
+	134	[320]	GETFIELD 	5 5 47	; "ULoginExtension"
+	135	[320]	GETFIELD 	5 5 50	; "GetVerifiedInfo"
+	136	[320]	CALL     	5 1 1	; 0 in 0 out
+	137	[327]	GETFIELD 	5 0 51	; "OnHeLoginDelegate"
+	138	[327]	TEST     	5 0
+	139	[327]	JMP      	3	; to 143
+	140	[328]	GETFIELD 	5 0 51	; "OnHeLoginDelegate"
+	141	[328]	SELF     	5 5 52k	; "Broadcast"
+	142	[328]	CALL     	5 2 1	; 1 in 0 out
+	143	[330]	RETURN0  	
+constants (53) for 000002450684f090:
+	0	S	"UserInfo"
+	1	S	"SdkUid"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"Log"
+	5	S	"string"
+	6	S	"format"
+	7	S	"Authentic:OnHeLogin_Successed ChannelUid=%s SdkUid=%s"
+	8	S	"tostring"
+	9	S	"ChannelUid"
+	10	S	"VersionUpdateManager"
+	11	S	"RegionUtil"
+	12	S	"SetUserRegion"
+	13	S	"GetRawUserInfoRegion"
+	14	S	"CachedUserName"
+	15	S	"ChannelUserName"
+	16	S	"UpdateAuthenticInfo"
+	17	S	"ChannelName"
+	18	S	"ChannelToken"
+	19	S	"HeiToken"
+	20	S	"Version"
+	21	S	"SetUserId"
+	22	S	"GetServerSelectionData"
+	23	S	"SetAccount"
+	24	S	"ServerId"
+	25	S	"WhiteServerList"
+	26	S	"[ServerSelection] SdkLoginInfo serverId=%s whiteServerList=%s"
+	27	S	"SetSdkRoles"
+	28	S	"RoleInfoList"
+	29	S	"SetOnHeLogin"
+	30	S	"LocalCacheManager"
+	31	S	"SetUser"
+	32	S	"NetWork"
+	33	S	"SetUserID"
+	34	S	"TrackSystem"
+	35	S	"UpdateUserInfo"
+	36	S	"ActiveAppLifecycleTrack"
+	37	S	"result"
+	38	I	0
+	39	S	"message"
+	40	S	""
+	41	S	"OnVerifiedID"
+	42	S	"ThirdPartyCppEventCenter"
+	43	S	"RegisterCppEvent"
+	44	S	"UE"
+	45	S	"EThirdPartyLuaEvent"
+	46	S	"OnVerified"
+	47	S	"ULoginExtension"
+	48	S	"RegistAntiAddictCallback"
+	49	S	"ULoginExtension.GetVerifiedInfo"
+	50	S	"GetVerifiedInfo"
+	51	S	"OnHeLoginDelegate"
+	52	S	"Broadcast"
+locals (5) for 000002450684f090:
+	0	self	1	144
+	1	HeLoginInfo	1	144
+	2	UserId	3	144
+	3	regionUtil	21	144
+	4	selectionData	50	144
+upvalues (2) for 000002450684f090:
+	0	_ENV	0	0
+	1	isLogining	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:333,337> (10 instructions at 000002450684f240)
+1 param, 5 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[336]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[336]	GETFIELD 	1 1 1	; "TrackSystem"
+	3	[336]	SELF     	1 1 2k	; "ActiveAppLifecycleTrack"
+	4	[336]	NEWTABLE 	3 2 0	; 0
+	5	[336]	EXTRAARG 	0
+	6	[336]	SETFIELD 	3 3 4k	; "result" 1
+	7	[336]	SETFIELD 	3 5 6k	; "message" "login_canceled"
+	8	[336]	LOADI    	4 10
+	9	[336]	CALL     	1 4 1	; 3 in 0 out
+	10	[337]	RETURN0  	
+constants (7) for 000002450684f240:
+	0	S	"_SP"
+	1	S	"TrackSystem"
+	2	S	"ActiveAppLifecycleTrack"
+	3	S	"result"
+	4	I	1
+	5	S	"message"
+	6	S	"login_canceled"
+locals (1) for 000002450684f240:
+	0	self	1	11
+upvalues (1) for 000002450684f240:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:340,350> (33 instructions at 000002450684f120)
+1 param, 5 slots, 1 upvalue, 2 locals, 21 constants, 0 functions
+	1	[341]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[341]	GETFIELD 	1 1 1	; "TrackSystem"
+	3	[341]	SELF     	1 1 2k	; "ActiveAppLifecycleTrack"
+	4	[341]	NEWTABLE 	3 2 0	; 0
+	5	[341]	EXTRAARG 	0
+	6	[341]	SETFIELD 	3 3 4k	; "result" 1
+	7	[341]	SETFIELD 	3 5 6k	; "message" "white_blocked"
+	8	[341]	LOADI    	4 10
+	9	[341]	CALL     	1 4 1	; 3 in 0 out
+	10	[342]	NEWTABLE 	1 0 0	; 0
+	11	[342]	EXTRAARG 	0
+	12	[343]	GETTABUP 	2 0 0	; _ENV "_SP"
+	13	[343]	GETFIELD 	2 2 8	; "MultiLanguageManager"
+	14	[343]	SELF     	2 2 9k	; "GetLanguageTransData"
+	15	[343]	LOADI    	4 1040
+	16	[343]	CALL     	2 3 2	; 2 in 1 out
+	17	[343]	SETFIELD 	1 7 2	; "title"
+	18	[344]	SETFIELD 	1 10 11k	; "isNotShowClose" true
+	19	[345]	GETTABUP 	2 0 0	; _ENV "_SP"
+	20	[345]	GETFIELD 	2 2 8	; "MultiLanguageManager"
+	21	[345]	SELF     	2 2 9k	; "GetLanguageTransData"
+	22	[345]	LOADK    	4 13	; 1010000125
+	23	[345]	CALL     	2 3 2	; 2 in 1 out
+	24	[345]	SETFIELD 	1 12 2	; "content"
+	25	[346]	SETFIELD 	1 14 0	; "luaObject"
+	26	[347]	GETFIELD 	2 0 16	; "HeLogin"
+	27	[347]	SETFIELD 	1 15 2	; "confirmCallBack"
+	28	[348]	SETFIELD 	1 17 18k	; "ConfirmDescId" 1041
+	29	[349]	GETFIELD 	2 0 19	; "OnOpenDialogDelegate"
+	30	[349]	SELF     	2 2 20k	; "Broadcast"
+	31	[349]	MOVE     	4 1
+	32	[349]	CALL     	2 3 1	; 2 in 0 out
+	33	[350]	RETURN0  	
+constants (21) for 000002450684f120:
+	0	S	"_SP"
+	1	S	"TrackSystem"
+	2	S	"ActiveAppLifecycleTrack"
+	3	S	"result"
+	4	I	1
+	5	S	"message"
+	6	S	"white_blocked"
+	7	S	"title"
+	8	S	"MultiLanguageManager"
+	9	S	"GetLanguageTransData"
+	10	S	"isNotShowClose"
+	11	B	true
+	12	S	"content"
+	13	I	1010000125
+	14	S	"luaObject"
+	15	S	"confirmCallBack"
+	16	S	"HeLogin"
+	17	S	"ConfirmDescId"
+	18	I	1041
+	19	S	"OnOpenDialogDelegate"
+	20	S	"Broadcast"
+locals (2) for 000002450684f120:
+	0	self	1	34
+	1	args	12	34
+upvalues (1) for 000002450684f120:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:353,363> (33 instructions at 000002450684f480)
+1 param, 5 slots, 1 upvalue, 2 locals, 21 constants, 0 functions
+	1	[354]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[354]	GETFIELD 	1 1 1	; "TrackSystem"
+	3	[354]	SELF     	1 1 2k	; "ActiveAppLifecycleTrack"
+	4	[354]	NEWTABLE 	3 2 0	; 0
+	5	[354]	EXTRAARG 	0
+	6	[354]	SETFIELD 	3 3 4k	; "result" 1
+	7	[354]	SETFIELD 	3 5 6k	; "message" "device_blocked"
+	8	[354]	LOADI    	4 10
+	9	[354]	CALL     	1 4 1	; 3 in 0 out
+	10	[355]	NEWTABLE 	1 0 0	; 0
+	11	[355]	EXTRAARG 	0
+	12	[356]	GETTABUP 	2 0 0	; _ENV "_SP"
+	13	[356]	GETFIELD 	2 2 8	; "MultiLanguageManager"
+	14	[356]	SELF     	2 2 9k	; "GetLanguageTransData"
+	15	[356]	LOADI    	4 1040
+	16	[356]	CALL     	2 3 2	; 2 in 1 out
+	17	[356]	SETFIELD 	1 7 2	; "title"
+	18	[357]	SETFIELD 	1 10 11k	; "isNotShowClose" true
+	19	[358]	GETTABUP 	2 0 0	; _ENV "_SP"
+	20	[358]	GETFIELD 	2 2 8	; "MultiLanguageManager"
+	21	[358]	SELF     	2 2 9k	; "GetLanguageTransData"
+	22	[358]	LOADK    	4 13	; 1010000126
+	23	[358]	CALL     	2 3 2	; 2 in 1 out
+	24	[358]	SETFIELD 	1 12 2	; "content"
+	25	[359]	SETFIELD 	1 14 0	; "luaObject"
+	26	[360]	GETFIELD 	2 0 16	; "HeLogin"
+	27	[360]	SETFIELD 	1 15 2	; "confirmCallBack"
+	28	[361]	SETFIELD 	1 17 18k	; "ConfirmDescId" 1041
+	29	[362]	GETFIELD 	2 0 19	; "OnOpenDialogDelegate"
+	30	[362]	SELF     	2 2 20k	; "Broadcast"
+	31	[362]	MOVE     	4 1
+	32	[362]	CALL     	2 3 1	; 2 in 0 out
+	33	[363]	RETURN0  	
+constants (21) for 000002450684f480:
+	0	S	"_SP"
+	1	S	"TrackSystem"
+	2	S	"ActiveAppLifecycleTrack"
+	3	S	"result"
+	4	I	1
+	5	S	"message"
+	6	S	"device_blocked"
+	7	S	"title"
+	8	S	"MultiLanguageManager"
+	9	S	"GetLanguageTransData"
+	10	S	"isNotShowClose"
+	11	B	true
+	12	S	"content"
+	13	I	1010000126
+	14	S	"luaObject"
+	15	S	"confirmCallBack"
+	16	S	"HeLogin"
+	17	S	"ConfirmDescId"
+	18	I	1041
+	19	S	"OnOpenDialogDelegate"
+	20	S	"Broadcast"
+locals (2) for 000002450684f480:
+	0	self	1	34
+	1	args	12	34
+upvalues (1) for 000002450684f480:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:366,375> (31 instructions at 000002450684f1b0)
+1 param, 5 slots, 1 upvalue, 2 locals, 18 constants, 0 functions
+	1	[367]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[367]	GETFIELD 	1 1 1	; "TrackSystem"
+	3	[367]	SELF     	1 1 2k	; "ActiveAppLifecycleTrack"
+	4	[367]	NEWTABLE 	3 2 0	; 0
+	5	[367]	EXTRAARG 	0
+	6	[367]	SETFIELD 	3 3 4k	; "result" 1
+	7	[367]	SETFIELD 	3 5 6k	; "message" "area_invalid"
+	8	[367]	LOADI    	4 10
+	9	[367]	CALL     	1 4 1	; 3 in 0 out
+	10	[368]	NEWTABLE 	1 0 0	; 0
+	11	[368]	EXTRAARG 	0
+	12	[369]	GETTABUP 	2 0 0	; _ENV "_SP"
+	13	[369]	GETFIELD 	2 2 8	; "MultiLanguageManager"
+	14	[369]	SELF     	2 2 9k	; "GetLanguageTransData"
+	15	[369]	LOADI    	4 1040
+	16	[369]	CALL     	2 3 2	; 2 in 1 out
+	17	[369]	SETFIELD 	1 7 2	; "title"
+	18	[370]	SETFIELD 	1 10 11k	; "isNotShowClose" true
+	19	[371]	GETTABUP 	2 0 0	; _ENV "_SP"
+	20	[371]	GETFIELD 	2 2 8	; "MultiLanguageManager"
+	21	[371]	SELF     	2 2 9k	; "GetLanguageTransData"
+	22	[371]	LOADI    	4 1038
+	23	[371]	CALL     	2 3 2	; 2 in 1 out
+	24	[371]	SETFIELD 	1 12 2	; "content"
+	25	[372]	SETFIELD 	1 13 0	; "luaObject"
+	26	[373]	SETFIELD 	1 14 15k	; "ConfirmDescId" 1041
+	27	[374]	GETFIELD 	2 0 16	; "OnOpenDialogDelegate"
+	28	[374]	SELF     	2 2 17k	; "Broadcast"
+	29	[374]	MOVE     	4 1
+	30	[374]	CALL     	2 3 1	; 2 in 0 out
+	31	[375]	RETURN0  	
+constants (18) for 000002450684f1b0:
+	0	S	"_SP"
+	1	S	"TrackSystem"
+	2	S	"ActiveAppLifecycleTrack"
+	3	S	"result"
+	4	I	1
+	5	S	"message"
+	6	S	"area_invalid"
+	7	S	"title"
+	8	S	"MultiLanguageManager"
+	9	S	"GetLanguageTransData"
+	10	S	"isNotShowClose"
+	11	B	true
+	12	S	"content"
+	13	S	"luaObject"
+	14	S	"ConfirmDescId"
+	15	I	1041
+	16	S	"OnOpenDialogDelegate"
+	17	S	"Broadcast"
+locals (2) for 000002450684f1b0:
+	0	self	1	32
+	1	args	12	32
+upvalues (1) for 000002450684f1b0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:378,392> (28 instructions at 000002450684f510)
+2 params, 4 slots, 1 upvalue, 2 locals, 16 constants, 0 functions
+	1	[379]	EQI      	1 0 0
+	2	[379]	JMP      	6	; to 9
+	3	[380]	GETTABUP 	2 0 0	; _ENV "_SP"
+	4	[380]	GETFIELD 	2 2 1	; "Logger"
+	5	[380]	GETFIELD 	2 2 2	; "LogWarn"
+	6	[380]	LOADK    	3 3	; "HeLogout failed"
+	7	[380]	CALL     	2 2 1	; 1 in 0 out
+	8	[380]	JMP      	19	; to 28
+	9	[382]	GETTABUP 	2 0 0	; _ENV "_SP"
+	10	[382]	GETFIELD 	2 2 1	; "Logger"
+	11	[382]	GETFIELD 	2 2 4	; "Log"
+	12	[382]	LOADK    	3 5	; "HeLogout successed"
+	13	[382]	CALL     	2 2 1	; 1 in 0 out
+	14	[383]	GETTABUP 	2 0 0	; _ENV "_SP"
+	15	[383]	GETFIELD 	2 2 6	; "VersionUpdateManager"
+	16	[383]	SELF     	2 2 7k	; "ClearAuthenticInfo"
+	17	[383]	CALL     	2 2 1	; 1 in 0 out
+	18	[384]	SETFIELD 	0 8 9k	; "IsLoggedIn" false
+	19	[385]	SETFIELD 	0 10 11k	; "CachedUserName" ""
+	20	[386]	SETFIELD 	0 12 13k	; "RealNameResult" nil
+	21	[388]	GETFIELD 	2 0 14	; "OnHeLogoutDelegate"
+	22	[388]	TEST     	2 0
+	23	[388]	JMP      	4	; to 28
+	24	[389]	GETFIELD 	2 0 14	; "OnHeLogoutDelegate"
+	25	[389]	SELF     	2 2 15k	; "Broadcast"
+	26	[389]	TAILCALL 	2 2 0	; 1 in
+	27	[389]	RETURN   	2 0 0	; all out
+	28	[392]	RETURN0  	
+constants (16) for 000002450684f510:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"HeLogout failed"
+	4	S	"Log"
+	5	S	"HeLogout successed"
+	6	S	"VersionUpdateManager"
+	7	S	"ClearAuthenticInfo"
+	8	S	"IsLoggedIn"
+	9	B	false
+	10	S	"CachedUserName"
+	11	S	""
+	12	S	"RealNameResult"
+	13	N	nil
+	14	S	"OnHeLogoutDelegate"
+	15	S	"Broadcast"
+locals (2) for 000002450684f510:
+	0	self	1	29
+	1	State	1	29
+upvalues (1) for 000002450684f510:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:397,456> (98 instructions at 000002450684f7e0)
+6 params, 11 slots, 2 upvalues, 6 locals, 35 constants, 0 functions
+	1	[398]	GETTABUP 	6 0 0	; _ENV "_SP"
+	2	[398]	GETFIELD 	6 6 1	; "Logger"
+	3	[398]	GETFIELD 	6 6 2	; "Log"
+	4	[398]	LOADK    	7 3	; "Authentic:OnVerified, State = "
+	5	[398]	MOVE     	8 1
+	6	[398]	CONCAT   	7 2
+	7	[398]	CALL     	6 2 1	; 1 in 0 out
+	8	[400]	LOADFALSE	6
+	9	[400]	SETUPVAL 	6 1	; isLogining
+	10	[403]	GETTABUP 	6 0 4	; _ENV "UE"
+	11	[403]	GETFIELD 	6 6 5	; "ULoginExtension"
+	12	[403]	GETFIELD 	6 6 6	; "IsAntiAddictionBlocked"
+	13	[403]	CALL     	6 1 2	; 0 in 1 out
+	14	[403]	TEST     	6 0
+	15	[403]	JMP      	1	; to 17
+	16	[404]	SETFIELD 	0 6 7k	; "IsAntiAddictionBlocked" true
+	17	[410]	NEWTABLE 	6 4 0	; 0
+	18	[410]	EXTRAARG 	0
+	19	[411]	EQI      	1 1 1
+	20	[411]	JMP      	1	; to 22
+	21	[411]	LFALSESKIP	7
+	22	[411]	LOADTRUE 	7
+	23	[411]	SETFIELD 	6 9 7	; "bVerified"
+	24	[412]	SETFIELD 	6 10 2	; "Adult"
+	25	[413]	SETFIELD 	6 11 3	; "Age"
+	26	[414]	SETFIELD 	6 12 4	; "Code"
+	27	[415]	SETFIELD 	6 13 5	; "AgeTag"
+	28	[416]	SETFIELD 	0 8 6	; "RealNameResult"
+	29	[420]	GETTABUP 	6 0 0	; _ENV "_SP"
+	30	[420]	GETFIELD 	6 6 14	; "TrackSystem"
+	31	[420]	SELF     	6 6 15k	; "ActiveAppLifecycleTrack"
+	32	[420]	NEWTABLE 	8 2 0	; 0
+	33	[420]	EXTRAARG 	0
+	34	[420]	GETTABUP 	9 0 17	; _ENV "tostring"
+	35	[420]	MOVE     	10 1
+	36	[420]	CALL     	9 2 2	; 1 in 1 out
+	37	[420]	SETFIELD 	8 16 9	; "result"
+	38	[420]	SETFIELD 	8 18 19k	; "message" ""
+	39	[420]	LOADI    	9 20
+	40	[420]	CALL     	6 4 1	; 3 in 0 out
+	41	[422]	EQI      	1 1 0
+	42	[422]	JMP      	39	; to 82
+	43	[423]	GETTABUP 	6 0 0	; _ENV "_SP"
+	44	[423]	GETFIELD 	6 6 1	; "Logger"
+	45	[423]	GETFIELD 	6 6 2	; "Log"
+	46	[423]	LOADK    	7 20	; "Authentic:OnVerified, successed to verified!"
+	47	[423]	CALL     	6 2 1	; 1 in 0 out
+	48	[426]	GETFIELD 	6 0 6	; "IsAntiAddictionBlocked"
+	49	[426]	TEST     	6 0
+	50	[426]	JMP      	7	; to 58
+	51	[427]	GETTABUP 	6 0 0	; _ENV "_SP"
+	52	[427]	GETFIELD 	6 6 1	; "Logger"
+	53	[427]	GETFIELD 	6 6 2	; "Log"
+	54	[427]	LOADK    	7 21	; "Authentic:OnVerified blocked by anti-addiction"
+	55	[427]	CALL     	6 2 1	; 1 in 0 out
+	56	[428]	SETFIELD 	0 22 23k	; "IsLoggedIn" false
+	57	[428]	JMP      	31	; to 89
+	58	[431]	SETFIELD 	0 22 7k	; "IsLoggedIn" true
+	59	[434]	GETFIELD 	6 0 24	; "OnAuthenticDone"
+	60	[434]	SELF     	6 6 25k	; "Broadcast"
+	61	[434]	GETFIELD 	8 0 26	; "CachedUserName"
+	62	[434]	CALL     	6 3 1	; 2 in 0 out
+	63	[437]	GETTABUP 	6 0 0	; _ENV "_SP"
+	64	[437]	GETFIELD 	6 6 14	; "TrackSystem"
+	65	[437]	SELF     	6 6 15k	; "ActiveAppLifecycleTrack"
+	66	[437]	NEWTABLE 	8 0 0	; 0
+	67	[437]	EXTRAARG 	0
+	68	[437]	LOADI    	9 25
+	69	[437]	CALL     	6 4 1	; 3 in 0 out
+	70	[440]	EQI      	2 0 1
+	71	[440]	JMP      	17	; to 89
+	72	[442]	GETTABUP 	6 0 0	; _ENV "_SP"
+	73	[442]	GETFIELD 	6 6 14	; "TrackSystem"
+	74	[442]	SELF     	6 6 15k	; "ActiveAppLifecycleTrack"
+	75	[442]	NEWTABLE 	8 2 0	; 0
+	76	[442]	EXTRAARG 	0
+	77	[442]	SETFIELD 	8 16 27k	; "result" 0
+	78	[442]	SETFIELD 	8 18 28k	; "message" "-1"
+	79	[442]	LOADI    	9 30
+	80	[442]	CALL     	6 4 1	; 3 in 0 out
+	81	[444]	JMP      	7	; to 89
+	82	[446]	EQI      	1 0 0
+	83	[446]	JMP      	5	; to 89
+	84	[447]	SELF     	6 0 29k	; "HeLogout"
+	85	[447]	LOADFALSE	8
+	86	[447]	CALL     	6 3 1	; 2 in 0 out
+	87	[448]	SELF     	6 0 30k	; "HeLogin"
+	88	[448]	CALL     	6 2 1	; 1 in 0 out
+	89	[451]	GETFIELD 	6 0 31	; "OnVerifiedID"
+	90	[451]	TEST     	6 0
+	91	[451]	JMP      	6	; to 98
+	92	[452]	GETTABUP 	6 0 0	; _ENV "_SP"
+	93	[452]	GETFIELD 	6 6 32	; "ThirdPartyCppEventCenter"
+	94	[452]	SELF     	6 6 33k	; "UnRegisterCppEvent"
+	95	[452]	GETFIELD 	8 0 31	; "OnVerifiedID"
+	96	[452]	CALL     	6 3 1	; 2 in 0 out
+	97	[453]	SETFIELD 	0 31 34k	; "OnVerifiedID" nil
+	98	[456]	RETURN0  	
+constants (35) for 000002450684f7e0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"Authentic:OnVerified, State = "
+	4	S	"UE"
+	5	S	"ULoginExtension"
+	6	S	"IsAntiAddictionBlocked"
+	7	B	true
+	8	S	"RealNameResult"
+	9	S	"bVerified"
+	10	S	"Adult"
+	11	S	"Age"
+	12	S	"Code"
+	13	S	"AgeTag"
+	14	S	"TrackSystem"
+	15	S	"ActiveAppLifecycleTrack"
+	16	S	"result"
+	17	S	"tostring"
+	18	S	"message"
+	19	S	""
+	20	S	"Authentic:OnVerified, successed to verified!"
+	21	S	"Authentic:OnVerified blocked by anti-addiction"
+	22	S	"IsLoggedIn"
+	23	B	false
+	24	S	"OnAuthenticDone"
+	25	S	"Broadcast"
+	26	S	"CachedUserName"
+	27	I	0
+	28	S	"-1"
+	29	S	"HeLogout"
+	30	S	"HeLogin"
+	31	S	"OnVerifiedID"
+	32	S	"ThirdPartyCppEventCenter"
+	33	S	"UnRegisterCppEvent"
+	34	N	nil
+locals (6) for 000002450684f7e0:
+	0	self	1	99
+	1	State	1	99
+	2	Adult	1	99
+	3	Age	1	99
+	4	Code	1	99
+	5	AgeTag	1	99
+upvalues (2) for 000002450684f7e0:
+	0	_ENV	0	0
+	1	isLogining	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:459,461> (4 instructions at 000002450684f2d0)
+1 param, 2 slots, 0 upvalues, 1 local, 1 constant, 0 functions
+	1	[460]	GETFIELD 	1 0 0	; "IsAntiAddictionBlocked"
+	2	[460]	NOT      	1 1
+	3	[460]	RETURN1  	1
+	4	[461]	RETURN0  	
+constants (1) for 000002450684f2d0:
+	0	S	"IsAntiAddictionBlocked"
+locals (1) for 000002450684f2d0:
+	0	self	1	5
+upvalues (0) for 000002450684f2d0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:464,478> (24 instructions at 000002450684f870)
+2 params, 8 slots, 1 upvalue, 3 locals, 11 constants, 0 functions
+	1	[467]	LOADI    	2 1
+	2	[468]	EQI      	1 2 1
+	3	[468]	JMP      	2	; to 6
+	4	[469]	LOADI    	2 0
+	5	[469]	JMP      	6	; to 12
+	6	[473]	GETTABUP 	3 0 0	; _ENV "_SP"
+	7	[473]	GETFIELD 	3 3 1	; "Logger"
+	8	[473]	GETFIELD 	3 3 2	; "Log"
+	9	[473]	LOADK    	4 3	; "Authentic:OnAntiAddiction AntiType=2, block login flow"
+	10	[473]	CALL     	3 2 1	; 1 in 0 out
+	11	[474]	SETFIELD 	0 4 5k	; "IsAntiAddictionBlocked" true
+	12	[477]	GETTABUP 	3 0 0	; _ENV "_SP"
+	13	[477]	GETFIELD 	3 3 6	; "TrackSystem"
+	14	[477]	SELF     	3 3 7k	; "ActiveAppLifecycleTrack"
+	15	[477]	NEWTABLE 	5 2 0	; 0
+	16	[477]	EXTRAARG 	0
+	17	[477]	SETFIELD 	5 8 2	; "result"
+	18	[477]	GETTABUP 	6 0 10	; _ENV "tostring"
+	19	[477]	MOVE     	7 1
+	20	[477]	CALL     	6 2 2	; 1 in 1 out
+	21	[477]	SETFIELD 	5 9 6	; "message"
+	22	[477]	LOADI    	6 30
+	23	[477]	CALL     	3 4 1	; 3 in 0 out
+	24	[478]	RETURN0  	
+constants (11) for 000002450684f870:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"Authentic:OnAntiAddiction AntiType=2, block login flow"
+	4	S	"IsAntiAddictionBlocked"
+	5	B	true
+	6	S	"TrackSystem"
+	7	S	"ActiveAppLifecycleTrack"
+	8	S	"result"
+	9	S	"message"
+	10	S	"tostring"
+locals (3) for 000002450684f870:
+	0	self	1	25
+	1	AntiType	1	25
+	2	result	2	25
+upvalues (1) for 000002450684f870:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:484,492> (25 instructions at 000002450684edc0)
+4 params, 11 slots, 1 upvalue, 4 locals, 9 constants, 0 functions
+	1	[485]	GETTABUP 	4 0 0	; _ENV "_SP"
+	2	[485]	GETFIELD 	4 4 1	; "Logger"
+	3	[485]	GETFIELD 	4 4 2	; "Log"
+	4	[485]	GETTABUP 	5 0 3	; _ENV "string"
+	5	[485]	GETFIELD 	5 5 4	; "format"
+	6	[485]	LOADK    	6 5	; "Authentic:OnAntiAddictionPopUpResult States=%s RemainGameTime=%s AntiType=%s"
+	7	[486]	GETTABUP 	7 0 6	; _ENV "tostring"
+	8	[486]	MOVE     	8 1
+	9	[486]	CALL     	7 2 2	; 1 in 1 out
+	10	[486]	GETTABUP 	8 0 6	; _ENV "tostring"
+	11	[486]	MOVE     	9 2
+	12	[486]	CALL     	8 2 2	; 1 in 1 out
+	13	[486]	GETTABUP 	9 0 6	; _ENV "tostring"
+	14	[486]	MOVE     	10 3
+	15	[486]	CALL     	9 2 0	; 1 in all out
+	16	[485]	CALL     	5 0 0	; all in all out
+	17	[485]	CALL     	4 0 1	; all in 0 out
+	18	[488]	LEI      	2 0 0
+	19	[488]	JMP      	5	; to 25
+	20	[489]	SELF     	4 0 7k	; "HeLogout"
+	21	[489]	LOADFALSE	6
+	22	[489]	CALL     	4 3 1	; 2 in 0 out
+	23	[490]	SELF     	4 0 8k	; "HeLogin"
+	24	[490]	CALL     	4 2 1	; 1 in 0 out
+	25	[492]	RETURN0  	
+constants (9) for 000002450684edc0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"string"
+	4	S	"format"
+	5	S	"Authentic:OnAntiAddictionPopUpResult States=%s RemainGameTime=%s AntiType=%s"
+	6	S	"tostring"
+	7	S	"HeLogout"
+	8	S	"HeLogin"
+locals (4) for 000002450684edc0:
+	0	self	1	26
+	1	States	1	26
+	2	RemainGameTime	1	26
+	3	AntiType	1	26
+upvalues (1) for 000002450684edc0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:494,505> (38 instructions at 000002450684f900)
+1 param, 5 slots, 1 upvalue, 2 locals, 23 constants, 0 functions
+	1	[495]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[495]	GETFIELD 	1 1 1	; "Logger"
+	3	[495]	GETFIELD 	1 1 2	; "LogWarn"
+	4	[495]	LOADK    	2 3	; "[Authentic] OnHeLogin State=6 NetworkError"
+	5	[495]	CALL     	1 2 1	; 1 in 0 out
+	6	[496]	GETTABUP 	1 0 0	; _ENV "_SP"
+	7	[496]	GETFIELD 	1 1 4	; "TrackSystem"
+	8	[496]	SELF     	1 1 5k	; "ActiveAppLifecycleTrack"
+	9	[496]	NEWTABLE 	3 2 0	; 0
+	10	[496]	EXTRAARG 	0
+	11	[496]	SETFIELD 	3 6 7k	; "result" 1
+	12	[496]	SETFIELD 	3 8 9k	; "message" "network_error"
+	13	[496]	LOADI    	4 10
+	14	[496]	CALL     	1 4 1	; 3 in 0 out
+	15	[497]	NEWTABLE 	1 0 0	; 0
+	16	[497]	EXTRAARG 	0
+	17	[498]	GETTABUP 	2 0 0	; _ENV "_SP"
+	18	[498]	GETFIELD 	2 2 11	; "MultiLanguageManager"
+	19	[498]	SELF     	2 2 12k	; "GetLanguageTransData"
+	20	[498]	LOADI    	4 1040
+	21	[498]	CALL     	2 3 2	; 2 in 1 out
+	22	[498]	SETFIELD 	1 10 2	; "title"
+	23	[499]	SETFIELD 	1 13 14k	; "isNotShowClose" true
+	24	[500]	GETTABUP 	2 0 0	; _ENV "_SP"
+	25	[500]	GETFIELD 	2 2 11	; "MultiLanguageManager"
+	26	[500]	SELF     	2 2 12k	; "GetLanguageTransData"
+	27	[500]	LOADI    	4 1038
+	28	[500]	CALL     	2 3 2	; 2 in 1 out
+	29	[500]	SETFIELD 	1 15 2	; "content"
+	30	[501]	SETFIELD 	1 16 0	; "luaObject"
+	31	[502]	GETFIELD 	2 0 18	; "HeLogin"
+	32	[502]	SETFIELD 	1 17 2	; "confirmCallBack"
+	33	[503]	SETFIELD 	1 19 20k	; "ConfirmDescId" 1041
+	34	[504]	GETFIELD 	2 0 21	; "OnOpenDialogDelegate"
+	35	[504]	SELF     	2 2 22k	; "Broadcast"
+	36	[504]	MOVE     	4 1
+	37	[504]	CALL     	2 3 1	; 2 in 0 out
+	38	[505]	RETURN0  	
+constants (23) for 000002450684f900:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"LogWarn"
+	3	S	"[Authentic] OnHeLogin State=6 NetworkError"
+	4	S	"TrackSystem"
+	5	S	"ActiveAppLifecycleTrack"
+	6	S	"result"
+	7	I	1
+	8	S	"message"
+	9	S	"network_error"
+	10	S	"title"
+	11	S	"MultiLanguageManager"
+	12	S	"GetLanguageTransData"
+	13	S	"isNotShowClose"
+	14	B	true
+	15	S	"content"
+	16	S	"luaObject"
+	17	S	"confirmCallBack"
+	18	S	"HeLogin"
+	19	S	"ConfirmDescId"
+	20	I	1041
+	21	S	"OnOpenDialogDelegate"
+	22	S	"Broadcast"
+locals (2) for 000002450684f900:
+	0	self	1	39
+	1	args	17	39
+upvalues (1) for 000002450684f900:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:507,514> (4 instructions at 000002450684eaf0)
+3 params, 5 slots, 1 upvalue, 3 locals, 1 constant, 0 functions
+	1	[512]	GETUPVAL 	3 0	; LogPS5OnlyCall
+	2	[512]	LOADK    	4 0	; "SetPSNBindOpen"
+	3	[512]	CALL     	3 2 1	; 1 in 0 out
+	4	[514]	RETURN0  	
+constants (1) for 000002450684eaf0:
+	0	S	"SetPSNBindOpen"
+locals (3) for 000002450684eaf0:
+	0	self	1	5
+	1	bOpen	1	5
+	2	reason	1	5
+upvalues (1) for 000002450684eaf0:
+	0	LogPS5OnlyCall	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:516,523> (6 instructions at 000002450684eb80)
+1 param, 3 slots, 1 upvalue, 1 local, 1 constant, 0 functions
+	1	[520]	GETUPVAL 	1 0	; LogPS5OnlyCall
+	2	[520]	LOADK    	2 0	; "IsPSNBindOpen"
+	3	[520]	CALL     	1 2 1	; 1 in 0 out
+	4	[521]	LOADFALSE	1
+	5	[521]	RETURN1  	1
+	6	[523]	RETURN0  	
+constants (1) for 000002450684eb80:
+	0	S	"IsPSNBindOpen"
+locals (1) for 000002450684eb80:
+	0	self	1	7
+upvalues (1) for 000002450684eb80:
+	0	LogPS5OnlyCall	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:525,532> (4 instructions at 000002450684ec10)
+2 params, 4 slots, 1 upvalue, 2 locals, 1 constant, 0 functions
+	1	[530]	GETUPVAL 	2 0	; LogPS5OnlyCall
+	2	[530]	LOADK    	3 0	; "OnHeLogin_NeedBind"
+	3	[530]	CALL     	2 2 1	; 1 in 0 out
+	4	[532]	RETURN0  	
+constants (1) for 000002450684ec10:
+	0	S	"OnHeLogin_NeedBind"
+locals (2) for 000002450684ec10:
+	0	self	1	5
+	1	info	1	5
+upvalues (1) for 000002450684ec10:
+	0	LogPS5OnlyCall	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:534,537> (10 instructions at 000002450684ed30)
+1 param, 3 slots, 1 upvalue, 1 local, 7 constants, 0 functions
+	1	[535]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[535]	GETFIELD 	1 1 1	; "Logger"
+	3	[535]	GETFIELD 	1 1 2	; "Log"
+	4	[535]	LOADK    	2 3	; "[Authentic] OnHeLogin State=10 NeedPrivacyAuth"
+	5	[535]	CALL     	1 2 1	; 1 in 0 out
+	6	[536]	GETTABUP 	1 0 4	; _ENV "UE"
+	7	[536]	GETFIELD 	1 1 5	; "ULoginExtension"
+	8	[536]	GETFIELD 	1 1 6	; "ShowAuthDialog"
+	9	[536]	CALL     	1 1 1	; 0 in 0 out
+	10	[537]	RETURN0  	
+constants (7) for 000002450684ed30:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"[Authentic] OnHeLogin State=10 NeedPrivacyAuth"
+	4	S	"UE"
+	5	S	"ULoginExtension"
+	6	S	"ShowAuthDialog"
+locals (1) for 000002450684ed30:
+	0	self	1	11
+upvalues (1) for 000002450684ed30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:540,556> (47 instructions at 000002450684eca0)
+2 params, 6 slots, 1 upvalue, 3 locals, 22 constants, 0 functions
+	1	[541]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[541]	GETFIELD 	2 2 1	; "Logger"
+	3	[541]	GETFIELD 	2 2 2	; "Log"
+	4	[541]	GETTABUP 	3 0 3	; _ENV "string"
+	5	[541]	GETFIELD 	3 3 4	; "format"
+	6	[541]	LOADK    	4 5	; "[Authentic] OnAuthPopUpResult states=%d"
+	7	[541]	MOVE     	5 1
+	8	[541]	CALL     	3 3 0	; 2 in all out
+	9	[541]	CALL     	2 0 1	; all in 0 out
+	10	[542]	EQI      	1 1 0
+	11	[542]	JMP      	3	; to 15
+	12	[543]	SELF     	2 0 6k	; "HeLogin"
+	13	[543]	CALL     	2 2 1	; 1 in 0 out
+	14	[543]	JMP      	32	; to 47
+	15	[545]	GETTABUP 	2 0 0	; _ENV "_SP"
+	16	[545]	GETFIELD 	2 2 1	; "Logger"
+	17	[545]	GETFIELD 	2 2 7	; "LogWarn"
+	18	[545]	LOADK    	3 8	; "[Authentic] Privacy auth denied, states="
+	19	[545]	GETTABUP 	4 0 9	; _ENV "tostring"
+	20	[545]	MOVE     	5 1
+	21	[545]	CALL     	4 2 2	; 1 in 1 out
+	22	[545]	CONCAT   	3 2
+	23	[545]	CALL     	2 2 1	; 1 in 0 out
+	24	[547]	NEWTABLE 	2 0 0	; 0
+	25	[547]	EXTRAARG 	0
+	26	[548]	GETTABUP 	3 0 0	; _ENV "_SP"
+	27	[548]	GETFIELD 	3 3 11	; "MultiLanguageManager"
+	28	[548]	SELF     	3 3 12k	; "GetLanguageTransData"
+	29	[548]	LOADI    	5 1040
+	30	[548]	CALL     	3 3 2	; 2 in 1 out
+	31	[548]	SETFIELD 	2 10 3	; "title"
+	32	[549]	SETFIELD 	2 13 14k	; "isNotShowClose" true
+	33	[550]	GETTABUP 	3 0 0	; _ENV "_SP"
+	34	[550]	GETFIELD 	3 3 11	; "MultiLanguageManager"
+	35	[550]	SELF     	3 3 12k	; "GetLanguageTransData"
+	36	[550]	LOADI    	5 1038
+	37	[550]	CALL     	3 3 2	; 2 in 1 out
+	38	[550]	SETFIELD 	2 15 3	; "content"
+	39	[551]	SETFIELD 	2 16 0	; "luaObject"
+	40	[552]	GETFIELD 	3 0 6	; "HeLogin"
+	41	[552]	SETFIELD 	2 17 3	; "confirmCallBack"
+	42	[553]	SETFIELD 	2 18 19k	; "ConfirmDescId" 1041
+	43	[554]	GETFIELD 	3 0 20	; "OnOpenDialogDelegate"
+	44	[554]	SELF     	3 3 21k	; "Broadcast"
+	45	[554]	MOVE     	5 2
+	46	[554]	CALL     	3 3 1	; 2 in 0 out
+	47	[556]	RETURN0  	
+constants (22) for 000002450684eca0:
+	0	S	"_SP"
+	1	S	"Logger"
+	2	S	"Log"
+	3	S	"string"
+	4	S	"format"
+	5	S	"[Authentic] OnAuthPopUpResult states=%d"
+	6	S	"HeLogin"
+	7	S	"LogWarn"
+	8	S	"[Authentic] Privacy auth denied, states="
+	9	S	"tostring"
+	10	S	"title"
+	11	S	"MultiLanguageManager"
+	12	S	"GetLanguageTransData"
+	13	S	"isNotShowClose"
+	14	B	true
+	15	S	"content"
+	16	S	"luaObject"
+	17	S	"confirmCallBack"
+	18	S	"ConfirmDescId"
+	19	I	1041
+	20	S	"OnOpenDialogDelegate"
+	21	S	"Broadcast"
+locals (3) for 000002450684eca0:
+	0	self	1	48
+	1	states	1	48
+	2	args	26	47
+upvalues (1) for 000002450684eca0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:558,566> (5 instructions at 000002450684eee0)
+3+ params, 5 slots, 1 upvalue, 3 locals, 1 constant, 0 functions
+	1	[558]	VARARGPREP	3
+	2	[564]	GETUPVAL 	3 0	; LogPS5OnlyCall
+	3	[564]	LOADK    	4 0	; "RegisterPSNBindDelegate"
+	4	[564]	CALL     	3 2 1	; 1 in 0 out
+	5	[566]	RETURN   	3 1 4	; 0 out
+constants (1) for 000002450684eee0:
+	0	S	"RegisterPSNBindDelegate"
+locals (3) for 000002450684eee0:
+	0	self	1	6
+	1	obj	1	6
+	2	func	1	6
+upvalues (1) for 000002450684eee0:
+	0	LogPS5OnlyCall	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:568,576> (4 instructions at 000002450684ef70)
+2 params, 4 slots, 1 upvalue, 2 locals, 1 constant, 0 functions
+	1	[574]	GETUPVAL 	2 0	; LogPS5OnlyCall
+	2	[574]	LOADK    	3 0	; "UnRegisterPSNBindDelegate"
+	3	[574]	CALL     	2 2 1	; 1 in 0 out
+	4	[576]	RETURN0  	
+constants (1) for 000002450684ef70:
+	0	S	"UnRegisterPSNBindDelegate"
+locals (2) for 000002450684ef70:
+	0	self	1	5
+	1	bindID	1	5
+upvalues (1) for 000002450684ef70:
+	0	LogPS5OnlyCall	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:578,586> (5 instructions at 000002450684f000)
+3+ params, 5 slots, 1 upvalue, 3 locals, 1 constant, 0 functions
+	1	[578]	VARARGPREP	3
+	2	[584]	GETUPVAL 	3 0	; LogPS5OnlyCall
+	3	[584]	LOADK    	4 0	; "RegisterPSNBindClosedDelegate"
+	4	[584]	CALL     	3 2 1	; 1 in 0 out
+	5	[586]	RETURN   	3 1 4	; 0 out
+constants (1) for 000002450684f000:
+	0	S	"RegisterPSNBindClosedDelegate"
+locals (3) for 000002450684f000:
+	0	self	1	6
+	1	obj	1	6
+	2	func	1	6
+upvalues (1) for 000002450684f000:
+	0	LogPS5OnlyCall	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:588,596> (4 instructions at 00000245068554d0)
+2 params, 4 slots, 1 upvalue, 2 locals, 1 constant, 0 functions
+	1	[594]	GETUPVAL 	2 0	; LogPS5OnlyCall
+	2	[594]	LOADK    	3 0	; "UnRegisterPSNBindClosedDelegate"
+	3	[594]	CALL     	2 2 1	; 1 in 0 out
+	4	[596]	RETURN0  	
+constants (1) for 00000245068554d0:
+	0	S	"UnRegisterPSNBindClosedDelegate"
+locals (2) for 00000245068554d0:
+	0	self	1	5
+	1	bindID	1	5
+upvalues (1) for 00000245068554d0:
+	0	LogPS5OnlyCall	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:598,606> (5 instructions at 0000024506853f70)
+3+ params, 5 slots, 1 upvalue, 3 locals, 1 constant, 0 functions
+	1	[598]	VARARGPREP	3
+	2	[604]	GETUPVAL 	3 0	; LogPS5OnlyCall
+	3	[604]	LOADK    	4 0	; "RegisterPSNQuickLoginResultDelegate"
+	4	[604]	CALL     	3 2 1	; 1 in 0 out
+	5	[606]	RETURN   	3 1 4	; 0 out
+constants (1) for 0000024506853f70:
+	0	S	"RegisterPSNQuickLoginResultDelegate"
+locals (3) for 0000024506853f70:
+	0	self	1	6
+	1	obj	1	6
+	2	func	1	6
+upvalues (1) for 0000024506853f70:
+	0	LogPS5OnlyCall	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:608,616> (4 instructions at 00000245068545a0)
+2 params, 4 slots, 1 upvalue, 2 locals, 1 constant, 0 functions
+	1	[614]	GETUPVAL 	2 0	; LogPS5OnlyCall
+	2	[614]	LOADK    	3 0	; "UnRegisterPSNQuickLoginResultDelegate"
+	3	[614]	CALL     	2 2 1	; 1 in 0 out
+	4	[616]	RETURN0  	
+constants (1) for 00000245068545a0:
+	0	S	"UnRegisterPSNQuickLoginResultDelegate"
+locals (2) for 00000245068545a0:
+	0	self	1	5
+	1	bindID	1	5
+upvalues (1) for 00000245068545a0:
+	0	LogPS5OnlyCall	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:618,622> (12 instructions at 00000245068553b0)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[618]	VARARGPREP	3
+	2	[619]	GETFIELD 	3 0 0	; "OnHeLoginDelegate"
+	3	[619]	TEST     	3 0
+	4	[619]	JMP      	7	; to 12
+	5	[620]	GETFIELD 	3 0 0	; "OnHeLoginDelegate"
+	6	[620]	SELF     	3 3 1k	; "Register"
+	7	[620]	MOVE     	5 1
+	8	[620]	MOVE     	6 2
+	9	[620]	VARARG   	7 0	; all out
+	10	[620]	TAILCALL 	3 0 4	; -1 in
+	11	[620]	RETURN   	3 0 4	; all out
+	12	[622]	RETURN   	3 1 4	; 0 out
+constants (2) for 00000245068553b0:
+	0	S	"OnHeLoginDelegate"
+	1	S	"Register"
+locals (3) for 00000245068553b0:
+	0	self	1	13
+	1	obj	1	13
+	2	func	1	13
+upvalues (0) for 00000245068553b0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:624,626> (5 instructions at 0000024506854000)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[625]	GETFIELD 	2 0 0	; "OnHeLoginDelegate"
+	2	[625]	SELF     	2 2 1k	; "UnRegister"
+	3	[625]	MOVE     	4 1
+	4	[625]	CALL     	2 3 1	; 2 in 0 out
+	5	[626]	RETURN0  	
+constants (2) for 0000024506854000:
+	0	S	"OnHeLoginDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000024506854000:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000024506854000:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:628,632> (12 instructions at 0000024506854480)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[628]	VARARGPREP	3
+	2	[629]	GETFIELD 	3 0 0	; "OnHeLogoutDelegate"
+	3	[629]	TEST     	3 0
+	4	[629]	JMP      	7	; to 12
+	5	[630]	GETFIELD 	3 0 0	; "OnHeLogoutDelegate"
+	6	[630]	SELF     	3 3 1k	; "Register"
+	7	[630]	MOVE     	5 1
+	8	[630]	MOVE     	6 2
+	9	[630]	VARARG   	7 0	; all out
+	10	[630]	TAILCALL 	3 0 4	; -1 in
+	11	[630]	RETURN   	3 0 4	; all out
+	12	[632]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000024506854480:
+	0	S	"OnHeLogoutDelegate"
+	1	S	"Register"
+locals (3) for 0000024506854480:
+	0	self	1	13
+	1	obj	1	13
+	2	func	1	13
+upvalues (0) for 0000024506854480:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:634,636> (5 instructions at 0000024506854630)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[635]	GETFIELD 	2 0 0	; "OnHeLogoutDelegate"
+	2	[635]	SELF     	2 2 1k	; "UnRegister"
+	3	[635]	MOVE     	4 1
+	4	[635]	CALL     	2 3 1	; 2 in 0 out
+	5	[636]	RETURN0  	
+constants (2) for 0000024506854630:
+	0	S	"OnHeLogoutDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000024506854630:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000024506854630:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:638,642> (12 instructions at 00000245068546c0)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[638]	VARARGPREP	3
+	2	[639]	GETFIELD 	3 0 0	; "OnOpenDialogDelegate"
+	3	[639]	TEST     	3 0
+	4	[639]	JMP      	7	; to 12
+	5	[640]	GETFIELD 	3 0 0	; "OnOpenDialogDelegate"
+	6	[640]	SELF     	3 3 1k	; "Register"
+	7	[640]	MOVE     	5 1
+	8	[640]	MOVE     	6 2
+	9	[640]	VARARG   	7 0	; all out
+	10	[640]	TAILCALL 	3 0 4	; -1 in
+	11	[640]	RETURN   	3 0 4	; all out
+	12	[642]	RETURN   	3 1 4	; 0 out
+constants (2) for 00000245068546c0:
+	0	S	"OnOpenDialogDelegate"
+	1	S	"Register"
+locals (3) for 00000245068546c0:
+	0	self	1	13
+	1	obj	1	13
+	2	func	1	13
+upvalues (0) for 00000245068546c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:644,646> (5 instructions at 0000024506854a20)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[645]	GETFIELD 	2 0 0	; "OnOpenDialogDelegate"
+	2	[645]	SELF     	2 2 1k	; "UnRegister"
+	3	[645]	MOVE     	4 1
+	4	[645]	CALL     	2 3 1	; 2 in 0 out
+	5	[646]	RETURN0  	
+constants (2) for 0000024506854a20:
+	0	S	"OnOpenDialogDelegate"
+	1	S	"UnRegister"
+locals (2) for 0000024506854a20:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000024506854a20:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:648,652> (12 instructions at 0000024506854990)
+3+ params, 8 slots, 0 upvalues, 3 locals, 2 constants, 0 functions
+	1	[648]	VARARGPREP	3
+	2	[649]	GETFIELD 	3 0 0	; "OnAuthenticDone"
+	3	[649]	TEST     	3 0
+	4	[649]	JMP      	7	; to 12
+	5	[650]	GETFIELD 	3 0 0	; "OnAuthenticDone"
+	6	[650]	SELF     	3 3 1k	; "Register"
+	7	[650]	MOVE     	5 1
+	8	[650]	MOVE     	6 2
+	9	[650]	VARARG   	7 0	; all out
+	10	[650]	TAILCALL 	3 0 4	; -1 in
+	11	[650]	RETURN   	3 0 4	; all out
+	12	[652]	RETURN   	3 1 4	; 0 out
+constants (2) for 0000024506854990:
+	0	S	"OnAuthenticDone"
+	1	S	"Register"
+locals (3) for 0000024506854990:
+	0	self	1	13
+	1	obj	1	13
+	2	func	1	13
+upvalues (0) for 0000024506854990:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\VersionSystem\Authentic.lua:654,656> (5 instructions at 0000024506854cf0)
+2 params, 5 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[655]	GETFIELD 	2 0 0	; "OnAuthenticDone"
+	2	[655]	SELF     	2 2 1k	; "UnRegister"
+	3	[655]	MOVE     	4 1
+	4	[655]	CALL     	2 3 1	; 2 in 0 out
+	5	[656]	RETURN0  	
+constants (2) for 0000024506854cf0:
+	0	S	"OnAuthenticDone"
+	1	S	"UnRegister"
+locals (2) for 0000024506854cf0:
+	0	self	1	6
+	1	bindID	1	6
+upvalues (0) for 0000024506854cf0:

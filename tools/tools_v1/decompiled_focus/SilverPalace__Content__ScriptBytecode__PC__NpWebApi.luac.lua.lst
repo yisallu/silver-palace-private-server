@@ -1,0 +1,830 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:0,0> (90 instructions at 000002915fba6d50)
+0+ params, 12 slots, 1 upvalue, 11 locals, 31 constants, 12 functions
+	1	[1]	VARARGPREP	0
+	2	[4]	NEWTABLE 	0 0 0	; 0
+	3	[4]	EXTRAARG 	0
+	4	[7]	SETFIELD 	0 0 1k	; "NotImplementedCode" -10003
+	5	[9]	LOADK    	1 2	; 2147483647
+	6	[10]	LOADK    	2 3	; 4294967295
+	7	[11]	NEWTABLE 	3 4 0	; 0
+	8	[11]	EXTRAARG 	0
+	9	[12]	SETFIELD 	3 4 5k	; "GET" true
+	10	[13]	SETFIELD 	3 6 5k	; "POST" true
+	11	[14]	SETFIELD 	3 7 5k	; "PUT" true
+	12	[15]	SETFIELD 	3 8 5k	; "DELETE" true
+	13	[16]	SETFIELD 	3 9 5k	; "PATCH" true
+	14	[19]	LOADK    	4 10	; "__SP_NP_WEB_API_BRIDGE_STATE"
+	15	[20]	GETTABUP 	5 0 11	; _ENV "rawget"
+	16	[20]	GETTABUP 	6 0 12	; _ENV "_G"
+	17	[20]	MOVE     	7 4
+	18	[20]	CALL     	5 3 2	; 2 in 1 out
+	19	[21]	GETTABUP 	6 0 13	; _ENV "type"
+	20	[21]	MOVE     	7 5
+	21	[21]	CALL     	6 2 2	; 1 in 1 out
+	22	[21]	EQK      	6 14 1	; "table"
+	23	[21]	JMP      	17	; to 41
+	24	[22]	NEWTABLE 	6 4 0	; 0
+	25	[22]	EXTRAARG 	0
+	26	[23]	SETFIELD 	6 15 16k	; "NextOperationId" 0
+	27	[24]	NEWTABLE 	7 0 0	; 0
+	28	[24]	EXTRAARG 	0
+	29	[24]	SETFIELD 	6 17 7	; "RequestCallbacks"
+	30	[25]	NEWTABLE 	7 0 0	; 0
+	31	[25]	EXTRAARG 	0
+	32	[25]	SETFIELD 	6 18 7	; "PushCallbacks"
+	33	[26]	SETFIELD 	6 19 20k	; "ResponseEventId" nil
+	34	[27]	SETFIELD 	6 21 20k	; "PushEventId" nil
+	35	[28]	MOVE     	5 6
+	36	[29]	GETTABUP 	6 0 22	; _ENV "rawset"
+	37	[29]	GETTABUP 	7 0 12	; _ENV "_G"
+	38	[29]	MOVE     	8 4
+	39	[29]	MOVE     	9 5
+	40	[29]	CALL     	6 4 1	; 3 in 0 out
+	41	[31]	GETTABUP 	6 0 23	; _ENV "tonumber"
+	42	[31]	GETFIELD 	7 5 15	; "NextOperationId"
+	43	[31]	CALL     	6 2 2	; 1 in 1 out
+	44	[31]	TEST     	6 1
+	45	[31]	JMP      	1	; to 47
+	46	[31]	LOADI    	6 0
+	47	[31]	SETFIELD 	5 15 6	; "NextOperationId"
+	48	[33]	GETTABUP 	6 0 13	; _ENV "type"
+	49	[33]	GETFIELD 	7 5 17	; "RequestCallbacks"
+	50	[33]	CALL     	6 2 2	; 1 in 1 out
+	51	[33]	EQK      	6 14 0	; "table"
+	52	[33]	JMP      	3	; to 56
+	53	[34]	GETFIELD 	6 5 17	; "RequestCallbacks"
+	54	[35]	TEST     	6 1
+	55	[35]	JMP      	2	; to 58
+	56	[35]	NEWTABLE 	6 0 0	; 0
+	57	[35]	EXTRAARG 	0
+	58	[35]	SETFIELD 	5 17 6	; "RequestCallbacks"
+	59	[37]	GETTABUP 	6 0 13	; _ENV "type"
+	60	[37]	GETFIELD 	7 5 18	; "PushCallbacks"
+	61	[37]	CALL     	6 2 2	; 1 in 1 out
+	62	[37]	EQK      	6 14 0	; "table"
+	63	[37]	JMP      	3	; to 67
+	64	[38]	GETFIELD 	6 5 18	; "PushCallbacks"
+	65	[39]	TEST     	6 1
+	66	[39]	JMP      	2	; to 69
+	67	[39]	NEWTABLE 	6 0 0	; 0
+	68	[39]	EXTRAARG 	0
+	69	[39]	SETFIELD 	5 18 6	; "PushCallbacks"
+	70	[50]	CLOSURE  	6 0	; 000002915fba8430
+	71	[60]	CLOSURE  	7 1	; 000002915fba8580
+	72	[100]	CLOSURE  	8 2	; 000002915fba8680
+	73	[107]	CLOSURE  	9 3	; 000002915fba9a00
+	74	[118]	CLOSURE  	10 4	; 000002915fba9a90
+	75	[109]	SETFIELD 	0 24 10	; "OnNativeResponse"
+	76	[125]	CLOSURE  	10 5	; 000002915fba9b20
+	77	[120]	SETFIELD 	0 25 10	; "OnNativePush"
+	78	[166]	CLOSURE  	10 6	; 000002915fba9bb0
+	79	[170]	CLOSURE  	11 7	; 000002915fba9c40
+	80	[168]	SETFIELD 	0 26 11	; "Initialize"
+	81	[187]	CLOSURE  	11 8	; 000002915fbaca40
+	82	[172]	SETFIELD 	0 27 11	; "Shutdown"
+	83	[231]	CLOSURE  	11 9	; 000002915fbad2e0
+	84	[196]	SETFIELD 	0 28 11	; "Request"
+	85	[249]	CLOSURE  	11 10	; 000002915fbad490
+	86	[236]	SETFIELD 	0 29 11	; "Cancel"
+	87	[305]	CLOSURE  	11 11	; 000002915fbacd40
+	88	[257]	SETFIELD 	0 30 11	; "RegisterPushNotification"
+	89	[307]	RETURN   	0 2 1	; 1 out
+	90	[307]	RETURN   	11 1 1	; 0 out
+constants (31) for 000002915fba6d50:
+	0	S	"NotImplementedCode"
+	1	I	-10003
+	2	I	2147483647
+	3	I	4294967295
+	4	S	"GET"
+	5	B	true
+	6	S	"POST"
+	7	S	"PUT"
+	8	S	"DELETE"
+	9	S	"PATCH"
+	10	S	"__SP_NP_WEB_API_BRIDGE_STATE"
+	11	S	"rawget"
+	12	S	"_G"
+	13	S	"type"
+	14	S	"table"
+	15	S	"NextOperationId"
+	16	I	0
+	17	S	"RequestCallbacks"
+	18	S	"PushCallbacks"
+	19	S	"ResponseEventId"
+	20	N	nil
+	21	S	"PushEventId"
+	22	S	"rawset"
+	23	S	"tonumber"
+	24	S	"OnNativeResponse"
+	25	S	"OnNativePush"
+	26	S	"Initialize"
+	27	S	"Shutdown"
+	28	S	"Request"
+	29	S	"Cancel"
+	30	S	"RegisterPushNotification"
+locals (11) for 000002915fba6d50:
+	0	NpWebApi	4	91
+	1	MaxInt32	6	91
+	2	MaxUInt32	7	91
+	3	SupportedMethods	14	91
+	4	BridgeStateKey	15	91
+	5	BridgeState	19	91
+	6	AllocateOperationId	71	91
+	7	AssertCallback	72	91
+	8	NormalizeRequest	73	91
+	9	GetNativeBridge	74	91
+	10	EnsureEventBindings	79	91
+upvalues (1) for 000002915fba6d50:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:41,50> (22 instructions at 000002915fba8430)
+0 params, 2 slots, 2 upvalues, 0 locals, 5 constants, 0 functions
+	1	[43]	GETTABUP 	0 0 0	; BridgeState "NextOperationId"
+	2	[43]	ADDI     	0 0 1
+	3	[43]	MMBINI   	0 1 6 0	; __add
+	4	[43]	SETTABUP 	0 0 0	; BridgeState "NextOperationId"
+	5	[44]	GETTABUP 	0 0 0	; BridgeState "NextOperationId"
+	6	[44]	GETUPVAL 	1 1	; MaxInt32
+	7	[44]	LT       	1 0 0
+	8	[44]	JMP      	1	; to 10
+	9	[45]	SETTABUP 	0 0 1k	; BridgeState "NextOperationId" 1
+	10	[47]	GETTABUP 	0 0 2	; BridgeState "RequestCallbacks"
+	11	[47]	GETTABUP 	1 0 0	; BridgeState "NextOperationId"
+	12	[47]	GETTABLE 	0 0 1
+	13	[47]	EQK      	0 3 0	; nil
+	14	[47]	JMP      	-14	; to 1
+	15	[48]	GETTABUP 	0 0 4	; BridgeState "PushCallbacks"
+	16	[48]	GETTABUP 	1 0 0	; BridgeState "NextOperationId"
+	17	[48]	GETTABLE 	0 0 1
+	18	[48]	EQK      	0 3 0	; nil
+	19	[48]	JMP      	-19	; to 1
+	20	[49]	GETTABUP 	0 0 0	; BridgeState "NextOperationId"
+	21	[49]	RETURN1  	0
+	22	[50]	RETURN0  	
+constants (5) for 000002915fba8430:
+	0	S	"NextOperationId"
+	1	I	1
+	2	S	"RequestCallbacks"
+	3	N	nil
+	4	S	"PushCallbacks"
+locals (0) for 000002915fba8430:
+upvalues (2) for 000002915fba8430:
+	0	BridgeState	1	5
+	1	MaxInt32	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:52,60> (18 instructions at 000002915fba8580)
+1 param, 5 slots, 1 upvalue, 1 local, 6 constants, 0 functions
+	1	[53]	GETTABUP 	1 0 0	; _ENV "type"
+	2	[53]	MOVE     	2 0
+	3	[53]	CALL     	1 2 2	; 1 in 1 out
+	4	[53]	EQK      	1 1 1	; "function"
+	5	[53]	JMP      	10	; to 16
+	6	[54]	GETTABUP 	1 0 2	; _ENV "_SP"
+	7	[54]	GETFIELD 	1 1 3	; "Logger"
+	8	[54]	GETFIELD 	1 1 4	; "LogWarn"
+	9	[55]	LOADK    	2 5	; "NpWebApi: Callback must be a function, got %s"
+	10	[56]	GETTABUP 	3 0 0	; _ENV "type"
+	11	[56]	MOVE     	4 0
+	12	[56]	CALL     	3 2 0	; 1 in all out
+	13	[54]	CALL     	1 0 1	; all in 0 out
+	14	[57]	LOADFALSE	1
+	15	[57]	RETURN1  	1
+	16	[59]	LOADTRUE 	1
+	17	[59]	RETURN1  	1
+	18	[60]	RETURN0  	
+constants (6) for 000002915fba8580:
+	0	S	"type"
+	1	S	"function"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"NpWebApi: Callback must be a function, got %s"
+locals (1) for 000002915fba8580:
+	0	Callback	1	19
+upvalues (1) for 000002915fba8580:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:62,100> (90 instructions at 000002915fba8680)
+4 params, 9 slots, 2 upvalues, 5 locals, 14 constants, 0 functions
+	1	[63]	GETTABUP 	4 0 0	; _ENV "type"
+	2	[63]	MOVE     	5 0
+	3	[63]	CALL     	4 2 2	; 1 in 1 out
+	4	[63]	EQK      	4 1 0	; "string"
+	5	[63]	JMP      	2	; to 8
+	6	[63]	EQK      	0 2 0	; ""
+	7	[63]	JMP      	10	; to 18
+	8	[64]	GETTABUP 	4 0 3	; _ENV "_SP"
+	9	[64]	GETFIELD 	4 4 4	; "Logger"
+	10	[64]	GETFIELD 	4 4 5	; "LogWarn"
+	11	[65]	LOADK    	5 6	; "NpWebApi: ApiGroup must be a non-empty string, got %s"
+	12	[66]	GETTABUP 	6 0 7	; _ENV "tostring"
+	13	[66]	MOVE     	7 0
+	14	[66]	CALL     	6 2 0	; 1 in all out
+	15	[64]	CALL     	4 0 1	; all in 0 out
+	16	[67]	LOADNIL  	4 0	; 1 out
+	17	[67]	RETURN1  	4
+	18	[69]	GETTABUP 	4 0 0	; _ENV "type"
+	19	[69]	MOVE     	5 1
+	20	[69]	CALL     	4 2 2	; 1 in 1 out
+	21	[69]	EQK      	4 1 0	; "string"
+	22	[69]	JMP      	2	; to 25
+	23	[69]	EQK      	1 2 0	; ""
+	24	[69]	JMP      	10	; to 35
+	25	[70]	GETTABUP 	4 0 3	; _ENV "_SP"
+	26	[70]	GETFIELD 	4 4 4	; "Logger"
+	27	[70]	GETFIELD 	4 4 5	; "LogWarn"
+	28	[71]	LOADK    	5 8	; "NpWebApi: Path must be a non-empty string, got %s"
+	29	[72]	GETTABUP 	6 0 7	; _ENV "tostring"
+	30	[72]	MOVE     	7 1
+	31	[72]	CALL     	6 2 0	; 1 in all out
+	32	[70]	CALL     	4 0 1	; all in 0 out
+	33	[73]	LOADNIL  	4 0	; 1 out
+	34	[73]	RETURN1  	4
+	35	[75]	GETTABUP 	4 0 0	; _ENV "type"
+	36	[75]	MOVE     	5 2
+	37	[75]	CALL     	4 2 2	; 1 in 1 out
+	38	[75]	EQK      	4 1 1	; "string"
+	39	[75]	JMP      	10	; to 50
+	40	[76]	GETTABUP 	4 0 3	; _ENV "_SP"
+	41	[76]	GETFIELD 	4 4 4	; "Logger"
+	42	[76]	GETFIELD 	4 4 5	; "LogWarn"
+	43	[77]	LOADK    	5 9	; "NpWebApi: Method must be a string, got %s"
+	44	[78]	GETTABUP 	6 0 0	; _ENV "type"
+	45	[78]	MOVE     	7 2
+	46	[78]	CALL     	6 2 0	; 1 in all out
+	47	[76]	CALL     	4 0 1	; all in 0 out
+	48	[79]	LOADNIL  	4 0	; 1 out
+	49	[79]	RETURN1  	4
+	50	[82]	GETTABUP 	4 0 1	; _ENV "string"
+	51	[82]	GETFIELD 	4 4 10	; "upper"
+	52	[82]	MOVE     	5 2
+	53	[82]	CALL     	4 2 2	; 1 in 1 out
+	54	[83]	GETUPVAL 	5 1	; SupportedMethods
+	55	[83]	GETTABLE 	5 5 4
+	56	[83]	TEST     	5 1
+	57	[83]	JMP      	10	; to 68
+	58	[84]	GETTABUP 	5 0 3	; _ENV "_SP"
+	59	[84]	GETFIELD 	5 5 4	; "Logger"
+	60	[84]	GETFIELD 	5 5 5	; "LogWarn"
+	61	[85]	LOADK    	6 11	; "NpWebApi: Unsupported HTTP method %s"
+	62	[86]	GETTABUP 	7 0 7	; _ENV "tostring"
+	63	[86]	MOVE     	8 2
+	64	[86]	CALL     	7 2 0	; 1 in all out
+	65	[84]	CALL     	5 0 1	; all in 0 out
+	66	[87]	LOADNIL  	5 0	; 1 out
+	67	[87]	RETURN1  	5
+	68	[90]	EQK      	3 12 0	; nil
+	69	[90]	JMP      	2	; to 72
+	70	[91]	LOADK    	3 2	; ""
+	71	[91]	JMP      	15	; to 87
+	72	[92]	GETTABUP 	5 0 0	; _ENV "type"
+	73	[92]	MOVE     	6 3
+	74	[92]	CALL     	5 2 2	; 1 in 1 out
+	75	[92]	EQK      	5 1 1	; "string"
+	76	[92]	JMP      	10	; to 87
+	77	[93]	GETTABUP 	5 0 3	; _ENV "_SP"
+	78	[93]	GETFIELD 	5 5 4	; "Logger"
+	79	[93]	GETFIELD 	5 5 5	; "LogWarn"
+	80	[94]	LOADK    	6 13	; "NpWebApi: Body must be a string or nil, got %s"
+	81	[95]	GETTABUP 	7 0 0	; _ENV "type"
+	82	[95]	MOVE     	8 3
+	83	[95]	CALL     	7 2 0	; 1 in all out
+	84	[93]	CALL     	5 0 1	; all in 0 out
+	85	[96]	LOADNIL  	5 0	; 1 out
+	86	[96]	RETURN1  	5
+	87	[99]	MOVE     	5 4
+	88	[99]	MOVE     	6 3
+	89	[99]	RETURN   	5 3 0	; 2 out
+	90	[100]	RETURN0  	
+constants (14) for 000002915fba8680:
+	0	S	"type"
+	1	S	"string"
+	2	S	""
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"LogWarn"
+	6	S	"NpWebApi: ApiGroup must be a non-empty string, got %s"
+	7	S	"tostring"
+	8	S	"NpWebApi: Path must be a non-empty string, got %s"
+	9	S	"NpWebApi: Method must be a string, got %s"
+	10	S	"upper"
+	11	S	"NpWebApi: Unsupported HTTP method %s"
+	12	N	nil
+	13	S	"NpWebApi: Body must be a string or nil, got %s"
+locals (5) for 000002915fba8680:
+	0	ApiGroup	1	91
+	1	Path	1	91
+	2	Method	1	91
+	3	Body	1	91
+	4	NormalizedMethod	54	91
+upvalues (2) for 000002915fba8680:
+	0	_ENV	0	0
+	1	SupportedMethods	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:102,107> (13 instructions at 000002915fba9a00)
+0 params, 2 slots, 1 upvalue, 0 locals, 3 constants, 0 functions
+	1	[103]	GETTABUP 	0 0 0	; _ENV "UE"
+	2	[103]	EQK      	0 1 1	; nil
+	3	[103]	JMP      	4	; to 8
+	4	[103]	GETTABUP 	0 0 0	; _ENV "UE"
+	5	[103]	GETFIELD 	0 0 2	; "UPSNpWebApiBridge"
+	6	[103]	EQK      	0 1 0	; nil
+	7	[103]	JMP      	2	; to 10
+	8	[104]	LOADNIL  	0 0	; 1 out
+	9	[104]	RETURN1  	0
+	10	[106]	GETTABUP 	0 0 0	; _ENV "UE"
+	11	[106]	GETFIELD 	0 0 2	; "UPSNpWebApiBridge"
+	12	[106]	RETURN1  	0
+	13	[107]	RETURN0  	
+constants (3) for 000002915fba9a00:
+	0	S	"UE"
+	1	N	nil
+	2	S	"UPSNpWebApiBridge"
+locals (0) for 000002915fba9a00:
+upvalues (1) for 000002915fba9a00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:109,118> (13 instructions at 000002915fba9a90)
+4 params, 9 slots, 1 upvalue, 5 locals, 2 constants, 0 functions
+	1	[110]	GETTABUP 	4 0 0	; BridgeState "RequestCallbacks"
+	2	[110]	GETTABLE 	4 4 1
+	3	[111]	EQK      	4 1 0	; nil
+	4	[111]	JMP      	1	; to 6
+	5	[112]	RETURN0  	
+	6	[116]	GETTABUP 	5 0 0	; BridgeState "RequestCallbacks"
+	7	[116]	SETTABLE 	5 1 1k	; nil
+	8	[117]	MOVE     	5 4
+	9	[117]	MOVE     	6 2
+	10	[117]	MOVE     	7 3
+	11	[117]	MOVE     	8 1
+	12	[117]	CALL     	5 4 1	; 3 in 0 out
+	13	[118]	RETURN0  	
+constants (2) for 000002915fba9a90:
+	0	S	"RequestCallbacks"
+	1	N	nil
+locals (5) for 000002915fba9a90:
+	0	self	1	14
+	1	RequestId	1	14
+	2	Code	1	14
+	3	Json	1	14
+	4	Callback	3	14
+upvalues (1) for 000002915fba9a90:
+	0	BridgeState	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:120,125> (9 instructions at 000002915fba9b20)
+3 params, 7 slots, 1 upvalue, 4 locals, 2 constants, 0 functions
+	1	[121]	GETTABUP 	3 0 0	; BridgeState "PushCallbacks"
+	2	[121]	GETTABLE 	3 3 1
+	3	[122]	EQK      	3 1 1	; nil
+	4	[122]	JMP      	4	; to 9
+	5	[123]	MOVE     	4 3
+	6	[123]	MOVE     	5 2
+	7	[123]	MOVE     	6 1
+	8	[123]	CALL     	4 3 1	; 2 in 0 out
+	9	[125]	RETURN0  	
+constants (2) for 000002915fba9b20:
+	0	S	"PushCallbacks"
+	1	N	nil
+locals (4) for 000002915fba9b20:
+	0	self	1	10
+	1	RegistrationId	1	10
+	2	Json	1	10
+	3	Callback	3	10
+upvalues (1) for 000002915fba9b20:
+	0	BridgeState	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:127,166> (76 instructions at 000002915fba9bb0)
+0 params, 8 slots, 3 upvalues, 4 locals, 17 constants, 0 functions
+	1	[128]	GETTABUP 	0 0 0	; BridgeState "ResponseEventId"
+	2	[128]	EQK      	0 1 1	; nil
+	3	[128]	JMP      	5	; to 9
+	4	[128]	GETTABUP 	0 0 2	; BridgeState "PushEventId"
+	5	[128]	EQK      	0 1 1	; nil
+	6	[128]	JMP      	2	; to 9
+	7	[129]	LOADTRUE 	0
+	8	[129]	RETURN1  	0
+	9	[132]	GETTABUP 	0 1 3	; _ENV "_SP"
+	10	[132]	GETFIELD 	0 0 4	; "ThirdPartyCppEventCenter"
+	11	[133]	GETTABUP 	1 1 5	; _ENV "UE"
+	12	[133]	TEST     	1 0
+	13	[133]	JMP      	2	; to 16
+	14	[133]	GETTABUP 	1 1 5	; _ENV "UE"
+	15	[133]	GETFIELD 	1 1 6	; "EThirdPartyLuaEvent"
+	16	[134]	EQK      	0 1 1	; nil
+	17	[134]	JMP      	8	; to 26
+	18	[135]	EQK      	1 1 1	; nil
+	19	[135]	JMP      	6	; to 26
+	20	[136]	GETFIELD 	2 1 7	; "OnNpWebApiResponded"
+	21	[136]	EQK      	2 1 1	; nil
+	22	[136]	JMP      	3	; to 26
+	23	[137]	GETFIELD 	2 1 8	; "OnNpWebApiPush"
+	24	[137]	EQK      	2 1 0	; nil
+	25	[137]	JMP      	7	; to 33
+	26	[138]	GETTABUP 	2 1 3	; _ENV "_SP"
+	27	[138]	GETFIELD 	2 2 9	; "Logger"
+	28	[138]	GETFIELD 	2 2 10	; "LogWarn"
+	29	[138]	LOADK    	3 11	; "NpWebApi: native event bridge is unavailable"
+	30	[138]	CALL     	2 2 1	; 1 in 0 out
+	31	[139]	LOADFALSE	2
+	32	[139]	RETURN1  	2
+	33	[142]	SELF     	2 0 12k	; "RegisterCppEvent"
+	34	[143]	GETFIELD 	4 1 7	; "OnNpWebApiResponded"
+	35	[144]	GETUPVAL 	5 2	; NpWebApi
+	36	[145]	GETTABUP 	6 2 13	; NpWebApi "OnNativeResponse"
+	37	[142]	CALL     	2 5 2	; 4 in 1 out
+	38	[146]	SELF     	3 0 12k	; "RegisterCppEvent"
+	39	[147]	GETFIELD 	5 1 8	; "OnNpWebApiPush"
+	40	[148]	GETUPVAL 	6 2	; NpWebApi
+	41	[149]	GETTABUP 	7 2 14	; NpWebApi "OnNativePush"
+	42	[146]	CALL     	3 5 2	; 4 in 1 out
+	43	[151]	EQK      	2 1 1	; nil
+	44	[151]	JMP      	6	; to 51
+	45	[151]	LEI      	2 0 1
+	46	[151]	JMP      	4	; to 51
+	47	[152]	EQK      	3 1 1	; nil
+	48	[152]	JMP      	2	; to 51
+	49	[152]	LEI      	3 0 0
+	50	[152]	JMP      	21	; to 72
+	51	[153]	EQK      	2 1 1	; nil
+	52	[153]	JMP      	5	; to 58
+	53	[153]	GTI      	2 0 0
+	54	[153]	JMP      	3	; to 58
+	55	[154]	SELF     	4 0 15k	; "UnRegisterCppEvent"
+	56	[154]	MOVE     	6 2
+	57	[154]	CALL     	4 3 1	; 2 in 0 out
+	58	[156]	EQK      	3 1 1	; nil
+	59	[156]	JMP      	5	; to 65
+	60	[156]	GTI      	3 0 0
+	61	[156]	JMP      	3	; to 65
+	62	[157]	SELF     	4 0 15k	; "UnRegisterCppEvent"
+	63	[157]	MOVE     	6 3
+	64	[157]	CALL     	4 3 1	; 2 in 0 out
+	65	[159]	GETTABUP 	4 1 3	; _ENV "_SP"
+	66	[159]	GETFIELD 	4 4 9	; "Logger"
+	67	[159]	GETFIELD 	4 4 10	; "LogWarn"
+	68	[159]	LOADK    	5 16	; "NpWebApi: failed to bind native events"
+	69	[159]	CALL     	4 2 1	; 1 in 0 out
+	70	[160]	LOADFALSE	4
+	71	[160]	RETURN1  	4
+	72	[163]	SETTABUP 	0 0 2	; BridgeState "ResponseEventId"
+	73	[164]	SETTABUP 	0 2 3	; BridgeState "PushEventId"
+	74	[165]	LOADTRUE 	4
+	75	[165]	RETURN1  	4
+	76	[166]	RETURN0  	
+constants (17) for 000002915fba9bb0:
+	0	S	"ResponseEventId"
+	1	N	nil
+	2	S	"PushEventId"
+	3	S	"_SP"
+	4	S	"ThirdPartyCppEventCenter"
+	5	S	"UE"
+	6	S	"EThirdPartyLuaEvent"
+	7	S	"OnNpWebApiResponded"
+	8	S	"OnNpWebApiPush"
+	9	S	"Logger"
+	10	S	"LogWarn"
+	11	S	"NpWebApi: native event bridge is unavailable"
+	12	S	"RegisterCppEvent"
+	13	S	"OnNativeResponse"
+	14	S	"OnNativePush"
+	15	S	"UnRegisterCppEvent"
+	16	S	"NpWebApi: failed to bind native events"
+locals (4) for 000002915fba9bb0:
+	0	EventCenter	11	77
+	1	EventEnum	16	77
+	2	NewResponseEventId	38	77
+	3	NewPushEventId	43	77
+upvalues (3) for 000002915fba9bb0:
+	0	BridgeState	1	5
+	1	_ENV	0	0
+	2	NpWebApi	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:168,170> (4 instructions at 000002915fba9c40)
+0 params, 2 slots, 1 upvalue, 0 locals, 0 constants, 0 functions
+	1	[169]	GETUPVAL 	0 0	; EnsureEventBindings
+	2	[169]	TAILCALL 	0 1 0	; 0 in
+	3	[169]	RETURN   	0 0 0	; all out
+	4	[170]	RETURN0  	
+constants (0) for 000002915fba9c40:
+locals (0) for 000002915fba9c40:
+upvalues (1) for 000002915fba9c40:
+	0	EnsureEventBindings	1	10
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:172,187> (25 instructions at 000002915fbaca40)
+0 params, 4 slots, 2 upvalues, 1 local, 8 constants, 0 functions
+	1	[173]	GETTABUP 	0 0 0	; _ENV "_SP"
+	2	[173]	GETFIELD 	0 0 1	; "ThirdPartyCppEventCenter"
+	3	[174]	EQK      	0 2 1	; nil
+	4	[174]	JMP      	12	; to 17
+	5	[175]	GETTABUP 	1 1 3	; BridgeState "ResponseEventId"
+	6	[175]	EQK      	1 2 1	; nil
+	7	[175]	JMP      	3	; to 11
+	8	[176]	SELF     	1 0 4k	; "UnRegisterCppEvent"
+	9	[176]	GETTABUP 	3 1 3	; BridgeState "ResponseEventId"
+	10	[176]	CALL     	1 3 1	; 2 in 0 out
+	11	[178]	GETTABUP 	1 1 5	; BridgeState "PushEventId"
+	12	[178]	EQK      	1 2 1	; nil
+	13	[178]	JMP      	3	; to 17
+	14	[179]	SELF     	1 0 4k	; "UnRegisterCppEvent"
+	15	[179]	GETTABUP 	3 1 5	; BridgeState "PushEventId"
+	16	[179]	CALL     	1 3 1	; 2 in 0 out
+	17	[183]	SETTABUP 	1 3 2k	; BridgeState "ResponseEventId" nil
+	18	[184]	SETTABUP 	1 5 2k	; BridgeState "PushEventId" nil
+	19	[185]	NEWTABLE 	1 0 0	; 0
+	20	[185]	EXTRAARG 	0
+	21	[185]	SETTABUP 	1 6 1	; BridgeState "RequestCallbacks"
+	22	[186]	NEWTABLE 	1 0 0	; 0
+	23	[186]	EXTRAARG 	0
+	24	[186]	SETTABUP 	1 7 1	; BridgeState "PushCallbacks"
+	25	[187]	RETURN0  	
+constants (8) for 000002915fbaca40:
+	0	S	"_SP"
+	1	S	"ThirdPartyCppEventCenter"
+	2	N	nil
+	3	S	"ResponseEventId"
+	4	S	"UnRegisterCppEvent"
+	5	S	"PushEventId"
+	6	S	"RequestCallbacks"
+	7	S	"PushCallbacks"
+locals (1) for 000002915fbaca40:
+	0	EventCenter	3	26
+upvalues (2) for 000002915fbaca40:
+	0	_ENV	0	0
+	1	BridgeState	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:196,231> (62 instructions at 000002915fbad2e0)
+5 params, 15 slots, 7 upvalues, 10 locals, 5 constants, 0 functions
+	1	[197]	GETUPVAL 	5 0	; AssertCallback
+	2	[197]	MOVE     	6 4
+	3	[197]	CALL     	5 2 2	; 1 in 1 out
+	4	[197]	TEST     	5 1
+	5	[197]	JMP      	2	; to 8
+	6	[198]	LOADNIL  	5 0	; 1 out
+	7	[198]	RETURN1  	5
+	8	[202]	GETUPVAL 	5 1	; NormalizeRequest
+	9	[202]	MOVE     	6 0
+	10	[202]	MOVE     	7 1
+	11	[202]	MOVE     	8 2
+	12	[202]	MOVE     	9 3
+	13	[202]	CALL     	5 5 3	; 4 in 2 out
+	14	[203]	EQK      	5 0 0	; nil
+	15	[203]	JMP      	2	; to 18
+	16	[204]	LOADNIL  	7 0	; 1 out
+	17	[204]	RETURN1  	7
+	18	[207]	GETUPVAL 	7 2	; AllocateOperationId
+	19	[207]	CALL     	7 1 2	; 0 in 1 out
+	20	[208]	GETUPVAL 	8 3	; EnsureEventBindings
+	21	[208]	CALL     	8 1 2	; 0 in 1 out
+	22	[208]	TEST     	8 1
+	23	[208]	JMP      	6	; to 30
+	24	[209]	MOVE     	8 4
+	25	[209]	GETTABUP 	9 4 1	; NpWebApi "NotImplementedCode"
+	26	[209]	LOADK    	10 2	; ""
+	27	[209]	MOVE     	11 7
+	28	[209]	CALL     	8 4 1	; 3 in 0 out
+	29	[210]	RETURN1  	7
+	30	[213]	GETUPVAL 	8 5	; GetNativeBridge
+	31	[213]	CALL     	8 1 2	; 0 in 1 out
+	32	[214]	EQK      	8 0 1	; nil
+	33	[214]	JMP      	3	; to 37
+	34	[214]	GETFIELD 	9 8 3	; "HeSDKNpWebApi"
+	35	[214]	EQK      	9 0 0	; nil
+	36	[214]	JMP      	6	; to 43
+	37	[215]	MOVE     	9 4
+	38	[215]	GETTABUP 	10 4 1	; NpWebApi "NotImplementedCode"
+	39	[215]	LOADK    	11 2	; ""
+	40	[215]	MOVE     	12 7
+	41	[215]	CALL     	9 4 1	; 3 in 0 out
+	42	[216]	RETURN1  	7
+	43	[219]	GETTABUP 	9 6 4	; BridgeState "RequestCallbacks"
+	44	[219]	SETTABLE 	9 7 4
+	45	[220]	GETFIELD 	9 8 3	; "HeSDKNpWebApi"
+	46	[221]	MOVE     	10 7
+	47	[222]	MOVE     	11 0
+	48	[223]	MOVE     	12 1
+	49	[224]	MOVE     	13 5
+	50	[225]	MOVE     	14 6
+	51	[220]	CALL     	9 6 2	; 5 in 1 out
+	52	[226]	TEST     	9 1
+	53	[226]	JMP      	7	; to 61
+	54	[227]	GETTABUP 	10 6 4	; BridgeState "RequestCallbacks"
+	55	[227]	SETTABLE 	10 7 0k	; nil
+	56	[228]	MOVE     	10 4
+	57	[228]	GETTABUP 	11 4 1	; NpWebApi "NotImplementedCode"
+	58	[228]	LOADK    	12 2	; ""
+	59	[228]	MOVE     	13 7
+	60	[228]	CALL     	10 4 1	; 3 in 0 out
+	61	[230]	RETURN1  	7
+	62	[231]	RETURN0  	
+constants (5) for 000002915fbad2e0:
+	0	N	nil
+	1	S	"NotImplementedCode"
+	2	S	""
+	3	S	"HeSDKNpWebApi"
+	4	S	"RequestCallbacks"
+locals (10) for 000002915fbad2e0:
+	0	ApiGroup	1	63
+	1	Path	1	63
+	2	Method	1	63
+	3	Body	1	63
+	4	Callback	1	63
+	5	NormalizedMethod	14	63
+	6	NormalizedBody	14	63
+	7	RequestId	20	63
+	8	Bridge	32	63
+	9	Started	52	63
+upvalues (7) for 000002915fbad2e0:
+	0	AssertCallback	1	7
+	1	NormalizeRequest	1	8
+	2	AllocateOperationId	1	6
+	3	EnsureEventBindings	1	10
+	4	NpWebApi	1	0
+	5	GetNativeBridge	1	9
+	6	BridgeState	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:236,249> (30 instructions at 000002915fbad490)
+1 param, 5 slots, 2 upvalues, 1 local, 10 constants, 0 functions
+	1	[237]	GETTABUP 	1 0 0	; _ENV "type"
+	2	[237]	MOVE     	2 0
+	3	[237]	CALL     	1 2 2	; 1 in 1 out
+	4	[237]	EQK      	1 1 0	; "number"
+	5	[237]	JMP      	4	; to 10
+	6	[237]	MODK     	1 0 2	; 1
+	7	[237]	MMBINK   	0 2 9 0	; __mod 1
+	8	[237]	EQI      	1 0 1
+	9	[237]	JMP      	10	; to 20
+	10	[238]	GETTABUP 	1 0 3	; _ENV "_SP"
+	11	[238]	GETFIELD 	1 1 4	; "Logger"
+	12	[238]	GETFIELD 	1 1 5	; "LogWarn"
+	13	[239]	LOADK    	2 6	; "NpWebApi: RequestId must be an integer, got %s"
+	14	[240]	GETTABUP 	3 0 7	; _ENV "tostring"
+	15	[240]	MOVE     	4 0
+	16	[240]	CALL     	3 2 0	; 1 in all out
+	17	[238]	CALL     	1 0 1	; all in 0 out
+	18	[241]	LOADFALSE	1
+	19	[241]	RETURN1  	1
+	20	[244]	GETTABUP 	1 1 8	; BridgeState "RequestCallbacks"
+	21	[244]	GETTABLE 	1 1 0
+	22	[244]	EQK      	1 9 0	; nil
+	23	[244]	JMP      	2	; to 26
+	24	[245]	LOADFALSE	1
+	25	[245]	RETURN1  	1
+	26	[247]	GETTABUP 	1 1 8	; BridgeState "RequestCallbacks"
+	27	[247]	SETTABLE 	1 0 9k	; nil
+	28	[248]	LOADTRUE 	1
+	29	[248]	RETURN1  	1
+	30	[249]	RETURN0  	
+constants (10) for 000002915fbad490:
+	0	S	"type"
+	1	S	"number"
+	2	I	1
+	3	S	"_SP"
+	4	S	"Logger"
+	5	S	"LogWarn"
+	6	S	"NpWebApi: RequestId must be an integer, got %s"
+	7	S	"tostring"
+	8	S	"RequestCallbacks"
+	9	N	nil
+locals (1) for 000002915fbad490:
+	0	RequestId	1	31
+upvalues (2) for 000002915fbad490:
+	0	_ENV	0	0
+	1	BridgeState	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\PSApiSystem\NpWebApi\NpWebApi.lua:257,305> (101 instructions at 000002915fbacd40)
+4 params, 11 slots, 7 upvalues, 7 locals, 16 constants, 0 functions
+	1	[262]	GETTABUP 	4 0 0	; _ENV "type"
+	2	[262]	MOVE     	5 0
+	3	[262]	CALL     	4 2 2	; 1 in 1 out
+	4	[262]	EQK      	4 1 1	; "string"
+	5	[262]	JMP      	10	; to 16
+	6	[263]	GETTABUP 	4 0 2	; _ENV "_SP"
+	7	[263]	GETFIELD 	4 4 3	; "Logger"
+	8	[263]	GETFIELD 	4 4 4	; "LogWarn"
+	9	[264]	LOADK    	5 5	; "NpWebApi: NpServiceName must be a string, got %s"
+	10	[265]	GETTABUP 	6 0 0	; _ENV "type"
+	11	[265]	MOVE     	7 0
+	12	[265]	CALL     	6 2 0	; 1 in all out
+	13	[263]	CALL     	4 0 1	; all in 0 out
+	14	[266]	LOADNIL  	4 0	; 1 out
+	15	[266]	RETURN1  	4
+	16	[268]	GETTABUP 	4 0 0	; _ENV "type"
+	17	[268]	MOVE     	5 1
+	18	[268]	CALL     	4 2 2	; 1 in 1 out
+	19	[268]	EQK      	4 6 0	; "number"
+	20	[268]	JMP      	11	; to 32
+	21	[269]	MODK     	4 1 7	; 1
+	22	[269]	MMBINK   	1 7 9 0	; __mod 1
+	23	[269]	EQI      	4 0 0
+	24	[269]	JMP      	7	; to 32
+	25	[270]	EQI      	1 -1 1
+	26	[270]	JMP      	15	; to 42
+	27	[271]	LTI      	1 0 1
+	28	[271]	JMP      	3	; to 32
+	29	[271]	GETUPVAL 	4 1	; MaxUInt32
+	30	[271]	LT       	4 1 0
+	31	[271]	JMP      	10	; to 42
+	32	[272]	GETTABUP 	4 0 2	; _ENV "_SP"
+	33	[272]	GETFIELD 	4 4 3	; "Logger"
+	34	[272]	GETFIELD 	4 4 4	; "LogWarn"
+	35	[273]	LOADK    	5 8	; "NpWebApi: NpServiceLabel must be -1 or an unsigned int32, got %s"
+	36	[274]	GETTABUP 	6 0 9	; _ENV "tostring"
+	37	[274]	MOVE     	7 1
+	38	[274]	CALL     	6 2 0	; 1 in all out
+	39	[272]	CALL     	4 0 1	; all in 0 out
+	40	[275]	LOADNIL  	4 0	; 1 out
+	41	[275]	RETURN1  	4
+	42	[277]	GETTABUP 	4 0 0	; _ENV "type"
+	43	[277]	MOVE     	5 2
+	44	[277]	CALL     	4 2 2	; 1 in 1 out
+	45	[277]	EQK      	4 1 0	; "string"
+	46	[277]	JMP      	2	; to 49
+	47	[277]	EQK      	2 10 0	; ""
+	48	[277]	JMP      	10	; to 59
+	49	[278]	GETTABUP 	4 0 2	; _ENV "_SP"
+	50	[278]	GETFIELD 	4 4 3	; "Logger"
+	51	[278]	GETFIELD 	4 4 4	; "LogWarn"
+	52	[279]	LOADK    	5 11	; "NpWebApi: FilterParamsJson must be a non-empty string, got %s"
+	53	[280]	GETTABUP 	6 0 9	; _ENV "tostring"
+	54	[280]	MOVE     	7 2
+	55	[280]	CALL     	6 2 0	; 1 in all out
+	56	[278]	CALL     	4 0 1	; all in 0 out
+	57	[281]	LOADNIL  	4 0	; 1 out
+	58	[281]	RETURN1  	4
+	59	[283]	GETUPVAL 	4 2	; AssertCallback
+	60	[283]	MOVE     	5 3
+	61	[283]	CALL     	4 2 2	; 1 in 1 out
+	62	[283]	TEST     	4 0
+	63	[283]	JMP      	4	; to 68
+	64	[283]	GETUPVAL 	4 3	; EnsureEventBindings
+	65	[283]	CALL     	4 1 2	; 0 in 1 out
+	66	[283]	TEST     	4 1
+	67	[283]	JMP      	2	; to 70
+	68	[284]	LOADNIL  	4 0	; 1 out
+	69	[284]	RETURN1  	4
+	70	[287]	GETUPVAL 	4 4	; GetNativeBridge
+	71	[287]	CALL     	4 1 2	; 0 in 1 out
+	72	[288]	EQK      	4 12 1	; nil
+	73	[288]	JMP      	3	; to 77
+	74	[288]	GETFIELD 	5 4 13	; "RegisterPushNotification"
+	75	[288]	EQK      	5 12 0	; nil
+	76	[288]	JMP      	7	; to 84
+	77	[289]	GETTABUP 	5 0 2	; _ENV "_SP"
+	78	[289]	GETFIELD 	5 5 3	; "Logger"
+	79	[289]	GETFIELD 	5 5 4	; "LogWarn"
+	80	[289]	LOADK    	6 14	; "NpWebApi: push notification bridge is unavailable"
+	81	[289]	CALL     	5 2 1	; 1 in 0 out
+	82	[290]	LOADNIL  	5 0	; 1 out
+	83	[290]	RETURN1  	5
+	84	[293]	GETUPVAL 	5 5	; AllocateOperationId
+	85	[293]	CALL     	5 1 2	; 0 in 1 out
+	86	[294]	GETTABUP 	6 6 15	; BridgeState "PushCallbacks"
+	87	[294]	SETTABLE 	6 5 3
+	88	[295]	GETFIELD 	6 4 13	; "RegisterPushNotification"
+	89	[296]	MOVE     	7 5
+	90	[297]	MOVE     	8 0
+	91	[298]	MOVE     	9 1
+	92	[299]	MOVE     	10 2
+	93	[295]	CALL     	6 5 2	; 4 in 1 out
+	94	[300]	TEST     	6 1
+	95	[300]	JMP      	4	; to 100
+	96	[301]	GETTABUP 	7 6 15	; BridgeState "PushCallbacks"
+	97	[301]	SETTABLE 	7 5 12k	; nil
+	98	[302]	LOADNIL  	7 0	; 1 out
+	99	[302]	RETURN1  	7
+	100	[304]	RETURN1  	5
+	101	[305]	RETURN0  	
+constants (16) for 000002915fbacd40:
+	0	S	"type"
+	1	S	"string"
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"NpWebApi: NpServiceName must be a string, got %s"
+	6	S	"number"
+	7	I	1
+	8	S	"NpWebApi: NpServiceLabel must be -1 or an unsigned int32, got %s"
+	9	S	"tostring"
+	10	S	""
+	11	S	"NpWebApi: FilterParamsJson must be a non-empty string, got %s"
+	12	N	nil
+	13	S	"RegisterPushNotification"
+	14	S	"NpWebApi: push notification bridge is unavailable"
+	15	S	"PushCallbacks"
+locals (7) for 000002915fbacd40:
+	0	NpServiceName	1	102
+	1	NpServiceLabel	1	102
+	2	FilterParamsJson	1	102
+	3	Callback	1	102
+	4	Bridge	72	102
+	5	RegistrationId	86	102
+	6	Submitted	94	102
+upvalues (7) for 000002915fbacd40:
+	0	_ENV	0	0
+	1	MaxUInt32	1	2
+	2	AssertCallback	1	7
+	3	EnsureEventBindings	1	10
+	4	GetNativeBridge	1	9
+	5	AllocateOperationId	1	6
+	6	BridgeState	1	5

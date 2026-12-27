@@ -1,0 +1,2607 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:0,0> (83 instructions at 0000021b8a4c6d90)
+0+ params, 12 slots, 1 upvalue, 11 locals, 36 constants, 35 functions
+	1	[1]	VARARGPREP	0
+	2	[8]	NEWTABLE 	0 0 0	; 0
+	3	[8]	EXTRAARG 	0
+	4	[9]	SETFIELD 	0 0 0	; "__index"
+	5	[11]	GETTABUP 	1 0 1	; _ENV "require"
+	6	[11]	LOADK    	2 2	; "Util/Json/dkjson"
+	7	[11]	CALL     	1 2 2	; 1 in 1 out
+	8	[14]	LOADI    	2 30
+	9	[15]	LOADI    	3 20
+	10	[16]	LOADI    	4 5
+	11	[17]	ADDI     	5 4 1
+	12	[17]	MMBINI   	4 1 6 0	; __add
+	13	[18]	NEWTABLE 	6 1 0	; 0
+	14	[18]	EXTRAARG 	0
+	15	[18]	SETFIELD 	6 3 4k	; "__mode" "v"
+	16	[42]	CLOSURE  	7 0	; 0000021b8a4c8590
+	17	[20]	SETFIELD 	0 5 7	; "New"
+	18	[47]	CLOSURE  	7 1	; 0000021b8a4c8fe0
+	19	[44]	SETFIELD 	0 6 7	; "Init"
+	20	[58]	CLOSURE  	7 2	; 0000021b8a4c90e0
+	21	[49]	SETFIELD 	0 7 7	; "UnInit"
+	22	[67]	CLOSURE  	7 3	; 0000021b8a4c9270
+	23	[60]	SETFIELD 	0 8 7	; "ClearTrackCache"
+	24	[72]	CLOSURE  	7 4	; 0000021b8a4c9410
+	25	[70]	SETFIELD 	0 9 7	; "IsBlocked"
+	26	[97]	CLOSURE  	7 5	; 0000021b8a4c9500
+	27	[75]	SETFIELD 	0 10 7	; "Tick"
+	28	[104]	CLOSURE  	7 6	; 0000021b8a4c9830
+	29	[101]	SETFIELD 	0 11 7	; "StartRefresh"
+	30	[111]	CLOSURE  	7 7	; 0000021b8a4c98c0
+	31	[107]	SETFIELD 	0 12 7	; "StopRefresh"
+	32	[131]	CLOSURE  	7 8	; 0000021b8a4cca70
+	33	[115]	SETFIELD 	0 13 7	; "StartRound"
+	34	[146]	CLOSURE  	7 9	; 0000021b8a4cc830
+	35	[134]	SETFIELD 	0 14 7	; "StopRound"
+	36	[165]	CLOSURE  	7 10	; 0000021b8a4cc8c0
+	37	[149]	SETFIELD 	0 15 7	; "ContinueRound"
+	38	[177]	CLOSURE  	7 11	; 0000021b8a4cd010
+	39	[168]	SETFIELD 	0 16 7	; "RecordDisplayResult"
+	40	[187]	CLOSURE  	7 12	; 0000021b8a4cd2e0
+	41	[180]	SETFIELD 	0 17 7	; "FinishDisplayRound"
+	42	[202]	CLOSURE  	7 13	; 0000021b8a4cce60
+	43	[192]	SETFIELD 	0 18 7	; "BeginLogin"
+	44	[212]	CLOSURE  	7 14	; 0000021b8a4cd640
+	45	[205]	SETFIELD 	0 19 7	; "ContinueLogin"
+	46	[216]	CLOSURE  	7 15	; 0000021b8a4ccd40
+	47	[214]	SETFIELD 	0 20 7	; "IsLoginPending"
+	48	[224]	CLOSURE  	7 16	; 0000021b8a4cc9e0
+	49	[219]	SETFIELD 	0 21 7	; "InvalidateLoginDirRequest"
+	50	[232]	CLOSURE  	7 17	; 0000021b8a4ccb90
+	51	[227]	SETFIELD 	0 22 7	; "FinishLogin"
+	52	[240]	CLOSURE  	7 18	; 0000021b8a4ccdd0
+	53	[237]	SETFIELD 	0 23 7	; "OnConnectionStarted"
+	54	[246]	CLOSURE  	7 19	; 0000021b8a4cd1c0
+	55	[243]	SETFIELD 	0 24 7	; "OnConnectionDown"
+	56	[284]	CLOSURE  	7 20	; 0000021b8a4ccb00
+	57	[253]	SETFIELD 	0 25 7	; "OnResponse"
+	58	[336]	CLOSURE  	7 21	; 0000021b8a4ccef0
+	59	[350]	CLOSURE  	8 22	; 0000021b8a4cccb0
+	60	[361]	CLOSURE  	9 23	; 0000021b8a4cd400
+	61	[353]	SETFIELD 	0 26 9	; "IsRequestCurrent"
+	62	[387]	CLOSURE  	9 24	; 0000021b8a4cd490
+	63	[364]	SETFIELD 	0 27 9	; "CreateRequest"
+	64	[405]	CLOSURE  	9 25	; 0000021b8a4cd520
+	65	[389]	SETFIELD 	0 28 9	; "OnRequestProbed"
+	66	[417]	CLOSURE  	9 26	; 0000021b8a4cd5b0
+	67	[408]	SETFIELD 	0 29 9	; "CacheRequest"
+	68	[439]	CLOSURE  	9 27	; 0000021b8a4cd6d0
+	69	[420]	SETFIELD 	0 30 9	; "ReportCachedRequests"
+	70	[458]	CLOSURE  	9 28	; 0000021b8a4d4080
+	71	[442]	SETFIELD 	0 31 9	; "TickRequestTracks"
+	72	[496]	CLOSURE  	9 29	; 0000021b8a4d4ce0
+	73	[461]	SETFIELD 	0 32 9	; "OnSetDirCfgCallback"
+	74	[505]	CLOSURE  	9 30	; 0000021b8a4d5790
+	75	[512]	CLOSURE  	10 31	; 0000021b8a4d51f0
+	76	[540]	CLOSURE  	11 32	; 0000021b8a4d5160
+	77	[515]	SETFIELD 	0 33 11	; "BuildLogURL"
+	78	[614]	CLOSURE  	11 33	; 0000021b8a4d48f0
+	79	[547]	SETFIELD 	0 34 11	; "Send"
+	80	[620]	CLOSURE  	11 34	; 0000021b8a4d5670
+	81	[617]	SETFIELD 	0 35 11	; "InitConnector"
+	82	[623]	RETURN   	0 2 1	; 1 out
+	83	[623]	RETURN   	11 1 1	; 0 out
+constants (36) for 0000021b8a4c6d90:
+	0	S	"__index"
+	1	S	"require"
+	2	S	"Util/Json/dkjson"
+	3	S	"__mode"
+	4	S	"v"
+	5	S	"New"
+	6	S	"Init"
+	7	S	"UnInit"
+	8	S	"ClearTrackCache"
+	9	S	"IsBlocked"
+	10	S	"Tick"
+	11	S	"StartRefresh"
+	12	S	"StopRefresh"
+	13	S	"StartRound"
+	14	S	"StopRound"
+	15	S	"ContinueRound"
+	16	S	"RecordDisplayResult"
+	17	S	"FinishDisplayRound"
+	18	S	"BeginLogin"
+	19	S	"ContinueLogin"
+	20	S	"IsLoginPending"
+	21	S	"InvalidateLoginDirRequest"
+	22	S	"FinishLogin"
+	23	S	"OnConnectionStarted"
+	24	S	"OnConnectionDown"
+	25	S	"OnResponse"
+	26	S	"IsRequestCurrent"
+	27	S	"CreateRequest"
+	28	S	"OnRequestProbed"
+	29	S	"CacheRequest"
+	30	S	"ReportCachedRequests"
+	31	S	"TickRequestTracks"
+	32	S	"OnSetDirCfgCallback"
+	33	S	"BuildLogURL"
+	34	S	"Send"
+	35	S	"InitConnector"
+locals (11) for 0000021b8a4c6d90:
+	0	ServerDirScheduler	4	84
+	1	json	8	84
+	2	REFRESH_INTERVAL_SECONDS	9	84
+	3	REQUEST_TIMEOUT_SECONDS	10	84
+	4	DIR_PROBE_TIMEOUT_SECONDS	11	84
+	5	DIR_PROBE_WATCHDOG_SECONDS	13	84
+	6	PROBE_WEAK_VALUES	16	84
+	7	FilterRecords	59	84
+	8	BuildServerInfoTrack	60	84
+	9	UrlEncodeDirParam	75	84
+	10	AppendDirParam	76	84
+upvalues (1) for 0000021b8a4c6d90:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:20,42> (27 instructions at 0000021b8a4c8590)
+1 param, 4 slots, 2 upvalues, 2 locals, 18 constants, 0 functions
+	1	[21]	GETTABUP 	1 0 0	; _ENV "setmetatable"
+	2	[21]	NEWTABLE 	2 0 0	; 0
+	3	[21]	EXTRAARG 	0
+	4	[21]	GETUPVAL 	3 1	; ServerDirScheduler
+	5	[21]	CALL     	1 3 2	; 2 in 1 out
+	6	[22]	SETFIELD 	1 1 0	; "owner"
+	7	[24]	SETFIELD 	1 2 3k	; "pending" nil
+	8	[26]	SETFIELD 	1 4 3k	; "loginRequest" nil
+	9	[28]	SETFIELD 	1 5 6k	; "generation" 0
+	10	[29]	NEWTABLE 	2 0 0	; 0
+	11	[29]	EXTRAARG 	0
+	12	[29]	SETFIELD 	1 7 2	; "queue"
+	13	[30]	SETFIELD 	1 8 9k	; "bRoundRunning" false
+	14	[31]	SETFIELD 	1 10 9k	; "bRefreshEnabled" false
+	15	[32]	SETFIELD 	1 11 6k	; "elapsed" 0
+	16	[33]	SETFIELD 	1 12 3k	; "roundResult" nil
+	17	[34]	SETFIELD 	1 13 3k	; "lastRoundResult" nil
+	18	[36]	NEWTABLE 	2 0 0	; 0
+	19	[36]	EXTRAARG 	0
+	20	[36]	SETFIELD 	1 14 2	; "trackRequests"
+	21	[37]	NEWTABLE 	2 0 0	; 0
+	22	[37]	EXTRAARG 	0
+	23	[37]	SETFIELD 	1 15 2	; "cachedTrackRequests"
+	24	[38]	SETFIELD 	1 16 6k	; "trackEpoch" 0
+	25	[40]	SETFIELD 	1 17 9k	; "bBlockedByConnection" false
+	26	[41]	RETURN1  	1
+	27	[42]	RETURN0  	
+constants (18) for 0000021b8a4c8590:
+	0	S	"setmetatable"
+	1	S	"owner"
+	2	S	"pending"
+	3	N	nil
+	4	S	"loginRequest"
+	5	S	"generation"
+	6	I	0
+	7	S	"queue"
+	8	S	"bRoundRunning"
+	9	B	false
+	10	S	"bRefreshEnabled"
+	11	S	"elapsed"
+	12	S	"roundResult"
+	13	S	"lastRoundResult"
+	14	S	"trackRequests"
+	15	S	"cachedTrackRequests"
+	16	S	"trackEpoch"
+	17	S	"bBlockedByConnection"
+locals (2) for 0000021b8a4c8590:
+	0	owner	1	28
+	1	self	6	28
+upvalues (2) for 0000021b8a4c8590:
+	0	_ENV	0	0
+	1	ServerDirScheduler	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:44,47> (12 instructions at 0000021b8a4c8fe0)
+1 param, 5 slots, 1 upvalue, 1 local, 6 constants, 0 functions
+	1	[45]	GETFIELD 	1 0 0	; "trackEpoch"
+	2	[45]	ADDI     	1 1 1
+	3	[45]	MMBINI   	1 1 6 0	; __add
+	4	[45]	SETFIELD 	0 0 1	; "trackEpoch"
+	5	[46]	GETTABUP 	1 0 2	; _ENV "_SP"
+	6	[46]	GETFIELD 	1 1 3	; "NetWork"
+	7	[46]	SELF     	1 1 4k	; "RegisterSetDirCfgCallBackDelegate"
+	8	[46]	MOVE     	3 0
+	9	[46]	GETFIELD 	4 0 5	; "OnSetDirCfgCallback"
+	10	[46]	CALL     	1 4 2	; 3 in 1 out
+	11	[46]	SETFIELD 	0 1 1	; "setDirCfgBindId"
+	12	[47]	RETURN0  	
+constants (6) for 0000021b8a4c8fe0:
+	0	S	"trackEpoch"
+	1	S	"setDirCfgBindId"
+	2	S	"_SP"
+	3	S	"NetWork"
+	4	S	"RegisterSetDirCfgCallBackDelegate"
+	5	S	"OnSetDirCfgCallback"
+locals (1) for 0000021b8a4c8fe0:
+	0	self	1	13
+upvalues (1) for 0000021b8a4c8fe0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:49,58> (19 instructions at 0000021b8a4c90e0)
+1 param, 4 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[50]	GETFIELD 	1 0 0	; "trackEpoch"
+	2	[50]	ADDI     	1 1 1
+	3	[50]	MMBINI   	1 1 6 0	; __add
+	4	[50]	SETFIELD 	0 0 1	; "trackEpoch"
+	5	[51]	SELF     	1 0 1k	; "ClearTrackCache"
+	6	[51]	CALL     	1 2 1	; 1 in 0 out
+	7	[52]	GETFIELD 	1 0 2	; "setDirCfgBindId"
+	8	[52]	EQK      	1 3 1	; nil
+	9	[52]	JMP      	6	; to 16
+	10	[53]	GETTABUP 	1 0 4	; _ENV "_SP"
+	11	[53]	GETFIELD 	1 1 5	; "NetWork"
+	12	[53]	SELF     	1 1 6k	; "UnRegisterSetDirCfgCallBackDelegate"
+	13	[53]	GETFIELD 	3 0 2	; "setDirCfgBindId"
+	14	[53]	CALL     	1 3 1	; 2 in 0 out
+	15	[54]	SETFIELD 	0 2 3k	; "setDirCfgBindId" nil
+	16	[56]	SELF     	1 0 7k	; "StopRefresh"
+	17	[56]	CALL     	1 2 1	; 1 in 0 out
+	18	[57]	SETFIELD 	0 8 3k	; "loginRequest" nil
+	19	[58]	RETURN0  	
+constants (9) for 0000021b8a4c90e0:
+	0	S	"trackEpoch"
+	1	S	"ClearTrackCache"
+	2	S	"setDirCfgBindId"
+	3	N	nil
+	4	S	"_SP"
+	5	S	"NetWork"
+	6	S	"UnRegisterSetDirCfgCallBackDelegate"
+	7	S	"StopRefresh"
+	8	S	"loginRequest"
+locals (1) for 0000021b8a4c90e0:
+	0	self	1	20
+upvalues (1) for 0000021b8a4c90e0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:60,67> (17 instructions at 0000021b8a4c9270)
+1 param, 8 slots, 1 upvalue, 7 locals, 8 constants, 0 functions
+	1	[61]	GETTABUP 	1 0 0	; _ENV "ipairs"
+	2	[61]	GETFIELD 	2 0 1	; "trackRequests"
+	3	[61]	CALL     	1 2 5	; 1 in 4 out
+	4	[61]	TFORPREP 	1 1	; to 6
+	5	[62]	SETFIELD 	6 2 3k	; "trackCancelled" true
+	6	[61]	TFORCALL 	1 2
+	7	[61]	TFORLOOP 	1 3	; to 5
+	8	[63]	CLOSE    	1
+	9	[64]	NEWTABLE 	1 0 0	; 0
+	10	[64]	EXTRAARG 	0
+	11	[64]	SETFIELD 	0 1 1	; "trackRequests"
+	12	[65]	NEWTABLE 	1 0 0	; 0
+	13	[65]	EXTRAARG 	0
+	14	[65]	SETFIELD 	0 4 1	; "cachedTrackRequests"
+	15	[66]	GETFIELD 	1 0 5	; "owner"
+	16	[66]	SETFIELD 	1 6 7k	; "LastDirProbePing" nil
+	17	[67]	RETURN   	1 1 0	; 0 out
+constants (8) for 0000021b8a4c9270:
+	0	S	"ipairs"
+	1	S	"trackRequests"
+	2	S	"trackCancelled"
+	3	B	true
+	4	S	"cachedTrackRequests"
+	5	S	"owner"
+	6	S	"LastDirProbePing"
+	7	N	nil
+locals (7) for 0000021b8a4c9270:
+	0	self	1	18
+	1	(for state)	4	8
+	2	(for state)	4	8
+	3	(for state)	4	8
+	4	(for state)	4	8
+	5	_	5	6
+	6	request	5	6
+upvalues (1) for 0000021b8a4c9270:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:70,72> (14 instructions at 0000021b8a4c9410)
+1 param, 3 slots, 0 upvalues, 1 local, 5 constants, 0 functions
+	1	[71]	GETFIELD 	1 0 0	; "loginRequest"
+	2	[71]	EQK      	1 1 0	; nil
+	3	[71]	JMP      	8	; to 12
+	4	[71]	GETFIELD 	1 0 2	; "bBlockedByConnection"
+	5	[71]	TEST     	1 1
+	6	[71]	JMP      	6	; to 13
+	7	[71]	GETFIELD 	1 0 3	; "owner"
+	8	[71]	SELF     	1 1 4k	; "IsConnectionActive"
+	9	[71]	CALL     	1 2 2	; 1 in 1 out
+	10	[71]	JMP      	2	; to 13
+	11	[71]	LFALSESKIP	1
+	12	[71]	LOADTRUE 	1
+	13	[71]	RETURN1  	1
+	14	[72]	RETURN0  	
+constants (5) for 0000021b8a4c9410:
+	0	S	"loginRequest"
+	1	N	nil
+	2	S	"bBlockedByConnection"
+	3	S	"owner"
+	4	S	"IsConnectionActive"
+locals (1) for 0000021b8a4c9410:
+	0	self	1	15
+upvalues (0) for 0000021b8a4c9410:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:75,97> (56 instructions at 0000021b8a4c9500)
+2 params, 9 slots, 3 upvalues, 3 locals, 19 constants, 0 functions
+	1	[76]	SELF     	2 0 0k	; "TickRequestTracks"
+	2	[76]	MOVE     	4 1
+	3	[76]	CALL     	2 3 1	; 2 in 0 out
+	4	[77]	GETFIELD 	2 0 1	; "pending"
+	5	[78]	EQK      	2 2 1	; nil
+	6	[78]	JMP      	26	; to 33
+	7	[79]	GETFIELD 	3 2 3	; "elapsed"
+	8	[79]	ADD      	3 3 1
+	9	[79]	MMBIN    	3 1 6	; __add
+	10	[79]	SETFIELD 	2 3 3	; "elapsed"
+	11	[80]	GETFIELD 	3 2 3	; "elapsed"
+	12	[80]	GETUPVAL 	4 0	; REQUEST_TIMEOUT_SECONDS
+	13	[80]	LE       	4 3 0
+	14	[80]	JMP      	17	; to 32
+	15	[81]	GETTABUP 	3 1 4	; _ENV "_SP"
+	16	[81]	GETFIELD 	3 3 5	; "Logger"
+	17	[81]	GETFIELD 	3 3 6	; "LogWarn"
+	18	[81]	LOADK    	4 7	; "[LoginProcedure] ServerDirScheduler:Tick Dir request timeout, kind="
+	19	[81]	GETTABUP 	5 1 8	; _ENV "tostring"
+	20	[81]	GETFIELD 	6 2 9	; "kind"
+	21	[81]	CALL     	5 2 2	; 1 in 1 out
+	22	[81]	LOADK    	6 10	; ", region="
+	23	[81]	GETTABUP 	7 1 8	; _ENV "tostring"
+	24	[81]	GETFIELD 	8 2 11	; "region"
+	25	[81]	CALL     	7 2 2	; 1 in 1 out
+	26	[81]	CONCAT   	4 4
+	27	[81]	CALL     	3 2 1	; 1 in 0 out
+	28	[82]	SELF     	3 0 12k	; "OnResponse"
+	29	[82]	LOADNIL  	5 0	; 1 out
+	30	[82]	LOADK    	6 13	; "Dir request timeout"
+	31	[82]	CALL     	3 4 1	; 3 in 0 out
+	32	[84]	RETURN0  	
+	33	[86]	GETFIELD 	3 0 14	; "bRefreshEnabled"
+	34	[86]	TEST     	3 0
+	35	[86]	JMP      	3	; to 39
+	36	[86]	GETFIELD 	3 0 15	; "bRoundRunning"
+	37	[86]	TEST     	3 0
+	38	[86]	JMP      	1	; to 40
+	39	[87]	RETURN0  	
+	40	[89]	SELF     	3 0 16k	; "IsBlocked"
+	41	[89]	CALL     	3 2 2	; 1 in 1 out
+	42	[89]	TEST     	3 0
+	43	[89]	JMP      	2	; to 46
+	44	[90]	SETFIELD 	0 3 17k	; "elapsed" 0
+	45	[91]	RETURN0  	
+	46	[93]	GETFIELD 	3 0 3	; "elapsed"
+	47	[93]	ADD      	3 3 1
+	48	[93]	MMBIN    	3 1 6	; __add
+	49	[93]	SETFIELD 	0 3 3	; "elapsed"
+	50	[94]	GETFIELD 	3 0 3	; "elapsed"
+	51	[94]	GETUPVAL 	4 2	; REFRESH_INTERVAL_SECONDS
+	52	[94]	LE       	4 3 0
+	53	[94]	JMP      	2	; to 56
+	54	[95]	SELF     	3 0 18k	; "StartRound"
+	55	[95]	CALL     	3 2 1	; 1 in 0 out
+	56	[97]	RETURN0  	
+constants (19) for 0000021b8a4c9500:
+	0	S	"TickRequestTracks"
+	1	S	"pending"
+	2	N	nil
+	3	S	"elapsed"
+	4	S	"_SP"
+	5	S	"Logger"
+	6	S	"LogWarn"
+	7	S	"[LoginProcedure] ServerDirScheduler:Tick Dir request timeout, kind="
+	8	S	"tostring"
+	9	S	"kind"
+	10	S	", region="
+	11	S	"region"
+	12	S	"OnResponse"
+	13	S	"Dir request timeout"
+	14	S	"bRefreshEnabled"
+	15	S	"bRoundRunning"
+	16	S	"IsBlocked"
+	17	I	0
+	18	S	"StartRound"
+locals (3) for 0000021b8a4c9500:
+	0	self	1	57
+	1	delta	1	57
+	2	pending	5	57
+upvalues (3) for 0000021b8a4c9500:
+	0	REQUEST_TIMEOUT_SECONDS	1	3
+	1	_ENV	0	0
+	2	REFRESH_INTERVAL_SECONDS	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:101,104> (5 instructions at 0000021b8a4c9830)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[102]	SETFIELD 	0 0 1k	; "bRefreshEnabled" true
+	2	[103]	SELF     	1 0 2k	; "StartRound"
+	3	[103]	TAILCALL 	1 2 0	; 1 in
+	4	[103]	RETURN   	1 0 0	; all out
+	5	[104]	RETURN0  	
+constants (3) for 0000021b8a4c9830:
+	0	S	"bRefreshEnabled"
+	1	B	true
+	2	S	"StartRound"
+locals (1) for 0000021b8a4c9830:
+	0	self	1	6
+upvalues (0) for 0000021b8a4c9830:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:107,111> (6 instructions at 0000021b8a4c98c0)
+1 param, 3 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[108]	SETFIELD 	0 0 1k	; "bRefreshEnabled" false
+	2	[109]	SELF     	1 0 2k	; "StopRound"
+	3	[109]	CALL     	1 2 1	; 1 in 0 out
+	4	[110]	SELF     	1 0 3k	; "InvalidateLoginDirRequest"
+	5	[110]	CALL     	1 2 1	; 1 in 0 out
+	6	[111]	RETURN0  	
+constants (4) for 0000021b8a4c98c0:
+	0	S	"bRefreshEnabled"
+	1	B	false
+	2	S	"StopRound"
+	3	S	"InvalidateLoginDirRequest"
+locals (1) for 0000021b8a4c98c0:
+	0	self	1	7
+upvalues (0) for 0000021b8a4c98c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:115,131> (61 instructions at 0000021b8a4cca70)
+1 param, 7 slots, 1 upvalue, 2 locals, 26 constants, 0 functions
+	1	[116]	GETFIELD 	1 0 0	; "bRefreshEnabled"
+	2	[116]	TEST     	1 0
+	3	[116]	JMP      	7	; to 11
+	4	[116]	GETFIELD 	1 0 1	; "bRoundRunning"
+	5	[116]	TEST     	1 1
+	6	[116]	JMP      	4	; to 11
+	7	[116]	SELF     	1 0 2k	; "IsBlocked"
+	8	[116]	CALL     	1 2 2	; 1 in 1 out
+	9	[116]	TEST     	1 0
+	10	[116]	JMP      	2	; to 13
+	11	[117]	LOADFALSE	1
+	12	[117]	RETURN1  	1
+	13	[119]	GETFIELD 	1 0 3	; "owner"
+	14	[119]	SELF     	1 1 4k	; "GetDisplayRegionOrder"
+	15	[119]	CALL     	1 2 2	; 1 in 1 out
+	16	[120]	GETTABUP 	2 0 5	; _ENV "_SP"
+	17	[120]	GETFIELD 	2 2 6	; "Logger"
+	18	[120]	GETFIELD 	2 2 7	; "Log"
+	19	[120]	LOADK    	3 8	; "[LoginProcedure] ServerDirScheduler:StartRound regions="
+	20	[120]	GETTABUP 	4 0 9	; _ENV "table"
+	21	[120]	GETFIELD 	4 4 10	; "concat"
+	22	[120]	MOVE     	5 1
+	23	[120]	LOADK    	6 11	; ","
+	24	[120]	CALL     	4 3 2	; 2 in 1 out
+	25	[120]	CONCAT   	3 2
+	26	[120]	CALL     	2 2 1	; 1 in 0 out
+	27	[121]	LEN      	2 1
+	28	[121]	EQI      	2 0 0
+	29	[121]	JMP      	2	; to 32
+	30	[122]	LOADFALSE	2
+	31	[122]	RETURN1  	2
+	32	[124]	GETFIELD 	2 0 12	; "generation"
+	33	[124]	ADDI     	2 2 1
+	34	[124]	MMBINI   	2 1 6 0	; __add
+	35	[124]	SETFIELD 	0 12 2	; "generation"
+	36	[125]	SETFIELD 	0 13 1	; "queue"
+	37	[126]	NEWTABLE 	2 4 0	; 0
+	38	[126]	EXTRAARG 	0
+	39	[126]	GETFIELD 	3 0 12	; "generation"
+	40	[126]	SETFIELD 	2 12 3	; "generation"
+	41	[126]	LEN      	3 1
+	42	[126]	SETFIELD 	2 15 3	; "total"
+	43	[126]	SETFIELD 	2 16 17k	; "succeeded" 0
+	44	[126]	SETFIELD 	2 18 17k	; "failed" 0
+	45	[127]	NEWTABLE 	3 0 0	; 0
+	46	[127]	EXTRAARG 	0
+	47	[127]	SETFIELD 	2 19 3	; "regions"
+	48	[127]	GETTABUP 	3 0 5	; _ENV "_SP"
+	49	[127]	GETFIELD 	3 3 21	; "VersionUpdateManager"
+	50	[127]	SELF     	3 3 22k	; "GetServerSelectionData"
+	51	[127]	CALL     	3 2 2	; 1 in 1 out
+	52	[127]	SELF     	3 3 23k	; "GetAccountToken"
+	53	[127]	CALL     	3 2 2	; 1 in 1 out
+	54	[127]	SETFIELD 	2 20 3	; "accountToken"
+	55	[127]	SETFIELD 	0 14 2	; "roundResult"
+	56	[128]	SETFIELD 	0 1 24k	; "bRoundRunning" true
+	57	[129]	SELF     	2 0 25k	; "ContinueRound"
+	58	[129]	CALL     	2 2 1	; 1 in 0 out
+	59	[130]	LOADTRUE 	2
+	60	[130]	RETURN1  	2
+	61	[131]	RETURN0  	
+constants (26) for 0000021b8a4cca70:
+	0	S	"bRefreshEnabled"
+	1	S	"bRoundRunning"
+	2	S	"IsBlocked"
+	3	S	"owner"
+	4	S	"GetDisplayRegionOrder"
+	5	S	"_SP"
+	6	S	"Logger"
+	7	S	"Log"
+	8	S	"[LoginProcedure] ServerDirScheduler:StartRound regions="
+	9	S	"table"
+	10	S	"concat"
+	11	S	","
+	12	S	"generation"
+	13	S	"queue"
+	14	S	"roundResult"
+	15	S	"total"
+	16	S	"succeeded"
+	17	I	0
+	18	S	"failed"
+	19	S	"regions"
+	20	S	"accountToken"
+	21	S	"VersionUpdateManager"
+	22	S	"GetServerSelectionData"
+	23	S	"GetAccountToken"
+	24	B	true
+	25	S	"ContinueRound"
+locals (2) for 0000021b8a4cca70:
+	0	self	1	62
+	1	queue	16	62
+upvalues (1) for 0000021b8a4cca70:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:134,146> (23 instructions at 0000021b8a4cc830)
+1 param, 2 slots, 0 upvalues, 1 local, 13 constants, 0 functions
+	1	[135]	GETFIELD 	1 0 0	; "bRoundRunning"
+	2	[135]	TEST     	1 0
+	3	[135]	JMP      	4	; to 8
+	4	[136]	GETFIELD 	1 0 1	; "generation"
+	5	[136]	ADDI     	1 1 1
+	6	[136]	MMBINI   	1 1 6 0	; __add
+	7	[136]	SETFIELD 	0 1 1	; "generation"
+	8	[138]	SETFIELD 	0 0 2k	; "bRoundRunning" false
+	9	[139]	NEWTABLE 	1 0 0	; 0
+	10	[139]	EXTRAARG 	0
+	11	[139]	SETFIELD 	0 3 1	; "queue"
+	12	[140]	SETFIELD 	0 4 5k	; "roundResult" nil
+	13	[141]	SETFIELD 	0 6 7k	; "elapsed" 0
+	14	[142]	GETFIELD 	1 0 8	; "pending"
+	15	[142]	EQK      	1 5 1	; nil
+	16	[142]	JMP      	6	; to 23
+	17	[142]	GETFIELD 	1 0 8	; "pending"
+	18	[142]	GETFIELD 	1 1 9	; "kind"
+	19	[142]	EQK      	1 10 0	; "display"
+	20	[142]	JMP      	2	; to 23
+	21	[144]	GETFIELD 	1 0 8	; "pending"
+	22	[144]	SETFIELD 	1 11 12k	; "cancelled" true
+	23	[146]	RETURN0  	
+constants (13) for 0000021b8a4cc830:
+	0	S	"bRoundRunning"
+	1	S	"generation"
+	2	B	false
+	3	S	"queue"
+	4	S	"roundResult"
+	5	N	nil
+	6	S	"elapsed"
+	7	I	0
+	8	S	"pending"
+	9	S	"kind"
+	10	S	"display"
+	11	S	"cancelled"
+	12	B	true
+locals (1) for 0000021b8a4cc830:
+	0	self	1	24
+upvalues (0) for 0000021b8a4cc830:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:149,165> (42 instructions at 0000021b8a4cc8c0)
+1 param, 6 slots, 1 upvalue, 2 locals, 14 constants, 0 functions
+	1	[150]	GETFIELD 	1 0 0	; "bRoundRunning"
+	2	[150]	TEST     	1 0
+	3	[150]	JMP      	38	; to 42
+	4	[150]	GETFIELD 	1 0 1	; "pending"
+	5	[150]	EQK      	1 2 0	; nil
+	6	[150]	JMP      	35	; to 42
+	7	[151]	SELF     	1 0 3k	; "IsBlocked"
+	8	[151]	CALL     	1 2 2	; 1 in 1 out
+	9	[151]	TEST     	1 0
+	10	[151]	JMP      	3	; to 14
+	11	[152]	SELF     	1 0 4k	; "StopRound"
+	12	[152]	CALL     	1 2 1	; 1 in 0 out
+	13	[153]	RETURN0  	
+	14	[155]	GETFIELD 	1 0 5	; "queue"
+	15	[155]	LEN      	1 1
+	16	[155]	EQI      	1 0 0
+	17	[155]	JMP      	3	; to 21
+	18	[156]	SELF     	1 0 6k	; "FinishDisplayRound"
+	19	[156]	CALL     	1 2 1	; 1 in 0 out
+	20	[157]	RETURN0  	
+	21	[159]	GETTABUP 	1 0 7	; _ENV "table"
+	22	[159]	GETFIELD 	1 1 8	; "remove"
+	23	[159]	GETFIELD 	2 0 5	; "queue"
+	24	[159]	LOADI    	3 1
+	25	[159]	CALL     	1 3 2	; 2 in 1 out
+	26	[160]	SELF     	2 0 9k	; "Send"
+	27	[160]	MOVE     	4 1
+	28	[160]	LOADK    	5 10	; "display"
+	29	[160]	CALL     	2 4 2	; 3 in 1 out
+	30	[160]	TEST     	2 1
+	31	[160]	JMP      	-31	; to 1
+	32	[161]	SELF     	2 0 11k	; "RecordDisplayResult"
+	33	[161]	MOVE     	4 1
+	34	[161]	LOADNIL  	5 0	; 1 out
+	35	[161]	CALL     	2 4 1	; 3 in 0 out
+	36	[162]	GETFIELD 	2 0 12	; "owner"
+	37	[162]	SELF     	2 2 13k	; "OnDisplayRegionReceived"
+	38	[162]	MOVE     	4 1
+	39	[162]	LOADNIL  	5 0	; 1 out
+	40	[162]	CALL     	2 4 1	; 3 in 0 out
+	41	[163]	JMP      	-41	; to 1
+	42	[165]	RETURN0  	
+constants (14) for 0000021b8a4cc8c0:
+	0	S	"bRoundRunning"
+	1	S	"pending"
+	2	N	nil
+	3	S	"IsBlocked"
+	4	S	"StopRound"
+	5	S	"queue"
+	6	S	"FinishDisplayRound"
+	7	S	"table"
+	8	S	"remove"
+	9	S	"Send"
+	10	S	"display"
+	11	S	"RecordDisplayResult"
+	12	S	"owner"
+	13	S	"OnDisplayRegionReceived"
+locals (2) for 0000021b8a4cc8c0:
+	0	self	1	43
+	1	region	26	41
+upvalues (1) for 0000021b8a4cc8c0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:168,177> (34 instructions at 0000021b8a4cd010)
+3 params, 7 slots, 1 upvalue, 6 locals, 8 constants, 0 functions
+	1	[169]	GETFIELD 	3 0 0	; "roundResult"
+	2	[170]	EQK      	3 1 1	; nil
+	3	[170]	JMP      	4	; to 8
+	4	[170]	GETFIELD 	4 3 2	; "regions"
+	5	[170]	GETTABLE 	4 4 1
+	6	[170]	EQK      	4 1 1	; nil
+	7	[170]	JMP      	1	; to 9
+	8	[171]	RETURN0  	
+	9	[173]	GETTABUP 	4 0 3	; _ENV "type"
+	10	[173]	MOVE     	5 2
+	11	[173]	CALL     	4 2 2	; 1 in 1 out
+	12	[173]	EQK      	4 4 1	; "table"
+	13	[173]	JMP      	1	; to 15
+	14	[173]	LFALSESKIP	4
+	15	[173]	LOADTRUE 	4
+	16	[174]	GETFIELD 	5 3 2	; "regions"
+	17	[174]	TEST     	4 0
+	18	[174]	JMP      	3	; to 22
+	19	[174]	LOADK    	6 5	; "success"
+	20	[174]	TEST     	6 1
+	21	[174]	JMP      	1	; to 23
+	22	[174]	LOADK    	6 6	; "failed"
+	23	[174]	SETTABLE 	5 1 6
+	24	[175]	TEST     	4 0
+	25	[175]	JMP      	3	; to 29
+	26	[175]	LOADK    	5 7	; "succeeded"
+	27	[175]	TEST     	5 1
+	28	[175]	JMP      	1	; to 30
+	29	[175]	LOADK    	5 6	; "failed"
+	30	[176]	GETTABLE 	6 3 5
+	31	[176]	ADDI     	6 6 1
+	32	[176]	MMBINI   	6 1 6 0	; __add
+	33	[176]	SETTABLE 	3 5 6
+	34	[177]	RETURN0  	
+constants (8) for 0000021b8a4cd010:
+	0	S	"roundResult"
+	1	N	nil
+	2	S	"regions"
+	3	S	"type"
+	4	S	"table"
+	5	S	"success"
+	6	S	"failed"
+	7	S	"succeeded"
+locals (6) for 0000021b8a4cd010:
+	0	self	1	35
+	1	region	1	35
+	2	records	1	35
+	3	result	2	35
+	4	success	16	35
+	5	key	30	35
+upvalues (1) for 0000021b8a4cd010:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:180,187> (11 instructions at 0000021b8a4cd2e0)
+1 param, 5 slots, 0 upvalues, 2 locals, 6 constants, 0 functions
+	1	[181]	GETFIELD 	1 0 0	; "roundResult"
+	2	[182]	SELF     	2 0 1k	; "StopRound"
+	3	[182]	CALL     	2 2 1	; 1 in 0 out
+	4	[183]	SETFIELD 	0 2 1	; "lastRoundResult"
+	5	[184]	EQK      	1 3 1	; nil
+	6	[184]	JMP      	4	; to 11
+	7	[185]	GETFIELD 	2 0 4	; "owner"
+	8	[185]	SELF     	2 2 5k	; "OnDisplayRoundFinished"
+	9	[185]	MOVE     	4 1
+	10	[185]	CALL     	2 3 1	; 2 in 0 out
+	11	[187]	RETURN0  	
+constants (6) for 0000021b8a4cd2e0:
+	0	S	"roundResult"
+	1	S	"StopRound"
+	2	S	"lastRoundResult"
+	3	N	nil
+	4	S	"owner"
+	5	S	"OnDisplayRoundFinished"
+locals (2) for 0000021b8a4cd2e0:
+	0	self	1	12
+	1	result	2	12
+upvalues (0) for 0000021b8a4cd2e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:192,202> (22 instructions at 0000021b8a4cce60)
+4 params, 7 slots, 0 upvalues, 4 locals, 8 constants, 0 functions
+	1	[193]	GETFIELD 	4 0 0	; "loginRequest"
+	2	[193]	EQK      	4 1 1	; nil
+	3	[193]	JMP      	3	; to 7
+	4	[194]	GETFIELD 	4 0 0	; "loginRequest"
+	5	[194]	SETFIELD 	4 2 2	; "bWithConnect"
+	6	[195]	RETURN0  	
+	7	[197]	SETFIELD 	0 3 4k	; "bBlockedByConnection" false
+	8	[198]	SELF     	4 0 5k	; "StopRound"
+	9	[198]	CALL     	4 2 1	; 1 in 0 out
+	10	[199]	TESTSET  	4 3 1
+	11	[199]	JMP      	2	; to 14
+	12	[199]	NEWTABLE 	4 0 0	; 0
+	13	[199]	EXTRAARG 	0
+	14	[199]	SETFIELD 	0 0 4	; "loginRequest"
+	15	[200]	GETFIELD 	4 0 0	; "loginRequest"
+	16	[200]	GETFIELD 	5 0 0	; "loginRequest"
+	17	[200]	MOVE     	6 2
+	18	[200]	SETFIELD 	5 6 1	; "region"
+	19	[200]	SETFIELD 	4 2 6	; "bWithConnect"
+	20	[201]	SELF     	4 0 7k	; "ContinueLogin"
+	21	[201]	CALL     	4 2 1	; 1 in 0 out
+	22	[202]	RETURN0  	
+constants (8) for 0000021b8a4cce60:
+	0	S	"loginRequest"
+	1	N	nil
+	2	S	"bWithConnect"
+	3	S	"bBlockedByConnection"
+	4	B	false
+	5	S	"StopRound"
+	6	S	"region"
+	7	S	"ContinueLogin"
+locals (4) for 0000021b8a4cce60:
+	0	self	1	23
+	1	region	1	23
+	2	bWithConnect	1	23
+	3	target	1	23
+upvalues (0) for 0000021b8a4cce60:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:205,212> (19 instructions at 0000021b8a4cd640)
+1 param, 6 slots, 0 upvalues, 2 locals, 7 constants, 0 functions
+	1	[206]	GETFIELD 	1 0 0	; "loginRequest"
+	2	[206]	EQK      	1 1 1	; nil
+	3	[206]	JMP      	15	; to 19
+	4	[206]	GETFIELD 	1 0 2	; "pending"
+	5	[206]	EQK      	1 1 0	; nil
+	6	[206]	JMP      	12	; to 19
+	7	[207]	GETFIELD 	1 0 0	; "loginRequest"
+	8	[207]	GETFIELD 	1 1 3	; "region"
+	9	[208]	SELF     	2 0 4k	; "Send"
+	10	[208]	MOVE     	4 1
+	11	[208]	LOADK    	5 5	; "login"
+	12	[208]	CALL     	2 4 2	; 3 in 1 out
+	13	[208]	TEST     	2 1
+	14	[208]	JMP      	4	; to 19
+	15	[209]	SELF     	2 0 6k	; "FinishLogin"
+	16	[209]	MOVE     	4 1
+	17	[209]	LOADNIL  	5 0	; 1 out
+	18	[209]	CALL     	2 4 1	; 3 in 0 out
+	19	[212]	RETURN0  	
+constants (7) for 0000021b8a4cd640:
+	0	S	"loginRequest"
+	1	N	nil
+	2	S	"pending"
+	3	S	"region"
+	4	S	"Send"
+	5	S	"login"
+	6	S	"FinishLogin"
+locals (2) for 0000021b8a4cd640:
+	0	self	1	20
+	1	region	9	19
+upvalues (0) for 0000021b8a4cd640:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:214,216> (7 instructions at 0000021b8a4ccd40)
+1 param, 2 slots, 0 upvalues, 1 local, 2 constants, 0 functions
+	1	[215]	GETFIELD 	1 0 0	; "loginRequest"
+	2	[215]	EQK      	1 1 0	; nil
+	3	[215]	JMP      	1	; to 5
+	4	[215]	LFALSESKIP	1
+	5	[215]	LOADTRUE 	1
+	6	[215]	RETURN1  	1
+	7	[216]	RETURN0  	
+constants (2) for 0000021b8a4ccd40:
+	0	S	"loginRequest"
+	1	N	nil
+locals (1) for 0000021b8a4ccd40:
+	0	self	1	8
+upvalues (0) for 0000021b8a4ccd40:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:219,224> (11 instructions at 0000021b8a4cc9e0)
+1 param, 2 slots, 0 upvalues, 1 local, 7 constants, 0 functions
+	1	[220]	SETFIELD 	0 0 1k	; "loginRequest" nil
+	2	[221]	GETFIELD 	1 0 2	; "pending"
+	3	[221]	EQK      	1 1 1	; nil
+	4	[221]	JMP      	6	; to 11
+	5	[221]	GETFIELD 	1 0 2	; "pending"
+	6	[221]	GETFIELD 	1 1 3	; "kind"
+	7	[221]	EQK      	1 4 0	; "login"
+	8	[221]	JMP      	2	; to 11
+	9	[222]	GETFIELD 	1 0 2	; "pending"
+	10	[222]	SETFIELD 	1 5 6k	; "cancelled" true
+	11	[224]	RETURN0  	
+constants (7) for 0000021b8a4cc9e0:
+	0	S	"loginRequest"
+	1	N	nil
+	2	S	"pending"
+	3	S	"kind"
+	4	S	"login"
+	5	S	"cancelled"
+	6	B	true
+locals (1) for 0000021b8a4cc9e0:
+	0	self	1	12
+upvalues (0) for 0000021b8a4cc9e0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:227,232> (12 instructions at 0000021b8a4ccb90)
+5 params, 13 slots, 0 upvalues, 6 locals, 6 constants, 0 functions
+	1	[228]	GETFIELD 	5 0 0	; "loginRequest"
+	2	[229]	SETFIELD 	0 0 1k	; "loginRequest" nil
+	3	[230]	SETFIELD 	0 2 3k	; "elapsed" 0
+	4	[231]	GETFIELD 	6 0 4	; "owner"
+	5	[231]	SELF     	6 6 5k	; "OnLoginDirReceived"
+	6	[231]	MOVE     	8 1
+	7	[231]	MOVE     	9 2
+	8	[231]	MOVE     	10 5
+	9	[231]	MOVE     	11 3
+	10	[231]	MOVE     	12 4
+	11	[231]	CALL     	6 7 1	; 6 in 0 out
+	12	[232]	RETURN0  	
+constants (6) for 0000021b8a4ccb90:
+	0	S	"loginRequest"
+	1	N	nil
+	2	S	"elapsed"
+	3	I	0
+	4	S	"owner"
+	5	S	"OnLoginDirReceived"
+locals (6) for 0000021b8a4ccb90:
+	0	self	1	13
+	1	region	1	13
+	2	records	1	13
+	3	rawRecords	1	13
+	4	errorCode	1	13
+	5	request	2	13
+upvalues (0) for 0000021b8a4ccb90:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:237,240> (4 instructions at 0000021b8a4ccdd0)
+1 param, 3 slots, 0 upvalues, 1 local, 3 constants, 0 functions
+	1	[238]	SETFIELD 	0 0 1k	; "bBlockedByConnection" true
+	2	[239]	SELF     	1 0 2k	; "StopRound"
+	3	[239]	CALL     	1 2 1	; 1 in 0 out
+	4	[240]	RETURN0  	
+constants (3) for 0000021b8a4ccdd0:
+	0	S	"bBlockedByConnection"
+	1	B	true
+	2	S	"StopRound"
+locals (1) for 0000021b8a4ccdd0:
+	0	self	1	5
+upvalues (0) for 0000021b8a4ccdd0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:243,246> (3 instructions at 0000021b8a4cd1c0)
+1 param, 2 slots, 0 upvalues, 1 local, 4 constants, 0 functions
+	1	[244]	SETFIELD 	0 0 1k	; "bBlockedByConnection" false
+	2	[245]	SETFIELD 	0 2 3k	; "elapsed" 0
+	3	[246]	RETURN0  	
+constants (4) for 0000021b8a4cd1c0:
+	0	S	"bBlockedByConnection"
+	1	B	false
+	2	S	"elapsed"
+	3	I	0
+locals (1) for 0000021b8a4cd1c0:
+	0	self	1	4
+upvalues (0) for 0000021b8a4cd1c0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:253,284> (96 instructions at 0000021b8a4ccb00)
+5 params, 13 slots, 1 upvalue, 7 locals, 33 constants, 0 functions
+	1	[254]	GETFIELD 	5 0 0	; "pending"
+	2	[255]	EQK      	5 1 0	; nil
+	3	[255]	JMP      	6	; to 10
+	4	[256]	GETTABUP 	6 0 2	; _ENV "_SP"
+	5	[256]	GETFIELD 	6 6 3	; "Logger"
+	6	[256]	GETFIELD 	6 6 4	; "LogWarn"
+	7	[256]	LOADK    	7 5	; "[LoginProcedure] discard Dir response without pending request"
+	8	[256]	CALL     	6 2 1	; 1 in 0 out
+	9	[257]	RETURN0  	
+	10	[259]	SETFIELD 	0 0 1k	; "pending" nil
+	11	[260]	SELF     	6 0 6k	; "IsRequestCurrent"
+	12	[260]	MOVE     	8 5
+	13	[260]	CALL     	6 3 2	; 2 in 1 out
+	14	[261]	TEST     	6 0
+	15	[261]	JMP      	12	; to 28
+	16	[262]	SETFIELD 	5 7 8k	; "dirFinished" true
+	17	[263]	SETFIELD 	5 9 1	; "records"
+	18	[264]	TESTSET  	7 2 1
+	19	[264]	JMP      	1	; to 21
+	20	[264]	LOADK    	7 11	; "Dir request failed"
+	21	[264]	SETFIELD 	5 10 7	; "trackMessage"
+	22	[265]	GETFIELD 	7 0 13	; "owner"
+	23	[265]	GETFIELD 	7 7 14	; "RecommendWorldId"
+	24	[265]	SETFIELD 	5 12 7	; "recommendId"
+	25	[266]	SELF     	7 0 15k	; "CacheRequest"
+	26	[266]	MOVE     	9 5
+	27	[266]	CALL     	7 3 1	; 2 in 0 out
+	28	[268]	TEST     	6 1
+	29	[268]	JMP      	26	; to 56
+	30	[269]	GETTABUP 	7 0 2	; _ENV "_SP"
+	31	[269]	GETFIELD 	7 7 3	; "Logger"
+	32	[269]	GETFIELD 	7 7 4	; "LogWarn"
+	33	[269]	LOADK    	8 16	; "[LoginProcedure] discard cancelled/expired Dir response, region="
+	34	[269]	GETTABUP 	9 0 17	; _ENV "tostring"
+	35	[269]	GETFIELD 	10 5 18	; "region"
+	36	[269]	CALL     	9 2 2	; 1 in 1 out
+	37	[269]	CONCAT   	8 2
+	38	[269]	CALL     	7 2 1	; 1 in 0 out
+	39	[271]	GETFIELD 	7 5 19	; "kind"
+	40	[271]	EQK      	7 20 0	; "login"
+	41	[271]	JMP      	50	; to 92
+	42	[271]	GETFIELD 	7 5 21	; "loginRequest"
+	43	[271]	EQK      	7 1 1	; nil
+	44	[271]	JMP      	47	; to 92
+	45	[271]	GETFIELD 	7 5 21	; "loginRequest"
+	46	[271]	GETFIELD 	8 0 21	; "loginRequest"
+	47	[271]	EQ       	7 8 0
+	48	[271]	JMP      	43	; to 92
+	49	[272]	GETFIELD 	7 0 13	; "owner"
+	50	[272]	SELF     	7 7 22k	; "AbortSelectFailure"
+	51	[272]	GETFIELD 	9 0 13	; "owner"
+	52	[272]	GETFIELD 	9 9 23	; "SelectFailure"
+	53	[272]	GETFIELD 	9 9 24	; "TargetLookupFailed"
+	54	[272]	CALL     	7 3 1	; 2 in 0 out
+	55	[273]	JMP      	36	; to 92
+	56	[274]	GETFIELD 	7 5 19	; "kind"
+	57	[274]	EQK      	7 20 0	; "login"
+	58	[274]	JMP      	7	; to 66
+	59	[275]	SELF     	7 0 25k	; "FinishLogin"
+	60	[275]	GETFIELD 	9 5 18	; "region"
+	61	[275]	MOVE     	10 1
+	62	[275]	MOVE     	11 3
+	63	[275]	MOVE     	12 4
+	64	[275]	CALL     	7 6 1	; 5 in 0 out
+	65	[275]	JMP      	26	; to 92
+	66	[276]	GETFIELD 	7 0 26	; "bRoundRunning"
+	67	[276]	TEST     	7 0
+	68	[276]	JMP      	14	; to 83
+	69	[276]	GETFIELD 	7 5 27	; "generation"
+	70	[276]	GETFIELD 	8 0 27	; "generation"
+	71	[276]	EQ       	7 8 0
+	72	[276]	JMP      	10	; to 83
+	73	[277]	SELF     	7 0 28k	; "RecordDisplayResult"
+	74	[277]	GETFIELD 	9 5 18	; "region"
+	75	[277]	MOVE     	10 1
+	76	[277]	CALL     	7 4 1	; 3 in 0 out
+	77	[278]	GETFIELD 	7 0 13	; "owner"
+	78	[278]	SELF     	7 7 29k	; "OnDisplayRegionReceived"
+	79	[278]	GETFIELD 	9 5 18	; "region"
+	80	[278]	MOVE     	10 1
+	81	[278]	CALL     	7 4 1	; 3 in 0 out
+	82	[278]	JMP      	9	; to 92
+	83	[280]	GETTABUP 	7 0 2	; _ENV "_SP"
+	84	[280]	GETFIELD 	7 7 3	; "Logger"
+	85	[280]	GETFIELD 	7 7 4	; "LogWarn"
+	86	[280]	LOADK    	8 30	; "[LoginProcedure] discard Dir callback for old round, region="
+	87	[280]	GETTABUP 	9 0 17	; _ENV "tostring"
+	88	[280]	GETFIELD 	10 5 18	; "region"
+	89	[280]	CALL     	9 2 2	; 1 in 1 out
+	90	[280]	CONCAT   	8 2
+	91	[280]	CALL     	7 2 1	; 1 in 0 out
+	92	[282]	SELF     	7 0 31k	; "ContinueLogin"
+	93	[282]	CALL     	7 2 1	; 1 in 0 out
+	94	[283]	SELF     	7 0 32k	; "ContinueRound"
+	95	[283]	CALL     	7 2 1	; 1 in 0 out
+	96	[284]	RETURN0  	
+constants (33) for 0000021b8a4ccb00:
+	0	S	"pending"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[LoginProcedure] discard Dir response without pending request"
+	6	S	"IsRequestCurrent"
+	7	S	"dirFinished"
+	8	B	true
+	9	S	"records"
+	10	S	"trackMessage"
+	11	S	"Dir request failed"
+	12	S	"recommendId"
+	13	S	"owner"
+	14	S	"RecommendWorldId"
+	15	S	"CacheRequest"
+	16	S	"[LoginProcedure] discard cancelled/expired Dir response, region="
+	17	S	"tostring"
+	18	S	"region"
+	19	S	"kind"
+	20	S	"login"
+	21	S	"loginRequest"
+	22	S	"AbortSelectFailure"
+	23	S	"SelectFailure"
+	24	S	"TargetLookupFailed"
+	25	S	"FinishLogin"
+	26	S	"bRoundRunning"
+	27	S	"generation"
+	28	S	"RecordDisplayResult"
+	29	S	"OnDisplayRegionReceived"
+	30	S	"[LoginProcedure] discard Dir callback for old round, region="
+	31	S	"ContinueLogin"
+	32	S	"ContinueRound"
+locals (7) for 0000021b8a4ccb00:
+	0	self	1	97
+	1	records	1	97
+	2	trackMessage	1	97
+	3	rawRecords	1	97
+	4	errorCode	1	97
+	5	pending	2	97
+	6	current	14	97
+upvalues (1) for 0000021b8a4ccb00:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:287,336> (149 instructions at 0000021b8a4ccef0)
+1 param, 23 slots, 1 upvalue, 33 locals, 22 constants, 1 function
+	1	[288]	NEWTABLE 	1 0 0	; 0
+	2	[288]	EXTRAARG 	0
+	3	[289]	GETTABUP 	2 0 0	; _ENV "_SP"
+	4	[289]	GETFIELD 	2 2 1	; "CPPUtil"
+	5	[289]	GETFIELD 	2 2 2	; "GetPackageType"
+	6	[289]	CALL     	2 1 2	; 0 in 1 out
+	7	[290]	GETTABUP 	3 0 0	; _ENV "_SP"
+	8	[290]	GETFIELD 	3 3 3	; "SPUtil"
+	9	[290]	GETFIELD 	3 3 4	; "split"
+	10	[290]	GETTABUP 	4 0 0	; _ENV "_SP"
+	11	[290]	GETFIELD 	4 4 1	; "CPPUtil"
+	12	[290]	GETFIELD 	4 4 5	; "GetLastestVersion"
+	13	[290]	CALL     	4 1 2	; 0 in 1 out
+	14	[290]	LOADK    	5 6	; "."
+	15	[290]	LOADTRUE 	6
+	16	[290]	CALL     	3 4 2	; 3 in 1 out
+	17	[292]	GETTABUP 	4 0 7	; _ENV "pairs"
+	18	[292]	TESTSET  	5 0 1
+	19	[292]	JMP      	2	; to 22
+	20	[292]	NEWTABLE 	5 0 0	; 0
+	21	[292]	EXTRAARG 	0
+	22	[292]	CALL     	4 2 5	; 1 in 4 out
+	23	[292]	TFORPREP 	4 106	; to 130
+	24	[293]	GETFIELD 	10 9 8	; "branch"
+	25	[293]	EQK      	10 9 1	; nil
+	26	[293]	JMP      	12	; to 39
+	27	[293]	GETFIELD 	10 9 8	; "branch"
+	28	[293]	EQK      	10 10 1	; ""
+	29	[293]	JMP      	9	; to 39
+	30	[293]	GETTABUP 	10 0 0	; _ENV "_SP"
+	31	[293]	GETFIELD 	10 10 3	; "SPUtil"
+	32	[293]	GETFIELD 	10 10 4	; "split"
+	33	[293]	GETFIELD 	11 9 8	; "branch"
+	34	[293]	LOADK    	12 6	; "."
+	35	[293]	LOADTRUE 	13
+	36	[293]	CALL     	10 4 2	; 3 in 1 out
+	37	[293]	TEST     	10 1
+	38	[293]	JMP      	2	; to 41
+	39	[293]	NEWTABLE 	10 0 0	; 0
+	40	[293]	EXTRAARG 	0
+	41	[294]	LEN      	11 10
+	42	[294]	LTI      	11 1 0
+	43	[294]	JMP      	7	; to 51
+	44	[295]	GETTABUP 	11 0 0	; _ENV "_SP"
+	45	[295]	GETFIELD 	11 11 3	; "SPUtil"
+	46	[295]	GETFIELD 	11 11 11	; "print_a"
+	47	[295]	MOVE     	12 9
+	48	[295]	LOADK    	13 12	; "============>Dir server_info record is error"
+	49	[295]	CALL     	11 3 1	; 2 in 0 out
+	50	[295]	JMP      	79	; to 130
+	51	[297]	LEN      	11 3
+	52	[297]	GEI      	11 2 0
+	53	[297]	JMP      	16	; to 70
+	54	[297]	GETI     	11 3 1
+	55	[297]	GETI     	12 10 1
+	56	[297]	EQ       	11 12 0
+	57	[297]	JMP      	12	; to 70
+	58	[297]	GETI     	11 3 2
+	59	[297]	GETI     	12 10 2
+	60	[297]	EQ       	11 12 0
+	61	[297]	JMP      	8	; to 70
+	62	[297]	GETFIELD 	11 9 13	; "tag"
+	63	[297]	EQ       	2 11 0
+	64	[297]	JMP      	5	; to 70
+	65	[298]	GETTABUP 	11 0 14	; _ENV "table"
+	66	[298]	GETFIELD 	11 11 15	; "insert"
+	67	[298]	MOVE     	12 1
+	68	[298]	MOVE     	13 9
+	69	[298]	CALL     	11 3 1	; 2 in 0 out
+	70	[301]	GETTABUP 	11 0 0	; _ENV "_SP"
+	71	[301]	GETFIELD 	11 11 16	; "IsShipping"
+	72	[301]	EQK      	11 17 0	; false
+	73	[301]	JMP      	56	; to 130
+	74	[302]	LOADFALSE	11
+	75	[302]	LOADFALSE	12
+	76	[303]	GETTABUP 	13 0 7	; _ENV "pairs"
+	77	[303]	GETTABUP 	14 0 0	; _ENV "_SP"
+	78	[303]	GETFIELD 	14 14 1	; "CPPUtil"
+	79	[303]	GETFIELD 	14 14 18	; "GetServerFilterEnvs"
+	80	[303]	CALL     	14 1 0	; 0 in all out
+	81	[303]	CALL     	13 0 5	; all in 4 out
+	82	[303]	TFORPREP 	13 5	; to 88
+	83	[304]	GETFIELD 	19 9 13	; "tag"
+	84	[304]	EQ       	18 19 0
+	85	[304]	JMP      	2	; to 88
+	86	[305]	LOADTRUE 	11
+	87	[306]	JMP      	2	; to 90
+	88	[303]	TFORCALL 	13 2
+	89	[303]	TFORLOOP 	13 7	; to 83
+	90	[308]	CLOSE    	13
+	91	[309]	GETTABUP 	13 0 7	; _ENV "pairs"
+	92	[309]	GETTABUP 	14 0 0	; _ENV "_SP"
+	93	[309]	GETFIELD 	14 14 1	; "CPPUtil"
+	94	[309]	GETFIELD 	14 14 19	; "GetServerFilterBranches"
+	95	[309]	CALL     	14 1 0	; 0 in all out
+	96	[309]	CALL     	13 0 5	; all in 4 out
+	97	[309]	TFORPREP 	13 20	; to 118
+	98	[310]	GETTABUP 	19 0 0	; _ENV "_SP"
+	99	[310]	GETFIELD 	19 19 3	; "SPUtil"
+	100	[310]	GETFIELD 	19 19 4	; "split"
+	101	[310]	MOVE     	20 18
+	102	[310]	LOADK    	21 6	; "."
+	103	[310]	LOADTRUE 	22
+	104	[310]	CALL     	19 4 2	; 3 in 1 out
+	105	[311]	LEN      	20 19
+	106	[311]	GEI      	20 2 0
+	107	[311]	JMP      	10	; to 118
+	108	[311]	GETI     	20 19 1
+	109	[311]	GETI     	21 10 1
+	110	[311]	EQ       	20 21 0
+	111	[311]	JMP      	6	; to 118
+	112	[311]	GETI     	20 19 2
+	113	[311]	GETI     	21 10 2
+	114	[311]	EQ       	20 21 0
+	115	[311]	JMP      	2	; to 118
+	116	[312]	LOADTRUE 	12
+	117	[313]	JMP      	2	; to 120
+	118	[309]	TFORCALL 	13 2
+	119	[309]	TFORLOOP 	13 22	; to 98
+	120	[315]	CLOSE    	13
+	121	[316]	TEST     	11 0
+	122	[316]	JMP      	7	; to 130
+	123	[316]	TEST     	12 0
+	124	[316]	JMP      	5	; to 130
+	125	[317]	GETTABUP 	13 0 14	; _ENV "table"
+	126	[317]	GETFIELD 	13 13 15	; "insert"
+	127	[317]	MOVE     	14 1
+	128	[317]	MOVE     	15 9
+	129	[317]	CALL     	13 3 1	; 2 in 0 out
+	130	[292]	TFORCALL 	4 2
+	131	[292]	TFORLOOP 	4 108	; to 24
+	132	[321]	CLOSE    	4
+	133	[324]	NEWTABLE 	4 0 0	; 0
+	134	[324]	EXTRAARG 	0
+	135	[325]	GETTABUP 	5 0 20	; _ENV "ipairs"
+	136	[325]	MOVE     	6 1
+	137	[325]	CALL     	5 2 5	; 1 in 4 out
+	138	[325]	TFORPREP 	5 1	; to 140
+	139	[326]	SETTABLE 	4 10 9
+	140	[325]	TFORCALL 	5 2
+	141	[325]	TFORLOOP 	5 3	; to 139
+	142	[327]	CLOSE    	5
+	143	[328]	GETTABUP 	5 0 14	; _ENV "table"
+	144	[328]	GETFIELD 	5 5 21	; "sort"
+	145	[328]	MOVE     	6 1
+	146	[334]	CLOSURE  	7 0	; 0000021b8a4ccc20
+	147	[328]	CALL     	5 3 1	; 2 in 0 out
+	148	[335]	RETURN   	1 2 0	; 1 out
+	149	[336]	RETURN   	5 1 0	; 0 out
+constants (22) for 0000021b8a4ccef0:
+	0	S	"_SP"
+	1	S	"CPPUtil"
+	2	S	"GetPackageType"
+	3	S	"SPUtil"
+	4	S	"split"
+	5	S	"GetLastestVersion"
+	6	S	"."
+	7	S	"pairs"
+	8	S	"branch"
+	9	N	nil
+	10	S	""
+	11	S	"print_a"
+	12	S	"============>Dir server_info record is error"
+	13	S	"tag"
+	14	S	"table"
+	15	S	"insert"
+	16	S	"IsShipping"
+	17	B	false
+	18	S	"GetServerFilterEnvs"
+	19	S	"GetServerFilterBranches"
+	20	S	"ipairs"
+	21	S	"sort"
+locals (33) for 0000021b8a4ccef0:
+	0	serverInfoList	1	150
+	1	result	3	150
+	2	packType	7	150
+	3	version	17	150
+	4	(for state)	23	132
+	5	(for state)	23	132
+	6	(for state)	23	132
+	7	(for state)	23	132
+	8	_	24	130
+	9	v	24	130
+	10	branch	41	130
+	11	envValid	76	130
+	12	branchValid	76	130
+	13	(for state)	82	90
+	14	(for state)	82	90
+	15	(for state)	82	90
+	16	(for state)	82	90
+	17	_	83	88
+	18	filterEnv	83	88
+	19	(for state)	97	120
+	20	(for state)	97	120
+	21	(for state)	97	120
+	22	(for state)	97	120
+	23	_	98	118
+	24	filterBranch	98	118
+	25	splited	105	118
+	26	order	135	150
+	27	(for state)	138	142
+	28	(for state)	138	142
+	29	(for state)	138	142
+	30	(for state)	138	142
+	31	i	139	140
+	32	v	139	140
+upvalues (1) for 0000021b8a4ccef0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:328,334> (29 instructions at 0000021b8a4ccc20)
+2 params, 6 slots, 2 upvalues, 4 locals, 2 constants, 0 functions
+	1	[329]	GETTABUP 	2 0 0	; _ENV "tonumber"
+	2	[329]	GETFIELD 	3 0 1	; "private"
+	3	[329]	CALL     	2 2 2	; 1 in 1 out
+	4	[329]	TEST     	2 1
+	5	[329]	JMP      	1	; to 7
+	6	[329]	LOADI    	2 0
+	7	[329]	GETTABUP 	3 0 0	; _ENV "tonumber"
+	8	[329]	GETFIELD 	4 1 1	; "private"
+	9	[329]	CALL     	3 2 2	; 1 in 1 out
+	10	[329]	TEST     	3 1
+	11	[329]	JMP      	1	; to 13
+	12	[329]	LOADI    	3 0
+	13	[330]	EQ       	2 3 1
+	14	[330]	JMP      	5	; to 20
+	15	[331]	LT       	2 3 1
+	16	[331]	JMP      	1	; to 18
+	17	[331]	LFALSESKIP	4
+	18	[331]	LOADTRUE 	4
+	19	[331]	RETURN1  	4
+	20	[333]	GETUPVAL 	4 1	; order
+	21	[333]	GETTABLE 	4 4 0
+	22	[333]	GETUPVAL 	5 1	; order
+	23	[333]	GETTABLE 	5 5 1
+	24	[333]	LT       	4 5 1
+	25	[333]	JMP      	1	; to 27
+	26	[333]	LFALSESKIP	4
+	27	[333]	LOADTRUE 	4
+	28	[333]	RETURN1  	4
+	29	[334]	RETURN0  	
+constants (2) for 0000021b8a4ccc20:
+	0	S	"tonumber"
+	1	S	"private"
+locals (4) for 0000021b8a4ccc20:
+	0	a	1	30
+	1	b	1	30
+	2	pa	13	30
+	3	pb	13	30
+upvalues (2) for 0000021b8a4ccc20:
+	0	_ENV	0	0
+	1	order	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:339,350> (55 instructions at 0000021b8a4cccb0)
+2 params, 16 slots, 1 upvalue, 10 locals, 15 constants, 0 functions
+	1	[340]	NEWTABLE 	2 0 0	; 0
+	2	[340]	EXTRAARG 	0
+	3	[341]	GETTABUP 	3 0 0	; _ENV "ipairs"
+	4	[341]	MOVE     	4 0
+	5	[341]	CALL     	3 2 5	; 1 in 4 out
+	6	[341]	TFORPREP 	3 44	; to 51
+	7	[342]	GETFIELD 	9 8 1	; "addr"
+	8	[342]	TEST     	9 1
+	9	[342]	JMP      	9	; to 19
+	10	[342]	GETFIELD 	9 8 2	; "addrs"
+	11	[342]	TEST     	9 0
+	12	[342]	JMP      	4	; to 17
+	13	[342]	GETFIELD 	9 8 2	; "addrs"
+	14	[342]	GETI     	9 9 1
+	15	[342]	TEST     	9 1
+	16	[342]	JMP      	2	; to 19
+	17	[342]	NEWTABLE 	9 0 0	; 0
+	18	[342]	EXTRAARG 	0
+	19	[343]	GETTABUP 	10 0 3	; _ENV "table"
+	20	[343]	GETFIELD 	10 10 4	; "insert"
+	21	[343]	MOVE     	11 2
+	22	[343]	NEWTABLE 	12 3 0	; 0
+	23	[343]	EXTRAARG 	0
+	24	[344]	GETTABUP 	13 0 6	; _ENV "tostring"
+	25	[344]	GETFIELD 	14 8 7	; "world_id"
+	26	[344]	CALL     	13 2 2	; 1 in 1 out
+	27	[344]	SETFIELD 	12 5 13	; "server"
+	28	[345]	GETTABUP 	13 0 6	; _ENV "tostring"
+	29	[345]	GETFIELD 	14 9 9	; "ip"
+	30	[345]	TEST     	14 1
+	31	[345]	JMP      	1	; to 33
+	32	[345]	LOADK    	14 10	; ""
+	33	[345]	CALL     	13 2 2	; 1 in 1 out
+	34	[345]	SETFIELD 	12 8 13	; "ip_address"
+	35	[346]	EQK      	1 12 1	; nil
+	36	[346]	JMP      	11	; to 48
+	37	[346]	GETTABUP 	13 0 6	; _ENV "tostring"
+	38	[346]	GETFIELD 	14 8 7	; "world_id"
+	39	[346]	CALL     	13 2 2	; 1 in 1 out
+	40	[346]	GETTABUP 	14 0 6	; _ENV "tostring"
+	41	[346]	MOVE     	15 1
+	42	[346]	CALL     	14 2 2	; 1 in 1 out
+	43	[346]	EQ       	13 14 0
+	44	[346]	JMP      	3	; to 48
+	45	[346]	LOADK    	13 13	; "1"
+	46	[346]	TEST     	13 1
+	47	[346]	JMP      	1	; to 49
+	48	[346]	LOADK    	13 14	; "0"
+	49	[346]	SETFIELD 	12 11 13	; "is_rec"
+	50	[343]	CALL     	10 3 1	; 2 in 0 out
+	51	[341]	TFORCALL 	3 2
+	52	[341]	TFORLOOP 	3 46	; to 7
+	53	[348]	CLOSE    	3
+	54	[349]	RETURN   	2 2 0	; 1 out
+	55	[350]	RETURN   	3 1 0	; 0 out
+constants (15) for 0000021b8a4cccb0:
+	0	S	"ipairs"
+	1	S	"addr"
+	2	S	"addrs"
+	3	S	"table"
+	4	S	"insert"
+	5	S	"server"
+	6	S	"tostring"
+	7	S	"world_id"
+	8	S	"ip_address"
+	9	S	"ip"
+	10	S	""
+	11	S	"is_rec"
+	12	N	nil
+	13	S	"1"
+	14	S	"0"
+locals (10) for 0000021b8a4cccb0:
+	0	records	1	56
+	1	recommendId	1	56
+	2	list	3	56
+	3	(for state)	6	53
+	4	(for state)	6	53
+	5	(for state)	6	53
+	6	(for state)	6	53
+	7	_	7	51
+	8	record	7	51
+	9	addr	19	51
+upvalues (1) for 0000021b8a4cccb0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:353,361> (32 instructions at 0000021b8a4cd400)
+2 params, 7 slots, 1 upvalue, 4 locals, 11 constants, 0 functions
+	1	[354]	GETTABUP 	2 0 0	; _ENV "_SP"
+	2	[354]	GETFIELD 	2 2 1	; "VersionUpdateManager"
+	3	[355]	GETFIELD 	3 1 2	; "cancelled"
+	4	[355]	TEST     	3 1
+	5	[355]	JMP      	6	; to 12
+	6	[355]	GETFIELD 	3 1 3	; "trackEpoch"
+	7	[355]	GETFIELD 	4 0 3	; "trackEpoch"
+	8	[355]	EQ       	3 4 0
+	9	[355]	JMP      	2	; to 12
+	10	[355]	EQK      	2 4 0	; nil
+	11	[355]	JMP      	2	; to 14
+	12	[356]	LOADFALSE	3
+	13	[356]	RETURN1  	3
+	14	[358]	SELF     	3 2 5k	; "GetServerSelectionData"
+	15	[358]	CALL     	3 2 2	; 1 in 1 out
+	16	[359]	GETFIELD 	4 3 6	; "catalogGeneration"
+	17	[359]	GETFIELD 	5 1 6	; "catalogGeneration"
+	18	[359]	EQ       	4 5 0
+	19	[359]	JMP      	9	; to 29
+	20	[360]	GETTABUP 	4 0 0	; _ENV "_SP"
+	21	[360]	GETFIELD 	4 4 7	; "GEnv"
+	22	[360]	GETFIELD 	4 4 8	; "AuthRequired"
+	23	[360]	TEST     	4 0
+	24	[360]	JMP      	5	; to 30
+	25	[360]	SELF     	4 3 9k	; "IsAccountTokenCurrent"
+	26	[360]	GETFIELD 	6 1 10	; "accountToken"
+	27	[360]	CALL     	4 3 2	; 2 in 1 out
+	28	[360]	JMP      	2	; to 31
+	29	[360]	LFALSESKIP	4
+	30	[360]	LOADTRUE 	4
+	31	[360]	RETURN1  	4
+	32	[361]	RETURN0  	
+constants (11) for 0000021b8a4cd400:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"cancelled"
+	3	S	"trackEpoch"
+	4	N	nil
+	5	S	"GetServerSelectionData"
+	6	S	"catalogGeneration"
+	7	S	"GEnv"
+	8	S	"AuthRequired"
+	9	S	"IsAccountTokenCurrent"
+	10	S	"accountToken"
+locals (4) for 0000021b8a4cd400:
+	0	self	1	33
+	1	request	1	33
+	2	manager	3	33
+	3	data	16	33
+upvalues (1) for 0000021b8a4cd400:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:364,387> (82 instructions at 0000021b8a4cd490)
+4 params, 12 slots, 3 upvalues, 8 locals, 39 constants, 1 function
+	1	[365]	GETTABUP 	4 0 0	; _ENV "_SP"
+	2	[365]	GETFIELD 	4 4 1	; "VersionUpdateManager"
+	3	[365]	SELF     	4 4 2k	; "GetServerSelectionData"
+	4	[365]	CALL     	4 2 2	; 1 in 1 out
+	5	[366]	NEWTABLE 	5 5 0	; 0
+	6	[366]	EXTRAARG 	0
+	7	[366]	SETFIELD 	5 3 2	; "kind"
+	8	[366]	SETFIELD 	5 4 1	; "region"
+	9	[366]	GETFIELD 	6 0 5	; "generation"
+	10	[366]	SETFIELD 	5 5 6	; "generation"
+	11	[366]	SETFIELD 	5 6 7k	; "elapsed" 0
+	12	[367]	GETTABUP 	6 0 0	; _ENV "_SP"
+	13	[367]	GETFIELD 	6 6 9	; "GEnv"
+	14	[367]	GETFIELD 	6 6 10	; "AuthRequired"
+	15	[367]	TEST     	6 0
+	16	[367]	JMP      	4	; to 21
+	17	[367]	SELF     	6 4 11k	; "GetAccountToken"
+	18	[367]	CALL     	6 2 2	; 1 in 1 out
+	19	[367]	TEST     	6 1
+	20	[367]	JMP      	1	; to 22
+	21	[367]	LOADNIL  	6 0	; 1 out
+	22	[367]	SETFIELD 	5 8 6	; "accountToken"
+	23	[368]	GETFIELD 	6 4 12	; "catalogGeneration"
+	24	[368]	SETFIELD 	5 12 6	; "catalogGeneration"
+	25	[368]	GETFIELD 	6 0 13	; "trackEpoch"
+	26	[368]	SETFIELD 	5 13 6	; "trackEpoch"
+	27	[369]	SETFIELD 	5 14 7k	; "probeElapsed" 0
+	28	[369]	GETTABUP 	6 0 16	; _ENV "os"
+	29	[369]	GETFIELD 	6 6 17	; "time"
+	30	[369]	CALL     	6 1 2	; 0 in 1 out
+	31	[369]	SETFIELD 	5 15 6	; "probeStartedAt"
+	32	[369]	SETFIELD 	5 18 19k	; "probeFinished" false
+	33	[369]	SETFIELD 	5 20 21k	; "ping" ""
+	34	[370]	EQK      	2 23 0	; "login"
+	35	[370]	JMP      	3	; to 39
+	36	[370]	GETFIELD 	6 0 22	; "loginRequest"
+	37	[370]	TEST     	6 1
+	38	[370]	JMP      	1	; to 40
+	39	[370]	LOADNIL  	6 0	; 1 out
+	40	[370]	SETFIELD 	5 22 6	; "loginRequest"
+	41	[371]	GETTABUP 	6 0 24	; _ENV "table"
+	42	[371]	GETFIELD 	6 6 25	; "insert"
+	43	[371]	GETFIELD 	7 0 26	; "trackRequests"
+	44	[371]	MOVE     	8 5
+	45	[371]	CALL     	6 3 1	; 2 in 0 out
+	46	[372]	GETTABUP 	6 0 27	; _ENV "UE"
+	47	[372]	TEST     	6 0
+	48	[372]	JMP      	2	; to 51
+	49	[372]	GETTABUP 	6 0 27	; _ENV "UE"
+	50	[372]	GETFIELD 	6 6 28	; "USPHttpProbeLibrary"
+	51	[373]	EQK      	6 29 0	; nil
+	52	[373]	JMP      	15	; to 68
+	53	[374]	GETTABUP 	7 0 0	; _ENV "_SP"
+	54	[374]	GETFIELD 	7 7 30	; "Logger"
+	55	[374]	GETFIELD 	7 7 31	; "LogWarn"
+	56	[374]	LOADK    	8 32	; "[LoginProcedure] Dir probe unavailable, region="
+	57	[374]	GETTABUP 	9 0 33	; _ENV "tostring"
+	58	[374]	MOVE     	10 1
+	59	[374]	CALL     	9 2 2	; 1 in 1 out
+	60	[374]	CONCAT   	8 2
+	61	[374]	CALL     	7 2 1	; 1 in 0 out
+	62	[375]	SELF     	7 0 34k	; "OnRequestProbed"
+	63	[375]	MOVE     	9 5
+	64	[375]	LOADFALSE	10
+	65	[375]	LOADI    	11 0
+	66	[375]	CALL     	7 5 1	; 4 in 0 out
+	67	[375]	JMP      	13	; to 81
+	68	[378]	GETTABUP 	7 0 35	; _ENV "setmetatable"
+	69	[378]	NEWTABLE 	8 2 0	; 0
+	70	[378]	EXTRAARG 	0
+	71	[378]	SETFIELD 	8 36 0	; "scheduler"
+	72	[378]	SETFIELD 	8 37 5	; "request"
+	73	[378]	GETUPVAL 	9 1	; PROBE_WEAK_VALUES
+	74	[378]	CALL     	7 3 2	; 2 in 1 out
+	75	[379]	GETFIELD 	8 6 38	; "Probe"
+	76	[379]	MOVE     	9 3
+	77	[379]	GETUPVAL 	10 2	; DIR_PROBE_TIMEOUT_SECONDS
+	78	[384]	CLOSURE  	11 0	; 0000021b8a4cd0a0
+	79	[379]	CALL     	8 4 1	; 3 in 0 out
+	80	[384]	CLOSE    	7
+	81	[386]	RETURN   	5 2 0	; 1 out
+	82	[387]	RETURN   	7 1 0	; 0 out
+constants (39) for 0000021b8a4cd490:
+	0	S	"_SP"
+	1	S	"VersionUpdateManager"
+	2	S	"GetServerSelectionData"
+	3	S	"kind"
+	4	S	"region"
+	5	S	"generation"
+	6	S	"elapsed"
+	7	I	0
+	8	S	"accountToken"
+	9	S	"GEnv"
+	10	S	"AuthRequired"
+	11	S	"GetAccountToken"
+	12	S	"catalogGeneration"
+	13	S	"trackEpoch"
+	14	S	"probeElapsed"
+	15	S	"probeStartedAt"
+	16	S	"os"
+	17	S	"time"
+	18	S	"probeFinished"
+	19	B	false
+	20	S	"ping"
+	21	S	""
+	22	S	"loginRequest"
+	23	S	"login"
+	24	S	"table"
+	25	S	"insert"
+	26	S	"trackRequests"
+	27	S	"UE"
+	28	S	"USPHttpProbeLibrary"
+	29	N	nil
+	30	S	"Logger"
+	31	S	"LogWarn"
+	32	S	"[LoginProcedure] Dir probe unavailable, region="
+	33	S	"tostring"
+	34	S	"OnRequestProbed"
+	35	S	"setmetatable"
+	36	S	"scheduler"
+	37	S	"request"
+	38	S	"Probe"
+locals (8) for 0000021b8a4cd490:
+	0	self	1	83
+	1	region	1	83
+	2	kind	1	83
+	3	url	1	83
+	4	data	5	83
+	5	request	41	83
+	6	probe	51	83
+	7	targets	75	80
+upvalues (3) for 0000021b8a4cd490:
+	0	_ENV	0	0
+	1	PROBE_WEAK_VALUES	1	6
+	2	DIR_PROBE_TIMEOUT_SECONDS	1	4
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:379,384> (12 instructions at 0000021b8a4cd0a0)
+3 params, 10 slots, 1 upvalue, 5 locals, 3 constants, 0 functions
+	1	[380]	GETTABUP 	3 0 0	; targets "scheduler"
+	2	[380]	GETTABUP 	4 0 1	; targets "request"
+	3	[381]	TEST     	3 0
+	4	[381]	JMP      	7	; to 12
+	5	[381]	TEST     	4 0
+	6	[381]	JMP      	5	; to 12
+	7	[382]	SELF     	5 3 2k	; "OnRequestProbed"
+	8	[382]	MOVE     	7 4
+	9	[382]	MOVE     	8 1
+	10	[382]	MOVE     	9 2
+	11	[382]	CALL     	5 5 1	; 4 in 0 out
+	12	[384]	RETURN0  	
+constants (3) for 0000021b8a4cd0a0:
+	0	S	"scheduler"
+	1	S	"request"
+	2	S	"OnRequestProbed"
+locals (5) for 0000021b8a4cd0a0:
+	0	_	1	13
+	1	responded	1	13
+	2	milliseconds	1	13
+	3	scheduler	3	13
+	4	trackedRequest	3	13
+upvalues (1) for 0000021b8a4cd0a0:
+	0	targets	1	7
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:389,405> (52 instructions at 0000021b8a4cd520)
+4 params, 8 slots, 1 upvalue, 4 locals, 20 constants, 0 functions
+	1	[390]	GETFIELD 	4 1 0	; "trackCancelled"
+	2	[390]	TEST     	4 1
+	3	[390]	JMP      	8	; to 12
+	4	[390]	GETFIELD 	4 1 1	; "probeFinished"
+	5	[390]	TEST     	4 1
+	6	[390]	JMP      	5	; to 12
+	7	[390]	SELF     	4 0 2k	; "IsRequestCurrent"
+	8	[390]	MOVE     	6 1
+	9	[390]	CALL     	4 3 2	; 2 in 1 out
+	10	[390]	TEST     	4 1
+	11	[390]	JMP      	1	; to 13
+	12	[391]	RETURN0  	
+	13	[393]	SETFIELD 	1 1 3k	; "probeFinished" true
+	14	[394]	TEST     	2 0
+	15	[394]	JMP      	27	; to 43
+	16	[395]	GETTABUP 	4 0 4	; _ENV "type"
+	17	[395]	MOVE     	5 3
+	18	[395]	CALL     	4 2 2	; 1 in 1 out
+	19	[395]	EQK      	4 5 0	; "number"
+	20	[395]	JMP      	13	; to 34
+	21	[395]	EQ       	3 3 0
+	22	[395]	JMP      	11	; to 34
+	23	[396]	GEI      	3 0 0
+	24	[396]	JMP      	9	; to 34
+	25	[396]	GETTABUP 	4 0 6	; _ENV "math"
+	26	[396]	GETFIELD 	4 4 7	; "huge"
+	27	[396]	EQ       	3 4 1
+	28	[396]	JMP      	5	; to 34
+	29	[397]	GETTABUP 	4 0 9	; _ENV "tostring"
+	30	[397]	MOVE     	5 3
+	31	[397]	CALL     	4 2 2	; 1 in 1 out
+	32	[397]	SETFIELD 	1 8 4	; "ping"
+	33	[397]	JMP      	9	; to 43
+	34	[399]	GETTABUP 	4 0 10	; _ENV "_SP"
+	35	[399]	GETFIELD 	4 4 11	; "Logger"
+	36	[399]	GETFIELD 	4 4 12	; "LogWarn"
+	37	[399]	LOADK    	5 13	; "[LoginProcedure] invalid Dir probe milliseconds, region="
+	38	[399]	GETTABUP 	6 0 9	; _ENV "tostring"
+	39	[399]	GETFIELD 	7 1 14	; "region"
+	40	[399]	CALL     	6 2 2	; 1 in 1 out
+	41	[399]	CONCAT   	5 2
+	42	[399]	CALL     	4 2 1	; 1 in 0 out
+	43	[402]	GETFIELD 	4 1 15	; "dirFinished"
+	44	[402]	TEST     	4 0
+	45	[402]	JMP      	6	; to 52
+	46	[402]	GETFIELD 	4 1 16	; "records"
+	47	[402]	EQK      	4 17 1	; nil
+	48	[402]	JMP      	3	; to 52
+	49	[403]	GETFIELD 	4 0 18	; "owner"
+	50	[403]	GETFIELD 	5 1 8	; "ping"
+	51	[403]	SETFIELD 	4 19 5	; "LastDirProbePing"
+	52	[405]	RETURN0  	
+constants (20) for 0000021b8a4cd520:
+	0	S	"trackCancelled"
+	1	S	"probeFinished"
+	2	S	"IsRequestCurrent"
+	3	B	true
+	4	S	"type"
+	5	S	"number"
+	6	S	"math"
+	7	S	"huge"
+	8	S	"ping"
+	9	S	"tostring"
+	10	S	"_SP"
+	11	S	"Logger"
+	12	S	"LogWarn"
+	13	S	"[LoginProcedure] invalid Dir probe milliseconds, region="
+	14	S	"region"
+	15	S	"dirFinished"
+	16	S	"records"
+	17	N	nil
+	18	S	"owner"
+	19	S	"LastDirProbePing"
+locals (4) for 0000021b8a4cd520:
+	0	self	1	53
+	1	request	1	53
+	2	responded	1	53
+	3	milliseconds	1	53
+upvalues (1) for 0000021b8a4cd520:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:408,417> (25 instructions at 0000021b8a4cd5b0)
+2 params, 5 slots, 1 upvalue, 2 locals, 11 constants, 0 functions
+	1	[409]	GETFIELD 	2 1 0	; "trackCancelled"
+	2	[409]	TEST     	2 0
+	3	[409]	JMP      	1	; to 5
+	4	[409]	RETURN0  	
+	5	[410]	GETFIELD 	2 1 1	; "records"
+	6	[410]	EQK      	2 2 1	; nil
+	7	[410]	JMP      	5	; to 13
+	8	[411]	GETUPVAL 	2 0	; BuildServerInfoTrack
+	9	[411]	GETFIELD 	3 1 1	; "records"
+	10	[411]	GETFIELD 	4 1 4	; "recommendId"
+	11	[411]	CALL     	2 3 2	; 2 in 1 out
+	12	[411]	SETFIELD 	1 3 2	; "serverInfoTrack"
+	13	[413]	GETFIELD 	2 0 5	; "cachedTrackRequests"
+	14	[413]	GETFIELD 	3 1 6	; "region"
+	15	[413]	SETTABLE 	2 3 1
+	16	[414]	GETFIELD 	2 1 1	; "records"
+	17	[414]	EQK      	2 2 1	; nil
+	18	[414]	JMP      	3	; to 22
+	19	[414]	GETFIELD 	2 1 7	; "probeFinished"
+	20	[414]	TEST     	2 0
+	21	[414]	JMP      	3	; to 25
+	22	[415]	GETFIELD 	2 0 8	; "owner"
+	23	[415]	GETFIELD 	3 1 10	; "ping"
+	24	[415]	SETFIELD 	2 9 3	; "LastDirProbePing"
+	25	[417]	RETURN0  	
+constants (11) for 0000021b8a4cd5b0:
+	0	S	"trackCancelled"
+	1	S	"records"
+	2	N	nil
+	3	S	"serverInfoTrack"
+	4	S	"recommendId"
+	5	S	"cachedTrackRequests"
+	6	S	"region"
+	7	S	"probeFinished"
+	8	S	"owner"
+	9	S	"LastDirProbePing"
+	10	S	"ping"
+locals (2) for 0000021b8a4cd5b0:
+	0	self	1	26
+	1	request	1	26
+upvalues (1) for 0000021b8a4cd5b0:
+	0	BuildServerInfoTrack	1	8
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:420,439> (59 instructions at 0000021b8a4cd6d0)
+1 param, 15 slots, 2 upvalues, 14 locals, 19 constants, 0 functions
+	1	[421]	GETTABUP 	1 0 0	; _ENV "pairs"
+	2	[421]	GETFIELD 	2 0 1	; "cachedTrackRequests"
+	3	[421]	CALL     	1 2 5	; 1 in 4 out
+	4	[421]	TFORPREP 	1 51	; to 56
+	5	[422]	SELF     	7 0 2k	; "IsRequestCurrent"
+	6	[422]	MOVE     	9 6
+	7	[422]	CALL     	7 3 2	; 2 in 1 out
+	8	[422]	TEST     	7 0
+	9	[422]	JMP      	44	; to 54
+	10	[423]	GETFIELD 	7 6 3	; "serverInfoTrack"
+	11	[424]	EQK      	7 4 1	; nil
+	12	[424]	JMP      	16	; to 29
+	13	[425]	GETTABUP 	8 0 5	; _ENV "ipairs"
+	14	[425]	MOVE     	9 7
+	15	[425]	CALL     	8 2 5	; 1 in 4 out
+	16	[425]	TFORPREP 	8 2	; to 19
+	17	[426]	GETFIELD 	14 6 6	; "ping"
+	18	[426]	SETFIELD 	13 6 14	; "ping"
+	19	[425]	TFORCALL 	8 2
+	20	[425]	TFORLOOP 	8 4	; to 17
+	21	[427]	CLOSE    	8
+	22	[428]	GETTABUP 	8 1 7	; json "encode"
+	23	[428]	MOVE     	9 7
+	24	[428]	NEWTABLE 	10 1 0	; 0
+	25	[428]	EXTRAARG 	0
+	26	[428]	SETFIELD 	10 8 9k	; "indent" false
+	27	[428]	CALL     	8 3 2	; 2 in 1 out
+	28	[428]	MOVE     	7 8
+	29	[430]	GETTABUP 	8 0 10	; _ENV "_SP"
+	30	[430]	GETFIELD 	8 8 11	; "TrackSystem"
+	31	[430]	SELF     	8 8 12k	; "ActiveAppLifecycleTrack"
+	32	[430]	NEWTABLE 	10 3 0	; 0
+	33	[430]	EXTRAARG 	0
+	34	[431]	GETFIELD 	11 6 14	; "records"
+	35	[431]	EQK      	11 4 1	; nil
+	36	[431]	JMP      	3	; to 40
+	37	[431]	LOADI    	11 0
+	38	[431]	TEST     	11 1
+	39	[431]	JMP      	1	; to 41
+	40	[431]	LOADI    	11 1
+	41	[431]	SETFIELD 	10 13 11	; "result"
+	42	[432]	GETFIELD 	11 6 14	; "records"
+	43	[432]	EQK      	11 4 1	; nil
+	44	[432]	JMP      	3	; to 48
+	45	[432]	LOADK    	11 16	; ""
+	46	[432]	TEST     	11 1
+	47	[432]	JMP      	1	; to 49
+	48	[432]	GETFIELD 	11 6 17	; "trackMessage"
+	49	[432]	SETFIELD 	10 15 11	; "message"
+	50	[433]	SETFIELD 	10 18 7	; "server_info"
+	51	[434]	LOADI    	11 165
+	52	[430]	CALL     	8 4 1	; 3 in 0 out
+	53	[434]	JMP      	2	; to 56
+	54	[436]	GETFIELD 	7 0 1	; "cachedTrackRequests"
+	55	[436]	SETTABLE 	7 5 4k	; nil
+	56	[421]	TFORCALL 	1 2
+	57	[421]	TFORLOOP 	1 53	; to 5
+	58	[438]	CLOSE    	1
+	59	[439]	RETURN   	1 1 0	; 0 out
+constants (19) for 0000021b8a4cd6d0:
+	0	S	"pairs"
+	1	S	"cachedTrackRequests"
+	2	S	"IsRequestCurrent"
+	3	S	"serverInfoTrack"
+	4	N	nil
+	5	S	"ipairs"
+	6	S	"ping"
+	7	S	"encode"
+	8	S	"indent"
+	9	B	false
+	10	S	"_SP"
+	11	S	"TrackSystem"
+	12	S	"ActiveAppLifecycleTrack"
+	13	S	"result"
+	14	S	"records"
+	15	S	"message"
+	16	S	""
+	17	S	"trackMessage"
+	18	S	"server_info"
+locals (14) for 0000021b8a4cd6d0:
+	0	self	1	60
+	1	(for state)	4	58
+	2	(for state)	4	58
+	3	(for state)	4	58
+	4	(for state)	4	58
+	5	region	5	56
+	6	request	5	56
+	7	serverInfo	11	53
+	8	(for state)	16	21
+	9	(for state)	16	21
+	10	(for state)	16	21
+	11	(for state)	16	21
+	12	_	17	19
+	13	item	17	19
+upvalues (2) for 0000021b8a4cd6d0:
+	0	_ENV	0	0
+	1	json	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:442,458> (60 instructions at 0000021b8a4d4080)
+2 params, 12 slots, 2 upvalues, 7 locals, 17 constants, 0 functions
+	1	[443]	GETFIELD 	2 0 0	; "trackRequests"
+	2	[443]	LEN      	2 2
+	3	[443]	LOADI    	3 1
+	4	[443]	LOADI    	4 -1
+	5	[443]	FORPREP  	2 53	; to 59
+	6	[444]	GETFIELD 	6 0 0	; "trackRequests"
+	7	[444]	GETTABLE 	6 6 5
+	8	[445]	GETFIELD 	7 6 1	; "dirFinished"
+	9	[445]	TEST     	7 0
+	10	[445]	JMP      	3	; to 14
+	11	[445]	GETFIELD 	7 6 2	; "probeFinished"
+	12	[445]	TEST     	7 1
+	13	[445]	JMP      	5	; to 19
+	14	[445]	SELF     	7 0 3k	; "IsRequestCurrent"
+	15	[445]	MOVE     	9 6
+	16	[445]	CALL     	7 3 2	; 2 in 1 out
+	17	[445]	TEST     	7 1
+	18	[445]	JMP      	6	; to 25
+	19	[446]	GETTABUP 	7 0 4	; _ENV "table"
+	20	[446]	GETFIELD 	7 7 5	; "remove"
+	21	[446]	GETFIELD 	8 0 0	; "trackRequests"
+	22	[446]	MOVE     	9 5
+	23	[446]	CALL     	7 3 1	; 2 in 0 out
+	24	[446]	JMP      	34	; to 59
+	25	[448]	GETFIELD 	7 6 2	; "probeFinished"
+	26	[448]	TEST     	7 1
+	27	[448]	JMP      	31	; to 59
+	28	[449]	GETFIELD 	7 6 6	; "probeElapsed"
+	29	[449]	ADD      	7 7 1
+	30	[449]	MMBIN    	7 1 6	; __add
+	31	[449]	SETFIELD 	6 6 7	; "probeElapsed"
+	32	[450]	GETFIELD 	7 6 6	; "probeElapsed"
+	33	[450]	GETUPVAL 	8 1	; DIR_PROBE_WATCHDOG_SECONDS
+	34	[450]	LE       	8 7 1
+	35	[450]	JMP      	9	; to 45
+	36	[451]	GETTABUP 	7 0 7	; _ENV "os"
+	37	[451]	GETFIELD 	7 7 8	; "time"
+	38	[451]	CALL     	7 1 2	; 0 in 1 out
+	39	[451]	GETFIELD 	8 6 9	; "probeStartedAt"
+	40	[451]	SUB      	7 7 8
+	41	[451]	MMBIN    	7 8 7	; __sub
+	42	[451]	GETUPVAL 	8 1	; DIR_PROBE_WATCHDOG_SECONDS
+	43	[451]	LE       	8 7 0
+	44	[451]	JMP      	14	; to 59
+	45	[452]	GETTABUP 	7 0 10	; _ENV "_SP"
+	46	[452]	GETFIELD 	7 7 11	; "Logger"
+	47	[452]	GETFIELD 	7 7 12	; "LogWarn"
+	48	[452]	LOADK    	8 13	; "[LoginProcedure] Dir probe timeout, region="
+	49	[452]	GETTABUP 	9 0 14	; _ENV "tostring"
+	50	[452]	GETFIELD 	10 6 15	; "region"
+	51	[452]	CALL     	9 2 2	; 1 in 1 out
+	52	[452]	CONCAT   	8 2
+	53	[452]	CALL     	7 2 1	; 1 in 0 out
+	54	[453]	SELF     	7 0 16k	; "OnRequestProbed"
+	55	[453]	MOVE     	9 6
+	56	[453]	LOADFALSE	10
+	57	[453]	LOADI    	11 0
+	58	[453]	CALL     	7 5 1	; 4 in 0 out
+	59	[443]	FORLOOP  	2 54	; to 6
+	60	[458]	RETURN0  	
+constants (17) for 0000021b8a4d4080:
+	0	S	"trackRequests"
+	1	S	"dirFinished"
+	2	S	"probeFinished"
+	3	S	"IsRequestCurrent"
+	4	S	"table"
+	5	S	"remove"
+	6	S	"probeElapsed"
+	7	S	"os"
+	8	S	"time"
+	9	S	"probeStartedAt"
+	10	S	"_SP"
+	11	S	"Logger"
+	12	S	"LogWarn"
+	13	S	"[LoginProcedure] Dir probe timeout, region="
+	14	S	"tostring"
+	15	S	"region"
+	16	S	"OnRequestProbed"
+locals (7) for 0000021b8a4d4080:
+	0	self	1	61
+	1	delta	1	61
+	2	(for state)	5	60
+	3	(for state)	5	60
+	4	(for state)	5	60
+	5	i	6	59
+	6	request	8	59
+upvalues (2) for 0000021b8a4d4080:
+	0	_ENV	0	0
+	1	DIR_PROBE_WATCHDOG_SECONDS	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:461,496> (125 instructions at 0000021b8a4d4ce0)
+2 params, 13 slots, 3 upvalues, 8 locals, 33 constants, 0 functions
+	1	[462]	GETFIELD 	2 0 0	; "pending"
+	2	[463]	EQK      	2 1 0	; nil
+	3	[463]	JMP      	6	; to 10
+	4	[464]	GETTABUP 	3 0 2	; _ENV "_SP"
+	5	[464]	GETFIELD 	3 3 3	; "Logger"
+	6	[464]	GETFIELD 	3 3 4	; "LogWarn"
+	7	[464]	LOADK    	4 5	; "[LoginProcedure] discard Dir callback without pending request"
+	8	[464]	CALL     	3 2 1	; 1 in 0 out
+	9	[465]	RETURN0  	
+	10	[467]	SELF     	3 0 6k	; "IsRequestCurrent"
+	11	[467]	MOVE     	5 2
+	12	[467]	CALL     	3 3 2	; 2 in 1 out
+	13	[467]	TEST     	3 1
+	14	[467]	JMP      	4	; to 19
+	15	[468]	SELF     	3 0 7k	; "OnResponse"
+	16	[468]	LOADNIL  	5 0	; 1 out
+	17	[468]	CALL     	3 3 1	; 2 in 0 out
+	18	[469]	RETURN0  	
+	19	[471]	LOADNIL  	3 1	; 2 out
+	20	[471]	LOADK    	5 8	; ""
+	21	[472]	TEST     	1 0
+	22	[472]	JMP      	20	; to 43
+	23	[473]	GETTABUP 	6 0 2	; _ENV "_SP"
+	24	[473]	GETFIELD 	6 6 3	; "Logger"
+	25	[473]	GETFIELD 	6 6 9	; "Log"
+	26	[473]	LOADK    	7 10	; "[LoginProcedure] ServerDirScheduler:OnSetDirCfgCallback region="
+	27	[473]	GETTABUP 	8 0 11	; _ENV "tostring"
+	28	[473]	GETFIELD 	9 2 12	; "region"
+	29	[473]	CALL     	8 2 2	; 1 in 1 out
+	30	[473]	LOADK    	9 13	; ", errorCode = "
+	31	[473]	GETTABUP 	10 0 11	; _ENV "tostring"
+	32	[473]	MOVE     	11 1
+	33	[473]	CALL     	10 2 2	; 1 in 1 out
+	34	[473]	CONCAT   	7 4
+	35	[473]	CALL     	6 2 1	; 1 in 0 out
+	36	[474]	GETTABUP 	6 0 2	; _ENV "_SP"
+	37	[474]	GETFIELD 	6 6 14	; "MultiLanguageManager"
+	38	[474]	SELF     	6 6 15k	; "GetLanguageTransData"
+	39	[474]	MOVE     	8 1
+	40	[474]	CALL     	6 3 2	; 2 in 1 out
+	41	[474]	MOVE     	5 6
+	42	[474]	JMP      	76	; to 119
+	43	[476]	GETTABUP 	6 0 2	; _ENV "_SP"
+	44	[476]	GETFIELD 	6 6 16	; "NetWork"
+	45	[476]	GETFIELD 	6 6 17	; "ConnectObj"
+	46	[476]	SELF     	6 6 18k	; "GetServerInfo"
+	47	[476]	CALL     	6 2 2	; 1 in 1 out
+	48	[477]	LOADNIL  	7 0	; 1 out
+	49	[480]	GETFIELD 	8 2 19	; "kind"
+	50	[480]	EQK      	8 20 0	; "display"
+	51	[480]	JMP      	18	; to 70
+	52	[480]	EQK      	6 8 0	; ""
+	53	[480]	JMP      	16	; to 70
+	54	[481]	GETTABUP 	8 0 2	; _ENV "_SP"
+	55	[481]	GETFIELD 	8 8 3	; "Logger"
+	56	[481]	GETFIELD 	8 8 4	; "LogWarn"
+	57	[481]	LOADK    	9 21	; "[LoginProcedure] Dir display success with empty plugin payload, region="
+	58	[481]	GETTABUP 	10 0 11	; _ENV "tostring"
+	59	[481]	GETFIELD 	11 2 12	; "region"
+	60	[481]	CALL     	10 2 2	; 1 in 1 out
+	61	[481]	CONCAT   	9 2
+	62	[481]	CALL     	8 2 1	; 1 in 0 out
+	63	[482]	NEWTABLE 	8 1 0	; 0
+	64	[482]	EXTRAARG 	0
+	65	[482]	NEWTABLE 	9 0 0	; 0
+	66	[482]	EXTRAARG 	0
+	67	[482]	SETFIELD 	8 22 9	; "server_info"
+	68	[482]	MOVE     	7 8
+	69	[482]	JMP      	6	; to 76
+	70	[484]	GETTABUP 	8 1 23	; json "decode"
+	71	[484]	TESTSET  	9 6 1
+	72	[484]	JMP      	1	; to 74
+	73	[484]	LOADK    	9 8	; ""
+	74	[484]	CALL     	8 2 2	; 1 in 1 out
+	75	[484]	MOVE     	7 8
+	76	[486]	GETTABUP 	8 0 24	; _ENV "type"
+	77	[486]	MOVE     	9 7
+	78	[486]	CALL     	8 2 2	; 1 in 1 out
+	79	[486]	EQK      	8 25 0	; "table"
+	80	[486]	JMP      	28	; to 109
+	81	[486]	GETTABUP 	8 0 24	; _ENV "type"
+	82	[486]	GETFIELD 	9 7 22	; "server_info"
+	83	[486]	CALL     	8 2 2	; 1 in 1 out
+	84	[486]	EQK      	8 25 0	; "table"
+	85	[486]	JMP      	23	; to 109
+	86	[487]	GETTABUP 	8 0 2	; _ENV "_SP"
+	87	[487]	GETFIELD 	8 8 26	; "SPUtil"
+	88	[487]	GETFIELD 	8 8 27	; "print_a"
+	89	[487]	GETFIELD 	9 7 22	; "server_info"
+	90	[487]	LOADK    	10 28	; "============>Dir server_info region="
+	91	[487]	GETTABUP 	11 0 11	; _ENV "tostring"
+	92	[487]	GETFIELD 	12 2 12	; "region"
+	93	[487]	CALL     	11 2 2	; 1 in 1 out
+	94	[487]	CONCAT   	10 2
+	95	[487]	CALL     	8 3 1	; 2 in 0 out
+	96	[488]	GETFIELD 	4 7 22	; "server_info"
+	97	[489]	GETTABUP 	8 0 2	; _ENV "_SP"
+	98	[489]	GETFIELD 	8 8 29	; "GEnv"
+	99	[489]	GETFIELD 	8 8 30	; "AuthRequired"
+	100	[489]	TEST     	8 0
+	101	[489]	JMP      	5	; to 107
+	102	[489]	GETUPVAL 	8 2	; FilterRecords
+	103	[489]	MOVE     	9 4
+	104	[489]	CALL     	8 2 2	; 1 in 1 out
+	105	[489]	TESTSET  	3 8 1
+	106	[489]	JMP      	12	; to 119
+	107	[489]	MOVE     	3 4
+	108	[489]	JMP      	10	; to 119
+	109	[491]	GETTABUP 	8 0 2	; _ENV "_SP"
+	110	[491]	GETFIELD 	8 8 3	; "Logger"
+	111	[491]	GETFIELD 	8 8 4	; "LogWarn"
+	112	[491]	LOADK    	9 31	; "[LoginProcedure] ServerDirScheduler:OnSetDirCfgCallback invalid Dir content, region="
+	113	[491]	GETTABUP 	10 0 11	; _ENV "tostring"
+	114	[491]	GETFIELD 	11 2 12	; "region"
+	115	[491]	CALL     	10 2 2	; 1 in 1 out
+	116	[491]	CONCAT   	9 2
+	117	[491]	CALL     	8 2 1	; 1 in 0 out
+	118	[492]	LOADK    	5 32	; "invalid Dir content"
+	119	[495]	SELF     	6 0 7k	; "OnResponse"
+	120	[495]	MOVE     	8 3
+	121	[495]	MOVE     	9 5
+	122	[495]	MOVE     	10 4
+	123	[495]	MOVE     	11 1
+	124	[495]	CALL     	6 6 1	; 5 in 0 out
+	125	[496]	RETURN0  	
+constants (33) for 0000021b8a4d4ce0:
+	0	S	"pending"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[LoginProcedure] discard Dir callback without pending request"
+	6	S	"IsRequestCurrent"
+	7	S	"OnResponse"
+	8	S	""
+	9	S	"Log"
+	10	S	"[LoginProcedure] ServerDirScheduler:OnSetDirCfgCallback region="
+	11	S	"tostring"
+	12	S	"region"
+	13	S	", errorCode = "
+	14	S	"MultiLanguageManager"
+	15	S	"GetLanguageTransData"
+	16	S	"NetWork"
+	17	S	"ConnectObj"
+	18	S	"GetServerInfo"
+	19	S	"kind"
+	20	S	"display"
+	21	S	"[LoginProcedure] Dir display success with empty plugin payload, region="
+	22	S	"server_info"
+	23	S	"decode"
+	24	S	"type"
+	25	S	"table"
+	26	S	"SPUtil"
+	27	S	"print_a"
+	28	S	"============>Dir server_info region="
+	29	S	"GEnv"
+	30	S	"AuthRequired"
+	31	S	"[LoginProcedure] ServerDirScheduler:OnSetDirCfgCallback invalid Dir content, region="
+	32	S	"invalid Dir content"
+locals (8) for 0000021b8a4d4ce0:
+	0	self	1	126
+	1	errorCode	1	126
+	2	pending	2	126
+	3	records	21	126
+	4	rawRecords	21	126
+	5	message	21	126
+	6	payload	48	119
+	7	data	49	119
+upvalues (3) for 0000021b8a4d4ce0:
+	0	_ENV	0	0
+	1	json	1	1
+	2	FilterRecords	1	7
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:498,505> (13 instructions at 0000021b8a4d5790)
+1 param, 5 slots, 1 upvalue, 1 local, 5 constants, 1 function
+	1	[499]	EQK      	0 0 0	; nil
+	2	[499]	JMP      	2	; to 5
+	3	[500]	LOADK    	1 1	; ""
+	4	[500]	RETURN1  	1
+	5	[502]	GETTABUP 	1 0 2	; _ENV "tostring"
+	6	[502]	MOVE     	2 0
+	7	[502]	CALL     	1 2 2	; 1 in 1 out
+	8	[502]	SELF     	1 1 3k	; "gsub"
+	9	[502]	LOADK    	3 4	; "([^%w%-_%.~])"
+	10	[504]	CLOSURE  	4 0	; 0000021b8a4d5ca0
+	11	[502]	CALL     	1 4 2	; 3 in 1 out
+	12	[504]	RETURN1  	1
+	13	[505]	RETURN0  	
+constants (5) for 0000021b8a4d5790:
+	0	N	nil
+	1	S	""
+	2	S	"tostring"
+	3	S	"gsub"
+	4	S	"([^%w%-_%.~])"
+locals (1) for 0000021b8a4d5790:
+	0	value	1	14
+upvalues (1) for 0000021b8a4d5790:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:502,504> (10 instructions at 0000021b8a4d5ca0)
+1 param, 5 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[503]	GETTABUP 	1 0 0	; _ENV "string"
+	2	[503]	GETFIELD 	1 1 1	; "format"
+	3	[503]	LOADK    	2 2	; "%%%02X"
+	4	[503]	GETTABUP 	3 0 0	; _ENV "string"
+	5	[503]	GETFIELD 	3 3 3	; "byte"
+	6	[503]	MOVE     	4 0
+	7	[503]	CALL     	3 2 0	; 1 in all out
+	8	[503]	TAILCALL 	1 0 0	; -1 in
+	9	[503]	RETURN   	1 0 0	; all out
+	10	[504]	RETURN0  	
+constants (4) for 0000021b8a4d5ca0:
+	0	S	"string"
+	1	S	"format"
+	2	S	"%%%02X"
+	3	S	"byte"
+locals (1) for 0000021b8a4d5ca0:
+	0	c	1	11
+upvalues (1) for 0000021b8a4d5ca0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:507,512> (16 instructions at 0000021b8a4d51f0)
+3 params, 9 slots, 2 upvalues, 3 locals, 5 constants, 0 functions
+	1	[508]	EQK      	2 0 1	; nil
+	2	[508]	JMP      	2	; to 5
+	3	[508]	EQK      	2 1 0	; ""
+	4	[508]	JMP      	1	; to 6
+	5	[509]	RETURN0  	
+	6	[511]	GETTABUP 	3 0 2	; _ENV "table"
+	7	[511]	GETFIELD 	3 3 3	; "insert"
+	8	[511]	MOVE     	4 0
+	9	[511]	MOVE     	5 1
+	10	[511]	LOADK    	6 4	; "="
+	11	[511]	GETUPVAL 	7 1	; UrlEncodeDirParam
+	12	[511]	MOVE     	8 2
+	13	[511]	CALL     	7 2 2	; 1 in 1 out
+	14	[511]	CONCAT   	5 3
+	15	[511]	CALL     	3 3 1	; 2 in 0 out
+	16	[512]	RETURN0  	
+constants (5) for 0000021b8a4d51f0:
+	0	N	nil
+	1	S	""
+	2	S	"table"
+	3	S	"insert"
+	4	S	"="
+locals (3) for 0000021b8a4d51f0:
+	0	params	1	17
+	1	key	1	17
+	2	value	1	17
+upvalues (2) for 0000021b8a4d51f0:
+	0	_ENV	0	0
+	1	UrlEncodeDirParam	1	9
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:515,540> (95 instructions at 0000021b8a4d5160)
+8 params, 15 slots, 2 upvalues, 9 locals, 22 constants, 0 functions
+	1	[516]	NEWTABLE 	8 0 0	; 0
+	2	[516]	EXTRAARG 	0
+	3	[518]	TEST     	2 0
+	4	[518]	JMP      	50	; to 55
+	5	[518]	GETFIELD 	9 2 0	; "AppID"
+	6	[518]	EQK      	9 1 1	; nil
+	7	[518]	JMP      	47	; to 55
+	8	[518]	GETFIELD 	9 2 0	; "AppID"
+	9	[518]	EQK      	9 2 1	; ""
+	10	[518]	JMP      	44	; to 55
+	11	[519]	GETFIELD 	9 2 3	; "ChannelName"
+	12	[519]	EQK      	9 1 1	; nil
+	13	[519]	JMP      	41	; to 55
+	14	[519]	GETFIELD 	9 2 3	; "ChannelName"
+	15	[519]	EQK      	9 2 1	; ""
+	16	[519]	JMP      	38	; to 55
+	17	[520]	GETFIELD 	9 2 4	; "HeiToken"
+	18	[520]	EQK      	9 1 1	; nil
+	19	[520]	JMP      	35	; to 55
+	20	[520]	GETFIELD 	9 2 4	; "HeiToken"
+	21	[520]	EQK      	9 2 1	; ""
+	22	[520]	JMP      	32	; to 55
+	23	[521]	GETFIELD 	9 2 5	; "ChannelToken"
+	24	[521]	EQK      	9 1 1	; nil
+	25	[521]	JMP      	29	; to 55
+	26	[521]	GETFIELD 	9 2 5	; "ChannelToken"
+	27	[521]	EQK      	9 2 1	; ""
+	28	[521]	JMP      	26	; to 55
+	29	[522]	GETUPVAL 	9 0	; AppendDirParam
+	30	[522]	MOVE     	10 8
+	31	[522]	LOADK    	11 6	; "app_id"
+	32	[522]	GETFIELD 	12 2 0	; "AppID"
+	33	[522]	CALL     	9 4 1	; 3 in 0 out
+	34	[523]	GETUPVAL 	9 0	; AppendDirParam
+	35	[523]	MOVE     	10 8
+	36	[523]	LOADK    	11 7	; "channel_name"
+	37	[523]	GETFIELD 	12 2 3	; "ChannelName"
+	38	[523]	CALL     	9 4 1	; 3 in 0 out
+	39	[524]	GETUPVAL 	9 0	; AppendDirParam
+	40	[524]	MOVE     	10 8
+	41	[524]	LOADK    	11 8	; "hei_token"
+	42	[524]	GETFIELD 	12 0 9	; "owner"
+	43	[524]	SELF     	12 12 10k	; "MaskToken"
+	44	[524]	GETFIELD 	14 2 4	; "HeiToken"
+	45	[524]	CALL     	12 3 0	; 2 in all out
+	46	[524]	CALL     	9 0 1	; all in 0 out
+	47	[525]	GETUPVAL 	9 0	; AppendDirParam
+	48	[525]	MOVE     	10 8
+	49	[525]	LOADK    	11 11	; "channel_token"
+	50	[525]	GETFIELD 	12 0 9	; "owner"
+	51	[525]	SELF     	12 12 10k	; "MaskToken"
+	52	[525]	GETFIELD 	14 2 5	; "ChannelToken"
+	53	[525]	CALL     	12 3 0	; 2 in all out
+	54	[525]	CALL     	9 0 1	; all in 0 out
+	55	[528]	GETUPVAL 	9 0	; AppendDirParam
+	56	[528]	MOVE     	10 8
+	57	[528]	LOADK    	11 12	; "sTag"
+	58	[528]	MOVE     	12 3
+	59	[528]	CALL     	9 4 1	; 3 in 0 out
+	60	[529]	GETUPVAL 	9 0	; AppendDirParam
+	61	[529]	MOVE     	10 8
+	62	[529]	LOADK    	11 13	; "sBranch"
+	63	[529]	MOVE     	12 4
+	64	[529]	CALL     	9 4 1	; 3 in 0 out
+	65	[530]	GETUPVAL 	9 0	; AppendDirParam
+	66	[530]	MOVE     	10 8
+	67	[530]	LOADK    	11 14	; "version"
+	68	[530]	MOVE     	12 5
+	69	[530]	CALL     	9 4 1	; 3 in 0 out
+	70	[531]	GETUPVAL 	9 0	; AppendDirParam
+	71	[531]	MOVE     	10 8
+	72	[531]	LOADK    	11 15	; "auth_ver"
+	73	[531]	MOVE     	12 6
+	74	[531]	CALL     	9 4 1	; 3 in 0 out
+	75	[532]	TEST     	7 0
+	76	[532]	JMP      	5	; to 82
+	77	[533]	GETUPVAL 	9 0	; AppendDirParam
+	78	[533]	MOVE     	10 8
+	79	[533]	LOADK    	11 16	; "skip_auth"
+	80	[533]	LOADK    	12 17	; "1"
+	81	[533]	CALL     	9 4 1	; 3 in 0 out
+	82	[536]	LEN      	9 8
+	83	[536]	LEI      	9 0 0
+	84	[536]	JMP      	1	; to 86
+	85	[537]	RETURN1  	1
+	86	[539]	MOVE     	9 1
+	87	[539]	LOADK    	10 18	; "?"
+	88	[539]	GETTABUP 	11 1 19	; _ENV "table"
+	89	[539]	GETFIELD 	11 11 20	; "concat"
+	90	[539]	MOVE     	12 8
+	91	[539]	LOADK    	13 21	; "&"
+	92	[539]	CALL     	11 3 2	; 2 in 1 out
+	93	[539]	CONCAT   	9 3
+	94	[539]	RETURN1  	9
+	95	[540]	RETURN0  	
+constants (22) for 0000021b8a4d5160:
+	0	S	"AppID"
+	1	N	nil
+	2	S	""
+	3	S	"ChannelName"
+	4	S	"HeiToken"
+	5	S	"ChannelToken"
+	6	S	"app_id"
+	7	S	"channel_name"
+	8	S	"hei_token"
+	9	S	"owner"
+	10	S	"MaskToken"
+	11	S	"channel_token"
+	12	S	"sTag"
+	13	S	"sBranch"
+	14	S	"version"
+	15	S	"auth_ver"
+	16	S	"skip_auth"
+	17	S	"1"
+	18	S	"?"
+	19	S	"table"
+	20	S	"concat"
+	21	S	"&"
+locals (9) for 0000021b8a4d5160:
+	0	self	1	96
+	1	domain	1	96
+	2	authenticInfo	1	96
+	3	tag	1	96
+	4	branch	1	96
+	5	version	1	96
+	6	authVer	1	96
+	7	skipAuth	1	96
+	8	params	3	96
+upvalues (2) for 0000021b8a4d5160:
+	0	AppendDirParam	1	10
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:547,614> (190 instructions at 0000021b8a4d48f0)
+3 params, 26 slots, 1 upvalue, 15 locals, 51 constants, 0 functions
+	1	[548]	GETFIELD 	3 0 0	; "pending"
+	2	[548]	EQK      	3 1 1	; nil
+	3	[548]	JMP      	11	; to 15
+	4	[549]	GETTABUP 	3 0 2	; _ENV "_SP"
+	5	[549]	GETFIELD 	3 3 3	; "Logger"
+	6	[549]	GETFIELD 	3 3 4	; "LogWarn"
+	7	[549]	LOADK    	4 5	; "[LoginProcedure] refuse overlapping Dir request, region="
+	8	[549]	GETTABUP 	5 0 6	; _ENV "tostring"
+	9	[549]	MOVE     	6 1
+	10	[549]	CALL     	5 2 2	; 1 in 1 out
+	11	[549]	CONCAT   	4 2
+	12	[549]	CALL     	3 2 1	; 1 in 0 out
+	13	[550]	LOADFALSE	3
+	14	[550]	RETURN1  	3
+	15	[552]	GETTABUP 	3 0 7	; _ENV "UE"
+	16	[552]	GETFIELD 	3 3 8	; "FNetExtension"
+	17	[552]	GETFIELD 	3 3 9	; "GetNetCommon_CPP"
+	18	[552]	GETTABUP 	4 0 2	; _ENV "_SP"
+	19	[552]	GETFIELD 	4 4 10	; "GetWorld"
+	20	[552]	CALL     	4 1 0	; 0 in all out
+	21	[552]	CALL     	3 0 2	; all in 1 out
+	22	[553]	TEST     	3 1
+	23	[553]	JMP      	7	; to 31
+	24	[554]	GETTABUP 	4 0 2	; _ENV "_SP"
+	25	[554]	GETFIELD 	4 4 3	; "Logger"
+	26	[554]	GETFIELD 	4 4 11	; "Log"
+	27	[554]	LOADK    	5 12	; "[LoginProcedure] ServerDirScheduler:Send, NetConnector is nil"
+	28	[554]	CALL     	4 2 1	; 1 in 0 out
+	29	[555]	LOADFALSE	4
+	30	[555]	RETURN1  	4
+	31	[557]	GETTABUP 	4 0 2	; _ENV "_SP"
+	32	[557]	GETFIELD 	4 4 13	; "CPPUtil"
+	33	[557]	GETFIELD 	4 4 14	; "GetServerUrl"
+	34	[557]	MOVE     	5 1
+	35	[557]	CALL     	4 2 2	; 1 in 1 out
+	36	[558]	GETTABUP 	5 0 15	; _ENV "type"
+	37	[558]	MOVE     	6 4
+	38	[558]	CALL     	5 2 2	; 1 in 1 out
+	39	[558]	EQK      	5 16 0	; "string"
+	40	[558]	JMP      	2	; to 43
+	41	[558]	EQK      	4 17 0	; ""
+	42	[558]	JMP      	15	; to 58
+	43	[559]	GETTABUP 	5 0 2	; _ENV "_SP"
+	44	[559]	GETFIELD 	5 5 3	; "Logger"
+	45	[559]	GETFIELD 	5 5 4	; "LogWarn"
+	46	[559]	LOADK    	6 18	; "[LoginProcedure] invalid Dir URL, region="
+	47	[559]	GETTABUP 	7 0 6	; _ENV "tostring"
+	48	[559]	MOVE     	8 1
+	49	[559]	CALL     	7 2 2	; 1 in 1 out
+	50	[559]	LOADK    	8 19	; ", detail="
+	51	[559]	GETTABUP 	9 0 6	; _ENV "tostring"
+	52	[559]	MOVE     	10 4
+	53	[559]	CALL     	9 2 2	; 1 in 1 out
+	54	[559]	CONCAT   	6 4
+	55	[559]	CALL     	5 2 1	; 1 in 0 out
+	56	[560]	LOADFALSE	5
+	57	[560]	RETURN1  	5
+	58	[562]	GETTABUP 	5 0 2	; _ENV "_SP"
+	59	[562]	GETFIELD 	5 5 20	; "NetWork"
+	60	[562]	GETFIELD 	5 5 21	; "ConnectObj"
+	61	[562]	GETFIELD 	5 5 22	; "Config"
+	62	[563]	GETTABUP 	6 0 2	; _ENV "_SP"
+	63	[563]	GETFIELD 	6 6 23	; "GEnv"
+	64	[563]	GETFIELD 	6 6 24	; "AuthRequired"
+	65	[563]	TEST     	6 1
+	66	[563]	JMP      	25	; to 92
+	67	[564]	SELF     	6 3 25k	; "Empty_CPP"
+	68	[564]	CALL     	6 2 1	; 1 in 0 out
+	69	[565]	SELF     	6 0 26k	; "CreateRequest"
+	70	[565]	MOVE     	8 1
+	71	[565]	MOVE     	9 2
+	72	[565]	MOVE     	10 4
+	73	[565]	CALL     	6 5 2	; 4 in 1 out
+	74	[565]	SETFIELD 	0 0 6	; "pending"
+	75	[566]	GETTABUP 	6 0 2	; _ENV "_SP"
+	76	[566]	GETFIELD 	6 6 3	; "Logger"
+	77	[566]	GETFIELD 	6 6 27	; "LogFormat"
+	78	[566]	LOADK    	7 28	; "[LoginProcedure] ServerDirScheduler:Send region=%s final Dir URL before SetDirCfg_CPP: %s"
+	79	[566]	MOVE     	8 1
+	80	[566]	MOVE     	9 4
+	81	[566]	CALL     	6 4 1	; 3 in 0 out
+	82	[567]	SELF     	6 3 29k	; "SetDirCfg_CPP"
+	83	[567]	MOVE     	8 4
+	84	[567]	LOADK    	9 17	; ""
+	85	[567]	CALL     	6 4 1	; 3 in 0 out
+	86	[568]	SELF     	6 0 30k	; "InitConnector"
+	87	[568]	MOVE     	8 3
+	88	[568]	MOVE     	9 5
+	89	[568]	CALL     	6 4 1	; 3 in 0 out
+	90	[569]	LOADTRUE 	6
+	91	[569]	RETURN1  	6
+	92	[571]	GETTABUP 	6 0 2	; _ENV "_SP"
+	93	[571]	GETFIELD 	6 6 13	; "CPPUtil"
+	94	[571]	GETFIELD 	6 6 31	; "GetLastestVersion"
+	95	[571]	CALL     	6 1 2	; 0 in 1 out
+	96	[572]	GETTABUP 	7 0 2	; _ENV "_SP"
+	97	[572]	GETFIELD 	7 7 32	; "SPUtil"
+	98	[572]	GETFIELD 	7 7 33	; "split"
+	99	[572]	MOVE     	8 6
+	100	[572]	LOADK    	9 34	; "."
+	101	[572]	LOADTRUE 	10
+	102	[572]	CALL     	7 4 2	; 3 in 1 out
+	103	[573]	GETTABUP 	8 0 2	; _ENV "_SP"
+	104	[573]	GETFIELD 	8 8 13	; "CPPUtil"
+	105	[573]	GETFIELD 	8 8 35	; "GetPackageType"
+	106	[573]	CALL     	8 1 2	; 0 in 1 out
+	107	[574]	GETI     	9 7 1
+	108	[574]	LOADK    	10 34	; "."
+	109	[574]	GETI     	11 7 2
+	110	[574]	CONCAT   	9 3
+	111	[575]	GETTABUP 	10 0 2	; _ENV "_SP"
+	112	[575]	GETFIELD 	10 10 36	; "VersionUpdateManager"
+	113	[575]	GETFIELD 	10 10 37	; "AuthenticInfo"
+	114	[576]	LOADI    	11 0
+	115	[579]	GETTABUP 	12 0 2	; _ENV "_SP"
+	116	[579]	GETFIELD 	12 12 38	; "IsShipping"
+	117	[579]	TEST     	12 1
+	118	[579]	JMP      	24	; to 143
+	119	[580]	GETTABUP 	12 0 2	; _ENV "_SP"
+	120	[580]	GETFIELD 	12 12 13	; "CPPUtil"
+	121	[580]	GETFIELD 	12 12 39	; "GetIniInfo"
+	122	[580]	LOADK    	13 40	; "BaseVersion.ini"
+	123	[580]	LOADK    	14 41	; "ClientVersion"
+	124	[580]	LOADK    	15 42	; "ServerName"
+	125	[580]	CALL     	12 4 2	; 3 in 1 out
+	126	[581]	EQK      	12 17 1	; ""
+	127	[581]	JMP      	3	; to 131
+	128	[581]	EQK      	12 1 1	; nil
+	129	[581]	JMP      	1	; to 131
+	130	[582]	LOADI    	11 -1
+	131	[585]	GETTABUP 	13 0 2	; _ENV "_SP"
+	132	[585]	GETFIELD 	13 13 13	; "CPPUtil"
+	133	[585]	GETFIELD 	13 13 39	; "GetIniInfo"
+	134	[585]	LOADK    	14 40	; "BaseVersion.ini"
+	135	[585]	LOADK    	15 41	; "ClientVersion"
+	136	[585]	LOADK    	16 43	; "TestBackupServerVersion"
+	137	[585]	CALL     	13 4 2	; 3 in 1 out
+	138	[586]	EQK      	13 17 1	; ""
+	139	[586]	JMP      	3	; to 143
+	140	[586]	EQK      	13 1 1	; nil
+	141	[586]	JMP      	1	; to 143
+	142	[587]	MOVE     	6 13
+	143	[592]	GETTABUP 	12 0 2	; _ENV "_SP"
+	144	[592]	GETFIELD 	12 12 44	; "IsEditor"
+	145	[592]	TEST     	12 0
+	146	[592]	JMP      	1	; to 148
+	147	[593]	LOADK    	6 17	; ""
+	148	[596]	SELF     	12 3 25k	; "Empty_CPP"
+	149	[596]	CALL     	12 2 1	; 1 in 0 out
+	150	[597]	SELF     	12 0 26k	; "CreateRequest"
+	151	[597]	MOVE     	14 1
+	152	[597]	MOVE     	15 2
+	153	[597]	MOVE     	16 4
+	154	[597]	CALL     	12 5 2	; 4 in 1 out
+	155	[597]	SETFIELD 	0 0 12	; "pending"
+	156	[600]	GETFIELD 	12 10 45	; "Version"
+	157	[608]	GETTABUP 	13 0 2	; _ENV "_SP"
+	158	[608]	GETFIELD 	13 13 3	; "Logger"
+	159	[608]	GETFIELD 	13 13 27	; "LogFormat"
+	160	[608]	LOADK    	14 28	; "[LoginProcedure] ServerDirScheduler:Send region=%s final Dir URL before SetDirCfg_CPP: %s"
+	161	[608]	MOVE     	15 1
+	162	[609]	SELF     	16 0 46k	; "BuildLogURL"
+	163	[609]	MOVE     	18 4
+	164	[609]	MOVE     	19 10
+	165	[609]	MOVE     	20 8
+	166	[609]	MOVE     	21 9
+	167	[609]	MOVE     	22 6
+	168	[609]	MOVE     	23 12
+	169	[609]	CALL     	16 8 0	; 7 in all out
+	170	[608]	CALL     	13 0 1	; all in 0 out
+	171	[610]	SELF     	13 3 29k	; "SetDirCfg_CPP"
+	172	[610]	MOVE     	15 4
+	173	[610]	LOADK    	16 17	; ""
+	174	[610]	MOVE     	17 8
+	175	[610]	MOVE     	18 9
+	176	[610]	GETFIELD 	19 10 47	; "AppID"
+	177	[610]	GETFIELD 	20 10 48	; "ChannelName"
+	178	[610]	GETFIELD 	21 10 49	; "ChannelToken"
+	179	[610]	GETFIELD 	22 10 50	; "HeiToken"
+	180	[610]	MOVE     	23 11
+	181	[610]	MOVE     	24 6
+	182	[610]	MOVE     	25 12
+	183	[610]	CALL     	13 13 1	; 12 in 0 out
+	184	[612]	SELF     	13 0 30k	; "InitConnector"
+	185	[612]	MOVE     	15 3
+	186	[612]	MOVE     	16 5
+	187	[612]	CALL     	13 4 1	; 3 in 0 out
+	188	[613]	LOADTRUE 	13
+	189	[613]	RETURN1  	13
+	190	[614]	RETURN0  	
+constants (51) for 0000021b8a4d48f0:
+	0	S	"pending"
+	1	N	nil
+	2	S	"_SP"
+	3	S	"Logger"
+	4	S	"LogWarn"
+	5	S	"[LoginProcedure] refuse overlapping Dir request, region="
+	6	S	"tostring"
+	7	S	"UE"
+	8	S	"FNetExtension"
+	9	S	"GetNetCommon_CPP"
+	10	S	"GetWorld"
+	11	S	"Log"
+	12	S	"[LoginProcedure] ServerDirScheduler:Send, NetConnector is nil"
+	13	S	"CPPUtil"
+	14	S	"GetServerUrl"
+	15	S	"type"
+	16	S	"string"
+	17	S	""
+	18	S	"[LoginProcedure] invalid Dir URL, region="
+	19	S	", detail="
+	20	S	"NetWork"
+	21	S	"ConnectObj"
+	22	S	"Config"
+	23	S	"GEnv"
+	24	S	"AuthRequired"
+	25	S	"Empty_CPP"
+	26	S	"CreateRequest"
+	27	S	"LogFormat"
+	28	S	"[LoginProcedure] ServerDirScheduler:Send region=%s final Dir URL before SetDirCfg_CPP: %s"
+	29	S	"SetDirCfg_CPP"
+	30	S	"InitConnector"
+	31	S	"GetLastestVersion"
+	32	S	"SPUtil"
+	33	S	"split"
+	34	S	"."
+	35	S	"GetPackageType"
+	36	S	"VersionUpdateManager"
+	37	S	"AuthenticInfo"
+	38	S	"IsShipping"
+	39	S	"GetIniInfo"
+	40	S	"BaseVersion.ini"
+	41	S	"ClientVersion"
+	42	S	"ServerName"
+	43	S	"TestBackupServerVersion"
+	44	S	"IsEditor"
+	45	S	"Version"
+	46	S	"BuildLogURL"
+	47	S	"AppID"
+	48	S	"ChannelName"
+	49	S	"ChannelToken"
+	50	S	"HeiToken"
+locals (15) for 0000021b8a4d48f0:
+	0	self	1	191
+	1	region	1	191
+	2	kind	1	191
+	3	NetConnector	22	191
+	4	Domain	36	191
+	5	Config	62	191
+	6	verStr	96	191
+	7	version	103	191
+	8	tag	107	191
+	9	Branch	111	191
+	10	AuthenticInfo	114	191
+	11	iPrivate	115	191
+	12	ServerName	126	143
+	13	tmpVer	138	143
+	14	authVer	157	191
+upvalues (1) for 0000021b8a4d48f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Module\MainModule_LoginV1\SM_LoginV1_LoginV1\ModuleSystem\ServerSelect\ServerDirScheduler.lua:617,620> (15 instructions at 0000021b8a4d5670)
+3 params, 17 slots, 0 upvalues, 3 locals, 13 constants, 0 functions
+	1	[618]	SELF     	3 1 0k	; "Init_CPP"
+	2	[618]	GETFIELD 	5 2 1	; "Timeout"
+	3	[618]	GETFIELD 	6 2 2	; "EncryptType"
+	4	[618]	GETFIELD 	7 2 3	; "LoopInterval"
+	5	[618]	GETFIELD 	8 2 4	; "ClearBuffWhenReconnect"
+	6	[618]	GETFIELD 	9 2 5	; "MaxMsgPkgSize"
+	7	[618]	GETFIELD 	10 2 6	; "MaxSendBuffLen"
+	8	[619]	GETFIELD 	11 2 7	; "MaxRecvBuffLen"
+	9	[619]	GETFIELD 	12 2 8	; "HeartBeatOverSecond"
+	10	[619]	GETFIELD 	13 2 9	; "DisconnectOverSecond"
+	11	[619]	GETFIELD 	14 2 10	; "Wait1OverSecond"
+	12	[619]	GETFIELD 	15 2 11	; "ReconnectOverSecond"
+	13	[619]	GETFIELD 	16 2 12	; "ReconnectFailMaxCnt"
+	14	[618]	CALL     	3 14 1	; 13 in 0 out
+	15	[620]	RETURN0  	
+constants (13) for 0000021b8a4d5670:
+	0	S	"Init_CPP"
+	1	S	"Timeout"
+	2	S	"EncryptType"
+	3	S	"LoopInterval"
+	4	S	"ClearBuffWhenReconnect"
+	5	S	"MaxMsgPkgSize"
+	6	S	"MaxSendBuffLen"
+	7	S	"MaxRecvBuffLen"
+	8	S	"HeartBeatOverSecond"
+	9	S	"DisconnectOverSecond"
+	10	S	"Wait1OverSecond"
+	11	S	"ReconnectOverSecond"
+	12	S	"ReconnectFailMaxCnt"
+locals (3) for 0000021b8a4d5670:
+	0	self	1	16
+	1	NetConnector	1	16
+	2	Config	1	16
+upvalues (0) for 0000021b8a4d5670:

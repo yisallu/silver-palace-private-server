@@ -1,0 +1,3981 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:0,0> (130 instructions at 000001d6ae717ac0)
+0+ params, 22 slots, 1 upvalue, 37 locals, 50 constants, 47 functions
+	1	[1]	VARARGPREP	0
+	2	[39]	GETTABUP 	0 0 0	; _ENV "_SP"
+	3	[39]	GETFIELD 	0 0 1	; "MakeClass"
+	4	[39]	LOADK    	1 2	; "Global/GlobalSystem/GlobalSystemBase"
+	5	[39]	CALL     	0 2 2	; 1 in 1 out
+	6	[40]	GETTABUP 	1 0 3	; _ENV "require"
+	7	[40]	LOADK    	2 4	; "Global/GlobalSystem/MusicManager/MusicDefine"
+	8	[40]	CALL     	1 2 2	; 1 in 1 out
+	9	[41]	GETFIELD 	2 1 5	; "Layer"
+	10	[41]	GETFIELD 	3 1 6	; "Event"
+	11	[41]	GETFIELD 	4 1 7	; "StateConfig"
+	12	[42]	GETFIELD 	5 1 8	; "LogLevel"
+	13	[43]	LOADI    	6 30
+	14	[48]	NEWTABLE 	7 0 0	; 0
+	15	[48]	EXTRAARG 	0
+	16	[49]	GETTABUP 	8 0 9	; _ENV "pairs"
+	17	[49]	MOVE     	9 3
+	18	[49]	CALL     	8 2 5	; 1 in 4 out
+	19	[49]	TFORPREP 	8 1	; to 21
+	20	[50]	SETTABLE 	7 13 12
+	21	[49]	TFORCALL 	8 2
+	22	[49]	TFORLOOP 	8 3	; to 20
+	23	[51]	CLOSE    	8
+	24	[54]	NEWTABLE 	8 0 0	; 0
+	25	[54]	EXTRAARG 	0
+	26	[55]	GETTABUP 	9 0 9	; _ENV "pairs"
+	27	[55]	MOVE     	10 4
+	28	[55]	CALL     	9 2 5	; 1 in 4 out
+	29	[55]	TFORPREP 	9 12	; to 42
+	30	[56]	NEWTABLE 	15 0 0	; 0
+	31	[56]	EXTRAARG 	0
+	32	[56]	SETTABLE 	8 13 15
+	33	[57]	GETTABUP 	15 0 10	; _ENV "ipairs"
+	34	[57]	GETFIELD 	16 14 11	; "Slots"
+	35	[57]	CALL     	15 2 5	; 1 in 4 out
+	36	[57]	TFORPREP 	15 2	; to 39
+	37	[58]	GETTABLE 	21 8 13
+	38	[58]	SETTABLE 	21 20 12k	; true
+	39	[57]	TFORCALL 	15 2
+	40	[57]	TFORLOOP 	15 4	; to 37
+	41	[59]	CLOSE    	15
+	42	[55]	TFORCALL 	9 2
+	43	[55]	TFORLOOP 	9 14	; to 30
+	44	[60]	CLOSE    	9
+	45	[66]	CLOSURE  	9 0	; 000001d6ae719ea0
+	46	[84]	CLOSURE  	10 1	; 000001d6ae719f30
+	47	[93]	CLOSURE  	11 2	; 000001d6ae71a1f0
+	48	[98]	CLOSURE  	12 3	; 000001d6ae71a300
+	49	[107]	CLOSURE  	13 4	; 000001d6ae71a460
+	50	[115]	CLOSURE  	14 5	; 000001d6ae71ae90
+	51	[126]	CLOSURE  	15 6	; 000001d6ae715b50
+	52	[140]	CLOSURE  	16 7	; 000001d6ae71d650
+	53	[151]	CLOSURE  	17 8	; 000001d6ae71d6e0
+	54	[149]	SETFIELD 	0 13 17	; "IsLogEnabled"
+	55	[177]	CLOSURE  	17 9	; 000001d6ae71d410
+	56	[186]	CLOSURE  	18 10	; 000001d6ae71cd50
+	57	[181]	SETFIELD 	0 14 18	; "Log"
+	58	[192]	CLOSURE  	18 11	; 000001d6ae71cde0
+	59	[190]	SETFIELD 	0 15 18	; "Warn"
+	60	[198]	CLOSURE  	18 12	; 000001d6ae71c840
+	61	[196]	SETFIELD 	0 16 18	; "Error"
+	62	[209]	CLOSURE  	18 13	; 000001d6ae71ce70
+	63	[202]	SETFIELD 	0 17 18	; "SetLogLevel"
+	64	[233]	CLOSURE  	18 14	; 000001d6ae71d260
+	65	[216]	SETFIELD 	0 18 18	; "OnInitialize"
+	66	[245]	CLOSURE  	18 15	; 000001d6ae71d380
+	67	[236]	SETFIELD 	0 19 18	; "OnPostInitialize"
+	68	[258]	CLOSURE  	18 16	; 000001d6ae71d0b0
+	69	[248]	SETFIELD 	0 20 18	; "OnUnInitialize"
+	70	[268]	CLOSURE  	18 17	; 000001d6ae71d4a0
+	71	[261]	SETFIELD 	0 21 18	; "OnAllPakMounted"
+	72	[317]	CLOSURE  	18 18	; 000001d6ae71d140
+	73	[282]	SETFIELD 	0 22 18	; "Acquire"
+	74	[334]	CLOSURE  	18 19	; 000001d6ae71d5c0
+	75	[326]	SETFIELD 	0 23 18	; "Update"
+	76	[352]	CLOSURE  	18 20	; 000001d6ae71c8d0
+	77	[338]	SETFIELD 	0 24 18	; "_SetSlot"
+	78	[375]	CLOSURE  	18 21	; 000001d6ae71c960
+	79	[360]	SETFIELD 	0 25 18	; "Release"
+	80	[382]	CLOSURE  	18 22	; 000001d6ae71cf00
+	81	[380]	SETFIELD 	0 26 18	; "HasRequest"
+	82	[412]	CLOSURE  	18 23	; 000001d6ae71c9f0
+	83	[391]	SETFIELD 	0 27 18	; "SetMap"
+	84	[446]	CLOSURE  	18 24	; 000001d6ae71cf90
+	85	[423]	SETFIELD 	0 28 18	; "PushOverlay"
+	86	[475]	CLOSURE  	18 25	; 000001d6ae71ca80
+	87	[454]	SETFIELD 	0 29 18	; "PopOverlay"
+	88	[481]	CLOSURE  	18 26	; 000001d6ae71cb10
+	89	[478]	SETFIELD 	0 30 18	; "_IsOverlayHeld"
+	90	[497]	CLOSURE  	18 27	; 000001d6ae71cba0
+	91	[485]	SETFIELD 	0 31 18	; "_CancelOverlayLeave"
+	92	[516]	CLOSURE  	18 28	; 000001d6ae71cc30
+	93	[505]	SETFIELD 	0 32 18	; "BeginLoading"
+	94	[529]	CLOSURE  	18 29	; 000001d6ae71ccc0
+	95	[520]	SETFIELD 	0 33 18	; "EndLoading"
+	96	[572]	CLOSURE  	18 30	; 000001d6ae723830
+	97	[534]	SETFIELD 	0 34 18	; "OnMainLevelSwitchStateChange"
+	98	[588]	CLOSURE  	18 31	; 000001d6ae724520
+	99	[610]	CLOSURE  	19 32	; 000001d6ae7238c0
+	100	[593]	SETFIELD 	0 35 19	; "_UpdateLoginState"
+	101	[647]	CLOSURE  	19 33	; 000001d6ae724c70
+	102	[614]	SETFIELD 	0 36 19	; "_ResetState"
+	103	[657]	CLOSURE  	19 34	; 000001d6ae7237a0
+	104	[651]	SETFIELD 	0 37 19	; "_IgnoreInLogin"
+	105	[686]	CLOSURE  	19 35	; 000001d6ae724e20
+	106	[666]	SETFIELD 	0 38 19	; "OnWorldStateEnter"
+	107	[708]	CLOSURE  	19 36	; 000001d6ae723b90
+	108	[692]	SETFIELD 	0 39 19	; "ReleaseOnWorldChange"
+	109	[732]	CLOSURE  	19 37	; 000001d6ae723c20
+	110	[715]	SETFIELD 	0 40 19	; "RepostMap"
+	111	[756]	CLOSURE  	19 38	; 000001d6ae7245b0
+	112	[740]	SETFIELD 	0 41 19	; "OnTick"
+	113	[770]	CLOSURE  	19 39	; 000001d6ae724760
+	114	[760]	SETFIELD 	0 42 19	; "_GetWinner"
+	115	[788]	CLOSURE  	19 40	; 000001d6ae724640
+	116	[774]	SETFIELD 	0 43 19	; "_GetSortedRequests"
+	117	[802]	CLOSURE  	19 41	; 000001d6ae724eb0
+	118	[791]	SETFIELD 	0 44 19	; "_LogArbitrate"
+	119	[858]	CLOSURE  	19 42	; 000001d6ae7242e0
+	120	[809]	SETFIELD 	0 45 19	; "_Flush"
+	121	[871]	CLOSURE  	19 43	; 000001d6ae723440
+	122	[862]	SETFIELD 	0 46 19	; "_PostMap"
+	123	[900]	CLOSURE  	19 44	; 000001d6ae725180
+	124	[878]	SETFIELD 	0 47 19	; "_PostRequest"
+	125	[921]	CLOSURE  	19 45	; 000001d6ae7246d0
+	126	[905]	SETFIELD 	0 48 19	; "_PostEvent"
+	127	[953]	CLOSURE  	19 46	; 000001d6ae724f40
+	128	[932]	SETFIELD 	0 49 19	; "Dump"
+	129	[957]	RETURN   	0 2 1	; 1 out
+	130	[957]	RETURN   	19 1 1	; 0 out
+constants (50) for 000001d6ae717ac0:
+	0	S	"_SP"
+	1	S	"MakeClass"
+	2	S	"Global/GlobalSystem/GlobalSystemBase"
+	3	S	"require"
+	4	S	"Global/GlobalSystem/MusicManager/MusicDefine"
+	5	S	"Layer"
+	6	S	"Event"
+	7	S	"StateConfig"
+	8	S	"LogLevel"
+	9	S	"pairs"
+	10	S	"ipairs"
+	11	S	"Slots"
+	12	B	true
+	13	S	"IsLogEnabled"
+	14	S	"Log"
+	15	S	"Warn"
+	16	S	"Error"
+	17	S	"SetLogLevel"
+	18	S	"OnInitialize"
+	19	S	"OnPostInitialize"
+	20	S	"OnUnInitialize"
+	21	S	"OnAllPakMounted"
+	22	S	"Acquire"
+	23	S	"Update"
+	24	S	"_SetSlot"
+	25	S	"Release"
+	26	S	"HasRequest"
+	27	S	"SetMap"
+	28	S	"PushOverlay"
+	29	S	"PopOverlay"
+	30	S	"_IsOverlayHeld"
+	31	S	"_CancelOverlayLeave"
+	32	S	"BeginLoading"
+	33	S	"EndLoading"
+	34	S	"OnMainLevelSwitchStateChange"
+	35	S	"_UpdateLoginState"
+	36	S	"_ResetState"
+	37	S	"_IgnoreInLogin"
+	38	S	"OnWorldStateEnter"
+	39	S	"ReleaseOnWorldChange"
+	40	S	"RepostMap"
+	41	S	"OnTick"
+	42	S	"_GetWinner"
+	43	S	"_GetSortedRequests"
+	44	S	"_LogArbitrate"
+	45	S	"_Flush"
+	46	S	"_PostMap"
+	47	S	"_PostRequest"
+	48	S	"_PostEvent"
+	49	S	"Dump"
+locals (37) for 000001d6ae717ac0:
+	0	MusicManager	6	131
+	1	MusicDefine	9	131
+	2	Layer	12	131
+	3	Event	12	131
+	4	StateConfig	12	131
+	5	LogLevel	13	131
+	6	REPOST_MAP_SKIP_TICKS	14	131
+	7	EventNames	16	131
+	8	(for state)	19	23
+	9	(for state)	19	23
+	10	(for state)	19	23
+	11	(for state)	19	23
+	12	Name	20	21
+	13	EventID	20	21
+	14	ValidSlots	26	131
+	15	(for state)	29	44
+	16	(for state)	29	44
+	17	(for state)	29	44
+	18	(for state)	29	44
+	19	Type	30	42
+	20	Config	30	42
+	21	(for state)	36	41
+	22	(for state)	36	41
+	23	(for state)	36	41
+	24	(for state)	36	41
+	25	_	37	39
+	26	SlotName	37	39
+	27	GetType	46	131
+	28	ApplyPostLast	47	131
+	29	CountEntries	48	131
+	30	PrintEvent	49	131
+	31	PrintEvents	50	131
+	32	PrintRequest	51	131
+	33	PrintSlots	52	131
+	34	GetCaller	53	131
+	35	PrintLog	56	131
+	36	IsLoginModule	99	131
+upvalues (1) for 000001d6ae717ac0:
+	0	_ENV	1	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:64,66> (9 instructions at 000001d6ae719ea0)
+1 param, 4 slots, 1 upvalue, 1 local, 4 constants, 0 functions
+	1	[65]	GETTABUP 	1 0 0	; _ENV "string"
+	2	[65]	GETFIELD 	1 1 1	; "match"
+	3	[65]	GETTABUP 	2 0 2	; _ENV "tostring"
+	4	[65]	MOVE     	3 0
+	5	[65]	CALL     	2 2 2	; 1 in 1 out
+	6	[65]	LOADK    	3 3	; "^([^:]+)"
+	7	[65]	TAILCALL 	1 3 0	; 2 in
+	8	[65]	RETURN   	1 0 0	; all out
+	9	[66]	RETURN0  	
+constants (4) for 000001d6ae719ea0:
+	0	S	"string"
+	1	S	"match"
+	2	S	"tostring"
+	3	S	"^([^:]+)"
+locals (1) for 000001d6ae719ea0:
+	0	Key	1	10
+upvalues (1) for 000001d6ae719ea0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:72,84> (42 instructions at 000001d6ae719f30)
+2 params, 13 slots, 1 upvalue, 16 locals, 5 constants, 0 functions
+	1	[73]	GETFIELD 	2 0 0	; "PostLast"
+	2	[73]	EQK      	2 1 1	; nil
+	3	[73]	JMP      	2	; to 6
+	4	[73]	EQK      	1 1 0	; nil
+	5	[73]	JMP      	1	; to 7
+	6	[74]	RETURN   	1 2 0	; 1 out
+	7	[76]	NEWTABLE 	2 0 0	; 0
+	8	[76]	EXTRAARG 	0
+	9	[76]	NEWTABLE 	3 0 0	; 0
+	10	[76]	EXTRAARG 	0
+	11	[77]	GETTABUP 	4 0 2	; _ENV "ipairs"
+	12	[77]	MOVE     	5 1
+	13	[77]	CALL     	4 2 5	; 1 in 4 out
+	14	[77]	TFORPREP 	4 11	; to 26
+	15	[78]	GETTABUP 	10 0 3	; _ENV "table"
+	16	[78]	GETFIELD 	10 10 4	; "insert"
+	17	[78]	GETFIELD 	11 0 0	; "PostLast"
+	18	[78]	GETTABLE 	11 11 9
+	19	[78]	TEST     	11 0
+	20	[78]	JMP      	2	; to 23
+	21	[78]	TESTSET  	11 3 1
+	22	[78]	JMP      	1	; to 24
+	23	[78]	MOVE     	11 2
+	24	[78]	MOVE     	12 9
+	25	[78]	CALL     	10 3 1	; 2 in 0 out
+	26	[77]	TFORCALL 	4 2
+	27	[77]	TFORLOOP 	4 13	; to 15
+	28	[79]	CLOSE    	4
+	29	[80]	GETTABUP 	4 0 2	; _ENV "ipairs"
+	30	[80]	MOVE     	5 3
+	31	[80]	CALL     	4 2 5	; 1 in 4 out
+	32	[80]	TFORPREP 	4 5	; to 38
+	33	[81]	GETTABUP 	10 0 3	; _ENV "table"
+	34	[81]	GETFIELD 	10 10 4	; "insert"
+	35	[81]	MOVE     	11 2
+	36	[81]	MOVE     	12 9
+	37	[81]	CALL     	10 3 1	; 2 in 0 out
+	38	[80]	TFORCALL 	4 2
+	39	[80]	TFORLOOP 	4 7	; to 33
+	40	[82]	CLOSE    	4
+	41	[83]	RETURN   	2 2 0	; 1 out
+	42	[84]	RETURN   	4 1 0	; 0 out
+constants (5) for 000001d6ae719f30:
+	0	S	"PostLast"
+	1	N	nil
+	2	S	"ipairs"
+	3	S	"table"
+	4	S	"insert"
+locals (16) for 000001d6ae719f30:
+	0	Config	1	43
+	1	Events	1	43
+	2	Ordered	11	43
+	3	Tail	11	43
+	4	(for state)	14	28
+	5	(for state)	14	28
+	6	(for state)	14	28
+	7	(for state)	14	28
+	8	_	15	26
+	9	EventID	15	26
+	10	(for state)	32	40
+	11	(for state)	32	40
+	12	(for state)	32	40
+	13	(for state)	32	40
+	14	_	33	38
+	15	EventID	33	38
+upvalues (1) for 000001d6ae719f30:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:87,93> (15 instructions at 000001d6ae71a1f0)
+1 param, 9 slots, 1 upvalue, 7 locals, 1 constant, 0 functions
+	1	[88]	LOADI    	1 0
+	2	[89]	GETTABUP 	2 0 0	; _ENV "pairs"
+	3	[89]	TESTSET  	3 0 1
+	4	[89]	JMP      	2	; to 7
+	5	[89]	NEWTABLE 	3 0 0	; 0
+	6	[89]	EXTRAARG 	0
+	7	[89]	CALL     	2 2 5	; 1 in 4 out
+	8	[89]	TFORPREP 	2 2	; to 11
+	9	[90]	ADDI     	1 1 1
+	10	[90]	MMBINI   	1 1 6 0	; __add
+	11	[89]	TFORCALL 	2 1
+	12	[89]	TFORLOOP 	2 4	; to 9
+	13	[91]	CLOSE    	2
+	14	[92]	RETURN   	1 2 0	; 1 out
+	15	[93]	RETURN   	2 1 0	; 0 out
+constants (1) for 000001d6ae71a1f0:
+	0	S	"pairs"
+locals (7) for 000001d6ae71a1f0:
+	0	Entries	1	16
+	1	Count	2	16
+	2	(for state)	8	13
+	3	(for state)	8	13
+	4	(for state)	8	13
+	5	(for state)	8	13
+	6	_	9	11
+upvalues (1) for 000001d6ae71a1f0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:96,98> (19 instructions at 000001d6ae71a300)
+1 param, 5 slots, 2 upvalues, 1 local, 6 constants, 0 functions
+	1	[97]	GETTABUP 	1 0 0	; _ENV "tostring"
+	2	[97]	GETUPVAL 	2 1	; EventNames
+	3	[97]	GETTABLE 	2 2 0
+	4	[97]	TEST     	2 1
+	5	[97]	JMP      	5	; to 11
+	6	[97]	GETTABUP 	2 0 1	; _ENV "_SP"
+	7	[97]	GETFIELD 	2 2 2	; "AudioUtil"
+	8	[97]	GETFIELD 	2 2 3	; "GetShortEventName"
+	9	[97]	MOVE     	3 0
+	10	[97]	CALL     	2 2 2	; 1 in 1 out
+	11	[97]	CALL     	1 2 2	; 1 in 1 out
+	12	[97]	LOADK    	2 4	; "("
+	13	[97]	GETTABUP 	3 0 0	; _ENV "tostring"
+	14	[97]	MOVE     	4 0
+	15	[97]	CALL     	3 2 2	; 1 in 1 out
+	16	[97]	LOADK    	4 5	; ")"
+	17	[97]	CONCAT   	1 4
+	18	[97]	RETURN1  	1
+	19	[98]	RETURN0  	
+constants (6) for 000001d6ae71a300:
+	0	S	"tostring"
+	1	S	"_SP"
+	2	S	"AudioUtil"
+	3	S	"GetShortEventName"
+	4	S	"("
+	5	S	")"
+locals (1) for 000001d6ae71a300:
+	0	EventID	1	20
+upvalues (2) for 000001d6ae71a300:
+	0	_ENV	0	0
+	1	EventNames	1	7
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:101,107> (29 instructions at 000001d6ae71a460)
+1 param, 12 slots, 2 upvalues, 8 locals, 7 constants, 0 functions
+	1	[102]	NEWTABLE 	1 0 0	; 0
+	2	[102]	EXTRAARG 	0
+	3	[103]	GETTABUP 	2 0 0	; _ENV "ipairs"
+	4	[103]	TESTSET  	3 0 1
+	5	[103]	JMP      	2	; to 8
+	6	[103]	NEWTABLE 	3 0 0	; 0
+	7	[103]	EXTRAARG 	0
+	8	[103]	CALL     	2 2 5	; 1 in 4 out
+	9	[103]	TFORPREP 	2 7	; to 17
+	10	[104]	GETTABUP 	8 0 1	; _ENV "table"
+	11	[104]	GETFIELD 	8 8 2	; "insert"
+	12	[104]	MOVE     	9 1
+	13	[104]	GETUPVAL 	10 1	; PrintEvent
+	14	[104]	MOVE     	11 7
+	15	[104]	CALL     	10 2 0	; 1 in all out
+	16	[104]	CALL     	8 0 1	; all in 0 out
+	17	[103]	TFORCALL 	2 2
+	18	[103]	TFORLOOP 	2 9	; to 10
+	19	[105]	CLOSE    	2
+	20	[106]	LOADK    	2 3	; "["
+	21	[106]	GETTABUP 	3 0 1	; _ENV "table"
+	22	[106]	GETFIELD 	3 3 4	; "concat"
+	23	[106]	MOVE     	4 1
+	24	[106]	LOADK    	5 5	; ","
+	25	[106]	CALL     	3 3 2	; 2 in 1 out
+	26	[106]	LOADK    	4 6	; "]"
+	27	[106]	CONCAT   	2 3
+	28	[106]	RETURN   	2 2 0	; 1 out
+	29	[107]	RETURN   	2 1 0	; 0 out
+constants (7) for 000001d6ae71a460:
+	0	S	"ipairs"
+	1	S	"table"
+	2	S	"insert"
+	3	S	"["
+	4	S	"concat"
+	5	S	","
+	6	S	"]"
+locals (8) for 000001d6ae71a460:
+	0	Events	1	30
+	1	Names	3	30
+	2	(for state)	9	19
+	3	(for state)	9	19
+	4	(for state)	9	19
+	5	(for state)	9	19
+	6	_	10	17
+	7	EventID	10	17
+upvalues (2) for 000001d6ae71a460:
+	0	_ENV	0	0
+	1	PrintEvent	1	12
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:110,115> (19 instructions at 000001d6ae71ae90)
+1 param, 7 slots, 1 upvalue, 1 local, 9 constants, 0 functions
+	1	[111]	EQK      	0 0 0	; nil
+	2	[111]	JMP      	2	; to 5
+	3	[112]	LOADK    	1 1	; "None"
+	4	[112]	RETURN1  	1
+	5	[114]	GETTABUP 	1 0 2	; _ENV "string"
+	6	[114]	GETFIELD 	1 1 3	; "format"
+	7	[114]	LOADK    	2 4	; "%s(%s/%s)"
+	8	[114]	GETTABUP 	3 0 5	; _ENV "tostring"
+	9	[114]	GETFIELD 	4 0 6	; "Key"
+	10	[114]	CALL     	3 2 2	; 1 in 1 out
+	11	[114]	GETTABUP 	4 0 5	; _ENV "tostring"
+	12	[114]	GETFIELD 	5 0 7	; "Layer"
+	13	[114]	CALL     	4 2 2	; 1 in 1 out
+	14	[114]	GETTABUP 	5 0 5	; _ENV "tostring"
+	15	[114]	GETFIELD 	6 0 8	; "Priority"
+	16	[114]	CALL     	5 2 0	; 1 in all out
+	17	[114]	TAILCALL 	1 0 0	; -1 in
+	18	[114]	RETURN   	1 0 0	; all out
+	19	[115]	RETURN0  	
+constants (9) for 000001d6ae71ae90:
+	0	N	nil
+	1	S	"None"
+	2	S	"string"
+	3	S	"format"
+	4	S	"%s(%s/%s)"
+	5	S	"tostring"
+	6	S	"Key"
+	7	S	"Layer"
+	8	S	"Priority"
+locals (1) for 000001d6ae71ae90:
+	0	Request	1	20
+upvalues (1) for 000001d6ae71ae90:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:118,126> (32 instructions at 000001d6ae715b50)
+1 param, 14 slots, 2 upvalues, 8 locals, 9 constants, 0 functions
+	1	[119]	NEWTABLE 	1 0 0	; 0
+	2	[119]	EXTRAARG 	0
+	3	[120]	GETTABUP 	2 0 0	; _ENV "ipairs"
+	4	[120]	GETFIELD 	3 0 1	; "Config"
+	5	[120]	GETFIELD 	3 3 2	; "Slots"
+	6	[120]	CALL     	2 2 5	; 1 in 4 out
+	7	[120]	TFORPREP 	2 15	; to 23
+	8	[121]	GETFIELD 	8 0 2	; "Slots"
+	9	[121]	GETTABLE 	8 8 7
+	10	[121]	EQK      	8 3 1	; nil
+	11	[121]	JMP      	11	; to 23
+	12	[122]	GETTABUP 	8 0 4	; _ENV "table"
+	13	[122]	GETFIELD 	8 8 5	; "insert"
+	14	[122]	MOVE     	9 1
+	15	[122]	MOVE     	10 7
+	16	[122]	LOADK    	11 6	; "="
+	17	[122]	GETUPVAL 	12 1	; PrintEvents
+	18	[122]	GETFIELD 	13 0 2	; "Slots"
+	19	[122]	GETTABLE 	13 13 7
+	20	[122]	CALL     	12 2 2	; 1 in 1 out
+	21	[122]	CONCAT   	10 3
+	22	[122]	CALL     	8 3 1	; 2 in 0 out
+	23	[120]	TFORCALL 	2 2
+	24	[120]	TFORLOOP 	2 17	; to 8
+	25	[124]	CLOSE    	2
+	26	[125]	GETTABUP 	2 0 4	; _ENV "table"
+	27	[125]	GETFIELD 	2 2 7	; "concat"
+	28	[125]	MOVE     	3 1
+	29	[125]	LOADK    	4 8	; " "
+	30	[125]	TAILCALL 	2 3 0	; 2 in
+	31	[125]	RETURN   	2 0 0	; all out
+	32	[126]	RETURN   	2 1 0	; 0 out
+constants (9) for 000001d6ae715b50:
+	0	S	"ipairs"
+	1	S	"Config"
+	2	S	"Slots"
+	3	N	nil
+	4	S	"table"
+	5	S	"insert"
+	6	S	"="
+	7	S	"concat"
+	8	S	" "
+locals (8) for 000001d6ae715b50:
+	0	Request	1	33
+	1	Slots	3	33
+	2	(for state)	7	25
+	3	(for state)	7	25
+	4	(for state)	7	25
+	5	(for state)	7	25
+	6	_	8	23
+	7	SlotName	8	23
+upvalues (2) for 000001d6ae715b50:
+	0	_ENV	0	0
+	1	PrintEvents	1	13
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:130,140> (42 instructions at 000001d6ae71d650)
+1 param, 7 slots, 1 upvalue, 3 locals, 12 constants, 0 functions
+	1	[131]	EQK      	0 0 1	; nil
+	2	[131]	JMP      	4	; to 7
+	3	[132]	GETTABUP 	1 0 1	; _ENV "tostring"
+	4	[132]	MOVE     	2 0
+	5	[132]	TAILCALL 	1 2 0	; 1 in
+	6	[132]	RETURN   	1 0 0	; all out
+	7	[134]	GETTABUP 	1 0 2	; _ENV "debug"
+	8	[134]	TEST     	1 0
+	9	[134]	JMP      	9	; to 19
+	10	[134]	GETTABUP 	1 0 2	; _ENV "debug"
+	11	[134]	GETFIELD 	1 1 3	; "getinfo"
+	12	[134]	TEST     	1 0
+	13	[134]	JMP      	5	; to 19
+	14	[134]	GETTABUP 	1 0 2	; _ENV "debug"
+	15	[134]	GETFIELD 	1 1 3	; "getinfo"
+	16	[134]	LOADI    	2 3
+	17	[134]	LOADK    	3 4	; "Sl"
+	18	[134]	CALL     	1 3 2	; 2 in 1 out
+	19	[135]	EQK      	1 0 0	; nil
+	20	[135]	JMP      	2	; to 23
+	21	[136]	LOADK    	2 5	; "Unknown"
+	22	[136]	RETURN1  	2
+	23	[138]	GETTABUP 	2 0 1	; _ENV "tostring"
+	24	[138]	GETFIELD 	3 1 6	; "source"
+	25	[138]	TEST     	3 1
+	26	[138]	JMP      	1	; to 28
+	27	[138]	GETFIELD 	3 1 7	; "short_src"
+	28	[138]	CALL     	2 2 2	; 1 in 1 out
+	29	[138]	SELF     	2 2 8k	; "match"
+	30	[138]	LOADK    	4 9	; "([^/\\@]+)$"
+	31	[138]	CALL     	2 3 2	; 2 in 1 out
+	32	[138]	TEST     	2 1
+	33	[138]	JMP      	1	; to 35
+	34	[138]	LOADK    	2 5	; "Unknown"
+	35	[139]	MOVE     	3 2
+	36	[139]	LOADK    	4 10	; ":"
+	37	[139]	GETTABUP 	5 0 1	; _ENV "tostring"
+	38	[139]	GETFIELD 	6 1 11	; "currentline"
+	39	[139]	CALL     	5 2 2	; 1 in 1 out
+	40	[139]	CONCAT   	3 3
+	41	[139]	RETURN1  	3
+	42	[140]	RETURN0  	
+constants (12) for 000001d6ae71d650:
+	0	N	nil
+	1	S	"tostring"
+	2	S	"debug"
+	3	S	"getinfo"
+	4	S	"Sl"
+	5	S	"Unknown"
+	6	S	"source"
+	7	S	"short_src"
+	8	S	"match"
+	9	S	"([^/\\@]+)$"
+	10	S	":"
+	11	S	"currentline"
+locals (3) for 000001d6ae71d650:
+	0	Caller	1	43
+	1	Info	19	43
+	2	Source	35	43
+upvalues (1) for 000001d6ae71d650:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:149,151> (13 instructions at 000001d6ae71d6e0)
+2 params, 3 slots, 2 upvalues, 2 locals, 3 constants, 0 functions
+	1	[150]	GETTABUP 	2 0 0	; LogLevel "Off"
+	2	[150]	LT       	2 1 0
+	3	[150]	JMP      	6	; to 10
+	4	[150]	GETFIELD 	2 0 1	; "LogLevel"
+	5	[150]	TEST     	2 1
+	6	[150]	JMP      	1	; to 8
+	7	[150]	GETTABUP 	2 1 2	; MusicDefine "DefaultLogLevel"
+	8	[150]	LE       	1 2 1
+	9	[150]	JMP      	1	; to 11
+	10	[150]	LFALSESKIP	2
+	11	[150]	LOADTRUE 	2
+	12	[150]	RETURN1  	2
+	13	[151]	RETURN0  	
+constants (3) for 000001d6ae71d6e0:
+	0	S	"Off"
+	1	S	"LogLevel"
+	2	S	"DefaultLogLevel"
+locals (2) for 000001d6ae71d6e0:
+	0	self	1	14
+	1	Level	1	14
+upvalues (2) for 000001d6ae71d6e0:
+	0	LogLevel	1	5
+	1	MusicDefine	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:155,177> (81 instructions at 000001d6ae71d410)
+7 params, 13 slots, 2 upvalues, 9 locals, 18 constants, 0 functions
+	1	[156]	NEWTABLE 	7 0 1	; 1
+	2	[156]	EXTRAARG 	0
+	3	[156]	LOADK    	8 0	; "[Music]["
+	4	[156]	GETTABUP 	9 0 1	; _ENV "tostring"
+	5	[156]	MOVE     	10 1
+	6	[156]	CALL     	9 2 2	; 1 in 1 out
+	7	[156]	LOADK    	10 2	; "]"
+	8	[156]	CONCAT   	8 3
+	9	[156]	GETTABUP 	9 0 1	; _ENV "tostring"
+	10	[156]	MOVE     	10 2
+	11	[156]	CALL     	9 2 0	; 1 in all out
+	12	[156]	SETLIST  	7 0 0
+	13	[157]	EQK      	3 3 1	; nil
+	14	[157]	JMP      	9	; to 24
+	15	[157]	EQK      	3 4 1	; ""
+	16	[157]	JMP      	7	; to 24
+	17	[158]	GETTABUP 	8 0 5	; _ENV "table"
+	18	[158]	GETFIELD 	8 8 6	; "insert"
+	19	[158]	MOVE     	9 7
+	20	[158]	GETTABUP 	10 0 1	; _ENV "tostring"
+	21	[158]	MOVE     	11 3
+	22	[158]	CALL     	10 2 0	; 1 in all out
+	23	[158]	CALL     	8 0 1	; all in 0 out
+	24	[160]	EQK      	5 3 1	; nil
+	25	[160]	JMP      	7	; to 33
+	26	[161]	GETTABUP 	8 0 5	; _ENV "table"
+	27	[161]	GETFIELD 	8 8 6	; "insert"
+	28	[161]	MOVE     	9 7
+	29	[161]	GETUPVAL 	10 1	; PrintEvent
+	30	[161]	MOVE     	11 5
+	31	[161]	CALL     	10 2 0	; 1 in all out
+	32	[161]	CALL     	8 0 1	; all in 0 out
+	33	[163]	EQK      	6 3 1	; nil
+	34	[163]	JMP      	9	; to 44
+	35	[164]	GETTABUP 	8 0 5	; _ENV "table"
+	36	[164]	GETFIELD 	8 8 6	; "insert"
+	37	[164]	MOVE     	9 7
+	38	[164]	LOADK    	10 7	; "pid="
+	39	[164]	GETTABUP 	11 0 1	; _ENV "tostring"
+	40	[164]	MOVE     	12 6
+	41	[164]	CALL     	11 2 2	; 1 in 1 out
+	42	[164]	CONCAT   	10 2
+	43	[164]	CALL     	8 3 1	; 2 in 0 out
+	44	[166]	EQK      	4 3 1	; nil
+	45	[166]	JMP      	7	; to 53
+	46	[166]	EQK      	4 4 1	; ""
+	47	[166]	JMP      	5	; to 53
+	48	[167]	GETTABUP 	8 0 5	; _ENV "table"
+	49	[167]	GETFIELD 	8 8 6	; "insert"
+	50	[167]	MOVE     	9 7
+	51	[167]	MOVE     	10 4
+	52	[167]	CALL     	8 3 1	; 2 in 0 out
+	53	[169]	GETTABUP 	8 0 5	; _ENV "table"
+	54	[169]	GETFIELD 	8 8 8	; "concat"
+	55	[169]	MOVE     	9 7
+	56	[169]	LOADK    	10 9	; " "
+	57	[169]	CALL     	8 3 2	; 2 in 1 out
+	58	[170]	EQK      	0 10 0	; "Warning"
+	59	[170]	JMP      	7	; to 67
+	60	[171]	GETTABUP 	9 0 11	; _ENV "_SP"
+	61	[171]	GETFIELD 	9 9 12	; "Logger"
+	62	[171]	GETFIELD 	9 9 13	; "LogWarn"
+	63	[171]	LOADK    	10 14	; "%s"
+	64	[171]	MOVE     	11 8
+	65	[171]	CALL     	9 3 1	; 2 in 0 out
+	66	[171]	JMP      	14	; to 81
+	67	[172]	EQK      	0 15 0	; "Error"
+	68	[172]	JMP      	7	; to 76
+	69	[173]	GETTABUP 	9 0 11	; _ENV "_SP"
+	70	[173]	GETFIELD 	9 9 12	; "Logger"
+	71	[173]	GETFIELD 	9 9 16	; "LogError"
+	72	[173]	LOADK    	10 14	; "%s"
+	73	[173]	MOVE     	11 8
+	74	[173]	CALL     	9 3 1	; 2 in 0 out
+	75	[173]	JMP      	5	; to 81
+	76	[175]	GETTABUP 	9 0 11	; _ENV "_SP"
+	77	[175]	GETFIELD 	9 9 12	; "Logger"
+	78	[175]	GETFIELD 	9 9 17	; "Log"
+	79	[175]	MOVE     	10 8
+	80	[175]	CALL     	9 2 1	; 1 in 0 out
+	81	[177]	RETURN0  	
+constants (18) for 000001d6ae71d410:
+	0	S	"[Music]["
+	1	S	"tostring"
+	2	S	"]"
+	3	N	nil
+	4	S	""
+	5	S	"table"
+	6	S	"insert"
+	7	S	"pid="
+	8	S	"concat"
+	9	S	" "
+	10	S	"Warning"
+	11	S	"_SP"
+	12	S	"Logger"
+	13	S	"LogWarn"
+	14	S	"%s"
+	15	S	"Error"
+	16	S	"LogError"
+	17	S	"Log"
+locals (9) for 000001d6ae71d410:
+	0	Level	1	82
+	1	Category	1	82
+	2	Action	1	82
+	3	Source	1	82
+	4	Detail	1	82
+	5	EventID	1	82
+	6	PlayingID	1	82
+	7	Parts	13	82
+	8	Message	58	82
+upvalues (2) for 000001d6ae71d410:
+	0	_ENV	0	0
+	1	PrintEvent	1	12
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:181,186> (16 instructions at 000001d6ae71cd50)
+8 params, 16 slots, 1 upvalue, 8 locals, 1 constant, 0 functions
+	1	[182]	SELF     	8 0 0k	; "IsLogEnabled"
+	2	[182]	MOVE     	10 1
+	3	[182]	CALL     	8 3 2	; 2 in 1 out
+	4	[182]	TEST     	8 1
+	5	[182]	JMP      	1	; to 7
+	6	[183]	RETURN0  	
+	7	[185]	GETUPVAL 	8 0	; PrintLog
+	8	[185]	MOVE     	9 1
+	9	[185]	MOVE     	10 2
+	10	[185]	MOVE     	11 3
+	11	[185]	MOVE     	12 4
+	12	[185]	MOVE     	13 5
+	13	[185]	MOVE     	14 6
+	14	[185]	MOVE     	15 7
+	15	[185]	CALL     	8 8 1	; 7 in 0 out
+	16	[186]	RETURN0  	
+constants (1) for 000001d6ae71cd50:
+	0	S	"IsLogEnabled"
+locals (8) for 000001d6ae71cd50:
+	0	self	1	17
+	1	Level	1	17
+	2	Category	1	17
+	3	Action	1	17
+	4	Source	1	17
+	5	Detail	1	17
+	6	EventID	1	17
+	7	PlayingID	1	17
+upvalues (1) for 000001d6ae71cd50:
+	0	PrintLog	1	17
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:190,192> (10 instructions at 000001d6ae71cde0)
+7 params, 15 slots, 1 upvalue, 7 locals, 1 constant, 0 functions
+	1	[191]	GETUPVAL 	7 0	; PrintLog
+	2	[191]	LOADK    	8 0	; "Warning"
+	3	[191]	MOVE     	9 1
+	4	[191]	MOVE     	10 2
+	5	[191]	MOVE     	11 3
+	6	[191]	MOVE     	12 4
+	7	[191]	MOVE     	13 5
+	8	[191]	MOVE     	14 6
+	9	[191]	CALL     	7 8 1	; 7 in 0 out
+	10	[192]	RETURN0  	
+constants (1) for 000001d6ae71cde0:
+	0	S	"Warning"
+locals (7) for 000001d6ae71cde0:
+	0	self	1	11
+	1	Category	1	11
+	2	Action	1	11
+	3	Source	1	11
+	4	Detail	1	11
+	5	EventID	1	11
+	6	PlayingID	1	11
+upvalues (1) for 000001d6ae71cde0:
+	0	PrintLog	1	17
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:196,198> (10 instructions at 000001d6ae71c840)
+7 params, 15 slots, 1 upvalue, 7 locals, 1 constant, 0 functions
+	1	[197]	GETUPVAL 	7 0	; PrintLog
+	2	[197]	LOADK    	8 0	; "Error"
+	3	[197]	MOVE     	9 1
+	4	[197]	MOVE     	10 2
+	5	[197]	MOVE     	11 3
+	6	[197]	MOVE     	12 4
+	7	[197]	MOVE     	13 5
+	8	[197]	MOVE     	14 6
+	9	[197]	CALL     	7 8 1	; 7 in 0 out
+	10	[198]	RETURN0  	
+constants (1) for 000001d6ae71c840:
+	0	S	"Error"
+locals (7) for 000001d6ae71c840:
+	0	self	1	11
+	1	Category	1	11
+	2	Action	1	11
+	3	Source	1	11
+	4	Detail	1	11
+	5	EventID	1	11
+	6	PlayingID	1	11
+upvalues (1) for 000001d6ae71c840:
+	0	PrintLog	1	17
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:202,209> (40 instructions at 000001d6ae71ce70)
+2 params, 10 slots, 3 upvalues, 2 locals, 14 constants, 0 functions
+	1	[203]	GETTABUP 	2 0 0	; _ENV "type"
+	2	[203]	MOVE     	3 1
+	3	[203]	CALL     	2 2 2	; 1 in 1 out
+	4	[203]	EQK      	2 1 0	; "number"
+	5	[203]	JMP      	10	; to 16
+	6	[203]	MODK     	2 1 2	; 1
+	7	[203]	MMBINK   	1 2 9 0	; __mod 1
+	8	[203]	EQI      	2 0 0
+	9	[203]	JMP      	6	; to 16
+	10	[203]	GETTABUP 	2 1 3	; LogLevel "Off"
+	11	[203]	LT       	1 2 1
+	12	[203]	JMP      	3	; to 16
+	13	[203]	GETTABUP 	2 1 4	; LogLevel "Verbose"
+	14	[203]	LT       	2 1 0
+	15	[203]	JMP      	12	; to 28
+	16	[204]	SELF     	2 0 5k	; "Warn"
+	17	[204]	LOADK    	4 6	; "Lifecycle"
+	18	[204]	LOADK    	5 7	; "SetLogLevel"
+	19	[204]	LOADNIL  	6 0	; 1 out
+	20	[204]	LOADK    	7 8	; "invalid="
+	21	[204]	GETTABUP 	8 0 9	; _ENV "tostring"
+	22	[204]	MOVE     	9 1
+	23	[204]	CALL     	8 2 2	; 1 in 1 out
+	24	[204]	LOADK    	9 10	; " expected=0/1/2/3"
+	25	[204]	CONCAT   	7 3
+	26	[204]	CALL     	2 6 1	; 5 in 0 out
+	27	[205]	RETURN0  	
+	28	[207]	SETFIELD 	0 11 1	; "LogLevel"
+	29	[208]	GETUPVAL 	2 2	; PrintLog
+	30	[208]	LOADK    	3 12	; "Control"
+	31	[208]	LOADK    	4 6	; "Lifecycle"
+	32	[208]	LOADK    	5 7	; "SetLogLevel"
+	33	[208]	LOADNIL  	6 0	; 1 out
+	34	[208]	LOADK    	7 13	; "level="
+	35	[208]	GETTABUP 	8 0 9	; _ENV "tostring"
+	36	[208]	MOVE     	9 1
+	37	[208]	CALL     	8 2 2	; 1 in 1 out
+	38	[208]	CONCAT   	7 2
+	39	[208]	CALL     	2 6 1	; 5 in 0 out
+	40	[209]	RETURN0  	
+constants (14) for 000001d6ae71ce70:
+	0	S	"type"
+	1	S	"number"
+	2	I	1
+	3	S	"Off"
+	4	S	"Verbose"
+	5	S	"Warn"
+	6	S	"Lifecycle"
+	7	S	"SetLogLevel"
+	8	S	"invalid="
+	9	S	"tostring"
+	10	S	" expected=0/1/2/3"
+	11	S	"LogLevel"
+	12	S	"Control"
+	13	S	"level="
+locals (2) for 000001d6ae71ce70:
+	0	self	1	41
+	1	Level	1	41
+upvalues (3) for 000001d6ae71ce70:
+	0	_ENV	0	0
+	1	LogLevel	1	5
+	2	PrintLog	1	17
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:216,233> (33 instructions at 000001d6ae71d260)
+1 param, 5 slots, 2 upvalues, 1 local, 23 constants, 0 functions
+	1	[217]	NEWTABLE 	1 0 0	; 0
+	2	[217]	EXTRAARG 	0
+	3	[217]	SETFIELD 	0 0 1	; "StateRequests"
+	4	[218]	SETFIELD 	0 1 2k	; "CurrentMap" nil
+	5	[219]	NEWTABLE 	1 0 0	; 0
+	6	[219]	EXTRAARG 	0
+	7	[219]	SETFIELD 	0 3 1	; "OverlayRefs"
+	8	[220]	NEWTABLE 	1 0 0	; 0
+	9	[220]	EXTRAARG 	0
+	10	[220]	SETFIELD 	0 4 1	; "OverlayLeaveCallers"
+	11	[221]	NEWTABLE 	1 0 0	; 0
+	12	[221]	EXTRAARG 	0
+	13	[221]	SETFIELD 	0 5 1	; "LastPosted"
+	14	[222]	NEWTABLE 	1 0 0	; 0
+	15	[222]	EXTRAARG 	0
+	16	[222]	SETFIELD 	0 6 1	; "OverlayLeaveQueue"
+	17	[223]	SETFIELD 	0 7 8k	; "bDirty" false
+	18	[224]	SETFIELD 	0 9 10k	; "AcquireOrder" 0
+	19	[225]	SETFIELD 	0 11 10k	; "PostCount" 0
+	20	[226]	SETFIELD 	0 12 10k	; "TickCount" 0
+	21	[227]	SETFIELD 	0 13 8k	; "bInLogin" false
+	22	[228]	SETFIELD 	0 14 8k	; "bLoadingInLogin" false
+	23	[229]	GETTABUP 	1 0 16	; MusicDefine "DefaultLogLevel"
+	24	[229]	SETFIELD 	0 15 1	; "LogLevel"
+	25	[231]	SETFIELD 	0 17 8k	; "bPreloaded" false
+	26	[232]	GETTABUP 	1 1 19	; _ENV "_SP"
+	27	[232]	GETFIELD 	1 1 20	; "VersionUpdateManager"
+	28	[232]	SELF     	1 1 21k	; "RegisterOnAllPakMounted"
+	29	[232]	MOVE     	3 0
+	30	[232]	GETFIELD 	4 0 22	; "OnAllPakMounted"
+	31	[232]	CALL     	1 4 2	; 3 in 1 out
+	32	[232]	SETFIELD 	0 18 1	; "AllPakMountedHandle"
+	33	[233]	RETURN0  	
+constants (23) for 000001d6ae71d260:
+	0	S	"StateRequests"
+	1	S	"CurrentMap"
+	2	N	nil
+	3	S	"OverlayRefs"
+	4	S	"OverlayLeaveCallers"
+	5	S	"LastPosted"
+	6	S	"OverlayLeaveQueue"
+	7	S	"bDirty"
+	8	B	false
+	9	S	"AcquireOrder"
+	10	I	0
+	11	S	"PostCount"
+	12	S	"TickCount"
+	13	S	"bInLogin"
+	14	S	"bLoadingInLogin"
+	15	S	"LogLevel"
+	16	S	"DefaultLogLevel"
+	17	S	"bPreloaded"
+	18	S	"AllPakMountedHandle"
+	19	S	"_SP"
+	20	S	"VersionUpdateManager"
+	21	S	"RegisterOnAllPakMounted"
+	22	S	"OnAllPakMounted"
+locals (1) for 000001d6ae71d260:
+	0	self	1	34
+upvalues (2) for 000001d6ae71d260:
+	0	MusicDefine	1	1
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:236,245> (50 instructions at 000001d6ae71d380)
+1 param, 12 slots, 3 upvalues, 1 local, 27 constants, 0 functions
+	1	[237]	GETTABUP 	1 0 1	; _ENV "_SP"
+	2	[237]	GETFIELD 	1 1 2	; "LuaCoreTicker"
+	3	[237]	SELF     	1 1 3k	; "RegisterLuaCoreTick_Global"
+	4	[237]	MOVE     	3 0
+	5	[237]	GETFIELD 	4 0 4	; "OnTick"
+	6	[237]	CALL     	1 4 2	; 3 in 1 out
+	7	[237]	SETFIELD 	0 0 1	; "TickHandle"
+	8	[238]	GETTABUP 	1 0 1	; _ENV "_SP"
+	9	[238]	GETFIELD 	1 1 6	; "SceneManager"
+	10	[238]	GETFIELD 	1 1 7	; "OnMainLevelSwitchStateChange"
+	11	[238]	SELF     	1 1 8k	; "Register"
+	12	[238]	MOVE     	3 0
+	13	[238]	GETFIELD 	4 0 7	; "OnMainLevelSwitchStateChange"
+	14	[238]	CALL     	1 4 2	; 3 in 1 out
+	15	[238]	SETFIELD 	0 5 1	; "SwitchHandle"
+	16	[239]	GETTABUP 	1 0 1	; _ENV "_SP"
+	17	[239]	GETFIELD 	1 1 10	; "WorldStateSystem"
+	18	[239]	SELF     	1 1 11k	; "RegisterOnWorldStateEnter"
+	19	[239]	MOVE     	3 0
+	20	[239]	GETFIELD 	4 0 12	; "OnWorldStateEnter"
+	21	[239]	CALL     	1 4 2	; 3 in 1 out
+	22	[239]	SETFIELD 	0 9 1	; "WSEnterHandle"
+	23	[241]	SELF     	1 0 13k	; "Acquire"
+	24	[241]	LOADK    	3 14	; "Explore"
+	25	[241]	NEWTABLE 	4 1 0	; 0
+	26	[241]	EXTRAARG 	0
+	27	[241]	NEWTABLE 	5 0 1	; 1
+	28	[241]	EXTRAARG 	0
+	29	[241]	GETTABUP 	6 1 16	; Event "AKE_Set_State_Gameplay_Explore"
+	30	[241]	SETLIST  	5 1 0
+	31	[241]	SETFIELD 	4 15 5	; "State"
+	32	[241]	CALL     	1 4 1	; 3 in 0 out
+	33	[242]	SELF     	1 0 17k	; "_UpdateLoginState"
+	34	[242]	CALL     	1 2 1	; 1 in 0 out
+	35	[244]	SELF     	1 0 18k	; "Log"
+	36	[244]	GETTABUP 	3 2 19	; LogLevel "Verbose"
+	37	[244]	LOADK    	4 20	; "Lifecycle"
+	38	[244]	LOADK    	5 21	; "Ready"
+	39	[244]	LOADNIL  	6 0	; 1 out
+	40	[244]	LOADK    	7 22	; "logLevel="
+	41	[244]	GETTABUP 	8 0 23	; _ENV "tostring"
+	42	[244]	GETFIELD 	9 0 24	; "LogLevel"
+	43	[244]	CALL     	8 2 2	; 1 in 1 out
+	44	[244]	LOADK    	9 25	; " login="
+	45	[244]	GETTABUP 	10 0 23	; _ENV "tostring"
+	46	[244]	GETFIELD 	11 0 26	; "bInLogin"
+	47	[244]	CALL     	10 2 2	; 1 in 1 out
+	48	[244]	CONCAT   	7 4
+	49	[244]	CALL     	1 7 1	; 6 in 0 out
+	50	[245]	RETURN0  	
+constants (27) for 000001d6ae71d380:
+	0	S	"TickHandle"
+	1	S	"_SP"
+	2	S	"LuaCoreTicker"
+	3	S	"RegisterLuaCoreTick_Global"
+	4	S	"OnTick"
+	5	S	"SwitchHandle"
+	6	S	"SceneManager"
+	7	S	"OnMainLevelSwitchStateChange"
+	8	S	"Register"
+	9	S	"WSEnterHandle"
+	10	S	"WorldStateSystem"
+	11	S	"RegisterOnWorldStateEnter"
+	12	S	"OnWorldStateEnter"
+	13	S	"Acquire"
+	14	S	"Explore"
+	15	S	"State"
+	16	S	"AKE_Set_State_Gameplay_Explore"
+	17	S	"_UpdateLoginState"
+	18	S	"Log"
+	19	S	"Verbose"
+	20	S	"Lifecycle"
+	21	S	"Ready"
+	22	S	"logLevel="
+	23	S	"tostring"
+	24	S	"LogLevel"
+	25	S	" login="
+	26	S	"bInLogin"
+locals (1) for 000001d6ae71d380:
+	0	self	1	51
+upvalues (3) for 000001d6ae71d380:
+	0	_ENV	0	0
+	1	Event	1	3
+	2	LogLevel	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:248,258> (31 instructions at 000001d6ae71d0b0)
+1 param, 4 slots, 2 upvalues, 1 local, 19 constants, 0 functions
+	1	[249]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[249]	GETFIELD 	1 1 1	; "LuaCoreTicker"
+	3	[249]	SELF     	1 1 2k	; "UnRegisterLuaCoreTick_Global"
+	4	[249]	GETFIELD 	3 0 3	; "TickHandle"
+	5	[249]	CALL     	1 3 1	; 2 in 0 out
+	6	[250]	GETTABUP 	1 0 0	; _ENV "_SP"
+	7	[250]	GETFIELD 	1 1 4	; "SceneManager"
+	8	[250]	GETFIELD 	1 1 5	; "OnMainLevelSwitchStateChange"
+	9	[250]	SELF     	1 1 6k	; "UnRegister"
+	10	[250]	GETFIELD 	3 0 7	; "SwitchHandle"
+	11	[250]	CALL     	1 3 1	; 2 in 0 out
+	12	[251]	GETTABUP 	1 0 0	; _ENV "_SP"
+	13	[251]	GETFIELD 	1 1 8	; "WorldStateSystem"
+	14	[251]	SELF     	1 1 9k	; "UnRegisterOnWorldStateEnter"
+	15	[251]	GETFIELD 	3 0 10	; "WSEnterHandle"
+	16	[251]	CALL     	1 3 1	; 2 in 0 out
+	17	[252]	GETTABUP 	1 0 0	; _ENV "_SP"
+	18	[252]	GETFIELD 	1 1 11	; "VersionUpdateManager"
+	19	[252]	SELF     	1 1 12k	; "UnregisterOnAllPakMounted"
+	20	[252]	GETFIELD 	3 0 13	; "AllPakMountedHandle"
+	21	[252]	CALL     	1 3 1	; 2 in 0 out
+	22	[254]	GETFIELD 	1 0 14	; "bPreloaded"
+	23	[254]	TEST     	1 0
+	24	[254]	JMP      	6	; to 31
+	25	[255]	SETFIELD 	0 14 15k	; "bPreloaded" false
+	26	[256]	GETTABUP 	1 0 0	; _ENV "_SP"
+	27	[256]	GETFIELD 	1 1 16	; "AudioUtil"
+	28	[256]	GETFIELD 	1 1 17	; "ReleaseAudioEventAssetByTab"
+	29	[256]	GETTABUP 	2 1 18	; MusicDefine "PreloadEvents"
+	30	[256]	CALL     	1 2 1	; 1 in 0 out
+	31	[258]	RETURN0  	
+constants (19) for 000001d6ae71d0b0:
+	0	S	"_SP"
+	1	S	"LuaCoreTicker"
+	2	S	"UnRegisterLuaCoreTick_Global"
+	3	S	"TickHandle"
+	4	S	"SceneManager"
+	5	S	"OnMainLevelSwitchStateChange"
+	6	S	"UnRegister"
+	7	S	"SwitchHandle"
+	8	S	"WorldStateSystem"
+	9	S	"UnRegisterOnWorldStateEnter"
+	10	S	"WSEnterHandle"
+	11	S	"VersionUpdateManager"
+	12	S	"UnregisterOnAllPakMounted"
+	13	S	"AllPakMountedHandle"
+	14	S	"bPreloaded"
+	15	B	false
+	16	S	"AudioUtil"
+	17	S	"ReleaseAudioEventAssetByTab"
+	18	S	"PreloadEvents"
+locals (1) for 000001d6ae71d0b0:
+	0	self	1	32
+upvalues (2) for 000001d6ae71d0b0:
+	0	_ENV	0	0
+	1	MusicDefine	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:261,268> (21 instructions at 000001d6ae71d4a0)
+1 param, 9 slots, 4 upvalues, 1 local, 11 constants, 0 functions
+	1	[262]	GETFIELD 	1 0 0	; "bPreloaded"
+	2	[262]	TEST     	1 0
+	3	[262]	JMP      	1	; to 5
+	4	[263]	RETURN0  	
+	5	[265]	SETFIELD 	0 0 1k	; "bPreloaded" true
+	6	[266]	SELF     	1 0 2k	; "Log"
+	7	[266]	GETTABUP 	3 0 3	; LogLevel "Verbose"
+	8	[266]	LOADK    	4 4	; "Lifecycle"
+	9	[266]	LOADK    	5 5	; "Preload"
+	10	[266]	LOADNIL  	6 0	; 1 out
+	11	[266]	GETUPVAL 	7 1	; PrintEvents
+	12	[266]	GETTABUP 	8 2 6	; MusicDefine "PreloadEvents"
+	13	[266]	CALL     	7 2 0	; 1 in all out
+	14	[266]	CALL     	1 0 1	; all in 0 out
+	15	[267]	GETTABUP 	1 3 7	; _ENV "_SP"
+	16	[267]	GETFIELD 	1 1 8	; "AudioUtil"
+	17	[267]	GETFIELD 	1 1 9	; "LoadAudioEventAssetAsyncByTab"
+	18	[267]	GETTABUP 	2 2 6	; MusicDefine "PreloadEvents"
+	19	[267]	LOADK    	3 10	; "MusicManager"
+	20	[267]	CALL     	1 3 1	; 2 in 0 out
+	21	[268]	RETURN0  	
+constants (11) for 000001d6ae71d4a0:
+	0	S	"bPreloaded"
+	1	B	true
+	2	S	"Log"
+	3	S	"Verbose"
+	4	S	"Lifecycle"
+	5	S	"Preload"
+	6	S	"PreloadEvents"
+	7	S	"_SP"
+	8	S	"AudioUtil"
+	9	S	"LoadAudioEventAssetAsyncByTab"
+	10	S	"MusicManager"
+locals (1) for 000001d6ae71d4a0:
+	0	self	1	22
+upvalues (4) for 000001d6ae71d4a0:
+	0	LogLevel	1	5
+	1	PrintEvents	1	13
+	2	MusicDefine	1	1
+	3	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:282,317> (118 instructions at 000001d6ae71d140)
+4 params, 22 slots, 9 upvalues, 14 locals, 28 constants, 0 functions
+	1	[283]	GETUPVAL 	4 0	; GetCaller
+	2	[283]	MOVE     	5 3
+	3	[283]	CALL     	4 2 2	; 1 in 1 out
+	4	[283]	MOVE     	3 4
+	5	[285]	SELF     	4 0 0k	; "_IgnoreInLogin"
+	6	[285]	LOADK    	6 1	; "Acquire"
+	7	[285]	MOVE     	7 1
+	8	[285]	MOVE     	8 3
+	9	[285]	CALL     	4 5 2	; 4 in 1 out
+	10	[285]	TEST     	4 0
+	11	[285]	JMP      	1	; to 13
+	12	[286]	RETURN   	4 1 0	; 0 out
+	13	[289]	GETUPVAL 	4 1	; GetType
+	14	[289]	MOVE     	5 1
+	15	[289]	CALL     	4 2 2	; 1 in 1 out
+	16	[289]	TEST     	4 1
+	17	[289]	JMP      	1	; to 19
+	18	[289]	LOADK    	4 2	; ""
+	19	[291]	GETUPVAL 	5 2	; StateConfig
+	20	[291]	GETTABLE 	5 5 4
+	21	[292]	EQK      	5 3 0	; nil
+	22	[292]	JMP      	9	; to 32
+	23	[293]	SELF     	6 0 4k	; "Warn"
+	24	[293]	LOADK    	8 5	; "Request"
+	25	[293]	LOADK    	9 6	; "UnknownType"
+	26	[293]	MOVE     	10 1
+	27	[293]	LOADK    	11 7	; "@"
+	28	[293]	MOVE     	12 3
+	29	[293]	CONCAT   	11 2
+	30	[293]	CALL     	6 6 1	; 5 in 0 out
+	31	[294]	RETURN   	6 1 0	; 0 out
+	32	[297]	GETFIELD 	6 0 8	; "AcquireOrder"
+	33	[297]	ADDI     	6 6 1
+	34	[297]	MMBINI   	6 1 6 0	; __add
+	35	[297]	SETFIELD 	0 8 6	; "AcquireOrder"
+	36	[299]	NEWTABLE 	6 5 0	; 0
+	37	[299]	EXTRAARG 	0
+	38	[300]	SETFIELD 	6 9 1	; "Key"
+	39	[300]	SETFIELD 	6 10 4	; "Type"
+	40	[300]	SETFIELD 	6 11 5	; "Config"
+	41	[300]	GETFIELD 	7 5 12	; "Layer"
+	42	[300]	SETFIELD 	6 12 7	; "Layer"
+	43	[300]	GETFIELD 	7 5 13	; "Priority"
+	44	[300]	SETFIELD 	6 13 7	; "Priority"
+	45	[301]	GETFIELD 	7 0 8	; "AcquireOrder"
+	46	[301]	SETFIELD 	6 8 7	; "AcquireOrder"
+	47	[301]	NEWTABLE 	7 0 0	; 0
+	48	[301]	EXTRAARG 	0
+	49	[301]	SETFIELD 	6 14 7	; "Slots"
+	50	[301]	NEWTABLE 	7 0 0	; 0
+	51	[301]	EXTRAARG 	0
+	52	[301]	SETFIELD 	6 15 7	; "SlotCallers"
+	53	[301]	SETFIELD 	6 16 3	; "Caller"
+	54	[303]	GETTABUP 	7 3 17	; _ENV "pairs"
+	55	[303]	TESTSET  	8 2 1
+	56	[303]	JMP      	2	; to 59
+	57	[303]	NEWTABLE 	8 0 0	; 0
+	58	[303]	EXTRAARG 	0
+	59	[303]	CALL     	7 2 5	; 1 in 4 out
+	60	[303]	TFORPREP 	7 26	; to 87
+	61	[304]	GETUPVAL 	13 4	; ValidSlots
+	62	[304]	GETTABLE 	13 13 4
+	63	[304]	GETTABLE 	13 13 11
+	64	[304]	TEST     	13 0
+	65	[304]	JMP      	9	; to 75
+	66	[305]	GETFIELD 	13 6 14	; "Slots"
+	67	[305]	GETUPVAL 	14 5	; ApplyPostLast
+	68	[305]	MOVE     	15 5
+	69	[305]	MOVE     	16 12
+	70	[305]	CALL     	14 3 2	; 2 in 1 out
+	71	[305]	SETTABLE 	13 11 14
+	72	[306]	GETFIELD 	13 6 15	; "SlotCallers"
+	73	[306]	SETTABLE 	13 11 3
+	74	[306]	JMP      	12	; to 87
+	75	[308]	SELF     	13 0 4k	; "Warn"
+	76	[308]	LOADK    	15 5	; "Request"
+	77	[308]	LOADK    	16 18	; "UnknownSlot"
+	78	[308]	MOVE     	17 1
+	79	[308]	LOADK    	18 19	; "slot="
+	80	[308]	GETTABUP 	19 3 20	; _ENV "tostring"
+	81	[308]	MOVE     	20 11
+	82	[308]	CALL     	19 2 2	; 1 in 1 out
+	83	[308]	LOADK    	20 21	; " @"
+	84	[308]	MOVE     	21 3
+	85	[308]	CONCAT   	18 4
+	86	[308]	CALL     	13 6 1	; 5 in 0 out
+	87	[303]	TFORCALL 	7 2
+	88	[303]	TFORLOOP 	7 28	; to 61
+	89	[310]	CLOSE    	7
+	90	[312]	GETFIELD 	7 0 22	; "StateRequests"
+	91	[312]	GETTABLE 	7 7 1
+	92	[312]	EQK      	7 3 0	; nil
+	93	[312]	JMP      	1	; to 95
+	94	[312]	LFALSESKIP	7
+	95	[312]	LOADTRUE 	7
+	96	[313]	GETFIELD 	8 0 22	; "StateRequests"
+	97	[313]	SETTABLE 	8 1 6
+	98	[314]	SETFIELD 	0 23 24k	; "bDirty" true
+	99	[316]	SELF     	8 0 25k	; "Log"
+	100	[316]	GETTABUP 	10 6 26	; LogLevel "Flow"
+	101	[316]	LOADK    	11 5	; "Request"
+	102	[316]	TEST     	7 0
+	103	[316]	JMP      	3	; to 107
+	104	[316]	LOADK    	12 27	; "Reacquire"
+	105	[316]	TEST     	12 1
+	106	[316]	JMP      	1	; to 108
+	107	[316]	LOADK    	12 1	; "Acquire"
+	108	[316]	GETUPVAL 	13 7	; PrintRequest
+	109	[316]	MOVE     	14 6
+	110	[316]	CALL     	13 2 2	; 1 in 1 out
+	111	[316]	GETUPVAL 	14 8	; PrintSlots
+	112	[316]	MOVE     	15 6
+	113	[316]	CALL     	14 2 2	; 1 in 1 out
+	114	[316]	LOADK    	15 21	; " @"
+	115	[316]	MOVE     	16 3
+	116	[316]	CONCAT   	14 3
+	117	[316]	CALL     	8 7 1	; 6 in 0 out
+	118	[317]	RETURN   	8 1 0	; 0 out
+constants (28) for 000001d6ae71d140:
+	0	S	"_IgnoreInLogin"
+	1	S	"Acquire"
+	2	S	""
+	3	N	nil
+	4	S	"Warn"
+	5	S	"Request"
+	6	S	"UnknownType"
+	7	S	"@"
+	8	S	"AcquireOrder"
+	9	S	"Key"
+	10	S	"Type"
+	11	S	"Config"
+	12	S	"Layer"
+	13	S	"Priority"
+	14	S	"Slots"
+	15	S	"SlotCallers"
+	16	S	"Caller"
+	17	S	"pairs"
+	18	S	"UnknownSlot"
+	19	S	"slot="
+	20	S	"tostring"
+	21	S	" @"
+	22	S	"StateRequests"
+	23	S	"bDirty"
+	24	B	true
+	25	S	"Log"
+	26	S	"Flow"
+	27	S	"Reacquire"
+locals (14) for 000001d6ae71d140:
+	0	self	1	119
+	1	Key	1	119
+	2	Slots	1	119
+	3	Caller	1	119
+	4	Type	19	119
+	5	Config	21	119
+	6	Request	54	119
+	7	(for state)	60	89
+	8	(for state)	60	89
+	9	(for state)	60	89
+	10	(for state)	60	89
+	11	SlotName	61	87
+	12	Events	61	87
+	13	bReplace	96	119
+upvalues (9) for 000001d6ae71d140:
+	0	GetCaller	1	16
+	1	GetType	1	9
+	2	StateConfig	1	4
+	3	_ENV	0	0
+	4	ValidSlots	1	8
+	5	ApplyPostLast	1	10
+	6	LogLevel	1	5
+	7	PrintRequest	1	14
+	8	PrintSlots	1	15
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:326,334> (37 instructions at 000001d6ae71d5c0)
+5 params, 16 slots, 4 upvalues, 5 locals, 9 constants, 0 functions
+	1	[327]	GETUPVAL 	5 0	; GetCaller
+	2	[327]	MOVE     	6 4
+	3	[327]	CALL     	5 2 2	; 1 in 1 out
+	4	[327]	MOVE     	4 5
+	5	[328]	SELF     	5 0 0k	; "_IgnoreInLogin"
+	6	[328]	LOADK    	7 1	; "Update"
+	7	[328]	MOVE     	8 1
+	8	[328]	MOVE     	9 4
+	9	[328]	CALL     	5 5 2	; 4 in 1 out
+	10	[328]	TEST     	5 0
+	11	[328]	JMP      	1	; to 13
+	12	[329]	RETURN0  	
+	13	[331]	SELF     	5 0 2k	; "_SetSlot"
+	14	[331]	MOVE     	7 1
+	15	[331]	MOVE     	8 2
+	16	[331]	MOVE     	9 3
+	17	[331]	MOVE     	10 4
+	18	[331]	CALL     	5 6 2	; 5 in 1 out
+	19	[331]	TEST     	5 0
+	20	[331]	JMP      	16	; to 37
+	21	[332]	SELF     	5 0 3k	; "Log"
+	22	[332]	GETTABUP 	7 1 4	; LogLevel "Flow"
+	23	[332]	LOADK    	8 5	; "Request"
+	24	[332]	LOADK    	9 1	; "Update"
+	25	[332]	MOVE     	10 1
+	26	[332]	GETTABUP 	11 2 6	; _ENV "tostring"
+	27	[332]	MOVE     	12 2
+	28	[332]	CALL     	11 2 2	; 1 in 1 out
+	29	[332]	LOADK    	12 7	; "="
+	30	[332]	GETUPVAL 	13 3	; PrintEvents
+	31	[332]	MOVE     	14 3
+	32	[332]	CALL     	13 2 2	; 1 in 1 out
+	33	[332]	LOADK    	14 8	; " @"
+	34	[332]	MOVE     	15 4
+	35	[332]	CONCAT   	11 5
+	36	[332]	CALL     	5 7 1	; 6 in 0 out
+	37	[334]	RETURN0  	
+constants (9) for 000001d6ae71d5c0:
+	0	S	"_IgnoreInLogin"
+	1	S	"Update"
+	2	S	"_SetSlot"
+	3	S	"Log"
+	4	S	"Flow"
+	5	S	"Request"
+	6	S	"tostring"
+	7	S	"="
+	8	S	" @"
+locals (5) for 000001d6ae71d5c0:
+	0	self	1	38
+	1	Key	1	38
+	2	SlotName	1	38
+	3	Events	1	38
+	4	Caller	1	38
+upvalues (4) for 000001d6ae71d5c0:
+	0	GetCaller	1	16
+	1	LogLevel	1	5
+	2	_ENV	0	0
+	3	PrintEvents	1	13
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:338,352> (53 instructions at 000001d6ae71c8d0)
+5 params, 16 slots, 4 upvalues, 6 locals, 16 constants, 0 functions
+	1	[339]	GETFIELD 	5 0 0	; "StateRequests"
+	2	[339]	GETTABLE 	5 5 1
+	3	[340]	EQK      	5 1 0	; nil
+	4	[340]	JMP      	17	; to 22
+	5	[341]	SELF     	6 0 2k	; "Warn"
+	6	[341]	LOADK    	8 3	; "Request"
+	7	[341]	LOADK    	9 4	; "UpdateNoRequest"
+	8	[341]	MOVE     	10 1
+	9	[341]	GETTABUP 	11 0 5	; _ENV "tostring"
+	10	[341]	MOVE     	12 2
+	11	[341]	CALL     	11 2 2	; 1 in 1 out
+	12	[341]	LOADK    	12 6	; "="
+	13	[341]	GETUPVAL 	13 1	; PrintEvents
+	14	[341]	MOVE     	14 3
+	15	[341]	CALL     	13 2 2	; 1 in 1 out
+	16	[341]	LOADK    	14 7	; " @"
+	17	[341]	MOVE     	15 4
+	18	[341]	CONCAT   	11 5
+	19	[341]	CALL     	6 6 1	; 5 in 0 out
+	20	[342]	LOADFALSE	6
+	21	[342]	RETURN1  	6
+	22	[344]	GETFIELD 	7 5 8	; "Type"
+	23	[344]	GETUPVAL 	6 2	; ValidSlots
+	24	[344]	GETTABLE 	6 6 7
+	25	[344]	GETTABLE 	6 6 2
+	26	[344]	TEST     	6 1
+	27	[344]	JMP      	14	; to 42
+	28	[345]	SELF     	6 0 2k	; "Warn"
+	29	[345]	LOADK    	8 3	; "Request"
+	30	[345]	LOADK    	9 9	; "UnknownSlot"
+	31	[345]	MOVE     	10 1
+	32	[345]	LOADK    	11 10	; "slot="
+	33	[345]	GETTABUP 	12 0 5	; _ENV "tostring"
+	34	[345]	MOVE     	13 2
+	35	[345]	CALL     	12 2 2	; 1 in 1 out
+	36	[345]	LOADK    	13 7	; " @"
+	37	[345]	MOVE     	14 4
+	38	[345]	CONCAT   	11 4
+	39	[345]	CALL     	6 6 1	; 5 in 0 out
+	40	[346]	LOADFALSE	6
+	41	[346]	RETURN1  	6
+	42	[348]	GETFIELD 	6 5 11	; "Slots"
+	43	[348]	GETUPVAL 	7 3	; ApplyPostLast
+	44	[348]	GETFIELD 	8 5 12	; "Config"
+	45	[348]	MOVE     	9 3
+	46	[348]	CALL     	7 3 2	; 2 in 1 out
+	47	[348]	SETTABLE 	6 2 7
+	48	[349]	GETFIELD 	6 5 13	; "SlotCallers"
+	49	[349]	SETTABLE 	6 2 4
+	50	[350]	SETFIELD 	0 14 15k	; "bDirty" true
+	51	[351]	LOADTRUE 	6
+	52	[351]	RETURN1  	6
+	53	[352]	RETURN0  	
+constants (16) for 000001d6ae71c8d0:
+	0	S	"StateRequests"
+	1	N	nil
+	2	S	"Warn"
+	3	S	"Request"
+	4	S	"UpdateNoRequest"
+	5	S	"tostring"
+	6	S	"="
+	7	S	" @"
+	8	S	"Type"
+	9	S	"UnknownSlot"
+	10	S	"slot="
+	11	S	"Slots"
+	12	S	"Config"
+	13	S	"SlotCallers"
+	14	S	"bDirty"
+	15	B	true
+locals (6) for 000001d6ae71c8d0:
+	0	self	1	54
+	1	Key	1	54
+	2	SlotName	1	54
+	3	Events	1	54
+	4	Caller	1	54
+	5	Request	3	54
+upvalues (4) for 000001d6ae71c8d0:
+	0	_ENV	0	0
+	1	PrintEvents	1	13
+	2	ValidSlots	1	8
+	3	ApplyPostLast	1	10
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:360,375> (50 instructions at 000001d6ae71c960)
+4 params, 14 slots, 3 upvalues, 5 locals, 16 constants, 0 functions
+	1	[361]	GETUPVAL 	4 0	; GetCaller
+	2	[361]	MOVE     	5 2
+	3	[361]	CALL     	4 2 2	; 1 in 1 out
+	4	[361]	MOVE     	2 4
+	5	[362]	SELF     	4 0 0k	; "_IgnoreInLogin"
+	6	[362]	LOADK    	6 1	; "Release"
+	7	[362]	MOVE     	7 1
+	8	[362]	MOVE     	8 2
+	9	[362]	CALL     	4 5 2	; 4 in 1 out
+	10	[362]	TEST     	4 0
+	11	[362]	JMP      	1	; to 13
+	12	[363]	RETURN0  	
+	13	[366]	GETFIELD 	4 0 2	; "StateRequests"
+	14	[366]	GETTABLE 	4 4 1
+	15	[367]	EQK      	4 3 0	; nil
+	16	[367]	JMP      	10	; to 27
+	17	[368]	SELF     	5 0 4k	; "Log"
+	18	[368]	GETTABUP 	7 1 5	; LogLevel "Verbose"
+	19	[368]	LOADK    	8 6	; "Skip"
+	20	[368]	LOADK    	9 7	; "ReleaseNoRequest"
+	21	[368]	MOVE     	10 1
+	22	[368]	LOADK    	11 8	; "@"
+	23	[368]	MOVE     	12 2
+	24	[368]	CONCAT   	11 2
+	25	[368]	CALL     	5 7 1	; 6 in 0 out
+	26	[369]	RETURN0  	
+	27	[371]	GETFIELD 	5 0 2	; "StateRequests"
+	28	[371]	SETTABLE 	5 1 3k	; nil
+	29	[372]	SETFIELD 	0 9 10k	; "bDirty" true
+	30	[374]	SELF     	5 0 4k	; "Log"
+	31	[374]	GETTABUP 	7 1 11	; LogLevel "Flow"
+	32	[374]	LOADK    	8 12	; "Request"
+	33	[374]	LOADK    	9 1	; "Release"
+	34	[374]	GETUPVAL 	10 2	; PrintRequest
+	35	[374]	MOVE     	11 4
+	36	[374]	CALL     	10 2 2	; 1 in 1 out
+	37	[374]	TEST     	3 0
+	38	[374]	JMP      	6	; to 45
+	39	[374]	LOADK    	11 13	; "reason="
+	40	[374]	MOVE     	12 3
+	41	[374]	LOADK    	13 14	; " "
+	42	[374]	CONCAT   	11 3
+	43	[374]	TEST     	11 1
+	44	[374]	JMP      	1	; to 46
+	45	[374]	LOADK    	11 15	; ""
+	46	[374]	LOADK    	12 8	; "@"
+	47	[374]	MOVE     	13 2
+	48	[374]	CONCAT   	11 3
+	49	[374]	CALL     	5 7 1	; 6 in 0 out
+	50	[375]	RETURN0  	
+constants (16) for 000001d6ae71c960:
+	0	S	"_IgnoreInLogin"
+	1	S	"Release"
+	2	S	"StateRequests"
+	3	N	nil
+	4	S	"Log"
+	5	S	"Verbose"
+	6	S	"Skip"
+	7	S	"ReleaseNoRequest"
+	8	S	"@"
+	9	S	"bDirty"
+	10	B	true
+	11	S	"Flow"
+	12	S	"Request"
+	13	S	"reason="
+	14	S	" "
+	15	S	""
+locals (5) for 000001d6ae71c960:
+	0	self	1	51
+	1	Key	1	51
+	2	Caller	1	51
+	3	Reason	1	51
+	4	Request	15	51
+upvalues (3) for 000001d6ae71c960:
+	0	GetCaller	1	16
+	1	LogLevel	1	5
+	2	PrintRequest	1	14
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:380,382> (8 instructions at 000001d6ae71cf00)
+2 params, 3 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[381]	GETFIELD 	2 0 0	; "StateRequests"
+	2	[381]	GETTABLE 	2 2 1
+	3	[381]	EQK      	2 1 0	; nil
+	4	[381]	JMP      	1	; to 6
+	5	[381]	LFALSESKIP	2
+	6	[381]	LOADTRUE 	2
+	7	[381]	RETURN1  	2
+	8	[382]	RETURN0  	
+constants (2) for 000001d6ae71cf00:
+	0	S	"StateRequests"
+	1	N	nil
+locals (2) for 000001d6ae71cf00:
+	0	self	1	9
+	1	Key	1	9
+upvalues (0) for 000001d6ae71cf00:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:391,412> (106 instructions at 000001d6ae71c9f0)
+5 params, 19 slots, 6 upvalues, 7 locals, 32 constants, 0 functions
+	1	[392]	GETUPVAL 	5 0	; GetCaller
+	2	[392]	MOVE     	6 3
+	3	[392]	CALL     	5 2 2	; 1 in 1 out
+	4	[392]	MOVE     	3 5
+	5	[393]	SELF     	5 0 0k	; "_IgnoreInLogin"
+	6	[393]	LOADK    	7 1	; "SetMap"
+	7	[393]	MOVE     	8 1
+	8	[393]	MOVE     	9 3
+	9	[393]	CALL     	5 5 2	; 4 in 1 out
+	10	[393]	TEST     	5 0
+	11	[393]	JMP      	1	; to 13
+	12	[394]	RETURN0  	
+	13	[396]	GETFIELD 	5 0 2	; "CurrentMap"
+	14	[396]	TEST     	5 0
+	15	[396]	JMP      	18	; to 34
+	16	[396]	GETFIELD 	5 0 2	; "CurrentMap"
+	17	[396]	GETFIELD 	5 5 3	; "MapID"
+	18	[396]	EQ       	5 1 0
+	19	[396]	JMP      	14	; to 34
+	20	[397]	SELF     	5 0 4k	; "Log"
+	21	[397]	GETTABUP 	7 1 5	; LogLevel "Verbose"
+	22	[397]	LOADK    	8 6	; "Skip"
+	23	[397]	LOADK    	9 7	; "SetMapSame"
+	24	[397]	LOADK    	10 8	; "map="
+	25	[397]	GETTABUP 	11 2 9	; _ENV "tostring"
+	26	[397]	MOVE     	12 1
+	27	[397]	CALL     	11 2 2	; 1 in 1 out
+	28	[397]	CONCAT   	10 2
+	29	[397]	LOADK    	11 10	; "@"
+	30	[397]	MOVE     	12 3
+	31	[397]	CONCAT   	11 2
+	32	[397]	CALL     	5 7 1	; 6 in 0 out
+	33	[398]	RETURN0  	
+	34	[400]	GETTABUP 	5 3 11	; MusicDefine "MapGameplay"
+	35	[400]	GETTABLE 	5 5 1
+	36	[400]	TEST     	5 1
+	37	[400]	JMP      	4	; to 42
+	38	[400]	NEWTABLE 	5 0 1	; 1
+	39	[400]	EXTRAARG 	0
+	40	[400]	GETTABUP 	6 4 12	; Event "AKE_Set_State_Gameplay_Explore"
+	41	[400]	SETLIST  	5 1 0
+	42	[401]	NEWTABLE 	6 3 0	; 0
+	43	[401]	EXTRAARG 	0
+	44	[401]	SETFIELD 	6 3 1	; "MapID"
+	45	[401]	TESTSET  	7 2 1
+	46	[401]	JMP      	2	; to 49
+	47	[401]	NEWTABLE 	7 0 0	; 0
+	48	[401]	EXTRAARG 	0
+	49	[401]	SETFIELD 	6 13 7	; "Events"
+	50	[401]	SETFIELD 	6 14 3	; "Caller"
+	51	[401]	SETFIELD 	0 2 6	; "CurrentMap"
+	52	[403]	EQK      	4 15 0	; true
+	53	[403]	JMP      	13	; to 67
+	54	[403]	GETFIELD 	6 0 16	; "LastPosted"
+	55	[403]	GETFIELD 	6 6 3	; "MapID"
+	56	[403]	EQK      	6 17 1	; nil
+	57	[403]	JMP      	9	; to 67
+	58	[404]	GETFIELD 	6 0 18	; "StateRequests"
+	59	[404]	GETFIELD 	6 6 19	; "Loading"
+	60	[404]	EQK      	6 17 0	; nil
+	61	[404]	JMP      	5	; to 67
+	62	[404]	SELF     	6 0 20k	; "_IsOverlayHeld"
+	63	[404]	LOADK    	8 21	; "BlackScreen"
+	64	[404]	CALL     	6 3 2	; 2 in 1 out
+	65	[404]	NOT      	6 6
+	66	[404]	JMP      	2	; to 69
+	67	[404]	LFALSESKIP	6
+	68	[404]	LOADTRUE 	6
+	69	[405]	TEST     	6 0
+	70	[405]	JMP      	2	; to 73
+	71	[406]	GETFIELD 	7 0 16	; "LastPosted"
+	72	[406]	SETFIELD 	7 3 1	; "MapID"
+	73	[408]	SELF     	7 0 4k	; "Log"
+	74	[408]	GETTABUP 	9 1 22	; LogLevel "Flow"
+	75	[408]	LOADK    	10 23	; "Request"
+	76	[408]	LOADK    	11 1	; "SetMap"
+	77	[408]	LOADK    	12 8	; "map="
+	78	[408]	GETTABUP 	13 2 9	; _ENV "tostring"
+	79	[408]	MOVE     	14 1
+	80	[408]	CALL     	13 2 2	; 1 in 1 out
+	81	[408]	CONCAT   	12 2
+	82	[408]	GETUPVAL 	13 5	; PrintEvents
+	83	[408]	MOVE     	14 2
+	84	[408]	CALL     	13 2 2	; 1 in 1 out
+	85	[408]	LOADK    	14 24	; " explore="
+	86	[408]	GETUPVAL 	15 5	; PrintEvents
+	87	[408]	MOVE     	16 5
+	88	[408]	CALL     	15 2 2	; 1 in 1 out
+	89	[409]	TEST     	6 0
+	90	[409]	JMP      	3	; to 94
+	91	[409]	LOADK    	16 25	; " areaDriven=1"
+	92	[409]	TEST     	16 1
+	93	[409]	JMP      	1	; to 95
+	94	[409]	LOADK    	16 26	; ""
+	95	[409]	LOADK    	17 27	; " @"
+	96	[409]	MOVE     	18 3
+	97	[409]	CONCAT   	13 6
+	98	[408]	CALL     	7 7 1	; 6 in 0 out
+	99	[410]	SELF     	7 0 28k	; "_SetSlot"
+	100	[410]	LOADK    	9 29	; "Explore"
+	101	[410]	LOADK    	10 30	; "State"
+	102	[410]	MOVE     	11 5
+	103	[410]	MOVE     	12 3
+	104	[410]	CALL     	7 6 1	; 5 in 0 out
+	105	[411]	SETFIELD 	0 31 15k	; "bDirty" true
+	106	[412]	RETURN0  	
+constants (32) for 000001d6ae71c9f0:
+	0	S	"_IgnoreInLogin"
+	1	S	"SetMap"
+	2	S	"CurrentMap"
+	3	S	"MapID"
+	4	S	"Log"
+	5	S	"Verbose"
+	6	S	"Skip"
+	7	S	"SetMapSame"
+	8	S	"map="
+	9	S	"tostring"
+	10	S	"@"
+	11	S	"MapGameplay"
+	12	S	"AKE_Set_State_Gameplay_Explore"
+	13	S	"Events"
+	14	S	"Caller"
+	15	B	true
+	16	S	"LastPosted"
+	17	N	nil
+	18	S	"StateRequests"
+	19	S	"Loading"
+	20	S	"_IsOverlayHeld"
+	21	S	"BlackScreen"
+	22	S	"Flow"
+	23	S	"Request"
+	24	S	" explore="
+	25	S	" areaDriven=1"
+	26	S	""
+	27	S	" @"
+	28	S	"_SetSlot"
+	29	S	"Explore"
+	30	S	"State"
+	31	S	"bDirty"
+locals (7) for 000001d6ae71c9f0:
+	0	self	1	107
+	1	MapID	1	107
+	2	Events	1	107
+	3	Caller	1	107
+	4	bAreaDriven	1	107
+	5	GameplayEvents	42	107
+	6	bSkipPost	69	107
+upvalues (6) for 000001d6ae71c9f0:
+	0	GetCaller	1	16
+	1	LogLevel	1	5
+	2	_ENV	0	0
+	3	MusicDefine	1	1
+	4	Event	1	3
+	5	PrintEvents	1	13
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:423,446> (85 instructions at 000001d6ae71cf90)
+4 params, 17 slots, 5 upvalues, 7 locals, 24 constants, 0 functions
+	1	[424]	GETUPVAL 	4 0	; GetCaller
+	2	[424]	MOVE     	5 3
+	3	[424]	CALL     	4 2 2	; 1 in 1 out
+	4	[424]	MOVE     	3 4
+	5	[425]	MOVE     	4 1
+	6	[425]	LOADK    	5 0	; "/"
+	7	[425]	GETTABUP 	6 1 1	; _ENV "tostring"
+	8	[425]	MOVE     	7 2
+	9	[425]	CALL     	6 2 2	; 1 in 1 out
+	10	[425]	CONCAT   	4 3
+	11	[426]	SELF     	5 0 2k	; "_IgnoreInLogin"
+	12	[426]	LOADK    	7 3	; "PushOverlay"
+	13	[426]	MOVE     	8 4
+	14	[426]	MOVE     	9 3
+	15	[426]	CALL     	5 5 2	; 4 in 1 out
+	16	[426]	TEST     	5 0
+	17	[426]	JMP      	1	; to 19
+	18	[427]	RETURN0  	
+	19	[429]	GETFIELD 	5 0 4	; "OverlayRefs"
+	20	[429]	GETTABLE 	5 5 1
+	21	[429]	TEST     	5 1
+	22	[429]	JMP      	2	; to 25
+	23	[429]	NEWTABLE 	5 0 0	; 0
+	24	[429]	EXTRAARG 	0
+	25	[430]	GETFIELD 	6 0 4	; "OverlayRefs"
+	26	[430]	SETTABLE 	6 1 5
+	27	[431]	GETTABLE 	6 5 2
+	28	[431]	EQK      	6 5 1	; nil
+	29	[431]	JMP      	10	; to 40
+	30	[432]	SELF     	6 0 6k	; "Log"
+	31	[432]	GETTABUP 	8 2 7	; LogLevel "Verbose"
+	32	[432]	LOADK    	9 8	; "Skip"
+	33	[432]	LOADK    	10 9	; "PushOverlayDup"
+	34	[432]	MOVE     	11 4
+	35	[432]	LOADK    	12 10	; "@"
+	36	[432]	MOVE     	13 3
+	37	[432]	CONCAT   	12 2
+	38	[432]	CALL     	6 7 1	; 6 in 0 out
+	39	[433]	RETURN0  	
+	40	[435]	GETTABUP 	6 1 11	; _ENV "next"
+	41	[435]	MOVE     	7 5
+	42	[435]	CALL     	6 2 2	; 1 in 1 out
+	43	[435]	EQK      	6 5 1	; nil
+	44	[435]	JMP      	1	; to 46
+	45	[435]	LFALSESKIP	6
+	46	[435]	LOADTRUE 	6
+	47	[436]	SETTABLE 	5 2 12k	; true
+	48	[437]	SELF     	7 0 6k	; "Log"
+	49	[437]	GETTABUP 	9 2 13	; LogLevel "Flow"
+	50	[437]	LOADK    	10 14	; "Request"
+	51	[437]	LOADK    	11 3	; "PushOverlay"
+	52	[437]	MOVE     	12 4
+	53	[437]	LOADK    	13 15	; "refs="
+	54	[437]	GETUPVAL 	14 3	; CountEntries
+	55	[437]	MOVE     	15 5
+	56	[437]	CALL     	14 2 2	; 1 in 1 out
+	57	[437]	LOADK    	15 16	; " @"
+	58	[437]	MOVE     	16 3
+	59	[437]	CONCAT   	13 4
+	60	[437]	CALL     	7 7 1	; 6 in 0 out
+	61	[438]	TEST     	6 0
+	62	[438]	JMP      	22	; to 85
+	63	[440]	SELF     	7 0 17k	; "_CancelOverlayLeave"
+	64	[440]	MOVE     	9 1
+	65	[440]	CALL     	7 3 2	; 2 in 1 out
+	66	[440]	TEST     	7 0
+	67	[440]	JMP      	8	; to 76
+	68	[441]	SELF     	7 0 6k	; "Log"
+	69	[441]	GETTABUP 	9 2 7	; LogLevel "Verbose"
+	70	[441]	LOADK    	10 8	; "Skip"
+	71	[441]	LOADK    	11 18	; "OverlayLeaveCancelled"
+	72	[441]	MOVE     	12 1
+	73	[441]	LOADK    	13 19	; "reason=RepushBeforeFlush"
+	74	[441]	CALL     	7 7 1	; 6 in 0 out
+	75	[441]	JMP      	9	; to 85
+	76	[443]	SELF     	7 0 20k	; "_PostEvent"
+	77	[443]	GETTABUP 	9 4 21	; MusicDefine "Overlay"
+	78	[443]	GETTABLE 	9 9 1
+	79	[443]	GETFIELD 	9 9 22	; "Enter"
+	80	[443]	LOADK    	10 23	; "Overlay:"
+	81	[443]	MOVE     	11 1
+	82	[443]	CONCAT   	10 2
+	83	[443]	MOVE     	11 3
+	84	[443]	CALL     	7 5 1	; 4 in 0 out
+	85	[446]	RETURN0  	
+constants (24) for 000001d6ae71cf90:
+	0	S	"/"
+	1	S	"tostring"
+	2	S	"_IgnoreInLogin"
+	3	S	"PushOverlay"
+	4	S	"OverlayRefs"
+	5	N	nil
+	6	S	"Log"
+	7	S	"Verbose"
+	8	S	"Skip"
+	9	S	"PushOverlayDup"
+	10	S	"@"
+	11	S	"next"
+	12	B	true
+	13	S	"Flow"
+	14	S	"Request"
+	15	S	"refs="
+	16	S	" @"
+	17	S	"_CancelOverlayLeave"
+	18	S	"OverlayLeaveCancelled"
+	19	S	"reason=RepushBeforeFlush"
+	20	S	"_PostEvent"
+	21	S	"Overlay"
+	22	S	"Enter"
+	23	S	"Overlay:"
+locals (7) for 000001d6ae71cf90:
+	0	self	1	86
+	1	Name	1	86
+	2	RefKey	1	86
+	3	Caller	1	86
+	4	Source	11	86
+	5	Refs	25	86
+	6	bWasEmpty	47	86
+upvalues (5) for 000001d6ae71cf90:
+	0	GetCaller	1	16
+	1	_ENV	0	0
+	2	LogLevel	1	5
+	3	CountEntries	1	11
+	4	MusicDefine	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:454,475> (74 instructions at 000001d6ae71ca80)
+5 params, 18 slots, 4 upvalues, 7 locals, 25 constants, 0 functions
+	1	[455]	GETUPVAL 	5 0	; GetCaller
+	2	[455]	MOVE     	6 3
+	3	[455]	CALL     	5 2 2	; 1 in 1 out
+	4	[455]	MOVE     	3 5
+	5	[456]	MOVE     	5 1
+	6	[456]	LOADK    	6 0	; "/"
+	7	[456]	GETTABUP 	7 1 1	; _ENV "tostring"
+	8	[456]	MOVE     	8 2
+	9	[456]	CALL     	7 2 2	; 1 in 1 out
+	10	[456]	CONCAT   	5 3
+	11	[457]	SELF     	6 0 2k	; "_IgnoreInLogin"
+	12	[457]	LOADK    	8 3	; "PopOverlay"
+	13	[457]	MOVE     	9 5
+	14	[457]	MOVE     	10 3
+	15	[457]	CALL     	6 5 2	; 4 in 1 out
+	16	[457]	TEST     	6 0
+	17	[457]	JMP      	1	; to 19
+	18	[458]	RETURN0  	
+	19	[460]	GETFIELD 	6 0 4	; "OverlayRefs"
+	20	[460]	GETTABLE 	6 6 1
+	21	[461]	EQK      	6 5 1	; nil
+	22	[461]	JMP      	3	; to 26
+	23	[461]	GETTABLE 	7 6 2
+	24	[461]	EQK      	7 5 0	; nil
+	25	[461]	JMP      	10	; to 36
+	26	[462]	SELF     	7 0 6k	; "Log"
+	27	[462]	GETTABUP 	9 2 7	; LogLevel "Verbose"
+	28	[462]	LOADK    	10 8	; "Skip"
+	29	[462]	LOADK    	11 9	; "PopOverlayNoRef"
+	30	[462]	MOVE     	12 5
+	31	[462]	LOADK    	13 10	; "@"
+	32	[462]	MOVE     	14 3
+	33	[462]	CONCAT   	13 2
+	34	[462]	CALL     	7 7 1	; 6 in 0 out
+	35	[463]	RETURN0  	
+	36	[465]	SETTABLE 	6 2 5k	; nil
+	37	[466]	SELF     	7 0 6k	; "Log"
+	38	[466]	GETTABUP 	9 2 11	; LogLevel "Flow"
+	39	[466]	LOADK    	10 12	; "Request"
+	40	[466]	LOADK    	11 3	; "PopOverlay"
+	41	[466]	MOVE     	12 5
+	42	[467]	LOADK    	13 13	; "refs="
+	43	[467]	GETUPVAL 	14 3	; CountEntries
+	44	[467]	MOVE     	15 6
+	45	[467]	CALL     	14 2 2	; 1 in 1 out
+	46	[467]	TEST     	4 0
+	47	[467]	JMP      	5	; to 53
+	48	[467]	LOADK    	15 14	; " reason="
+	49	[467]	MOVE     	16 4
+	50	[467]	CONCAT   	15 2
+	51	[467]	TEST     	15 1
+	52	[467]	JMP      	1	; to 54
+	53	[467]	LOADK    	15 15	; ""
+	54	[467]	LOADK    	16 16	; " @"
+	55	[467]	MOVE     	17 3
+	56	[467]	CONCAT   	13 5
+	57	[466]	CALL     	7 7 1	; 6 in 0 out
+	58	[468]	GETTABUP 	7 1 17	; _ENV "next"
+	59	[468]	MOVE     	8 6
+	60	[468]	CALL     	7 2 2	; 1 in 1 out
+	61	[468]	EQK      	7 5 0	; nil
+	62	[468]	JMP      	11	; to 74
+	63	[469]	GETFIELD 	7 0 18	; "OverlayLeaveCallers"
+	64	[469]	SETTABLE 	7 1 3
+	65	[471]	SELF     	7 0 19k	; "_CancelOverlayLeave"
+	66	[471]	MOVE     	9 1
+	67	[471]	CALL     	7 3 1	; 2 in 0 out
+	68	[472]	GETTABUP 	7 1 20	; _ENV "table"
+	69	[472]	GETFIELD 	7 7 21	; "insert"
+	70	[472]	GETFIELD 	8 0 22	; "OverlayLeaveQueue"
+	71	[472]	MOVE     	9 1
+	72	[472]	CALL     	7 3 1	; 2 in 0 out
+	73	[473]	SETFIELD 	0 23 24k	; "bDirty" true
+	74	[475]	RETURN0  	
+constants (25) for 000001d6ae71ca80:
+	0	S	"/"
+	1	S	"tostring"
+	2	S	"_IgnoreInLogin"
+	3	S	"PopOverlay"
+	4	S	"OverlayRefs"
+	5	N	nil
+	6	S	"Log"
+	7	S	"Verbose"
+	8	S	"Skip"
+	9	S	"PopOverlayNoRef"
+	10	S	"@"
+	11	S	"Flow"
+	12	S	"Request"
+	13	S	"refs="
+	14	S	" reason="
+	15	S	""
+	16	S	" @"
+	17	S	"next"
+	18	S	"OverlayLeaveCallers"
+	19	S	"_CancelOverlayLeave"
+	20	S	"table"
+	21	S	"insert"
+	22	S	"OverlayLeaveQueue"
+	23	S	"bDirty"
+	24	B	true
+locals (7) for 000001d6ae71ca80:
+	0	self	1	75
+	1	Name	1	75
+	2	RefKey	1	75
+	3	Caller	1	75
+	4	Reason	1	75
+	5	Source	11	75
+	6	Refs	21	75
+upvalues (4) for 000001d6ae71ca80:
+	0	GetCaller	1	16
+	1	_ENV	0	0
+	2	LogLevel	1	5
+	3	CountEntries	1	11
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:478,481> (13 instructions at 000001d6ae71cb10)
+2 params, 5 slots, 1 upvalue, 3 locals, 3 constants, 0 functions
+	1	[479]	GETFIELD 	2 0 0	; "OverlayRefs"
+	2	[479]	GETTABLE 	2 2 1
+	3	[480]	EQK      	2 1 1	; nil
+	4	[480]	JMP      	5	; to 10
+	5	[480]	GETTABUP 	3 0 2	; _ENV "next"
+	6	[480]	MOVE     	4 2
+	7	[480]	CALL     	3 2 2	; 1 in 1 out
+	8	[480]	EQK      	3 1 0	; nil
+	9	[480]	JMP      	1	; to 11
+	10	[480]	LFALSESKIP	3
+	11	[480]	LOADTRUE 	3
+	12	[480]	RETURN1  	3
+	13	[481]	RETURN0  	
+constants (3) for 000001d6ae71cb10:
+	0	S	"OverlayRefs"
+	1	N	nil
+	2	S	"next"
+locals (3) for 000001d6ae71cb10:
+	0	self	1	14
+	1	Name	1	14
+	2	Refs	3	14
+upvalues (1) for 000001d6ae71cb10:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:485,497> (22 instructions at 000001d6ae71cba0)
+2 params, 13 slots, 1 upvalue, 10 locals, 4 constants, 0 functions
+	1	[486]	LOADFALSE	2
+	2	[487]	NEWTABLE 	3 0 0	; 0
+	3	[487]	EXTRAARG 	0
+	4	[488]	GETTABUP 	4 0 0	; _ENV "ipairs"
+	5	[488]	GETFIELD 	5 0 1	; "OverlayLeaveQueue"
+	6	[488]	CALL     	4 2 5	; 1 in 4 out
+	7	[488]	TFORPREP 	4 9	; to 17
+	8	[489]	EQ       	9 1 0
+	9	[489]	JMP      	2	; to 12
+	10	[490]	LOADTRUE 	2
+	11	[490]	JMP      	5	; to 17
+	12	[492]	GETTABUP 	10 0 2	; _ENV "table"
+	13	[492]	GETFIELD 	10 10 3	; "insert"
+	14	[492]	MOVE     	11 3
+	15	[492]	MOVE     	12 9
+	16	[492]	CALL     	10 3 1	; 2 in 0 out
+	17	[488]	TFORCALL 	4 2
+	18	[488]	TFORLOOP 	4 11	; to 8
+	19	[494]	CLOSE    	4
+	20	[495]	SETFIELD 	0 1 3	; "OverlayLeaveQueue"
+	21	[496]	RETURN   	2 2 0	; 1 out
+	22	[497]	RETURN   	4 1 0	; 0 out
+constants (4) for 000001d6ae71cba0:
+	0	S	"ipairs"
+	1	S	"OverlayLeaveQueue"
+	2	S	"table"
+	3	S	"insert"
+locals (10) for 000001d6ae71cba0:
+	0	self	1	23
+	1	Name	1	23
+	2	bCancelled	2	23
+	3	Remaining	4	23
+	4	(for state)	7	19
+	5	(for state)	7	19
+	6	(for state)	7	19
+	7	(for state)	7	19
+	8	_	8	17
+	9	QueuedName	8	17
+upvalues (1) for 000001d6ae71cba0:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:505,516> (28 instructions at 000001d6ae71cc30)
+2 params, 8 slots, 2 upvalues, 2 locals, 10 constants, 0 functions
+	1	[506]	GETUPVAL 	2 0	; GetCaller
+	2	[506]	MOVE     	3 1
+	3	[506]	CALL     	2 2 2	; 1 in 1 out
+	4	[506]	MOVE     	1 2
+	5	[508]	SELF     	2 0 0k	; "_UpdateLoginState"
+	6	[508]	CALL     	2 2 1	; 1 in 0 out
+	7	[509]	GETFIELD 	2 0 1	; "bInLogin"
+	8	[509]	TEST     	2 0
+	9	[509]	JMP      	7	; to 17
+	10	[511]	SELF     	2 0 2k	; "_PostEvent"
+	11	[511]	GETTABUP 	4 1 3	; Event "AKE_Set_State_Process_Loading"
+	12	[511]	LOADK    	5 4	; "Loading/Login"
+	13	[511]	MOVE     	6 1
+	14	[511]	CALL     	2 5 1	; 4 in 0 out
+	15	[512]	SETFIELD 	0 5 6k	; "bLoadingInLogin" true
+	16	[513]	RETURN0  	
+	17	[515]	SELF     	2 0 7k	; "Acquire"
+	18	[515]	LOADK    	4 8	; "Loading"
+	19	[515]	NEWTABLE 	5 1 0	; 0
+	20	[515]	EXTRAARG 	0
+	21	[515]	NEWTABLE 	6 0 1	; 1
+	22	[515]	EXTRAARG 	0
+	23	[515]	GETTABUP 	7 1 3	; Event "AKE_Set_State_Process_Loading"
+	24	[515]	SETLIST  	6 1 0
+	25	[515]	SETFIELD 	5 9 6	; "State"
+	26	[515]	MOVE     	6 1
+	27	[515]	CALL     	2 5 1	; 4 in 0 out
+	28	[516]	RETURN0  	
+constants (10) for 000001d6ae71cc30:
+	0	S	"_UpdateLoginState"
+	1	S	"bInLogin"
+	2	S	"_PostEvent"
+	3	S	"AKE_Set_State_Process_Loading"
+	4	S	"Loading/Login"
+	5	S	"bLoadingInLogin"
+	6	B	true
+	7	S	"Acquire"
+	8	S	"Loading"
+	9	S	"State"
+locals (2) for 000001d6ae71cc30:
+	0	self	1	29
+	1	Caller	1	29
+upvalues (2) for 000001d6ae71cc30:
+	0	GetCaller	1	16
+	1	Event	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:520,529> (34 instructions at 000001d6ae71ccc0)
+3 params, 9 slots, 2 upvalues, 3 locals, 9 constants, 0 functions
+	1	[521]	GETUPVAL 	3 0	; GetCaller
+	2	[521]	MOVE     	4 1
+	3	[521]	CALL     	3 2 2	; 1 in 1 out
+	4	[521]	MOVE     	1 3
+	5	[522]	SELF     	3 0 0k	; "_IgnoreInLogin"
+	6	[522]	LOADK    	5 1	; "EndLoading"
+	7	[522]	LOADK    	6 2	; "Loading"
+	8	[522]	MOVE     	7 1
+	9	[522]	CALL     	3 5 2	; 4 in 1 out
+	10	[522]	TEST     	3 0
+	11	[522]	JMP      	1	; to 13
+	12	[523]	RETURN0  	
+	13	[525]	SELF     	3 0 3k	; "Release"
+	14	[525]	LOADK    	5 2	; "Loading"
+	15	[525]	MOVE     	6 1
+	16	[525]	MOVE     	7 2
+	17	[525]	CALL     	3 5 1	; 4 in 0 out
+	18	[526]	SELF     	3 0 4k	; "HasRequest"
+	19	[526]	LOADK    	5 5	; "Map"
+	20	[526]	CALL     	3 3 2	; 2 in 1 out
+	21	[526]	TEST     	3 1
+	22	[526]	JMP      	11	; to 34
+	23	[527]	SELF     	3 0 6k	; "Acquire"
+	24	[527]	LOADK    	5 5	; "Map"
+	25	[527]	NEWTABLE 	6 1 0	; 0
+	26	[527]	EXTRAARG 	0
+	27	[527]	NEWTABLE 	7 0 1	; 1
+	28	[527]	EXTRAARG 	0
+	29	[527]	GETTABUP 	8 1 8	; Event "AKE_Set_State_Process_Map"
+	30	[527]	SETLIST  	7 1 0
+	31	[527]	SETFIELD 	6 7 7	; "State"
+	32	[527]	MOVE     	7 1
+	33	[527]	CALL     	3 5 1	; 4 in 0 out
+	34	[529]	RETURN0  	
+constants (9) for 000001d6ae71ccc0:
+	0	S	"_IgnoreInLogin"
+	1	S	"EndLoading"
+	2	S	"Loading"
+	3	S	"Release"
+	4	S	"HasRequest"
+	5	S	"Map"
+	6	S	"Acquire"
+	7	S	"State"
+	8	S	"AKE_Set_State_Process_Map"
+locals (3) for 000001d6ae71ccc0:
+	0	self	1	35
+	1	Caller	1	35
+	2	Reason	1	35
+upvalues (2) for 000001d6ae71ccc0:
+	0	GetCaller	1	16
+	1	Event	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:534,572> (134 instructions at 000001d6ae723830)
+3 params, 24 slots, 2 upvalues, 24 locals, 36 constants, 0 functions
+	1	[535]	SELF     	3 0 0k	; "Log"
+	2	[535]	GETTABUP 	5 0 1	; LogLevel "Verbose"
+	3	[535]	LOADK    	6 2	; "Lifecycle"
+	4	[535]	LOADK    	7 3	; "MainLevelSwitch"
+	5	[535]	LOADNIL  	8 0	; 1 out
+	6	[535]	GETTABUP 	9 1 4	; _ENV "string"
+	7	[535]	GETFIELD 	9 9 5	; "format"
+	8	[535]	LOADK    	10 6	; "target=%s state=%s"
+	9	[535]	GETTABUP 	11 1 7	; _ENV "tostring"
+	10	[535]	MOVE     	12 1
+	11	[535]	CALL     	11 2 2	; 1 in 1 out
+	12	[535]	GETTABUP 	12 1 7	; _ENV "tostring"
+	13	[535]	MOVE     	13 2
+	14	[535]	CALL     	12 2 0	; 1 in all out
+	15	[535]	CALL     	9 0 0	; all in all out
+	16	[535]	CALL     	3 0 1	; all in 0 out
+	17	[536]	SELF     	3 0 8k	; "_UpdateLoginState"
+	18	[536]	CALL     	3 2 1	; 1 in 0 out
+	19	[537]	GETFIELD 	3 0 9	; "bInLogin"
+	20	[537]	TEST     	3 0
+	21	[537]	JMP      	7	; to 29
+	22	[539]	GETTABUP 	3 1 10	; _ENV "UE"
+	23	[539]	GETFIELD 	3 3 11	; "ESPGameMainLevelSwitchState"
+	24	[539]	GETFIELD 	3 3 12	; "AfterHideLoading"
+	25	[539]	EQ       	2 3 0
+	26	[539]	JMP      	1	; to 28
+	27	[540]	SETFIELD 	0 13 14k	; "bLoadingInLogin" false
+	28	[542]	RETURN   	3 1 0	; 0 out
+	29	[544]	GETTABUP 	3 1 10	; _ENV "UE"
+	30	[544]	GETFIELD 	3 3 11	; "ESPGameMainLevelSwitchState"
+	31	[545]	GETFIELD 	4 3 15	; "ShowLoading"
+	32	[545]	EQ       	2 4 0
+	33	[545]	JMP      	94	; to 128
+	34	[546]	GETFIELD 	4 0 16	; "CurrentMap"
+	35	[546]	TEST     	4 0
+	36	[546]	JMP      	2	; to 39
+	37	[546]	GETFIELD 	4 0 16	; "CurrentMap"
+	38	[546]	GETFIELD 	4 4 17	; "MapID"
+	39	[547]	SETFIELD 	0 16 18k	; "CurrentMap" nil
+	40	[549]	NEWTABLE 	5 0 0	; 0
+	41	[549]	EXTRAARG 	0
+	42	[550]	GETTABUP 	6 1 19	; _ENV "pairs"
+	43	[550]	GETFIELD 	7 0 20	; "StateRequests"
+	44	[550]	CALL     	6 2 5	; 1 in 4 out
+	45	[550]	TFORPREP 	6 14	; to 60
+	46	[551]	GETFIELD 	12 11 21	; "Config"
+	47	[551]	GETFIELD 	12 12 22	; "bKeepOnModuleSwitch"
+	48	[551]	TEST     	12 1
+	49	[551]	JMP      	10	; to 60
+	50	[552]	GETTABUP 	12 1 23	; _ENV "table"
+	51	[552]	GETFIELD 	12 12 24	; "insert"
+	52	[552]	MOVE     	13 5
+	53	[552]	MOVE     	14 10
+	54	[552]	CALL     	12 3 1	; 2 in 0 out
+	55	[553]	SELF     	12 0 25k	; "Release"
+	56	[553]	MOVE     	14 10
+	57	[553]	LOADK    	15 3	; "MainLevelSwitch"
+	58	[553]	LOADK    	16 3	; "MainLevelSwitch"
+	59	[553]	CALL     	12 5 1	; 4 in 0 out
+	60	[550]	TFORCALL 	6 2
+	61	[550]	TFORLOOP 	6 16	; to 46
+	62	[555]	CLOSE    	6
+	63	[557]	NEWTABLE 	6 0 0	; 0
+	64	[557]	EXTRAARG 	0
+	65	[558]	GETTABUP 	7 1 19	; _ENV "pairs"
+	66	[558]	GETFIELD 	8 0 26	; "OverlayRefs"
+	67	[558]	CALL     	7 2 5	; 1 in 4 out
+	68	[558]	TFORPREP 	7 29	; to 98
+	69	[559]	GETTABUP 	13 1 19	; _ENV "pairs"
+	70	[559]	MOVE     	14 12
+	71	[559]	CALL     	13 2 5	; 1 in 4 out
+	72	[559]	TFORPREP 	13 22	; to 95
+	73	[561]	GETTABUP 	18 1 4	; _ENV "string"
+	74	[561]	GETFIELD 	18 18 27	; "sub"
+	75	[561]	MOVE     	19 17
+	76	[561]	LOADI    	20 1
+	77	[561]	LOADI    	21 11
+	78	[561]	CALL     	18 4 2	; 3 in 1 out
+	79	[561]	EQK      	18 28 1	; "Transition:"
+	80	[561]	JMP      	14	; to 95
+	81	[562]	GETTABUP 	18 1 23	; _ENV "table"
+	82	[562]	GETFIELD 	18 18 24	; "insert"
+	83	[562]	MOVE     	19 6
+	84	[562]	MOVE     	20 11
+	85	[562]	LOADK    	21 29	; "/"
+	86	[562]	MOVE     	22 17
+	87	[562]	CONCAT   	20 3
+	88	[562]	CALL     	18 3 1	; 2 in 0 out
+	89	[563]	SELF     	18 0 30k	; "PopOverlay"
+	90	[563]	MOVE     	20 11
+	91	[563]	MOVE     	21 17
+	92	[563]	LOADK    	22 3	; "MainLevelSwitch"
+	93	[563]	LOADK    	23 3	; "MainLevelSwitch"
+	94	[563]	CALL     	18 6 1	; 5 in 0 out
+	95	[559]	TFORCALL 	13 1
+	96	[559]	TFORLOOP 	13 24	; to 73
+	97	[565]	CLOSE    	13
+	98	[558]	TFORCALL 	7 2
+	99	[558]	TFORLOOP 	7 31	; to 69
+	100	[566]	CLOSE    	7
+	101	[567]	SELF     	7 0 0k	; "Log"
+	102	[567]	GETTABUP 	9 0 31	; LogLevel "Flow"
+	103	[567]	LOADK    	10 2	; "Lifecycle"
+	104	[567]	LOADK    	11 15	; "ShowLoading"
+	105	[567]	LOADNIL  	12 0	; 1 out
+	106	[567]	GETTABUP 	13 1 4	; _ENV "string"
+	107	[567]	GETFIELD 	13 13 5	; "format"
+	108	[567]	LOADK    	14 32	; "target=%s prevMap=%s released=[%s] popped=[%s]"
+	109	[568]	GETTABUP 	15 1 7	; _ENV "tostring"
+	110	[568]	MOVE     	16 1
+	111	[568]	CALL     	15 2 2	; 1 in 1 out
+	112	[568]	GETTABUP 	16 1 7	; _ENV "tostring"
+	113	[568]	MOVE     	17 4
+	114	[568]	CALL     	16 2 2	; 1 in 1 out
+	115	[568]	GETTABUP 	17 1 23	; _ENV "table"
+	116	[568]	GETFIELD 	17 17 33	; "concat"
+	117	[568]	MOVE     	18 5
+	118	[568]	LOADK    	19 34	; ","
+	119	[568]	CALL     	17 3 2	; 2 in 1 out
+	120	[568]	GETTABUP 	18 1 23	; _ENV "table"
+	121	[568]	GETFIELD 	18 18 33	; "concat"
+	122	[568]	MOVE     	19 6
+	123	[568]	LOADK    	20 34	; ","
+	124	[568]	CALL     	18 3 0	; 2 in all out
+	125	[567]	CALL     	13 0 0	; all in all out
+	126	[567]	CALL     	7 0 1	; all in 0 out
+	127	[568]	JMP      	6	; to 134
+	128	[569]	GETFIELD 	4 3 12	; "AfterHideLoading"
+	129	[569]	EQ       	2 4 0
+	130	[569]	JMP      	3	; to 134
+	131	[570]	SELF     	4 0 35k	; "EndLoading"
+	132	[570]	LOADK    	6 12	; "AfterHideLoading"
+	133	[570]	CALL     	4 3 1	; 2 in 0 out
+	134	[572]	RETURN   	4 1 0	; 0 out
+constants (36) for 000001d6ae723830:
+	0	S	"Log"
+	1	S	"Verbose"
+	2	S	"Lifecycle"
+	3	S	"MainLevelSwitch"
+	4	S	"string"
+	5	S	"format"
+	6	S	"target=%s state=%s"
+	7	S	"tostring"
+	8	S	"_UpdateLoginState"
+	9	S	"bInLogin"
+	10	S	"UE"
+	11	S	"ESPGameMainLevelSwitchState"
+	12	S	"AfterHideLoading"
+	13	S	"bLoadingInLogin"
+	14	B	false
+	15	S	"ShowLoading"
+	16	S	"CurrentMap"
+	17	S	"MapID"
+	18	N	nil
+	19	S	"pairs"
+	20	S	"StateRequests"
+	21	S	"Config"
+	22	S	"bKeepOnModuleSwitch"
+	23	S	"table"
+	24	S	"insert"
+	25	S	"Release"
+	26	S	"OverlayRefs"
+	27	S	"sub"
+	28	S	"Transition:"
+	29	S	"/"
+	30	S	"PopOverlay"
+	31	S	"Flow"
+	32	S	"target=%s prevMap=%s released=[%s] popped=[%s]"
+	33	S	"concat"
+	34	S	","
+	35	S	"EndLoading"
+locals (24) for 000001d6ae723830:
+	0	self	1	135
+	1	TargetModuleType	1	135
+	2	ArriveState	1	135
+	3	SwitchState	31	135
+	4	PreviousMapID	39	127
+	5	Released	42	127
+	6	(for state)	45	62
+	7	(for state)	45	62
+	8	(for state)	45	62
+	9	(for state)	45	62
+	10	Key	46	60
+	11	Request	46	60
+	12	Popped	65	127
+	13	(for state)	68	100
+	14	(for state)	68	100
+	15	(for state)	68	100
+	16	(for state)	68	100
+	17	Name	69	98
+	18	Refs	69	98
+	19	(for state)	72	97
+	20	(for state)	72	97
+	21	(for state)	72	97
+	22	(for state)	72	97
+	23	RefKey	73	95
+upvalues (2) for 000001d6ae723830:
+	0	LogLevel	1	5
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:579,588> (60 instructions at 000001d6ae724520)
+1 param, 4 slots, 1 upvalue, 2 locals, 15 constants, 0 functions
+	1	[580]	GETTABUP 	1 0 0	; _ENV "_SP"
+	2	[580]	GETFIELD 	1 1 1	; "CommonDefine"
+	3	[580]	GETFIELD 	1 1 2	; "ModuleType"
+	4	[581]	EQK      	0 3 0	; nil
+	5	[581]	JMP      	20	; to 26
+	6	[581]	GETTABUP 	2 0 0	; _ENV "_SP"
+	7	[581]	GETFIELD 	2 2 4	; "SceneManager"
+	8	[581]	TEST     	2 0
+	9	[581]	JMP      	16	; to 26
+	10	[581]	GETTABUP 	2 0 0	; _ENV "_SP"
+	11	[581]	GETFIELD 	2 2 4	; "SceneManager"
+	12	[581]	GETFIELD 	2 2 5	; "CurrentSwitcher"
+	13	[581]	TEST     	2 0
+	14	[581]	JMP      	11	; to 26
+	15	[581]	GETTABUP 	2 0 0	; _ENV "_SP"
+	16	[581]	GETFIELD 	2 2 4	; "SceneManager"
+	17	[581]	GETFIELD 	2 2 5	; "CurrentSwitcher"
+	18	[581]	GETFIELD 	2 2 6	; "LoadingInfo"
+	19	[581]	TEST     	2 0
+	20	[581]	JMP      	5	; to 26
+	21	[582]	GETTABUP 	2 0 0	; _ENV "_SP"
+	22	[582]	GETFIELD 	2 2 4	; "SceneManager"
+	23	[582]	GETFIELD 	2 2 5	; "CurrentSwitcher"
+	24	[582]	GETFIELD 	2 2 6	; "LoadingInfo"
+	25	[582]	GETFIELD 	0 2 7	; "SwitchToModule"
+	26	[584]	TEST     	0 1
+	27	[584]	JMP      	17	; to 45
+	28	[584]	GETTABUP 	2 0 0	; _ENV "_SP"
+	29	[584]	GETFIELD 	2 2 4	; "SceneManager"
+	30	[584]	TEST     	2 0
+	31	[584]	JMP      	6	; to 38
+	32	[584]	GETTABUP 	2 0 0	; _ENV "_SP"
+	33	[584]	GETFIELD 	2 2 4	; "SceneManager"
+	34	[584]	SELF     	2 2 8k	; "GetCurrentModuleType"
+	35	[584]	CALL     	2 2 2	; 1 in 1 out
+	36	[585]	TESTSET  	0 2 1
+	37	[585]	JMP      	7	; to 45
+	38	[585]	GETTABUP 	2 0 0	; _ENV "_SP"
+	39	[585]	GETFIELD 	2 2 9	; "ModuleManager"
+	40	[585]	TESTSET  	0 2 0
+	41	[585]	JMP      	3	; to 45
+	42	[585]	GETTABUP 	2 0 0	; _ENV "_SP"
+	43	[585]	GETFIELD 	2 2 9	; "ModuleManager"
+	44	[585]	GETFIELD 	0 2 10	; "CurrentModuleType"
+	45	[586]	GETFIELD 	2 1 11	; "Login"
+	46	[586]	EQ       	0 2 1
+	47	[586]	JMP      	10	; to 58
+	48	[586]	GETFIELD 	2 1 12	; "LoginV1"
+	49	[586]	EQ       	0 2 1
+	50	[586]	JMP      	7	; to 58
+	51	[587]	GETFIELD 	2 1 13	; "Splash"
+	52	[587]	EQ       	0 2 1
+	53	[587]	JMP      	4	; to 58
+	54	[587]	GETFIELD 	2 1 14	; "VersionUpdate"
+	55	[587]	EQ       	0 2 1
+	56	[587]	JMP      	1	; to 58
+	57	[587]	LFALSESKIP	2
+	58	[587]	LOADTRUE 	2
+	59	[587]	RETURN1  	2
+	60	[588]	RETURN0  	
+constants (15) for 000001d6ae724520:
+	0	S	"_SP"
+	1	S	"CommonDefine"
+	2	S	"ModuleType"
+	3	N	nil
+	4	S	"SceneManager"
+	5	S	"CurrentSwitcher"
+	6	S	"LoadingInfo"
+	7	S	"SwitchToModule"
+	8	S	"GetCurrentModuleType"
+	9	S	"ModuleManager"
+	10	S	"CurrentModuleType"
+	11	S	"Login"
+	12	S	"LoginV1"
+	13	S	"Splash"
+	14	S	"VersionUpdate"
+locals (2) for 000001d6ae724520:
+	0	ModuleType	1	61
+	1	Types	4	61
+upvalues (1) for 000001d6ae724520:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:593,610> (64 instructions at 000001d6ae7238c0)
+1 param, 13 slots, 6 upvalues, 3 locals, 23 constants, 0 functions
+	1	[594]	GETUPVAL 	1 0	; IsLoginModule
+	2	[594]	CALL     	1 1 2	; 0 in 1 out
+	3	[595]	GETFIELD 	2 0 0	; "bInLogin"
+	4	[595]	EQ       	2 1 0
+	5	[595]	JMP      	1	; to 7
+	6	[596]	RETURN0  	
+	7	[599]	SELF     	2 0 1k	; "Log"
+	8	[599]	GETTABUP 	4 1 2	; LogLevel "Flow"
+	9	[599]	LOADK    	5 3	; "Lifecycle"
+	10	[599]	TEST     	1 0
+	11	[599]	JMP      	3	; to 15
+	12	[599]	LOADK    	6 4	; "LoginEnter"
+	13	[599]	TEST     	6 1
+	14	[599]	JMP      	1	; to 16
+	15	[599]	LOADK    	6 5	; "LoginLeave"
+	16	[599]	LOADNIL  	7 0	; 1 out
+	17	[599]	GETTABUP 	8 2 6	; _ENV "string"
+	18	[599]	GETFIELD 	8 8 7	; "format"
+	19	[599]	LOADK    	9 8	; "reset stateRequests=%d map=%s"
+	20	[600]	GETUPVAL 	10 3	; CountEntries
+	21	[600]	GETFIELD 	11 0 9	; "StateRequests"
+	22	[600]	CALL     	10 2 2	; 1 in 1 out
+	23	[600]	GETTABUP 	11 2 10	; _ENV "tostring"
+	24	[600]	GETFIELD 	12 0 11	; "CurrentMap"
+	25	[600]	TEST     	12 0
+	26	[600]	JMP      	2	; to 29
+	27	[600]	GETFIELD 	12 0 11	; "CurrentMap"
+	28	[600]	GETFIELD 	12 12 12	; "MapID"
+	29	[600]	CALL     	11 2 0	; 1 in all out
+	30	[599]	CALL     	8 0 0	; all in all out
+	31	[599]	CALL     	2 0 1	; all in 0 out
+	32	[601]	SETFIELD 	0 0 1	; "bInLogin"
+	33	[602]	GETFIELD 	2 0 13	; "bLoadingInLogin"
+	34	[603]	SELF     	3 0 14k	; "_ResetState"
+	35	[603]	CALL     	3 2 1	; 1 in 0 out
+	36	[606]	TEST     	1 1
+	37	[606]	JMP      	26	; to 64
+	38	[606]	TEST     	2 0
+	39	[606]	JMP      	24	; to 64
+	40	[607]	SELF     	3 0 15k	; "Acquire"
+	41	[607]	LOADK    	5 16	; "Loading"
+	42	[607]	NEWTABLE 	6 1 0	; 0
+	43	[607]	EXTRAARG 	0
+	44	[607]	NEWTABLE 	7 0 1	; 1
+	45	[607]	EXTRAARG 	0
+	46	[607]	GETTABUP 	8 4 18	; Event "AKE_Set_State_Process_Loading"
+	47	[607]	SETLIST  	7 1 0
+	48	[607]	SETFIELD 	6 17 7	; "State"
+	49	[607]	LOADK    	7 5	; "LoginLeave"
+	50	[607]	CALL     	3 5 1	; 4 in 0 out
+	51	[608]	GETFIELD 	3 0 19	; "LastPosted"
+	52	[608]	GETTABUP 	4 5 20	; Layer "Process"
+	53	[608]	NEWTABLE 	5 2 0	; 0
+	54	[608]	EXTRAARG 	0
+	55	[608]	SETFIELD 	5 21 16k	; "Key" "Loading"
+	56	[608]	NEWTABLE 	6 1 0	; 0
+	57	[608]	EXTRAARG 	0
+	58	[608]	GETTABUP 	7 2 10	; _ENV "tostring"
+	59	[608]	GETTABUP 	8 4 18	; Event "AKE_Set_State_Process_Loading"
+	60	[608]	CALL     	7 2 2	; 1 in 1 out
+	61	[608]	SETFIELD 	6 17 7	; "State"
+	62	[608]	SETFIELD 	5 22 6	; "SlotEvents"
+	63	[608]	SETTABLE 	3 4 5
+	64	[610]	RETURN0  	
+constants (23) for 000001d6ae7238c0:
+	0	S	"bInLogin"
+	1	S	"Log"
+	2	S	"Flow"
+	3	S	"Lifecycle"
+	4	S	"LoginEnter"
+	5	S	"LoginLeave"
+	6	S	"string"
+	7	S	"format"
+	8	S	"reset stateRequests=%d map=%s"
+	9	S	"StateRequests"
+	10	S	"tostring"
+	11	S	"CurrentMap"
+	12	S	"MapID"
+	13	S	"bLoadingInLogin"
+	14	S	"_ResetState"
+	15	S	"Acquire"
+	16	S	"Loading"
+	17	S	"State"
+	18	S	"AKE_Set_State_Process_Loading"
+	19	S	"LastPosted"
+	20	S	"Process"
+	21	S	"Key"
+	22	S	"SlotEvents"
+locals (3) for 000001d6ae7238c0:
+	0	self	1	65
+	1	bInLogin	3	65
+	2	bLoadingInLogin	34	65
+upvalues (6) for 000001d6ae7238c0:
+	0	IsLoginModule	1	18
+	1	LogLevel	1	5
+	2	_ENV	0	0
+	3	CountEntries	1	11
+	4	Event	1	3
+	5	Layer	1	2
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:614,647> (93 instructions at 000001d6ae724c70)
+1 param, 16 slots, 4 upvalues, 16 locals, 33 constants, 0 functions
+	1	[615]	NEWTABLE 	1 0 0	; 0
+	2	[615]	EXTRAARG 	0
+	3	[616]	GETTABUP 	2 0 0	; _ENV "pairs"
+	4	[616]	GETTABUP 	3 1 1	; MusicDefine "Overlay"
+	5	[616]	CALL     	2 2 5	; 1 in 4 out
+	6	[616]	TFORPREP 	2 31	; to 38
+	7	[617]	LOADFALSE	8
+	8	[618]	GETTABUP 	9 0 2	; _ENV "ipairs"
+	9	[618]	GETFIELD 	10 0 3	; "OverlayLeaveQueue"
+	10	[618]	CALL     	9 2 5	; 1 in 4 out
+	11	[618]	TFORPREP 	9 4	; to 16
+	12	[619]	EQ       	14 6 0
+	13	[619]	JMP      	2	; to 16
+	14	[620]	LOADTRUE 	8
+	15	[621]	JMP      	2	; to 18
+	16	[618]	TFORCALL 	9 2
+	17	[618]	TFORLOOP 	9 6	; to 12
+	18	[623]	CLOSE    	9
+	19	[624]	SELF     	9 0 4k	; "_IsOverlayHeld"
+	20	[624]	MOVE     	11 6
+	21	[624]	CALL     	9 3 2	; 2 in 1 out
+	22	[624]	TEST     	9 1
+	23	[624]	JMP      	2	; to 26
+	24	[624]	TEST     	8 0
+	25	[624]	JMP      	12	; to 38
+	26	[625]	GETTABUP 	9 0 5	; _ENV "table"
+	27	[625]	GETFIELD 	9 9 6	; "insert"
+	28	[625]	MOVE     	10 1
+	29	[625]	MOVE     	11 6
+	30	[625]	CALL     	9 3 1	; 2 in 0 out
+	31	[626]	SELF     	9 0 7k	; "_PostEvent"
+	32	[626]	GETFIELD 	11 7 8	; "Leave"
+	33	[626]	LOADK    	12 9	; "Overlay:"
+	34	[626]	MOVE     	13 6
+	35	[626]	CONCAT   	12 2
+	36	[626]	LOADK    	13 10	; "ResetState"
+	37	[626]	CALL     	9 5 1	; 4 in 0 out
+	38	[616]	TFORCALL 	2 2
+	39	[616]	TFORLOOP 	2 33	; to 7
+	40	[628]	CLOSE    	2
+	41	[629]	LEN      	2 1
+	42	[629]	GTI      	2 0 0
+	43	[629]	JMP      	14	; to 58
+	44	[630]	SELF     	2 0 11k	; "Log"
+	45	[630]	GETTABUP 	4 2 12	; LogLevel "Flow"
+	46	[630]	LOADK    	5 13	; "Lifecycle"
+	47	[630]	LOADK    	6 14	; "OverlayResetLeave"
+	48	[630]	LOADNIL  	7 0	; 1 out
+	49	[630]	LOADK    	8 15	; "overlays=["
+	50	[630]	GETTABUP 	9 0 5	; _ENV "table"
+	51	[630]	GETFIELD 	9 9 16	; "concat"
+	52	[630]	MOVE     	10 1
+	53	[630]	LOADK    	11 17	; ","
+	54	[630]	CALL     	9 3 2	; 2 in 1 out
+	55	[630]	LOADK    	10 18	; "]"
+	56	[630]	CONCAT   	8 3
+	57	[630]	CALL     	2 7 1	; 6 in 0 out
+	58	[633]	GETFIELD 	2 0 19	; "StateRequests"
+	59	[633]	GETFIELD 	2 2 20	; "Explore"
+	60	[634]	NEWTABLE 	3 0 0	; 0
+	61	[634]	EXTRAARG 	0
+	62	[634]	SETFIELD 	0 19 3	; "StateRequests"
+	63	[635]	TEST     	2 0
+	64	[635]	JMP      	13	; to 78
+	65	[636]	NEWTABLE 	3 1 0	; 0
+	66	[636]	EXTRAARG 	0
+	67	[636]	NEWTABLE 	4 0 1	; 1
+	68	[636]	EXTRAARG 	0
+	69	[636]	GETTABUP 	5 3 23	; Event "AKE_Set_State_Gameplay_Explore"
+	70	[636]	SETLIST  	4 1 0
+	71	[636]	SETFIELD 	3 22 4	; "State"
+	72	[636]	SETFIELD 	2 21 3	; "Slots"
+	73	[637]	NEWTABLE 	3 0 0	; 0
+	74	[637]	EXTRAARG 	0
+	75	[637]	SETFIELD 	2 24 3	; "SlotCallers"
+	76	[638]	GETFIELD 	3 0 19	; "StateRequests"
+	77	[638]	SETFIELD 	3 20 2	; "Explore"
+	78	[640]	SETFIELD 	0 25 26k	; "CurrentMap" nil
+	79	[641]	NEWTABLE 	3 0 0	; 0
+	80	[641]	EXTRAARG 	0
+	81	[641]	SETFIELD 	0 27 3	; "OverlayRefs"
+	82	[642]	NEWTABLE 	3 0 0	; 0
+	83	[642]	EXTRAARG 	0
+	84	[642]	SETFIELD 	0 28 3	; "OverlayLeaveCallers"
+	85	[643]	NEWTABLE 	3 0 0	; 0
+	86	[643]	EXTRAARG 	0
+	87	[643]	SETFIELD 	0 29 3	; "LastPosted"
+	88	[644]	NEWTABLE 	3 0 0	; 0
+	89	[644]	EXTRAARG 	0
+	90	[644]	SETFIELD 	0 3 3	; "OverlayLeaveQueue"
+	91	[645]	SETFIELD 	0 30 31k	; "bDirty" false
+	92	[646]	SETFIELD 	0 32 31k	; "bLoadingInLogin" false
+	93	[647]	RETURN   	3 1 0	; 0 out
+constants (33) for 000001d6ae724c70:
+	0	S	"pairs"
+	1	S	"Overlay"
+	2	S	"ipairs"
+	3	S	"OverlayLeaveQueue"
+	4	S	"_IsOverlayHeld"
+	5	S	"table"
+	6	S	"insert"
+	7	S	"_PostEvent"
+	8	S	"Leave"
+	9	S	"Overlay:"
+	10	S	"ResetState"
+	11	S	"Log"
+	12	S	"Flow"
+	13	S	"Lifecycle"
+	14	S	"OverlayResetLeave"
+	15	S	"overlays=["
+	16	S	"concat"
+	17	S	","
+	18	S	"]"
+	19	S	"StateRequests"
+	20	S	"Explore"
+	21	S	"Slots"
+	22	S	"State"
+	23	S	"AKE_Set_State_Gameplay_Explore"
+	24	S	"SlotCallers"
+	25	S	"CurrentMap"
+	26	N	nil
+	27	S	"OverlayRefs"
+	28	S	"OverlayLeaveCallers"
+	29	S	"LastPosted"
+	30	S	"bDirty"
+	31	B	false
+	32	S	"bLoadingInLogin"
+locals (16) for 000001d6ae724c70:
+	0	self	1	94
+	1	LeftOverlays	3	94
+	2	(for state)	6	40
+	3	(for state)	6	40
+	4	(for state)	6	40
+	5	(for state)	6	40
+	6	Name	7	38
+	7	Config	7	38
+	8	bQueued	8	38
+	9	(for state)	11	18
+	10	(for state)	11	18
+	11	(for state)	11	18
+	12	(for state)	11	18
+	13	_	12	16
+	14	QueuedName	12	16
+	15	Explore	60	94
+upvalues (4) for 000001d6ae724c70:
+	0	_ENV	0	0
+	1	MusicDefine	1	1
+	2	LogLevel	1	5
+	3	Event	1	3
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:651,657> (23 instructions at 000001d6ae7237a0)
+4 params, 15 slots, 2 upvalues, 4 locals, 8 constants, 0 functions
+	1	[652]	GETFIELD 	4 0 0	; "bInLogin"
+	2	[652]	TEST     	4 1
+	3	[652]	JMP      	2	; to 6
+	4	[653]	LOADFALSE	4
+	5	[653]	RETURN1  	4
+	6	[655]	SELF     	4 0 1k	; "Log"
+	7	[655]	GETTABUP 	6 0 2	; LogLevel "Verbose"
+	8	[655]	LOADK    	7 3	; "Skip"
+	9	[655]	LOADK    	8 4	; "IgnoredInLogin"
+	10	[655]	GETTABUP 	9 1 5	; _ENV "tostring"
+	11	[655]	MOVE     	10 2
+	12	[655]	CALL     	9 2 2	; 1 in 1 out
+	13	[655]	LOADK    	10 6	; "action="
+	14	[655]	MOVE     	11 1
+	15	[655]	LOADK    	12 7	; " @"
+	16	[655]	GETTABUP 	13 1 5	; _ENV "tostring"
+	17	[655]	MOVE     	14 3
+	18	[655]	CALL     	13 2 2	; 1 in 1 out
+	19	[655]	CONCAT   	10 4
+	20	[655]	CALL     	4 7 1	; 6 in 0 out
+	21	[656]	LOADTRUE 	4
+	22	[656]	RETURN1  	4
+	23	[657]	RETURN0  	
+constants (8) for 000001d6ae7237a0:
+	0	S	"bInLogin"
+	1	S	"Log"
+	2	S	"Verbose"
+	3	S	"Skip"
+	4	S	"IgnoredInLogin"
+	5	S	"tostring"
+	6	S	"action="
+	7	S	" @"
+locals (4) for 000001d6ae7237a0:
+	0	self	1	24
+	1	Action	1	24
+	2	Key	1	24
+	3	Caller	1	24
+upvalues (2) for 000001d6ae7237a0:
+	0	LogLevel	1	5
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:666,686> (63 instructions at 000001d6ae724e20)
+3 params, 14 slots, 2 upvalues, 9 locals, 19 constants, 0 functions
+	1	[667]	SELF     	3 0 0k	; "_IgnoreInLogin"
+	2	[667]	LOADK    	5 1	; "WorldStateEnter"
+	3	[667]	GETTABUP 	6 0 2	; _ENV "tostring"
+	4	[667]	GETFIELD 	7 2 3	; "EWS"
+	5	[667]	CALL     	6 2 2	; 1 in 1 out
+	6	[667]	LOADK    	7 3	; "EWS"
+	7	[667]	CALL     	3 5 2	; 4 in 1 out
+	8	[667]	TEST     	3 0
+	9	[667]	JMP      	1	; to 11
+	10	[668]	RETURN   	3 1 0	; 0 out
+	11	[670]	GETFIELD 	3 2 3	; "EWS"
+	12	[670]	GETTABUP 	4 0 4	; _ENV "UE"
+	13	[670]	GETFIELD 	4 4 5	; "EWorldState"
+	14	[670]	GETFIELD 	4 4 6	; "EWS_UISystem"
+	15	[670]	EQ       	3 4 0
+	16	[670]	JMP      	6	; to 23
+	17	[671]	SELF     	3 0 7k	; "PushOverlay"
+	18	[671]	LOADK    	5 8	; "FullScreenUI"
+	19	[671]	LOADK    	6 3	; "EWS"
+	20	[671]	LOADK    	7 3	; "EWS"
+	21	[671]	CALL     	3 5 1	; 4 in 0 out
+	22	[671]	JMP      	11	; to 34
+	23	[672]	GETFIELD 	3 1 3	; "EWS"
+	24	[672]	GETTABUP 	4 0 4	; _ENV "UE"
+	25	[672]	GETFIELD 	4 4 5	; "EWorldState"
+	26	[672]	GETFIELD 	4 4 6	; "EWS_UISystem"
+	27	[672]	EQ       	3 4 0
+	28	[672]	JMP      	5	; to 34
+	29	[673]	SELF     	3 0 9k	; "PopOverlay"
+	30	[673]	LOADK    	5 8	; "FullScreenUI"
+	31	[673]	LOADK    	6 3	; "EWS"
+	32	[673]	LOADK    	7 3	; "EWS"
+	33	[673]	CALL     	3 5 1	; 4 in 0 out
+	34	[676]	GETFIELD 	3 2 3	; "EWS"
+	35	[676]	GETTABUP 	4 0 4	; _ENV "UE"
+	36	[676]	GETFIELD 	4 4 5	; "EWorldState"
+	37	[676]	GETFIELD 	4 4 10	; "EWS_Normal"
+	38	[676]	EQ       	3 4 0
+	39	[676]	JMP      	23	; to 63
+	40	[677]	GETTABUP 	3 0 11	; _ENV "pairs"
+	41	[677]	GETFIELD 	4 0 12	; "StateRequests"
+	42	[677]	CALL     	3 2 5	; 1 in 4 out
+	43	[677]	TFORPREP 	3 9	; to 53
+	44	[678]	GETFIELD 	9 8 13	; "Config"
+	45	[678]	GETFIELD 	9 9 14	; "bReleaseOnNormalWorld"
+	46	[678]	TEST     	9 0
+	47	[678]	JMP      	5	; to 53
+	48	[679]	SELF     	9 0 15k	; "Release"
+	49	[679]	MOVE     	11 7
+	50	[679]	LOADK    	12 3	; "EWS"
+	51	[679]	LOADK    	13 16	; "NormalWorld"
+	52	[679]	CALL     	9 5 1	; 4 in 0 out
+	53	[677]	TFORCALL 	3 2
+	54	[677]	TFORLOOP 	3 11	; to 44
+	55	[681]	CLOSE    	3
+	56	[682]	GETTABUP 	3 1 17	; MusicDefine "bRepostMapOnNormalWorld"
+	57	[682]	TEST     	3 0
+	58	[682]	JMP      	4	; to 63
+	59	[683]	SELF     	3 0 18k	; "RepostMap"
+	60	[683]	LOADK    	5 3	; "EWS"
+	61	[683]	LOADK    	6 16	; "NormalWorld"
+	62	[683]	CALL     	3 4 1	; 3 in 0 out
+	63	[686]	RETURN   	3 1 0	; 0 out
+constants (19) for 000001d6ae724e20:
+	0	S	"_IgnoreInLogin"
+	1	S	"WorldStateEnter"
+	2	S	"tostring"
+	3	S	"EWS"
+	4	S	"UE"
+	5	S	"EWorldState"
+	6	S	"EWS_UISystem"
+	7	S	"PushOverlay"
+	8	S	"FullScreenUI"
+	9	S	"PopOverlay"
+	10	S	"EWS_Normal"
+	11	S	"pairs"
+	12	S	"StateRequests"
+	13	S	"Config"
+	14	S	"bReleaseOnNormalWorld"
+	15	S	"Release"
+	16	S	"NormalWorld"
+	17	S	"bRepostMapOnNormalWorld"
+	18	S	"RepostMap"
+locals (9) for 000001d6ae724e20:
+	0	self	1	64
+	1	From	1	64
+	2	To	1	64
+	3	(for state)	43	55
+	4	(for state)	43	55
+	5	(for state)	43	55
+	6	(for state)	43	55
+	7	Key	44	53
+	8	Request	44	53
+upvalues (2) for 000001d6ae724e20:
+	0	_ENV	0	0
+	1	MusicDefine	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:692,708> (63 instructions at 000001d6ae723b90)
+3 params, 16 slots, 3 upvalues, 16 locals, 19 constants, 0 functions
+	1	[693]	GETUPVAL 	3 0	; GetCaller
+	2	[693]	MOVE     	4 1
+	3	[693]	CALL     	3 2 2	; 1 in 1 out
+	4	[693]	MOVE     	1 3
+	5	[694]	TEST     	2 1
+	6	[694]	JMP      	1	; to 8
+	7	[694]	LOADK    	2 0	; "WorldChange"
+	8	[695]	SELF     	3 0 1k	; "_IgnoreInLogin"
+	9	[695]	LOADK    	5 2	; "ReleaseOnWorldChange"
+	10	[695]	MOVE     	6 2
+	11	[695]	MOVE     	7 1
+	12	[695]	CALL     	3 5 2	; 4 in 1 out
+	13	[695]	TEST     	3 0
+	14	[695]	JMP      	1	; to 16
+	15	[696]	RETURN   	3 1 0	; 0 out
+	16	[698]	NEWTABLE 	3 0 0	; 0
+	17	[698]	EXTRAARG 	0
+	18	[699]	GETTABUP 	4 1 3	; _ENV "pairs"
+	19	[699]	GETFIELD 	5 0 4	; "StateRequests"
+	20	[699]	CALL     	4 2 5	; 1 in 4 out
+	21	[699]	TFORPREP 	4 9	; to 31
+	22	[700]	GETFIELD 	10 9 5	; "Config"
+	23	[700]	GETFIELD 	10 10 6	; "bReleaseOnWorldChange"
+	24	[700]	TEST     	10 0
+	25	[700]	JMP      	5	; to 31
+	26	[701]	GETTABUP 	10 1 7	; _ENV "table"
+	27	[701]	GETFIELD 	10 10 8	; "insert"
+	28	[701]	MOVE     	11 3
+	29	[701]	MOVE     	12 8
+	30	[701]	CALL     	10 3 1	; 2 in 0 out
+	31	[699]	TFORCALL 	4 2
+	32	[699]	TFORLOOP 	4 11	; to 22
+	33	[703]	CLOSE    	4
+	34	[704]	GETTABUP 	4 1 9	; _ENV "ipairs"
+	35	[704]	MOVE     	5 3
+	36	[704]	CALL     	4 2 5	; 1 in 4 out
+	37	[704]	TFORPREP 	4 5	; to 43
+	38	[705]	SELF     	10 0 10k	; "Release"
+	39	[705]	MOVE     	12 9
+	40	[705]	MOVE     	13 1
+	41	[705]	MOVE     	14 2
+	42	[705]	CALL     	10 5 1	; 4 in 0 out
+	43	[704]	TFORCALL 	4 2
+	44	[704]	TFORLOOP 	4 7	; to 38
+	45	[706]	CLOSE    	4
+	46	[707]	SELF     	4 0 11k	; "Log"
+	47	[707]	GETTABUP 	6 2 12	; LogLevel "Verbose"
+	48	[707]	LOADK    	7 13	; "Lifecycle"
+	49	[707]	LOADK    	8 0	; "WorldChange"
+	50	[707]	LOADNIL  	9 0	; 1 out
+	51	[707]	LOADK    	10 14	; "reason="
+	52	[707]	MOVE     	11 2
+	53	[707]	LOADK    	12 15	; " released=["
+	54	[707]	GETTABUP 	13 1 7	; _ENV "table"
+	55	[707]	GETFIELD 	13 13 16	; "concat"
+	56	[707]	MOVE     	14 3
+	57	[707]	LOADK    	15 17	; ","
+	58	[707]	CALL     	13 3 2	; 2 in 1 out
+	59	[707]	LOADK    	14 18	; "] @"
+	60	[707]	MOVE     	15 1
+	61	[707]	CONCAT   	10 6
+	62	[707]	CALL     	4 7 1	; 6 in 0 out
+	63	[708]	RETURN   	4 1 0	; 0 out
+constants (19) for 000001d6ae723b90:
+	0	S	"WorldChange"
+	1	S	"_IgnoreInLogin"
+	2	S	"ReleaseOnWorldChange"
+	3	S	"pairs"
+	4	S	"StateRequests"
+	5	S	"Config"
+	6	S	"bReleaseOnWorldChange"
+	7	S	"table"
+	8	S	"insert"
+	9	S	"ipairs"
+	10	S	"Release"
+	11	S	"Log"
+	12	S	"Verbose"
+	13	S	"Lifecycle"
+	14	S	"reason="
+	15	S	" released=["
+	16	S	"concat"
+	17	S	","
+	18	S	"] @"
+locals (16) for 000001d6ae723b90:
+	0	self	1	64
+	1	Caller	1	64
+	2	Reason	1	64
+	3	Keys	18	64
+	4	(for state)	21	33
+	5	(for state)	21	33
+	6	(for state)	21	33
+	7	(for state)	21	33
+	8	Key	22	31
+	9	Request	22	31
+	10	(for state)	37	45
+	11	(for state)	37	45
+	12	(for state)	37	45
+	13	(for state)	37	45
+	14	_	38	43
+	15	Key	38	43
+upvalues (3) for 000001d6ae723b90:
+	0	GetCaller	1	16
+	1	_ENV	0	0
+	2	LogLevel	1	5
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:715,732> (74 instructions at 000001d6ae723c20)
+3 params, 14 slots, 5 upvalues, 4 locals, 20 constants, 0 functions
+	1	[716]	GETUPVAL 	3 0	; GetCaller
+	2	[716]	MOVE     	4 1
+	3	[716]	CALL     	3 2 2	; 1 in 1 out
+	4	[716]	MOVE     	1 3
+	5	[717]	SELF     	3 0 0k	; "_IgnoreInLogin"
+	6	[717]	LOADK    	5 1	; "RepostMap"
+	7	[717]	LOADK    	6 2	; "Map"
+	8	[717]	MOVE     	7 1
+	9	[717]	CALL     	3 5 2	; 4 in 1 out
+	10	[717]	TEST     	3 0
+	11	[717]	JMP      	1	; to 13
+	12	[718]	RETURN0  	
+	13	[720]	GETFIELD 	3 0 3	; "LastPosted"
+	14	[720]	GETTABUP 	4 1 4	; Layer "Process"
+	15	[720]	GETTABLE 	3 3 4
+	16	[721]	EQK      	3 5 1	; nil
+	17	[721]	JMP      	3	; to 21
+	18	[721]	GETFIELD 	4 3 6	; "Key"
+	19	[721]	EQK      	4 2 1	; "Map"
+	20	[721]	JMP      	16	; to 37
+	21	[722]	SELF     	4 0 7k	; "Log"
+	22	[722]	GETTABUP 	6 2 8	; LogLevel "Verbose"
+	23	[722]	LOADK    	7 9	; "Skip"
+	24	[722]	LOADK    	8 1	; "RepostMap"
+	25	[722]	LOADK    	9 2	; "Map"
+	26	[722]	LOADK    	10 10	; "reason=MapNotWinner posted="
+	27	[722]	GETTABUP 	11 3 11	; _ENV "tostring"
+	28	[722]	TESTSET  	12 3 0
+	29	[722]	JMP      	1	; to 31
+	30	[722]	GETFIELD 	12 3 6	; "Key"
+	31	[722]	CALL     	11 2 2	; 1 in 1 out
+	32	[722]	LOADK    	12 12	; " @"
+	33	[722]	MOVE     	13 1
+	34	[722]	CONCAT   	10 4
+	35	[722]	CALL     	4 7 1	; 6 in 0 out
+	36	[723]	RETURN0  	
+	37	[725]	GETFIELD 	4 0 13	; "TickCount"
+	38	[725]	GETFIELD 	5 3 14	; "PostTick"
+	39	[725]	TEST     	5 1
+	40	[725]	JMP      	1	; to 42
+	41	[725]	LOADI    	5 0
+	42	[725]	SUB      	4 4 5
+	43	[725]	MMBIN    	4 5 7	; __sub
+	44	[725]	GETUPVAL 	5 4	; REPOST_MAP_SKIP_TICKS
+	45	[725]	LE       	4 5 0
+	46	[725]	JMP      	10	; to 57
+	47	[726]	SELF     	4 0 7k	; "Log"
+	48	[726]	GETTABUP 	6 2 8	; LogLevel "Verbose"
+	49	[726]	LOADK    	7 9	; "Skip"
+	50	[726]	LOADK    	8 1	; "RepostMap"
+	51	[726]	LOADK    	9 2	; "Map"
+	52	[726]	LOADK    	10 15	; "reason=JustPosted @"
+	53	[726]	MOVE     	11 1
+	54	[726]	CONCAT   	10 2
+	55	[726]	CALL     	4 7 1	; 6 in 0 out
+	56	[727]	RETURN0  	
+	57	[729]	SELF     	4 0 7k	; "Log"
+	58	[729]	GETTABUP 	6 2 8	; LogLevel "Verbose"
+	59	[729]	LOADK    	7 16	; "Winner"
+	60	[729]	LOADK    	8 1	; "RepostMap"
+	61	[729]	LOADK    	9 2	; "Map"
+	62	[729]	LOADK    	10 17	; "reason="
+	63	[729]	GETTABUP 	11 3 11	; _ENV "tostring"
+	64	[729]	MOVE     	12 2
+	65	[729]	CALL     	11 2 2	; 1 in 1 out
+	66	[729]	LOADK    	12 12	; " @"
+	67	[729]	MOVE     	13 1
+	68	[729]	CONCAT   	10 4
+	69	[729]	CALL     	4 7 1	; 6 in 0 out
+	70	[730]	GETFIELD 	4 0 3	; "LastPosted"
+	71	[730]	GETTABUP 	5 1 4	; Layer "Process"
+	72	[730]	SETTABLE 	4 5 5k	; nil
+	73	[731]	SETFIELD 	0 18 19k	; "bDirty" true
+	74	[732]	RETURN0  	
+constants (20) for 000001d6ae723c20:
+	0	S	"_IgnoreInLogin"
+	1	S	"RepostMap"
+	2	S	"Map"
+	3	S	"LastPosted"
+	4	S	"Process"
+	5	N	nil
+	6	S	"Key"
+	7	S	"Log"
+	8	S	"Verbose"
+	9	S	"Skip"
+	10	S	"reason=MapNotWinner posted="
+	11	S	"tostring"
+	12	S	" @"
+	13	S	"TickCount"
+	14	S	"PostTick"
+	15	S	"reason=JustPosted @"
+	16	S	"Winner"
+	17	S	"reason="
+	18	S	"bDirty"
+	19	B	true
+locals (4) for 000001d6ae723c20:
+	0	self	1	75
+	1	Caller	1	75
+	2	Reason	1	75
+	3	LastPosted	16	75
+upvalues (5) for 000001d6ae723c20:
+	0	GetCaller	1	16
+	1	Layer	1	2
+	2	LogLevel	1	5
+	3	_ENV	0	0
+	4	REPOST_MAP_SKIP_TICKS	1	6
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:740,756> (43 instructions at 000001d6ae7245b0)
+1 param, 8 slots, 2 upvalues, 2 locals, 19 constants, 0 functions
+	1	[741]	GETFIELD 	1 0 0	; "bInLogin"
+	2	[741]	TEST     	1 0
+	3	[741]	JMP      	1	; to 5
+	4	[742]	RETURN0  	
+	5	[744]	GETFIELD 	1 0 1	; "TickCount"
+	6	[744]	ADDI     	1 1 1
+	7	[744]	MMBINI   	1 1 6 0	; __add
+	8	[744]	SETFIELD 	0 1 1	; "TickCount"
+	9	[745]	GETFIELD 	1 0 2	; "bDirty"
+	10	[745]	TEST     	1 0
+	11	[745]	JMP      	3	; to 15
+	12	[746]	SETFIELD 	0 2 3k	; "bDirty" false
+	13	[747]	SELF     	1 0 4k	; "_Flush"
+	14	[747]	CALL     	1 2 1	; 1 in 0 out
+	15	[751]	GETFIELD 	1 0 5	; "LastPosted"
+	16	[751]	GETTABUP 	2 0 6	; Layer "Process"
+	17	[751]	GETTABLE 	1 1 2
+	18	[752]	TEST     	1 0
+	19	[752]	JMP      	23	; to 43
+	20	[752]	GETFIELD 	2 1 7	; "Key"
+	21	[752]	EQK      	2 8 0	; "Loading"
+	22	[752]	JMP      	20	; to 43
+	23	[752]	GETFIELD 	2 0 9	; "StateRequests"
+	24	[752]	GETFIELD 	2 2 8	; "Loading"
+	25	[752]	TEST     	2 0
+	26	[752]	JMP      	16	; to 43
+	27	[752]	GETTABUP 	2 1 10	; _ENV "_SP"
+	28	[752]	GETFIELD 	2 2 11	; "SceneManager"
+	29	[752]	SELF     	2 2 12k	; "IsLoading"
+	30	[752]	CALL     	2 2 2	; 1 in 1 out
+	31	[752]	TEST     	2 1
+	32	[752]	JMP      	10	; to 43
+	33	[753]	SELF     	2 0 13k	; "Warn"
+	34	[753]	LOADK    	4 14	; "Lifecycle"
+	35	[753]	LOADK    	5 15	; "ForceEndLoading"
+	36	[753]	LOADK    	6 8	; "Loading"
+	37	[753]	LOADK    	7 16	; "reason=SceneLoadedButNoAfterHideLoading"
+	38	[753]	CALL     	2 6 1	; 5 in 0 out
+	39	[754]	SELF     	2 0 17k	; "EndLoading"
+	40	[754]	LOADK    	4 15	; "ForceEndLoading"
+	41	[754]	LOADK    	5 18	; "SceneLoadedButNoAfterHideLoading"
+	42	[754]	CALL     	2 4 1	; 3 in 0 out
+	43	[756]	RETURN0  	
+constants (19) for 000001d6ae7245b0:
+	0	S	"bInLogin"
+	1	S	"TickCount"
+	2	S	"bDirty"
+	3	B	false
+	4	S	"_Flush"
+	5	S	"LastPosted"
+	6	S	"Process"
+	7	S	"Key"
+	8	S	"Loading"
+	9	S	"StateRequests"
+	10	S	"_SP"
+	11	S	"SceneManager"
+	12	S	"IsLoading"
+	13	S	"Warn"
+	14	S	"Lifecycle"
+	15	S	"ForceEndLoading"
+	16	S	"reason=SceneLoadedButNoAfterHideLoading"
+	17	S	"EndLoading"
+	18	S	"SceneLoadedButNoAfterHideLoading"
+locals (2) for 000001d6ae7245b0:
+	0	self	1	44
+	1	LastPosted	18	44
+upvalues (2) for 000001d6ae7245b0:
+	0	Layer	1	2
+	1	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:760,770> (28 instructions at 000001d6ae724760)
+2 params, 11 slots, 1 upvalue, 9 locals, 6 constants, 0 functions
+	1	[762]	LOADNIL  	2 0	; 1 out
+	2	[763]	GETTABUP 	3 0 0	; _ENV "pairs"
+	3	[763]	GETFIELD 	4 0 1	; "StateRequests"
+	4	[763]	CALL     	3 2 5	; 1 in 4 out
+	5	[763]	TFORPREP 	3 18	; to 24
+	6	[764]	GETFIELD 	9 8 2	; "Layer"
+	7	[764]	EQ       	9 1 0
+	8	[764]	JMP      	15	; to 24
+	9	[764]	EQK      	2 3 1	; nil
+	10	[764]	JMP      	12	; to 23
+	11	[764]	GETFIELD 	9 8 4	; "Priority"
+	12	[764]	GETFIELD 	10 2 4	; "Priority"
+	13	[764]	LT       	10 9 1
+	14	[764]	JMP      	8	; to 23
+	15	[765]	GETFIELD 	9 8 4	; "Priority"
+	16	[765]	GETFIELD 	10 2 4	; "Priority"
+	17	[765]	EQ       	9 10 0
+	18	[765]	JMP      	5	; to 24
+	19	[765]	GETFIELD 	9 8 5	; "AcquireOrder"
+	20	[765]	GETFIELD 	10 2 5	; "AcquireOrder"
+	21	[765]	LT       	10 9 0
+	22	[765]	JMP      	1	; to 24
+	23	[766]	MOVE     	2 8
+	24	[763]	TFORCALL 	3 2
+	25	[763]	TFORLOOP 	3 20	; to 6
+	26	[768]	CLOSE    	3
+	27	[769]	RETURN   	2 2 0	; 1 out
+	28	[770]	RETURN   	3 1 0	; 0 out
+constants (6) for 000001d6ae724760:
+	0	S	"pairs"
+	1	S	"StateRequests"
+	2	S	"Layer"
+	3	N	nil
+	4	S	"Priority"
+	5	S	"AcquireOrder"
+locals (9) for 000001d6ae724760:
+	0	self	1	29
+	1	InLayer	1	29
+	2	Winner	2	29
+	3	(for state)	5	26
+	4	(for state)	5	26
+	5	(for state)	5	26
+	6	(for state)	5	26
+	7	_	6	24
+	8	Request	6	24
+upvalues (1) for 000001d6ae724760:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:774,788> (24 instructions at 000001d6ae724640)
+2 params, 12 slots, 1 upvalue, 9 locals, 6 constants, 1 function
+	1	[775]	NEWTABLE 	2 0 0	; 0
+	2	[775]	EXTRAARG 	0
+	3	[776]	GETTABUP 	3 0 0	; _ENV "pairs"
+	4	[776]	GETFIELD 	4 0 1	; "StateRequests"
+	5	[776]	CALL     	3 2 5	; 1 in 4 out
+	6	[776]	TFORPREP 	3 8	; to 15
+	7	[777]	GETFIELD 	9 8 2	; "Layer"
+	8	[777]	EQ       	9 1 0
+	9	[777]	JMP      	5	; to 15
+	10	[778]	GETTABUP 	9 0 3	; _ENV "table"
+	11	[778]	GETFIELD 	9 9 4	; "insert"
+	12	[778]	MOVE     	10 2
+	13	[778]	MOVE     	11 8
+	14	[778]	CALL     	9 3 1	; 2 in 0 out
+	15	[776]	TFORCALL 	3 2
+	16	[776]	TFORLOOP 	3 10	; to 7
+	17	[780]	CLOSE    	3
+	18	[781]	GETTABUP 	3 0 3	; _ENV "table"
+	19	[781]	GETFIELD 	3 3 5	; "sort"
+	20	[781]	MOVE     	4 2
+	21	[786]	CLOSURE  	5 0	; 000001d6ae7235f0
+	22	[781]	CALL     	3 3 1	; 2 in 0 out
+	23	[787]	RETURN   	2 2 0	; 1 out
+	24	[788]	RETURN   	3 1 0	; 0 out
+constants (6) for 000001d6ae724640:
+	0	S	"pairs"
+	1	S	"StateRequests"
+	2	S	"Layer"
+	3	S	"table"
+	4	S	"insert"
+	5	S	"sort"
+locals (9) for 000001d6ae724640:
+	0	self	1	25
+	1	InLayer	1	25
+	2	Sorted	3	25
+	3	(for state)	6	17
+	4	(for state)	6	17
+	5	(for state)	6	17
+	6	(for state)	6	17
+	7	_	7	15
+	8	Request	7	15
+upvalues (1) for 000001d6ae724640:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:781,786> (19 instructions at 000001d6ae7235f0)
+2 params, 4 slots, 0 upvalues, 2 locals, 2 constants, 0 functions
+	1	[782]	GETFIELD 	2 0 0	; "Priority"
+	2	[782]	GETFIELD 	3 1 0	; "Priority"
+	3	[782]	EQ       	2 3 1
+	4	[782]	JMP      	7	; to 12
+	5	[783]	GETFIELD 	2 0 0	; "Priority"
+	6	[783]	GETFIELD 	3 1 0	; "Priority"
+	7	[783]	LT       	3 2 1
+	8	[783]	JMP      	1	; to 10
+	9	[783]	LFALSESKIP	2
+	10	[783]	LOADTRUE 	2
+	11	[783]	RETURN1  	2
+	12	[785]	GETFIELD 	2 0 1	; "AcquireOrder"
+	13	[785]	GETFIELD 	3 1 1	; "AcquireOrder"
+	14	[785]	LT       	3 2 1
+	15	[785]	JMP      	1	; to 17
+	16	[785]	LFALSESKIP	2
+	17	[785]	LOADTRUE 	2
+	18	[785]	RETURN1  	2
+	19	[786]	RETURN0  	
+constants (2) for 000001d6ae7235f0:
+	0	S	"Priority"
+	1	S	"AcquireOrder"
+locals (2) for 000001d6ae7235f0:
+	0	A	1	20
+	1	B	1	20
+upvalues (0) for 000001d6ae7235f0:
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:791,802> (45 instructions at 000001d6ae724eb0)
+3 params, 16 slots, 3 upvalues, 10 locals, 13 constants, 0 functions
+	1	[792]	SELF     	3 0 0k	; "IsLogEnabled"
+	2	[792]	GETTABUP 	5 0 1	; LogLevel "Verbose"
+	3	[792]	CALL     	3 3 2	; 2 in 1 out
+	4	[792]	TEST     	3 1
+	5	[792]	JMP      	1	; to 7
+	6	[793]	RETURN   	3 1 0	; 0 out
+	7	[795]	NEWTABLE 	3 0 0	; 0
+	8	[795]	EXTRAARG 	0
+	9	[796]	GETTABUP 	4 1 2	; _ENV "ipairs"
+	10	[796]	SELF     	5 0 3k	; "_GetSortedRequests"
+	11	[796]	MOVE     	7 1
+	12	[796]	CALL     	5 3 0	; 2 in all out
+	13	[796]	CALL     	4 0 5	; all in 4 out
+	14	[796]	TFORPREP 	4 9	; to 24
+	15	[797]	EQ       	9 2 1
+	16	[797]	JMP      	7	; to 24
+	17	[798]	GETTABUP 	10 1 4	; _ENV "table"
+	18	[798]	GETFIELD 	10 10 5	; "insert"
+	19	[798]	MOVE     	11 3
+	20	[798]	GETUPVAL 	12 2	; PrintRequest
+	21	[798]	MOVE     	13 9
+	22	[798]	CALL     	12 2 0	; 1 in all out
+	23	[798]	CALL     	10 0 1	; all in 0 out
+	24	[796]	TFORCALL 	4 2
+	25	[796]	TFORLOOP 	4 11	; to 15
+	26	[800]	CLOSE    	4
+	27	[801]	SELF     	4 0 6k	; "Log"
+	28	[801]	GETTABUP 	6 0 1	; LogLevel "Verbose"
+	29	[801]	LOADK    	7 7	; "Winner"
+	30	[801]	MOVE     	8 1
+	31	[801]	LOADNIL  	9 0	; 1 out
+	32	[801]	LOADK    	10 8	; "winner="
+	33	[801]	GETUPVAL 	11 2	; PrintRequest
+	34	[801]	MOVE     	12 2
+	35	[801]	CALL     	11 2 2	; 1 in 1 out
+	36	[801]	LOADK    	12 9	; " suppressed=["
+	37	[801]	GETTABUP 	13 1 4	; _ENV "table"
+	38	[801]	GETFIELD 	13 13 10	; "concat"
+	39	[801]	MOVE     	14 3
+	40	[801]	LOADK    	15 11	; ","
+	41	[801]	CALL     	13 3 2	; 2 in 1 out
+	42	[801]	LOADK    	14 12	; "]"
+	43	[801]	CONCAT   	10 5
+	44	[801]	CALL     	4 7 1	; 6 in 0 out
+	45	[802]	RETURN   	4 1 0	; 0 out
+constants (13) for 000001d6ae724eb0:
+	0	S	"IsLogEnabled"
+	1	S	"Verbose"
+	2	S	"ipairs"
+	3	S	"_GetSortedRequests"
+	4	S	"table"
+	5	S	"insert"
+	6	S	"Log"
+	7	S	"Winner"
+	8	S	"winner="
+	9	S	" suppressed=["
+	10	S	"concat"
+	11	S	","
+	12	S	"]"
+locals (10) for 000001d6ae724eb0:
+	0	self	1	46
+	1	InLayer	1	46
+	2	Winner	1	46
+	3	Suppressed	9	46
+	4	(for state)	14	26
+	5	(for state)	14	26
+	6	(for state)	14	26
+	7	(for state)	14	26
+	8	_	15	24
+	9	Request	15	24
+upvalues (3) for 000001d6ae724eb0:
+	0	LogLevel	1	5
+	1	_ENV	0	0
+	2	PrintRequest	1	14
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:809,858> (127 instructions at 000001d6ae7242e0)
+1 param, 15 slots, 4 upvalues, 12 locals, 34 constants, 0 functions
+	1	[810]	SELF     	1 0 0k	; "_GetWinner"
+	2	[810]	GETTABUP 	3 0 1	; Layer "Process"
+	3	[810]	CALL     	1 3 2	; 2 in 1 out
+	4	[811]	SELF     	2 0 2k	; "_LogArbitrate"
+	5	[811]	GETTABUP 	4 0 1	; Layer "Process"
+	6	[811]	MOVE     	5 1
+	7	[811]	CALL     	2 4 1	; 3 in 0 out
+	8	[812]	TESTSET  	2 1 0
+	9	[812]	JMP      	1	; to 11
+	10	[812]	GETFIELD 	2 1 3	; "Type"
+	11	[813]	EQK      	1 4 0	; nil
+	12	[813]	JMP      	1	; to 14
+	13	[813]	JMP      	81	; to 95
+	14	[815]	EQK      	2 5 0	; "Loading"
+	15	[815]	JMP      	11	; to 27
+	16	[816]	SELF     	3 0 6k	; "_PostRequest"
+	17	[816]	MOVE     	5 1
+	18	[816]	CALL     	3 3 2	; 2 in 1 out
+	19	[816]	TEST     	3 0
+	20	[816]	JMP      	74	; to 95
+	21	[817]	GETFIELD 	3 0 7	; "LastPosted"
+	22	[817]	GETTABUP 	4 0 8	; Layer "Gameplay"
+	23	[817]	SETTABLE 	3 4 4k	; nil
+	24	[818]	GETFIELD 	3 0 7	; "LastPosted"
+	25	[818]	SETFIELD 	3 9 4k	; "MapID" nil
+	26	[819]	JMP      	68	; to 95
+	27	[820]	EQK      	2 10 0	; "Freeze"
+	28	[820]	JMP      	12	; to 41
+	29	[822]	SELF     	3 0 11k	; "Log"
+	30	[822]	GETTABUP 	5 1 12	; LogLevel "Verbose"
+	31	[822]	LOADK    	6 13	; "Skip"
+	32	[822]	LOADK    	7 14	; "Blocked"
+	33	[822]	GETFIELD 	8 1 15	; "Key"
+	34	[822]	LOADK    	9 16	; "reason=Freeze leaveQueue="
+	35	[822]	GETFIELD 	10 0 17	; "OverlayLeaveQueue"
+	36	[822]	LEN      	10 10
+	37	[822]	CONCAT   	9 2
+	38	[822]	CALL     	3 7 1	; 6 in 0 out
+	39	[823]	RETURN   	3 1 0	; 0 out
+	40	[823]	JMP      	54	; to 95
+	41	[825]	SELF     	3 0 18k	; "_IsOverlayHeld"
+	42	[825]	LOADK    	5 19	; "BlackScreen"
+	43	[825]	CALL     	3 3 2	; 2 in 1 out
+	44	[826]	TEST     	3 0
+	45	[826]	JMP      	15	; to 61
+	46	[827]	SELF     	4 0 11k	; "Log"
+	47	[827]	GETTABUP 	6 1 12	; LogLevel "Verbose"
+	48	[827]	LOADK    	7 13	; "Skip"
+	49	[827]	LOADK    	8 20	; "MapDeferred"
+	50	[827]	LOADK    	9 21	; "map="
+	51	[827]	GETTABUP 	10 2 22	; _ENV "tostring"
+	52	[827]	GETFIELD 	11 0 23	; "CurrentMap"
+	53	[827]	TEST     	11 0
+	54	[827]	JMP      	2	; to 57
+	55	[827]	GETFIELD 	11 0 23	; "CurrentMap"
+	56	[827]	GETFIELD 	11 11 9	; "MapID"
+	57	[827]	CALL     	10 2 2	; 1 in 1 out
+	58	[827]	CONCAT   	9 2
+	59	[827]	LOADK    	10 24	; "reason=BlackScreen"
+	60	[827]	CALL     	4 7 1	; 6 in 0 out
+	61	[829]	EQK      	2 25 1	; "Map"
+	62	[829]	JMP      	1	; to 64
+	63	[829]	LFALSESKIP	4
+	64	[829]	LOADTRUE 	4
+	65	[830]	TEST     	3 0
+	66	[830]	JMP      	2	; to 69
+	67	[830]	TEST     	4 1
+	68	[830]	JMP      	26	; to 95
+	69	[831]	TEST     	4 1
+	70	[831]	JMP      	3	; to 74
+	71	[832]	SELF     	5 0 6k	; "_PostRequest"
+	72	[832]	MOVE     	7 1
+	73	[832]	CALL     	5 3 1	; 2 in 0 out
+	74	[834]	TEST     	3 1
+	75	[834]	JMP      	2	; to 78
+	76	[836]	SELF     	5 0 26k	; "_PostMap"
+	77	[836]	CALL     	5 2 1	; 1 in 0 out
+	78	[839]	SELF     	5 0 0k	; "_GetWinner"
+	79	[839]	GETTABUP 	7 0 8	; Layer "Gameplay"
+	80	[839]	CALL     	5 3 2	; 2 in 1 out
+	81	[840]	SELF     	6 0 2k	; "_LogArbitrate"
+	82	[840]	GETTABUP 	8 0 8	; Layer "Gameplay"
+	83	[840]	MOVE     	9 5
+	84	[840]	CALL     	6 4 1	; 3 in 0 out
+	85	[841]	TEST     	5 0
+	86	[841]	JMP      	3	; to 90
+	87	[842]	SELF     	6 0 6k	; "_PostRequest"
+	88	[842]	MOVE     	8 5
+	89	[842]	CALL     	6 3 1	; 2 in 0 out
+	90	[844]	TEST     	4 0
+	91	[844]	JMP      	3	; to 95
+	92	[845]	SELF     	6 0 6k	; "_PostRequest"
+	93	[845]	MOVE     	8 1
+	94	[845]	CALL     	6 3 1	; 2 in 0 out
+	95	[850]	GETTABUP 	3 2 27	; _ENV "ipairs"
+	96	[850]	GETFIELD 	4 0 17	; "OverlayLeaveQueue"
+	97	[850]	CALL     	3 2 5	; 1 in 4 out
+	98	[850]	TFORPREP 	3 22	; to 121
+	99	[851]	SELF     	9 0 18k	; "_IsOverlayHeld"
+	100	[851]	MOVE     	11 8
+	101	[851]	CALL     	9 3 2	; 2 in 1 out
+	102	[851]	TEST     	9 0
+	103	[851]	JMP      	7	; to 111
+	104	[852]	SELF     	9 0 11k	; "Log"
+	105	[852]	GETTABUP 	11 1 12	; LogLevel "Verbose"
+	106	[852]	LOADK    	12 13	; "Skip"
+	107	[852]	LOADK    	13 28	; "OverlayLeaveHeld"
+	108	[852]	MOVE     	14 8
+	109	[852]	CALL     	9 6 1	; 5 in 0 out
+	110	[852]	JMP      	10	; to 121
+	111	[854]	SELF     	9 0 29k	; "_PostEvent"
+	112	[854]	GETTABUP 	11 3 30	; MusicDefine "Overlay"
+	113	[854]	GETTABLE 	11 11 8
+	114	[854]	GETFIELD 	11 11 31	; "Leave"
+	115	[854]	LOADK    	12 32	; "Overlay:"
+	116	[854]	MOVE     	13 8
+	117	[854]	CONCAT   	12 2
+	118	[854]	GETFIELD 	13 0 33	; "OverlayLeaveCallers"
+	119	[854]	GETTABLE 	13 13 8
+	120	[854]	CALL     	9 5 1	; 4 in 0 out
+	121	[850]	TFORCALL 	3 2
+	122	[850]	TFORLOOP 	3 24	; to 99
+	123	[856]	CLOSE    	3
+	124	[857]	NEWTABLE 	3 0 0	; 0
+	125	[857]	EXTRAARG 	0
+	126	[857]	SETFIELD 	0 17 3	; "OverlayLeaveQueue"
+	127	[858]	RETURN   	3 1 0	; 0 out
+constants (34) for 000001d6ae7242e0:
+	0	S	"_GetWinner"
+	1	S	"Process"
+	2	S	"_LogArbitrate"
+	3	S	"Type"
+	4	N	nil
+	5	S	"Loading"
+	6	S	"_PostRequest"
+	7	S	"LastPosted"
+	8	S	"Gameplay"
+	9	S	"MapID"
+	10	S	"Freeze"
+	11	S	"Log"
+	12	S	"Verbose"
+	13	S	"Skip"
+	14	S	"Blocked"
+	15	S	"Key"
+	16	S	"reason=Freeze leaveQueue="
+	17	S	"OverlayLeaveQueue"
+	18	S	"_IsOverlayHeld"
+	19	S	"BlackScreen"
+	20	S	"MapDeferred"
+	21	S	"map="
+	22	S	"tostring"
+	23	S	"CurrentMap"
+	24	S	"reason=BlackScreen"
+	25	S	"Map"
+	26	S	"_PostMap"
+	27	S	"ipairs"
+	28	S	"OverlayLeaveHeld"
+	29	S	"_PostEvent"
+	30	S	"Overlay"
+	31	S	"Leave"
+	32	S	"Overlay:"
+	33	S	"OverlayLeaveCallers"
+locals (12) for 000001d6ae7242e0:
+	0	self	1	128
+	1	ProcessWinner	4	128
+	2	WinnerType	11	128
+	3	bBlackScreen	44	95
+	4	bMapWinner	65	95
+	5	GameplayWinner	81	95
+	6	(for state)	98	123
+	7	(for state)	98	123
+	8	(for state)	98	123
+	9	(for state)	98	123
+	10	_	99	121
+	11	Name	99	121
+upvalues (4) for 000001d6ae7242e0:
+	0	Layer	1	2
+	1	LogLevel	1	5
+	2	_ENV	0	0
+	3	MusicDefine	1	1
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:862,871> (29 instructions at 000001d6ae723440)
+1 param, 14 slots, 1 upvalue, 8 locals, 10 constants, 0 functions
+	1	[863]	GETFIELD 	1 0 0	; "CurrentMap"
+	2	[864]	EQK      	1 1 1	; nil
+	3	[864]	JMP      	5	; to 9
+	4	[864]	GETFIELD 	2 0 2	; "LastPosted"
+	5	[864]	GETFIELD 	2 2 3	; "MapID"
+	6	[864]	GETFIELD 	3 1 3	; "MapID"
+	7	[864]	EQ       	2 3 0
+	8	[864]	JMP      	1	; to 10
+	9	[865]	RETURN   	2 1 0	; 0 out
+	10	[867]	GETTABUP 	2 0 4	; _ENV "ipairs"
+	11	[867]	GETFIELD 	3 1 5	; "Events"
+	12	[867]	CALL     	2 2 5	; 1 in 4 out
+	13	[867]	TFORPREP 	2 9	; to 23
+	14	[868]	SELF     	8 0 6k	; "_PostEvent"
+	15	[868]	MOVE     	10 7
+	16	[868]	LOADK    	11 7	; "Map:"
+	17	[868]	GETTABUP 	12 0 8	; _ENV "tostring"
+	18	[868]	GETFIELD 	13 1 3	; "MapID"
+	19	[868]	CALL     	12 2 2	; 1 in 1 out
+	20	[868]	CONCAT   	11 2
+	21	[868]	GETFIELD 	12 1 9	; "Caller"
+	22	[868]	CALL     	8 5 1	; 4 in 0 out
+	23	[867]	TFORCALL 	2 2
+	24	[867]	TFORLOOP 	2 11	; to 14
+	25	[869]	CLOSE    	2
+	26	[870]	GETFIELD 	2 0 2	; "LastPosted"
+	27	[870]	GETFIELD 	3 1 3	; "MapID"
+	28	[870]	SETFIELD 	2 3 3	; "MapID"
+	29	[871]	RETURN   	2 1 0	; 0 out
+constants (10) for 000001d6ae723440:
+	0	S	"CurrentMap"
+	1	N	nil
+	2	S	"LastPosted"
+	3	S	"MapID"
+	4	S	"ipairs"
+	5	S	"Events"
+	6	S	"_PostEvent"
+	7	S	"Map:"
+	8	S	"tostring"
+	9	S	"Caller"
+locals (8) for 000001d6ae723440:
+	0	self	1	30
+	1	CurrentMap	2	30
+	2	(for state)	13	25
+	3	(for state)	13	25
+	4	(for state)	13	25
+	5	(for state)	13	25
+	6	_	14	23
+	7	EventID	14	23
+upvalues (1) for 000001d6ae723440:
+	0	_ENV	0	0
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:878,900> (91 instructions at 000001d6ae725180)
+2 params, 24 slots, 3 upvalues, 18 locals, 23 constants, 0 functions
+	1	[879]	GETFIELD 	2 0 0	; "LastPosted"
+	2	[879]	GETFIELD 	3 1 1	; "Layer"
+	3	[879]	GETTABLE 	2 2 3
+	4	[880]	EQK      	2 2 1	; nil
+	5	[880]	JMP      	4	; to 10
+	6	[880]	GETFIELD 	3 2 3	; "Key"
+	7	[880]	GETFIELD 	4 1 3	; "Key"
+	8	[880]	EQ       	3 4 1
+	9	[880]	JMP      	32	; to 42
+	10	[881]	SELF     	3 0 4k	; "Log"
+	11	[881]	GETTABUP 	5 0 5	; LogLevel "Flow"
+	12	[881]	LOADK    	6 6	; "Winner"
+	13	[881]	GETFIELD 	7 1 1	; "Layer"
+	14	[881]	LOADK    	8 6	; "Winner"
+	15	[881]	CONCAT   	7 2
+	16	[881]	LOADNIL  	8 0	; 1 out
+	17	[882]	GETTABUP 	9 1 7	; _ENV "tostring"
+	18	[882]	TEST     	2 0
+	19	[882]	JMP      	3	; to 23
+	20	[882]	GETFIELD 	10 2 3	; "Key"
+	21	[882]	TEST     	10 1
+	22	[882]	JMP      	1	; to 24
+	23	[882]	LOADK    	10 8	; "None"
+	24	[882]	CALL     	9 2 2	; 1 in 1 out
+	25	[882]	LOADK    	10 9	; " -> "
+	26	[882]	GETUPVAL 	11 2	; PrintRequest
+	27	[882]	MOVE     	12 1
+	28	[882]	CALL     	11 2 2	; 1 in 1 out
+	29	[882]	CONCAT   	9 3
+	30	[881]	CALL     	3 7 1	; 6 in 0 out
+	31	[883]	NEWTABLE 	3 2 0	; 0
+	32	[883]	EXTRAARG 	0
+	33	[883]	GETFIELD 	4 1 3	; "Key"
+	34	[883]	SETFIELD 	3 3 4	; "Key"
+	35	[883]	NEWTABLE 	4 0 0	; 0
+	36	[883]	EXTRAARG 	0
+	37	[883]	SETFIELD 	3 10 4	; "SlotEvents"
+	38	[883]	MOVE     	2 3
+	39	[884]	GETFIELD 	3 0 0	; "LastPosted"
+	40	[884]	GETFIELD 	4 1 1	; "Layer"
+	41	[884]	SETTABLE 	3 4 2
+	42	[886]	LOADFALSE	3
+	43	[887]	GETTABUP 	4 1 11	; _ENV "ipairs"
+	44	[887]	GETFIELD 	5 1 12	; "Config"
+	45	[887]	GETFIELD 	5 5 13	; "Slots"
+	46	[887]	CALL     	4 2 5	; 1 in 4 out
+	47	[887]	TFORPREP 	4 39	; to 87
+	48	[888]	GETFIELD 	10 1 13	; "Slots"
+	49	[888]	GETTABLE 	10 10 9
+	50	[889]	TESTSET  	11 10 0
+	51	[889]	JMP      	5	; to 57
+	52	[889]	GETTABUP 	11 1 14	; _ENV "table"
+	53	[889]	GETFIELD 	11 11 15	; "concat"
+	54	[889]	MOVE     	12 10
+	55	[889]	LOADK    	13 16	; ","
+	56	[889]	CALL     	11 3 2	; 2 in 1 out
+	57	[890]	EQK      	10 2 1	; nil
+	58	[890]	JMP      	28	; to 87
+	59	[890]	GETFIELD 	12 2 10	; "SlotEvents"
+	60	[890]	GETTABLE 	12 12 9
+	61	[890]	EQ       	12 11 1
+	62	[890]	JMP      	24	; to 87
+	63	[891]	GETTABUP 	12 1 11	; _ENV "ipairs"
+	64	[891]	MOVE     	13 10
+	65	[891]	CALL     	12 2 5	; 1 in 4 out
+	66	[891]	TFORPREP 	12 12	; to 79
+	67	[892]	SELF     	18 0 17k	; "_PostEvent"
+	68	[892]	MOVE     	20 17
+	69	[892]	GETFIELD 	21 1 3	; "Key"
+	70	[892]	LOADK    	22 18	; "/"
+	71	[892]	MOVE     	23 9
+	72	[892]	CONCAT   	21 3
+	73	[892]	GETFIELD 	22 1 19	; "SlotCallers"
+	74	[892]	GETTABLE 	22 22 9
+	75	[892]	TEST     	22 1
+	76	[892]	JMP      	1	; to 78
+	77	[892]	GETFIELD 	22 1 20	; "Caller"
+	78	[892]	CALL     	18 5 1	; 4 in 0 out
+	79	[891]	TFORCALL 	12 2
+	80	[891]	TFORLOOP 	12 14	; to 67
+	81	[893]	CLOSE    	12
+	82	[894]	GETFIELD 	12 2 10	; "SlotEvents"
+	83	[894]	SETTABLE 	12 9 11
+	84	[895]	GETFIELD 	12 0 22	; "TickCount"
+	85	[895]	SETFIELD 	2 21 12	; "PostTick"
+	86	[896]	LOADTRUE 	3
+	87	[887]	TFORCALL 	4 2
+	88	[887]	TFORLOOP 	4 41	; to 48
+	89	[898]	CLOSE    	4
+	90	[899]	RETURN   	3 2 0	; 1 out
+	91	[900]	RETURN   	4 1 0	; 0 out
+constants (23) for 000001d6ae725180:
+	0	S	"LastPosted"
+	1	S	"Layer"
+	2	N	nil
+	3	S	"Key"
+	4	S	"Log"
+	5	S	"Flow"
+	6	S	"Winner"
+	7	S	"tostring"
+	8	S	"None"
+	9	S	" -> "
+	10	S	"SlotEvents"
+	11	S	"ipairs"
+	12	S	"Config"
+	13	S	"Slots"
+	14	S	"table"
+	15	S	"concat"
+	16	S	","
+	17	S	"_PostEvent"
+	18	S	"/"
+	19	S	"SlotCallers"
+	20	S	"Caller"
+	21	S	"PostTick"
+	22	S	"TickCount"
+locals (18) for 000001d6ae725180:
+	0	self	1	92
+	1	Request	1	92
+	2	LastPosted	4	92
+	3	bPosted	43	92
+	4	(for state)	47	89
+	5	(for state)	47	89
+	6	(for state)	47	89
+	7	(for state)	47	89
+	8	_	48	87
+	9	SlotName	48	87
+	10	Events	50	87
+	11	SlotEvents	57	87
+	12	(for state)	66	81
+	13	(for state)	66	81
+	14	(for state)	66	81
+	15	(for state)	66	81
+	16	_	67	79
+	17	EventID	67	79
+upvalues (3) for 000001d6ae725180:
+	0	LogLevel	1	5
+	1	_ENV	0	0
+	2	PrintRequest	1	14
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:905,921> (73 instructions at 000001d6ae7246d0)
+4 params, 16 slots, 3 upvalues, 6 locals, 19 constants, 0 functions
+	1	[906]	TEST     	3 1
+	2	[906]	JMP      	1	; to 4
+	3	[906]	MOVE     	3 2
+	4	[908]	GETTABUP 	4 0 0	; _ENV "type"
+	5	[908]	MOVE     	5 1
+	6	[908]	CALL     	4 2 2	; 1 in 1 out
+	7	[908]	EQK      	4 1 0	; "number"
+	8	[908]	JMP      	2	; to 11
+	9	[908]	LEI      	1 0 0
+	10	[908]	JMP      	14	; to 25
+	11	[909]	SELF     	4 0 2k	; "Error"
+	12	[909]	LOADK    	6 3	; "Post"
+	13	[909]	LOADK    	7 4	; "InvalidEventID"
+	14	[909]	MOVE     	8 2
+	15	[909]	LOADK    	9 5	; "id="
+	16	[909]	GETTABUP 	10 0 6	; _ENV "tostring"
+	17	[909]	MOVE     	11 1
+	18	[909]	CALL     	10 2 2	; 1 in 1 out
+	19	[909]	LOADK    	11 7	; " @"
+	20	[909]	MOVE     	12 3
+	21	[909]	CONCAT   	9 4
+	22	[909]	CALL     	4 6 1	; 5 in 0 out
+	23	[910]	LOADFALSE	4
+	24	[910]	RETURN1  	4
+	25	[912]	GETFIELD 	4 0 8	; "PostCount"
+	26	[912]	ADDI     	4 4 1
+	27	[912]	MMBINI   	4 1 6 0	; __add
+	28	[912]	SETFIELD 	0 8 4	; "PostCount"
+	29	[913]	LOADK    	4 9	; "MusicManager|source="
+	30	[913]	MOVE     	5 2
+	31	[913]	LOADK    	6 10	; "|caller="
+	32	[913]	MOVE     	7 3
+	33	[913]	CONCAT   	4 4
+	34	[914]	GETTABUP 	5 0 11	; _ENV "_SP"
+	35	[914]	GETFIELD 	5 5 12	; "AudioUtil"
+	36	[914]	GETFIELD 	5 5 13	; "PlayAudioAt2DSync"
+	37	[914]	MOVE     	6 1
+	38	[914]	MOVE     	7 4
+	39	[914]	CALL     	5 3 2	; 2 in 1 out
+	40	[915]	EQK      	5 14 1	; nil
+	41	[915]	JMP      	2	; to 44
+	42	[915]	EQI      	5 0 0
+	43	[915]	JMP      	12	; to 56
+	44	[916]	SELF     	6 0 2k	; "Error"
+	45	[916]	LOADK    	8 3	; "Post"
+	46	[916]	LOADK    	9 15	; "Failed"
+	47	[916]	MOVE     	10 2
+	48	[916]	LOADK    	11 16	; "@"
+	49	[916]	MOVE     	12 3
+	50	[916]	CONCAT   	11 2
+	51	[916]	MOVE     	12 1
+	52	[916]	MOVE     	13 5
+	53	[916]	CALL     	6 8 1	; 7 in 0 out
+	54	[917]	LOADFALSE	6
+	55	[917]	RETURN1  	6
+	56	[919]	SELF     	6 0 17k	; "Log"
+	57	[919]	GETTABUP 	8 1 3	; LogLevel "Post"
+	58	[919]	LOADK    	9 3	; "Post"
+	59	[919]	GETUPVAL 	10 2	; PrintEvent
+	60	[919]	MOVE     	11 1
+	61	[919]	CALL     	10 2 2	; 1 in 1 out
+	62	[919]	MOVE     	11 2
+	63	[919]	LOADK    	12 18	; "pid="
+	64	[919]	GETTABUP 	13 0 6	; _ENV "tostring"
+	65	[919]	MOVE     	14 5
+	66	[919]	CALL     	13 2 2	; 1 in 1 out
+	67	[919]	LOADK    	14 7	; " @"
+	68	[919]	MOVE     	15 3
+	69	[919]	CONCAT   	12 4
+	70	[919]	CALL     	6 7 1	; 6 in 0 out
+	71	[920]	LOADTRUE 	6
+	72	[920]	RETURN1  	6
+	73	[921]	RETURN0  	
+constants (19) for 000001d6ae7246d0:
+	0	S	"type"
+	1	S	"number"
+	2	S	"Error"
+	3	S	"Post"
+	4	S	"InvalidEventID"
+	5	S	"id="
+	6	S	"tostring"
+	7	S	" @"
+	8	S	"PostCount"
+	9	S	"MusicManager|source="
+	10	S	"|caller="
+	11	S	"_SP"
+	12	S	"AudioUtil"
+	13	S	"PlayAudioAt2DSync"
+	14	N	nil
+	15	S	"Failed"
+	16	S	"@"
+	17	S	"Log"
+	18	S	"pid="
+locals (6) for 000001d6ae7246d0:
+	0	self	1	74
+	1	EventID	1	74
+	2	Source	1	74
+	3	Caller	1	74
+	4	Tag	34	74
+	5	PlayingID	40	74
+upvalues (3) for 000001d6ae7246d0:
+	0	_ENV	0	0
+	1	LogLevel	1	5
+	2	PrintEvent	1	12
+
+function <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\MusicManager\g_MusicManager.lua:932,953> (131 instructions at 000001d6ae724f40)
+1 param, 26 slots, 4 upvalues, 26 locals, 36 constants, 0 functions
+	1	[933]	GETUPVAL 	1 0	; PrintLog
+	2	[933]	LOADK    	2 0	; "Dump"
+	3	[933]	LOADK    	3 0	; "Dump"
+	4	[933]	LOADK    	4 1	; "Summary"
+	5	[933]	LOADNIL  	5 0	; 1 out
+	6	[933]	GETTABUP 	6 1 2	; _ENV "string"
+	7	[933]	GETFIELD 	6 6 3	; "format"
+	8	[933]	LOADK    	7 4	; "login=%s map=%s(posted=%s) dirty=%s leaveQueue=%d posts=%d"
+	9	[934]	GETTABUP 	8 1 5	; _ENV "tostring"
+	10	[934]	GETFIELD 	9 0 6	; "bInLogin"
+	11	[934]	CALL     	8 2 2	; 1 in 1 out
+	12	[934]	GETTABUP 	9 1 5	; _ENV "tostring"
+	13	[934]	GETFIELD 	10 0 7	; "CurrentMap"
+	14	[934]	TEST     	10 0
+	15	[934]	JMP      	2	; to 18
+	16	[934]	GETFIELD 	10 0 7	; "CurrentMap"
+	17	[934]	GETFIELD 	10 10 8	; "MapID"
+	18	[934]	CALL     	9 2 2	; 1 in 1 out
+	19	[934]	GETTABUP 	10 1 5	; _ENV "tostring"
+	20	[934]	GETFIELD 	11 0 9	; "LastPosted"
+	21	[934]	GETFIELD 	11 11 8	; "MapID"
+	22	[934]	CALL     	10 2 2	; 1 in 1 out
+	23	[935]	GETTABUP 	11 1 5	; _ENV "tostring"
+	24	[935]	GETFIELD 	12 0 10	; "bDirty"
+	25	[935]	CALL     	11 2 2	; 1 in 1 out
+	26	[935]	GETFIELD 	12 0 11	; "OverlayLeaveQueue"
+	27	[935]	LEN      	12 12
+	28	[935]	GETFIELD 	13 0 12	; "PostCount"
+	29	[933]	CALL     	6 8 0	; 7 in all out
+	30	[933]	CALL     	1 0 1	; all in 0 out
+	31	[936]	GETTABUP 	1 1 13	; _ENV "ipairs"
+	32	[936]	NEWTABLE 	2 0 2	; 2
+	33	[936]	EXTRAARG 	0
+	34	[936]	GETTABUP 	3 2 14	; Layer "Process"
+	35	[936]	GETTABUP 	4 2 15	; Layer "Gameplay"
+	36	[936]	SETLIST  	2 2 0
+	37	[936]	CALL     	1 2 5	; 1 in 4 out
+	38	[936]	TFORPREP 	1 51	; to 90
+	39	[937]	GETFIELD 	7 0 9	; "LastPosted"
+	40	[937]	GETTABLE 	7 7 6
+	41	[938]	GETUPVAL 	8 0	; PrintLog
+	42	[938]	LOADK    	9 0	; "Dump"
+	43	[938]	LOADK    	10 0	; "Dump"
+	44	[938]	MOVE     	11 6
+	45	[938]	LOADNIL  	12 0	; 1 out
+	46	[938]	LOADK    	13 16	; "posted="
+	47	[938]	GETTABUP 	14 1 5	; _ENV "tostring"
+	48	[938]	TESTSET  	15 7 0
+	49	[938]	JMP      	1	; to 51
+	50	[938]	GETFIELD 	15 7 17	; "Key"
+	51	[938]	CALL     	14 2 2	; 1 in 1 out
+	52	[938]	CONCAT   	13 2
+	53	[938]	CALL     	8 6 1	; 5 in 0 out
+	54	[939]	GETTABUP 	8 1 13	; _ENV "ipairs"
+	55	[939]	SELF     	9 0 18k	; "_GetSortedRequests"
+	56	[939]	MOVE     	11 6
+	57	[939]	CALL     	9 3 0	; 2 in all out
+	58	[939]	CALL     	8 0 5	; all in 4 out
+	59	[939]	TFORPREP 	8 27	; to 87
+	60	[940]	GETUPVAL 	14 0	; PrintLog
+	61	[940]	LOADK    	15 0	; "Dump"
+	62	[940]	LOADK    	16 0	; "Dump"
+	63	[940]	EQI      	12 1 0
+	64	[940]	JMP      	3	; to 68
+	65	[940]	LOADK    	17 19	; "  *"
+	66	[940]	TEST     	17 1
+	67	[940]	JMP      	1	; to 69
+	68	[940]	LOADK    	17 20	; "   "
+	69	[940]	LOADK    	18 21	; " "
+	70	[940]	GETFIELD 	19 13 17	; "Key"
+	71	[940]	CONCAT   	17 3
+	72	[940]	LOADNIL  	18 0	; 1 out
+	73	[941]	LOADK    	19 22	; "("
+	74	[941]	GETTABUP 	20 1 5	; _ENV "tostring"
+	75	[941]	GETFIELD 	21 13 23	; "Priority"
+	76	[941]	CALL     	20 2 2	; 1 in 1 out
+	77	[941]	LOADK    	21 24	; ") "
+	78	[941]	GETUPVAL 	22 3	; PrintSlots
+	79	[941]	MOVE     	23 13
+	80	[941]	CALL     	22 2 2	; 1 in 1 out
+	81	[941]	LOADK    	23 25	; " @"
+	82	[941]	GETTABUP 	24 1 5	; _ENV "tostring"
+	83	[941]	GETFIELD 	25 13 26	; "Caller"
+	84	[941]	CALL     	24 2 2	; 1 in 1 out
+	85	[941]	CONCAT   	19 6
+	86	[940]	CALL     	14 6 1	; 5 in 0 out
+	87	[939]	TFORCALL 	8 2
+	88	[939]	TFORLOOP 	8 29	; to 60
+	89	[942]	CLOSE    	8
+	90	[936]	TFORCALL 	1 2
+	91	[936]	TFORLOOP 	1 53	; to 39
+	92	[943]	CLOSE    	1
+	93	[944]	GETTABUP 	1 1 27	; _ENV "pairs"
+	94	[944]	GETFIELD 	2 0 28	; "OverlayRefs"
+	95	[944]	CALL     	1 2 5	; 1 in 4 out
+	96	[944]	TFORPREP 	1 31	; to 128
+	97	[945]	NEWTABLE 	7 0 0	; 0
+	98	[945]	EXTRAARG 	0
+	99	[946]	GETTABUP 	8 1 27	; _ENV "pairs"
+	100	[946]	MOVE     	9 6
+	101	[946]	CALL     	8 2 5	; 1 in 4 out
+	102	[946]	TFORPREP 	8 5	; to 108
+	103	[947]	GETTABUP 	13 1 29	; _ENV "table"
+	104	[947]	GETFIELD 	13 13 30	; "insert"
+	105	[947]	MOVE     	14 7
+	106	[947]	MOVE     	15 12
+	107	[947]	CALL     	13 3 1	; 2 in 0 out
+	108	[946]	TFORCALL 	8 1
+	109	[946]	TFORLOOP 	8 7	; to 103
+	110	[948]	CLOSE    	8
+	111	[949]	LEN      	8 7
+	112	[949]	GTI      	8 0 0
+	113	[949]	JMP      	14	; to 128
+	114	[950]	GETUPVAL 	8 0	; PrintLog
+	115	[950]	LOADK    	9 0	; "Dump"
+	116	[950]	LOADK    	10 0	; "Dump"
+	117	[950]	LOADK    	11 31	; "Overlay"
+	118	[950]	MOVE     	12 5
+	119	[950]	LOADK    	13 32	; "refs=["
+	120	[950]	GETTABUP 	14 1 29	; _ENV "table"
+	121	[950]	GETFIELD 	14 14 33	; "concat"
+	122	[950]	MOVE     	15 7
+	123	[950]	LOADK    	16 34	; ","
+	124	[950]	CALL     	14 3 2	; 2 in 1 out
+	125	[950]	LOADK    	15 35	; "]"
+	126	[950]	CONCAT   	13 3
+	127	[950]	CALL     	8 6 1	; 5 in 0 out
+	128	[944]	TFORCALL 	1 2
+	129	[944]	TFORLOOP 	1 33	; to 97
+	130	[952]	CLOSE    	1
+	131	[953]	RETURN   	1 1 0	; 0 out
+constants (36) for 000001d6ae724f40:
+	0	S	"Dump"
+	1	S	"Summary"
+	2	S	"string"
+	3	S	"format"
+	4	S	"login=%s map=%s(posted=%s) dirty=%s leaveQueue=%d posts=%d"
+	5	S	"tostring"
+	6	S	"bInLogin"
+	7	S	"CurrentMap"
+	8	S	"MapID"
+	9	S	"LastPosted"
+	10	S	"bDirty"
+	11	S	"OverlayLeaveQueue"
+	12	S	"PostCount"
+	13	S	"ipairs"
+	14	S	"Process"
+	15	S	"Gameplay"
+	16	S	"posted="
+	17	S	"Key"
+	18	S	"_GetSortedRequests"
+	19	S	"  *"
+	20	S	"   "
+	21	S	" "
+	22	S	"("
+	23	S	"Priority"
+	24	S	") "
+	25	S	" @"
+	26	S	"Caller"
+	27	S	"pairs"
+	28	S	"OverlayRefs"
+	29	S	"table"
+	30	S	"insert"
+	31	S	"Overlay"
+	32	S	"refs=["
+	33	S	"concat"
+	34	S	","
+	35	S	"]"
+locals (26) for 000001d6ae724f40:
+	0	self	1	132
+	1	(for state)	38	92
+	2	(for state)	38	92
+	3	(for state)	38	92
+	4	(for state)	38	92
+	5	_	39	90
+	6	InLayer	39	90
+	7	Posted	41	90
+	8	(for state)	59	89
+	9	(for state)	59	89
+	10	(for state)	59	89
+	11	(for state)	59	89
+	12	Index	60	87
+	13	Request	60	87
+	14	(for state)	96	130
+	15	(for state)	96	130
+	16	(for state)	96	130
+	17	(for state)	96	130
+	18	Name	97	128
+	19	Refs	97	128
+	20	Keys	99	128
+	21	(for state)	102	110
+	22	(for state)	102	110
+	23	(for state)	102	110
+	24	(for state)	102	110
+	25	RefKey	103	108
+upvalues (4) for 000001d6ae724f40:
+	0	PrintLog	1	17
+	1	_ENV	0	0
+	2	Layer	1	2
+	3	PrintSlots	1	15

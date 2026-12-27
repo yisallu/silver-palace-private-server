@@ -1,0 +1,9 @@
+
+main <E:\PC_1.0_official_Weekly_Global_Game\Project\Content\ScriptConversion\PC\Global\GlobalSystem\AutomationSystem\Strategy\Startup\AutomationStrategyEnterSplashAutoLogin_VersionUpdate.lua:0,0> (2 instructions at 0000023f16826330)
+0+ params, 2 slots, 1 upvalue, 0 locals, 0 constants, 0 functions
+	1	[1]	VARARGPREP	0
+	2	[1]	RETURN   	0 1 1	; 0 out
+constants (0) for 0000023f16826330:
+locals (0) for 0000023f16826330:
+upvalues (1) for 0000023f16826330:
+	0	_ENV	1	0
